@@ -245,7 +245,7 @@ body {
   width: 252px;
   padding: 30px 18px 22px;
   color: #E9EEF6;
-  background: #101C30;
+  background: #011229;
   border-right: 1px solid rgba(255,255,255,.07);
 }
 .portal-sidebar .brand { margin: 0 8px 48px; }
@@ -298,8 +298,14 @@ body {
   border-bottom: 1px solid var(--line);
   backdrop-filter: blur(14px);
 }
-.topbar-context { display: flex; align-items: center; gap: 10px; color: var(--muted); font-size: .82rem; }
-.topbar-context strong { color: var(--ink); font-weight: 600; }
+.topbar-context { min-width: 0; display: flex; align-items: center; color: var(--muted); font-size: .82rem; }
+.topbar-context ol { display: flex; align-items: center; gap: 10px; min-width: 0; margin: 0; padding: 0; list-style: none; }
+.topbar-context li { min-width: 0; white-space: nowrap; }
+.topbar-context a { color: var(--muted); text-decoration: none; }
+.topbar-context a:hover { color: var(--ink); }
+.topbar-context a[aria-current="page"] { color: var(--ink); font-weight: 600; }
+.breadcrumb-separator { color: #AAB3C0; }
+.breadcrumb-current { overflow: hidden; color: var(--ink); font-weight: 600; text-overflow: ellipsis; }
 .topbar-link { display: flex; align-items: center; gap: 9px; color: var(--muted); font-size: .78rem; text-decoration: none; }
 .topbar-link:hover { color: var(--ink); }
 .topbar-spark { color: var(--accent); }
@@ -480,9 +486,8 @@ body {
 @media (max-width: 560px) {
   .portal-sidebar { padding-inline: 16px; }
   .portal-topbar { min-height: 50px; padding-inline: 18px; }
-  .topbar-context { gap: 7px; font-size: .72rem; }
-  .topbar-context > span:first-child { display: none; }
-  .topbar-context > span[aria-hidden="true"] { display: none; }
+  .topbar-context { font-size: .7rem; }
+  .topbar-context ol { gap: 7px; }
   .topbar-link { gap: 6px; font-size: .68rem; }
   .portal-page { padding: 24px 18px 42px; }
   .welcome-panel { display: block; min-height: 0; padding: 30px 24px 34px; border-radius: 14px; }
@@ -527,6 +532,93 @@ body {
 }
 @media (prefers-reduced-motion: reduce) {
   .side-link, .course-card { transition: none; }
+}
+
+.catalog-page { max-width: 1060px; }
+.catalog-page .page-intro { padding: 28px 0 42px; }
+.catalog-page .page-intro h1 { font-size: clamp(2.2rem, 4vw, 3rem); }
+.catalog-page .course-list { max-width: 850px; }
+.course-list-item {
+  padding: 28px 0 30px;
+  border-top: 1px solid var(--line);
+}
+.course-list-heading { display: flex; align-items: center; gap: 12px; }
+.course-list-number {
+  color: var(--accent);
+  font-family: var(--font-mono);
+  font-size: .75rem;
+  font-weight: 500;
+}
+.course-list-category {
+  color: var(--muted);
+  font-size: .76rem;
+}
+.course-list-status {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  margin-left: auto;
+  color: var(--good);
+  font-size: .74rem;
+}
+.course-list-status i { width: 7px; height: 7px; background: currentColor; border-radius: 50%; }
+.course-list-item h2 {
+  margin: 20px 0 8px;
+  color: var(--ink);
+  font-size: clamp(1.45rem, 3vw, 2rem);
+  font-weight: 650;
+  letter-spacing: -.035em;
+  line-height: 1.2;
+}
+.course-list-item > p {
+  max-width: 58ch;
+  margin: 0;
+  color: var(--muted);
+  font-size: .92rem;
+  line-height: 1.65;
+}
+.course-list-bottom {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 22px;
+  margin-top: 20px;
+  color: var(--muted);
+  font-size: .75rem;
+}
+.course-list-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 18px;
+  margin-top: 23px;
+}
+.course-list-primary {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  padding: 10px 14px;
+  color: #FFFFFF;
+  background: #011229;
+  border-radius: 6px;
+  font-size: .8rem;
+  font-weight: 600;
+  text-decoration: none;
+  transition: background-color .15s ease;
+}
+.course-list-primary:hover { background: #203653; }
+.course-list-secondary {
+  color: var(--muted);
+  font-size: .8rem;
+  text-decoration-color: var(--line);
+  text-underline-offset: 4px;
+}
+.course-list-secondary:hover { color: var(--ink); }
+@media (max-width: 560px) {
+  .catalog-page .page-intro { padding: 10px 0 28px; }
+  .course-list-item { padding-block: 22px; }
+  .course-list-item h2 { margin-top: 17px; }
+  .course-list-bottom { gap: 8px 15px; }
+  .course-list-actions { gap: 15px; }
 }
 
 /* Course catalog */

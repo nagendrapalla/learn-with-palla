@@ -91,16 +91,46 @@ function Sidebar() {
 
 function Header() {
   const location = useLocation();
+  const lessonRoute = location.pathname.match(/^\/day-(\d+)\.html$/);
+  const lesson = lessonRoute
+    ? curriculum
+        .flatMap((week) => week.lessons)
+        .find((item) => item.day === Number(lessonRoute[1]))
+    : null;
   const activePage =
     navigation.find((item) => item.to === location.pathname)?.label ||
-    (location.pathname.startsWith("/day-") ? "Your lesson" : "Learn With Palla");
+    (lesson
+      ? lesson.title
+      : lessonRoute
+        ? `Day ${lessonRoute[1]} / 60`
+        : "Learn With Palla");
   return (
     <header className="portal-topbar">
-      <div className="topbar-context">
-        <span>Learn With Palla</span>
-        <span aria-hidden="true">/</span>
-        <strong>{activePage}</strong>
-      </div>
+      <nav className="topbar-context" aria-label="Breadcrumb">
+        <ol>
+          <li>
+            <Link to="/" aria-current={location.pathname === "/" ? "page" : undefined}>
+              Home
+            </Link>
+          </li>
+          {lessonRoute ? (
+            <>
+              <li className="breadcrumb-separator" aria-hidden="true">/</li>
+              <li>
+                <Link to="/learning-path">60 Days of Software Architecture</Link>
+              </li>
+              <li className="breadcrumb-separator" aria-hidden="true">/</li>
+            </>
+          ) : location.pathname !== "/" ? (
+            <li className="breadcrumb-separator" aria-hidden="true">/</li>
+          ) : null}
+          {location.pathname !== "/" ? (
+            <li className="breadcrumb-current" aria-current="page" title={activePage}>
+              {activePage}
+            </li>
+          ) : null}
+        </ol>
+      </nav>
       <a className="topbar-link" href={newsletterUrl} target="_blank" rel="noopener noreferrer">
         <span className="topbar-spark" aria-hidden="true">✦</span>
         <span>Weekly ideas for better systems</span>
@@ -269,72 +299,43 @@ function HomePage() {
 }
 
 function CourseCatalogPage() {
-  const [query, setQuery] = useState("");
-  const [filter, setFilter] = useState("all");
-
-  const visibleCourses = courses.filter((course) => {
-    const matchesStatus = filter === "all" || course.status === filter;
-    const searchableText = [
-      course.title,
-      course.category,
-      course.description,
-      ...course.tags,
-    ]
-      .join(" ")
-      .toLowerCase();
-    return matchesStatus && searchableText.includes(query.trim().toLowerCase());
-  });
-
   return (
     <main className="portal-page catalog-page">
       <section className="page-intro">
-        <span className="section-kicker">Find your next idea</span>
-        <h1>Explore courses</h1>
-        <p>Choose a path, learn at your own pace, and put new ideas to work.</p>
+        <span className="section-kicker">Learn at your own pace</span>
+        <h1>Courses</h1>
+        <p>Practical learning for building better software.</p>
       </section>
-      <section className="course-catalog" aria-label="Course catalog">
-        <div className="catalog-tools">
-          <label className="course-search">
-            <span className="sr-only">Search courses</span>
-            <span className="search-icon" aria-hidden="true">⌕</span>
-            <input
-              type="search"
-              placeholder="Search courses or topics"
-              value={query}
-              onChange={(event) => setQuery(event.target.value)}
-            />
-          </label>
-          <div className="course-filters" role="group" aria-label="Filter courses">
-            {[
-              ["all", "All courses"],
-              ["available", "Available now"],
-            ].map(([value, label]) => (
-              <button
-                type="button"
-                className={`filter${filter === value ? " active" : ""}`}
-                aria-pressed={filter === value}
-                key={value}
-                onClick={() => setFilter(value)}
-              >
-                {label}
-              </button>
-            ))}
-          </div>
-        </div>
-        <div className="course-grid catalog-course-grid">
-          {visibleCourses.map((course) => (
-            <CourseCard
-              course={course}
-              featured={course.number === "01"}
-              key={course.number}
-            />
+      <section className="course-list" aria-label="Available courses">
+        {courses
+          .filter((course) => course.status === "available")
+          .map((course) => (
+            <article className="course-list-item" key={course.number}>
+              <div className="course-list-heading">
+                <span className="course-list-number">{course.number}</span>
+                <span className="course-list-category">{course.category}</span>
+                <span className="course-list-status">
+                  <i aria-hidden="true" />
+                  Available
+                </span>
+              </div>
+              <h2>{course.title}</h2>
+              <p>{course.description}</p>
+              <div className="course-list-bottom">
+                <span>{course.detail}</span>
+                <span>Self-paced</span>
+                <span>Free</span>
+              </div>
+              <div className="course-list-actions">
+                <Link className="course-list-primary" to="/day-01.html">
+                  Start learning <span aria-hidden="true">→</span>
+                </Link>
+                <Link className="course-list-secondary" to="/learning-path">
+                  View curriculum
+                </Link>
+              </div>
+            </article>
           ))}
-        </div>
-        {visibleCourses.length === 0 ? (
-          <p className="course-empty" role="status">
-            No courses match that search. Try another title or topic.
-          </p>
-        ) : null}
       </section>
     </main>
   );
@@ -466,19 +467,17 @@ function LessonPage({ day }) {
         return;
       }
       const link = event.target.closest("a");
-      if (!link || link.target === "_blank") return;
-      const url = new URL(link.href, window.location.href);
       if (
-        url.origin === window.location.origin &&
-        (
-          url.pathname === "/" ||
-          url.pathname === "/learning-path" ||
-          /^\/day-\d+\.html$/.test(url.pathname)
-        )
+        !link ||
+        (link.target && link.target !== "_self") ||
+        link.hasAttribute("download")
       ) {
-        event.preventDefault();
-        navigate(`${url.pathname}${url.search}${url.hash}`);
+        return;
       }
+      const url = new URL(link.href, window.location.href);
+      if (url.origin !== window.location.origin) return;
+      event.preventDefault();
+      navigate(`${url.pathname}${url.search}${url.hash}`);
     }
     content.addEventListener("click", handleLessonNavigation);
     return () => content.removeEventListener("click", handleLessonNavigation);
