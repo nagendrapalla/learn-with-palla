@@ -22,7 +22,7 @@ function LessonSidebar({ day }) {
         />
         <small>{progress.done} of {progress.total} lessons complete</small>
       </div>
-      <CourseOutline currentDay={day} />
+      <CourseOutline currentDay={day} openAll />
     </>
   );
 }

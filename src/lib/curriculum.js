@@ -38,14 +38,6 @@ export const lessonByDay = new Map(lessons.map((lesson) => [lesson.day, lesson])
 
 export const lessonPath = (day) => `/day-${String(day).padStart(2, "0")}.html`;
 
-export function neighbours(day) {
-  const index = lessons.findIndex((lesson) => lesson.day === day);
-  return {
-    prev: index > 0 ? lessons[index - 1] : null,
-    next: index >= 0 && index < lessons.length - 1 ? lessons[index + 1] : null,
-  };
-}
-
 export function searchLessons(query) {
   const terms = query.toLowerCase().split(/\s+/).filter(Boolean);
   if (!terms.length) return [];

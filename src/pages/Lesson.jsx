@@ -1,10 +1,11 @@
 import { useEffect, useRef, useState } from "react";
 import { Link, useNavigate } from "react-router-dom";
-import { initializeLessonQuiz, initializeStory } from "../../app.js";
+import { initializeStory } from "../../app.js";
 import { Icon } from "../components/Icons.jsx";
-import { COURSE, lessonByDay, lessonPath, neighbours } from "../lib/curriculum.js";
+import { COURSE, lessonByDay } from "../lib/curriculum.js";
 import { markVisited, toggleComplete, useProgress } from "../lib/progress.js";
 import { getLesson } from "../lessons.js";
+import { StructuredLesson, hasStructuredLesson, loadStructuredLesson, useLessonState, useOutline } from "../lesson-engine/index.js";
 
 function CompleteButton({ day, done }) {
   return (
@@ -26,11 +27,45 @@ export default function LessonPage({ day }) {
   const progress = useProgress();
   const [lesson, setLesson] = useState(null);
   const [status, setStatus] = useState("loading");
+  const [structured, setStructured] = useState(null);
   const contentRef = useRef(null);
   const done = progress.completed.has(dayNumber);
-  const { prev, next } = neighbours(dayNumber);
+  const outline = useOutline();
+  const lessonState = useLessonState(dayNumber);
+  const isStructured = hasStructuredLesson(dayNumber);
+
+  // Structured lessons are rendered by the lesson engine; older lessons keep using their HTML.
+  useEffect(() => {
+    if (!isStructured) {
+      setStructured(null);
+      return undefined;
+    }
+    let active = true;
+    setLesson(null);
+    setStructured(null);
+    setStatus("loading");
+    loadStructuredLesson(dayNumber)
+      .then((result) => {
+        if (!active) return;
+        setStructured(result);
+        setStatus(result ? "structured" : "missing");
+        if (result) {
+          markVisited(dayNumber);
+          document.title = `${result.title} — Learn With Palla`;
+          document.querySelector('meta[name="description"]')?.setAttribute("content", result.introduction);
+        }
+      })
+      .catch((error) => {
+        console.error("Could not load lesson:", error);
+        if (active) setStatus("error");
+      });
+    return () => {
+      active = false;
+    };
+  }, [dayNumber, isStructured]);
 
   useEffect(() => {
+    if (isStructured) return undefined;
     let active = true;
     setLesson(null);
     setStatus("loading");
@@ -47,21 +82,19 @@ export default function LessonPage({ day }) {
     return () => {
       active = false;
     };
-  }, [dayNumber]);
+  }, [dayNumber, isStructured]);
 
   useEffect(() => {
     if (!lesson) return;
     markVisited(dayNumber);
     const content = contentRef.current;
     const cleanupStory = initializeStory(content, lesson.story);
-    const cleanupQuiz = initializeLessonQuiz(content);
     document.title = `${lesson.title} — Learn With Palla`;
     document
       .querySelector('meta[name="description"]')
       ?.setAttribute("content", lesson.description);
     return () => {
       cleanupStory?.();
-      cleanupQuiz?.();
     };
   }, [lesson, dayNumber]);
 
@@ -109,7 +142,19 @@ export default function LessonPage({ day }) {
               <span aria-hidden="true">/</span>
               <span aria-current="page">{meta ? `Day ${meta.day}` : `Day ${dayNumber}`}</span>
             </nav>
-            {status === "ready" ? <CompleteButton day={dayNumber} done={done} /> : null}
+            {status === "ready" || status === "structured" ? (
+              <div className="toolbar-actions">
+                {status === "structured" && structured ? (
+                  <span className="toolbar-sections" aria-label="Sections completed">
+                    {lessonState.done.length} / {structured.sections.length} sections
+                  </span>
+                ) : null}
+                <CompleteButton day={dayNumber} done={done} />
+              </div>
+            ) : null}
+            {status === "structured" ? (
+              <span className="toolbar-read" aria-hidden="true"><i style={{ width: `${Math.round(outline.reading * 100)}%` }} /></span>
+            ) : null}
           </div>
 
           {status === "loading" ? (
@@ -138,35 +183,16 @@ export default function LessonPage({ day }) {
             </section>
           ) : null}
 
+          {status === "structured" && structured ? <StructuredLesson lesson={structured} /> : null}
+
           {status === "ready" ? (
-            <>
-              <div className="lesson-body">
-                <article
-                  className="lesson-content"
-                  ref={contentRef}
-                  dangerouslySetInnerHTML={{ __html: lesson.html }}
-                />
-              </div>
-              <nav className="lesson-pager" aria-label="Lesson navigation">
-                {prev ? (
-                  <Link className="pager-link prev" to={lessonPath(prev.day)}>
-                    <Icon name="arrowLeft" />
-                    <span><small>Previous · Day {prev.day}</small>{prev.title}</span>
-                  </Link>
-                ) : <span />}
-                {next ? (
-                  <Link className="pager-link next" to={lessonPath(next.day)}>
-                    <span><small>Next · Day {next.day}</small>{next.title}</span>
-                    <Icon name="arrow" />
-                  </Link>
-                ) : (
-                  <Link className="pager-link next" to="/learning-path">
-                    <span><small>You're up to date</small>Back to the curriculum</span>
-                    <Icon name="arrow" />
-                  </Link>
-                )}
-              </nav>
-            </>
+            <div className="lesson-body">
+              <article
+                className="lesson-content"
+                ref={contentRef}
+                dangerouslySetInnerHTML={{ __html: lesson.html }}
+              />
+            </div>
           ) : null}
         </div>
 

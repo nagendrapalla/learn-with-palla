@@ -28,8 +28,8 @@ const steps = [
   },
   {
     icon: "target",
-    title: "Check your thinking",
-    text: "Finish with the takeaway and a quick question about your own team and systems.",
+    title: "Lock in the takeaway",
+    text: "Finish with one clear takeaway and the common mistakes to avoid in your own team and systems.",
   },
 ];
 

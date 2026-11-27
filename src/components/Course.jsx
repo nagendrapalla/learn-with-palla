@@ -118,7 +118,7 @@ function LessonRow({ lesson, current, done }) {
     >
       <StatusIcon done={done} current={current} />
       <span className="lesson-row-text">
-        <small>Day {String(lesson.day).padStart(2, "0")}{lesson.date ? <span className="row-date"> · {lesson.date}</span> : null}</small>
+        <small>Day {String(lesson.day).padStart(2, "0")}</small>
         <span>{lesson.title}</span>
       </span>
     </Link>
@@ -166,14 +166,14 @@ function WeekPanel({ week, open, onToggle, currentDay, completed }) {
 }
 
 // Accordion of every week. `currentDay` highlights the open lesson and keeps its week expanded.
-export function CourseOutline({ currentDay = null, defaultOpenDay = null }) {
+export function CourseOutline({ currentDay = null, defaultOpenDay = null, openAll = false }) {
   const progress = useProgress();
   const focusDay = currentDay ?? defaultOpenDay;
   const focusWeek = weeks.find((week) =>
     week.published.some((lesson) => lesson.day === focusDay),
   );
   const [openWeeks, setOpenWeeks] = useState(
-    () => new Set([(focusWeek || weeks[0]).name]),
+    () => new Set(openAll ? weeks.map((week) => week.name) : [(focusWeek || weeks[0]).name]),
   );
 
   useEffect(() => {

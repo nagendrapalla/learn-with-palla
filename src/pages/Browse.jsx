@@ -89,7 +89,7 @@ export function Courses() {
 const includes = [
   ["book", "Story-led lessons, one idea at a time"],
   ["play", "Animated step-by-step walkthroughs"],
-  ["target", "A quick self-check question in every lesson"],
+  ["target", "A clear takeaway to remember in every lesson"],
   ["trend", "Progress saved in your browser"],
   ["infinity", "Self-paced, learn on your schedule"],
   ["device", "Works on desktop, tablet and phone"],

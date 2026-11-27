@@ -63,6 +63,12 @@ export function toggleComplete(day) {
   write({ ...state, completed });
 }
 
+export function setComplete(day, value) {
+  const has = state.completed.includes(day);
+  if (value === has) return;
+  write({ ...state, completed: value ? [...state.completed, day] : state.completed.filter((item) => item !== day) });
+}
+
 export function markVisited(day) {
   if (state.last !== day) write({ ...state, last: day });
 }
