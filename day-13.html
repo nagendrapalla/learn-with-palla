@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Day 13: Draw the system at the zoom level your reader needs</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<meta name="description" content="One giant diagram with every box and arrow helps nobody.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,700;12..96,800&family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="topbar"><div class="wrap"><a class="brand" href="index.html">60 Days of <span>Software Architecture</span></a><nav class="navlinks"><a href="index.html#days">All days</a><a href="https://www.linkedin.com/build-relation/newsletter-follow?entityUrn=7518317508362272768" target="_blank" rel="noopener">Newsletter</a></nav></div></header>
+<main>
+<div class="wrap narrow">
+  <header class="dayhead">
+    <div class="eyebrow mono"><b>Day 13 / 60</b><span>Week 2 &middot; Understanding the problem</span><span>Thu 29 Oct 2026</span></div>
+    <h1>Draw the system at the zoom level your reader needs</h1>
+    <p class="lede">One giant diagram with every box and arrow helps nobody.</p>
+    <p class="mono" style="margin:0;color:var(--muted)">Topic: Diagrams people understand: the C4 model</p>
+  </header>
+
+  <section class="section" aria-labelledby="story-h">
+    <h2 id="story-h">The story</h2>
+    <div class="player">
+      <div class="stagebox"><svg class="stage" role="img" aria-label="Animated diagram of the story: Business, New dev, Diagram"></svg></div>
+      <div class="caption" aria-live="polite"><span class="kind"></span><p></p></div>
+      <div class="controls"><button type="button" class="play">Play</button><button type="button" class="prev" aria-label="Previous step">Back</button><button type="button" class="next" aria-label="Next step">Next</button><div class="bar" aria-hidden="true"><i></i></div></div>
+    </div>
+    <ol class="steps"><li tabindex="0"><div><span class="k setup">The setup</span>Picture a diagram with every service, queue, table and arrow on one page.</div></li><li tabindex="0"><div><span class="k break">It breaks</span>The business cannot read it, and a new developer gets lost in it.</div></li><li tabindex="0"><div><span class="k why">Why it broke</span>Each reader had a different question, and one diagram tried to answer all of them at once.</div></li><li tabindex="0"><div><span class="k fix">The fix</span>The team uses the C4 model: a context view of who uses the system, a container view of the apps and databases, and a component view of the parts inside one app.</div></li><li tabindex="0"><div><span class="k result">The result</span>The business reads the context view, the new developer starts from the containers, and each diagram stays small.</div></li></ol>
+  </section>
+
+  <section class="section prose" aria-labelledby="idea-h">
+    <h2 id="idea-h">The idea</h2>
+    <p>The C4 model draws a system at four zoom levels: Context (the system, its users and the systems around it), Containers (the apps and databases), Components (the parts inside one container) and Code. Most teams need the first two or three.</p>
+  </section>
+
+  <section class="section" aria-labelledby="mis-h">
+    <h2 id="mis-h">Common mistakes</h2>
+    <ul class="mistakes"><li><span>One diagram for every question.</span></li><li><span>Arrows with no labels saying what flows along them.</span></li><li><span>Diagrams that stop being updated after launch.</span></li></ul>
+  </section>
+
+  <section class="section">
+    <div class="takeaway"><span class="mono">The takeaway</span><p>One diagram per question, at the right zoom level.</p></div>
+  </section>
+
+  <section class="section ask" aria-labelledby="ask-h">
+    <span class="mono kicker">Your turn</span>
+    <h3 id="ask-h">Which diagram does your team keep up to date?</h3>
+    <div class="opts"><button type="button" aria-pressed="false"><b>A</b><span>Context</span></button><button type="button" aria-pressed="false"><b>B</b><span>Containers</span></button><button type="button" aria-pressed="false"><b>C</b><span>None</span></button></div>
+    <p class="answered" hidden>Thanks for answering. Share your pick in the comments of the <a href="https://lnkd.in/p/dDzaYmGd" target="_blank" rel="noopener">LinkedIn post</a>.</p>
+  </section>
+
+  <section class="section">
+    <div class="subscribe"><p>Every Sunday, Architect's Notebook ties the week's days into one story you can use at work.</p>
+    <div style="display:flex;gap:10px;flex-wrap:wrap"><a class="btn" href="https://lnkd.in/p/dDzaYmGd" target="_blank" rel="noopener">Read the LinkedIn post</a><a class="btn ghost" href="https://www.linkedin.com/build-relation/newsletter-follow?entityUrn=7518317508362272768" target="_blank" rel="noopener">Subscribe to the newsletter</a></div></div>
+  </section>
+  <nav class="pager" aria-label="Other days"><a class="prev" href="day-12.html"><span class="mono">&larr; Day 12</span><b>Write down why, not only what</b></a><a class="next" href="day-14.html"><span class="mono">Day 14 &rarr;</span><b>Your system ends up shaped like your teams</b></a></nav>
+</div>
+</main>
+<footer class="footer"><div class="wrap"><p>By Nagendra Palla. One architecture decision a day, explained with one small story.</p><p>Also on Instagram: @learn.with.palla, and YouTube: Learn With Palla.</p></div></footer>
+<script id="story" type="application/json">{"actors": ["Business", "New dev", "Diagram"], "steps": [{"kind": "setup", "text": "Picture a diagram with every service, queue, table and arrow on one page.", "from": 2, "to": 0, "fail": null}, {"kind": "break", "text": "The business cannot read it, and a new developer gets lost in it.", "from": 0, "to": 2, "fail": 2}, {"kind": "why", "text": "Each reader had a different question, and one diagram tried to answer all of them at once.", "from": null, "to": null, "fail": null}, {"kind": "fix", "text": "The team uses the C4 model: a context view of who uses the system, a container view of the apps and databases, and a component view of the parts inside one app.", "from": 2, "to": 1, "fail": null}, {"kind": "result", "text": "The business reads the context view, the new developer starts from the containers, and each diagram stays small.", "from": 2, "to": 0, "fail": null}]}</script>
+<script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Day 32: Serverless pays per run, not per idle hour</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<meta name="description" content="A server sized for sale day costs money on every other day too.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,700;12..96,800&family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="topbar"><div class="wrap"><a class="brand" href="index.html">60 Days of <span>Software Architecture</span></a><nav class="navlinks"><a href="index.html#days">All days</a><a href="https://www.linkedin.com/build-relation/newsletter-follow?entityUrn=7518317508362272768" target="_blank" rel="noopener">Newsletter</a></nav></div></header>
+<main>
+<div class="wrap narrow">
+  <header class="dayhead">
+    <div class="eyebrow mono"><b>Day 32 / 60</b><span>Week 5 &middot; Architecture styles</span><span>Sat 21 Nov 2026</span></div>
+    <h1>Serverless pays per run, not per idle hour</h1>
+    <p class="lede">A server sized for sale day costs money on every other day too.</p>
+    <p class="mono" style="margin:0;color:var(--muted)">Topic: Serverless and edge computing</p>
+  </header>
+
+  <section class="section" aria-labelledby="story-h">
+    <h2 id="story-h">The story</h2>
+    <div class="player">
+      <div class="stagebox"><svg class="stage" role="img" aria-label="Animated diagram of the story: Uploads, ResizePhoto, Storage"></svg></div>
+      <div class="caption" aria-live="polite"><span class="kind"></span><p></p></div>
+      <div class="controls"><button type="button" class="play">Play</button><button type="button" class="prev" aria-label="Previous step">Back</button><button type="button" class="next" aria-label="Next step">Next</button><div class="bar" aria-hidden="true"><i></i></div></div>
+    </div>
+    <ol class="steps"><li tabindex="0"><div><span class="k setup">The setup</span>Say a shop lets sellers upload product photos. Most days a few arrive. On sale day, a lot arrive at once.</div></li><li tabindex="0"><div><span class="k break">It breaks</span>A server sized for sale day sits idle and paid for the rest of the month. A server sized for a normal day cannot keep up on sale day.</div></li><li tabindex="0"><div><span class="k why">Why it broke</span>The work is spiky, and a server costs the same whether it is busy or idle.</div></li><li tabindex="0"><div><span class="k fix">The fix</span>The shop writes a function, ResizePhoto. The platform runs one copy per upload, starts as many as needed, and bills only for the runs.</div></li><li tabindex="0"><div><span class="k result">The result</span>When no photos arrive, nothing runs and nothing is billed. Anything the function must keep goes to storage.</div></li></ol>
+  </section>
+
+  <section class="section prose" aria-labelledby="idea-h">
+    <h2 id="idea-h">The idea</h2>
+    <p>Serverless means the platform runs your function when work arrives and bills per run. The costs: the first run after a quiet spell starts slower (a cold start), runs have a time limit, and a function keeps no memory between runs. Edge computing runs small functions close to the customer, such as PickCurrency.</p>
+  </section>
+
+  <section class="section" aria-labelledby="mis-h">
+    <h2 id="mis-h">Common mistakes</h2>
+    <ul class="mistakes"><li><span>Ignoring cold starts on user-facing paths.</span></li><li><span>Long jobs that hit the time limit.</span></li><li><span>Keeping state inside the function between runs.</span></li></ul>
+  </section>
+
+  <section class="section">
+    <div class="takeaway"><span class="mono">The takeaway</span><p>Pay for the work done, and plan for the cold start.</p></div>
+  </section>
+
+  <section class="section ask" aria-labelledby="ask-h">
+    <span class="mono kicker">Your turn</span>
+    <h3 id="ask-h">Where does your spiky work run today?</h3>
+    <div class="opts"><button type="button" aria-pressed="false"><b>A</b><span>Always-on servers</span></button><button type="button" aria-pressed="false"><b>B</b><span>Serverless functions</span></button><button type="button" aria-pressed="false"><b>C</b><span>A mix of both</span></button></div>
+    <p class="answered" hidden>Thanks for answering. Share your pick in the comments of the <a href="https://www.linkedin.com/posts/nagendrapalla_serverless-pays-per-run-not-per-idle-hour-ugcPost-7529782439934746624-629Y" target="_blank" rel="noopener">LinkedIn post</a>.</p>
+  </section>
+
+  <section class="section">
+    <div class="subscribe"><p>Every Sunday, Architect's Notebook ties the week's days into one story you can use at work.</p>
+    <div style="display:flex;gap:10px;flex-wrap:wrap"><a class="btn" href="https://www.linkedin.com/posts/nagendrapalla_serverless-pays-per-run-not-per-idle-hour-ugcPost-7529782439934746624-629Y" target="_blank" rel="noopener">Read the LinkedIn post</a><a class="btn ghost" href="https://www.linkedin.com/build-relation/newsletter-follow?entityUrn=7518317508362272768" target="_blank" rel="noopener">Subscribe to the newsletter</a></div></div>
+  </section>
+  <nav class="pager" aria-label="Other days"><a class="prev" href="day-31.html"><span class="mono">&larr; Day 31</span><b>Saving and reading orders need different models</b></a><a class="next" href="day-33.html"><span class="mono">Day 33 &rarr;</span><b>Pick the database by the question you ask it</b></a></nav>
+</div>
+</main>
+<footer class="footer"><div class="wrap"><p>By Nagendra Palla. One architecture decision a day, explained with one small story.</p><p>Also on Instagram: @learn.with.palla, and YouTube: Learn With Palla.</p></div></footer>
+<script id="story" type="application/json">{"actors": ["Uploads", "ResizePhoto", "Storage"], "steps": [{"kind": "setup", "text": "Say a shop lets sellers upload product photos. Most days a few arrive. On sale day, a lot arrive at once.", "from": 0, "to": 1, "fail": null}, {"kind": "break", "text": "A server sized for sale day sits idle and paid for the rest of the month. A server sized for a normal day cannot keep up on sale day.", "from": 0, "to": 1, "fail": 1}, {"kind": "why", "text": "The work is spiky, and a server costs the same whether it is busy or idle.", "from": null, "to": null, "fail": null}, {"kind": "fix", "text": "The shop writes a function, ResizePhoto. The platform runs one copy per upload, starts as many as needed, and bills only for the runs.", "from": 0, "to": 1, "fail": null}, {"kind": "result", "text": "When no photos arrive, nothing runs and nothing is billed. Anything the function must keep goes to storage.", "from": 1, "to": 2, "fail": null}]}</script>
+<script src="app.js"></script>
+</body>
+</html>
