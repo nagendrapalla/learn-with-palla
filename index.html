@@ -8,6 +8,14 @@
       content="Practical, story-led courses for software engineers. Learn software architecture one idea at a time."
     />
     <meta name="theme-color" content="#011229" />
+    <script>
+      try {
+        var theme = localStorage.getItem("lwp-theme");
+        if (theme === "dark" || theme === "light") {
+          document.documentElement.setAttribute("data-theme", theme);
+        }
+      } catch (e) {}
+    </script>
     <title>Learn With Palla — Free courses for software engineers</title>
     <link rel="icon" type="image/png" href="/brand/learn-with-palla-icon.png" />
     <link rel="apple-touch-icon" href="/brand/learn-with-palla-icon.png" />

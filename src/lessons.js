@@ -16,6 +16,15 @@ export async function getLesson(day) {
     throw new Error(`Lesson content is incomplete: ${filename}`);
   }
 
+  // Restyle the "Topic:" line as a chip (drop its inline colour).
+  content.querySelectorAll(".dayhead p.mono").forEach((line) => {
+    line.removeAttribute("style");
+    line.classList.add("topic-chip");
+  });
+
+  // The portal renders its own previous/next navigation.
+  content.querySelector("nav.pager")?.remove();
+
   content.querySelectorAll('a[href^="index.html"]').forEach((link) => {
     link.setAttribute(
       "href",
