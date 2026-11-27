@@ -5,12 +5,14 @@ import { SequenceDiagram } from "./diagrams/SequenceDiagram.jsx";
 import { ADRViewer } from "./blocks/ADRViewer.jsx";
 import { ArchitectureExercise } from "./blocks/ArchitectureExercise.jsx";
 import { CaseStudyViewer } from "./blocks/CaseStudyViewer.jsx";
+import { Checklist } from "./blocks/Checklist.jsx";
 import { ComparisonPanel } from "./blocks/ComparisonPanel.jsx";
 import * as Concept from "./blocks/ConceptExplanation.jsx";
 import { KeyTakeaways, NextLessonPreview, ReflectionPanel } from "./blocks/Closing.jsx";
 import { DecisionSimulator } from "./blocks/DecisionSimulator.jsx";
 import { DecisionTree } from "./blocks/DecisionTree.jsx";
 import { InterviewQuestions, KnowledgeAssessment } from "./blocks/KnowledgeAssessment.jsx";
+import { Quadrant } from "./blocks/Quadrant.jsx";
 import { TradeOffMatrix } from "./blocks/TradeOffMatrix.jsx";
 import { IllustrationBlock } from "./illustrations/IllustrationBlock.jsx";
 
@@ -47,6 +49,8 @@ const BLOCKS = {
   reflection: ReflectionPanel,
   nextDay: NextLessonPreview,
   deeper: Deeper,
+  checklist: Checklist,
+  quadrant: Quadrant,
 };
 
 // Minutes of optional "Go deeper" material in a list of blocks.

@@ -66,9 +66,9 @@ export function validateLesson(lesson) {
     });
   sections.forEach((section) => walk(section.blocks));
   const levels = (lesson.quizQuestions || []).reduce((acc, q) => ({ ...acc, [q.level]: (acc[q.level] || 0) + 1 }), {});
-  need(levels.concept === 5, `expected 5 concept questions, found ${levels.concept || 0}`);
-  need(levels.scenario === 3, `expected 3 scenario questions, found ${levels.scenario || 0}`);
-  need(levels.advanced === 2, `expected 2 advanced questions, found ${levels.advanced || 0}`);
+  need((levels.concept || 0) >= 3, `expected at least 3 concept questions, found ${levels.concept || 0}`);
+  need((levels.scenario || 0) >= 2, `expected at least 2 scenario questions, found ${levels.scenario || 0}`);
+  need((levels.advanced || 0) >= 1, `expected at least 1 advanced question, found ${levels.advanced || 0}`);
   need(lesson.nextDayPreview, "missing nextDayPreview");
   if (lesson.estimatedMinutes !== undefined) {
     const total = sections.reduce((sum, s) => sum + (s.minutes || 0), 0);

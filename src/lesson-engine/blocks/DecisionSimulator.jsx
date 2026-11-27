@@ -1,15 +1,29 @@
 import { useState } from "react";
 
-const VERDICTS = {
-  architecture: { label: "Architectural decision", text: "Affects others and is hard to undo. Make it deliberately and record it." },
-  design: { label: "Design decision", text: "Only one of the two. Decide it with the team, and revisit if it starts to spread." },
-  implementation: { label: "Implementation detail", text: "Contained and easy to change. Decide it in code review." },
+const DEFAULT_VERDICTS = {
+  architecture: { label: "Architectural decision", text: "Affects others and is hard to undo." },
+  design: { label: "Design decision", text: "Only one of the two." },
+  implementation: { label: "Implementation detail", text: "Contained and easy to change." },
 };
-const verdictFor = (affects, hard) => (affects && hard ? "architecture" : affects || hard ? "design" : "implementation");
+const DEFAULT_QUESTIONS = [
+  { key: "affects", label: "Does it affect other teams or components?" },
+  { key: "hard", label: "Would it be hard to undo later?" },
+];
+const defaultVerdict = (a) => (a.affects && a.hard ? "architecture" : a.affects || a.hard ? "design" : "implementation");
 
-// "Is it architecture?" classifier. The learner answers the two test questions for each
-// change, then checks their reasoning against the expected answers.
+// A small classifier: the learner answers yes/no questions for each situation, the verdict is
+// computed from a table (or the Day 1 default), then checked against the expected answer.
+// Scenarios may give expected answers as { answers: {key: bool} } or as top-level keys (Day 1 style).
 export function DecisionSimulator({ block }) {
+  const questions = block.questions || DEFAULT_QUESTIONS;
+  const verdicts = block.verdicts || DEFAULT_VERDICTS;
+  const yesNo = block.yesNo || ["Yes", "No"];
+  const verdictOf = (a) => {
+    if (!block.table) return defaultVerdict(a);
+    return block.table[questions.map((q) => (a[q.key] ? "T" : "F")).join("")];
+  };
+  const expectedOf = (s) => s.answers || Object.fromEntries(questions.map((q) => [q.key, s[q.key]]));
+
   const [answers, setAnswers] = useState({});
   const [checked, setChecked] = useState({});
   const set = (id, key, value) => setAnswers({ ...answers, [id]: { ...(answers[id] || {}), [key]: value } });
@@ -20,24 +34,25 @@ export function DecisionSimulator({ block }) {
     <section className="eng-sim" aria-label={block.title}>
       <header>
         <h4 className="eng-h4">{block.title}</h4>
-        <p className="eng-note">{block.intro}</p>
-        <p className="eng-sim-score" aria-live="polite">{done ? `${right} of ${done} checked answers matched.` : "Answer both questions, then check."}</p>
+        {block.intro ? <p className="eng-note">{block.intro}</p> : null}
+        <p className="eng-sim-score" aria-live="polite">{done ? `${right} of ${done} checked answers matched.` : "Answer every question, then check."}</p>
       </header>
       <ul className="eng-sim-list">
         {block.scenarios.map((s) => {
           const a = answers[s.id] || {};
           const res = checked[s.id];
-          const ready = a.affects !== undefined && a.hard !== undefined;
+          const ready = questions.every((q) => a[q.key] !== undefined);
+          const expected = expectedOf(s);
           return (
             <li key={s.id} className={res ? (res.ok ? "is-right" : "is-wrong") : ""}>
               <p className="eng-sim-q">{s.text}</p>
               <div className="eng-sim-qs">
-                {[["affects", "Does it affect other teams or components?"], ["hard", "Would it be hard to undo later?"]].map(([key, label]) => (
-                  <fieldset key={key} disabled={!!res}>
-                    <legend>{label}</legend>
-                    {[["Yes", true], ["No", false]].map(([text, value]) => (
-                      <label key={text} className={a[key] === value ? "is-on" : ""}>
-                        <input type="radio" name={`${s.id}-${key}`} checked={a[key] === value} onChange={() => set(s.id, key, value)} />
+                {questions.map((q) => (
+                  <fieldset key={q.key} disabled={!!res}>
+                    <legend>{q.label}</legend>
+                    {[[yesNo[0], true], [yesNo[1], false]].map(([text, value]) => (
+                      <label key={text} className={a[q.key] === value ? "is-on" : ""}>
+                        <input type="radio" name={`${s.id}-${q.key}`} checked={a[q.key] === value} onChange={() => set(s.id, q.key, value)} />
                         {text}
                       </label>
                     ))}
@@ -46,16 +61,28 @@ export function DecisionSimulator({ block }) {
               </div>
               {res ? (
                 <p className="eng-sim-result" role="status">
-                  <b>{res.ok ? "Matches." : "Not quite."}</b> You classified it as <b>{VERDICTS[res.verdict].label.toLowerCase()}</b>
-                  {res.ok ? "." : `; the expected answer is ${VERDICTS[s.verdict].label.toLowerCase()}.`} {s.explanation}
+                  <b>{res.ok ? "Matches." : "Not quite."}</b> You classified it as <b>{(verdicts[res.verdict]?.label || res.verdict).toLowerCase()}</b>
+                  {res.ok ? "." : `; the expected answer is ${(verdicts[s.verdict]?.label || s.verdict).toLowerCase()}.`} {s.explanation}
                 </p>
               ) : (
-                <button type="button" className="eng-btn" disabled={!ready} onClick={() => setChecked({ ...checked, [s.id]: { verdict: verdictFor(a.affects, a.hard), ok: a.affects === s.affects && a.hard === s.hard } })}>Check my answer</button>
+                <button
+                  type="button"
+                  className="eng-btn"
+                  disabled={!ready}
+                  onClick={() => setChecked({ ...checked, [s.id]: { verdict: verdictOf(a), ok: questions.every((q) => a[q.key] === expected[q.key]) } })}
+                >
+                  Check my answer
+                </button>
               )}
             </li>
           );
         })}
       </ul>
+      {block.legend ? (
+        <div className="eng-sim-legend">
+          {Object.values(verdicts).map((v) => <p key={v.label}><b>{v.label}.</b> {v.text}</p>)}
+        </div>
+      ) : null}
       {done ? <button type="button" className="eng-link" onClick={() => { setAnswers({}); setChecked({}); }}>Reset</button> : null}
     </section>
   );

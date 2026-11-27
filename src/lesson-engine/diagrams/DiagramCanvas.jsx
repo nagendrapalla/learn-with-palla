@@ -9,6 +9,17 @@ const GLYPHS = {
   external: <path d="M7 18a4 4 0 0 1-.6-7.9A5.5 5.5 0 0 1 17 8.6 4.2 4.2 0 0 1 17.5 18H7Z" />,
   actor: <><circle cx="12" cy="8" r="3.6" /><path d="M4.5 20a7.5 7.5 0 0 1 15 0" /></>,
   infra: <><rect x="3" y="4" width="18" height="6.5" rx="1.2" /><rect x="3" y="13.5" width="18" height="6.5" rx="1.2" /><path d="M7 7.2h.01M7 16.7h.01" /></>,
+  step: <><circle cx="12" cy="12" r="8" /><path d="m9 12.2 2.2 2.2L15.5 10" /></>,
+  doc: <><path d="M7 3h7l4 4v14H7V3Z" /><path d="M14 3v4h4M9.5 12h5M9.5 16h5" /></>,
+  team: <><circle cx="9" cy="8" r="3" /><path d="M3 20a6 6 0 0 1 12 0" /><circle cx="17" cy="9" r="2.5" /><path d="M16 14.2A5 5 0 0 1 21 19" /></>,
+  event: <path d="M13 3 5 13.5h6L10 21l8-10.5h-6L13 3Z" />,
+  command: <><rect x="3" y="4" width="18" height="16" rx="3" /><path d="m8 9.5 3 2.5-3 2.5M13 15h3.5" /></>,
+  rule: <path d="M5 6h14M5 12h14M5 18h9" />,
+  gear: <><circle cx="12" cy="12" r="3" /><path d="M12 3v3M12 18v3M3 12h3M18 12h3M5.6 5.6l2.1 2.1M16.3 16.3l2.1 2.1M18.4 5.6l-2.1 2.1M7.7 16.3l-2.1 2.1" /></>,
+  chart: <path d="M4 20V11M10 20V4M16 20v-7M2 20h20" />,
+  shield: <path d="M12 3 4.5 6v5.5c0 4.5 3.2 8 7.5 9.5 4.3-1.5 7.5-5 7.5-9.5V6L12 3Z" />,
+  money: <><circle cx="12" cy="12" r="9" /><path d="M12 7v10M9.5 9.8c0-1 1-1.6 2.5-1.6s2.5.7 2.5 1.7-1 1.4-2.5 1.8-2.5.8-2.5 1.8 1 1.7 2.5 1.7 2.5-.6 2.5-1.6" /></>,
+  clock: <><circle cx="12" cy="12" r="9" /><path d="M12 7v5l3 2" /></>,
 };
 
 // Pure SVG drawing of one diagram view. Interaction state is owned by the caller.

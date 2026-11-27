@@ -2,9 +2,9 @@ import { useLesson } from "../context.js";
 import { lessonActions, useLessonState } from "../lessonState.js";
 
 const GROUPS = [
-  ["concept", "A. Concept questions", "Five questions on the ideas of this lesson."],
-  ["scenario", "B. Scenario questions", "Three practical situations. Choose the best answer for that context."],
-  ["advanced", "C. Advanced questions", "Senior-engineer and architect-level reasoning."],
+  ["concept", "A. Concept questions", "Quick checks on the ideas of this lesson."],
+  ["scenario", "B. Scenario questions", "Practical situations. Choose the best answer for that context."],
+  ["advanced", "C. Advanced question", "Senior-engineer and architect-level reasoning."],
 ];
 
 function Question({ q, number, state, day }) {

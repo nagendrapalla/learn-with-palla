@@ -354,8 +354,8 @@
 .eng-sim-list > li.is-right { border-color: var(--good); }
 .eng-sim-list > li.is-wrong { border-color: var(--bad); }
 .eng-sim-q { margin: 0; font-weight: 600; line-height: 1.5; }
-.eng-sim-qs { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 10px; }
-.eng-sim-qs fieldset { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin: 0; padding: 0; border: 0; }
+.eng-sim-qs { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 10px; align-items: start; }
+.eng-sim-qs fieldset { display: flex; flex-wrap: wrap; align-items: flex-start; align-content: flex-start; gap: 8px; margin: 0; padding: 0; border: 0; }
 .eng-sim-qs legend { float: left; width: 100%; margin-bottom: 6px; padding: 0; color: var(--muted); font-size: 0.86rem; }
 .eng-sim-qs label, .eng-q-opts label { display: flex; align-items: center; gap: 8px; padding: 6px 14px; border: 1.5px solid var(--line-strong); border-radius: 99px; background: var(--surface); font-size: 0.9rem; cursor: pointer; }
 .eng-sim-qs label.is-on, .eng-q-opts label.is-on { border-color: var(--amber); background: color-mix(in srgb, var(--amber) 12%, var(--surface)); }
@@ -540,3 +540,20 @@
 .snav.is-chips button.is-active { border-color: var(--amber); box-shadow: none; }
 .snav.is-chips .snav-min { display: none; }
 @container (min-width: 960px) { .eng-chipnav { display: none; } }
+
+/* ---------- Checklist and 2x2 grid ---------- */
+.eng-checklist { display: grid; gap: 10px; padding: 16px 18px; border: 1px solid var(--line); border-radius: 14px; background: var(--bg-soft); }
+.eng-quad { display: grid; gap: 12px; padding: 16px 18px; border: 1px solid var(--line); border-radius: 14px; background: var(--bg-soft); }
+.eng-quad-wrap { display: grid; grid-template-columns: 22px minmax(0, 1fr); grid-template-rows: auto auto; gap: 8px; }
+.eng-quad-y { grid-row: 1; grid-column: 1; align-self: center; justify-self: center; writing-mode: vertical-rl; transform: rotate(180deg); color: var(--muted); font: 500 0.7rem var(--font-mono); letter-spacing: 0.08em; text-transform: uppercase; }
+.eng-quad-x { grid-column: 2; color: var(--muted); font: 500 0.7rem var(--font-mono); letter-spacing: 0.08em; text-transform: uppercase; text-align: right; }
+.eng-quad-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; }
+.eng-quad-grid button { display: grid; align-content: center; gap: 2px; min-height: 92px; padding: 12px 14px; border: 1.5px solid var(--line-strong); border-radius: 12px; background: var(--surface); color: var(--ink); text-align: left; cursor: pointer; transition: border-color 0.15s, background-color 0.15s; }
+.eng-quad-grid button small { color: var(--muted); font: 400 0.7rem var(--font-mono); letter-spacing: 0.06em; text-transform: uppercase; }
+.eng-quad-grid button b { font-family: var(--font-display); font-size: 1.05rem; line-height: 1.2; }
+.eng-quad-grid button.is-hot { border-color: var(--amber); }
+.eng-quad-grid button.is-on { border-color: var(--amber); background: color-mix(in srgb, var(--amber) 14%, var(--surface)); }
+.eng-quad-detail { padding: 12px 14px; border-radius: 10px; background: var(--surface); border: 1px dashed var(--line-strong); }
+.eng-quad-detail h5 { margin: 0 0 4px; font-size: 1rem; }
+.eng-quad-detail p { margin: 0; line-height: 1.55; }
+.eng-quad-detail ul { margin-top: 8px; }

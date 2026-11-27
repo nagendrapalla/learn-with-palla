@@ -7,6 +7,17 @@ export const KINDS = {
   external: "External system",
   actor: "Person",
   infra: "Infrastructure",
+  step: "Step",
+  doc: "Document",
+  team: "Team",
+  event: "Event",
+  command: "Command",
+  rule: "Rule",
+  gear: "Process",
+  chart: "Measure",
+  shield: "Control",
+  money: "Money",
+  clock: "Time",
 };
 
 export function viewOf(spec, viewId) {
