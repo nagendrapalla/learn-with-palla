@@ -1,23 +1,23 @@
-/* Layout: a blueprint sheet. Light = drafting paper with navy ink; dark = the series' navy grid.
-   The story stage is always navy, like the slides, so the animation looks the same in both themes. */
+/* Brand palette: navy #011229, amber #F8A108, and white. */
 :root {
-  --bg: #EEF3F8;
+  --bg: #FFFFFF;
   --surface: #FFFFFF;
-  --ink: #0D2742;
-  --muted: #4B6380;
-  --line: rgba(13, 39, 66, 0.14);
-  --grid: rgba(13, 39, 66, 0.055);
-  --accent: #A85F00;
-  --accent-fill: #FFB547;
-  --on-accent: #0D2742;
+  --ink: #011229;
+  --muted: #536176;
+  --line: rgba(1, 18, 41, 0.14);
+  --grid: rgba(1, 18, 41, 0.035);
+  --accent: #8A5000;
+  --brand-amber: #F8A108;
+  --accent-fill: #F8A108;
+  --on-accent: #011229;
   --bad: #B8322B;
   --good: #1B7F52;
-  --stage-bg: #0D2742;
-  --stage-grid: rgba(150, 190, 230, 0.09);
-  --stage-ink: #EAF3FC;
-  --stage-muted: #8FB6DC;
-  --stage-box: #143458;
-  --stage-amber: #FFB547;
+  --stage-bg: #011229;
+  --stage-grid: rgba(255, 255, 255, 0.08);
+  --stage-ink: #FFFFFF;
+  --stage-muted: rgba(255, 255, 255, 0.68);
+  --stage-box: #071A32;
+  --stage-amber: #F8A108;
   --stage-bad: #F2616A;
   --stage-good: #3DD68C;
   --font-display: "Bricolage Grotesque", "Segoe UI", system-ui, sans-serif;
@@ -26,16 +26,16 @@
 }
 @media (prefers-color-scheme: dark) {
   :root:not([data-theme="light"]) {
-    --bg: #0B2038; --surface: #10294A; --ink: #EAF3FC; --muted: #9DB8D6;
-    --line: rgba(143, 182, 220, 0.22); --grid: rgba(150, 190, 230, 0.07);
-    --accent: #FFB547; --accent-fill: #FFB547; --on-accent: #0D2742;
+    --bg: #011229; --surface: #071A32; --ink: #FFFFFF; --muted: #B5C0D0;
+    --line: rgba(255, 255, 255, 0.18); --grid: rgba(255, 255, 255, 0.045);
+    --accent: #F8A108; --accent-fill: #F8A108; --on-accent: #011229;
     --bad: #F2616A; --good: #3DD68C; color-scheme: dark;
   }
 }
 :root[data-theme="dark"] {
-  --bg: #0B2038; --surface: #10294A; --ink: #EAF3FC; --muted: #9DB8D6;
-  --line: rgba(143, 182, 220, 0.22); --grid: rgba(150, 190, 230, 0.07);
-  --accent: #FFB547; --accent-fill: #FFB547; --on-accent: #0D2742;
+  --bg: #011229; --surface: #071A32; --ink: #FFFFFF; --muted: #B5C0D0;
+  --line: rgba(255, 255, 255, 0.18); --grid: rgba(255, 255, 255, 0.045);
+  --accent: #F8A108; --accent-fill: #F8A108; --on-accent: #011229;
   --bad: #F2616A; --good: #3DD68C; color-scheme: dark;
 }
 
@@ -65,13 +65,13 @@ a:focus-visible, button:focus-visible { outline: 3px solid var(--accent-fill); o
 h1, h2, h3 { font-family: var(--font-display); text-wrap: balance; margin: 0; letter-spacing: -0.015em; }
 
 /* Top bar */
-.topbar { border-bottom: 1px solid var(--line); background: var(--bg); }
-.topbar .wrap { display: flex; flex-wrap: wrap; gap: 12px 20px; align-items: center; justify-content: space-between; padding-block: 14px; }
-.brand { font-family: var(--font-display); font-weight: 800; font-size: 1.05rem; text-decoration: none; }
-.brand span { color: var(--accent); }
-.navlinks { display: flex; gap: 16px; flex-wrap: wrap; }
-.navlinks a { text-decoration: none; color: var(--muted); }
-.navlinks a:hover { color: var(--ink); }
+.topbar { border-bottom: 2px solid var(--brand-amber); background: #011229; }
+.topbar .wrap { display: flex; flex-wrap: wrap; gap: 8px 20px; align-items: center; justify-content: space-between; padding-block: 8px; }
+.brand { display: inline-flex; align-items: center; line-height: 0; text-decoration: none; }
+.brand img { display: block; width: clamp(150px, 22vw, 205px); height: auto; }
+.navlinks { display: flex; gap: 20px; flex-wrap: wrap; align-items: center; }
+.navlinks a { text-decoration: none; color: #FFFFFF; font-size: 0.94rem; }
+.navlinks a:hover { color: #F8A108; }
 
 /* Home hero */
 .hero { padding-block: 56px 40px; display: grid; gap: 18px; }
@@ -159,7 +159,7 @@ h1, h2, h3 { font-family: var(--font-display); text-wrap: balance; margin: 0; le
   font-family: var(--font-mono); font-size: 0.8rem; letter-spacing: 0.06em; text-transform: uppercase; cursor: pointer;
   background: transparent; color: var(--stage-ink); border: 1px solid rgba(143, 182, 220, 0.45); padding: 8px 12px; border-radius: 2px;
 }
-.controls button.play { background: var(--stage-amber); color: #0D2742; border-color: var(--stage-amber); font-weight: 500; }
+.controls button.play { background: var(--stage-amber); color: #011229; border-color: var(--stage-amber); font-weight: 500; }
 .controls button:hover { border-color: var(--stage-ink); }
 .bar { flex: 1 1 140px; height: 4px; background: rgba(143, 182, 220, 0.25); border-radius: 2px; overflow: hidden; min-width: 120px; }
 .bar i { display: block; height: 100%; width: 0; background: var(--stage-amber); }
@@ -251,20 +251,20 @@ img { max-width: 100%; }
 .course-card.featured { grid-column: 1 / -1; display: grid; grid-template-columns: minmax(220px, 0.8fr) minmax(0, 1.35fr); }
 .course-art {
   min-height: 155px; position: relative; overflow: hidden; display: flex; align-items: flex-start;
-  padding: 18px; background-color: #122f4d; color: #eaf3fc;
-  background-image: linear-gradient(rgba(150, 190, 230, 0.09) 1px, transparent 1px), linear-gradient(90deg, rgba(150, 190, 230, 0.09) 1px, transparent 1px);
+  padding: 18px; background-color: #011229; color: #FFFFFF;
+  background-image: linear-gradient(rgba(248, 161, 8, 0.11) 1px, transparent 1px), linear-gradient(90deg, rgba(248, 161, 8, 0.11) 1px, transparent 1px);
   background-size: 24px 24px;
 }
 .featured .course-art { min-height: 100%; }
 .art-label { position: relative; z-index: 1; color: #c4d6e8; font-size: 0.68rem; }
 .art-label span { color: #ffb547; }
-.architecture-art { background-color: #102b49; }
-.systems-art { background-color: #173a53; }
-.cloud-art { background-color: #263657; }
-.ai-art { background-color: #342d51; }
+.architecture-art { background-color: #011229; }
+.systems-art { background-color: #071A32; }
+.cloud-art { background-color: #0A1D35; }
+.ai-art { background-color: #101C35; }
 .architecture-mark, .system-mark, .cloud-mark, .ai-mark { position: absolute; inset: 0; }
 .architecture-mark i, .architecture-mark b, .system-mark i, .system-mark b,
-.cloud-mark i, .cloud-mark b, .ai-mark i, .ai-mark b { position: absolute; display: block; border: 1px solid rgba(255, 181, 71, 0.7); }
+.cloud-mark i, .cloud-mark b, .ai-mark i, .ai-mark b { position: absolute; display: block; border: 1px solid rgba(248, 161, 8, 0.8); }
 .architecture-mark i { width: 54px; height: 54px; left: 23%; top: 45%; }
 .architecture-mark i:nth-child(2) { left: 50%; top: 28%; }
 .architecture-mark i:nth-child(3) { left: 66%; top: 62%; }

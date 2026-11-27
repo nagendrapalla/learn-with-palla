@@ -72,7 +72,12 @@ function Header() {
     <header className="topbar">
       <div className="wrap">
         <Link className="brand" to="/">
-          Learn With <span>Palla</span>
+          <img
+            src="/brand/learn-with-palla-wordmark.png"
+            alt="Learn With Palla"
+            width="2000"
+            height="700"
+          />
         </Link>
         <nav className="navlinks" aria-label="Main navigation">
           <Link to="/#courses">Courses</Link>
