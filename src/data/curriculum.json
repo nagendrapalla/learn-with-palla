@@ -1,0 +1,342 @@
+[
+  {
+    "label": "Week 1 · Days 1 to 7",
+    "title": "Foundations and your role",
+    "lessons": [
+      {
+        "day": 1,
+        "href": "day-01.html",
+        "date": "Thu 15 Oct",
+        "title": "Architecture is the decisions that are hard to change later",
+        "topic": "What software architecture is, and why it matters",
+        "published": true
+      },
+      {
+        "day": 2,
+        "href": "day-02.html",
+        "date": "Fri 16 Oct",
+        "title": "Every architect role answers a different question",
+        "topic": "Software architect roles in an organization",
+        "published": true
+      },
+      {
+        "day": 3,
+        "href": "day-03.html",
+        "date": "Mon 19 Oct",
+        "title": "Agile changes when you design, not whether you design",
+        "topic": "Software development methodologies: Waterfall vs Agile",
+        "published": true
+      },
+      {
+        "day": 4,
+        "href": "day-04.html",
+        "date": "Tue 20 Oct",
+        "title": "Estimate in ranges, and say what the range depends on",
+        "topic": "Project estimation",
+        "published": true
+      },
+      {
+        "day": 5,
+        "href": "day-05.html",
+        "date": "Wed 21 Oct",
+        "title": "A late project needs less scope, not more people",
+        "topic": "Getting a late project back on track",
+        "published": true
+      },
+      {
+        "day": 6,
+        "href": "day-06.html",
+        "date": "Thu 22 Oct",
+        "title": "A good design still needs people to agree to it",
+        "topic": "Office politics",
+        "published": true
+      },
+      {
+        "day": 7,
+        "href": "day-07.html",
+        "date": "Fri 23 Oct",
+        "title": "Every risk gets one of four answers",
+        "topic": "Software risk management: avoid, transfer, mitigate, accept",
+        "published": true
+      }
+    ]
+  },
+  {
+    "label": "Week 2 · Days 8 to 14",
+    "title": "Understanding the problem",
+    "lessons": [
+      {
+        "day": 8,
+        "href": "day-08.html",
+        "date": "Sat 24 Oct",
+        "title": "Learn how the business makes money before you design",
+        "topic": "The business behind the system",
+        "published": true
+      },
+      {
+        "day": 9,
+        "href": "day-09.html",
+        "date": "Sun 25 Oct",
+        "title": "Each stakeholder needs a different answer from the architecture",
+        "topic": "Stakeholders and what each one needs",
+        "published": true
+      },
+      {
+        "day": 10,
+        "href": "day-10.html",
+        "date": "Mon 26 Oct",
+        "title": "Turn \"the system shall be fast\" into something you can measure",
+        "topic": "Quality attributes: turning \"fast\" into numbers",
+        "published": true
+      },
+      {
+        "day": 11,
+        "href": "day-11.html",
+        "date": "Tue 27 Oct",
+        "title": "Every design choice gives something up",
+        "topic": "Constraints and trade-offs",
+        "published": true
+      },
+      {
+        "day": 12,
+        "href": "day-12.html",
+        "date": "Wed 28 Oct",
+        "title": "Write down why, not only what",
+        "topic": "Architecture decision records (ADRs)",
+        "published": true
+      },
+      {
+        "day": 13,
+        "href": "day-13.html",
+        "date": "Thu 29 Oct",
+        "title": "Draw the system at the zoom level your reader needs",
+        "topic": "Diagrams people understand: the C4 model",
+        "published": true
+      },
+      {
+        "day": 14,
+        "href": "day-14.html",
+        "date": "Fri 30 Oct",
+        "title": "Your system ends up shaped like your teams",
+        "topic": "Conway's law and team topologies",
+        "published": true
+      }
+    ]
+  },
+  {
+    "label": "Week 3 · Days 15 to 21",
+    "title": "Domain-driven design",
+    "lessons": [
+      {
+        "day": 15,
+        "href": "day-15.html",
+        "date": "Sat 31 Oct",
+        "title": "Use the business's words in the code",
+        "topic": "Ubiquitous language",
+        "published": true
+      },
+      {
+        "day": 16,
+        "href": "day-16.html",
+        "date": "Mon 2 Nov",
+        "title": "One word can mean different things in different parts of the business",
+        "topic": "Bounded contexts",
+        "published": true
+      },
+      {
+        "day": 17,
+        "href": "day-17.html",
+        "date": "Tue 3 Nov",
+        "title": "Spend your best effort where the business competes",
+        "topic": "Core, supporting and generic subdomains",
+        "published": true
+      },
+      {
+        "day": 18,
+        "href": "day-18.html",
+        "date": "Wed 4 Nov",
+        "title": "Map your whole business on one wall",
+        "topic": "Event storming",
+        "published": true
+      },
+      {
+        "day": 19,
+        "href": "day-19.html",
+        "date": "Thu 5 Nov",
+        "title": "Not every object deserves an ID",
+        "topic": "Entities, value objects and aggregates",
+        "published": true
+      },
+      {
+        "day": 20,
+        "href": "day-20.html",
+        "date": "Fri 6 Nov",
+        "title": "Your code should remember what happened",
+        "topic": "Domain events",
+        "published": true
+      },
+      {
+        "day": 21,
+        "href": "day-21.html",
+        "date": "Sat 7 Nov",
+        "title": "Test your business logic without a database",
+        "topic": "Hexagonal and clean architecture",
+        "published": true
+      }
+    ]
+  },
+  {
+    "label": "Week 4 · Days 22 to 26",
+    "title": "Code that lasts",
+    "lessons": [
+      {
+        "day": 22,
+        "href": "day-22.html",
+        "date": "Mon 9 Nov",
+        "title": "Make change cheaper with SOLID",
+        "topic": "SOLID in practice",
+        "published": true
+      },
+      {
+        "day": 23,
+        "href": "day-23.html",
+        "date": "Tue 10 Nov",
+        "title": "Parts that change together belong together",
+        "topic": "Coupling and cohesion",
+        "published": true
+      },
+      {
+        "day": 24,
+        "href": "day-24.html",
+        "date": "Wed 11 Nov",
+        "title": "A test you have never seen fail has not proved anything",
+        "topic": "TDD: red, green, refactor",
+        "published": true
+      },
+      {
+        "day": 25,
+        "href": "day-25.html",
+        "date": "Fri 13 Nov",
+        "title": "Both services pass their tests. They still fail when they meet",
+        "topic": "Testing strategy and contract tests",
+        "published": true
+      },
+      {
+        "day": 26,
+        "href": "day-26.html",
+        "date": "Sat 14 Nov",
+        "title": "Small steps make refactoring safe",
+        "topic": "Refactoring in small, safe steps",
+        "published": true
+      }
+    ]
+  },
+  {
+    "label": "Week 5 · Days 27 to 32",
+    "title": "Architecture styles",
+    "lessons": [
+      {
+        "day": 27,
+        "href": "day-27.html",
+        "date": "Mon 16 Nov",
+        "title": "Use a pattern when the problem shows up",
+        "topic": "Design patterns that still matter",
+        "published": true
+      },
+      {
+        "day": 28,
+        "href": "day-28.html",
+        "date": "Tue 17 Nov",
+        "title": "Split the code, not the deployment",
+        "topic": "The modular monolith",
+        "published": true
+      },
+      {
+        "day": 29,
+        "href": "day-29.html",
+        "date": "Wed 18 Nov",
+        "title": "Every service adds a call that can fail",
+        "topic": "Microservices and their real costs",
+        "published": true
+      },
+      {
+        "day": 30,
+        "href": "day-30.html",
+        "date": "Thu 19 Nov",
+        "title": "Announce what happened, do not call everyone",
+        "topic": "Event-driven architecture",
+        "published": true
+      },
+      {
+        "day": 31,
+        "href": "day-31.html",
+        "date": "Fri 20 Nov",
+        "title": "Saving and reading orders need different models",
+        "topic": "CQRS and event sourcing",
+        "published": true
+      },
+      {
+        "day": 32,
+        "href": "day-32.html",
+        "date": "Sat 21 Nov",
+        "title": "Serverless pays per run, not per idle hour",
+        "topic": "Serverless and edge computing",
+        "published": true
+      }
+    ]
+  },
+  {
+    "label": "Week 6 · Days 33 to 38",
+    "title": "Data and distributed systems",
+    "lessons": [
+      {
+        "day": 33,
+        "href": "day-33.html",
+        "date": "Mon 23 Nov",
+        "title": "Pick the database by the question you ask it",
+        "topic": "Choosing a database, including vector databases",
+        "published": true
+      },
+      {
+        "day": 34,
+        "href": "day-34.html",
+        "date": "Tue 24 Nov",
+        "title": "When the link breaks, you pick: correct or available",
+        "topic": "Consistency, CAP and PACELC",
+        "published": true
+      },
+      {
+        "day": 35,
+        "href": "day-35.html",
+        "date": "Wed 25 Nov",
+        "title": "A cache is a copy, and copies go stale",
+        "topic": "Caching strategies",
+        "published": true
+      },
+      {
+        "day": 36,
+        "href": "day-36.html",
+        "date": "Thu 26 Nov",
+        "title": "Save the order and its message in one step",
+        "topic": "Queues, streams and the outbox pattern",
+        "published": true
+      },
+      {
+        "day": 37,
+        "href": "day-37.html",
+        "date": "Fri 27 Nov",
+        "title": "Undo each step when a later one fails",
+        "topic": "Sagas: transactions across services",
+        "published": true
+      },
+      {
+        "day": 38,
+        "href": null,
+        "date": "Coming next",
+        "title": "",
+        "topic": "Published on LinkedIn first, then here.",
+        "published": false
+      }
+    ]
+  }
+]

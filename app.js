@@ -1,13 +1,11 @@
 // Story player. Everything drawn depends only on time t, so seek(t) gives the same frame every time.
-// window.storyTimeline = { duration, seek(t) } lets a renderer (for example HyperFrames) step through frames.
-(function () {
-  var dataEl = document.getElementById("story");
-  if (!dataEl) return;
-  var S = JSON.parse(dataEl.textContent);
+// root.storyTimeline = { duration, seek(t) } lets a renderer step through frames.
+export function initializeStory(root, S) {
+  if (!root || !S) return;
   var actors = S.actors, steps = S.steps;
   var STEP = 4.2, DURATION = STEP * steps.length;
   var NS = "http://www.w3.org/2000/svg";
-  var svg = document.querySelector(".stage");
+  var svg = root.querySelector(".stage");
   var reduced = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
   var KIND = { setup: "The setup", "break": "It breaks", why: "Why it broke", fix: "The fix", result: "The result" };
 
@@ -86,7 +84,7 @@
     });
   }
   fit();
-  if (document.fonts && document.fonts.ready) document.fonts.ready.then(fit);
+  if (root.ownerDocument.fonts && root.ownerDocument.fonts.ready) root.ownerDocument.fonts.ready.then(fit);
   var dot = el("circle", { "class": "dot", r: 9, cx: -20, cy: -20 });
 
   // Which actor is red at each step: a break sets it, a why keeps it, a fix or result clears it.
@@ -99,10 +97,10 @@
     badAt.push(lastBad);
   });
 
-  var kindEl = document.querySelector(".caption .kind");
-  var textEl = document.querySelector(".caption p");
-  var barEl = document.querySelector(".bar i");
-  var items = Array.prototype.slice.call(document.querySelectorAll(".steps li"));
+  var kindEl = root.querySelector(".caption .kind");
+  var textEl = root.querySelector(".caption p");
+  var barEl = root.querySelector(".bar i");
+  var items = Array.prototype.slice.call(root.querySelectorAll(".steps li"));
   var shown = -1;
 
   function ease(x) { return x < 0.5 ? 2 * x * x : 1 - Math.pow(-2 * x + 2, 2) / 2; }
@@ -142,7 +140,7 @@
   }
 
   var now = 0, playing = false, last = 0, raf = 0;
-  var playBtn = document.querySelector(".controls .play");
+  var playBtn = root.querySelector(".controls .play");
   function frame(ts) {
     if (!playing) return;
     var dt = last ? (ts - last) / 1000 : 0; last = ts;
@@ -159,27 +157,56 @@
   function stop() { playing = false; cancelAnimationFrame(raf); playBtn.textContent = now >= DURATION - 0.01 ? "Replay" : "Play"; }
   function go(i) { stop(); seek(Math.max(0, Math.min(steps.length - 1, i)) * STEP + STEP * 0.98); playBtn.textContent = "Play"; }
 
-  playBtn.addEventListener("click", function () { playing ? stop() : play(); });
-  document.querySelector(".controls .prev").addEventListener("click", function () { go(shown - 1); });
-  document.querySelector(".controls .next").addEventListener("click", function () { go(shown + 1); });
+  var prevBtn = root.querySelector(".controls .prev");
+  var nextBtn = root.querySelector(".controls .next");
+  var onPlay = function () { playing ? stop() : play(); };
+  var onPrev = function () { go(shown - 1); };
+  var onNext = function () { go(shown + 1); };
+  var itemHandlers = [];
+  playBtn.addEventListener("click", onPlay);
+  prevBtn.addEventListener("click", onPrev);
+  nextBtn.addEventListener("click", onNext);
   items.forEach(function (li, j) {
-    li.addEventListener("click", function () { go(j); });
-    li.addEventListener("keydown", function (e) { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); go(j); } });
+    var onClick = function () { go(j); };
+    var onKeydown = function (e) { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); go(j); } };
+    itemHandlers.push([li, onClick, onKeydown]);
+    li.addEventListener("click", onClick);
+    li.addEventListener("keydown", onKeydown);
   });
 
   // Resting state: step 1, finished, so the page reads fully without playing.
   seek(STEP * 0.98);
-  window.storyTimeline = { duration: DURATION, seek: seek };
-})();
+  root.storyTimeline = { duration: DURATION, seek: seek };
+  return function () {
+    stop();
+    playBtn.removeEventListener("click", onPlay);
+    prevBtn.removeEventListener("click", onPrev);
+    nextBtn.removeEventListener("click", onNext);
+    itemHandlers.forEach(function (handlers) {
+      handlers[0].removeEventListener("click", handlers[1]);
+      handlers[0].removeEventListener("keydown", handlers[2]);
+    });
+    delete root.storyTimeline;
+  };
+}
 
 // "Your turn" options
-(function () {
-  var btns = Array.prototype.slice.call(document.querySelectorAll(".opts button"));
-  var msg = document.querySelector(".answered");
-  btns.forEach(function (b) {
-    b.addEventListener("click", function () {
-      btns.forEach(function (o) { o.setAttribute("aria-pressed", o === b ? "true" : "false"); });
+export function initializeLessonQuiz(root) {
+  var btns = Array.prototype.slice.call(root.querySelectorAll(".opts button"));
+  var msg = root.querySelector(".answered");
+  var handlers = btns.map(function (button) {
+    var handler = function () {
+      btns.forEach(function (option) {
+        option.setAttribute("aria-pressed", option === button ? "true" : "false");
+      });
       if (msg) msg.hidden = false;
-    });
+    };
+    button.addEventListener("click", handler);
+    return handler;
   });
-})();
+  return function () {
+    btns.forEach(function (button, index) {
+      button.removeEventListener("click", handlers[index]);
+    });
+  };
+}
