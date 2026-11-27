@@ -4,11 +4,8 @@ Learn With Palla is a React learning portal built with Vite. Lessons use short s
 
 ## Courses
 - **60 Days of Software Architecture** — available now, with 37 of 60 lessons published.
-- **System Design Foundations** — coming soon.
-- **Cloud-Native Engineering** — coming soon.
-- **Practical AI Engineering** — coming soon.
 
-The course catalog supports text search and availability filters. Course progress and accounts are not stored. Lesson source files live in `src/content/lessons/` and are rendered through the React lesson routes.
+The portal has separate overview, course catalog (`/courses`), learning path (`/learning-path`), and about (`/about`) pages. The catalog supports text search and availability filters. Course progress and accounts are not stored. Lesson source files live in `src/content/lessons/` and are rendered through the React lesson routes.
 
 ## Run it locally
 Install dependencies with `npm install`, then start the development server with `npm run dev`.

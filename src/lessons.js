@@ -19,7 +19,7 @@ export async function getLesson(day) {
   content.querySelectorAll('a[href^="index.html"]').forEach((link) => {
     link.setAttribute(
       "href",
-      link.getAttribute("href").replace("index.html", "/"),
+      link.getAttribute("href").replace("index.html", "/learning-path"),
     );
   });
 
