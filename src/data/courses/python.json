@@ -2292,7 +2292,61 @@
           "topicCount": 17,
           "projectCount": 0,
           "plannedLessons": 4,
-          "items": []
+          "items": [
+            {
+              "id": "m30-overview",
+              "kind": "overview",
+              "title": "Module 30: Advanced Security",
+              "topic": "Hashing, passwords, signed tokens, injection, safe loading and defence in depth",
+              "published": true
+            },
+            {
+              "id": "m30-hashing-passwords",
+              "kind": "lesson",
+              "number": 154,
+              "title": "Hashing, passwords and secure randomness",
+              "topic": "hashlib, why plain hashes are not enough for passwords, salts, pbkdf2 and scrypt, constant-time comparison and the secrets module",
+              "published": true
+            },
+            {
+              "id": "m30-tokens-signing",
+              "kind": "lesson",
+              "number": 155,
+              "title": "Proving where data came from: HMAC, signed tokens and expiry",
+              "topic": "Message authentication, hmac, signing and verifying data, tokens with an expiry time, replay and key handling",
+              "published": true
+            },
+            {
+              "id": "m30-injection",
+              "kind": "lesson",
+              "number": 156,
+              "title": "Injection and untrusted input: SQL, paths, HTML and eval",
+              "topic": "Common vulnerabilities, SQL injection and parameterized queries, path traversal, output escaping, eval and input validation",
+              "published": true
+            },
+            {
+              "id": "m30-safe-loading",
+              "kind": "lesson",
+              "number": 157,
+              "title": "Loading from outside safely: archives, secrets, dependencies and defence in depth",
+              "topic": "Extracting archives, tarfile filters, handling secrets and configuration, limiting input size, dependency risk and layered defence",
+              "published": true
+            },
+            {
+              "id": "m30-review",
+              "kind": "review",
+              "title": "Module 30 review: check yourself and build a safe account service",
+              "topic": "Recap, quiz, real-world case and mini project",
+              "published": true
+            },
+            {
+              "id": "m30-interview",
+              "kind": "interview",
+              "title": "Module 30 interview questions: Advanced Security",
+              "topic": "Questions asked about security in Python, with answers",
+              "published": true
+            }
+          ]
         },
         {
           "id": "m31",
