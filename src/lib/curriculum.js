@@ -135,7 +135,7 @@ const python = finish(
     lede: "From your first program to internals, concurrency and performance, with a lot of practice on your own computer.",
     keywords: "python, python programming, learn python, python course, python tutorial, python for beginners",
     tags: ["Beginner to advanced", "Learn by doing", "Free"],
-    status: "soon",
+    status: "live",
     unit: "Lesson",
     groupWord: "module",
     groupLabel: "Module",

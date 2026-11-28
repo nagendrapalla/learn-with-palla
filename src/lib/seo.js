@@ -43,15 +43,25 @@ export function clip(text = "", max = 158) {
 // "Page — Learn With Palla" when it fits in about 60 characters, otherwise the page title alone.
 const titled = (title) => {
   const full = `${title} — ${SITE.name}`;
-  return full.length <= 62 ? full : title;
+  return full.length <= 62 ? full : shortTitle(title);
 };
+
+// A title over 65 characters is cut for the title tag, at the first colon, or else at a word (the page heading is unchanged).
+function shortTitle(title) {
+  if (title.length <= 65) return title;
+  const head = title.split(":")[0].trim();
+  if (head.length >= 12 && head.length <= 65) return head;
+  const cut = title.slice(0, 62);
+  return `${cut.slice(0, cut.lastIndexOf(" ")).replace(/[,;:\s]+$/, "")}…`;
+}
 
 // Lesson titles that are too long for a search result get a shorter title tag (the page heading is unchanged).
 const SEO_TITLES = { 16: "One word, different meanings: bounded contexts" };
 
 // A description that reads as whole sentences within about 158 characters. If the lesson's opening is
 // short, the lesson topic is added so the description says what the lesson covers.
-export function lessonDescription(introduction = "", topic = "") {
+export function lessonDescription(introduction = "", topic = "", kind = "") {
+  if (kind === "interview" && topic) return `${topic.charAt(0).toUpperCase()}${topic.slice(1)}. Free interview practice for Python learners, with clear answers.`;
   const sentences = introduction.replace(/\s+/g, " ").trim().match(/[^.!?]+[.!?]+(?=\s|$)/g) || [];
   let text = "";
   for (const sentence of sentences) {
@@ -63,6 +73,14 @@ export function lessonDescription(introduction = "", topic = "") {
   if (text.length < 90 && topic) {
     const tail = ` A free lesson on ${topic.charAt(0).toLowerCase()}${topic.slice(1)}.`;
     if (text.length + tail.length <= 160) text += tail;
+    else if (text.length < 70) {
+      // The topic is long: cut it at a comma or a word, so that the description is still long enough to be useful.
+      const room = 158 - text.length - " A free lesson on .".length;
+      const part = topic.charAt(0).toLowerCase() + topic.slice(1);
+      const cut = part.slice(0, room);
+      const stop = Math.max(cut.lastIndexOf(","), cut.lastIndexOf(" "));
+      text += ` A free lesson on ${(stop > 20 ? cut.slice(0, stop) : cut).replace(/[,\s]+$/, "")}.`;
+    }
   }
   return text;
 }
@@ -224,7 +242,7 @@ export function lessonSeo(lesson, { introduction = "", minutes = 13, objectives 
   if (!lesson) return notFoundSeo();
   const course = courseOf(lesson);
   const path = lessonPath(lesson);
-  const description = lessonDescription(introduction, lesson.topic);
+  const description = lessonDescription(introduction, lesson.topic, lesson.kind);
   return {
     title: titled((course.slug === "software-architecture" && SEO_TITLES[lesson.number]) || lesson.title),
     description,
