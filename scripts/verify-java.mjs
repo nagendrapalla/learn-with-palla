@@ -16,7 +16,7 @@
 import fs from "node:fs";
 import os from "node:os";
 import path from "node:path";
-import { spawnSync } from "node:child_process";
+import { spawn } from "node:child_process";
 import { validateHandsOnLesson } from "../src/lesson-engine/schema.js";
 import { atLeast, collectPacks, findJdks, loadPages, packFiles, walkBlocks } from "./lib/java-content.mjs";
 
@@ -61,8 +61,31 @@ function runTool(cmd, args, { input = "", files = {}, cwd } = {}) {
     fs.mkdirSync(path.dirname(path.join(dir, name)), { recursive: true });
     fs.writeFileSync(path.join(dir, name), content);
   });
-  const res = spawnSync(cmd, args, { cwd: dir, input, encoding: "utf8", timeout: 25000, env: { ...process.env, NO_COLOR: "1" } });
-  return { ...res, dir };
+  return new Promise((resolve) => {
+    const child = spawn(cmd, args, { cwd: dir, env: { ...process.env, NO_COLOR: "1" }, windowsHide: true });
+    let stdout = "";
+    let stderr = "";
+    let timedOut = false;
+    const timer = setTimeout(() => {
+      timedOut = true;
+      child.kill("SIGKILL");
+    }, 25000);
+    child.stdout.setEncoding("utf8");
+    child.stderr.setEncoding("utf8");
+    child.stdout.on("data", (d) => { stdout += d; });
+    child.stderr.on("data", (d) => { stderr += d; });
+    child.on("error", (err) => {
+      clearTimeout(timer);
+      resolve({ status: 1, stdout, stderr: `${stderr}\n${err.message}`, dir });
+    });
+    child.on("close", (code) => {
+      clearTimeout(timer);
+      if (timedOut) stderr += "\nTimed out after 25000ms";
+      resolve({ status: timedOut ? 1 : (code ?? 1), stdout, stderr, dir });
+    });
+    if (input) child.stdin.write(input);
+    child.stdin.end();
+  });
 }
 
 function fail(where, jdk, message) {
@@ -78,19 +101,19 @@ function inferClassName(code, filename) {
   return { file: "Main.java", mainClass: "Main" };
 }
 
-function checkProgram(jdk, where, { code, expected, files = {}, stdin, filename, args = [], preview = false }) {
+async function checkProgram(jdk, where, { code, expected, files = {}, stdin, filename, args = [], preview = false }) {
   const { file, mainClass } = inferClassName(code, filename);
   const allFiles = { ...files, [file]: code };
   const javaSources = Object.keys(allFiles).filter((name) => name.endsWith(".java"));
   const previewFlags = preview ? ["--enable-preview", "--release", String(jdk.version[0])] : [];
   const dir = fs.mkdtempSync(path.join(temp, "prog-"));
-  const compiled = runTool(jdk.javac, ["-encoding", "UTF-8", ...previewFlags, ...javaSources], { files: allFiles, cwd: dir });
+  const compiled = await runTool(jdk.javac, ["-encoding", "UTF-8", ...previewFlags, ...javaSources], { files: allFiles, cwd: dir });
   checks += 1;
   if (compiled.status !== 0) {
     return fail(where, jdk, `failed to compile:\n${tidy(compiled.stderr || compiled.stdout).split("\n").slice(-6).join("\n")}`);
   }
   const runFlags = preview ? ["--enable-preview"] : [];
-  const executed = runTool(jdk.java, [...runFlags, mainClass, ...args], { input: stdin || "", cwd: dir });
+  const executed = await runTool(jdk.java, [...runFlags, mainClass, ...args], { input: stdin || "", cwd: dir });
   if (executed.status !== 0) {
     return fail(where, jdk, `exited with an error:\n${tidy(executed.stderr || executed.stdout).split("\n").slice(-6).join("\n")}`);
   }
@@ -99,7 +122,7 @@ function checkProgram(jdk, where, { code, expected, files = {}, stdin, filename,
   }
 }
 
-function checkJshell(jdk, where, { code }) {
+async function checkJshell(jdk, where, { code }) {
   const lines = code.replace(/\r\n/g, "\n").split("\n");
   const typed = lines
     .filter((line) => /^(jshell> |\s*\.\.\.> )/.test(line) || line === "jshell>" || /^\s*\.\.\.>$/.test(line))
@@ -146,7 +169,7 @@ public class JshellRunner {
 }
 `;
   const dir = fs.mkdtempSync(path.join(temp, "jshell-"));
-  const result = runTool(jdk.java, ["JshellRunner.java"], {
+  const result = await runTool(jdk.java, ["JshellRunner.java"], {
     files: { "JshellRunner.java": runner, "snippets.txt": `${typed.join("\n")}\n` },
     cwd: dir,
   });
@@ -158,6 +181,8 @@ public class JshellRunner {
     fail(where, jdk, `jshell printed\n${tidy(result.stdout)}\nbut the lesson shows\n${tidy(shown.join("\n"))}`);
   }
 }
+
+const tasks = [];
 
 for (const { id, lesson } of pages) {
   validateHandsOnLesson(lesson).forEach((problem) => problems.push(`${id}: ${problem}`));
@@ -200,40 +225,58 @@ for (const { id, lesson } of pages) {
       jdks.forEach((jdk) => {
         if (target.since && !atLeast(jdk.version, target.since)) return;
         const where2 = `${here}${target.label ? ` ${target.label}` : ""}`;
-        if (target.kind === "jshell") checkJshell(jdk, where2, target);
-        else checkProgram(jdk, where2, target);
+        tasks.push(() => (target.kind === "jshell" ? checkJshell(jdk, where2, target) : checkProgram(jdk, where2, target)));
       });
     });
   });
 }
 
 // Practice packs: compile and pass against the answer key, and fail against starter code.
-for (const pack of collectPacks(pages)) {
+const packs = collectPacks(pages);
+for (const pack of packs) {
   const answer = packFiles(pack, { useSolutions: true });
   const starter = packFiles(pack);
   jdks.forEach((jdk) => {
-    checks += 1;
-    const goodDir = fs.mkdtempSync(path.join(temp, "pack-good-"));
-    const goodCompile = runTool(jdk.javac, ["-encoding", "UTF-8", "Exercises.java", "TestExercises.java"], { files: answer, cwd: goodDir });
-    if (goodCompile.status !== 0) {
-      fail(`pack ${pack.slug}`, jdk, `answer key failed to compile:\n${tidy(goodCompile.stderr).split("\n").slice(-6).join("\n")}`);
-    } else {
-      const goodRun = runTool(jdk.java, ["TestExercises"], { cwd: goodDir });
-      if (goodRun.status !== 0) {
-        fail(`pack ${pack.slug}`, jdk, `tests fail against the answer key:\n${tidy(goodRun.stdout + "\n" + goodRun.stderr).split("\n").slice(-8).join("\n")}`);
+    tasks.push(async () => {
+      checks += 1;
+      const goodDir = fs.mkdtempSync(path.join(temp, "pack-good-"));
+      const goodCompile = await runTool(jdk.javac, ["-encoding", "UTF-8", "Exercises.java", "TestExercises.java"], { files: answer, cwd: goodDir });
+      if (goodCompile.status !== 0) {
+        fail(`pack ${pack.slug}`, jdk, `answer key failed to compile:\n${tidy(goodCompile.stderr).split("\n").slice(-6).join("\n")}`);
+      } else {
+        const goodRun = await runTool(jdk.java, ["TestExercises"], { cwd: goodDir });
+        if (goodRun.status !== 0) {
+          fail(`pack ${pack.slug}`, jdk, `tests fail against the answer key:\n${tidy(goodRun.stdout + "\n" + goodRun.stderr).split("\n").slice(-8).join("\n")}`);
+        }
       }
-    }
 
-    const badDir = fs.mkdtempSync(path.join(temp, "pack-bad-"));
-    const badCompile = runTool(jdk.javac, ["-encoding", "UTF-8", "Exercises.java", "TestExercises.java"], { files: starter, cwd: badDir });
-    if (badCompile.status === 0) {
-      const badRun = runTool(jdk.java, ["TestExercises"], { cwd: badDir });
-      if (badRun.status === 0) {
-        fail(`pack ${pack.slug}`, jdk, "the tests already pass with the starter code, so they check nothing");
+      const badDir = fs.mkdtempSync(path.join(temp, "pack-bad-"));
+      const badCompile = await runTool(jdk.javac, ["-encoding", "UTF-8", "Exercises.java", "TestExercises.java"], { files: starter, cwd: badDir });
+      if (badCompile.status === 0) {
+        const badRun = await runTool(jdk.java, ["TestExercises"], { cwd: badDir });
+        if (badRun.status === 0) {
+          fail(`pack ${pack.slug}`, jdk, "the tests already pass with the starter code, so they check nothing");
+        }
       }
-    }
+    });
   });
 }
+
+const workers = Math.max(4, Math.min(8, os.cpus().length));
+console.log(`Java check: running ${tasks.length} tasks across ${pages.length} pages and ${packs.length} packs on JDK ${jdks.map((j) => j.label).join(", ")} (${workers} workers)...`);
+let cursor = 0;
+let done = 0;
+async function worker() {
+  while (cursor < tasks.length) {
+    const i = cursor++;
+    await tasks[i]();
+    done += 1;
+    if (done % 100 === 0 || done === tasks.length) {
+      console.log(`  progress: ${done}/${tasks.length}`);
+    }
+  }
+}
+await Promise.all(Array.from({ length: workers }, worker));
 
 fs.rmSync(temp, { recursive: true, force: true });
 console.log(`Java check: ${pages.length} page${pages.length === 1 ? "" : "s"}, ${checks} checks on JDK ${jdks.map((j) => j.label).join(", ")}${skipped ? `, ${skipped} blocks skipped on purpose` : ""}.`);
