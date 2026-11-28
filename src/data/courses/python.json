@@ -2356,7 +2356,69 @@
           "topicCount": 22,
           "projectCount": 0,
           "plannedLessons": 5,
-          "items": []
+          "items": [
+            {
+              "id": "m31-overview",
+              "kind": "overview",
+              "title": "Module 31: Python Performance Optimization",
+              "topic": "Complexity, measuring, profiling, optimization techniques and the workflow",
+              "published": true
+            },
+            {
+              "id": "m31-complexity",
+              "kind": "lesson",
+              "number": 158,
+              "title": "Complexity: how work grows, and which data structure to choose",
+              "topic": "Big-O thinking, counting operations, the cost of list, set, dict and deque operations, and choosing algorithms",
+              "published": true
+            },
+            {
+              "id": "m31-measuring",
+              "kind": "lesson",
+              "number": 159,
+              "title": "Measuring speed correctly: timeit, perf_counter and benchmarks",
+              "topic": "Timing code, timeit and repeat, the pitfalls of benchmarking, warm-up, noise, comparing implementations and regression checks",
+              "published": true
+            },
+            {
+              "id": "m31-profiling",
+              "kind": "lesson",
+              "number": 160,
+              "title": "Profiling: finding where the time and the memory go",
+              "topic": "cProfile and pstats, reading a profile, call counts and cumulative time, tracemalloc snapshots and finding the bottleneck",
+              "published": true
+            },
+            {
+              "id": "m31-optimizing",
+              "kind": "lesson",
+              "number": 161,
+              "title": "Optimization techniques: caching, built-ins, generators and memory",
+              "topic": "Algorithmic fixes, memoization with lru_cache, using built-ins and comprehensions, avoiding repeated work, generators, slots and arrays",
+              "published": true
+            },
+            {
+              "id": "m31-practice",
+              "kind": "lesson",
+              "number": 162,
+              "title": "Performance in practice: workflow, limits of Python and what is changing",
+              "topic": "The optimisation workflow, premature optimisation, when Python is the wrong tool, native code, the experimental JIT, free threading and regression tests",
+              "published": true
+            },
+            {
+              "id": "m31-review",
+              "kind": "review",
+              "title": "Module 31 review: check yourself and build a bottleneck hunter",
+              "topic": "Recap, quiz, real-world case and mini project",
+              "published": true
+            },
+            {
+              "id": "m31-interview",
+              "kind": "interview",
+              "title": "Module 31 interview questions: Python Performance Optimization",
+              "topic": "Questions asked about performance optimization, with answers",
+              "published": true
+            }
+          ]
         },
         {
           "id": "m32",
