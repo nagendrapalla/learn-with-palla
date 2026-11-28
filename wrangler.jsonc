@@ -1,0 +1,20 @@
+// Cloudflare Workers configuration for the static site (a Worker with static assets, no Worker code).
+// "name" must match the Worker's name in the Cloudflare dashboard. See docs/CLOUDFLARE_DEPLOYMENT.md.
+{
+  "name": "learn-with-palla",
+  "compatibility_date": "2026-11-27",
+  "assets": {
+    // The folder `npm run build` writes.
+    "directory": "./dist",
+    // Unknown addresses get 404.html with a real 404 status. Do not use "single-page-application":
+    // it answers every wrong address with the home page and a 200, which search engines treat as soft 404s.
+    "not_found_handling": "404-page",
+    // Every page is built as <path>/index.html. The canonical address has no trailing slash, so serve
+    // /about directly and redirect /about/ to /about.
+    "html_handling": "drop-trailing-slash"
+  },
+  // The *.workers.dev address and preview URLs. After the custom domain works you can set
+  // "workers_dev" to false so the site has a single public address.
+  "workers_dev": true,
+  "preview_urls": true
+}
