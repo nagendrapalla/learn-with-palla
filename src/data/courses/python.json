@@ -191,7 +191,61 @@
           "topicCount": 13,
           "projectCount": 0,
           "plannedLessons": 4,
-          "items": []
+          "items": [
+            {
+              "id": "m03-overview",
+              "kind": "overview",
+              "title": "Module 3: Operators and Expressions",
+              "topic": "Arithmetic, comparison, logic, bits and precedence",
+              "published": true
+            },
+            {
+              "id": "m03-arithmetic",
+              "kind": "lesson",
+              "number": 12,
+              "title": "Doing arithmetic, and updating a value in place",
+              "topic": "Operators, arithmetic operators, assignment and compound assignment",
+              "published": true
+            },
+            {
+              "id": "m03-comparison-logic",
+              "kind": "lesson",
+              "number": 13,
+              "title": "Asking yes-or-no questions: comparisons and logic",
+              "topic": "Comparison and logical operators, and short-circuit evaluation",
+              "published": true
+            },
+            {
+              "id": "m03-membership-identity-bitwise",
+              "kind": "lesson",
+              "number": 14,
+              "title": "Is it in there? Is it the same? Bit by bit",
+              "topic": "Membership, identity and bitwise operators",
+              "published": true
+            },
+            {
+              "id": "m03-precedence-expressions",
+              "kind": "lesson",
+              "number": 15,
+              "title": "Which part is worked out first",
+              "topic": "Operator precedence and associativity, expressions and statements",
+              "published": true
+            },
+            {
+              "id": "m03-review",
+              "kind": "review",
+              "title": "Module 3 review: check yourself and build a time converter",
+              "topic": "Recap, quiz, real-world case and mini project",
+              "published": true
+            },
+            {
+              "id": "m03-interview",
+              "kind": "interview",
+              "title": "Module 3 interview questions: Operators and Expressions",
+              "topic": "Questions asked about operators and expressions, with answers",
+              "published": true
+            }
+          ]
         },
         {
           "id": "m04",

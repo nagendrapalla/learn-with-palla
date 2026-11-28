@@ -109,7 +109,19 @@ export const ex = (id, kind, title, prompt, source, expected, hints, solution, e
 };
 
 // A quiz question: q(level, prompt, options, correct, explanation, scenario)
-export const q = (level, prompt, options, correct, explanation, scenario) => ({ level, prompt, options, correct, explanation, ...(scenario ? { scenario } : {}) });
+// The right answer is moved to a position that depends on the question, so that it is not always in the same place.
+function spread(options, correct, key) {
+  const n = options.length;
+  let hash = 2166136261;
+  for (const ch of key) hash = Math.imul(hash ^ ch.charCodeAt(0), 16777619);
+  hash ^= hash >>> 15; hash = Math.imul(hash, 2246822507); hash ^= hash >>> 13;
+  const target = (hash >>> 0) % n;
+  const shift = (target - correct + n) % n;
+  const moved = new Array(n);
+  options.forEach((option, i) => { moved[(i + shift) % n] = option; });
+  return { options: moved, correct: target };
+}
+export const q = (level, prompt, options, correct, explanation, scenario) => ({ level, prompt, ...spread(options, correct, prompt), explanation, ...(scenario ? { scenario } : {}) });
 
 // A scenario question: qs(situation, prompt, options, correct, explanation)
 export const qs = (scenario, prompt, options, correct, explanation) => q("scenario", prompt, options, correct, explanation, scenario);
