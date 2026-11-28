@@ -11,7 +11,8 @@
     "check": "node scripts/check-site.mjs",
     "packs": "node scripts/practice-packs.mjs",
     "verify:python": "node scripts/verify-python.mjs",
-    "verify:java": "node scripts/verify-java.mjs"
+    "verify:java": "node scripts/verify-java.mjs",
+    "verify:js": "node scripts/verify-js.mjs"
   },
   "dependencies": {
     "react": "^19.1.0",

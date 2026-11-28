@@ -1,0 +1,1017 @@
+{
+  "start": {
+    "id": "start",
+    "title": "Start here",
+    "items": [
+      { "id": "setup", "kind": "setup", "number": 0, "title": "Set up JavaScript on your computer", "topic": "Install Node.js, choose an editor and run your first script", "published": true }
+    ]
+  },
+  "levels": [
+    {
+      "id": "beginner",
+      "name": "Level 1: Beginner JavaScript",
+      "short": "Beginner",
+      "objective": "Build strong JavaScript fundamentals and enable learners to write, run and debug standalone JavaScript programs in both the browser console and Node.js independently.",
+      "completion": [
+        "Declare variables with let and const and use all primitive types safely",
+        "Write and call functions using declarations, expressions and arrow functions",
+        "Apply loops, conditionals, arrays and object operations",
+        "Convert between types explicitly and avoid coercion pitfalls",
+        "Throw and catch errors with custom error classes",
+        "Organise logic into small, focused functions",
+        "Build standalone in-memory programs without external libraries"
+      ],
+      "modules": [
+        {
+          "id": "m01",
+          "number": 1,
+          "title": "Introduction to JavaScript",
+          "summary": "What JavaScript is, the engine, ECMAScript, Node.js vs browser, running scripts and DevTools.",
+          "topicCount": 15,
+          "projectCount": 0,
+          "plannedLessons": 5,
+          "items": [
+            { "id": "m01-overview", "kind": "overview", "number": 0, "title": "Module 1: Introduction to JavaScript", "topic": "What Module 1 covers, in what order, and how to practise", "published": true },
+            { "id": "m01-what-is-javascript", "kind": "lesson", "number": 1, "title": "What JavaScript is and how it runs", "topic": "History, ECMAScript, TC39, the engine and where JavaScript lives today", "published": true },
+            { "id": "m01-node-and-browser", "kind": "lesson", "number": 2, "title": "Node.js and the browser environment", "topic": "Installing Node.js, running scripts, globalThis, module vs classic scripts", "published": true },
+            { "id": "m01-devtools-and-strict", "kind": "lesson", "number": 3, "title": "DevTools, strict mode and your first program", "topic": "Console, Sources, debugger panel, strict mode declaration and ASI rules", "published": true },
+            { "id": "m01-syntax-and-errors", "kind": "lesson", "number": 4, "title": "JavaScript syntax, comments and common errors", "topic": "Statements, blocks, comments, semicolons, identifiers and naming conventions", "published": true },
+            { "id": "m01-tooling", "kind": "lesson", "number": 5, "title": "Tooling: ESLint, Prettier and editor setup", "topic": "Linting basics, formatting, VS Code setup and project organisation", "published": true },
+            { "id": "m01-review", "kind": "review", "number": 0, "title": "Module 1 review", "topic": "Recap, HelloWorld mini project, real-world case and 15-question quiz", "published": true },
+            { "id": "m01-interview", "kind": "interview", "number": 0, "title": "Module 1 interview questions", "topic": "Q&A on JavaScript history, the engine and the execution environment", "published": true }
+          ]
+        },
+        {
+          "id": "m02",
+          "number": 2,
+          "title": "JavaScript Environment and Execution",
+          "summary": "How the runtime executes code: call stack, global object, synchronous model, Node vs browser.",
+          "topicCount": 13,
+          "projectCount": 0,
+          "plannedLessons": 4,
+          "items": [
+            { "id": "m02-overview", "kind": "overview", "number": 0, "title": "Module 2: JavaScript Environment and Execution", "topic": "What Module 2 covers, in what order, and how to practise", "published": false },
+            { "id": "m02-call-stack", "kind": "lesson", "number": 6, "title": "The call stack and synchronous execution", "topic": "How JS executes one thing at a time, stack frames and stack overflow", "published": false },
+            { "id": "m02-global-object", "kind": "lesson", "number": 7, "title": "The global object and execution context", "topic": "window vs globalThis, module scope vs script scope, Node globals", "published": false },
+            { "id": "m02-async-preview", "kind": "lesson", "number": 8, "title": "Synchronous vs asynchronous: a first look", "topic": "Blocking vs non-blocking, the event loop concept and when async is needed", "published": false },
+            { "id": "m02-environment-differences", "kind": "lesson", "number": 9, "title": "Node.js vs browser: what differs and why", "topic": "Available globals, module systems, file access and runtime-specific APIs", "published": false },
+            { "id": "m02-review", "kind": "review", "number": 0, "title": "Module 2 review", "topic": "Recap, EnvProbe mini project, real-world case and 15-question quiz", "published": false },
+            { "id": "m02-interview", "kind": "interview", "number": 0, "title": "Module 2 interview questions", "topic": "Q&A on the call stack, event loop preview and global object", "published": false }
+          ]
+        },
+        {
+          "id": "m03",
+          "number": 3,
+          "title": "Variables and Data Types",
+          "summary": "var/let/const, all primitive types, typeof, dynamic typing and reference vs value semantics.",
+          "topicCount": 17,
+          "projectCount": 0,
+          "plannedLessons": 5,
+          "items": [
+            { "id": "m03-overview", "kind": "overview", "number": 0, "title": "Module 3: Variables and Data Types", "topic": "What Module 3 covers, in what order, and how to practise", "published": false },
+            { "id": "m03-variables", "kind": "lesson", "number": 10, "title": "Variables: var, let and const", "topic": "Declaration, initialization, naming rules, block scope preview and const immutability", "published": false },
+            { "id": "m03-primitives", "kind": "lesson", "number": 11, "title": "Primitive types: undefined, null, boolean and symbol", "topic": "typeof, null vs undefined, truthy/falsy, Symbol basics", "published": false },
+            { "id": "m03-numbers-and-strings", "kind": "lesson", "number": 12, "title": "Numbers, strings and BigInt", "topic": "IEEE 754 double, NaN, Infinity, BigInt, string literals and template literals", "published": false },
+            { "id": "m03-reference-types", "kind": "lesson", "number": 13, "title": "Reference types and dynamic typing", "topic": "Objects as references, how typeof works, type checking patterns", "published": false },
+            { "id": "m03-review", "kind": "review", "number": 0, "title": "Module 3 review: types and type detective", "topic": "Recap, TypeDetective mini project, real-world case and 15-question quiz", "published": false },
+            { "id": "m03-interview", "kind": "interview", "number": 0, "title": "Module 3 interview questions", "topic": "Q&A on primitives, typeof, null vs undefined and reference semantics", "published": false }
+          ]
+        },
+        {
+          "id": "m04",
+          "number": 4,
+          "title": "Operators and Expressions",
+          "summary": "Arithmetic, comparison, logical, nullish coalescing, optional chaining, bitwise and precedence.",
+          "topicCount": 15,
+          "projectCount": 0,
+          "plannedLessons": 5,
+          "items": [
+            { "id": "m04-overview", "kind": "overview", "number": 0, "title": "Module 4: Operators and Expressions", "topic": "What Module 4 covers, in what order, and how to practise", "published": false },
+            { "id": "m04-arithmetic-assignment", "kind": "lesson", "number": 14, "title": "Arithmetic and assignment operators", "topic": "Integer division behaviour, unary operators, compound assignment and string +", "published": false },
+            { "id": "m04-comparison-logical", "kind": "lesson", "number": 15, "title": "Comparison and logical operators", "topic": "== vs ===, &&, ||, !, nullish coalescing ?? and short-circuit evaluation", "published": false },
+            { "id": "m04-optional-chaining", "kind": "lesson", "number": 16, "title": "Optional chaining and logical assignment", "topic": "?., ??=, &&=, ||= and safe deep property access patterns", "published": false },
+            { "id": "m04-bitwise-and-precedence", "kind": "lesson", "number": 17, "title": "Bitwise operators, ternary and precedence", "topic": "Bit manipulation, ternary conditional and operator precedence traps", "published": false },
+            { "id": "m04-review", "kind": "review", "number": 0, "title": "Module 4 review: operators and expression evaluator", "topic": "Recap, ExprEval mini project, real-world case and 15-question quiz", "published": false },
+            { "id": "m04-interview", "kind": "interview", "number": 0, "title": "Module 4 interview questions", "topic": "Q&A on == vs ===, short-circuiting, nullish coalescing and optional chaining", "published": false }
+          ]
+        },
+        {
+          "id": "m05",
+          "number": 5,
+          "title": "Type Conversion and Type Coercion",
+          "summary": "Explicit conversion functions, implicit coercion rules, ToPrimitive and defensive patterns.",
+          "topicCount": 13,
+          "projectCount": 0,
+          "plannedLessons": 4,
+          "items": [
+            { "id": "m05-overview", "kind": "overview", "number": 0, "title": "Module 5: Type Conversion and Type Coercion", "topic": "What Module 5 covers, in what order, and how to practise", "published": false },
+            { "id": "m05-explicit-conversion", "kind": "lesson", "number": 18, "title": "Explicit type conversion", "topic": "Number(), String(), Boolean(), parseInt(), parseFloat() and their edge cases", "published": false },
+            { "id": "m05-implicit-coercion", "kind": "lesson", "number": 19, "title": "Implicit coercion and the + trap", "topic": "Abstract equality, ToPrimitive, [Symbol.toPrimitive] and when coercion fires", "published": false },
+            { "id": "m05-json-and-defensive", "kind": "lesson", "number": 20, "title": "JSON, toString/valueOf and defensive patterns", "topic": "JSON.stringify/parse, serialization gotchas and type-safe conversion idioms", "published": false },
+            { "id": "m05-review", "kind": "review", "number": 0, "title": "Module 5 review: coercion quiz and safe converter", "topic": "Recap, SafeConvert mini project, real-world case and 15-question quiz", "published": false },
+            { "id": "m05-interview", "kind": "interview", "number": 0, "title": "Module 5 interview questions", "topic": "Q&A on type coercion, ToPrimitive and common conversion pitfalls", "published": false }
+          ]
+        },
+        {
+          "id": "m06",
+          "number": 6,
+          "title": "Conditional Statements",
+          "summary": "if/else, switch, ternary, short-circuit conditionals, optional chaining and guard clauses.",
+          "topicCount": 11,
+          "projectCount": 0,
+          "plannedLessons": 3,
+          "items": [
+            { "id": "m06-overview", "kind": "overview", "number": 0, "title": "Module 6: Conditional Statements", "topic": "What Module 6 covers, in what order, and how to practise", "published": false },
+            { "id": "m06-if-switch", "kind": "lesson", "number": 21, "title": "if, else if, else and switch", "topic": "Conditional branching, switch with strict equality and fall-through traps", "published": false },
+            { "id": "m06-ternary-and-short-circuit", "kind": "lesson", "number": 22, "title": "Ternary, short-circuit and nullish defaults", "topic": "Conditional expressions, &&/|| for defaults, ?? for null/undefined guards", "published": false },
+            { "id": "m06-guard-clauses", "kind": "lesson", "number": 23, "title": "Guard clauses and optional chaining", "topic": "Early return, fail-fast pattern, ?. for safe property access and readable conditions", "published": false },
+            { "id": "m06-review", "kind": "review", "number": 0, "title": "Module 6 review: decision flows", "topic": "Recap, GradeCalculator mini project, real-world case and 15-question quiz", "published": false },
+            { "id": "m06-interview", "kind": "interview", "number": 0, "title": "Module 6 interview questions", "topic": "Q&A on switch, ternary, early return and short-circuit evaluation", "published": false }
+          ]
+        },
+        {
+          "id": "m07",
+          "number": 7,
+          "title": "Loops and Iteration",
+          "summary": "for, while, do-while, for-of, for-in, break, continue and loop-based algorithms.",
+          "topicCount": 13,
+          "projectCount": 0,
+          "plannedLessons": 4,
+          "items": [
+            { "id": "m07-overview", "kind": "overview", "number": 0, "title": "Module 7: Loops and Iteration", "topic": "What Module 7 covers, in what order, and how to practise", "published": false },
+            { "id": "m07-for-and-while", "kind": "lesson", "number": 24, "title": "for, while and do-while loops", "topic": "Counting loops, condition-first vs post-test, loop variable scope and off-by-one", "published": false },
+            { "id": "m07-for-of-and-for-in", "kind": "lesson", "number": 25, "title": "for-of, for-in and forEach", "topic": "Iterating arrays and objects, for-in pitfalls, forEach vs for-of trade-offs", "published": false },
+            { "id": "m07-break-continue-nested", "kind": "lesson", "number": 26, "title": "break, continue, labeled loops and nested patterns", "topic": "Skipping and exiting loops, labeled breaks and building 2D console patterns", "published": false },
+            { "id": "m07-review", "kind": "review", "number": 0, "title": "Module 7 review: loops and number stats", "topic": "Recap, NumberStats mini project, real-world case and 15-question quiz", "published": false },
+            { "id": "m07-interview", "kind": "interview", "number": 0, "title": "Module 7 interview questions", "topic": "Q&A on for-of vs for-in, loop control and iteration patterns", "published": false }
+          ]
+        },
+        {
+          "id": "m08",
+          "number": 8,
+          "title": "Functions Fundamentals",
+          "summary": "Declarations, expressions, arrow functions, defaults, rest, callbacks and recursion.",
+          "topicCount": 16,
+          "projectCount": 0,
+          "plannedLessons": 5,
+          "items": [
+            { "id": "m08-overview", "kind": "overview", "number": 0, "title": "Module 8: Functions Fundamentals", "topic": "What Module 8 covers, in what order, and how to practise", "published": false },
+            { "id": "m08-declarations-expressions", "kind": "lesson", "number": 27, "title": "Function declarations, expressions and hoisting", "topic": "How declarations vs expressions hoist, named function expressions and IIFE", "published": false },
+            { "id": "m08-arrow-and-parameters", "kind": "lesson", "number": 28, "title": "Arrow functions and function parameters", "topic": "Arrow syntax, concise body, default params, rest params and arguments object", "published": false },
+            { "id": "m08-first-class-and-callbacks", "kind": "lesson", "number": 29, "title": "First-class functions and callbacks", "topic": "Functions as values, passing functions, higher-order functions and callback patterns", "published": false },
+            { "id": "m08-scope-and-recursion", "kind": "lesson", "number": 30, "title": "Function scope, purity and recursion", "topic": "Local scope, side effects, pure functions, recursive calls and stack overflow", "published": false },
+            { "id": "m08-review", "kind": "review", "number": 0, "title": "Module 8 review: functions and calculator", "topic": "Recap, FunctionCalc mini project, real-world case and 15-question quiz", "published": false },
+            { "id": "m08-interview", "kind": "interview", "number": 0, "title": "Module 8 interview questions", "topic": "Q&A on hoisting, arrow functions, callbacks and recursion", "published": false }
+          ]
+        },
+        {
+          "id": "m09",
+          "number": 9,
+          "title": "Arrays",
+          "summary": "Creating, accessing, mutating and transforming arrays; destructuring, spread and algorithms.",
+          "topicCount": 18,
+          "projectCount": 0,
+          "plannedLessons": 6,
+          "items": [
+            { "id": "m09-overview", "kind": "overview", "number": 0, "title": "Module 9: Arrays", "topic": "What Module 9 covers, in what order, and how to practise", "published": false },
+            { "id": "m09-basics-and-mutating", "kind": "lesson", "number": 31, "title": "Array basics and mutating methods", "topic": "Literals, length, push, pop, shift, unshift, splice, sort, fill and reverse", "published": false },
+            { "id": "m09-non-mutating", "kind": "lesson", "number": 32, "title": "Non-mutating methods and searching", "topic": "slice, concat, indexOf, includes, find, findIndex, findLast, flat and flatMap", "published": false },
+            { "id": "m09-iteration-methods", "kind": "lesson", "number": 33, "title": "Iteration methods: map, filter and reduce", "topic": "Transforming, filtering and reducing arrays; some, every, entries and keys", "published": false },
+            { "id": "m09-spread-and-destructuring", "kind": "lesson", "number": 34, "title": "Spread syntax and array destructuring", "topic": "Spread in calls and literals, rest in destructuring and default values", "published": false },
+            { "id": "m09-from-and-algorithms", "kind": "lesson", "number": 35, "title": "Array.from, sorting and common algorithms", "topic": "Array.from, Array.of, comparator functions, search, min/max and reverse patterns", "published": false },
+            { "id": "m09-review", "kind": "review", "number": 0, "title": "Module 9 review: array pipelines", "topic": "Recap, ArrayPipeline mini project, real-world case and 15-question quiz", "published": false },
+            { "id": "m09-interview", "kind": "interview", "number": 0, "title": "Module 9 interview questions", "topic": "Q&A on map/filter/reduce, mutating vs non-mutating and destructuring", "published": false }
+          ]
+        },
+        {
+          "id": "m10",
+          "number": 10,
+          "title": "Objects Fundamentals",
+          "summary": "Object literals, property access, destructuring, spread, descriptors, getters/setters and JSON.",
+          "topicCount": 15,
+          "projectCount": 0,
+          "plannedLessons": 5,
+          "items": [
+            { "id": "m10-overview", "kind": "overview", "number": 0, "title": "Module 10: Objects Fundamentals", "topic": "What Module 10 covers, in what order, and how to practise", "published": false },
+            { "id": "m10-literals-and-access", "kind": "lesson", "number": 36, "title": "Object literals, property access and mutation", "topic": "Shorthand, computed keys, dot vs bracket notation, adding and deleting properties", "published": false },
+            { "id": "m10-enumeration-and-spread", "kind": "lesson", "number": 37, "title": "Object enumeration, spread and assign", "topic": "Object.keys/values/entries, for-in, spread and Object.assign patterns", "published": false },
+            { "id": "m10-destructuring", "kind": "lesson", "number": 38, "title": "Object destructuring and nested structures", "topic": "Aliasing, defaults, nested destructuring and function parameter destructuring", "published": false },
+            { "id": "m10-descriptors-and-accessors", "kind": "lesson", "number": 39, "title": "Property descriptors and accessors", "topic": "Enumerable, writable, configurable, defineProperty, getters and setters", "published": false },
+            { "id": "m10-json", "kind": "lesson", "number": 40, "title": "JSON: stringify, parse and serialization gotchas", "topic": "JSON.stringify/parse, replacer/reviver, circular references and undefined handling", "published": false },
+            { "id": "m10-review", "kind": "review", "number": 0, "title": "Module 10 review: contact book", "topic": "Recap, ContactBook mini project, real-world case and 15-question quiz", "published": false },
+            { "id": "m10-interview", "kind": "interview", "number": 0, "title": "Module 10 interview questions", "topic": "Q&A on object access, destructuring, descriptors and JSON", "published": false }
+          ]
+        },
+        {
+          "id": "m11",
+          "number": 11,
+          "title": "Strings and Numbers",
+          "summary": "String indexing and methods, Math, Number utilities, BigInt, numeric separators and Intl.",
+          "topicCount": 17,
+          "projectCount": 0,
+          "plannedLessons": 5,
+          "items": [
+            { "id": "m11-overview", "kind": "overview", "number": 0, "title": "Module 11: Strings and Numbers", "topic": "What Module 11 covers, in what order, and how to practise", "published": false },
+            { "id": "m11-string-basics", "kind": "lesson", "number": 41, "title": "String indexing, search and comparison", "topic": "charAt, at(), includes, startsWith, endsWith, indexOf, search, match, matchAll", "published": false },
+            { "id": "m11-string-manipulation", "kind": "lesson", "number": 42, "title": "String manipulation and template literals", "topic": "slice, split, trim, padStart, repeat, replace, replaceAll and tagged templates", "published": false },
+            { "id": "m11-numbers", "kind": "lesson", "number": 43, "title": "Number representation and utilities", "topic": "MAX_SAFE_INTEGER, toFixed, Number.isNaN, isFinite, isInteger and parseInt radix", "published": false },
+            { "id": "m11-math-and-bigint", "kind": "lesson", "number": 44, "title": "Math object, BigInt and Intl", "topic": "Math.floor/ceil/round/random, BigInt arithmetic, numeric separators and Intl.NumberFormat", "published": false },
+            { "id": "m11-review", "kind": "review", "number": 0, "title": "Module 11 review: text analyzer", "topic": "Recap, TextAnalyzer mini project, real-world case and 15-question quiz", "published": false },
+            { "id": "m11-interview", "kind": "interview", "number": 0, "title": "Module 11 interview questions", "topic": "Q&A on string methods, Number edge cases and Math utilities", "published": false }
+          ]
+        },
+        {
+          "id": "m12",
+          "number": 12,
+          "title": "JavaScript Error Handling",
+          "summary": "Error types, try/catch/finally, custom errors, propagation and error handling patterns.",
+          "topicCount": 14,
+          "projectCount": 0,
+          "plannedLessons": 4,
+          "items": [
+            { "id": "m12-overview", "kind": "overview", "number": 0, "title": "Module 12: JavaScript Error Handling", "topic": "What Module 12 covers, in what order, and how to practise", "published": false },
+            { "id": "m12-error-types", "kind": "lesson", "number": 45, "title": "Error types and the Error object", "topic": "SyntaxError, TypeError, ReferenceError, RangeError; message, name, stack", "published": false },
+            { "id": "m12-try-catch-finally", "kind": "lesson", "number": 46, "title": "try, catch, finally and re-throwing", "topic": "Catching by type, finally guarantees, re-throwing and error propagation", "published": false },
+            { "id": "m12-custom-errors", "kind": "lesson", "number": 47, "title": "Custom errors and error patterns", "topic": "Extending Error, error hierarchies, fail-fast vs fail-safe and best practices", "published": false },
+            { "id": "m12-review", "kind": "review", "number": 0, "title": "Module 12 review: safe parser", "topic": "Recap, SafeParser mini project, real-world case and 15-question quiz", "published": false },
+            { "id": "m12-interview", "kind": "interview", "number": 0, "title": "Module 12 interview questions", "topic": "Q&A on error types, try/catch/finally and custom error classes", "published": false }
+          ]
+        },
+        {
+          "id": "m13",
+          "number": 13,
+          "title": "Beginner JavaScript Projects",
+          "summary": "Eight standalone in-memory projects applying all Level 1 skills.",
+          "topicCount": 0,
+          "projectCount": 8,
+          "plannedLessons": 8,
+          "items": [
+            { "id": "m13-overview", "kind": "overview", "number": 0, "title": "Module 13: Beginner JavaScript Projects", "topic": "Eight projects that reinforce every Level 1 concept", "published": false },
+            { "id": "m13-tip-calculator", "kind": "project", "number": 48, "title": "Project 1: Interactive tip calculator", "topic": "Variables, operators and string formatting in a reusable function", "published": false },
+            { "id": "m13-guessing-game", "kind": "project", "number": 49, "title": "Project 2: Number guessing game with score tracking", "topic": "Loops, conditionals and random number generation", "published": false },
+            { "id": "m13-grade-book", "kind": "project", "number": 50, "title": "Project 3: Student grade book", "topic": "Arrays, objects and reduce for statistics", "published": false },
+            { "id": "m13-contact-manager", "kind": "project", "number": 51, "title": "Project 4: Contact manager", "topic": "CRUD operations on an array of objects with search and sort", "published": false },
+            { "id": "m13-todo-list", "kind": "project", "number": 52, "title": "Project 5: To-do list with priorities", "topic": "In-memory CRUD, filtering and formatted display", "published": false },
+            { "id": "m13-expense-tracker", "kind": "project", "number": 53, "title": "Project 6: Expense tracker with category summary", "topic": "Grouping by key, reduce for totals and formatted report", "published": false },
+            { "id": "m13-word-counter", "kind": "project", "number": 54, "title": "Project 7: Text-based word-count analyzer", "topic": "String splitting, Map for frequency counts and sorted output", "published": false },
+            { "id": "m13-rps", "kind": "project", "number": 55, "title": "Project 8: Rock-paper-scissors with statistics", "topic": "Functions, objects, random choices and running win/loss tallies", "published": false }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "intermediate",
+      "name": "Level 2: Intermediate JavaScript",
+      "short": "Intermediate",
+      "objective": "Develop professional JavaScript engineering skills by mastering scope, closures, the prototype system, asynchronous programming, the DOM and modern ES6+ features.",
+      "completion": [
+        "Explain scope chains, closures and the Temporal Dead Zone",
+        "Use prototypes and ES6 classes correctly",
+        "Apply call/apply/bind and understand all this binding rules",
+        "Write and consume Promises and async/await",
+        "Build event-driven DOM UIs with delegation and localStorage",
+        "Structure projects with ES modules",
+        "Apply functional programming patterns",
+        "Implement custom iterables and generators"
+      ],
+      "modules": [
+        {
+          "id": "m14",
+          "number": 14,
+          "title": "Advanced Functions",
+          "summary": "Closures, currying, partial application, composition, chaining and callback hell.",
+          "topicCount": 14,
+          "projectCount": 0,
+          "plannedLessons": 4,
+          "items": [
+            { "id": "m14-overview", "kind": "overview", "number": 0, "title": "Module 14: Advanced Functions", "topic": "What Module 14 covers, in what order, and how to practise", "published": false },
+            { "id": "m14-closures-basics", "kind": "lesson", "number": 56, "title": "Closures: counters, partial application and the module pattern", "topic": "Closure lifecycle, private state, partial application and revealing module", "published": false },
+            { "id": "m14-currying-composition", "kind": "lesson", "number": 57, "title": "Currying, composition and pipe", "topic": "Transforming arities, compose/pipe utilities and referential transparency", "published": false },
+            { "id": "m14-callbacks-and-hof", "kind": "lesson", "number": 58, "title": "Higher-order functions and callback hell", "topic": "Functions returning functions, callback nesting problems and why async exists", "published": false },
+            { "id": "m14-review", "kind": "review", "number": 0, "title": "Module 14 review: function toolkit", "topic": "Recap, FunctionToolkit mini project, real-world case and 15-question quiz", "published": false },
+            { "id": "m14-interview", "kind": "interview", "number": 0, "title": "Module 14 interview questions", "topic": "Q&A on closures, currying, composition and higher-order functions", "published": false }
+          ]
+        },
+        {
+          "id": "m15",
+          "number": 15,
+          "title": "Scope, Hoisting and the Temporal Dead Zone",
+          "summary": "Lexical scope chain, var vs let/const hoisting, TDZ errors and the with/eval scope hazards.",
+          "topicCount": 14,
+          "projectCount": 0,
+          "plannedLessons": 4,
+          "items": [
+            { "id": "m15-overview", "kind": "overview", "number": 0, "title": "Module 15: Scope, Hoisting and the Temporal Dead Zone", "topic": "What Module 15 covers, in what order, and how to practise", "published": false },
+            { "id": "m15-scope-chain", "kind": "lesson", "number": 59, "title": "Lexical scope, scope chain and shadowing", "topic": "Global, function and block scope; scope chain lookup and variable shadowing", "published": false },
+            { "id": "m15-hoisting", "kind": "lesson", "number": 60, "title": "var hoisting and function declaration hoisting", "topic": "What hoisting really does, declaration vs initialization and common traps", "published": false },
+            { "id": "m15-tdz", "kind": "lesson", "number": 61, "title": "The Temporal Dead Zone and block scope", "topic": "let/const TDZ errors, loop let capture, module scope and class body scope", "published": false },
+            { "id": "m15-eval-and-with", "kind": "lesson", "number": 62, "title": "eval, with and dynamic scope hazards", "topic": "Why with is forbidden, eval scope and performance penalties, safer alternatives", "published": false },
+            { "id": "m15-review", "kind": "review", "number": 0, "title": "Module 15 review: scope detective", "topic": "Recap, ScopeDetective mini project, real-world case and 15-question quiz", "published": false },
+            { "id": "m15-interview", "kind": "interview", "number": 0, "title": "Module 15 interview questions", "topic": "Q&A on scope chains, hoisting and the Temporal Dead Zone", "published": false }
+          ]
+        },
+        {
+          "id": "m16",
+          "number": 16,
+          "title": "Closures",
+          "summary": "Closure mechanics, private state, module pattern, closure in loops and memory considerations.",
+          "topicCount": 13,
+          "projectCount": 0,
+          "plannedLessons": 4,
+          "items": [
+            { "id": "m16-overview", "kind": "overview", "number": 0, "title": "Module 16: Closures", "topic": "What Module 16 covers, in what order, and how to practise", "published": false },
+            { "id": "m16-mechanics", "kind": "lesson", "number": 63, "title": "Closure mechanics and lexical environment lifetime", "topic": "[[Environment]] slot, reference retention, GC implications and private state", "published": false },
+            { "id": "m16-module-pattern", "kind": "lesson", "number": 64, "title": "Module pattern and revealing module pattern", "topic": "IIFE-based modules, factory functions vs classes for encapsulation", "published": false },
+            { "id": "m16-loops-and-async", "kind": "lesson", "number": 65, "title": "Closures in loops and asynchronous code", "topic": "Classic var loop trap, fix with let and IIFE, closures in event listeners", "published": false },
+            { "id": "m16-review", "kind": "review", "number": 0, "title": "Module 16 review: counter factory", "topic": "Recap, CounterFactory mini project, real-world case and 15-question quiz", "published": false },
+            { "id": "m16-interview", "kind": "interview", "number": 0, "title": "Module 16 interview questions", "topic": "Q&A on closure mechanics, the loop trap and memory leak risks", "published": false }
+          ]
+        },
+        {
+          "id": "m17",
+          "number": 17,
+          "title": "The this Keyword",
+          "summary": "Global this, method this, constructor this, call/apply/bind, arrow functions and binding loss.",
+          "topicCount": 14,
+          "projectCount": 0,
+          "plannedLessons": 4,
+          "items": [
+            { "id": "m17-overview", "kind": "overview", "number": 0, "title": "Module 17: The this Keyword", "topic": "What Module 17 covers, in what order, and how to practise", "published": false },
+            { "id": "m17-binding-rules", "kind": "lesson", "number": 66, "title": "The four this binding rules", "topic": "Default, implicit, new and explicit binding — and which wins", "published": false },
+            { "id": "m17-call-apply-bind", "kind": "lesson", "number": 67, "title": "call(), apply() and bind()", "topic": "Explicit binding, partial application with bind and hard-binding patterns", "published": false },
+            { "id": "m17-arrow-and-class", "kind": "lesson", "number": 68, "title": "Arrow functions and class method this", "topic": "Lexical this in arrows, this in class bodies and losing this in callbacks", "published": false },
+            { "id": "m17-review", "kind": "review", "number": 0, "title": "Module 17 review: binding detective", "topic": "Recap, BindingDetective mini project, real-world case and 15-question quiz", "published": false },
+            { "id": "m17-interview", "kind": "interview", "number": 0, "title": "Module 17 interview questions", "topic": "Q&A on binding rules, call/apply/bind and arrow function this", "published": false }
+          ]
+        },
+        {
+          "id": "m18",
+          "number": 18,
+          "title": "Prototypes and Inheritance",
+          "summary": "Prototype chain, [[Prototype]], Object.create, constructor functions and instanceof.",
+          "topicCount": 15,
+          "projectCount": 0,
+          "plannedLessons": 5,
+          "items": [
+            { "id": "m18-overview", "kind": "overview", "number": 0, "title": "Module 18: Prototypes and Inheritance", "topic": "What Module 18 covers, in what order, and how to practise", "published": false },
+            { "id": "m18-prototype-chain", "kind": "lesson", "number": 69, "title": "The prototype chain and property lookup", "topic": "[[Prototype]] vs .prototype, Object.getPrototypeOf and property shadowing", "published": false },
+            { "id": "m18-object-create", "kind": "lesson", "number": 70, "title": "Object.create and prototypal inheritance", "topic": "Object.create(), prototype chain setup and delegation vs classical inheritance", "published": false },
+            { "id": "m18-constructor-functions", "kind": "lesson", "number": 71, "title": "Constructor functions and new", "topic": "new binding, .prototype property, instanceof and hasOwnProperty", "published": false },
+            { "id": "m18-mixin-and-pollution", "kind": "lesson", "number": 72, "title": "Mixins and prototype pollution risks", "topic": "Mixin patterns, prototype pollution attacks and Object.create(null) for safe maps", "published": false },
+            { "id": "m18-review", "kind": "review", "number": 0, "title": "Module 18 review: prototypal shape hierarchy", "topic": "Recap, ShapeHierarchy mini project, real-world case and 15-question quiz", "published": false },
+            { "id": "m18-interview", "kind": "interview", "number": 0, "title": "Module 18 interview questions", "topic": "Q&A on prototype chains, Object.create and constructor functions", "published": false }
+          ]
+        },
+        {
+          "id": "m19",
+          "number": 19,
+          "title": "Object-Oriented JavaScript (ES6 Classes)",
+          "summary": "class syntax, private fields, static members, extends, super, mixins and factory comparisons.",
+          "topicCount": 16,
+          "projectCount": 0,
+          "plannedLessons": 5,
+          "items": [
+            { "id": "m19-overview", "kind": "overview", "number": 0, "title": "Module 19: Object-Oriented JavaScript (ES6 Classes)", "topic": "What Module 19 covers, in what order, and how to practise", "published": false },
+            { "id": "m19-class-basics", "kind": "lesson", "number": 73, "title": "Class declarations, constructors and instance fields", "topic": "class syntax, constructor(), instance fields, getters and setters", "published": false },
+            { "id": "m19-private-and-static", "kind": "lesson", "number": 74, "title": "Private fields, private methods and static members", "topic": "#field syntax, private methods, static fields and static methods", "published": false },
+            { "id": "m19-extends-and-super", "kind": "lesson", "number": 75, "title": "Inheritance: extends and super", "topic": "Extending classes, super() in constructors and methods, overriding and instanceof", "published": false },
+            { "id": "m19-mixins-and-factories", "kind": "lesson", "number": 76, "title": "Mixins and classes vs factory functions", "topic": "Class expression mixins, composition pattern and when factories beat classes", "published": false },
+            { "id": "m19-review", "kind": "review", "number": 0, "title": "Module 19 review: bank account hierarchy", "topic": "Recap, BankAccount mini project, real-world case and 15-question quiz", "published": false },
+            { "id": "m19-interview", "kind": "interview", "number": 0, "title": "Module 19 interview questions", "topic": "Q&A on class syntax, private fields, extends and super", "published": false }
+          ]
+        },
+        {
+          "id": "m20",
+          "number": 20,
+          "title": "Advanced Arrays and Objects",
+          "summary": "Typed arrays, structuredClone, groupBy, freeze/seal, Symbols as keys and deep descriptors.",
+          "topicCount": 15,
+          "projectCount": 0,
+          "plannedLessons": 5,
+          "items": [
+            { "id": "m20-overview", "kind": "overview", "number": 0, "title": "Module 20: Advanced Arrays and Objects", "topic": "What Module 20 covers, in what order, and how to practise", "published": false },
+            { "id": "m20-copy-and-clone", "kind": "lesson", "number": 77, "title": "Shallow copy, deep clone and structuredClone", "topic": "Spread vs Object.assign, JSON round-trip pitfalls and structuredClone", "published": false },
+            { "id": "m20-freeze-seal", "kind": "lesson", "number": 78, "title": "Object.freeze, seal and preventExtensions", "topic": "Locking objects at different levels and when each is appropriate", "published": false },
+            { "id": "m20-typed-arrays", "kind": "lesson", "number": 79, "title": "Typed arrays and ArrayBuffer", "topic": "Int8Array through Float64Array, ArrayBuffer, DataView and use cases", "published": false },
+            { "id": "m20-symbols-and-groupby", "kind": "lesson", "number": 80, "title": "Symbols as keys, groupBy and Object.fromEntries", "topic": "Symbol property keys, Object.getOwnPropertySymbols, Object.groupBy and Map.groupBy", "published": false },
+            { "id": "m20-review", "kind": "review", "number": 0, "title": "Module 20 review: immutable config store", "topic": "Recap, ConfigStore mini project, real-world case and 15-question quiz", "published": false },
+            { "id": "m20-interview", "kind": "interview", "number": 0, "title": "Module 20 interview questions", "topic": "Q&A on deep copy, freeze, typed arrays and Symbol property keys", "published": false }
+          ]
+        },
+        {
+          "id": "m21",
+          "number": 21,
+          "title": "Functional Programming",
+          "summary": "Immutability, pure functions, pipelines, currying, transducers and declarative patterns.",
+          "topicCount": 15,
+          "projectCount": 0,
+          "plannedLessons": 5,
+          "items": [
+            { "id": "m21-overview", "kind": "overview", "number": 0, "title": "Module 21: Functional Programming", "topic": "What Module 21 covers, in what order, and how to practise", "published": false },
+            { "id": "m21-purity-immutability", "kind": "lesson", "number": 81, "title": "Pure functions and immutability", "topic": "Side-effect isolation, referential transparency and persistent data structures", "published": false },
+            { "id": "m21-pipelines", "kind": "lesson", "number": 82, "title": "Pipelines and array method chaining", "topic": "Method chains, compose/pipe utilities and functor pattern with map", "published": false },
+            { "id": "m21-currying-and-pointfree", "kind": "lesson", "number": 83, "title": "Currying, partial application and point-free style", "topic": "Data-last vs data-first APIs, partial application and point-free composition", "published": false },
+            { "id": "m21-recursion", "kind": "lesson", "number": 84, "title": "Recursion and tail call optimisation", "topic": "Recursive algorithms, TCO status in JS engines and iterative alternatives", "published": false },
+            { "id": "m21-review", "kind": "review", "number": 0, "title": "Module 21 review: functional data transformer", "topic": "Recap, DataTransformer mini project, real-world case and 15-question quiz", "published": false },
+            { "id": "m21-interview", "kind": "interview", "number": 0, "title": "Module 21 interview questions", "topic": "Q&A on pure functions, immutability, pipelines and currying", "published": false }
+          ]
+        },
+        {
+          "id": "m22",
+          "number": 22,
+          "title": "JavaScript Iterators",
+          "summary": "Iterable and iterator protocols, Symbol.iterator, custom iterables and ES2025 iterator helpers.",
+          "topicCount": 10,
+          "projectCount": 0,
+          "plannedLessons": 3,
+          "items": [
+            { "id": "m22-overview", "kind": "overview", "number": 0, "title": "Module 22: JavaScript Iterators", "topic": "What Module 22 covers, in what order, and how to practise", "published": false },
+            { "id": "m22-protocol", "kind": "lesson", "number": 85, "title": "The iteration protocol and Symbol.iterator", "topic": "Iterable vs iterator, Symbol.iterator, for-of integration and spread with iterables", "published": false },
+            { "id": "m22-custom-iterables", "kind": "lesson", "number": 86, "title": "Custom iterables and infinite sequences", "topic": "Making objects iterable, lazy sequences and ES2025 iterator helpers", "published": false },
+            { "id": "m22-review", "kind": "review", "number": 0, "title": "Module 22 review: lazy range iterable", "topic": "Recap, LazyRange mini project, real-world case and 15-question quiz", "published": false },
+            { "id": "m22-interview", "kind": "interview", "number": 0, "title": "Module 22 interview questions", "topic": "Q&A on iteration protocol, Symbol.iterator and custom iterables", "published": false }
+          ]
+        },
+        {
+          "id": "m23",
+          "number": 23,
+          "title": "Generators",
+          "summary": "Generator functions, yield, two-way communication, pipelines, delegation and state machines.",
+          "topicCount": 13,
+          "projectCount": 0,
+          "plannedLessons": 4,
+          "items": [
+            { "id": "m23-overview", "kind": "overview", "number": 0, "title": "Module 23: Generators", "topic": "What Module 23 covers, in what order, and how to practise", "published": false },
+            { "id": "m23-basics", "kind": "lesson", "number": 87, "title": "Generator functions, yield and lifecycle", "topic": "function*, yield, iterator interface, next(value) and generator state", "published": false },
+            { "id": "m23-delegation-and-pipelines", "kind": "lesson", "number": 88, "title": "yield*, delegation and lazy pipelines", "topic": "Delegating with yield*, infinite generators and data pipeline patterns", "published": false },
+            { "id": "m23-state-machines", "kind": "lesson", "number": 89, "title": "Generators for state machines and async foundations", "topic": "State machine pattern, cooperative yielding and historical role in async", "published": false },
+            { "id": "m23-review", "kind": "review", "number": 0, "title": "Module 23 review: infinite Fibonacci generator", "topic": "Recap, FibGenerator mini project, real-world case and 15-question quiz", "published": false },
+            { "id": "m23-interview", "kind": "interview", "number": 0, "title": "Module 23 interview questions", "topic": "Q&A on generators, yield, next(value) and pipeline patterns", "published": false }
+          ]
+        },
+        {
+          "id": "m24",
+          "number": 24,
+          "title": "ES6 Modules",
+          "summary": "import/export, dynamic import, live bindings, circular deps, module phases and import maps.",
+          "topicCount": 14,
+          "projectCount": 0,
+          "plannedLessons": 4,
+          "items": [
+            { "id": "m24-overview", "kind": "overview", "number": 0, "title": "Module 24: ES6 Modules", "topic": "What Module 24 covers, in what order, and how to practise", "published": false },
+            { "id": "m24-syntax", "kind": "lesson", "number": 90, "title": "Named exports, default exports and re-exports", "topic": "import/export syntax, named vs default, re-exporting and barrel files", "published": false },
+            { "id": "m24-dynamic-and-phases", "kind": "lesson", "number": 91, "title": "Dynamic import, module phases and circular deps", "topic": "import(), top-level await, parse/link/evaluate phases and live binding semantics", "published": false },
+            { "id": "m24-import-maps-and-patterns", "kind": "lesson", "number": 92, "title": "Import maps, module caching and project structure", "topic": "Import maps, ESM/CJS interop, tree shaking concept and multi-module projects", "published": false },
+            { "id": "m24-review", "kind": "review", "number": 0, "title": "Module 24 review: modular utility library", "topic": "Recap, UtilLibrary mini project, real-world case and 15-question quiz", "published": false },
+            { "id": "m24-interview", "kind": "interview", "number": 0, "title": "Module 24 interview questions", "topic": "Q&A on ESM syntax, live bindings, dynamic import and circular dependencies", "published": false }
+          ]
+        },
+        {
+          "id": "m25",
+          "number": 25,
+          "title": "Asynchronous JavaScript — Callbacks, Promises and async/await",
+          "summary": "Event loop overview, Promises, async/await, error handling and Promise combinators.",
+          "topicCount": 19,
+          "projectCount": 0,
+          "plannedLessons": 6,
+          "items": [
+            { "id": "m25-overview", "kind": "overview", "number": 0, "title": "Module 25: Asynchronous JavaScript", "topic": "What Module 25 covers, in what order, and how to practise", "published": false },
+            { "id": "m25-event-loop", "kind": "lesson", "number": 93, "title": "The event loop, call stack and queues", "topic": "Task queue, microtask queue, setTimeout vs Promise resolution order", "published": false },
+            { "id": "m25-promises", "kind": "lesson", "number": 94, "title": "Promises: creation, states and chaining", "topic": "new Promise(), pending/fulfilled/rejected, then/catch/finally chains", "published": false },
+            { "id": "m25-combinators", "kind": "lesson", "number": 95, "title": "Promise combinators: all, race, any and allSettled", "topic": "Parallel async workflows, partial failure handling and combinators comparison", "published": false },
+            { "id": "m25-async-await", "kind": "lesson", "number": 96, "title": "async/await and sequential vs parallel patterns", "topic": "async functions, await, error handling and when to use Promise.all with await", "published": false },
+            { "id": "m25-cancellation", "kind": "lesson", "number": 97, "title": "Cancellation, top-level await and async iteration", "topic": "AbortController, AbortSignal, top-level await and for-await-of basics", "published": false },
+            { "id": "m25-review", "kind": "review", "number": 0, "title": "Module 25 review: async task queue", "topic": "Recap, AsyncQueue mini project, real-world case and 15-question quiz", "published": false },
+            { "id": "m25-interview", "kind": "interview", "number": 0, "title": "Module 25 interview questions", "topic": "Q&A on the event loop, Promises, async/await and combinators", "published": false }
+          ]
+        },
+        {
+          "id": "m26",
+          "number": 26,
+          "title": "Event Loop and Concurrency",
+          "summary": "HTML event loop spec, rendering, microtasks, scheduler APIs, debounce and throttle.",
+          "topicCount": 14,
+          "projectCount": 0,
+          "plannedLessons": 4,
+          "items": [
+            { "id": "m26-overview", "kind": "overview", "number": 0, "title": "Module 26: Event Loop and Concurrency", "topic": "What Module 26 covers, in what order, and how to practise", "published": false },
+            { "id": "m26-tasks-and-microtasks", "kind": "lesson", "number": 98, "title": "Tasks, microtasks and rendering frames", "topic": "Macrotask vs microtask queue, queueMicrotask, MutationObserver, rAF ordering", "published": false },
+            { "id": "m26-blocking-and-longtask", "kind": "lesson", "number": 99, "title": "Blocking the event loop and long-task detection", "topic": "Long tasks, PerformanceObserver longtask, scheduler.yield and postTask", "published": false },
+            { "id": "m26-debounce-throttle", "kind": "lesson", "number": 100, "title": "Debounce, throttle and async concurrency patterns", "topic": "Debounce and throttle implementations, producer-consumer and MessageChannel", "published": false },
+            { "id": "m26-review", "kind": "review", "number": 0, "title": "Module 26 review: scheduler utility", "topic": "Recap, Scheduler mini project, real-world case and 15-question quiz", "published": false },
+            { "id": "m26-interview", "kind": "interview", "number": 0, "title": "Module 26 interview questions", "topic": "Q&A on tasks vs microtasks, event loop blocking and debounce/throttle", "published": false }
+          ]
+        },
+        {
+          "id": "m27",
+          "number": 27,
+          "title": "DOM Fundamentals",
+          "summary": "DOM tree, selecting and traversing elements, creating/inserting/removing nodes and styling.",
+          "topicCount": 14,
+          "projectCount": 0,
+          "plannedLessons": 4,
+          "items": [
+            { "id": "m27-overview", "kind": "overview", "number": 0, "title": "Module 27: DOM Fundamentals", "topic": "What Module 27 covers, in what order, and how to practise", "published": false },
+            { "id": "m27-selecting-traversing", "kind": "lesson", "number": 101, "title": "Selecting and traversing the DOM", "topic": "querySelector, querySelectorAll, getElementById, parentElement, children", "published": false, "verify": false, "reason": "Requires a browser DOM; cannot run in Node.js." },
+            { "id": "m27-creating-and-modifying", "kind": "lesson", "number": 102, "title": "Creating, inserting and modifying elements", "topic": "createElement, append, insertAdjacentHTML, textContent, innerHTML, attributes", "published": false, "verify": false, "reason": "Requires a browser DOM; cannot run in Node.js." },
+            { "id": "m27-styles-and-layout", "kind": "lesson", "number": 103, "title": "Styles, classes and element dimensions", "topic": "classList, style property, getBoundingClientRect and dataset", "published": false, "verify": false, "reason": "Requires a browser DOM; cannot run in Node.js." },
+            { "id": "m27-review", "kind": "review", "number": 0, "title": "Module 27 review: DOM builder", "topic": "Recap, DOMBuilder mini project, real-world case and 15-question quiz", "published": false },
+            { "id": "m27-interview", "kind": "interview", "number": 0, "title": "Module 27 interview questions", "topic": "Q&A on DOM selection, traversal, createElement and classList", "published": false }
+          ]
+        },
+        {
+          "id": "m28",
+          "number": 28,
+          "title": "Browser Events",
+          "summary": "addEventListener, event object, bubbling/capturing, delegation, custom events and Observers.",
+          "topicCount": 15,
+          "projectCount": 0,
+          "plannedLessons": 5,
+          "items": [
+            { "id": "m28-overview", "kind": "overview", "number": 0, "title": "Module 28: Browser Events", "topic": "What Module 28 covers, in what order, and how to practise", "published": false },
+            { "id": "m28-event-model", "kind": "lesson", "number": 104, "title": "The event model: addEventListener and the Event object", "topic": "addEventListener, removeEventListener, event types and the Event object properties", "published": false, "verify": false, "reason": "Requires a browser DOM; cannot run in Node.js." },
+            { "id": "m28-bubbling-and-delegation", "kind": "lesson", "number": 105, "title": "Event bubbling, capturing and delegation", "topic": "Propagation phases, stopPropagation, event delegation pattern and preventDefault", "published": false, "verify": false, "reason": "Requires a browser DOM; cannot run in Node.js." },
+            { "id": "m28-custom-events", "kind": "lesson", "number": 106, "title": "Custom events, passive listeners and options", "topic": "CustomEvent, dispatchEvent, once, passive and AbortSignal listener cleanup", "published": false, "verify": false, "reason": "Requires a browser DOM; cannot run in Node.js." },
+            { "id": "m28-observers", "kind": "lesson", "number": 107, "title": "IntersectionObserver and MutationObserver", "topic": "Lazy loading with IntersectionObserver and DOM change tracking with MutationObserver", "published": false, "verify": false, "reason": "Requires a browser DOM; cannot run in Node.js." },
+            { "id": "m28-review", "kind": "review", "number": 0, "title": "Module 28 review: event-driven todo", "topic": "Recap, EventTodo mini project, real-world case and 15-question quiz", "published": false },
+            { "id": "m28-interview", "kind": "interview", "number": 0, "title": "Module 28 interview questions", "topic": "Q&A on bubbling, delegation, custom events and passive listeners", "published": false }
+          ]
+        },
+        {
+          "id": "m29",
+          "number": 29,
+          "title": "Browser Storage and APIs",
+          "summary": "localStorage, cookies, Fetch API, FormData, Blob, URL, History and Web Share.",
+          "topicCount": 16,
+          "projectCount": 0,
+          "plannedLessons": 5,
+          "items": [
+            { "id": "m29-overview", "kind": "overview", "number": 0, "title": "Module 29: Browser Storage and APIs", "topic": "What Module 29 covers, in what order, and how to practise", "published": false },
+            { "id": "m29-storage", "kind": "lesson", "number": 108, "title": "localStorage, sessionStorage and cookies", "topic": "Web Storage API, storage events, cookie attributes and secure vs HTTP-only", "published": false, "verify": false, "reason": "Requires a browser environment; cannot run in Node.js." },
+            { "id": "m29-fetch", "kind": "lesson", "number": 109, "title": "Fetch API: requests, responses and error handling", "topic": "fetch(), Request, Response, Headers, json()/text()/blob() and network errors", "published": false, "verify": false, "reason": "Requires a browser or network access; cannot run in sandboxed Node.js." },
+            { "id": "m29-formdata-blob", "kind": "lesson", "number": 110, "title": "FormData, Blob, File and URL", "topic": "FormData, Blob, File, FileReader, URL, URLSearchParams and AbortController", "published": false, "verify": false, "reason": "Requires a browser environment; cannot run in Node.js." },
+            { "id": "m29-history-and-share", "kind": "lesson", "number": 111, "title": "History API, Location and Web Share", "topic": "pushState, replaceState, popstate, Location API, Web Share and online/offline", "published": false, "verify": false, "reason": "Requires a browser environment; cannot run in Node.js." },
+            { "id": "m29-review", "kind": "review", "number": 0, "title": "Module 29 review: persistent notes app", "topic": "Recap, PersistentNotes mini project, real-world case and 15-question quiz", "published": false },
+            { "id": "m29-interview", "kind": "interview", "number": 0, "title": "Module 29 interview questions", "topic": "Q&A on localStorage vs cookies, fetch error handling and URL/History APIs", "published": false }
+          ]
+        },
+        {
+          "id": "m30",
+          "number": 30,
+          "title": "Intermediate JavaScript Projects",
+          "summary": "Eight DOM and async projects applying all Level 2 skills.",
+          "topicCount": 0,
+          "projectCount": 8,
+          "plannedLessons": 8,
+          "items": [
+            { "id": "m30-overview", "kind": "overview", "number": 0, "title": "Module 30: Intermediate JavaScript Projects", "topic": "Eight projects that reinforce every Level 2 concept", "published": false },
+            { "id": "m30-todo-app", "kind": "project", "number": 112, "title": "Project 1: DOM to-do app with localStorage persistence", "topic": "DOM manipulation, event delegation and localStorage", "published": false },
+            { "id": "m30-weather-dashboard", "kind": "project", "number": 113, "title": "Project 2: Weather dashboard with Fetch and DOM", "topic": "Fetch API, async/await, error handling and DOM rendering", "published": false },
+            { "id": "m30-infinite-scroll", "kind": "project", "number": 114, "title": "Project 3: Infinite scroll image gallery", "topic": "IntersectionObserver, dynamic DOM insertion and fetch pagination", "published": false },
+            { "id": "m30-live-search", "kind": "project", "number": 115, "title": "Project 4: Debounced live-search UI", "topic": "Debounce, Fetch, DOM updates and keyboard events", "published": false },
+            { "id": "m30-task-board", "kind": "project", "number": 116, "title": "Project 5: Drag-and-drop task board", "topic": "Pointer/drag events, DOM manipulation and localStorage state", "published": false },
+            { "id": "m30-async-queue", "kind": "project", "number": 117, "title": "Project 6: Custom Promise-based async queue", "topic": "Promises, concurrency control and queue data structure", "published": false },
+            { "id": "m30-event-emitter", "kind": "project", "number": 118, "title": "Project 7: Modular event-emitter library", "topic": "ES modules, closures and the observer pattern", "published": false },
+            { "id": "m30-util-library", "kind": "project", "number": 119, "title": "Project 8: ES module utility library with unit tests", "topic": "ES modules, node:test, assert and test-first development", "published": false }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "advanced",
+      "name": "Level 3: Advanced JavaScript",
+      "short": "Advanced",
+      "objective": "Master JavaScript engine internals, memory management, the prototype system at depth, advanced concurrency, Web Workers, performance engineering, security, testing and software design patterns.",
+      "completion": [
+        "Explain V8 compilation pipeline, hidden classes and deoptimisation",
+        "Reason about the GC heap, detect memory leaks and prevent them",
+        "Understand all Proxy traps and use Reflect correctly",
+        "Write, optimise and profile event-loop-friendly code",
+        "Build concurrent applications with Web Workers, SharedArrayBuffer and Atomics",
+        "Apply security hardening including CSP, Trusted Types and prototype freezing",
+        "Use advanced regex features and all well-known Symbols",
+        "Write tests with node:test and debug effectively with DevTools"
+      ],
+      "modules": [
+        {
+          "id": "m31",
+          "number": 31,
+          "title": "JavaScript Engine Internals and Execution Context",
+          "summary": "V8 pipeline, Ignition/TurboFan, hidden classes, inline caches, execution context model and environments.",
+          "topicCount": 15,
+          "projectCount": 0,
+          "plannedLessons": 5,
+          "items": [
+            { "id": "m31-overview", "kind": "overview", "number": 0, "title": "Module 31: JavaScript Engine Internals and Execution Context", "topic": "What Module 31 covers, in what order, and how to practise", "published": false },
+            { "id": "m31-v8-pipeline", "kind": "lesson", "number": 120, "title": "V8 parsing, Ignition bytecode and TurboFan JIT", "topic": "AST generation, bytecode compilation, optimistic JIT and deoptimisation triggers", "published": false },
+            { "id": "m31-hidden-classes", "kind": "lesson", "number": 121, "title": "Hidden classes, inline caches and shape stability", "topic": "Object shapes in V8, monomorphic vs polymorphic ICs and how to avoid deopt", "published": false },
+            { "id": "m31-execution-context", "kind": "lesson", "number": 122, "title": "Execution contexts, lexical environments and scope", "topic": "Global/function/eval contexts, environment records, [[Environment]] and closures in V8", "published": false },
+            { "id": "m31-realms-and-other-engines", "kind": "lesson", "number": 123, "title": "Realms, OSR and other engines", "topic": "Realm concept, on-stack replacement, Turboshaft/Maglev and SpiderMonkey/JSC notes", "published": false },
+            { "id": "m31-review", "kind": "review", "number": 0, "title": "Module 31 review: engine behaviour explorer", "topic": "Recap, EngineExplorer mini project, real-world case and 15-question quiz", "published": false },
+            { "id": "m31-interview", "kind": "interview", "number": 0, "title": "Module 31 interview questions", "topic": "Q&A on V8, hidden classes, inline caches and execution contexts", "published": false }
+          ]
+        },
+        {
+          "id": "m32",
+          "number": 32,
+          "title": "Memory Management",
+          "summary": "JS heap, mark-and-sweep, generational GC, WeakRef, FinalizationRegistry and leak detection.",
+          "topicCount": 15,
+          "projectCount": 0,
+          "plannedLessons": 5,
+          "items": [
+            { "id": "m32-overview", "kind": "overview", "number": 0, "title": "Module 32: Memory Management", "topic": "What Module 32 covers, in what order, and how to practise", "published": false },
+            { "id": "m32-gc-algorithm", "kind": "lesson", "number": 124, "title": "Mark-and-sweep and generational GC in V8", "topic": "Object allocation, young/old generation, Orinoco incremental GC and GC pauses", "published": false },
+            { "id": "m32-weakref", "kind": "lesson", "number": 125, "title": "WeakRef, FinalizationRegistry and weak collections", "topic": "WeakRef, FinalizationRegistry, WeakMap and WeakSet for cache-safe maps", "published": false },
+            { "id": "m32-leak-patterns", "kind": "lesson", "number": 126, "title": "Memory leak patterns and detection", "topic": "Detached DOM nodes, forgotten listeners, global accumulation and closure-retained refs", "published": false },
+            { "id": "m32-devtools-memory", "kind": "lesson", "number": 127, "title": "DevTools Memory tab: heap snapshots and timelines", "topic": "Heap snapshot workflow, allocation timeline, retention chains and SharedArrayBuffer", "published": false, "verify": false, "reason": "Requires Chrome DevTools and a live browser session; cannot run in Node.js." },
+            { "id": "m32-review", "kind": "review", "number": 0, "title": "Module 32 review: leak-free cache", "topic": "Recap, WeakCache mini project, real-world case and 15-question quiz", "published": false },
+            { "id": "m32-interview", "kind": "interview", "number": 0, "title": "Module 32 interview questions", "topic": "Q&A on GC algorithms, WeakRef and common memory leak patterns", "published": false }
+          ]
+        },
+        {
+          "id": "m33",
+          "number": 33,
+          "title": "Advanced Scope, Closures and WeakRefs",
+          "summary": "Closure internals in V8, deopt triggers, WeakRef caching patterns and async closure safety.",
+          "topicCount": 14,
+          "projectCount": 0,
+          "plannedLessons": 4,
+          "items": [
+            { "id": "m33-overview", "kind": "overview", "number": 0, "title": "Module 33: Advanced Scope, Closures and WeakRefs", "topic": "What Module 33 covers, in what order, and how to practise", "published": false },
+            { "id": "m33-closure-internals", "kind": "lesson", "number": 128, "title": "Closure internals in V8 and deoptimisation", "topic": "Context objects, closure deopt triggers, eval penalty and dynamic scope risks", "published": false },
+            { "id": "m33-weakref-caching", "kind": "lesson", "number": 129, "title": "WeakRef and FinalizationRegistry caching patterns", "topic": "Safe caching with WeakMap+WeakRef, FinalizationRegistry cleanup and observables", "published": false },
+            { "id": "m33-async-closures", "kind": "lesson", "number": 130, "title": "Advanced memoisation and closures in async code", "topic": "WeakMap-based memoisation, capturing async state safely and DI with closures", "published": false },
+            { "id": "m33-review", "kind": "review", "number": 0, "title": "Module 33 review: advanced memoiser", "topic": "Recap, AdvancedMemoiser mini project, real-world case and 15-question quiz", "published": false },
+            { "id": "m33-interview", "kind": "interview", "number": 0, "title": "Module 33 interview questions", "topic": "Q&A on closure deoptimisation, WeakRef patterns and async closure safety", "published": false }
+          ]
+        },
+        {
+          "id": "m34",
+          "number": 34,
+          "title": "Advanced Prototypes and Objects",
+          "summary": "Prototype perf, [[Get]]/[[Set]], species pattern, TypedArray hierarchy and brand checks.",
+          "topicCount": 14,
+          "projectCount": 0,
+          "plannedLessons": 4,
+          "items": [
+            { "id": "m34-overview", "kind": "overview", "number": 0, "title": "Module 34: Advanced Prototypes and Objects", "topic": "What Module 34 covers, in what order, and how to practise", "published": false },
+            { "id": "m34-chain-performance", "kind": "lesson", "number": 131, "title": "Prototype chain performance and hidden class stability", "topic": "Runtime prototype mutation costs, Object.create() patterns and null-prototype objects", "published": false },
+            { "id": "m34-descriptors-deep", "kind": "lesson", "number": 132, "title": "Deep property descriptors and Object locking", "topic": "Non-writable, non-configurable traps, freeze/seal/preventExtensions and get/set", "published": false },
+            { "id": "m34-species-and-brand", "kind": "lesson", "number": 133, "title": "Symbol.species, TypedArray hierarchy and brand checks", "topic": "Species pattern, Array subclassing, TypedArray chain and #field in obj check", "published": false },
+            { "id": "m34-review", "kind": "review", "number": 0, "title": "Module 34 review: brand-safe collection", "topic": "Recap, BrandSafeCollection mini project, real-world case and 15-question quiz", "published": false },
+            { "id": "m34-interview", "kind": "interview", "number": 0, "title": "Module 34 interview questions", "topic": "Q&A on prototype performance, descriptor flags, species and brand checks", "published": false }
+          ]
+        },
+        {
+          "id": "m35",
+          "number": 35,
+          "title": "Advanced Classes",
+          "summary": "Static blocks, decorators, auto-accessors, field initializer order and class vs factory.",
+          "topicCount": 13,
+          "projectCount": 0,
+          "plannedLessons": 4,
+          "items": [
+            { "id": "m35-overview", "kind": "overview", "number": 0, "title": "Module 35: Advanced Classes", "topic": "What Module 35 covers, in what order, and how to practise", "published": false },
+            { "id": "m35-static-blocks", "kind": "lesson", "number": 134, "title": "Static blocks, private static and field initializer order", "topic": "Static blocks, private static members and constructor vs field declaration timing", "published": false },
+            { "id": "m35-decorators", "kind": "lesson", "number": 135, "title": "Class decorators and auto-accessors (stage 3)", "topic": "Decorator semantics, @decorator syntax, auto-accessor fields and use cases", "published": false },
+            { "id": "m35-class-vs-factory", "kind": "lesson", "number": 136, "title": "Class vs factory function: tradeoffs and patterns", "topic": "Prototype overhead, monkey-patching risks, class expression scope and when factories win", "published": false },
+            { "id": "m35-review", "kind": "review", "number": 0, "title": "Module 35 review: decorated validator", "topic": "Recap, DecoratedValidator mini project, real-world case and 15-question quiz", "published": false },
+            { "id": "m35-interview", "kind": "interview", "number": 0, "title": "Module 35 interview questions", "topic": "Q&A on static blocks, class decorators and class vs factory tradeoffs", "published": false }
+          ]
+        },
+        {
+          "id": "m36",
+          "number": 36,
+          "title": "Advanced Promise Patterns and Async Engineering",
+          "summary": "Promise internals, async iteration, explicit resource management, AbortSignal and retry patterns.",
+          "topicCount": 15,
+          "projectCount": 0,
+          "plannedLessons": 5,
+          "items": [
+            { "id": "m36-overview", "kind": "overview", "number": 0, "title": "Module 36: Advanced Promise Patterns and Async Engineering", "topic": "What Module 36 covers, in what order, and how to practise", "published": false },
+            { "id": "m36-promise-internals", "kind": "lesson", "number": 137, "title": "Promise internals and microtask scheduling", "topic": "Microtask queue depth, unhandled rejection tracking, Promise.withResolvers()", "published": false },
+            { "id": "m36-async-iteration", "kind": "lesson", "number": 138, "title": "Async iteration and async generators", "topic": "for-await-of, Symbol.asyncIterator, async function* and streaming data", "published": false },
+            { "id": "m36-resource-management", "kind": "lesson", "number": 139, "title": "Explicit resource management: using and await using", "topic": "Symbol.dispose, Symbol.asyncDispose, using declarations and AsyncDisposableStack", "published": false },
+            { "id": "m36-abortsignal-retry", "kind": "lesson", "number": 140, "title": "AbortSignal, retry and async coordination", "topic": "AbortSignal.timeout(), retry with backoff, semaphore patterns and AggregateError", "published": false },
+            { "id": "m36-review", "kind": "review", "number": 0, "title": "Module 36 review: resilient fetcher", "topic": "Recap, ResilientFetcher mini project, real-world case and 15-question quiz", "published": false },
+            { "id": "m36-interview", "kind": "interview", "number": 0, "title": "Module 36 interview questions", "topic": "Q&A on microtask depth, async generators, using declarations and AbortSignal", "published": false }
+          ]
+        },
+        {
+          "id": "m37",
+          "number": 37,
+          "title": "Web Workers and Parallel Execution",
+          "summary": "Dedicated/Shared Workers, postMessage, Transferables, SharedArrayBuffer, Atomics and Service Workers.",
+          "topicCount": 15,
+          "projectCount": 0,
+          "plannedLessons": 5,
+          "items": [
+            { "id": "m37-overview", "kind": "overview", "number": 0, "title": "Module 37: Web Workers and Parallel Execution", "topic": "What Module 37 covers, in what order, and how to practise", "published": false },
+            { "id": "m37-worker-basics", "kind": "lesson", "number": 141, "title": "Dedicated Workers: postMessage and structured clone", "topic": "Worker lifecycle, postMessage, onmessage, structured clone algorithm and what can't be cloned", "published": false, "verify": false, "reason": "Requires a browser Worker API; cannot run in Node.js." },
+            { "id": "m37-transferables", "kind": "lesson", "number": 142, "title": "Transferable objects and SharedArrayBuffer", "topic": "ArrayBuffer transfer, MessagePort, OffscreenCanvas, SAB and COOP/COEP requirements", "published": false, "verify": false, "reason": "Requires a browser environment with cross-origin isolation; cannot run in Node.js." },
+            { "id": "m37-atomics", "kind": "lesson", "number": 143, "title": "Atomics and lock-free data structures", "topic": "Atomics.wait, notify, compareExchange, add and lock-free queue patterns", "published": false },
+            { "id": "m37-service-workers", "kind": "lesson", "number": 144, "title": "Service Workers: install, fetch and caching strategies", "topic": "SW lifecycle, cache-first and network-first strategies, background sync and push", "published": false, "verify": false, "reason": "Requires a browser Service Worker context; cannot run in Node.js." },
+            { "id": "m37-review", "kind": "review", "number": 0, "title": "Module 37 review: off-thread sorter", "topic": "Recap, OffThreadSorter mini project, real-world case and 15-question quiz", "published": false },
+            { "id": "m37-interview", "kind": "interview", "number": 0, "title": "Module 37 interview questions", "topic": "Q&A on Workers, postMessage, SAB, Atomics and Service Workers", "published": false }
+          ]
+        },
+        {
+          "id": "m38",
+          "number": 38,
+          "title": "JavaScript Performance",
+          "summary": "Performance API, rendering pipeline, layout thrash, profiling, long tasks and shape stability.",
+          "topicCount": 17,
+          "projectCount": 0,
+          "plannedLessons": 5,
+          "items": [
+            { "id": "m38-overview", "kind": "overview", "number": 0, "title": "Module 38: JavaScript Performance", "topic": "What Module 38 covers, in what order, and how to practise", "published": false },
+            { "id": "m38-measurement", "kind": "lesson", "number": 145, "title": "Measuring performance: Performance API and User Timing", "topic": "performance.now(), marks, measures and PerformanceObserver", "published": false },
+            { "id": "m38-rendering-pipeline", "kind": "lesson", "number": 146, "title": "Rendering pipeline, layout thrash and requestAnimationFrame", "topic": "Style/layout/paint/composite, read-then-write pattern, will-change and rAF", "published": false, "verify": false, "reason": "Requires a browser rendering pipeline; cannot run in Node.js." },
+            { "id": "m38-profiling", "kind": "lesson", "number": 147, "title": "CPU profiling, flame charts and long-task detection", "topic": "DevTools flame chart, bottom-up view, longtask PerformanceObserver and cooperative yielding", "published": false, "verify": false, "reason": "Requires Chrome DevTools; cannot run in Node.js." },
+            { "id": "m38-code-performance", "kind": "lesson", "number": 148, "title": "Code-level optimisation: shapes, strings and allocations", "topic": "Object shape stability, string optimisation, array method costs and GC pressure", "published": false },
+            { "id": "m38-review", "kind": "review", "number": 0, "title": "Module 38 review: performance profiler utility", "topic": "Recap, PerfProfiler mini project, real-world case and 15-question quiz", "published": false },
+            { "id": "m38-interview", "kind": "interview", "number": 0, "title": "Module 38 interview questions", "topic": "Q&A on Performance API, layout thrash, long tasks and GC pressure", "published": false }
+          ]
+        },
+        {
+          "id": "m39",
+          "number": 39,
+          "title": "JavaScript Security",
+          "summary": "XSS, CSRF, prototype pollution, CSP, Trusted Types, SubtleCrypto and secure storage.",
+          "topicCount": 16,
+          "projectCount": 0,
+          "plannedLessons": 5,
+          "items": [
+            { "id": "m39-overview", "kind": "overview", "number": 0, "title": "Module 39: JavaScript Security", "topic": "What Module 39 covers, in what order, and how to practise", "published": false },
+            { "id": "m39-xss", "kind": "lesson", "number": 149, "title": "XSS vectors and safe DOM APIs", "topic": "innerHTML vs textContent, eval family, CSP headers and Trusted Types API", "published": false, "verify": false, "reason": "CSP and Trusted Types require a browser context; cannot run in Node.js." },
+            { "id": "m39-prototype-pollution", "kind": "lesson", "number": 150, "title": "Prototype pollution and CSRF defences", "topic": "Pollution exploits, Object.freeze, null-prototype objects, CORS and SRI", "published": false },
+            { "id": "m39-secure-storage", "kind": "lesson", "number": 151, "title": "Secure storage, cookies and dependency security", "topic": "localStorage vs cookies, Secure/SameSite/HttpOnly, npm audit concepts", "published": false },
+            { "id": "m39-subtle-crypto", "kind": "lesson", "number": 152, "title": "SubtleCrypto: hashing, signing and encryption", "topic": "Web Crypto API: digest, sign/verify, encrypt/decrypt and key derivation", "published": false, "verify": false, "reason": "Requires a browser SubtleCrypto context; cannot run in Node.js." },
+            { "id": "m39-review", "kind": "review", "number": 0, "title": "Module 39 review: secure note storage", "topic": "Recap, SecureNotes mini project, real-world case and 15-question quiz", "published": false },
+            { "id": "m39-interview", "kind": "interview", "number": 0, "title": "Module 39 interview questions", "topic": "Q&A on XSS, CSP, prototype pollution, SubtleCrypto and secure cookies", "published": false }
+          ]
+        },
+        {
+          "id": "m40",
+          "number": 40,
+          "title": "Advanced Language Features",
+          "summary": "Advanced destructuring, tagged templates, advanced regex, well-known symbols and spec reading basics.",
+          "topicCount": 15,
+          "projectCount": 0,
+          "plannedLessons": 5,
+          "items": [
+            { "id": "m40-overview", "kind": "overview", "number": 0, "title": "Module 40: Advanced Language Features", "topic": "What Module 40 covers, in what order, and how to practise", "published": false },
+            { "id": "m40-destructuring", "kind": "lesson", "number": 153, "title": "Advanced destructuring and spread", "topic": "Nested, computed key, alias and rest in destructuring, comma operator, void and delete", "published": false },
+            { "id": "m40-tagged-templates", "kind": "lesson", "number": 154, "title": "Tagged template literals and String.raw", "topic": "Tag function signature, String.raw, cooked vs raw strings and practical tag patterns", "published": false },
+            { "id": "m40-advanced-regex", "kind": "lesson", "number": 155, "title": "Advanced regex: named captures, lookbehind and Unicode", "topic": "Named groups, lookbehind assertions, /s, /u, /v flags, indices /d and String.matchAll", "published": false },
+            { "id": "m40-spec-reading", "kind": "lesson", "number": 156, "title": "Reading the ECMAScript specification", "topic": "Abstract operations, [[internal slots]], algorithm notation and spec compliance", "published": false },
+            { "id": "m40-review", "kind": "review", "number": 0, "title": "Module 40 review: template engine", "topic": "Recap, TemplateEngine mini project, real-world case and 15-question quiz", "published": false },
+            { "id": "m40-interview", "kind": "interview", "number": 0, "title": "Module 40 interview questions", "topic": "Q&A on advanced destructuring, regex flags, tagged templates and spec notation", "published": false }
+          ]
+        },
+        {
+          "id": "m41",
+          "number": 41,
+          "title": "Metaprogramming — Proxy, Reflect and Symbols",
+          "summary": "Well-known Symbols, Reflect API, all Proxy traps, revocable Proxies and practical patterns.",
+          "topicCount": 15,
+          "projectCount": 0,
+          "plannedLessons": 5,
+          "items": [
+            { "id": "m41-overview", "kind": "overview", "number": 0, "title": "Module 41: Metaprogramming — Proxy, Reflect and Symbols", "topic": "What Module 41 covers, in what order, and how to practise", "published": false },
+            { "id": "m41-well-known-symbols", "kind": "lesson", "number": 157, "title": "Well-known Symbols and custom overrides", "topic": "Symbol.iterator, asyncIterator, toPrimitive, hasInstance, species, toStringTag and isConcatSpreadable", "published": false },
+            { "id": "m41-reflect", "kind": "lesson", "number": 158, "title": "The Reflect API", "topic": "Reflect.apply, construct, defineProperty, ownKeys and why Reflect mirrors [[internals]]", "published": false },
+            { "id": "m41-proxy-traps", "kind": "lesson", "number": 159, "title": "Proxy traps and revocable Proxies", "topic": "get, set, has, deleteProperty, apply, construct, ownKeys and getOwnPropertyDescriptor traps", "published": false },
+            { "id": "m41-proxy-patterns", "kind": "lesson", "number": 160, "title": "Proxy patterns: validation, observable and memoisation", "topic": "Validation proxy, reactive data proxy, transparent proxy and Proxy performance limits", "published": false },
+            { "id": "m41-review", "kind": "review", "number": 0, "title": "Module 41 review: reactive store", "topic": "Recap, ReactiveStore mini project, real-world case and 15-question quiz", "published": false },
+            { "id": "m41-interview", "kind": "interview", "number": 0, "title": "Module 41 interview questions", "topic": "Q&A on well-known Symbols, Reflect and Proxy traps", "published": false }
+          ]
+        },
+        {
+          "id": "m42",
+          "number": 42,
+          "title": "JavaScript Design Patterns and Architecture",
+          "summary": "Creational, structural and behavioural patterns, event-driven arch, pub/sub and plugin systems.",
+          "topicCount": 18,
+          "projectCount": 0,
+          "plannedLessons": 6,
+          "items": [
+            { "id": "m42-overview", "kind": "overview", "number": 0, "title": "Module 42: JavaScript Design Patterns and Architecture", "topic": "What Module 42 covers, in what order, and how to practise", "published": false },
+            { "id": "m42-creational", "kind": "lesson", "number": 161, "title": "Creational patterns: Factory, Singleton, Builder and Pool", "topic": "Factory functions, Singleton via module, Builder pattern and Object Pool", "published": false },
+            { "id": "m42-structural", "kind": "lesson", "number": 162, "title": "Structural patterns: Adapter, Decorator, Facade and Flyweight", "topic": "Adapter for legacy APIs, function/class decorators, Facade simplification, Flyweight sharing", "published": false },
+            { "id": "m42-behavioural", "kind": "lesson", "number": 163, "title": "Behavioural patterns: Observer, Command, Strategy and State", "topic": "Observer/pub-sub, Command queue, Strategy selection and State machine", "published": false },
+            { "id": "m42-architecture", "kind": "lesson", "number": 164, "title": "MVC/MVVM concepts, layered architecture and plugin systems", "topic": "Data/service/UI layers, component-based design, DI in plain JS and plugin architecture", "published": false },
+            { "id": "m42-review", "kind": "review", "number": 0, "title": "Module 42 review: plugin-extensible event bus", "topic": "Recap, PluginBus mini project, real-world case and 15-question quiz", "published": false },
+            { "id": "m42-interview", "kind": "interview", "number": 0, "title": "Module 42 interview questions", "topic": "Q&A on GoF patterns in JavaScript, event-driven arch and DI", "published": false }
+          ]
+        },
+        {
+          "id": "m43",
+          "number": 43,
+          "title": "Testing and Debugging",
+          "summary": "node:test, assert, mocking, async testing, coverage, DevTools debugging and test pyramid.",
+          "topicCount": 17,
+          "projectCount": 0,
+          "plannedLessons": 5,
+          "items": [
+            { "id": "m43-overview", "kind": "overview", "number": 0, "title": "Module 43: Testing and Debugging", "topic": "What Module 43 covers, in what order, and how to practise", "published": false },
+            { "id": "m43-node-test", "kind": "lesson", "number": 165, "title": "Unit testing with node:test and assert", "topic": "describe/it/test, assert module, lifecycle hooks and subtest API", "published": false },
+            { "id": "m43-mocking-and-async", "kind": "lesson", "number": 166, "title": "Mocking, stubs, spies and async test patterns", "topic": "mock.fn(), stub patterns, testing Promises and async functions", "published": false },
+            { "id": "m43-coverage-and-debugging", "kind": "lesson", "number": 167, "title": "Code coverage and DevTools debugging", "topic": "--experimental-test-coverage, DevTools Sources: breakpoints, watches, async stacks", "published": false, "verify": false, "reason": "Coverage flag and DevTools require a specific Node.js run context; examples are illustrative." },
+            { "id": "m43-review", "kind": "review", "number": 0, "title": "Module 43 review: tested data parser", "topic": "Recap, TestedParser mini project, real-world case and 15-question quiz", "published": false },
+            { "id": "m43-interview", "kind": "interview", "number": 0, "title": "Module 43 interview questions", "topic": "Q&A on node:test, mocking, async tests and test pyramid", "published": false }
+          ]
+        },
+        {
+          "id": "m44",
+          "number": 44,
+          "title": "Advanced JavaScript Projects",
+          "summary": "Ten deep-dive projects spanning engine, memory, Proxy, workers, security and design patterns.",
+          "topicCount": 0,
+          "projectCount": 10,
+          "plannedLessons": 10,
+          "items": [
+            { "id": "m44-overview", "kind": "overview", "number": 0, "title": "Module 44: Advanced JavaScript Projects", "topic": "Ten projects that reinforce every Level 3 concept", "published": false },
+            { "id": "m44-reactive-store", "kind": "project", "number": 168, "title": "Project 1: Reactive state management library (Proxy)", "topic": "Proxy traps, Reflect, subscriber notification and deep reactivity", "published": false },
+            { "id": "m44-promise-impl", "kind": "project", "number": 169, "title": "Project 2: Custom Promise/A+ implementation", "topic": "States, chaining, microtask scheduling and Promises/A+ spec compliance", "published": false },
+            { "id": "m44-virtual-dom", "kind": "project", "number": 170, "title": "Project 3: Virtual DOM diffing engine", "topic": "VDOM tree, diff algorithm, patch application and keyed reconciliation", "published": false },
+            { "id": "m44-observable-stream", "kind": "project", "number": 171, "title": "Project 4: Observable stream library with async generators", "topic": "Async iterables, back-pressure and operator chaining", "published": false },
+            { "id": "m44-kv-store", "kind": "project", "number": 172, "title": "Project 5: In-memory key-value store with TTL", "topic": "WeakRef, FinalizationRegistry, Map and TTL eviction", "published": false },
+            { "id": "m44-markdown-renderer", "kind": "project", "number": 173, "title": "Project 6: Browser-based Markdown renderer", "topic": "Regex parsing, Trusted Types for safe HTML injection and DOM building", "published": false },
+            { "id": "m44-worker-pipeline", "kind": "project", "number": 174, "title": "Project 7: Web Worker image processing pipeline", "topic": "Workers, Transferables, SharedArrayBuffer and Atomics coordination", "published": false },
+            { "id": "m44-plugin-event-system", "kind": "project", "number": 175, "title": "Project 8: Plugin-extensible event system", "topic": "Plugin architecture, middleware chain and Symbol-keyed private state", "published": false },
+            { "id": "m44-password-manager", "kind": "project", "number": 176, "title": "Project 9: Secure password manager UI (SubtleCrypto)", "topic": "Web Crypto API: key derivation, AES-GCM encryption and secure localStorage", "published": false },
+            { "id": "m44-module-registry", "kind": "project", "number": 177, "title": "Project 10: Lazy-loaded module registry", "topic": "Dynamic import(), WeakMap cache, Proxy gating and plugin lifecycle", "published": false }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "evolution",
+      "name": "Level 4: JavaScript and ECMAScript Evolution",
+      "short": "Evolution",
+      "objective": "Understand how JavaScript evolved, read the ECMAScript specification, navigate the TC39 process and reason about cross-browser compatibility and migration strategies.",
+      "completion": [
+        "Explain the pre-ES6 ecosystem and why ES2015 was a turning point",
+        "Name the key features introduced in each ECMAScript edition from ES6 to ES2025",
+        "Understand TC39 stages and follow a proposal through its lifecycle",
+        "Read abstract operations and internal slots in ECMA-262",
+        "Apply polyfilling and transpilation strategies for target environments",
+        "Make informed compatibility decisions using MDN and browserslist"
+      ],
+      "modules": [
+        {
+          "id": "m45",
+          "number": 45,
+          "title": "JavaScript Before ES6",
+          "summary": "ES3/ES5 foundations, var-only scope, pre-module patterns, callback async and the jQuery era.",
+          "topicCount": 14,
+          "projectCount": 0,
+          "plannedLessons": 4,
+          "items": [
+            { "id": "m45-overview", "kind": "overview", "number": 0, "title": "Module 45: JavaScript Before ES6", "topic": "What Module 45 covers, in what order, and how to practise", "published": false },
+            { "id": "m45-es3-es5", "kind": "lesson", "number": 178, "title": "ES3 and ES5: the foundation JavaScript ran on", "topic": "1999–2009 baseline, ES5 strict mode, Object.create and new APIs", "published": false },
+            { "id": "m45-pre-module-and-async", "kind": "lesson", "number": 179, "title": "Pre-module patterns, AMD, CommonJS and callback async", "topic": "IIFE namespacing, RequireJS, Node CommonJS, callback pyramid and Deferred objects", "published": false },
+            { "id": "m45-jquery-and-compat", "kind": "lesson", "number": 180, "title": "jQuery as abstraction, polyfilling and feature detection", "topic": "jQuery's historical role, Modernizr, polyfill.io and legacy IE considerations", "published": false },
+            { "id": "m45-review", "kind": "review", "number": 0, "title": "Module 45 review: ES5 patterns modernised", "topic": "Recap, ES5Moderniser mini project, real-world case and 15-question quiz", "published": false },
+            { "id": "m45-interview", "kind": "interview", "number": 0, "title": "Module 45 interview questions", "topic": "Q&A on pre-ES6 patterns, AMD vs CommonJS and callback hell", "published": false }
+          ]
+        },
+        {
+          "id": "m46",
+          "number": 46,
+          "title": "ES6 / ECMAScript 2015",
+          "summary": "The ES2015 turning point: all major features that redefined how JavaScript is written.",
+          "topicCount": 20,
+          "projectCount": 0,
+          "plannedLessons": 6,
+          "items": [
+            { "id": "m46-overview", "kind": "overview", "number": 0, "title": "Module 46: ES6 / ECMAScript 2015", "topic": "What Module 46 covers, in what order, and how to practise", "published": false },
+            { "id": "m46-syntax-features", "kind": "lesson", "number": 181, "title": "let, const, arrow functions and template literals", "topic": "Block scope, arrow conciseness, template strings and the ES2015 mindset shift", "published": false },
+            { "id": "m46-destructuring-spread", "kind": "lesson", "number": 182, "title": "Destructuring, default params, rest and spread", "topic": "Array and object destructuring, parameter defaults, ...rest and ...spread", "published": false },
+            { "id": "m46-classes-modules", "kind": "lesson", "number": 183, "title": "Classes and ES modules", "topic": "class syntax, extends, super, import/export and module design goals", "published": false },
+            { "id": "m46-promises-symbols", "kind": "lesson", "number": 184, "title": "Promises, Symbols, iterators and generators", "topic": "ES2015 Promise, Symbol, iteration protocol and generator functions", "published": false },
+            { "id": "m46-collections-proxy", "kind": "lesson", "number": 185, "title": "Map, Set, WeakMap, WeakSet, Proxy and Reflect", "topic": "New collection types and the first metaprogramming APIs", "published": false },
+            { "id": "m46-review", "kind": "review", "number": 0, "title": "Module 46 review: ES6 rewrite challenge", "topic": "Recap, ES6Rewrite mini project, real-world case and 15-question quiz", "published": false },
+            { "id": "m46-interview", "kind": "interview", "number": 0, "title": "Module 46 interview questions", "topic": "Q&A on ES2015 significance and all major features", "published": false }
+          ]
+        },
+        {
+          "id": "m47",
+          "number": 47,
+          "title": "ECMAScript 2016–2018",
+          "summary": "Array.includes, **, async/await, SharedArrayBuffer, object rest/spread and async iteration.",
+          "topicCount": 15,
+          "projectCount": 0,
+          "plannedLessons": 4,
+          "items": [
+            { "id": "m47-overview", "kind": "overview", "number": 0, "title": "Module 47: ECMAScript 2016–2018", "topic": "What Module 47 covers, in what order, and how to practise", "published": false },
+            { "id": "m47-es2016-2017", "kind": "lesson", "number": 186, "title": "ES2016 and ES2017: includes, ** and async/await", "topic": "Array.includes, exponentiation, async/await, padStart/padEnd and Object.entries/values", "published": false },
+            { "id": "m47-es2018", "kind": "lesson", "number": 187, "title": "ES2018: async iteration, rest/spread and regex advances", "topic": "for-await-of, async generators, object rest/spread, Promise.finally and regex named captures", "published": false },
+            { "id": "m47-sharedarraybuffer", "kind": "lesson", "number": 188, "title": "SharedArrayBuffer, Atomics and the Spectre saga", "topic": "SAB initial ship, Spectre removal, re-enabling and COOP/COEP requirements", "published": false },
+            { "id": "m47-review", "kind": "review", "number": 0, "title": "Module 47 review: ES2016-2018 feature quiz", "topic": "Recap, FeatureQuiz mini project, real-world case and 15-question quiz", "published": false },
+            { "id": "m47-interview", "kind": "interview", "number": 0, "title": "Module 47 interview questions", "topic": "Q&A on async/await significance, ES2017 and ES2018 features", "published": false }
+          ]
+        },
+        {
+          "id": "m48",
+          "number": 48,
+          "title": "ECMAScript 2019–2020",
+          "summary": "flat/flatMap, fromEntries, optional catch, BigInt, ??, ?., globalThis and dynamic import.",
+          "topicCount": 15,
+          "projectCount": 0,
+          "plannedLessons": 4,
+          "items": [
+            { "id": "m48-overview", "kind": "overview", "number": 0, "title": "Module 48: ECMAScript 2019–2020", "topic": "What Module 48 covers, in what order, and how to practise", "published": false },
+            { "id": "m48-es2019", "kind": "lesson", "number": 189, "title": "ES2019: flat, fromEntries, trimStart and optional catch", "topic": "Array.flat/flatMap, Object.fromEntries, String.trimStart/trimEnd and catch omission", "published": false },
+            { "id": "m48-es2020", "kind": "lesson", "number": 190, "title": "ES2020: ??, ?., BigInt, globalThis and dynamic import", "topic": "Nullish coalescing, optional chaining, BigInt, globalThis, matchAll and Promise.allSettled", "published": false },
+            { "id": "m48-for-in-and-json", "kind": "lesson", "number": 191, "title": "for-in ordering, numeric separators and JSON updates", "topic": "Guaranteed for-in order, numeric separator readability and well-formed JSON.stringify", "published": false },
+            { "id": "m48-review", "kind": "review", "number": 0, "title": "Module 48 review: ES2019-2020 migration", "topic": "Recap, CodeMigrator mini project, real-world case and 15-question quiz", "published": false },
+            { "id": "m48-interview", "kind": "interview", "number": 0, "title": "Module 48 interview questions", "topic": "Q&A on nullish coalescing, optional chaining, BigInt and dynamic import", "published": false }
+          ]
+        },
+        {
+          "id": "m49",
+          "number": 49,
+          "title": "ECMAScript 2021–2022",
+          "summary": "Logical assignment, replaceAll, WeakRef, class private fields, at(), Object.hasOwn and top-level await.",
+          "topicCount": 16,
+          "projectCount": 0,
+          "plannedLessons": 5,
+          "items": [
+            { "id": "m49-overview", "kind": "overview", "number": 0, "title": "Module 49: ECMAScript 2021–2022", "topic": "What Module 49 covers, in what order, and how to practise", "published": false },
+            { "id": "m49-es2021", "kind": "lesson", "number": 192, "title": "ES2021: logical assignment, replaceAll, WeakRef and Promise.any", "topic": "&&=, ||=, ??=, String.replaceAll, WeakRef, FinalizationRegistry and AggregateError", "published": false },
+            { "id": "m49-es2022-class", "kind": "lesson", "number": 193, "title": "ES2022 class features: private fields, static blocks and ergonomic brand checks", "topic": "#field syntax, private methods, static blocks and #field in obj check", "published": false },
+            { "id": "m49-es2022-other", "kind": "lesson", "number": 194, "title": "ES2022: at(), Object.hasOwn, Error cause, top-level await and /d flag", "topic": "at(), hasOwn, .cause on Error, TLA in modules and regex indices flag", "published": false },
+            { "id": "m49-review", "kind": "review", "number": 0, "title": "Module 49 review: ES2021-2022 upgrade", "topic": "Recap, CodeUpgrade mini project, real-world case and 15-question quiz", "published": false },
+            { "id": "m49-interview", "kind": "interview", "number": 0, "title": "Module 49 interview questions", "topic": "Q&A on private fields, logical assignment, WeakRef and ES2022 highlights", "published": false }
+          ]
+        },
+        {
+          "id": "m50",
+          "number": 50,
+          "title": "ECMAScript 2023–2024",
+          "summary": "Change-array-by-copy, groupBy, ArrayBuffer.transfer, /v flag, Atomics.waitAsync and Symbols in WeakMap.",
+          "topicCount": 14,
+          "projectCount": 0,
+          "plannedLessons": 4,
+          "items": [
+            { "id": "m50-overview", "kind": "overview", "number": 0, "title": "Module 50: ECMAScript 2023–2024", "topic": "What Module 50 covers, in what order, and how to practise", "published": false },
+            { "id": "m50-es2023", "kind": "lesson", "number": 195, "title": "ES2023: change-array-by-copy, Symbols in WeakMap and findLast", "topic": "toSorted, toReversed, toSpliced, with, Symbol WeakMap keys and findLast/findLastIndex", "published": false },
+            { "id": "m50-es2024", "kind": "lesson", "number": 196, "title": "ES2024: Promise.withResolvers, groupBy, /v flag and ArrayBuffer.transfer", "topic": "withResolvers, Object.groupBy, regex /v set notation, isWellFormed and Atomics.waitAsync", "published": false },
+            { "id": "m50-review", "kind": "review", "number": 0, "title": "Module 50 review: ES2023-2024 feature explorer", "topic": "Recap, FeatureExplorer mini project, real-world case and 15-question quiz", "published": false },
+            { "id": "m50-interview", "kind": "interview", "number": 0, "title": "Module 50 interview questions", "topic": "Q&A on change-array-by-copy, groupBy, Promise.withResolvers and /v flag", "published": false }
+          ]
+        },
+        {
+          "id": "m51",
+          "number": 51,
+          "title": "ECMAScript 2025 and Later",
+          "summary": "Iterator helpers, explicit resource management, new Set methods, import attributes and upcoming proposals.",
+          "topicCount": 15,
+          "projectCount": 0,
+          "plannedLessons": 4,
+          "items": [
+            { "id": "m51-overview", "kind": "overview", "number": 0, "title": "Module 51: ECMAScript 2025 and Later", "topic": "What Module 51 covers, in what order, and how to practise", "published": false },
+            { "id": "m51-es2025", "kind": "lesson", "number": 197, "title": "ES2025: iterator helpers, using declarations and new Set methods", "topic": "Iterator.from, take/drop/map/filter, using/await using, Symbol.dispose and Set operations", "published": false },
+            { "id": "m51-es2025-more", "kind": "lesson", "number": 198, "title": "ES2025: import attributes, deferred imports and scheduler.yield", "topic": "import with { type }, deferred module imports, JSON modules and scheduler.yield()", "published": false },
+            { "id": "m51-upcoming-proposals", "kind": "lesson", "number": 199, "title": "Upcoming proposals: Temporal, pattern matching and Signals", "topic": "Temporal (stage 3), pattern matching (stage 2), Signals, Records & Tuples and pipeline operator", "published": false },
+            { "id": "m51-review", "kind": "review", "number": 0, "title": "Module 51 review: ES2025 features workshop", "topic": "Recap, ES2025Workshop mini project, real-world case and 15-question quiz", "published": false },
+            { "id": "m51-interview", "kind": "interview", "number": 0, "title": "Module 51 interview questions", "topic": "Q&A on iterator helpers, using declarations, new Set methods and upcoming proposals", "published": false }
+          ]
+        },
+        {
+          "id": "m52",
+          "number": 52,
+          "title": "ECMAScript Specification, TC39 and Compatibility",
+          "summary": "Reading ECMA-262, the TC39 stage process, polyfilling, Babel, browserslist and migration strategies.",
+          "topicCount": 15,
+          "projectCount": 0,
+          "plannedLessons": 4,
+          "items": [
+            { "id": "m52-overview", "kind": "overview", "number": 0, "title": "Module 52: ECMAScript Specification, TC39 and Compatibility", "topic": "What Module 52 covers, in what order, and how to practise", "published": false },
+            { "id": "m52-spec-reading", "kind": "lesson", "number": 200, "title": "Reading ECMA-262: abstract operations and internal slots", "topic": "[[Notation]], specification types, abstract operations and how engines map to spec", "published": false },
+            { "id": "m52-tc39", "kind": "lesson", "number": 201, "title": "The TC39 process: Stage 0 to Stage 4", "topic": "Proposal stages, following proposals on GitHub, champion model and governance", "published": false },
+            { "id": "m52-compatibility", "kind": "lesson", "number": 202, "title": "Polyfilling, transpilation, Babel and browserslist", "topic": "core-js, polyfill.io, Babel basics, browserslist targets and feature detection patterns", "published": false },
+            { "id": "m52-review", "kind": "review", "number": 0, "title": "Module 52 review: proposal tracker", "topic": "Recap, ProposalTracker mini project, real-world case and 15-question quiz", "published": false },
+            { "id": "m52-interview", "kind": "interview", "number": 0, "title": "Module 52 interview questions", "topic": "Q&A on ECMA-262 notation, TC39 stages and polyfilling strategies", "published": false }
+          ]
+        }
+      ]
+    }
+  ],
+  "capstone": {
+    "title": "JavaScript Capstone Projects",
+    "projects": [
+      "Interactive DOM calculator",
+      "Modular contact manager (ES modules)",
+      "Async weather dashboard (Fetch)",
+      "Custom Promise/A+ implementation",
+      "Reactive state library (Proxy)",
+      "In-memory key-value store with TTL",
+      "Web Worker image pipeline",
+      "Secure password manager UI (SubtleCrypto)"
+    ]
+  }
+}

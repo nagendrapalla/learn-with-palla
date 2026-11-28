@@ -10,6 +10,7 @@
 import architectureWeeks from "../data/courses/software-architecture.json";
 import pythonData from "../data/courses/python.json";
 import javaData from "../data/courses/java.json";
+import javascriptData from "../data/courses/javascript.json";
 
 export const newsletterUrl =
   "https://www.linkedin.com/build-relation/newsletter-follow?entityUrn=7518317508362272768";
@@ -205,9 +206,37 @@ const java = makeLeveledCourse(
   javaData,
 );
 
+const javascript = makeLeveledCourse(
+  {
+    slug: "javascript",
+    path: "/javascript",
+    number: "04",
+    title: "Complete JavaScript Programming",
+    shortTitle: "JavaScript",
+    category: "Programming",
+    author: "Nagendra Palla",
+    description:
+      "Learn pure JavaScript from your first script to closures, prototypes, async/await, V8 internals and ECMAScript evolution. Short lessons, then practice on your own computer.",
+    seoDescription:
+      "Learn pure JavaScript from your first script to V8 internals, concurrency and ECMAScript evolution. A free course with short lessons and practice on your own computer.",
+    lede: "From your first script to closures, async/await, V8 internals and ECMAScript evolution, with practice on your own computer.",
+    keywords: "javascript, learn javascript, javascript course, javascript tutorial, es6, closures, async await, v8 internals",
+    tags: ["Beginner to advanced", "Pure JavaScript", "Free"],
+    status: "soon",
+    setupCta: "Set up JavaScript first",
+    runtimeCopy: {
+      runDetail: "Nothing runs on this site. You use your own Node.js and browser console, as you will at work.",
+      versionQuestion: "Which version of JavaScript is it written for?",
+      versionAnswer: "Modern ECMAScript (ES2024/ES2025 baseline) running on Node.js 20 LTS or newer and modern browsers. Features from newer editions carry a badge such as “ES 2025+”.",
+      readyNote: "The 52-module roadmap across four levels is ready. Lessons are being written and verified—follow the newsletter for updates.",
+    },
+  },
+  javascriptData,
+);
+
 // ---------- Looking things up ----------
 
-export const COURSES = [architecture, python, java];
+export const COURSES = [architecture, python, java, javascript];
 const bySlug = new Map(COURSES.map((course) => [course.slug, course]));
 export const getCourse = (slug) => bySlug.get(slug) || null;
 
@@ -268,10 +297,8 @@ export function matchingCourses(query) {
   );
 }
 
-// Courses that are announced but not yet open: Python and Java have roadmap pages, the others are only announced.
-const announced = [
-  { slug: "javascript", number: "04", title: "JavaScript", category: "Programming" },
-].map((course) => ({
+// Courses that are announced but not yet open: Python, Java and JavaScript have roadmap pages.
+const announced = [].map((course) => ({
   ...course,
   status: "soon",
   href: null,
