@@ -2,7 +2,7 @@
 // ({ type, text }) and the page wraps each one in a <span class="tok-...">. It only has to be good enough
 // to make short teaching snippets easy to read, not to parse every corner of a language.
 //
-// Languages: python, bash (shell commands and prompts), text (shown as it is).
+// Languages: python, repl, java, jshell, bash (shell commands and prompts), text (shown as it is).
 // Everything the user sees is still the original text, joined back together exactly.
 
 const PYTHON_KEYWORDS = new Set([
@@ -78,6 +78,93 @@ function startsStatement(code, index, word) {
   return word === "match" ? line.endsWith(":") : line.includes(":");
 }
 
+const JAVA_KEYWORDS = new Set([
+  "abstract", "assert", "boolean", "break", "byte", "case", "catch", "char", "class", "const", "continue",
+  "default", "do", "double", "else", "enum", "extends", "final", "finally", "float", "for", "goto", "if",
+  "implements", "import", "instanceof", "int", "interface", "long", "native", "new", "package", "private",
+  "protected", "public", "return", "short", "static", "strictfp", "super", "switch", "synchronized", "this",
+  "throw", "throws", "transient", "try", "void", "volatile", "while", "true", "false", "null",
+]);
+const JAVA_CONTEXTUAL = new Set([
+  "var", "yield", "record", "sealed", "permits", "when", "module", "requires", "exports", "opens",
+  "uses", "provides", "to", "with", "transitive", "open",
+]);
+const JAVA_BUILTINS = new Set([
+  "String", "Object", "System", "Math", "StrictMath", "Integer", "Long", "Double", "Float", "Boolean",
+  "Character", "Byte", "Short", "Void", "Class", "Thread", "Runnable", "Callable", "Throwable", "Exception",
+  "RuntimeException", "Error", "List", "ArrayList", "LinkedList", "Set", "HashSet", "LinkedHashSet",
+  "TreeSet", "Map", "HashMap", "LinkedHashMap", "TreeMap", "ConcurrentHashMap", "Queue", "Deque",
+  "ArrayDeque", "PriorityQueue", "Optional", "Stream", "Collectors", "Arrays", "Collections", "Objects",
+  "Path", "Paths", "Files", "BigDecimal", "BigInteger", "LocalDate", "LocalTime", "LocalDateTime",
+  "Instant", "ZonedDateTime", "OffsetDateTime", "Duration", "Period", "DateTimeFormatter", "Clock",
+  "CompletableFuture", "ExecutorService", "Executors", "ScopedValue", "AutoCloseable", "StringBuilder",
+  "StringBuffer", "Scanner", "Pattern", "Matcher", "HttpClient", "HttpRequest", "HttpResponse",
+  "Connection", "PreparedStatement", "ResultSet", "DriverManager", "SQLException", "IOException",
+  "IllegalArgumentException", "IllegalStateException", "NullPointerException", "Override", "Deprecated",
+  "SuppressWarnings", "FunctionalInterface", "SafeVarargs", "IO",
+]);
+
+const JAVA_RULES = [
+  ["comment", /\/\/[^\n]*/y],
+  ["comment", /\/\*[\s\S]*?(?:\*\/|$)/y],
+  ["string", /"""[\s\S]*?(?:"""|$)/y],
+  ["string", /"(?:\\.|[^"\\\n])*(?:"|$)/y],
+  ["string", /'(?:\\.|[^'\\\n])*(?:'|$)/y],
+  ["number", /0[xX][0-9a-fA-F_]+(?:\.[0-9a-fA-F_]+)?(?:[pP][+-]?\d+)?[fFdDlL]?|0[bB][01_]+[lL]?|(?:\d[\d_]*\.?[\d_]*|\.\d[\d_]*)(?:[eE][+-]?\d+)?[fFdDlL]?/y],
+  ["decorator", /@[A-Za-z_][\w.]*/y],
+  ["word", /[A-Za-z_$][\w$]*/y],
+  ["op", /[-+*/%=<>!&|^~?:.,;()[\]{}]+/y],
+  ["space", /\s+/y],
+];
+
+function javaTokens(code) {
+  const tokens = [];
+  let i = 0;
+  let previousWord = "";
+  while (i < code.length) {
+    let matched = false;
+    for (const [type, rule] of JAVA_RULES) {
+      rule.lastIndex = i;
+      const m = rule.exec(code);
+      if (!m) continue;
+      let kind = type;
+      const text = m[0];
+      if (type === "word") {
+        if (JAVA_KEYWORDS.has(text)) kind = "keyword";
+        else if (previousWord === "class" || previousWord === "interface" || previousWord === "enum" || previousWord === "record") kind = "class";
+        else if (JAVA_CONTEXTUAL.has(text) && isJavaContextual(code, i, text, previousWord)) kind = "keyword";
+        else if (JAVA_BUILTINS.has(text)) kind = "builtin";
+        else if (code[i + text.length] === "(") kind = "function";
+        else kind = "plain";
+        previousWord = text;
+      } else if (type !== "space") {
+        previousWord = "";
+      }
+      tokens.push({ type: kind, text });
+      i += text.length;
+      matched = true;
+      break;
+    }
+    if (!matched) {
+      tokens.push({ type: "plain", text: code[i] });
+      i += 1;
+    }
+  }
+  return tokens;
+}
+
+function isJavaContextual(code, index, word, previousWord) {
+  if (word === "var") return /^\s+[A-Za-z_$]/.test(code.slice(index + 3));
+  if (word === "yield") {
+    const lineStart = code.lastIndexOf("\n", index - 1) + 1;
+    return code.slice(lineStart, index).trim() === "";
+  }
+  if (word === "record" || word === "sealed" || word === "permits" || word === "module" || word === "open") return true;
+  if (word === "when") return previousWord === "" || /\)\s*$/.test(code.slice(Math.max(0, index - 40), index));
+  const lineStart = code.lastIndexOf("\n", index - 1) + 1;
+  return code.slice(lineStart, index).trim() === "" || ["requires", "exports", "opens", "uses", "provides"].includes(previousWord);
+}
+
 // Shell snippets: comments, the prompt, the command name, flags, strings and variables.
 function bashTokens(code) {
   const tokens = [];
@@ -122,10 +209,31 @@ function replTokens(code) {
   return tokens;
 }
 
+// A JShell session: lines starting with jshell> or ...> are code, other lines are output.
+function jshellTokens(code) {
+  const tokens = [];
+  code.split(/(\n)/).forEach((line) => {
+    if (line === "\n") return tokens.push({ type: "space", text: line });
+    const m = line.match(/^(jshell> |\s*\.\.\.> |jshell>$|\s*\.\.\.>$)/);
+    if (m) {
+      tokens.push({ type: "prompt", text: m[1] });
+      javaTokens(line.slice(m[1].length)).forEach((t) => tokens.push(t));
+    } else if (line) tokens.push({ type: "output", text: line });
+  });
+  return tokens;
+}
+
 // The text to copy: what you would type, without prompts, and without the output of a session.
 export function copyableText(code, language = "python") {
   if (language === "repl") {
     return code.split("\n").filter((line) => /^(>>> |\.\.\. )/.test(line) || line === ">>>" || line === "...").map((line) => line.slice(4)).join("\n");
+  }
+  if (language === "jshell") {
+    return code
+      .split("\n")
+      .filter((line) => /^(jshell> |\s*\.\.\.> )/.test(line) || line === "jshell>" || /^\s*\.\.\.>$/.test(line))
+      .map((line) => line.replace(/^(jshell> |\s*\.\.\.> |jshell>$|\s*\.\.\.>$)/, ""))
+      .join("\n");
   }
   if (language === "bash" || language === "shell" || language === "powershell" || language === "cmd") {
     return code.split("\n").map((line) => line.replace(/^(\s*)(\$ |> |PS [^>]*> |[A-Z]:\\[^>]*> )/, "$1")).join("\n");
@@ -136,6 +244,8 @@ export function copyableText(code, language = "python") {
 export function highlight(code, language = "python") {
   if (language === "python") return pythonTokens(code);
   if (language === "repl") return replTokens(code);
+  if (language === "java") return javaTokens(code);
+  if (language === "jshell") return jshellTokens(code);
   if (language === "bash" || language === "shell" || language === "powershell" || language === "cmd") return bashTokens(code);
   return [{ type: "plain", text: code }];
 }

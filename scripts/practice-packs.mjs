@@ -7,6 +7,7 @@ import fs from "node:fs";
 import path from "node:path";
 import zlib from "node:zlib";
 import { collectPacks, loadPages, packFiles } from "./lib/python-content.mjs";
+import { collectPacks as collectJavaPacks, loadPages as loadJavaPages, packFiles as javaPackFiles } from "./lib/java-content.mjs";
 
 // A small zip writer (deflate, no extras), so the project needs no archive library.
 function crc32(buffer) {
@@ -81,14 +82,37 @@ const readme = (pack) =>
     "",
   ].join("\n");
 
+const javaReadme = (pack) =>
+  [
+    `Practice pack: ${pack.title}`,
+    "",
+    "1. Open Exercises.java in your editor and fill in the methods.",
+    "2. In a terminal opened in this folder, compile and run:",
+    "     javac Exercises.java TestExercises.java && java TestExercises",
+    "3. Tests that fail tell you what is still missing. Recompile and run after each change.",
+    "",
+    "From the Learn With Palla Core Java course, learnwithpalla.in",
+    "",
+  ].join("\n");
+
 const out = path.resolve("public/practice");
 fs.rmSync(out, { recursive: true, force: true });
 const packs = collectPacks(await loadPages());
-if (packs.length) fs.mkdirSync(out, { recursive: true });
+const javaPacks = collectJavaPacks(await loadJavaPages());
+if (packs.length || javaPacks.length) fs.mkdirSync(out, { recursive: true });
 for (const pack of packs) {
   const files = { "README.txt": readme(pack), ...packFiles(pack) };
   const folder = `practice-${pack.slug}`;
   const named = Object.fromEntries(Object.entries(files).map(([name, text]) => [`${folder}/${name}`, text]));
   fs.writeFileSync(path.join(out, `${pack.slug}.zip`), zip(named));
 }
-console.log(`Practice packs: ${packs.length} written${packs.length ? ` (${packs.map((p) => p.slug).join(", ")})` : ""}.`);
+if (javaPacks.length) fs.mkdirSync(path.join(out, "java"), { recursive: true });
+for (const pack of javaPacks) {
+  const files = { "README.txt": javaReadme(pack), ...javaPackFiles(pack) };
+  const folder = `practice-java-${pack.slug}`;
+  const named = Object.fromEntries(Object.entries(files).map(([name, text]) => [`${folder}/${name}`, text]));
+  fs.writeFileSync(path.join(out, "java", `${pack.slug}.zip`), zip(named));
+}
+console.log(
+  `Practice packs: ${packs.length} Python written${packs.length ? ` (${packs.map((p) => p.slug).join(", ")})` : ""}, ${javaPacks.length} Java written${javaPacks.length ? ` (${javaPacks.map((p) => p.slug).join(", ")})` : ""}.`,
+);

@@ -9,6 +9,7 @@
 
 import architectureWeeks from "../data/courses/software-architecture.json";
 import pythonData from "../data/courses/python.json";
+import javaData from "../data/courses/java.json";
 
 export const newsletterUrl =
   "https://www.linkedin.com/build-relation/newsletter-follow?entityUrn=7518317508362272768";
@@ -99,27 +100,56 @@ const architecture = finish(
   }),
 );
 
-// ---------- Complete Python Programming ----------
+// ---------- Leveled courses (Python, Java) ----------
 
-const pythonModules = pythonData.levels.flatMap((level) =>
-  level.modules.map((module) => ({
-    id: module.id,
-    name: `Module ${module.number}`,
-    range: module.projectCount
-      ? `${module.projectCount} projects`
-      : `${module.plannedLessons} ${module.plannedLessons === 1 ? "lesson" : "lessons"}${(module.items || []).some((item) => item.published) ? "" : " planned"}`,
-    title: module.title,
-    level: level.short,
-    summary: module.summary,
-    topicCount: module.topicCount,
-    projectCount: module.projectCount,
-    plannedLessons: module.plannedLessons,
-    projects: module.projects || [],
-    items: module.items,
-  })),
-);
+function makeLeveledCourse(meta, data) {
+  const modules = data.levels.flatMap((level) =>
+    level.modules.map((module) => ({
+      id: module.id,
+      name: `Module ${module.number}`,
+      range: module.projectCount
+        ? `${module.projectCount} projects`
+        : `${module.plannedLessons} ${module.plannedLessons === 1 ? "lesson" : "lessons"}${(module.items || []).some((item) => item.published) ? "" : " planned"}`,
+      title: module.title,
+      level: level.short,
+      summary: module.summary,
+      topicCount: module.topicCount,
+      projectCount: module.projectCount,
+      plannedLessons: module.plannedLessons,
+      projects: module.projects || [],
+      items: module.items,
+    })),
+  );
 
-const python = finish(
+  const course = finish(
+    {
+      ...meta,
+      unit: "Lesson",
+      groupWord: "module",
+      groupLabel: "Module",
+      totalLessons: modules.reduce((sum, module) => sum + module.plannedLessons, 0),
+      totalProjects: modules.reduce((sum, module) => sum + module.projectCount, 0),
+      totalTopics: modules.reduce((sum, module) => sum + module.topicCount, 0),
+      capstone: data.capstone,
+      levels: data.levels.map(({ id, name, short, objective, completion, modules: levelModules }) => ({
+        id,
+        name,
+        short,
+        objective,
+        completion,
+        moduleIds: levelModules.map((module) => module.id),
+      })),
+      contentDir: meta.slug,
+      contentFile: (item) => item.id,
+      stateKey: (item) => `${meta.slug}:${item.id}`,
+    },
+    [{ id: data.start.id, name: "Start", range: "Set up", title: data.start.title, items: data.start.items }, ...modules],
+  );
+  course.levelOf = (group) => course.levels.find((level) => level.moduleIds.includes(group.id)) || null;
+  return course;
+}
+
+const python = makeLeveledCourse(
   {
     slug: "python",
     path: "/python",
@@ -136,32 +166,48 @@ const python = finish(
     keywords: "python, python programming, learn python, python course, python tutorial, python for beginners",
     tags: ["Beginner to advanced", "Learn by doing", "Free"],
     status: "soon",
-    unit: "Lesson",
-    groupWord: "module",
-    groupLabel: "Module",
-    totalLessons: pythonModules.reduce((sum, module) => sum + module.plannedLessons, 0),
-    totalProjects: pythonModules.reduce((sum, module) => sum + module.projectCount, 0),
-    totalTopics: pythonModules.reduce((sum, module) => sum + module.topicCount, 0),
-    capstone: pythonData.capstone,
-    levels: pythonData.levels.map(({ id, name, short, objective, completion, modules }) => ({
-      id,
-      name,
-      short,
-      objective,
-      completion,
-      moduleIds: modules.map((module) => module.id),
-    })),
-    contentDir: "python",
-    contentFile: (item) => item.id,
-    stateKey: (item) => `python:${item.id}`,
+    setupCta: "Set up Python first",
+    runtimeCopy: {
+      runDetail: "Nothing runs on this site. You use your own Python, as you will at work.",
+      versionQuestion: "Which version of Python is it written for?",
+      versionAnswer: "Python 3.12 or newer, and most lessons also run on 3.11. When a lesson needs a newer version, its code carries a badge such as “Python 3.10+”.",
+      readyNote: "Ready? The Beginner level is open, and Module 1 takes about an afternoon.",
+    },
   },
-  [{ id: pythonData.start.id, name: "Start", range: "Set up", title: pythonData.start.title, items: pythonData.start.items }, ...pythonModules],
+  pythonData,
 );
-python.levelOf = (group) => python.levels.find((level) => level.moduleIds.includes(group.id)) || null;
+
+const java = makeLeveledCourse(
+  {
+    slug: "java",
+    path: "/java",
+    number: "03",
+    title: "Complete Core Java",
+    shortTitle: "Java",
+    category: "Programming",
+    author: "Nagendra Palla",
+    description:
+      "Learn Pure Core Java from your first program to JVM internals, concurrency, Virtual Threads and Java 8-27 evolution. Short lessons, then practice on your own computer.",
+    seoDescription:
+      "Learn Pure Core Java from your first program to JVM internals, concurrency and Java version evolution. A free course with short lessons and practice on your own computer.",
+    lede: "From your first program to JVM internals, concurrency and Java 8 to 27 evolution, with a lot of practice on your own computer.",
+    keywords: "java, core java, learn java, java course, java tutorial, jvm internals, java concurrency",
+    tags: ["Beginner to advanced", "Pure Core Java", "Free"],
+    status: "soon",
+    setupCta: "Set up Java first",
+    runtimeCopy: {
+      runDetail: "Nothing runs on this site. You use your own JDK, as you will at work.",
+      versionQuestion: "Which version of Java is it written for?",
+      versionAnswer: "Java 21 LTS or newer, covering Java 8 through Java 27. When an example uses a feature added after Java 21, its code carries a badge such as “Java 25+”.",
+      readyNote: "Explore the 32-module roadmap below; lessons open module by module, starting with setup and Level 1.",
+    },
+  },
+  javaData,
+);
 
 // ---------- Looking things up ----------
 
-export const COURSES = [architecture, python];
+export const COURSES = [architecture, python, java];
 const bySlug = new Map(COURSES.map((course) => [course.slug, course]));
 export const getCourse = (slug) => bySlug.get(slug) || null;
 
@@ -222,9 +268,8 @@ export function matchingCourses(query) {
   );
 }
 
-// Courses that are announced but not yet open: Python has a roadmap page, the others are only announced.
+// Courses that are announced but not yet open: Python and Java have roadmap pages, the others are only announced.
 const announced = [
-  { slug: "java", number: "03", title: "Java", category: "Programming" },
   { slug: "javascript", number: "04", title: "JavaScript", category: "Programming" },
 ].map((course) => ({
   ...course,

@@ -11,6 +11,8 @@ const blocks = [
   { type: "code", lang: "bash", code: "$ python3 -m venv .venv\n$ source .venv/bin/activate" },
   { type: "code", lang: "repl", code: ">>> x = [1, 2, 3]\n>>> sum(x)\n6" },
   { type: "code", code: 'match command:\n    case "go":\n        print("going")\n    case _:\n        print("?")', since: "3.10" },
+  { type: "code", lang: "java", filename: "Greet.java", code: '@SuppressWarnings("unused")\npublic class Greet {\n    public static void main(String[] args) {\n        var names = List.of("Asha", "Ravi"); // Java\n        names.forEach(n -> System.out.println("Hello, " + n));\n    }\n}', output: "Hello, Asha\nHello, Ravi", since: "21" },
+  { type: "code", lang: "jshell", code: 'jshell> int x = 2 + 3;\nx ==> 5\njshell> "Java".toUpperCase()\n$2 ==> "JAVA"' },
   { type: "aside", tone: "warn", title: "Watch out", text: "A warning in the amber style." },
   { type: "exercise", id: "e1", n: 1, total: 2, kind: "predict", title: "What prints?", prompt: "Decide first, then run it.", code: "print(len('abc') * 2)", expected: "6", hints: ["len gives the number of characters.", "Multiply that by two."], solution: { code: "print(len('abc') * 2)", output: "6", explanation: "len('abc') is 3, so the answer is 6." } },
   { type: "exercise", id: "e2", n: 2, total: 2, kind: "challenge", title: "A harder one", prompt: "Write a function that counts vowels.", hints: ["Loop over the text."], solution: { code: "def vowels(t):\n    return sum(c in 'aeiou' for c in t.lower())" } },

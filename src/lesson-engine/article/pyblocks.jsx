@@ -61,14 +61,17 @@ export function CopyButton({ text, label = "Copy" }) {
 }
 
 export function CodeBlock({ block }) {
-  const lang = block.lang || "python";
-  const label = block.filename || (lang === "bash" ? "Terminal" : lang === "repl" ? "Python prompt" : lang === "text" ? "" : "");
+  const ctx = useContext(LessonContext);
+  const defaultLang = ctx?.lesson?.format === "java" ? "java" : "python";
+  const lang = block.lang || defaultLang;
+  const runtime = lang === "java" || lang === "jshell" || ctx?.lesson?.format === "java" ? "Java" : "Python";
+  const label = block.filename || (lang === "bash" ? "Terminal" : lang === "repl" ? "Python prompt" : lang === "jshell" ? "JShell prompt" : lang === "text" ? "" : "");
   return (
     <figure className="py-code">
       {label || block.since ? (
         <figcaption className="py-code-bar">
           <span className="py-code-name">{label}</span>
-          {block.since ? <span className="py-badge" title={`Needs Python ${block.since} or newer`}>Python {block.since}+</span> : null}
+          {block.since ? <span className="py-badge" title={`Needs ${runtime} ${block.since} or newer`}>{runtime} {block.since}+</span> : null}
           <CopyButton text={copyableText(block.code, lang)} />
         </figcaption>
       ) : (
@@ -97,7 +100,8 @@ const KINDS = {
 };
 
 export function ExerciseBlock({ block }) {
-  const { day } = useContext(LessonContext);
+  const { day, lesson } = useContext(LessonContext);
+  const defaultLang = lesson?.format === "java" ? "java" : "python";
   const state = useLessonState(day);
   const saved = state.exercises[block.id] || {};
   const solved = Boolean(saved.solved);
@@ -111,7 +115,7 @@ export function ExerciseBlock({ block }) {
       </header>
       <h3 id={`ex-${block.id}`}>{block.title}</h3>
       <p><Rich text={block.prompt} /></p>
-      {block.code ? <CodeBlock block={{ code: block.code, lang: block.lang || "python", filename: block.filename }} /> : null}
+      {block.code ? <CodeBlock block={{ code: block.code, lang: block.lang || defaultLang, filename: block.filename }} /> : null}
       {block.expected !== undefined ? (
         <figure className="py-code py-code-out">
           <div className="py-output">
@@ -136,7 +140,7 @@ export function ExerciseBlock({ block }) {
         <details className="py-solution">
           <summary>Show the solution</summary>
           <p className="py-solution-warn">Try it yourself first. Looking after a real attempt teaches more than looking first.</p>
-          <CodeBlock block={{ code: block.solution.code, lang: block.lang || "python", filename: block.solution.filename || block.filename, output: block.solution.output }} />
+          <CodeBlock block={{ code: block.solution.code, lang: block.lang || defaultLang, filename: block.solution.filename || block.filename, output: block.solution.output }} />
           {block.solution.explanation ? <p><Rich text={block.solution.explanation} /></p> : null}
         </details>
       ) : null}
@@ -330,13 +334,16 @@ export function PagesBlock({ block }) {
 // ---------- Practice pack ----------
 
 export function PackBlock({ block }) {
+  const ctx = useContext(LessonContext);
+  const courseSlug = block.course || ctx?.lesson?.courseSlug;
+  const href = courseSlug && courseSlug !== "python" ? `/practice/${courseSlug}/${block.slug}.zip` : `/practice/${block.slug}.zip`;
   return (
     <aside className="py-pack">
       <div>
         <b>{block.title}</b>
         <p><Rich text={block.text} /></p>
       </div>
-      <a className="eng-btn" href={`/practice/${block.slug}.zip`} download>Download the practice pack</a>
+      <a className="eng-btn" href={href} download>Download the practice pack</a>
     </aside>
   );
 }
@@ -344,6 +351,8 @@ export function PackBlock({ block }) {
 // ---------- Step through real execution ----------
 
 export function TraceBlock({ block }) {
+  const ctx = useContext(LessonContext);
+  const lang = block.lang || (ctx?.lesson?.format === "java" ? "java" : "python");
   const { steps } = block;
   const [index, setIndex] = useState(0);
   const [playing, setPlaying] = useState(false);
@@ -372,7 +381,7 @@ export function TraceBlock({ block }) {
               return (
                 <span key={i} className={`py-trace-line${here ? " is-here" : ""}`} aria-current={here ? "step" : undefined}>
                   <span className="py-trace-no">{i + 1}</span>
-                  <span><Tokens code={line || " "} lang="python" /></span>
+                  <span><Tokens code={line || " "} lang={lang} /></span>
                 </span>
               );
             })}

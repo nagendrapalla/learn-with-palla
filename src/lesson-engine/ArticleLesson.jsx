@@ -235,7 +235,7 @@ function QuizLauncher({ lesson, state }) {
   const label = state.quiz.submitted ? "Review your answers" : answered ? `Continue the quiz (${answered}/${all.length})` : `Take the quiz (${all.length} questions)`;
   return (
     <div className="art-quiz">
-      <p>{state.quiz.submitted ? <>You scored <b>{correct} / {all.length}</b>. Review the explanations or try again.</> : (lesson.format === "python" ? `${all.length} short questions on concepts, scenarios and a few harder cases. Your answers are saved in this browser.` : "Ten short questions on concepts, scenarios and one advanced case. Your answers are saved in this browser.")}</p>
+      <p>{state.quiz.submitted ? <>You scored <b>{correct} / {all.length}</b>. Review the explanations or try again.</> : (lesson.format === "python" || lesson.format === "java" ? `${all.length} short questions on concepts, scenarios and a few harder cases. Your answers are saved in this browser.` : "Ten short questions on concepts, scenarios and one advanced case. Your answers are saved in this browser.")}</p>
       <button type="button" className="eng-btn" onClick={() => setOpen(true)}>{label}</button>
       <QuizDialog open={open} onClose={() => setOpen(false)} />
     </div>
@@ -328,7 +328,7 @@ export default function ArticleLesson({ lesson }) {
       <div className="art-cols">
       <article className="art" ref={rootRef}>
         <header className="art-head">
-          <p className="art-eyebrow">{lesson.eyebrow || `${course?.unit || "Lesson"} ${lesson.dayNumber} · ${course?.groupLabel || "Chapter"} ${lesson.chapterNumber}`} · {lesson.estimatedMinutes || parseInt(lesson.estimatedDuration, 10)} min{lesson.format === "python" ? "" : " read"}</p>
+          <p className="art-eyebrow">{lesson.eyebrow || `${course?.unit || "Lesson"} ${lesson.dayNumber} · ${course?.groupLabel || "Chapter"} ${lesson.chapterNumber}`} · {lesson.estimatedMinutes || parseInt(lesson.estimatedDuration, 10)} min{lesson.format === "python" || lesson.format === "java" ? "" : " read"}</p>
           <h1 style={{ "--chars": lesson.title.length }}>{lesson.title}</h1>
           <p className="art-dek">{lesson.dek || lesson.introduction}</p>
         </header>

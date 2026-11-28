@@ -1,0 +1,594 @@
+{
+  "start": {
+    "id": "start",
+    "title": "Start here",
+    "items": [
+      {
+        "id": "setup",
+        "kind": "setup",
+        "number": 0,
+        "title": "Set up Java on your computer",
+        "topic": "Install JDK 21 LTS, choose an editor and run your first file",
+        "published": true
+      }
+    ]
+  },
+  "levels": [
+    {
+      "id": "beginner",
+      "name": "Level 1: Beginner Java",
+      "short": "Beginner",
+      "objective": "Build strong Core Java fundamentals, stack-and-heap intuition and object-oriented programming skills so learners can write, compile and run standalone Java programs independently.",
+      "completion": [
+        "Install JDK 21 LTS and run Java programs with javac, java and jshell",
+        "Understand primitive types, type conversion and Java operators",
+        "Use conditional statements, switch expressions and loops",
+        "Work with arrays and multidimensional structures",
+        "Design classes, constructors, methods and encapsulated objects",
+        "Apply inheritance, polymorphism, abstraction and interfaces",
+        "Handle strings, wrapper classes, BigDecimal and enums",
+        "Handle checked and unchecked exceptions with try-with-resources",
+        "Build small standalone Core Java console applications"
+      ],
+      "modules": [
+        {
+          "id": "m01",
+          "number": 1,
+          "title": "Introduction to Java and JVM Architecture",
+          "summary": "What Java is, JDK/JRE/JVM, how bytecode runs, installing JDK 21 LTS and your first program.",
+          "topicCount": 18,
+          "projectCount": 0,
+          "plannedLessons": 6,
+          "items": [
+            {
+              "id": "m01-overview",
+              "kind": "overview",
+              "number": 0,
+              "title": "Module 1: Introduction to Java and JVM Architecture",
+              "topic": "What Module 1 covers, in what order, and how to practise",
+              "published": true
+            },
+            {
+              "id": "m01-what-is-java",
+              "kind": "lesson",
+              "number": 1,
+              "title": "What Java is, and why so many systems run on it",
+              "topic": "Java's story, core design goals, portability and where it is used",
+              "published": true
+            },
+            {
+              "id": "m01-jdk-jre-jvm",
+              "kind": "lesson",
+              "number": 2,
+              "title": "JDK, JRE and JVM: what runs your Java code",
+              "topic": "The JVM specification vs HotSpot, JRE vs JDK, OpenJDK vendors and tools",
+              "published": true
+            },
+            {
+              "id": "m01-jshell-and-running",
+              "kind": "lesson",
+              "number": 3,
+              "title": "Two ways to run Java: JShell and compiled files",
+              "topic": "JShell REPL, javac + java, single-file launch and command-line arguments",
+              "published": true
+            },
+            {
+              "id": "m01-how-java-runs",
+              "kind": "lesson",
+              "number": 4,
+              "title": "How Java runs your code",
+              "topic": "Bytecode compilation, class loading, verification, JIT and javap -c",
+              "published": true
+            },
+            {
+              "id": "m01-syntax-and-structure",
+              "kind": "lesson",
+              "number": 5,
+              "title": "Java syntax, structure and keywords",
+              "topic": "Class-file rules, main anatomy, blocks, comments, keywords and identifiers",
+              "published": true
+            },
+            {
+              "id": "m01-style-and-first-program",
+              "kind": "lesson",
+              "number": 6,
+              "title": "Code style and your first interactive program",
+              "topic": "Java naming conventions, println/printf formatting and Scanner input",
+              "published": true
+            },
+            {
+              "id": "m01-review",
+              "kind": "review",
+              "number": 0,
+              "title": "Module 1 review",
+              "topic": "Recap, NameCard mini project, real-world case and 15-question quiz",
+              "published": true
+            },
+            {
+              "id": "m01-interview",
+              "kind": "interview",
+              "number": 0,
+              "title": "Module 1 interview questions",
+              "topic": "Beginner, intermediate and advanced Q&A on Java and JVM basics",
+              "published": true
+            }
+          ]
+        },
+        {
+          "id": "m02",
+          "number": 2,
+          "title": "Variables, Primitive Data Types and Type Conversion",
+          "summary": "The eight primitive types, scope, var type inference, widening, narrowing and overflow traps.",
+          "topicCount": 17,
+          "projectCount": 0,
+          "plannedLessons": 5,
+          "items": [
+            { "id": "m02-overview", "kind": "overview", "number": 0, "title": "Module 2: Variables, Primitive Data Types and Type Conversion", "topic": "What Module 2 covers, in what order, and how to practise", "published": true },
+            { "id": "m02-variables-and-scope", "kind": "lesson", "number": 7, "title": "Variables, scope, final and var", "topic": "Declaration, definite assignment, block scope, constants and local type inference", "published": true },
+            { "id": "m02-integer-types", "kind": "lesson", "number": 8, "title": "Primitive types and integers: byte, short, int, long", "topic": "Fixed bit-widths, signed ranges, integer literals and underscore separators", "published": true },
+            { "id": "m02-floating-point", "kind": "lesson", "number": 9, "title": "Floating-point numbers: float, double and IEEE 754", "topic": "Decimal precision, 0.1 + 0.2, Infinity, NaN and when to reach for BigDecimal", "published": true },
+            { "id": "m02-char-and-boolean", "kind": "lesson", "number": 10, "title": "Characters and booleans: char, Unicode and boolean", "topic": "16-bit UTF-16 characters, single quotes vs double quotes, escapes and strict truth values", "published": true },
+            { "id": "m02-conversions-and-overflow", "kind": "lesson", "number": 11, "title": "Type conversion, numeric promotion and overflow", "topic": "Implicit widening, explicit narrowing casts, expression promotion and wrap-around", "published": true },
+            { "id": "m02-review", "kind": "review", "number": 0, "title": "Module 2 review: types, conversions and tip calculator", "topic": "Recap, TipCalculator mini project, real-world case and 15-question quiz", "published": true },
+            { "id": "m02-interview", "kind": "interview", "number": 0, "title": "Module 2 interview questions", "topic": "Q&A on Java primitives, var, casting and overflow", "published": true }
+          ]
+        },
+        {
+          "id": "m03",
+          "number": 3,
+          "title": "Operators and Expressions",
+          "summary": "Arithmetic, comparison, logic, bitwise shifts, compound assignment and operator precedence.",
+          "topicCount": 13,
+          "projectCount": 0,
+          "plannedLessons": 4,
+          "items": [
+            { "id": "m03-overview", "kind": "overview", "number": 0, "title": "Module 3: Operators and Expressions", "topic": "What Module 3 covers, in what order, and how to practise", "published": true },
+            { "id": "m03-arithmetic-unary", "kind": "lesson", "number": 12, "title": "Arithmetic, increment and compound assignment", "topic": "Integer division, remainder signs, prefix vs postfix ++/-- and += implicit casts", "published": true },
+            { "id": "m03-relational-logical", "kind": "lesson", "number": 13, "title": "Relational, logical and short-circuit operators", "topic": "Comparisons, && vs &, || vs |, boolean negation and guard conditions", "published": true },
+            { "id": "m03-bitwise-shifts", "kind": "lesson", "number": 14, "title": "Bitwise operators and bit shifts", "topic": "&, |, ^, ~ and why Java has two right shifts: >> vs >>>", "published": true },
+            { "id": "m03-precedence-expressions", "kind": "lesson", "number": 15, "title": "Ternary operator, precedence and expression traps", "topic": "Inline conditional values, evaluation order, expressions vs statements and + traps", "published": true },
+            { "id": "m03-review", "kind": "review", "number": 0, "title": "Module 3 review: operators, shifts and duration splitter", "topic": "Recap, DurationSplit mini project, >>> 1 case and 15-question quiz", "published": true },
+            { "id": "m03-interview", "kind": "interview", "number": 0, "title": "Module 3 interview questions", "topic": "Q&A on Java operators, short-circuiting and bitwise shifts", "published": true }
+          ]
+        },
+        {
+          "id": "m04",
+          "number": 4,
+          "title": "Conditional Statements and Loops",
+          "summary": "Making decisions and repeating work with if, switch expressions, for, while and nested loops.",
+          "topicCount": 17,
+          "projectCount": 0,
+          "plannedLessons": 5,
+          "items": [
+            { "id": "m04-overview", "kind": "overview", "number": 0, "title": "Module 4: Conditional Statements and Loops", "topic": "What Module 4 covers, in what order, and how to practise", "published": true },
+            { "id": "m04-conditionals", "kind": "lesson", "number": 16, "title": "Decisions with if, else and else-if ladders", "topic": "Single branches, mutually exclusive paths, range ordering and dangling-else traps", "published": true },
+            { "id": "m04-switch", "kind": "lesson", "number": 17, "title": "Classic switch statements and modern switch expressions", "topic": "Preventing fall-through bugs with arrow labels, multi-case lists and yield", "published": true },
+            { "id": "m04-for-loops", "kind": "lesson", "number": 18, "title": "for loops and enhanced for-each loops", "topic": "Counting up and down, off-by-one bounds, loop variable scope and for-each iteration", "published": true },
+            { "id": "m04-while-loops", "kind": "lesson", "number": 19, "title": "while, do-while and sentinel-controlled loops", "topic": "Condition-first vs post-test loops, interactive sentinels and avoiding infinite loops", "published": true },
+            { "id": "m04-jumps-and-patterns", "kind": "lesson", "number": 20, "title": "break, continue, labeled jumps and nested patterns", "topic": "Skipping iterations, breaking outer loops cleanly and building 2D console patterns", "published": true },
+            { "id": "m04-review", "kind": "review", "number": 0, "title": "Module 4 review: control flow and number stats", "topic": "Recap, NumberStats mini project, EWD 831 case and 15-question quiz", "published": true },
+            { "id": "m04-interview", "kind": "interview", "number": 0, "title": "Module 4 interview questions", "topic": "Q&A on switch expressions, do-while, labeled breaks and loops", "published": true }
+          ]
+        },
+        {
+          "id": "m05",
+          "number": 5,
+          "title": "Arrays",
+          "summary": "Fixed-length arrays on the heap, multidimensional and jagged arrays, Arrays utilities and varargs.",
+          "topicCount": 14,
+          "projectCount": 0,
+          "plannedLessons": 4,
+          "items": [
+            { "id": "m05-overview", "kind": "overview", "number": 0, "title": "Module 5: Arrays", "topic": "What Module 5 covers, in what order, and how to practise", "published": true },
+            { "id": "m05-arrays-basics", "kind": "lesson", "number": 21, "title": "Array declaration, heap layout and bounds", "topic": "Fixed lengths, default initialization, stack references and ArrayIndexOutOfBoundsException", "published": true },
+            { "id": "m05-arrays-algorithms", "kind": "lesson", "number": 22, "title": "Common array algorithms and java.util.Arrays", "topic": "Linear search, min/max, two-pointer reversal, sorting and binarySearch", "published": true },
+            { "id": "m05-multidimensional-copying", "kind": "lesson", "number": 23, "title": "2D arrays, jagged arrays and copying", "topic": "Arrays of arrays, varying row lengths, Arrays.copyOf and shallow vs deep copy", "published": true },
+            { "id": "m05-varargs-and-args", "kind": "lesson", "number": 24, "title": "Varargs, command-line args and array limits", "topic": "Variable-length parameters (Type... items), String[] args and previewing dynamic lists", "published": true },
+            { "id": "m05-review", "kind": "review", "number": 0, "title": "Module 5 review: arrays, copying, varargs and score analyzer", "topic": "Recap, ScoreAnalyzer mini project, bounds-safety case and 15-question quiz", "published": true },
+            { "id": "m05-interview", "kind": "interview", "number": 0, "title": "Module 5 interview questions", "topic": "Q&A on array memory layout, Arrays utilities, deep copy and varargs", "published": true }
+          ]
+        },
+        {
+          "id": "m06",
+          "number": 6,
+          "title": "Classes, Objects and Constructors",
+          "summary": "Classes, objects, pass-by-value semantics, constructors, static initialization, records and object lifecycle.",
+          "topicCount": 17,
+          "projectCount": 0,
+          "plannedLessons": 5,
+          "items": [
+            { "id": "m06-overview", "kind": "overview", "number": 0, "title": "Module 6: Classes, Objects and Constructors", "topic": "What Module 6 covers, in what order, and how to practise", "published": true },
+            { "id": "m06-classes-objects", "kind": "lesson", "number": 25, "title": "Classes, objects, field defaults and null", "topic": "Procedural vs OOP, blueprints on the heap, reference aliasing and NullPointerException", "published": true },
+            { "id": "m06-methods-and-passing", "kind": "lesson", "number": 26, "title": "Instance methods, pass-by-value and this", "topic": "How methods receive arguments, why Java is always pass-by-value, and using this", "published": true },
+            { "id": "m06-constructors-overloading", "kind": "lesson", "number": 27, "title": "Constructors, overloading and this(...)", "topic": "Default constructor disappearance, constructor chaining and method overload resolution", "published": true },
+            { "id": "m06-static-and-init", "kind": "lesson", "number": 28, "title": "The static keyword and initialization order", "topic": "Class-level fields/methods, static blocks, instance init order and multi-class programs", "published": true },
+            { "id": "m06-records-and-lifecycle", "kind": "lesson", "number": 29, "title": "Immutable records, compact constructors and object lifecycle", "topic": "Data carriers with record (Java 16+), validation, GC reachability and why finalize() is gone", "published": true },
+            { "id": "m06-review", "kind": "review", "number": 0, "title": "Module 6 review: classes, constructors, records and library card", "topic": "Recap, LibraryApp mini project, JEP 395 case and 15-question quiz", "published": true },
+            { "id": "m06-interview", "kind": "interview", "number": 0, "title": "Module 6 interview questions", "topic": "Q&A on pass-by-value, constructors, static init and records", "published": true }
+          ]
+        },
+        {
+          "id": "m07",
+          "number": 7,
+          "title": "Encapsulation, Inheritance, Polymorphism, Abstraction and Interfaces",
+          "summary": "Access control, invariants, inheritance, dynamic dispatch, abstract classes, interfaces, sealed types and composition.",
+          "topicCount": 22,
+          "projectCount": 0,
+          "plannedLessons": 6,
+          "items": [
+            { "id": "m07-overview", "kind": "overview", "number": 0, "title": "Module 7: Encapsulation, Inheritance, Polymorphism, Abstraction and Interfaces", "topic": "What Module 7 covers, in what order, and how to practise", "published": true },
+            { "id": "m07-packages-encapsulation", "kind": "lesson", "number": 30, "title": "Packages, access modifiers and encapsulation", "topic": "Visibility boundaries, protecting invariants and defensive copying", "published": true },
+            { "id": "m07-inheritance-super", "kind": "lesson", "number": 31, "title": "Inheritance, super, @Override and final", "topic": "Single class inheritance, constructor chaining, overriding vs static hiding and final constraints", "published": true },
+            { "id": "m07-polymorphism-object", "kind": "lesson", "number": 32, "title": "Runtime polymorphism, Object and pattern instanceof", "topic": "Dynamic method dispatch, toString/equals/hashCode, upcasting and safe downcasting", "published": true },
+            { "id": "m07-abstract-and-interfaces", "kind": "lesson", "number": 33, "title": "Abstract classes and interfaces", "topic": "Shared base templates vs multiple capability contracts and default/static/private interface methods", "published": true },
+            { "id": "m07-sealed-and-composition", "kind": "lesson", "number": 34, "title": "Sealed types, composition and the fragile base class", "topic": "Controlling inheritance with sealed/permits, exhaustive switch and composition", "published": true },
+            { "id": "m07-clean-hierarchies", "kind": "lesson", "number": 35, "title": "Designing clean Core Java type hierarchies", "topic": "Picking record vs interface vs abstract class, covariant returns and contracts", "published": true },
+            { "id": "m07-review", "kind": "review", "number": 0, "title": "Module 7 review: OOP pillars, interfaces and sealed shape billing", "topic": "Recap, ShapeReport mini project, Properties/Stack case and 15-question quiz", "published": true },
+            { "id": "m07-interview", "kind": "interview", "number": 0, "title": "Module 7 interview questions", "topic": "Q&A on access modifiers, dynamic dispatch, equals/hashCode, interfaces and sealed types", "published": true }
+          ]
+        },
+        {
+          "id": "m08",
+          "number": 8,
+          "title": "String Handling, Wrapper Classes and Core Utility Classes",
+          "summary": "String immutability, String Pool, StringBuilder, text blocks, wrappers, BigDecimal and enums.",
+          "topicCount": 21,
+          "projectCount": 0,
+          "plannedLessons": 6,
+          "items": [
+            { "id": "m08-overview", "kind": "overview", "number": 0, "title": "Module 8: String Handling, Wrapper Classes and Core Utility Classes", "topic": "What Module 8 covers, in what order, and how to practise", "published": true },
+            { "id": "m08-strings-and-pool", "kind": "lesson", "number": 36, "title": "String immutability, the String Pool and == vs equals()", "topic": "Why String is final and immutable, interning, identity vs equality and Compact Strings", "published": true },
+            { "id": "m08-string-methods-blocks", "kind": "lesson", "number": 37, "title": "String methods, text blocks and formatting", "topic": "Slicing, strip vs trim, isBlank vs isEmpty, split, join, Java 15+ text blocks and formatted()", "published": true },
+            { "id": "m08-stringbuilder", "kind": "lesson", "number": 38, "title": "StringBuilder, StringBuffer and concatenation performance", "topic": "Avoiding O(n^2) loop copying, mutable builders and Java 9+ invokedynamic", "published": true },
+            { "id": "m08-wrappers-autoboxing", "kind": "lesson", "number": 39, "title": "Wrapper classes, autoboxing and caching traps", "topic": "Parsing Strings, Integer.valueOf cache (-128..127), == vs equals and unboxing NPE", "published": true },
+            { "id": "m08-math-bigdecimal-random", "kind": "lesson", "number": 40, "title": "Math, BigDecimal, BigInteger, Random and Objects", "topic": "Exact financial decimals, arbitrary-precision ints, random generators and null helpers", "published": true },
+            { "id": "m08-enums-and-utilities", "kind": "lesson", "number": 41, "title": "Type-safe enums and utility class design", "topic": "Fixed constant sets, enum fields/constructors/methods and non-instantiable utilities", "published": true },
+            { "id": "m08-review", "kind": "review", "number": 0, "title": "Module 8 review: Strings, wrappers, BigDecimal and invoice formatter", "topic": "Recap, ReceiptApp mini project, BigDecimal case and 15-question quiz", "published": true },
+            { "id": "m08-interview", "kind": "interview", "number": 0, "title": "Module 8 interview questions", "topic": "Q&A on String Pool, StringBuilder, Integer cache, BigDecimal and enums", "published": true }
+          ]
+        },
+        {
+          "id": "m09",
+          "number": 9,
+          "title": "Exception Handling Fundamentals",
+          "summary": "Checked vs unchecked exceptions, try/catch/finally, try-with-resources, AutoCloseable and custom exceptions.",
+          "topicCount": 14,
+          "projectCount": 0,
+          "plannedLessons": 4,
+          "items": [
+            { "id": "m09-overview", "kind": "overview", "number": 0, "title": "Module 9: Exception Handling Fundamentals", "topic": "What Module 9 covers, in what order, and how to practise", "published": true },
+            { "id": "m09-throwable-and-checked", "kind": "lesson", "number": 42, "title": "The Throwable hierarchy and checked vs unchecked exceptions", "topic": "Error vs Exception vs RuntimeException, compiler checks and reading stack traces", "published": true },
+            { "id": "m09-try-catch-finally", "kind": "lesson", "number": 43, "title": "try, multi-catch, finally and return traps", "topic": "Specific-before-general catch order, union multi-catch (|) and finally return hazards", "published": true },
+            { "id": "m09-throw-and-resources", "kind": "lesson", "number": 44, "title": "throw, throws, try-with-resources and suppressed exceptions", "topic": "Automatic closing via AutoCloseable, LIFO close order and getSuppressed()", "published": true },
+            { "id": "m09-custom-exceptions", "kind": "lesson", "number": 45, "title": "Custom exceptions, chaining and best practices", "topic": "Domain exceptions, preserving root causes and @Override checked throws rules", "published": true },
+            { "id": "m09-review", "kind": "review", "number": 0, "title": "Module 9 review: exception handling and safe config parser", "topic": "Recap, SafeConfigApp mini project, error-swallowing case and 15-question quiz", "published": true },
+            { "id": "m09-interview", "kind": "interview", "number": 0, "title": "Module 9 interview questions", "topic": "Q&A on checked vs unchecked, finally traps, try-with-resources and custom exceptions", "published": true }
+          ]
+        },
+        {
+          "id": "m10",
+          "number": 10,
+          "title": "Beginner Java Projects",
+          "summary": "Eight standalone console applications that combine everything in Level 1.",
+          "topicCount": 0,
+          "projectCount": 8,
+          "plannedLessons": 0,
+          "items": [
+            { "id": "m10-overview", "kind": "overview", "number": 0, "title": "Module 10: Beginner Java Projects", "topic": "Eight standalone console applications bringing together all of Level 1", "published": true },
+            { "id": "m10-calculator", "kind": "project", "number": 46, "title": "Project 1: Safe CLI calculator", "topic": "Parsing expressions, switch dispatch and handling bad input without crashing", "published": true },
+            { "id": "m10-guessing-game", "kind": "project", "number": 47, "title": "Project 2: Number guessing and scoring game", "topic": "Random targets, bounded guesses, scoring rules and deterministic testability", "published": true },
+            { "id": "m10-student-manager", "kind": "project", "number": 48, "title": "Project 3: Student record and grade manager", "topic": "Resizable array storage, records, averages and letter-grade lookup", "published": true },
+            { "id": "m10-contact-book", "kind": "project", "number": 49, "title": "Project 4: Console contact book", "topic": "Encapsulated contact storage, duplicate protection, search and removal", "published": true },
+            { "id": "m10-todo-list", "kind": "project", "number": 50, "title": "Project 5: To-do task manager", "topic": "Task IDs, enum statuses, state transitions and filtered task views", "published": true },
+            { "id": "m10-expense-tracker", "kind": "project", "number": 51, "title": "Project 6: Personal expense tracker", "topic": "Exact BigDecimal money math, category enums and category totals", "published": true },
+            { "id": "m10-quiz-app", "kind": "project", "number": 52, "title": "Project 7: Text-based quiz engine", "topic": "Data-driven Question records, defensive options and score breakdown", "published": true },
+            { "id": "m10-bank-account", "kind": "project", "number": 53, "title": "Project 8: Simple bank account simulator", "topic": "Encapsulated balance invariants, BigDecimal transactions, custom exception and history", "published": true },
+            { "id": "m10-interview", "kind": "interview", "number": 0, "title": "Module 10 interview questions: Beginner Java synthesis", "topic": "Level 1 synthesis Q&A across architecture, OOP, Strings and exceptions", "published": true }
+          ],
+          "projects": [
+            "Safe CLI calculator",
+            "Number guessing and scoring game",
+            "Student record and grade manager",
+            "Console contact book",
+            "To-do task manager",
+            "Personal expense tracker",
+            "Text-based quiz engine",
+            "Simple bank account simulator"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "intermediate",
+      "name": "Level 2: Intermediate Java",
+      "short": "Intermediate",
+      "objective": "Develop professional Core Java engineering skills using Generics, Collections, Lambdas, Streams, java.time, NIO.2, Regex, Reflection, Networking, JDBC and plain-Java testing.",
+      "completion": [
+        "Design type-safe generic APIs with wildcards and PECS",
+        "Choose optimal Collection and Map implementations by complexity and ordering",
+        "Enforce equals/hashCode and Comparable/Comparator contracts",
+        "Write readable functional pipelines with Lambdas, Streams, Collectors and Optional",
+        "Model dates, durations and time zones accurately with java.time",
+        "Read, write and watch files using java.io and NIO.2 without encoding or leak bugs",
+        "Use regular expressions, custom annotations and reflection safely",
+        "Build TCP/UDP and HttpClient integrations and transactional JDBC code",
+        "Debug, log and test Core Java applications without external frameworks"
+      ],
+      "modules": [
+        {
+          "id": "m11",
+          "number": 11,
+          "title": "Generics and Type Safety",
+          "summary": "Generic classes and methods, bounded types, wildcards, PECS, type erasure and bridge methods.",
+          "topicCount": 15,
+          "projectCount": 0,
+          "plannedLessons": 4,
+          "items": []
+        },
+        {
+          "id": "m12",
+          "number": 12,
+          "title": "Collections Framework — Lists, Sets, Queues and Maps",
+          "summary": "List, Set, Queue, Deque, Map, SequencedCollection, equals/hashCode and Comparable vs Comparator.",
+          "topicCount": 23,
+          "projectCount": 0,
+          "plannedLessons": 6,
+          "items": []
+        },
+        {
+          "id": "m13",
+          "number": 13,
+          "title": "Functional Programming — Lambdas, Functional Interfaces and Method References",
+          "summary": "Functional interfaces, target typing, effectively final capture, composition and method references.",
+          "topicCount": 13,
+          "projectCount": 0,
+          "plannedLessons": 4,
+          "items": []
+        },
+        {
+          "id": "m14",
+          "number": 14,
+          "title": "Stream API, Collectors and Optional",
+          "summary": "Lazy stream pipelines, primitive streams, Collectors, Stream Gatherers, parallel caveats and Optional.",
+          "topicCount": 19,
+          "projectCount": 0,
+          "plannedLessons": 5,
+          "items": []
+        },
+        {
+          "id": "m15",
+          "number": 15,
+          "title": "Java 8+ Date and Time API",
+          "summary": "Instant, LocalDate/Time, ZonedDateTime, DST transitions, Duration, Period, DateTimeFormatter and Clock.",
+          "topicCount": 13,
+          "projectCount": 0,
+          "plannedLessons": 4,
+          "items": []
+        },
+        {
+          "id": "m16",
+          "number": 16,
+          "title": "Java I/O, NIO.2 and Serialization",
+          "summary": "Byte/char streams, Path and Files, FileChannel, ByteBuffer, Serializable risks and ObjectInputFilter.",
+          "topicCount": 19,
+          "projectCount": 0,
+          "plannedLessons": 5,
+          "items": []
+        },
+        {
+          "id": "m17",
+          "number": 17,
+          "title": "Regular Expressions, Annotations and Reflection",
+          "summary": "Pattern/Matcher and ReDoS awareness, custom annotations, runtime reflection, strong encapsulation and MethodHandles.",
+          "topicCount": 16,
+          "projectCount": 0,
+          "plannedLessons": 4,
+          "items": []
+        },
+        {
+          "id": "m18",
+          "number": 18,
+          "title": "Core Java Networking",
+          "summary": "TCP/UDP sockets, timeouts, modern sync/async HttpClient and the Simple Web Server.",
+          "topicCount": 12,
+          "projectCount": 0,
+          "plannedLessons": 3,
+          "items": []
+        },
+        {
+          "id": "m19",
+          "number": 19,
+          "title": "JDBC — Core Database Connectivity",
+          "summary": "DriverManager, PreparedStatement SQL-injection safety, ResultSet mapping, transactions and batching.",
+          "topicCount": 14,
+          "projectCount": 0,
+          "plannedLessons": 4,
+          "items": []
+        },
+        {
+          "id": "m20",
+          "number": 20,
+          "title": "Debugging, Logging and Plain-Java Testing",
+          "summary": "Stack traces, assertions, jdb, java.util.logging, System.Logger and dependency-free unit testing.",
+          "topicCount": 11,
+          "projectCount": 0,
+          "plannedLessons": 3,
+          "items": []
+        },
+        {
+          "id": "m21",
+          "number": 21,
+          "title": "Intermediate Java Projects",
+          "summary": "Eight multi-file applications that combine everything in Level 2.",
+          "topicCount": 0,
+          "projectCount": 8,
+          "plannedLessons": 0,
+          "items": [],
+          "projects": [
+            "Multi-client socket chat server and client",
+            "Async HTTP client and response analyzer",
+            "High-volume log file analyzer",
+            "Personal finance ledger",
+            "Directory watch and file sync utility",
+            "Generic in-memory repository and query engine",
+            "JDBC student and course registry CLI",
+            "Plain-Java reflection validator and test runner"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "advanced",
+      "name": "Level 3: Advanced Java",
+      "short": "Advanced",
+      "objective": "Master collection internals, multithreading, the Java Memory Model, Virtual Threads, JVM architecture, bytecode, garbage collection, diagnostics, JPMS and Java version evolution from Java 8 onwards.",
+      "completion": [
+        "Explain internal working of ArrayList, HashMap, TreeMap and ConcurrentHashMap",
+        "Prevent race conditions, deadlocks and visibility bugs using JMM happens-before rules",
+        "Use synchronized, explicit locks, atomics, ThreadPoolExecutor, ForkJoinPool and CompletableFuture",
+        "Scale blocking I/O safely with Virtual Threads, Scoped Values and Structured Concurrency",
+        "Trace class loading, JVM runtime data areas, javap bytecode and JIT optimizations",
+        "Compare Serial, Parallel, G1, ZGC and Shenandoah and diagnose memory leaks",
+        "Analyze thread dumps, heap dumps and JFR recordings with JDK diagnostic tools",
+        "Modularize applications with JPMS and jlink and replace Unsafe with FFM API",
+        "Track finalized, preview, incubator, deprecated and removed features from Java 8 to Java 27",
+        "Build high-concurrency, low-overhead Core Java systems"
+      ],
+      "modules": [
+        {
+          "id": "m22",
+          "number": 22,
+          "title": "Collections Framework Internals",
+          "summary": "ArrayList growth, HashMap perturbation, treeification and resizing, LinkedHashMap and ConcurrentHashMap internals.",
+          "topicCount": 15,
+          "projectCount": 0,
+          "plannedLessons": 4,
+          "items": []
+        },
+        {
+          "id": "m23",
+          "number": 23,
+          "title": "Multithreading Fundamentals, Synchronization and Locks",
+          "summary": "Thread lifecycle, interruption, race conditions, deadlocks, monitors, ReentrantLock, StampedLock and atomics.",
+          "topicCount": 17,
+          "projectCount": 0,
+          "plannedLessons": 5,
+          "items": []
+        },
+        {
+          "id": "m24",
+          "number": 24,
+          "title": "Java Memory Model (JMM)",
+          "summary": "CPU caches, reordering, happens-before rules, volatile barriers, final field safety and safe publication.",
+          "topicCount": 11,
+          "projectCount": 0,
+          "plannedLessons": 3,
+          "items": []
+        },
+        {
+          "id": "m25",
+          "number": 25,
+          "title": "Modern Concurrency — Executors, ForkJoin, Synchronizers and CompletableFuture",
+          "summary": "ThreadPoolExecutor internals, ForkJoinPool work-stealing, CompletableFuture pipelines, latches, barriers and BlockingQueues.",
+          "topicCount": 16,
+          "projectCount": 0,
+          "plannedLessons": 4,
+          "items": []
+        },
+        {
+          "id": "m26",
+          "number": 26,
+          "title": "Virtual Threads and Modern Java Concurrency",
+          "summary": "Project Loom Virtual Threads, carrier scheduling, pinning fixes, Scoped Values and Structured Concurrency.",
+          "topicCount": 12,
+          "projectCount": 0,
+          "plannedLessons": 3,
+          "items": []
+        },
+        {
+          "id": "m27",
+          "number": 27,
+          "title": "JVM Architecture, Class Loading and Bytecode Execution",
+          "summary": "Class loading phases, delegation, stack frames, javap bytecode, C1/C2 JIT compilation and AOT linking.",
+          "topicCount": 16,
+          "projectCount": 0,
+          "plannedLessons": 4,
+          "items": []
+        },
+        {
+          "id": "m28",
+          "number": 28,
+          "title": "Memory Management, Garbage Collection and JVM Tuning",
+          "summary": "TLABs, Compact Object Headers, GC roots, Reference types, G1, ZGC, Shenandoah, memory leaks and heap flags.",
+          "topicCount": 17,
+          "projectCount": 0,
+          "plannedLessons": 5,
+          "items": []
+        },
+        {
+          "id": "m29",
+          "number": 29,
+          "title": "Diagnostics, Profiling and Performance Engineering",
+          "summary": "jps, jstat, jstack, jmap, jcmd, thread/heap dumps, JFR, JMC, microbenchmarking traps and cache locality.",
+          "topicCount": 13,
+          "projectCount": 0,
+          "plannedLessons": 4,
+          "items": []
+        },
+        {
+          "id": "m30",
+          "number": 30,
+          "title": "Java Platform Module System (JPMS) and Advanced Core APIs",
+          "summary": "module-info.java, jlink, FFM API replacing Unsafe, Vector API status, ProcessBuilder and Core Security.",
+          "topicCount": 14,
+          "projectCount": 0,
+          "plannedLessons": 4,
+          "items": []
+        },
+        {
+          "id": "m31",
+          "number": 31,
+          "title": "Java Version Evolution (Java 8 through Java 27)",
+          "summary": "Release-by-release guide from Java 8 to Java 27 with JEP lifecycles, code comparisons and migration notes.",
+          "topicCount": 20,
+          "projectCount": 0,
+          "plannedLessons": 20,
+          "items": []
+        },
+        {
+          "id": "m32",
+          "number": 32,
+          "title": "Advanced Java Projects",
+          "summary": "Ten advanced Pure Core Java applications: web crawler, cache engine, log pipeline, key-value store and more.",
+          "topicCount": 0,
+          "projectCount": 10,
+          "plannedLessons": 0,
+          "items": [],
+          "projects": [
+            "High-throughput concurrent web crawler",
+            "Thread-safe in-memory LRU and TTL cache engine",
+            "Multi-threaded log ingestion and aggregation pipeline",
+            "Socket-based key-value store",
+            "CompletableFuture async workflow and retry orchestrator",
+            "Dependency-free scheduled task engine",
+            "JVM memory and thread diagnostic utility",
+            "Custom Spliterator and Stream Gatherer data pipeline",
+            "Annotation and reflection-driven CLI command router",
+            "Lock-free sliding-window rate limiter"
+          ]
+        }
+      ]
+    }
+  ],
+  "capstone": [
+    "Safe CLI calculator",
+    "Student record and grade manager",
+    "Multi-client socket chat server",
+    "JDBC student and course registry CLI",
+    "High-throughput concurrent web crawler",
+    "Thread-safe in-memory LRU and TTL cache engine",
+    "Multi-threaded log ingestion and aggregation pipeline",
+    "JVM memory and thread diagnostic utility"
+  ]
+}
+
