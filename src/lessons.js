@@ -12,9 +12,27 @@ export async function getLesson(day) {
   const document = new DOMParser().parseFromString(html, "text/html");
   const content = document.querySelector("main .wrap.narrow");
   const story = document.querySelector("#story");
-  if (!content || !story) {
+  if (!content) {
     throw new Error(`Lesson content is incomplete: ${filename}`);
   }
+
+  // No publication dates on lesson pages.
+  content.querySelectorAll(".dayhead .eyebrow span").forEach((chip) => {
+    if (/^(Mon|Tue|Wed|Thu|Fri|Sat|Sun)\b/.test(chip.textContent.trim())) chip.remove();
+  });
+
+  // Restyle the "Topic:" line as a chip (drop its inline colour).
+  content.querySelectorAll(".dayhead p.mono").forEach((line) => {
+    line.removeAttribute("style");
+    line.classList.add("topic-chip");
+  });
+
+  // No "Your turn" question and no LinkedIn/newsletter block on lesson pages.
+  content.querySelector(".ask")?.remove();
+  content.querySelector(".subscribe")?.closest("section")?.remove();
+
+  // The portal renders its own previous/next navigation.
+  content.querySelector("nav.pager")?.remove();
 
   content.querySelectorAll('a[href^="index.html"]').forEach((link) => {
     link.setAttribute(
@@ -28,6 +46,6 @@ export async function getLesson(day) {
     description:
       document.querySelector('meta[name="description"]')?.content || "",
     html: content.innerHTML,
-    story: JSON.parse(story.textContent),
+    story: story ? JSON.parse(story.textContent) : null,
   };
 }

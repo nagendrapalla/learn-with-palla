@@ -8,6 +8,14 @@ export function initializeStory(root, S) {
   var svg = root.querySelector(".stage");
   var reduced = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
   var KIND = { setup: "The setup", "break": "It breaks", why: "Why it broke", fix: "The fix", result: "The result" };
+  if (S.labels) for (var lk in S.labels) KIND[lk] = S.labels[lk]; // a story can use its own step names
+  // Optional little icons drawn inside the boxes: story JSON "icons": ["people", "database", ...]
+  var ICONS = {
+    people: '<circle cx="9" cy="8" r="3.2"/><path d="M3 20a6 6 0 0 1 12 0"/><circle cx="17" cy="9" r="2.5"/><path d="M16 14.2A5 5 0 0 1 21 19"/>',
+    database: '<ellipse cx="12" cy="5.5" rx="7.5" ry="3"/><path d="M4.5 5.5v13c0 1.7 3.4 3 7.5 3s7.5-1.3 7.5-3v-13M4.5 12c0 1.7 3.4 3 7.5 3s7.5-1.3 7.5-3"/>',
+    cart: '<path d="M3 4h2.5l2 11h10l2-8H7"/><circle cx="9.5" cy="19" r="1.4"/><circle cx="16.5" cy="19" r="1.4"/>'
+  };
+  var iconNames = S.icons || [];
 
   // Layout in a 600-wide drawing
   var n = actors.length, W = 600, H, bw, bh = 60, pos = [];
@@ -69,17 +77,22 @@ export function initializeStory(root, S) {
   var boxes = actors.map(function (name, i) {
     var g = el("g", { "class": "box" });
     el("rect", { x: pos[i][0] - bw / 2, y: pos[i][1] - bh / 2, width: bw, height: bh, rx: 6 }, g);
-    var t = el("text", { x: pos[i][0], y: pos[i][1] + 6, "text-anchor": "middle" }, g);
+    var icon = ICONS[iconNames[i]];
+    if (icon) {
+      var ig = el("g", { "class": "ico", transform: "translate(" + (pos[i][0] - bw / 2 + 14) + " " + (pos[i][1] - 14) + ") scale(1.17)" }, g);
+      ig.innerHTML = icon;
+    }
+    var t = el("text", { x: pos[i][0] + (icon ? 18 : 0), y: pos[i][1] + 6, "text-anchor": "middle" }, g);
     t.textContent = name;
     var m = el("text", { "class": "mark", x: pos[i][0] + bw / 2 - 14, y: pos[i][1] - bh / 2 - 8, "text-anchor": "middle" }, g);
-    return { g: g, text: t, mark: m };
+    return { g: g, text: t, mark: m, pad: icon ? 62 : 18 };
   });
   function fit() {
     boxes.forEach(function (b) {
       var size = 19;
       b.text.style.fontSize = size + "px";
       try {
-        while (b.text.getComputedTextLength() > bw - 18 && size > 11) { size -= 1; b.text.style.fontSize = size + "px"; }
+        while (b.text.getComputedTextLength() > bw - b.pad && size > 11) { size -= 1; b.text.style.fontSize = size + "px"; }
       } catch (e) {}
     });
   }
@@ -187,26 +200,5 @@ export function initializeStory(root, S) {
       handlers[0].removeEventListener("keydown", handlers[2]);
     });
     delete root.storyTimeline;
-  };
-}
-
-// "Your turn" options
-export function initializeLessonQuiz(root) {
-  var btns = Array.prototype.slice.call(root.querySelectorAll(".opts button"));
-  var msg = root.querySelector(".answered");
-  var handlers = btns.map(function (button) {
-    var handler = function () {
-      btns.forEach(function (option) {
-        option.setAttribute("aria-pressed", option === button ? "true" : "false");
-      });
-      if (msg) msg.hidden = false;
-    };
-    button.addEventListener("click", handler);
-    return handler;
-  });
-  return function () {
-    btns.forEach(function (button, index) {
-      button.removeEventListener("click", handlers[index]);
-    });
   };
 }
