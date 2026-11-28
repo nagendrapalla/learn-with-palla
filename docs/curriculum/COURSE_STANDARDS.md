@@ -69,6 +69,7 @@ The format is fixed. The content a lesson must contain depends on the kind of co
 | --- | --- |
 | **Programming** (Java, Python, JavaScript, DSA) | Code examples with real execution output, coding exercises, debugging exercises, practical projects. Output is copied from a real run |
 | **Framework** (Spring, Boot, Security, Data JPA, Hibernate, React, Angular, Node.js) | The application's architecture, the request lifecycle, configuration, dependency injection (where the framework has it), integrations, and implementation exercises |
+| **Solution architecture** (Solution Architect) | A case brief for every module, solution options compared in a trade-off matrix, architecture views and diagrams, requirements and constraints analysis, cost and risk estimates, integration and migration plans, a written solution document with its decision records, and a stakeholder presentation exercise. The capstone is a complete solution proposal for a case brief |
 | **System Design** (System Design, Distributed Systems Design) | Architecture diagrams, scalability scenarios, capacity estimation, bottleneck analysis, and design exercises with a worked answer |
 | **HLD and LLD** | Component diagrams, sequence diagrams, class diagrams, API contracts, and design challenges |
 | **Machine Learning** (Mathematics, ML, Computational Intelligence) | Mathematical explanations, datasets, algorithms, model training, evaluation, and experiments the learner can run |

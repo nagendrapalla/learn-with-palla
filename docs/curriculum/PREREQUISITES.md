@@ -53,6 +53,7 @@ Level 1 means Modules 1 to 10 of T1-03.
 | T3-07 | DDD | F-OOP | T3-01 (Week 3), T3-04 |
 | T3-08 | Distributed Systems Design | F-WEB, programming fundamentals | T3-01 (Weeks 5 and 6); T3-02 |
 | T3-09 | ADR | none | T3-01 (Day 12) |
+| T3-10 | Solution Architect | Working experience building software in any language, F-WEB, F-DIST | T3-01 (Weeks 2, 5 and 6), T3-02, T3-03, T3-09, T8-04, T8-05 |
 
 ## Track 4: Artificial Intelligence and Machine Learning
 

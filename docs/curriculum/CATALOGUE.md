@@ -1,6 +1,6 @@
 # Master course catalogue
 
-Eight tracks, 63 courses. Each course has an ID, the levels it covers (B = Beginner, I = Intermediate,
+Eight tracks, 64 courses. Each course has an ID, the levels it covers (B = Beginner, I = Intermediate,
 A = Advanced), its status (see the vocabulary in [README.md](README.md)), and a one-sentence scope.
 Prerequisites are in [PREREQUISITES.md](PREREQUISITES.md); the order of publishing is in
 [PUBLISHING_ROADMAP.md](PUBLISHING_ROADMAP.md).
@@ -49,6 +49,7 @@ projects. "B–A" means the course has modules at all three levels.
 | T3-07 | Domain-Driven Design (DDD) | I–A | Planned | Modelling a business domain: language, bounded contexts, aggregates and strategic design |
 | T3-08 | Distributed Systems Design | I–A | Planned | The design-level concepts: consistency, partitioning, replication, time, consensus and their trade-offs, independent of a language |
 | T3-09 | Architecture Decision Records (ADR) | B–I | Planned | Recording, reviewing and maintaining architecture decisions. Small enough to be a short course |
+| T3-10 | Solution Architect | I–A | Planned | The solution architect's job: turning one organization's business need into a complete, costed and defensible technical solution, choosing among options, fitting existing systems, and carrying it from proposal to delivery |
 
 ## Track 4: Artificial Intelligence and Machine Learning
 
@@ -135,6 +136,7 @@ to that course (or replaced with a link to it).
 | Agentic Harness Development (T5-07) | Runtime, orchestration, execution loop, state, permissions, safety, observability, reliability | Prompting and agent design |
 | Architecting AI Systems (T6-01) | End-to-end architecture of AI-powered applications | The lifecycle process (ADLC) |
 | ADLC (T6-07) | Lifecycle, evaluation, deployment, monitoring, governance, continuous improvement | The architecture itself |
+| Solution Architect (T3-10) | One solution for one business problem: options and selection, requirements and constraints, integration with what already exists, cost, risk, migration, solution documents and stakeholder communication | The internal structure of a product's code (T3-01), the general method of decomposing a problem (T3-02), component-level detail (T3-03) and class design (T3-04) |
 | Distributed Systems Design (T3-08) | Concepts and design trade-offs, language-independent | Building and operating them in the Java ecosystem |
 | Distributed Systems Engineering (T2-08) | Implementing, testing and running them in the Java ecosystem | The conceptual design framework |
 
@@ -152,6 +154,7 @@ re-teaching it, and the survey keeps its lessons. Examples that exist today:
 | Patterns, services, event-driven design, CQRS, serverless | Week 5 (Days 27 to 32) |
 | Data, consistency, caching, sagas, data as a product | Week 6 (Days 33 to 38) |
 | Architecture decision records | Day 12 and the ADR blocks used across lessons |
+| Business goals and stakeholders (the front half of a solution architect's work) | Week 2 (Days 8 to 14). T3-10 builds on these lessons and does not repeat them |
 
 ### Names the plan uses for the same thing
 

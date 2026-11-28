@@ -36,6 +36,8 @@ Notes:
   side takes T2-08 as well, and it fits after step 4.
 - Optional side steps: Spring Security (T2-03), Spring Data JPA (T2-04), Hibernate and JPA (T2-05), Event-Driven
   Architecture (T2-07), Domain-Driven Design (T3-07), ADR (T3-09).
+- Solution Architect (T3-10) is the natural last step for an engineer who wants the customer-facing side of
+  architecture: it uses everything on this path and adds options, cost, integration and stakeholder work.
 
 ## Path B: Python developer to AI engineer
 
@@ -89,6 +91,8 @@ Notes:
 
 - "Agentic AI" in the sequence is two things in the catalogue: building agents (T5-06) and architecting them
   (T6-03). T5-06 is the step on this path. T6-03 follows step 10 as an optional extension.
+- Solution Architect (T3-10) fits after step 5 for an engineer moving toward a solution or pre-sales role.
+  Its AI-specific counterpart on this path is Enterprise AI Architecture (step 11).
 - Steps 2 to 4 can be skipped by an engineer who already designs systems. The path is explicit about them
   because the plan lists them.
 
@@ -123,6 +127,7 @@ Some courses serve several paths. They are not on a path of their own:
 | Python Programming (T1-03, Published) | B, and a base for T1-04 and Track 4 |
 | Track 8 (practices) | Every path. Clean Code and Testing are good at any stage |
 | ADR (T3-09) | A and C |
+| Solution Architect (T3-10) | A and C, as an optional step |
 
 ## Adding a path
 

@@ -62,7 +62,7 @@ services.
 | Microservices using Spring Boot | T2-06 | Planned |
 | Distributed Systems (design) | T3-08 | Planned |
 | Domain-Driven Design | T3-07 | Planned |
-| *Placed here, not named in the sequence:* Event-Driven Architecture (T2-07), Distributed Systems Engineering (T2-08), ADR (T3-09) | | Planned |
+| *Placed here, not named in the sequence:* Event-Driven Architecture (T2-07), Distributed Systems Engineering (T2-08), ADR (T3-09), Solution Architect (T3-10) | | Planned |
 
 Phase gate: a learner can take a problem to a design at every level, and explain the trade-offs.
 
@@ -149,7 +149,7 @@ is only fully followable once they are Published.
 
 ## Check: every catalogue course has exactly one phase
 
-All 63 catalogue courses appear in exactly one phase: Phase 1 has 5, Phase 2 has 10, Phase 3 has 10,
+All 64 catalogue courses appear in exactly one phase: Phase 1 has 5, Phase 2 has 10, Phase 3 has 11,
 Phase 4 has 4, Phase 5 has 5, Phase 6 has 8, Phase 7 has 8 and Phase 8 has 13. Phase 4 lists five items but
 four courses, because "LLM Fundamentals" and "AI Application Development" are the two parts of T5-02.
 Update these counts when a course is added.
@@ -168,6 +168,7 @@ These need an answer from the author. Each has a recommendation so work is not b
 | 6 | **Phase 8.** The proposal above | Accept as a catch-all. Move individual courses earlier when they are needed |
 | 7 | **Equation rendering for Track 4** | Decide the approach before T4-01. This is an engineering task and sits outside the courses |
 | 8 | **Python extensions.** Frameworks (Django, Flask, FastAPI) and data libraries are not in this catalogue | Add them as Track 1 or Track 7 courses only when wanted. The Python outline already excludes them on purpose |
+| 9 | **Solution Architect: vendor neutrality.** The course touches cloud hosting and cost | Teach the method vendor-neutrally, with examples from named providers each checked against that provider's documentation. Do not tie the course to one provider |
 
 ## Moving a course forward
 
