@@ -82,6 +82,8 @@ export function findJdks(argv = []) {
   const systemJdks = discoverSystemJdks();
   const candidates = asked.length
     ? asked.map((entry) => {
+        // A JDK folder (the one that holds bin/java), as the usage line says, is the common case.
+        if (fs.existsSync(path.join(entry, "bin", process.platform === "win32" ? "java.exe" : "java"))) return jdkFromHome(entry);
         const clean = entry.replace(/[\\/]bin[\\/]?(?:java(?:c)?(?:\.exe)?)?$/i, "");
         return clean === entry ? { java: entry, javac: "javac", jshell: "jshell" } : jdkFromHome(clean);
       })
