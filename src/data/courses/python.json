@@ -1365,7 +1365,77 @@
           "topicCount": 25,
           "projectCount": 0,
           "plannedLessons": 6,
-          "items": []
+          "items": [
+            {
+              "id": "m18-overview",
+              "kind": "overview",
+              "title": "Module 18: The Python Standard Library",
+              "topic": "A guided tour of the modules that you will use every week",
+              "published": true
+            },
+            {
+              "id": "m18-system-files",
+              "kind": "lesson",
+              "number": 96,
+              "title": "Talking to the system: sys, os, pathlib, shutil and tempfile",
+              "topic": "The sys, os, pathlib, shutil and tempfile modules",
+              "published": true
+            },
+            {
+              "id": "m18-time-dates",
+              "kind": "lesson",
+              "number": 97,
+              "title": "Dates and times: datetime, time and calendar",
+              "topic": "The datetime, time and calendar modules, time zones and formatting",
+              "published": true
+            },
+            {
+              "id": "m18-math-random",
+              "kind": "lesson",
+              "number": 98,
+              "title": "Numbers and chance: math, random, secrets, statistics and uuid",
+              "topic": "The math, random, secrets, statistics and uuid modules",
+              "published": true
+            },
+            {
+              "id": "m18-data-formats",
+              "kind": "lesson",
+              "number": 99,
+              "title": "Describing and exchanging data: enum, dataclasses, json and csv",
+              "topic": "The enum, dataclasses, json and csv modules",
+              "published": true
+            },
+            {
+              "id": "m18-regex",
+              "kind": "lesson",
+              "number": 100,
+              "title": "Searching text with patterns: the re module",
+              "topic": "Regular expressions: search, match, findall, groups, substitution and flags",
+              "published": true
+            },
+            {
+              "id": "m18-logging-cli",
+              "kind": "lesson",
+              "number": 101,
+              "title": "Programs that run on their own: logging, argparse and subprocess",
+              "topic": "The logging, argparse and subprocess modules",
+              "published": true
+            },
+            {
+              "id": "m18-review",
+              "kind": "review",
+              "title": "Module 18 review: check yourself and build a log summary",
+              "topic": "Recap, quiz, real-world case and mini project",
+              "published": true
+            },
+            {
+              "id": "m18-interview",
+              "kind": "interview",
+              "title": "Module 18 interview questions: The Python Standard Library",
+              "topic": "Questions asked about the standard library, with answers",
+              "published": true
+            }
+          ]
         },
         {
           "id": "m19",
