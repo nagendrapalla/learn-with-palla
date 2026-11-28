@@ -1940,7 +1940,77 @@
           "topicCount": 24,
           "projectCount": 0,
           "plannedLessons": 6,
-          "items": []
+          "items": [
+            {
+              "id": "m25-overview",
+              "kind": "overview",
+              "title": "Module 25: Multithreading and Concurrency",
+              "topic": "Threads, locks, synchronization tools, queues, thread pools and the GIL",
+              "published": true
+            },
+            {
+              "id": "m25-threads-basics",
+              "kind": "lesson",
+              "number": 130,
+              "title": "Concurrency, processes and threads: your first threads",
+              "topic": "Concurrency compared with parallelism, processes and threads, the threading module, the thread lifecycle and thread scheduling",
+              "published": true
+            },
+            {
+              "id": "m25-race-locks",
+              "kind": "lesson",
+              "number": 131,
+              "title": "Race conditions, locks and deadlocks",
+              "topic": "Race conditions, thread safety, Lock, atomic operations and deadlocks",
+              "published": true
+            },
+            {
+              "id": "m25-sync-primitives",
+              "kind": "lesson",
+              "number": 132,
+              "title": "Synchronization tools: RLock, Semaphore, Event, Condition and Barrier",
+              "topic": "Re-entrant locks, semaphores, events, conditions, barriers and how threads wait for each other",
+              "published": true
+            },
+            {
+              "id": "m25-queue-communication",
+              "kind": "lesson",
+              "number": 133,
+              "title": "Passing work between threads with queues",
+              "topic": "Thread communication, queue.Queue, producers and consumers, sentinels, task_done and join",
+              "published": true
+            },
+            {
+              "id": "m25-executors-futures",
+              "kind": "lesson",
+              "number": 134,
+              "title": "Thread pools and futures: ThreadPoolExecutor",
+              "topic": "ThreadPoolExecutor, submit and map, Future objects, as_completed, exceptions and cancellation",
+              "published": true
+            },
+            {
+              "id": "m25-gil-free-threading",
+              "kind": "lesson",
+              "number": 135,
+              "title": "The GIL, free-threaded Python and thread performance",
+              "topic": "The global interpreter lock, thread scheduling and the switch interval, free-threaded Python, performance and best practices",
+              "published": true
+            },
+            {
+              "id": "m25-review",
+              "kind": "review",
+              "title": "Module 25 review: check yourself and build a task runner",
+              "topic": "Recap, quiz, real-world case and mini project",
+              "published": true
+            },
+            {
+              "id": "m25-interview",
+              "kind": "interview",
+              "title": "Module 25 interview questions: Multithreading and Concurrency",
+              "topic": "Questions asked about threads and concurrency, with answers",
+              "published": true
+            }
+          ]
         },
         {
           "id": "m26",
