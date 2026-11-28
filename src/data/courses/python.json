@@ -199,7 +199,17 @@
           "topicCount": 0,
           "projectCount": 8,
           "plannedLessons": 0,
-          "items": []
+          "items": [],
+          "projects": [
+            "Calculator application",
+            "Number guessing game",
+            "Student management system",
+            "Contact book application",
+            "To-do list application",
+            "Expense tracker",
+            "File organizer",
+            "Basic quiz application"
+          ]
         }
       ]
     },
@@ -328,7 +338,17 @@
           "topicCount": 0,
           "projectCount": 8,
           "plannedLessons": 0,
-          "items": []
+          "items": [],
+          "projects": [
+            "REST API client using standard libraries",
+            "Inventory management application",
+            "Library management system",
+            "Banking application",
+            "Log analysis tool",
+            "Multi-file data processing application",
+            "CLI task management tool",
+            "File synchronization utility"
+          ]
         }
       ]
     },
@@ -478,9 +498,31 @@
           "topicCount": 0,
           "projectCount": 10,
           "plannedLessons": 0,
-          "items": []
+          "items": [],
+          "projects": [
+            "Concurrent web crawler",
+            "Async file processing engine",
+            "Multithreaded log processor",
+            "Custom caching engine",
+            "In-memory key-value store",
+            "Task scheduling system",
+            "Memory profiling utility",
+            "Custom iterator and generator library",
+            "Event-driven application",
+            "High-performance data processing tool"
+          ]
         }
       ]
     }
+  ],
+  "capstone": [
+    "Student management system",
+    "Banking application",
+    "Inventory management system",
+    "File processing utility",
+    "Concurrent web crawler",
+    "Asynchronous processing engine",
+    "Custom caching system",
+    "High-performance data processing application"
   ]
 }

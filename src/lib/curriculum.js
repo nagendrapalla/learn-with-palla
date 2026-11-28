@@ -114,6 +114,7 @@ const pythonModules = pythonData.levels.flatMap((level) =>
     topicCount: module.topicCount,
     projectCount: module.projectCount,
     plannedLessons: module.plannedLessons,
+    projects: module.projects || [],
     items: module.items,
   })),
 );
@@ -141,6 +142,7 @@ const python = finish(
     totalLessons: pythonModules.reduce((sum, module) => sum + module.plannedLessons, 0),
     totalProjects: pythonModules.reduce((sum, module) => sum + module.projectCount, 0),
     totalTopics: pythonModules.reduce((sum, module) => sum + module.topicCount, 0),
+    capstone: pythonData.capstone,
     levels: pythonData.levels.map(({ id, name, short, objective, completion, modules }) => ({
       id,
       name,

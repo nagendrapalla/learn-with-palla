@@ -9,6 +9,7 @@ const LessonPage = lazy(() => import("./pages/Lesson.jsx"));
 // A page that shows every lesson block, for development only. Dead code in the production build.
 const BlocksPreview = import.meta.env.DEV ? lazy(() => import("./pages/BlocksPreview.jsx")) : null;
 import { About, CoursePage, Courses, NotFound, SearchPage } from "./pages/Browse.jsx";
+import LevelCoursePage from "./pages/LevelCoursePage.jsx";
 import { startAnalyticsIfAllowed, trackPageView } from "./lib/analytics.js";
 import { ConsentBanner } from "./components/Consent.jsx";
 import Privacy from "./pages/Privacy.jsx";
@@ -64,7 +65,7 @@ function App() {
       <Route path="/" element={<Home />} />
       <Route path="/courses" element={<Courses />} />
       {COURSES.map((course) => (
-        <Route key={course.slug} path={course.path} element={<CoursePage course={course} />} />
+        <Route key={course.slug} path={course.path} element={course.levels ? <LevelCoursePage course={course} /> : <CoursePage course={course} />} />
       ))}
       {BlocksPreview ? <Route path="/__blocks" element={<Suspense fallback={null}><BlocksPreview /></Suspense>} /> : null}
       <Route path="/:course/:slug" element={<LessonRoute />} />

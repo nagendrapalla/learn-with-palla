@@ -101,17 +101,6 @@ const includes = [
 export function CoursePage({ course }) {
   useSeo(courseSeo(course));
   const progress = useProgress(course.slug);
-  const live = course.status === "live";
-  const facts = live
-    ? includes
-    : [
-        ["target", "Practice questions in every lesson, with hints and solutions"],
-        ["book", "Short explanations, then you run the code yourself"],
-        ["layers", "Beginner, Intermediate and Advanced levels"],
-        ["device", "Runs on your own computer: Windows, macOS or Linux"],
-        ["trend", "Progress saved in your browser"],
-        ["infinity", "Self-paced, learn on your schedule"],
-      ];
 
   return (
     <main>
@@ -129,19 +118,9 @@ export function CoursePage({ course }) {
             <p className="hero-lede">{course.lede}</p>
             <ul className="chip-row">
               <li><b>Free</b></li>
-              {live ? (
-                <>
-                  <li>Beginner friendly</li>
-                  <li>Self-paced</li>
-                  <li>{course.lessons.length} of {course.totalLessons} lessons published</li>
-                </>
-              ) : (
-                <>
-                  <li>Coming soon</li>
-                  <li>{course.levels.length} levels · {course.groups.length - 1} modules</li>
-                  <li>About {course.totalLessons} lessons · {course.totalProjects} projects</li>
-                </>
-              )}
+              <li>Beginner friendly</li>
+              <li>Self-paced</li>
+              <li>{course.lessons.length} of {course.totalLessons} lessons published</li>
             </ul>
             <p className="byline">Created by <b>{course.author}</b></p>
             <div className="hero-share"><ShareMenu title={course.title} className="btn btn-outline-light" align="start" /></div>
@@ -158,15 +137,9 @@ export function CoursePage({ course }) {
                 <small>{progress.done} of {progress.total} lessons complete</small>
               </div>
             ) : null}
-            {live ? (
-              <Link className="btn btn-primary btn-block" to={progress.resumePath}>
-                {progress.started ? "Continue learning" : "Start learning free"} <Icon name="arrow" />
-              </Link>
-            ) : (
-              <a className="btn btn-primary btn-block" href={newsletterUrl} target="_blank" rel="noopener noreferrer">
-                Get notified when it opens <Icon name="external" />
-              </a>
-            )}
+            <Link className="btn btn-primary btn-block" to={progress.resumePath}>
+              {progress.started ? "Continue learning" : "Start learning free"} <Icon name="arrow" />
+            </Link>
           </aside>
         </div>
       </section>
@@ -174,7 +147,7 @@ export function CoursePage({ course }) {
       <section className="includes-strip" aria-label="This course includes">
         <div className="container">
           <ul className="include-grid">
-            {facts.map(([icon, text]) => (
+            {includes.map(([icon, text]) => (
               <li key={text}><Icon name={icon} /> {text}</li>
             ))}
           </ul>
