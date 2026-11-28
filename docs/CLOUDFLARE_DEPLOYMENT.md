@@ -100,7 +100,7 @@ The domain stays registered at Hostinger (renewals are paid there). Only its DNS
 9. **Analytics and search.**
    - In Google Search Console, add `learnwithpalla.in` as a **Domain** property. It verifies with a TXT record that you add in Cloudflare DNS.
    - Submit `https://learnwithpalla.in/sitemap.xml`.
-   - In Google Analytics, open **Reports > Realtime**, visit a few pages, and check that hits arrive.
+   - Click **Accept** on the cookie banner, then in Google Analytics open **Reports > Realtime**, visit a few pages, and check that hits arrive.
 
 ## 6. Environment variables
 
@@ -207,7 +207,7 @@ Then in a browser:
 1. Open a lesson, refresh it, and open it in a new tab. It should load each time.
 2. Open the developer console. There should be no red `Refused to ...` messages. (One 404 for a deliberately wrong address is expected.)
 3. Share a link in a chat app, or use a social card validator, and check the preview image.
-4. In Google Analytics open **Reports > Realtime**, visit a few pages, and check they appear.
+4. Click **Accept** on the cookie banner, then in Google Analytics open **Reports > Realtime**, visit a few pages, and check they appear. Clicking **Decline** should send nothing.
 5. In Google Search Console, add the site, submit the sitemap, and use URL Inspection on a lesson.
 
 Before pushing, you can run `VITE_SITE_URL=https://learnwithpalla.in npm run build` locally. The build prints a summary and an SEO audit. `npm run preview` serves `dist/`, though it does not apply `_headers`, `_redirects` or `wrangler.jsonc`.
@@ -238,7 +238,7 @@ Or fix it in git: `git revert <bad commit>` on `main` and push, which deploys th
 | Blank page or missing fonts or analytics | A Content Security Policy violation. Read the console message, then change `public/_headers`. |
 | Headers are not applied | `_headers` must be at the root of the output (`dist/_headers`), so it must be in `public/`. It may have at most 100 rules and 2000 characters per line. |
 | Old content after deploying | HTML is always revalidated. Hard refresh, and check that the build you expect is the production one. |
-| Analytics shows nothing | Tracking is off on `localhost`, in development, and for visitors who send "Do Not Track". Ad blockers also hide it. Test in a normal window on the live address. |
+| Analytics shows nothing | Tracking starts only after a visitor clicks **Accept** on the cookie banner, and never runs on `localhost` or in development. Click Accept first, then browse. Ad blockers also hide it. |
 
 ## If you use Cloudflare Pages instead
 

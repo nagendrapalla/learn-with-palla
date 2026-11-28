@@ -3,7 +3,7 @@
 // It is never imported by the app itself.
 
 import { COURSE, COURSE_PATH, lessonPath, lessons, newsletterUrl, upcomingCourses, weeks } from "./curriculum.js";
-import { aboutSeo, courseSeo, coursesSeo, homeSeo, lessonSeo, searchSeo } from "./seo.js";
+import { aboutSeo, courseSeo, coursesSeo, homeSeo, lessonSeo, privacySeo, searchSeo } from "./seo.js";
 
 const content = import.meta.glob("../content/architecture/day-*.js", { eager: true });
 const contentFor = (day) => content[`../content/architecture/day-${String(day).padStart(2, "0")}.js`]?.default;
@@ -73,7 +73,10 @@ export function duplicateSlugs() {
 
 // Pages that are real URLs but are kept out of search results (and out of the sitemap).
 export function utilityRoutes() {
-  return [{ path: "/search", seo: searchSeo(), body: `<h1>Search lessons</h1><p>${esc(searchSeo().description)}</p>${nav()}` }];
+  return [
+    { path: "/search", seo: searchSeo(), body: `<h1>Search lessons</h1><p>${esc(searchSeo().description)}</p>${nav()}` },
+    { path: "/privacy", seo: privacySeo(), body: `<h1>Privacy and cookies</h1><p>${esc(privacySeo().description)}</p>${nav()}` },
+  ];
 }
 
 // One social card (1200 x 630) for every indexable page, drawn by scripts/seo-assets.mjs.

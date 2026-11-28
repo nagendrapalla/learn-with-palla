@@ -2,6 +2,7 @@ import { useEffect, useState } from "react";
 import { Link, useLocation } from "react-router-dom";
 import { Brand, ThemeToggle } from "./Chrome.jsx";
 import { CourseOutline, ProgressBar } from "./Course.jsx";
+import { CookieSettingsLink } from "./Consent.jsx";
 import { Icon } from "./Icons.jsx";
 import { COURSE, COURSE_PATH, lessonFromPath } from "../lib/curriculum.js";
 import { useProgress } from "../lib/progress.js";
@@ -60,6 +61,10 @@ export function AppShell({ children }) {
         <div className="sidebar-foot">
           <Link className="sidebar-home" to="/">Home</Link>
           <ThemeToggle />
+        </div>
+        <div className="sidebar-legal">
+          <Link to="/privacy">Privacy</Link>
+          <CookieSettingsLink className="link-button" />
         </div>
       </aside>
       {open ? <div className="sidebar-backdrop" onClick={() => setOpen(false)} aria-hidden="true" /> : null}

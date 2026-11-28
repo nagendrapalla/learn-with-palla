@@ -693,3 +693,26 @@ a.tile:hover .tile-status:not(.is-done) { color: var(--accent); }
 .hero-share { margin-top: 16px; }
 @media (max-width: 720px) { .lesson-toolbar .share, .lesson-toolbar .share > .btn { width: 100%; } .share-pop { left: 0; right: auto; } }
 .share-pop.is-start { left: 0; right: auto; }
+
+/* ---------- Cookie consent, privacy page, small link buttons ---------- */
+.consent { position: fixed; z-index: 90; left: 50%; bottom: 16px; width: min(560px, calc(100vw - 32px)); transform: translateX(-50%); padding: 18px 20px; border: 1px solid var(--line-strong); border-radius: 14px; background: var(--surface); color: var(--ink); box-shadow: var(--shadow-md); }
+.consent:focus { outline: 2px solid var(--amber); outline-offset: 2px; }
+.consent h2 { margin: 0 0 6px; font-size: 1.05rem; }
+.consent p { margin: 0 0 14px; color: var(--muted); font-size: 0.92rem; line-height: 1.55; }
+.consent p a { color: var(--ink); text-underline-offset: 3px; }
+.consent-actions { display: flex; flex-wrap: wrap; gap: 10px; }
+.consent-actions .btn { flex: 1 1 140px; min-height: 42px; }
+.link-button { padding: 0; border: 0; background: none; color: inherit; font: inherit; text-align: left; text-decoration: underline; text-underline-offset: 3px; cursor: pointer; }
+.site-footer .footer-cookie { color: #C5D0E0; font-size: 0.92rem; text-decoration: none; }
+.site-footer .footer-cookie:hover { color: var(--amber-soft); }
+.sidebar-legal { display: flex; gap: 16px; padding: 10px 18px 14px; color: #A9B7CB; font-size: 0.8rem; }
+.sidebar-legal a { color: inherit; }
+.sidebar-legal a:hover, .sidebar-legal .link-button:hover { color: #FFFFFF; }
+.prose { max-width: 760px; }
+.prose h2 { margin: 32px 0 10px; font-size: 1.35rem; }
+.prose h2:first-child { margin-top: 0; }
+.prose p, .prose li { font-size: 1.02rem; line-height: 1.7; }
+.prose p { margin: 0 0 14px; }
+.prose ul { display: grid; gap: 8px; margin: 0 0 14px; padding-left: 1.3em; }
+.prose code { padding: 1px 6px; border-radius: 6px; background: var(--bg-soft); font-family: var(--font-mono); font-size: 0.9em; }
+.prose .link-button { color: var(--ink); font-weight: 600; }
