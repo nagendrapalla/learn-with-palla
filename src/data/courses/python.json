@@ -1597,7 +1597,86 @@
           "topicCount": 0,
           "projectCount": 8,
           "plannedLessons": 0,
-          "items": [],
+          "items": [
+            {
+              "id": "m21-overview",
+              "kind": "overview",
+              "title": "Module 21: Intermediate Python Projects",
+              "topic": "Eight larger programs that combine everything in Level 2",
+              "published": true
+            },
+            {
+              "id": "m21-api-client",
+              "kind": "project",
+              "number": 113,
+              "title": "Project 1: a REST API client with only the standard library",
+              "topic": "REST API client using standard libraries",
+              "published": true
+            },
+            {
+              "id": "m21-inventory",
+              "kind": "project",
+              "number": 114,
+              "title": "Project 2: an inventory that cannot get into a nonsense state",
+              "topic": "Inventory management application",
+              "published": true
+            },
+            {
+              "id": "m21-library",
+              "kind": "project",
+              "number": 115,
+              "title": "Project 3: a library that lends books, and charges for late ones",
+              "topic": "Library management system",
+              "published": true
+            },
+            {
+              "id": "m21-banking",
+              "kind": "project",
+              "number": 116,
+              "title": "Project 4: a bank that never loses a cent",
+              "topic": "Banking application",
+              "published": true
+            },
+            {
+              "id": "m21-log-analyzer",
+              "kind": "project",
+              "number": 117,
+              "title": "Project 5: a log analyser built from generators",
+              "topic": "Log analysis tool",
+              "published": true
+            },
+            {
+              "id": "m21-multi-file",
+              "kind": "project",
+              "number": 118,
+              "title": "Project 6: a data-processing program in several files",
+              "topic": "Multi-file data processing application",
+              "published": true
+            },
+            {
+              "id": "m21-task-cli",
+              "kind": "project",
+              "number": 119,
+              "title": "Project 7: a task manager for the command line",
+              "topic": "CLI task management tool",
+              "published": true
+            },
+            {
+              "id": "m21-file-sync",
+              "kind": "project",
+              "number": 120,
+              "title": "Project 8: a file synchronizer that copies only what changed",
+              "topic": "File synchronization utility",
+              "published": true
+            },
+            {
+              "id": "m21-interview",
+              "kind": "interview",
+              "title": "Module 21 interview questions: Level 2 in review",
+              "topic": "Questions asked about intermediate Python, with answers",
+              "published": true
+            }
+          ],
           "projects": [
             "REST API client using standard libraries",
             "Inventory management application",
