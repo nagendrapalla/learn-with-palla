@@ -2428,7 +2428,61 @@
           "topicCount": 16,
           "projectCount": 0,
           "plannedLessons": 4,
-          "items": []
+          "items": [
+            {
+              "id": "m32-overview",
+              "kind": "overview",
+              "title": "Module 32: Advanced Python Language Features",
+              "topic": "Advanced typing, metaprogramming, import hooks and an introduction to the C API",
+              "published": true
+            },
+            {
+              "id": "m32-typing",
+              "kind": "lesson",
+              "number": 163,
+              "title": "Advanced typing: protocols, generics, type aliases and what runs",
+              "topic": "Structural typing with Protocol, generic functions and classes, the type statement, Literal, TypedDict, overload, and how annotations behave at runtime",
+              "published": true
+            },
+            {
+              "id": "m32-metaprogramming",
+              "kind": "lesson",
+              "number": 164,
+              "title": "Metaprogramming: code that writes and inspects code",
+              "topic": "Creating classes with type, __init_subclass__, class decorators, plugin registries, inspect and the types module, and the limits of exec and eval",
+              "published": true
+            },
+            {
+              "id": "m32-import-hooks",
+              "kind": "lesson",
+              "number": 165,
+              "title": "Import hooks: finders, loaders and loading code on demand",
+              "topic": "importlib, import_module, find_spec, sys.meta_path, writing a finder and a loader, plugin discovery and the risks",
+              "published": true
+            },
+            {
+              "id": "m32-c-api",
+              "kind": "lesson",
+              "number": 166,
+              "title": "Crossing into C: ctypes, memoryview and what an extension module is",
+              "topic": "Calling C libraries with ctypes, C types and structures, sharing memory with memoryview and the buffer protocol, and an introduction to the C API",
+              "published": true
+            },
+            {
+              "id": "m32-review",
+              "kind": "review",
+              "title": "Module 32 review: check yourself and build a plugin framework",
+              "topic": "Recap, quiz, real-world case and mini project",
+              "published": true
+            },
+            {
+              "id": "m32-interview",
+              "kind": "interview",
+              "title": "Module 32 interview questions: Advanced Python Language Features",
+              "topic": "Questions asked about advanced language features, with answers",
+              "published": true
+            }
+          ]
         },
         {
           "id": "m33",
