@@ -13,6 +13,9 @@ should grow into.
 | [COURSE_STANDARDS.md](COURSE_STANDARDS.md) | The standard course and lesson structure, the instructional needs of each kind of course, and completion criteria |
 | [PUBLISHING_ROADMAP.md](PUBLISHING_ROADMAP.md) | The seven publishing phases, where the courses the phases do not name are placed, and the open decisions |
 
+The platform work needed to hold all of these courses (build size, catalogue, search, verification, accounts) is
+in [`../PLATFORM_PLAN.md`](../PLATFORM_PLAN.md).
+
 Course-level documents stay with their course: `docs/python/OUTLINE.md` (the Python outline) and
 `docs/python/AUTHORING.md` (how a Python page is written) are unchanged and remain the reference for that course.
 

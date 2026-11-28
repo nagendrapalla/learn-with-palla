@@ -7,7 +7,7 @@ Learn With Palla is a React learning portal built with Vite. Lessons use short s
 - **Complete Python Programming** (`/python`): available now. 34 modules in three levels, with 162 lessons and 26 projects.
 - **Java** is being written separately and **JavaScript** has no content yet. Both are listed as "Coming soon" (see `upcomingCourses` in `src/lib/curriculum.js`).
 
-The full plan, with every course, its prerequisites, the learning paths, the course standards and the order of publishing, is in [`docs/curriculum/`](docs/curriculum/README.md). It is the source of truth for what the platform will teach; `src/lib/curriculum.js` is what is live.
+The full plan, with every course, its prerequisites, the learning paths, the course standards and the order of publishing, is in [`docs/curriculum/`](docs/curriculum/README.md). What the platform itself must become to hold them all (build size, catalogue, search, verification) is in [`docs/PLATFORM_PLAN.md`](docs/PLATFORM_PLAN.md). It is the source of truth for what the platform will teach; `src/lib/curriculum.js` is what is live.
 
 The portal is free and needs no account. It has a home page (`/`), a course catalog with search (`/courses`), a course page with the full curriculum (`/learning-path`), site-wide lesson search (`/search`), and an about page (`/about`). Lesson pages use a sidebar + content-window layout: the course outline and progress sit in the sidebar, the lesson in the content window, with a "Mark as complete" button and previous/next navigation.
 
