@@ -35,9 +35,9 @@ function SectionFooter({ section, index, sections, state, day }) {
 
 // ArchitectureLessonLayout: renders any structured lesson (eight sections, right-hand context panel).
 export default function StructuredLesson({ lesson }) {
-  const day = lesson.dayNumber;
+  const day = lesson.stateKey ?? lesson.dayNumber;
   const state = useLessonState(day);
-  const progress = useProgress();
+  const progress = useProgress(lesson.courseSlug);
   const [active, setActive] = useState(lesson.sections[0].sectionId);
   const rootRef = useRef(null);
   const reading = useRef(0);
@@ -109,8 +109,8 @@ export default function StructuredLesson({ lesson }) {
 
   const allDone = lesson.sections.every((s) => state.done.includes(s.sectionId));
   useEffect(() => {
-    if (allDone && !progress.completed.has(day)) setComplete(day, true);
-  }, [allDone, day, progress.completed]);
+    if (allDone && !progress.completed.has(String(lesson.lessonId))) setComplete(lesson.courseSlug, lesson.lessonId, true);
+  }, [allDone, lesson.courseSlug, lesson.lessonId, progress.completed]);
 
   return (
     <LessonContext.Provider value={value}>

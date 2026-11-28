@@ -1,8 +1,10 @@
 import { validateLesson } from "./schema.js";
 
-// Lesson content lives in src/content/architecture/day-NN.js and is loaded on demand.
-const loaders = import.meta.glob("../content/architecture/day-*.js");
-const keyFor = (day) => `../content/architecture/day-${String(day).padStart(2, "0")}.js`;
+// Lesson content lives in src/content/<course folder>/ and is loaded on demand: day-NN.js for Software
+// Architecture, and one file per page (named by its id) for Python. Files whose names start with "_" are
+// helpers, not lessons.
+const loaders = import.meta.glob(["../content/architecture/day-*.js", "../content/python/*.js"]);
+const keyFor = (course, item) => `../content/${course.contentDir}/${course.contentFile(item)}.js`;
 
 // Authors list the right answer wherever it reads best. To keep the right answer from sitting in the
 // same place every time, quiz options are shuffled in a fixed, repeatable way for each lesson.
@@ -19,9 +21,10 @@ function mulberry32(seed) {
 }
 
 export function balanceQuiz(lesson) {
+  if (!lesson.quizQuestions?.length) return lesson;
   const questions = lesson.quizQuestions.map((item, index) => {
     if (item.options.every((option) => option.length <= 18)) return item;
-    const random = mulberry32(lesson.dayNumber * 1009 + index * 31 + 7);
+    const random = mulberry32((lesson.dayNumber || 1) * 1009 + index * 31 + 7);
     const order = item.options.map((_, i) => i);
     for (let i = order.length - 1; i > 0; i -= 1) {
       const j = Math.floor(random() * (i + 1));
@@ -32,15 +35,17 @@ export function balanceQuiz(lesson) {
   return { ...lesson, quizQuestions: questions };
 }
 
-export const hasStructuredLesson = (day) => keyFor(day) in loaders;
+export const hasStructuredLesson = (course, item) => keyFor(course, item) in loaders;
 
-export async function loadStructuredLesson(day) {
-  const load = loaders[keyFor(day)];
+// Loads a page of a course. The result also says which course and page it is, and under which key its
+// per-learner state (finished sections, quiz answers and so on) is saved.
+export async function loadStructuredLesson(course, item) {
+  const load = loaders[keyFor(course, item)];
   if (!load) return null;
   const lesson = (await load()).default;
   if (import.meta.env.DEV) {
     const problems = validateLesson(lesson);
-    if (problems.length) console.warn(`Lesson ${day} schema problems:\n- ${problems.join("\n- ")}`);
+    if (problems.length) console.warn(`Lesson ${item.id} schema problems:\n- ${problems.join("\n- ")}`);
   }
-  return balanceQuiz(lesson);
+  return { ...balanceQuiz(lesson), courseSlug: course.slug, lessonId: item.id, stateKey: course.stateKey(item) };
 }

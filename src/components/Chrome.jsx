@@ -2,14 +2,14 @@ import { useEffect, useState } from "react";
 import { Link, NavLink, useLocation } from "react-router-dom";
 import { CookieSettingsLink } from "./Consent.jsx";
 import { Icon } from "./Icons.jsx";
-import { COURSE, COURSE_PATH, lessonPath, newsletterUrl, upcomingCourses } from "../lib/curriculum.js";
+import { DEFAULT_COURSE, LIVE_COURSES, newsletterUrl, upcomingCourses } from "../lib/curriculum.js";
 import { useProgress } from "../lib/progress.js";
 import { toggleTheme, useTheme } from "../lib/theme.js";
 
 const navigation = [
   { to: "/", label: "Home" },
   { to: "/courses", label: "Courses" },
-  { to: COURSE_PATH, label: "Curriculum" },
+  { to: DEFAULT_COURSE.path, label: "Curriculum" },
   { to: "/about", label: "About" },
 ];
 
@@ -80,7 +80,7 @@ export function Header() {
               </NavLink>
             ))}
           </nav>
-          <Link className="btn btn-primary header-cta" to={lessonPath(progress.resume)}>
+          <Link className="btn btn-primary header-cta" to={progress.resumePath}>
             {progress.started ? "Continue learning" : "Start learning"}
           </Link>
         </div>
@@ -104,19 +104,27 @@ export function Footer() {
           <h2>Explore</h2>
           <Link to="/">Home</Link>
           <Link to="/courses">All courses</Link>
-          <Link to={COURSE_PATH}>Curriculum</Link>
+          <Link to={DEFAULT_COURSE.path}>Curriculum</Link>
           <Link to="/about">About</Link>
           <Link to="/privacy">Privacy</Link>
           <CookieSettingsLink className="link-button footer-cookie" />
         </nav>
         <nav aria-label="Courses">
           <h2>Courses</h2>
-          <Link to={COURSE_PATH}>{COURSE.title}</Link>
-          {upcomingCourses.map((course) => (
-            <span className="footer-soon" key={course.slug}>
-              {course.title} <em>Soon</em>
-            </span>
+          {LIVE_COURSES.map((course) => (
+            <Link to={course.path} key={course.slug}>{course.title}</Link>
           ))}
+          {upcomingCourses.map((course) =>
+            course.href ? (
+              <Link className="footer-soon" to={course.href} key={course.slug}>
+                {course.title} <em>Soon</em>
+              </Link>
+            ) : (
+              <span className="footer-soon" key={course.slug}>
+                {course.title} <em>Soon</em>
+              </span>
+            ),
+          )}
           <Link to="/search">Search lessons</Link>
         </nav>
         <div>

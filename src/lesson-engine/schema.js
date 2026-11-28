@@ -31,7 +31,44 @@ export const SECTION_IDS = [
   "assessment",
 ];
 
+// The hands-on lessons (Python course): sections are free-form; what matters is that every block is
+// complete, so a half-written exercise or an empty snippet is caught while writing.
+export function validatePythonLesson(lesson) {
+  const problems = [];
+  const need = (cond, text) => !cond && problems.push(text);
+  ["dayId", "dayNumber", "title", "subtitle", "introduction", "estimatedMinutes"].forEach((key) => need(lesson[key] !== undefined, `missing ${key}`));
+  need(Array.isArray(lesson.learningObjectives) && lesson.learningObjectives.length > 0, "missing learningObjectives");
+  const ids = new Set();
+  const exerciseIds = new Set();
+  (lesson.sections || []).forEach((section) => {
+    need(section.sectionId && !ids.has(section.sectionId), `section "${section.sectionId}" is missing or repeated`);
+    ids.add(section.sectionId);
+    need(section.title && section.blocks?.length, `section ${section.sectionId} needs a title and blocks`);
+    const walk = (blocks = []) =>
+      blocks.forEach((block) => {
+        if (block.type === "code") need(typeof block.code === "string" && block.code.trim(), `section ${section.sectionId}: a code block is empty`);
+        if (block.type === "exercise") {
+          need(block.id && !exerciseIds.has(block.id), `exercise "${block.id}" is missing an id or repeated`);
+          exerciseIds.add(block.id);
+          ["kind", "title", "prompt"].forEach((key) => need(block[key], `exercise ${block.id} has no ${key}`));
+          need(block.solution?.code, `exercise ${block.id} has no solution`);
+          need((block.hints || []).length >= 1, `exercise ${block.id} needs at least one hint`);
+        }
+        if (block.type === "trace") {
+          const lines = block.code.split("\n").length;
+          need(block.steps?.length > 1, "a trace needs steps");
+          (block.steps || []).forEach((step, i) => need(step.line >= 1 && step.line <= lines, `trace step ${i + 1} points at line ${step.line}, which does not exist`));
+        }
+        if (block.type === "os") (block.tabs || []).forEach((tab) => walk(tab.blocks));
+        walk(block.blocks);
+      });
+    walk(section.blocks);
+  });
+  return problems;
+}
+
 export function validateLesson(lesson) {
+  if (lesson?.format === "python") return validatePythonLesson(lesson);
   const problems = [];
   const need = (cond, text) => !cond && problems.push(text);
   need(lesson && typeof lesson === "object", "lesson must be an object");

@@ -1,7 +1,7 @@
 import { useEffect, useState } from "react";
 import { Link } from "react-router-dom";
 import { Icon } from "./Icons.jsx";
-import { COURSE, COURSE_PATH, TOTAL_DAYS, lessonPath, newsletterUrl, publishedCount, weeks } from "../lib/curriculum.js";
+import { courseOf, lessonPath, newsletterUrl } from "../lib/curriculum.js";
 import { useProgress } from "../lib/progress.js";
 
 export function ProgressBar({ percent, label }) {
@@ -20,14 +20,14 @@ export function ProgressBar({ percent, label }) {
 }
 
 export function CourseArt({ course }) {
-  const soon = Boolean(course);
+  const soon = course.status !== "live";
   return (
     <div className={`course-art${soon ? " is-soon" : ""}`} aria-hidden="true">
       <span className="art-label">
-        Course {soon ? course.number : "01"} · {soon ? course.category : COURSE.category}
+        Course {course.number} · {course.category}
       </span>
       {soon ? (
-        <span className="art-word">{course.title}</span>
+        <span className="art-word">{course.shortTitle || course.title}</span>
       ) : (
         <div className="art-diagram">
           <i /><i /><i /><b />
@@ -37,30 +37,30 @@ export function CourseArt({ course }) {
   );
 }
 
-export function CourseCard() {
-  const progress = useProgress();
+export function CourseCard({ course }) {
+  const progress = useProgress(course.slug);
   return (
     <article className="course-card">
-      <Link className="course-card-art" to={COURSE_PATH} tabIndex={-1} aria-hidden="true">
-        <CourseArt />
+      <Link className="course-card-art" to={course.path} tabIndex={-1} aria-hidden="true">
+        <CourseArt course={course} />
       </Link>
       <div className="course-card-body">
         <div className="course-card-main">
           <div className="course-card-meta">
             <span className="badge badge-free">Free</span>
-            <span>{COURSE.category}</span>
+            <span>{course.category}</span>
             <span className="live-status"><i aria-hidden="true" /> Available now</span>
           </div>
           <h3>
-            <Link to={COURSE_PATH}>{COURSE.title}</Link>
+            <Link to={course.path}>{course.title}</Link>
           </h3>
-          <p className="course-card-by">By {COURSE.author}</p>
-          <p className="course-card-desc">{COURSE.description}</p>
+          <p className="course-card-by">By {course.author}</p>
+          <p className="course-card-desc">{course.description}</p>
         </div>
         <div className="course-card-side">
           <ul className="fact-list">
-            <li><Icon name="book" /> {publishedCount} lessons published</li>
-            <li><Icon name="layers" /> {TOTAL_DAYS}-day roadmap</li>
+            <li><Icon name="book" /> {course.lessons.length} lessons published</li>
+            <li><Icon name="layers" /> {course.totalLessons}-{course.unit.toLowerCase()} roadmap</li>
             <li><Icon name="target" /> Self-paced</li>
           </ul>
           {progress.started ? (
@@ -73,10 +73,10 @@ export function CourseCard() {
             </div>
           ) : null}
           <div className="card-actions">
-            <Link className="btn btn-primary" to={lessonPath(progress.resume)}>
+            <Link className="btn btn-primary" to={progress.resumePath}>
               {progress.started ? "Continue learning" : "Start learning free"} <Icon name="arrow" />
             </Link>
-            <Link className="text-link" to={COURSE_PATH}>View curriculum</Link>
+            <Link className="text-link" to={course.path}>View curriculum</Link>
           </div>
         </div>
       </div>
@@ -95,9 +95,15 @@ export function UpcomingCard({ course }) {
         </div>
         <h3>{course.title}</h3>
         <p>{course.description}</p>
-        <a className="btn btn-outline" href={newsletterUrl} target="_blank" rel="noopener noreferrer">
-          Get notified <Icon name="external" />
-        </a>
+        {course.href ? (
+          <Link className="btn btn-outline" to={course.href}>
+            See the roadmap <Icon name="arrow" />
+          </Link>
+        ) : (
+          <a className="btn btn-outline" href={newsletterUrl} target="_blank" rel="noopener noreferrer">
+            Get notified <Icon name="external" />
+          </a>
+        )}
       </div>
     </article>
   );
@@ -109,82 +115,91 @@ function StatusIcon({ done, current }) {
   return <span className="status-icon" />;
 }
 
-function LessonRow({ lesson, current, done }) {
+const KIND_LABELS = { setup: "Start here", overview: "Overview", review: "Review", interview: "Interview questions" };
+const label = (course, lesson) => KIND_LABELS[lesson.kind] || `${course.unit} ${String(lesson.number).padStart(2, "0")}`;
+
+function LessonRow({ course, lesson, current, done }) {
   return (
     <Link
       className={`lesson-row${current ? " is-current" : ""}${done ? " is-done" : ""}`}
-      to={lessonPath(lesson.day)}
+      to={lessonPath(lesson)}
       aria-current={current ? "page" : undefined}
     >
       <StatusIcon done={done} current={current} />
       <span className="lesson-row-text">
-        <small>Day {String(lesson.day).padStart(2, "0")}</small>
+        <small>{label(course, lesson)}</small>
         <span>{lesson.title}</span>
       </span>
     </Link>
   );
 }
 
-function WeekPanel({ week, open, onToggle, currentDay, completed }) {
-  const doneCount = week.published.filter((lesson) => completed.has(lesson.day)).length;
-  const panelId = `week-${week.name.replace(/\s+/g, "-").toLowerCase()}`;
+function GroupPanel({ course, group, open, onToggle, currentId, completed }) {
+  const countable = group.published.filter((lesson) => course.lessons.includes(lesson));
+  const doneCount = countable.filter((lesson) => completed.has(lesson.id)).length;
+  const panelId = `group-${group.id}`;
+  const planned = group.plannedLessons || group.projectCount || 0;
   return (
     <section className={`week-panel${open ? " open" : ""}`}>
       <h3>
         <button type="button" aria-expanded={open} aria-controls={panelId} onClick={onToggle}>
           <span className="week-panel-title">
-            <small>{week.name} · {week.range}</small>
-            <span>{week.title}</span>
+            <small>{group.name} · {group.range}</small>
+            <span>{group.title}</span>
           </span>
           <span className="week-panel-meta">
-            {doneCount}/{week.published.length}
+            {group.published.length ? (countable.length ? `${doneCount}/${countable.length}` : "") : "Soon"}
             <Icon name="chevron" />
           </span>
         </button>
       </h3>
       <div className="week-panel-body" id={panelId} hidden={!open}>
-        {week.published.map((lesson) => (
-          <LessonRow
-            key={lesson.day}
-            lesson={lesson}
-            current={lesson.day === currentDay}
-            done={completed.has(lesson.day)}
-          />
+        {group.published.map((lesson) => (
+          <LessonRow key={lesson.id} course={course} lesson={lesson} current={lesson.id === currentId} done={completed.has(lesson.id)} />
         ))}
-        {week.upcoming.map((lesson) => (
-          <div className="lesson-row is-soon" key={`${week.name}-next`}>
+        {group.upcoming.map((lesson) => (
+          <div className="lesson-row is-soon" key={`${group.id}-${lesson.id}`}>
             <span className="status-icon" />
             <span className="lesson-row-text">
-              <small>Day {lesson.day} · Coming next</small>
-              <span>{lesson.topic}</span>
+              <small>{course.unit === "Day" ? `Day ${lesson.number} · Coming next` : "Coming soon"}</small>
+              <span>{lesson.title || lesson.topic}</span>
             </span>
           </div>
         ))}
+        {!group.items.length && planned ? (
+          <div className="lesson-row is-soon">
+            <span className="status-icon" />
+            <span className="lesson-row-text">
+              <small>Coming soon</small>
+              <span>{group.summary}</span>
+            </span>
+          </div>
+        ) : null}
       </div>
     </section>
   );
 }
 
-// Accordion of every week. `currentDay` highlights the open lesson and keeps its week expanded.
-export function CourseOutline({ currentDay = null, defaultOpenDay = null, openAll = false }) {
-  const progress = useProgress();
-  const focusDay = currentDay ?? defaultOpenDay;
-  const focusWeek = weeks.find((week) =>
-    week.published.some((lesson) => lesson.day === focusDay),
-  );
-  const [openWeeks, setOpenWeeks] = useState(
-    () => new Set(openAll ? weeks.map((week) => week.name) : [(focusWeek || weeks[0]).name]),
+// Accordion of every group (a week or a module) of a course. `currentId` highlights the open lesson and
+// keeps its group expanded.
+export function CourseOutline({ course, currentId = null, defaultOpenId = null, openAll = false }) {
+  const progress = useProgress(course.slug);
+  const focusId = currentId ?? defaultOpenId;
+  const groups = course.groups;
+  const focusGroup = groups.find((group) => group.published.some((lesson) => lesson.id === focusId));
+  const [openGroups, setOpenGroups] = useState(
+    () => new Set(openAll ? groups.map((group) => group.id) : [(focusGroup || groups[0]).id]),
   );
 
   useEffect(() => {
-    if (focusWeek) setOpenWeeks((open) => new Set(open).add(focusWeek.name));
-  }, [focusWeek]);
+    if (focusGroup) setOpenGroups((open) => new Set(open).add(focusGroup.id));
+  }, [focusGroup]);
 
-  const allOpen = openWeeks.size === weeks.length;
-  function toggle(name) {
-    setOpenWeeks((open) => {
+  const allOpen = openGroups.size === groups.length;
+  function toggle(id) {
+    setOpenGroups((open) => {
       const next = new Set(open);
-      next.has(name) ? next.delete(name) : next.add(name);
+      next.has(id) ? next.delete(id) : next.add(id);
       return next;
     });
   }
@@ -192,24 +207,20 @@ export function CourseOutline({ currentDay = null, defaultOpenDay = null, openAl
   return (
     <div className="outline">
       <div className="outline-tools">
-        <span>{weeks.length} weeks · {publishedCount} lessons</span>
-        <button
-          type="button"
-          onClick={() =>
-            setOpenWeeks(allOpen ? new Set() : new Set(weeks.map((week) => week.name)))
-          }
-        >
+        <span>{groups.filter((group) => group.id !== "start").length || groups.length} {course.groupWord}s{course.lessons.length ? ` · ${course.lessons.length} lessons` : ""}</span>
+        <button type="button" onClick={() => setOpenGroups(allOpen ? new Set() : new Set(groups.map((group) => group.id)))}>
           {allOpen ? "Collapse all" : "Expand all"}
         </button>
       </div>
       <div className="outline-weeks">
-        {weeks.map((week) => (
-          <WeekPanel
-            key={week.name}
-            week={week}
-            open={openWeeks.has(week.name)}
-            onToggle={() => toggle(week.name)}
-            currentDay={currentDay}
+        {groups.map((group) => (
+          <GroupPanel
+            key={group.id}
+            course={course}
+            group={group}
+            open={openGroups.has(group.id)}
+            onToggle={() => toggle(group.id)}
+            currentId={currentId}
             completed={progress.completed}
           />
         ))}
@@ -219,11 +230,12 @@ export function CourseOutline({ currentDay = null, defaultOpenDay = null, openAl
 }
 
 export function LessonLink({ lesson, done }) {
+  const course = courseOf(lesson);
   return (
-    <Link className="search-result" to={lessonPath(lesson.day)}>
+    <Link className="search-result" to={lessonPath(lesson)}>
       <StatusIcon done={done} current={false} />
       <span className="lesson-row-text">
-        <small>Day {String(lesson.day).padStart(2, "0")} · {lesson.week} · {lesson.weekTitle}</small>
+        <small>{label(course, lesson)} · {lesson.group} · {lesson.groupTitle}</small>
         <strong>{lesson.title}</strong>
         <span>{lesson.topic}</span>
       </span>

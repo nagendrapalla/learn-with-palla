@@ -1,0 +1,141 @@
+// A small syntax highlighter for the code in lessons. No dependency: it splits a snippet into tokens
+// ({ type, text }) and the page wraps each one in a <span class="tok-...">. It only has to be good enough
+// to make short teaching snippets easy to read, not to parse every corner of a language.
+//
+// Languages: python, bash (shell commands and prompts), text (shown as it is).
+// Everything the user sees is still the original text, joined back together exactly.
+
+const PYTHON_KEYWORDS = new Set([
+  "False", "None", "True", "and", "as", "assert", "async", "await", "break", "class", "continue", "def", "del",
+  "elif", "else", "except", "finally", "for", "from", "global", "if", "import", "in", "is", "lambda", "nonlocal",
+  "not", "or", "pass", "raise", "return", "try", "while", "with", "yield",
+]);
+// Soft keywords only count in the places they are used as keywords, so they are handled separately.
+const SOFT = new Set(["match", "case"]);
+
+const PYTHON_BUILTINS = new Set([
+  "abs", "all", "any", "bool", "bytes", "callable", "chr", "dict", "dir", "divmod", "enumerate", "filter", "float",
+  "format", "frozenset", "getattr", "hasattr", "hash", "help", "id", "input", "int", "isinstance", "issubclass",
+  "iter", "len", "list", "map", "max", "min", "next", "object", "open", "ord", "pow", "print", "range", "repr",
+  "reversed", "round", "set", "setattr", "slice", "sorted", "str", "sum", "super", "tuple", "type", "vars", "zip",
+  "Exception", "ValueError", "TypeError", "KeyError", "IndexError", "NameError", "ZeroDivisionError",
+  "AttributeError", "ImportError", "OSError", "FileNotFoundError", "RuntimeError", "StopIteration", "self", "cls",
+]);
+
+const PY_RULES = [
+  ["comment", /#[^\n]*/y],
+  ["string", /[rRbBuUfF]{0,2}("""[\s\S]*?(?:"""|$)|'''[\s\S]*?(?:'''|$))/y],
+  ["string", /[rRbBuUfF]{0,2}"(?:\\.|[^"\\\n])*(?:"|$)/y],
+  ["string", /[rRbBuUfF]{0,2}'(?:\\.|[^'\\\n])*(?:'|$)/y],
+  ["number", /0[xX][0-9a-fA-F_]+|0[bB][01_]+|0[oO][0-7_]+|(?:\d[\d_]*\.?[\d_]*|\.\d[\d_]*)(?:[eE][+-]?\d+)?[jJ]?/y],
+  ["decorator", /@[A-Za-z_][\w.]*/y],
+  ["word", /[A-Za-z_]\w*/y],
+  ["op", /[-+*/%=<>!&|^~:.,;()[\]{}]+/y],
+  ["space", /\s+/y],
+];
+
+function pythonTokens(code) {
+  const tokens = [];
+  let i = 0;
+  let previousWord = "";
+  while (i < code.length) {
+    let matched = false;
+    for (const [type, rule] of PY_RULES) {
+      rule.lastIndex = i;
+      const m = rule.exec(code);
+      if (!m) continue;
+      let kind = type;
+      const text = m[0];
+      if (type === "word") {
+        if (PYTHON_KEYWORDS.has(text)) kind = "keyword";
+        else if (previousWord === "def" || previousWord === "class") kind = previousWord === "def" ? "function" : "class";
+        else if (SOFT.has(text) && startsStatement(code, i, text)) kind = "keyword";
+        else if (PYTHON_BUILTINS.has(text)) kind = "builtin";
+        else kind = "plain";
+        previousWord = text;
+      } else if (type !== "space") {
+        previousWord = "";
+      }
+      tokens.push({ type: kind, text });
+      i += text.length;
+      matched = true;
+      break;
+    }
+    if (!matched) {
+      tokens.push({ type: "plain", text: code[i] });
+      i += 1;
+    }
+  }
+  return tokens;
+}
+
+// "match" and "case" are keywords only at the start of a line, with a colon in it ("match" ends its line with one).
+function startsStatement(code, index, word) {
+  const lineStart = code.lastIndexOf("\n", index - 1) + 1;
+  if (code.slice(lineStart, index).trim() !== "") return false;
+  const lineEnd = code.indexOf("\n", index);
+  const line = code.slice(index, lineEnd < 0 ? code.length : lineEnd).trimEnd();
+  return word === "match" ? line.endsWith(":") : line.includes(":");
+}
+
+// Shell snippets: comments, the prompt, the command name, flags, strings and variables.
+function bashTokens(code) {
+  const tokens = [];
+  code.split(/(\n)/).forEach((line) => {
+    if (line === "\n") return tokens.push({ type: "space", text: line });
+    const comment = line.indexOf(" #") >= 0 ? line.indexOf(" #") + 1 : line.startsWith("#") ? 0 : -1;
+    const body = comment >= 0 ? line.slice(0, comment) : line;
+    const prompt = body.match(/^(\s*)(\$|>|PS [^>]*>|[A-Z]:\\[^>]*>|>>>)(\s)/);
+    let rest = body;
+    if (prompt) {
+      tokens.push({ type: "plain", text: prompt[1] }, { type: "prompt", text: prompt[2] }, { type: "plain", text: prompt[3] });
+      rest = body.slice(prompt[0].length);
+    }
+    let first = true;
+    rest.split(/(\s+)/).forEach((part) => {
+      if (!part) return;
+      if (/^\s+$/.test(part)) return tokens.push({ type: "space", text: part });
+      let type = "plain";
+      if (/^["'].*["']?$/.test(part) || part.startsWith('"') || part.startsWith("'")) type = "string";
+      else if (/^--?[A-Za-z][\w-]*/.test(part)) type = "flag";
+      else if (/^\$\w+|^%\w+%|^\$env:\w+/i.test(part)) type = "variable";
+      else if (first) type = "command";
+      tokens.push({ type, text: part });
+      first = false;
+    });
+    if (comment >= 0) tokens.push({ type: "comment", text: line.slice(comment) });
+  });
+  return tokens;
+}
+
+// A Python session as typed at the prompt: lines starting with >>> or ... are code, other lines are output.
+function replTokens(code) {
+  const tokens = [];
+  code.split(/(\n)/).forEach((line) => {
+    if (line === "\n") return tokens.push({ type: "space", text: line });
+    const m = line.match(/^(>>> |\.\.\. |>>>$|\.\.\.$)/);
+    if (m) {
+      tokens.push({ type: "prompt", text: m[1] });
+      pythonTokens(line.slice(m[1].length)).forEach((t) => tokens.push(t));
+    } else if (line) tokens.push({ type: "output", text: line });
+  });
+  return tokens;
+}
+
+// The text to copy: what you would type, without prompts, and without the output of a session.
+export function copyableText(code, language = "python") {
+  if (language === "repl") {
+    return code.split("\n").filter((line) => /^(>>> |\.\.\. )/.test(line) || line === ">>>" || line === "...").map((line) => line.slice(4)).join("\n");
+  }
+  if (language === "bash" || language === "shell" || language === "powershell" || language === "cmd") {
+    return code.split("\n").map((line) => line.replace(/^(\s*)(\$ |> |PS [^>]*> |[A-Z]:\\[^>]*> )/, "$1")).join("\n");
+  }
+  return code;
+}
+
+export function highlight(code, language = "python") {
+  if (language === "python") return pythonTokens(code);
+  if (language === "repl") return replTokens(code);
+  if (language === "bash" || language === "shell" || language === "powershell" || language === "cmd") return bashTokens(code);
+  return [{ type: "plain", text: code }];
+}

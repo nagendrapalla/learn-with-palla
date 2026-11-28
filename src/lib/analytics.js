@@ -13,7 +13,7 @@
 // route change is reported as a page view (see trackPageView).
 
 import { useSyncExternalStore } from "react";
-import { COURSE, COURSE_PATH, lessonFromPath } from "./curriculum.js";
+import { courseFromPath, lessonFromPath } from "./curriculum.js";
 
 const GTM_ID = (import.meta.env.VITE_GTM_ID || "").trim();
 const GA_ID = (import.meta.env.VITE_GA_MEASUREMENT_ID ?? "G-W8CP0900PZ").trim();
@@ -126,8 +126,12 @@ const tracking = () => consent === "granted" && mode !== null;
 // What kind of page this is, so reports can be grouped and every lesson can be told apart.
 function pageInfo(path) {
   const lesson = lessonFromPath(path);
-  if (lesson) return { content_group: "Lesson", course: COURSE.slug, lesson_day: lesson.day, lesson_title: lesson.title };
-  const groups = { "/": "Home", "/courses": "Courses", [COURSE_PATH]: "Course", "/about": "About", "/search": "Search", "/privacy": "Privacy" };
+  if (lesson) {
+    return { content_group: "Lesson", course: lesson.courseSlug, lesson_day: lesson.number, lesson_id: lesson.id, lesson_kind: lesson.kind, lesson_title: lesson.title };
+  }
+  const course = courseFromPath(path);
+  if (course) return { content_group: "Course", course: course.slug };
+  const groups = { "/": "Home", "/courses": "Courses", "/about": "About", "/search": "Search", "/privacy": "Privacy" };
   return { content_group: groups[path] || "Other" };
 }
 

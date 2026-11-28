@@ -1,4 +1,4 @@
-import { COURSE_PATH } from "./lib/curriculum.js";
+const COURSE_PATH = "/software-architecture";
 
 const lessonFiles = import.meta.glob("./content/lessons/day-*.html", {
   import: "default",

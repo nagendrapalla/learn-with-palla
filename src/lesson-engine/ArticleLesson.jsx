@@ -1,12 +1,14 @@
 import { useEffect, useMemo, useRef, useState } from "react";
 import { Link } from "react-router-dom";
-import { lessonByDay, lessonPath } from "../lib/curriculum.js";
+import { getCourse, lessonPath } from "../lib/curriculum.js";
 import { setComplete, useProgress } from "../lib/progress.js";
 import { KnowledgeAssessment } from "./blocks/KnowledgeAssessment.jsx";
 import { ReflectionPanel } from "./blocks/Closing.jsx";
 import { ShareLinks } from "../components/Share.jsx";
 import { LessonContext } from "./context.js";
 import { FIGURES, SceneFigure } from "./article/figures.jsx";
+import { pythonBlocks } from "./article/pyblocks.jsx";
+import { ExternalLink, Rich } from "./article/rich.jsx";
 import { lessonActions, useLessonState } from "./lessonState.js";
 import { outlineActions, scrollToSection, useOutline } from "./nav.js";
 import "./engine.css";
@@ -17,10 +19,10 @@ import "./article.css";
 // progress tracking as every other lesson; only the presentation and the set of blocks differ.
 
 const endsSentence = (text) => /[.?!”"')]$/.test(text);
-const Entry = ({ item }) => (typeof item === "string" ? item : <><b>{endsSentence(item.title) ? item.title : `${item.title}.`}</b> {item.text}</>);
+const Entry = ({ item }) => (typeof item === "string" ? <Rich text={item} /> : <><b>{endsSentence(item.title) ? item.title : `${item.title}.`}</b> <Rich text={item.text} /></>);
 
 const BLOCKS = {
-  p: ({ block }) => <p className={block.lead ? "is-lead" : undefined}>{block.text}</p>,
+  p: ({ block }) => <p className={block.lead ? "is-lead" : undefined}><Rich text={block.text} /></p>,
   h3: ({ block }) => <h3>{block.text}</h3>,
   list: ({ block }) => {
     const Tag = block.style === "numbered" ? "ol" : "ul";
@@ -32,13 +34,13 @@ const BLOCKS = {
   },
   quote: ({ block }) => (
     <blockquote className="art-quote">
-      <p><b>{block.term}.</b> {block.text}</p>
+      <p><b>{block.term}.</b> <Rich text={block.text} /></p>
       {block.note ? <small>{block.note}</small> : null}
     </blockquote>
   ),
   aside: ({ block }) => (
     <aside className={`art-aside${block.tone ? ` is-${block.tone}` : ""}`}>
-      <p>{block.title ? <b>{block.title}. </b> : null}{block.text}</p>
+      <p>{block.title ? <b>{block.title}. </b> : null}<Rich text={block.text} /></p>
     </aside>
   ),
   figure: ({ block }) => {
@@ -56,7 +58,7 @@ const BLOCKS = {
       {block.columns.map((column) => (
         <div key={column.title}>
           <h4>{column.title}</h4>
-          <ul className={`art-list is-${column.style}`}>{column.items.map((item) => <li key={item}>{item}</li>)}</ul>
+          <ul className={`art-list is-${column.style}`}>{column.items.map((item) => <li key={item}><Rich text={item} /></li>)}</ul>
         </div>
       ))}
     </div>
@@ -78,7 +80,7 @@ const BLOCKS = {
     <section className="art-case" aria-label={block.label}>
       <span className="art-case-label">{block.label}</span>
       <h3>{block.title}</h3>
-      {block.text.map((text) => <p key={text}>{text}</p>)}
+      {block.text.map((text) => <p key={text}><Rich text={text} /></p>)}
       <p className="art-case-take"><b>What to take from it.</b> {block.takeaway}</p>
     </section>
   ),
@@ -96,7 +98,7 @@ const BLOCKS = {
             <tr key={row.label}>
               <th scope="row">{row.label}</th>
               {row.cells.map((cell, i) => (
-                <td key={i}>{typeof cell === "string" ? cell : <><b>{cell.tag}.</b> {cell.text}</>}</td>
+                <td key={i}>{typeof cell === "string" ? <Rich text={cell} /> : <><b>{cell.tag}.</b> <Rich text={cell.text} /></>}</td>
               ))}
             </tr>
           ))}
@@ -115,12 +117,15 @@ const BLOCKS = {
   ),
 };
 
-function Blocks({ blocks }) {
+export function Blocks({ blocks }) {
   return blocks.map((block, i) => {
     const Component = BLOCKS[block.type];
     return Component ? <Component key={`${block.type}-${i}`} block={block} /> : null;
   });
 }
+
+// Blocks for hands-on lessons (code, exercises, OS tabs and so on).
+Object.assign(BLOCKS, pythonBlocks(Blocks));
 
 function Recap({ items }) {
   return (
@@ -130,16 +135,30 @@ function Recap({ items }) {
   );
 }
 
-function Next({ preview }) {
-  const entry = lessonByDay.get(preview.day);
+const KIND_NAMES = { setup: "Start here", overview: "Module overview", review: "Module review", interview: "Interview questions" };
+
+function Next({ preview, lesson }) {
+  const course = getCourse(lesson.courseSlug);
+  // "Day 5", "Lesson 3", or a page type such as "Module review".
+  const nameOf = (item) => KIND_NAMES[item.kind] || `${course?.unit || "Lesson"} ${item.number}`;
+  const index = course ? course.pages.findIndex((item) => item.id === lesson.lessonId) : -1;
+  const previous = index > 0 ? course.pages[index - 1] : null;
+  const previousLink = previous ? (
+    <Link className="art-prev" to={lessonPath(previous)}>← Previous: {KIND_NAMES[previous.kind] ? "" : `${nameOf(previous)}, `}{previous.title}</Link>
+  ) : null;
+
+  // The last page published so far has nothing after it: only a way back.
+  if (!preview) return previousLink ? <aside className="art-next" aria-label="Previous lesson">{previousLink}</aside> : null;
+
+  const entry = preview.id ? course?.byId.get(preview.id) : course?.byNumber.get(preview.day);
   const title = entry?.title || preview.title;
-  const previous = lessonByDay.get(preview.day - 2);
+  const label = preview.label || (entry ? nameOf(entry) : `${course?.unit || "Lesson"} ${preview.day}`);
   return (
     <aside className="art-next" aria-label="Next lesson">
-      <span className="art-eyebrow">Next · Day {preview.day}</span>
-      {entry ? <Link to={lessonPath(preview.day)}>{title}</Link> : <strong>{title}</strong>}
+      <span className="art-eyebrow">Next · {label}</span>
+      {entry ? <Link to={lessonPath(entry)}>{title}</Link> : <strong>{title}</strong>}
       <p>{preview.connection}</p>
-      {previous ? <Link className="art-prev" to={lessonPath(previous.day)}>← Previous: Day {previous.day}, {previous.title}</Link> : null}
+      {previousLink}
     </aside>
   );
 }
@@ -153,7 +172,7 @@ function Sources({ sections }) {
       <h4>Further reading</h4>
       <ul>
         {items.map((r) => (
-          <li key={r.title}>{r.title}, {r.author}{r.year ? `, ${r.year}` : ""}.{r.note ? ` ${r.note}` : ""}</li>
+          <li key={r.title}>{r.url ? <ExternalLink href={r.url}>{r.title}</ExternalLink> : r.title}, {r.author}{r.year ? `, ${r.year}` : ""}.{r.note ? ` ${r.note}` : ""}</li>
         ))}
       </ul>
     </div>
@@ -216,7 +235,7 @@ function QuizLauncher({ lesson, state }) {
   const label = state.quiz.submitted ? "Review your answers" : answered ? `Continue the quiz (${answered}/${all.length})` : `Take the quiz (${all.length} questions)`;
   return (
     <div className="art-quiz">
-      <p>{state.quiz.submitted ? <>You scored <b>{correct} / {all.length}</b>. Review the explanations or try again.</> : "Ten short questions on concepts, scenarios and one advanced case. Your answers are saved in this browser."}</p>
+      <p>{state.quiz.submitted ? <>You scored <b>{correct} / {all.length}</b>. Review the explanations or try again.</> : (lesson.format === "python" ? `${all.length} short questions on concepts, scenarios and a few harder cases. Your answers are saved in this browser.` : "Ten short questions on concepts, scenarios and one advanced case. Your answers are saved in this browser.")}</p>
       <button type="button" className="eng-btn" onClick={() => setOpen(true)}>{label}</button>
       <QuizDialog open={open} onClose={() => setOpen(false)} />
     </div>
@@ -224,9 +243,10 @@ function QuizLauncher({ lesson, state }) {
 }
 
 export default function ArticleLesson({ lesson }) {
-  const day = lesson.dayNumber;
+  const day = lesson.stateKey ?? lesson.dayNumber;
+  const course = getCourse(lesson.courseSlug);
   const state = useLessonState(day);
-  const progress = useProgress();
+  const progress = useProgress(lesson.courseSlug);
   const { reading } = useOutline();
   const [active, setActive] = useState(lesson.sections[0].sectionId);
   const rootRef = useRef(null);
@@ -234,6 +254,10 @@ export default function ArticleLesson({ lesson }) {
   doneRef.current = state.done;
   const value = useMemo(() => ({ lesson, day }), [lesson, day]);
   const sections = lesson.sections;
+  // A lesson with a quiz closes in its "assessment" section. One without (the hands-on lessons) closes
+  // in its last section, and counts as read once the reader reaches the end of the page.
+  const hasQuiz = sections.some((s) => s.sectionId === "assessment");
+  const closingId = hasQuiz ? "assessment" : sections[sections.length - 1].sectionId;
 
   // Publish the outline to the sidebar and keep the current section in step with scrolling.
   useEffect(() => {
@@ -272,7 +296,8 @@ export default function ArticleLesson({ lesson }) {
       sections.forEach((s) => {
         if (s.sectionId === "assessment" || doneRef.current.includes(s.sectionId)) return;
         const node = document.getElementById(`sec-${s.sectionId}`);
-        if (node && node.getBoundingClientRect().bottom < window.innerHeight * 0.4) lessonActions.setSectionDone(day, s.sectionId, true);
+        const limit = !hasQuiz && s.sectionId === closingId ? window.innerHeight : window.innerHeight * 0.4;
+        if (node && node.getBoundingClientRect().bottom < limit) lessonActions.setSectionDone(day, s.sectionId, true);
       });
     };
     const onScroll = () => {
@@ -286,7 +311,7 @@ export default function ArticleLesson({ lesson }) {
       window.removeEventListener("resize", onScroll);
       if (frame) cancelAnimationFrame(frame);
     };
-  }, [day, sections]);
+  }, [day, sections, hasQuiz, closingId]);
 
   useEffect(() => {
     if (state.quiz.submitted) lessonActions.setSectionDone(day, "assessment", true);
@@ -294,8 +319,8 @@ export default function ArticleLesson({ lesson }) {
 
   const allDone = sections.every((s) => state.done.includes(s.sectionId));
   useEffect(() => {
-    if (allDone && !progress.completed.has(day)) setComplete(day, true);
-  }, [allDone, day, progress.completed]);
+    if (allDone && !progress.completed.has(String(lesson.lessonId))) setComplete(lesson.courseSlug, lesson.lessonId, true);
+  }, [allDone, lesson.courseSlug, lesson.lessonId, progress.completed]);
 
   return (
     <LessonContext.Provider value={value}>
@@ -303,7 +328,7 @@ export default function ArticleLesson({ lesson }) {
       <div className="art-cols">
       <article className="art" ref={rootRef}>
         <header className="art-head">
-          <p className="art-eyebrow">Day {lesson.dayNumber} · Chapter {lesson.chapterNumber} · {lesson.estimatedMinutes || parseInt(lesson.estimatedDuration, 10)} min read</p>
+          <p className="art-eyebrow">{lesson.eyebrow || `${course?.unit || "Lesson"} ${lesson.dayNumber} · ${course?.groupLabel || "Chapter"} ${lesson.chapterNumber}`} · {lesson.estimatedMinutes || parseInt(lesson.estimatedDuration, 10)} min{lesson.format === "python" ? "" : " read"}</p>
           <h1 style={{ "--chars": lesson.title.length }}>{lesson.title}</h1>
           <p className="art-dek">{lesson.introduction}</p>
         </header>
@@ -320,7 +345,7 @@ export default function ArticleLesson({ lesson }) {
               </>
             ) : null}
 
-            {section.sectionId === "assessment" ? (
+            {section.sectionId === closingId ? (
               <>
                 {section.blocks.filter((b) => b.type === "takeaways").map((b) => (
                   <div key="recap">
@@ -328,14 +353,18 @@ export default function ArticleLesson({ lesson }) {
                     <Recap items={b.items} />
                   </div>
                 ))}
-                <h3>Check yourself</h3>
-                <QuizLauncher lesson={lesson} state={state} />
+                {lesson.quizQuestions?.length ? (
+                  <>
+                    <h3>Check yourself</h3>
+                    <QuizLauncher lesson={lesson} state={state} />
+                  </>
+                ) : null}
                 {section.blocks.some((b) => b.type === "reflection") ? <ReflectionPanel block={{ title: "Reflect" }} /> : null}
                 <div className="art-share">
                   <h3>Share this lesson</h3>
                   <ShareLinks title={`${lesson.title} — Learn With Palla`} />
                 </div>
-                <Next preview={lesson.nextDayPreview} />
+                <Next preview={lesson.nextDayPreview} lesson={lesson} />
                 <Sources sections={sections} />
               </>
             ) : null}

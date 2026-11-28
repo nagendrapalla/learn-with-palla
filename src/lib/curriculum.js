@@ -1,95 +1,203 @@
-import curriculum from "../data/curriculum.json";
+// Every course on the site, built from the files in src/data/courses/.
+//
+// A course has groups (a week of daily lessons, or a module of a longer course) and each group has items
+// (lessons, and for some courses setup, overview, review, interview and project pages). Addresses follow
+// /<course-name>/<page-title>, for example /software-architecture/think-like-a-software-architect.
+//
+// Item ids are strings and are what progress is saved against, so they must never change once published.
+// For the Software Architecture course an id is its day number, exactly as before.
+
+import architectureWeeks from "../data/courses/software-architecture.json";
+import pythonData from "../data/courses/python.json";
 
 export const newsletterUrl =
   "https://www.linkedin.com/build-relation/newsletter-follow?entityUrn=7518317508362272768";
-
-export const TOTAL_DAYS = 60;
-
-export const COURSE = {
-  slug: "software-architecture",
-  title: "60 Days of Software Architecture",
-  category: "Architecture",
-  author: "Nagendra Palla",
-  description:
-    "Learn to make better decisions about the systems you build, from architecture fundamentals to distributed systems, one short story at a time.",
-  tags: ["Beginner friendly", "Story-led lessons", "Free"],
-};
-
-// URL structure: /<course-name>/<page-title>, for example /software-architecture/think-like-a-software-architect.
-export const COURSE_PATH = `/${COURSE.slug}`;
 
 export function slugify(text) {
   return text
     .toLowerCase()
     .normalize("NFKD")
-    .replace(/[\u0300-\u036f]/g, "")
-    .replace(/['\u2019"\u201c\u201d]/g, "")
+    .replace(/[̀-ͯ]/g, "")
+    .replace(/['’"“”]/g, "")
     .replace(/[^a-z0-9]+/g, "-")
     .replace(/^-+|-+$/g, "");
 }
 
-export const weeks = curriculum.map((week) => {
-  const [name, range] = week.label.split(" · ");
-  return {
-    ...week,
-    name,
-    range,
-    published: week.lessons.filter((lesson) => lesson.published),
-    upcoming: week.lessons.filter((lesson) => !lesson.published),
-  };
-});
+const pad2 = (number) => String(number).padStart(2, "0");
 
-export const lessons = weeks.flatMap((week) =>
-  week.published.map((lesson) => ({
-    ...lesson,
-    slug: slugify(lesson.title),
-    week: week.name,
-    weekTitle: week.title,
+// What counts towards a learner's progress. Overview, review and interview pages do not.
+const COUNTS_FOR_PROGRESS = new Set(["lesson", "project"]);
+
+// ---------- Building a course ----------
+
+function makeItem(course, group, raw) {
+  const number = raw.number ?? raw.day ?? null;
+  return {
+    ...raw,
+    id: String(raw.id ?? raw.day),
+    number,
+    day: number, // kept for the Software Architecture lessons, where the number is the day
+    kind: raw.kind || "lesson",
+    slug: raw.title ? slugify(raw.title) : "",
+    courseSlug: course.slug,
+    group: group.name,
+    groupTitle: group.title,
+    level: group.level || null,
+  };
+}
+
+function finish(course, groups) {
+  course.groups = groups.map((group) => {
+    const items = (group.items || []).map((raw) => makeItem(course, group, raw));
+    return {
+      ...group,
+      items,
+      published: items.filter((item) => item.published),
+      upcoming: items.filter((item) => !item.published),
+    };
+  });
+  course.items = course.groups.flatMap((group) => group.items);
+  course.pages = course.items.filter((item) => item.published); // every published page
+  course.lessons = course.pages.filter((item) => COUNTS_FOR_PROGRESS.has(item.kind)); // pages that count
+  course.byId = new Map(course.pages.map((item) => [item.id, item]));
+  course.bySlug = new Map(course.pages.map((item) => [item.slug, item]));
+  course.byNumber = new Map(course.lessons.map((item) => [item.number, item]));
+  return course;
+}
+
+// ---------- 60 Days of Software Architecture ----------
+
+const architecture = finish(
+  {
+    slug: "software-architecture",
+    path: "/software-architecture",
+    number: "01",
+    title: "60 Days of Software Architecture",
+    category: "Architecture",
+    author: "Nagendra Palla",
+    description:
+      "Learn to make better decisions about the systems you build, from architecture fundamentals to distributed systems, one short story at a time.",
+    seoDescription:
+      "Learn to make better decisions about the systems you build, from architecture fundamentals to distributed systems. A free 60-day course.",
+    lede: "A practical path from the foundations to the decisions behind resilient, distributed systems.",
+    keywords: "software architecture, system design, domain-driven design, microservices, distributed systems",
+    tags: ["Beginner friendly", "Story-led lessons", "Free"],
+    status: "live",
+    unit: "Day",
+    groupWord: "week",
+    groupLabel: "Chapter",
+    totalLessons: 60,
+    workload: "PT13M per lesson",
+    contentDir: "architecture",
+    contentFile: (item) => `day-${pad2(item.number)}`,
+    // Saved lesson state for this course keeps its original keys (just the day number).
+    stateKey: (item) => item.number,
+  },
+  architectureWeeks.map((week, index) => {
+    const [name, range] = week.label.split(" · ");
+    return { id: `week-${index + 1}`, name, range, title: week.title, items: week.lessons };
+  }),
+);
+
+// ---------- Complete Python Programming ----------
+
+const pythonModules = pythonData.levels.flatMap((level) =>
+  level.modules.map((module) => ({
+    id: module.id,
+    name: `Module ${module.number}`,
+    range: module.projectCount
+      ? `${module.projectCount} projects`
+      : `${module.plannedLessons} ${module.plannedLessons === 1 ? "lesson" : "lessons"}${(module.items || []).some((item) => item.published) ? "" : " planned"}`,
+    title: module.title,
+    level: level.short,
+    summary: module.summary,
+    topicCount: module.topicCount,
+    projectCount: module.projectCount,
+    plannedLessons: module.plannedLessons,
+    projects: module.projects || [],
+    items: module.items,
   })),
 );
 
-export const publishedCount = lessons.length;
-export const lessonByDay = new Map(lessons.map((lesson) => [lesson.day, lesson]));
+const python = finish(
+  {
+    slug: "python",
+    path: "/python",
+    number: "02",
+    title: "Complete Python Programming",
+    shortTitle: "Python",
+    category: "Programming",
+    author: "Nagendra Palla",
+    description:
+      "Learn Python from your first program to internals, concurrency and performance. Short lessons, then practice on your own computer.",
+    seoDescription:
+      "Learn Python from your first program to internals, concurrency and performance. A free course with short lessons and practice on your own computer.",
+    lede: "From your first program to internals, concurrency and performance, with a lot of practice on your own computer.",
+    keywords: "python, python programming, learn python, python course, python tutorial, python for beginners",
+    tags: ["Beginner to advanced", "Learn by doing", "Free"],
+    status: "soon",
+    unit: "Lesson",
+    groupWord: "module",
+    groupLabel: "Module",
+    totalLessons: pythonModules.reduce((sum, module) => sum + module.plannedLessons, 0),
+    totalProjects: pythonModules.reduce((sum, module) => sum + module.projectCount, 0),
+    totalTopics: pythonModules.reduce((sum, module) => sum + module.topicCount, 0),
+    capstone: pythonData.capstone,
+    levels: pythonData.levels.map(({ id, name, short, objective, completion, modules }) => ({
+      id,
+      name,
+      short,
+      objective,
+      completion,
+      moduleIds: modules.map((module) => module.id),
+    })),
+    contentDir: "python",
+    contentFile: (item) => item.id,
+    stateKey: (item) => `python:${item.id}`,
+  },
+  [{ id: pythonData.start.id, name: "Start", range: "Set up", title: pythonData.start.title, items: pythonData.start.items }, ...pythonModules],
+);
+python.levelOf = (group) => python.levels.find((level) => level.moduleIds.includes(group.id)) || null;
 
-export const lessonBySlug = new Map(lessons.map((lesson) => [lesson.slug, lesson]));
+// ---------- Looking things up ----------
 
-// Link to a lesson. An unpublished day falls back to the course page.
-export const lessonPath = (day) => {
-  const lesson = lessonByDay.get(Number(day));
-  return lesson ? `${COURSE_PATH}/${lesson.slug}` : COURSE_PATH;
-};
+export const COURSES = [architecture, python];
+const bySlug = new Map(COURSES.map((course) => [course.slug, course]));
+export const getCourse = (slug) => bySlug.get(slug) || null;
 
-// The lesson open at a URL path, or null.
+// The course that "Continue learning" falls back to when nothing else is known.
+export const DEFAULT_COURSE = bySlug.get("software-architecture");
+export const LIVE_COURSES = COURSES.filter((course) => course.status === "live");
+export const publishedCount = (course) => course.lessons.length;
+
+// The name of the social card (/og/<key>.jpg) for a page. Software Architecture keeps its original names.
+export const cardKey = (item) => (item.courseSlug === "software-architecture" ? item.slug : `${item.courseSlug}--${item.slug}`);
+
+export const lessonPath = (item) => (item ? `${getCourse(item.courseSlug).path}/${item.slug}` : "/courses");
+export const courseOf = (item) => getCourse(item.courseSlug);
+
+// The course page whose address is exactly this path, or null.
+export function courseFromPath(pathname) {
+  const clean = pathname.replace(/\/+$/, "") || "/";
+  return COURSES.find((course) => course.path === clean) || null;
+}
+
+// The published page open at this path (/<course>/<page-title>), or null.
 export function lessonFromPath(pathname) {
-  const match = pathname.match(new RegExp(`^${COURSE_PATH}/([^/]+)/?$`));
-  return match ? lessonBySlug.get(match[1]) || null : null;
+  const match = pathname.match(/^\/([^/]+)\/([^/]+)\/?$/);
+  if (!match) return null;
+  return getCourse(match[1])?.bySlug.get(match[2]) || null;
 }
 
-// Old URLs: /day-01.html and /learning-path. They redirect to the new structure.
+// Old Software Architecture addresses: /day-01.html and /learning-path.
 export function legacyTarget(pathname) {
-  if (/^\/learning-path\/?$/.test(pathname)) return COURSE_PATH;
+  if (/^\/learning-path\/?$/.test(pathname)) return architecture.path;
   const day = pathname.match(/^\/day-(\d+)\.html$/);
-  return day ? lessonPath(Number(day[1])) : null;
+  const lesson = day ? architecture.byNumber.get(Number(day[1])) : null;
+  return day ? (lesson ? lessonPath(lesson) : architecture.path) : null;
 }
 
-export function searchLessons(query) {
-  const terms = query.toLowerCase().split(/\s+/).filter(Boolean);
-  if (!terms.length) return [];
-  return lessons.filter((lesson) => {
-    const haystack =
-      `day ${lesson.day} ${lesson.title} ${lesson.topic} ${lesson.week} ${lesson.weekTitle}`.toLowerCase();
-    return terms.every((term) => haystack.includes(term));
-  });
-}
-
-export const upcomingCourses = [
-  { slug: "java", number: "02", title: "Java", category: "Programming" },
-  { slug: "python", number: "03", title: "Python", category: "Programming" },
-  { slug: "javascript", number: "04", title: "JavaScript", category: "Programming" },
-].map((course) => ({
-  ...course,
-  description: "A new free course is on the way. Follow the newsletter to hear when it launches.",
-}));
+// ---------- Search ----------
 
 const matches = (query, text) =>
   query
@@ -98,16 +206,48 @@ const matches = (query, text) =>
     .filter(Boolean)
     .every((term) => text.toLowerCase().includes(term));
 
-export function matchesCourse(query) {
-  return matches(
-    query,
-    `${COURSE.title} ${COURSE.category} ${COURSE.description} ${COURSE.tags.join(" ")} ${COURSE.author}`,
+export function searchLessons(query) {
+  if (!query.trim()) return [];
+  return LIVE_COURSES.flatMap((course) =>
+    course.lessons.filter((lesson) =>
+      matches(query, `${course.unit} ${lesson.number} ${lesson.title} ${lesson.topic} ${lesson.group} ${lesson.groupTitle} ${course.title}`),
+    ),
   );
 }
 
+// Courses that are published and match a search.
+export function matchingCourses(query) {
+  return LIVE_COURSES.filter((course) =>
+    matches(query, `${course.title} ${course.category} ${course.description} ${course.tags.join(" ")} ${course.author}`),
+  );
+}
+
+// Courses that are announced but not yet open: Python has a roadmap page, the others are only announced.
+const announced = [
+  { slug: "java", number: "03", title: "Java", category: "Programming" },
+  { slug: "javascript", number: "04", title: "JavaScript", category: "Programming" },
+].map((course) => ({
+  ...course,
+  status: "soon",
+  href: null,
+  description: "A new free course is on the way. Follow the newsletter to hear when it launches.",
+}));
+
+export const upcomingCourses = [
+  ...COURSES.filter((course) => course.status === "soon").map((course) => ({
+    slug: course.slug,
+    number: course.number,
+    title: course.title,
+    shortTitle: course.shortTitle,
+    category: course.category,
+    status: "soon",
+    href: course.path,
+    description: `${course.description} See the roadmap.`,
+  })),
+  ...announced,
+];
+
 export function searchUpcoming(query) {
   if (!query.trim()) return upcomingCourses;
-  return upcomingCourses.filter((course) =>
-    matches(query, `${course.title} ${course.category} coming soon`),
-  );
+  return upcomingCourses.filter((course) => matches(query, `${course.title} ${course.category} coming soon`));
 }

@@ -2,7 +2,7 @@ import { useState } from "react";
 import { Link } from "react-router-dom";
 import { Icon } from "./Icons.jsx";
 import { ProgressBar } from "./Course.jsx";
-import { lessonPath, publishedCount, weeks } from "../lib/curriculum.js";
+import { lessonPath } from "../lib/curriculum.js";
 import { useProgress } from "../lib/progress.js";
 
 function Ring({ done, total }) {
@@ -31,11 +31,11 @@ function Ring({ done, total }) {
   );
 }
 
-function LessonTile({ lesson, done }) {
+function LessonTile({ course, lesson, done }) {
   return (
-    <Link className={`tile${done ? " is-done" : ""}`} to={lessonPath(lesson.day)}>
+    <Link className={`tile${done ? " is-done" : ""}`} to={lessonPath(lesson)}>
       <span className="tile-top">
-        <span className="tile-day">Day {String(lesson.day).padStart(2, "0")}</span>
+        <span className="tile-day">{course.unit} {String(lesson.number).padStart(2, "0")}</span>
         <span className={`tile-status${done ? " is-done" : ""}`}>
           {done ? <Icon name="check" /> : <Icon name="arrow" />}
         </span>
@@ -46,12 +46,12 @@ function LessonTile({ lesson, done }) {
   );
 }
 
-function WeekCard({ week, index, isLast, completed }) {
-  const doneCount = week.published.filter((lesson) => completed.has(lesson.day)).length;
+function WeekCard({ course, week, index, isLast, completed }) {
+  const doneCount = week.published.filter((lesson) => completed.has(lesson.id)).length;
   const total = week.published.length;
   const complete = total > 0 && doneCount === total;
   const target =
-    week.published.find((lesson) => !completed.has(lesson.day)) || week.published[0];
+    week.published.find((lesson) => !completed.has(lesson.id)) || week.published[0];
   const action = complete ? "Review week" : doneCount > 0 ? "Continue week" : "Start week";
   const headingId = `road-${index + 1}`;
 
@@ -71,7 +71,7 @@ function WeekCard({ week, index, isLast, completed }) {
           <div className="road-meta">
             <Ring done={doneCount} total={total} />
             {target ? (
-              <Link className="btn btn-outline" to={lessonPath(target.day)}>
+              <Link className="btn btn-outline" to={lessonPath(target)}>
                 {action} <Icon name="arrow" />
               </Link>
             ) : null}
@@ -79,12 +79,12 @@ function WeekCard({ week, index, isLast, completed }) {
         </header>
         <div className="tile-grid">
           {week.published.map((lesson) => (
-            <LessonTile key={lesson.day} lesson={lesson} done={completed.has(lesson.day)} />
+            <LessonTile key={lesson.id} course={course} lesson={lesson} done={completed.has(lesson.id)} />
           ))}
           {week.upcoming.map((lesson) => (
-            <div className="tile is-soon" key={`${week.name}-next`}>
+            <div className="tile is-soon" key={`${week.name}-${lesson.id}`}>
               <span className="tile-top">
-                <span className="tile-day">Day {lesson.day}</span>
+                <span className="tile-day">{course.unit} {lesson.number}</span>
                 <span className="badge badge-soon">Coming next</span>
               </span>
               <strong>Next lesson</strong>
@@ -97,9 +97,10 @@ function WeekCard({ week, index, isLast, completed }) {
   );
 }
 
-// Modern curriculum: overall progress, a sticky week filter and a timeline of week cards.
-export function Roadmap() {
-  const progress = useProgress();
+// A course of daily lessons: overall progress, a sticky week filter and a timeline of week cards.
+function WeekRoadmap({ course }) {
+  const progress = useProgress(course.slug);
+  const weeks = course.groups;
   const [filter, setFilter] = useState("all");
   const shown = filter === "all" ? weeks : weeks.filter((week) => week.name === filter);
 
@@ -109,7 +110,7 @@ export function Roadmap() {
         <div>
           <span className="kicker">Your progress</span>
           <strong>
-            {progress.done} of {publishedCount} lessons complete
+            {progress.done} of {course.lessons.length} lessons complete
           </strong>
         </div>
         <ProgressBar
@@ -126,7 +127,7 @@ export function Roadmap() {
         {weeks.map((week) => {
           const complete =
             week.published.length > 0 &&
-            week.published.every((lesson) => progress.completed.has(lesson.day));
+            week.published.every((lesson) => progress.completed.has(lesson.id));
           return (
             <button
               type="button"
@@ -145,6 +146,7 @@ export function Roadmap() {
         {shown.map((week, index) => (
           <WeekCard
             key={week.name}
+            course={course}
             week={week}
             index={weeks.indexOf(week)}
             isLast={index === shown.length - 1}
@@ -154,4 +156,9 @@ export function Roadmap() {
       </div>
     </div>
   );
+}
+
+// Courses of levels and modules (Python) have their own page: src/pages/LevelCoursePage.jsx.
+export function Roadmap({ course }) {
+  return <WeekRoadmap course={course} />;
 }

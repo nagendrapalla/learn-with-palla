@@ -1,6 +1,9 @@
 node_modules/
 dist/
 
+# Practice packs are generated from the Python lessons at build time (scripts/practice-packs.mjs).
+public/practice/
+
 # Local environment files can hold private settings. Only .env.example is committed.
 .env
 .env.*

@@ -4,26 +4,33 @@ import { Brand, ThemeToggle } from "./Chrome.jsx";
 import { CourseOutline, ProgressBar } from "./Course.jsx";
 import { CookieSettingsLink } from "./Consent.jsx";
 import { Icon } from "./Icons.jsx";
-import { COURSE, COURSE_PATH, lessonFromPath } from "../lib/curriculum.js";
+import { getCourse, lessonFromPath } from "../lib/curriculum.js";
 import { useProgress } from "../lib/progress.js";
 
-function LessonSidebar({ day }) {
-  const progress = useProgress();
+function LessonSidebar({ lesson }) {
+  const course = getCourse(lesson.courseSlug);
+  const progress = useProgress(course.slug);
   return (
     <>
-      <Link className="sidebar-back" to={COURSE_PATH}>
+      <Link className="sidebar-back" to={course.path}>
         <Icon name="arrowLeft" /> Course overview
       </Link>
       <div className="outline-head">
         <span className="kicker">Course content</span>
-        <h2>{COURSE.title}</h2>
-        <ProgressBar
-          percent={progress.percent}
-          label={`${progress.done} of ${progress.total} lessons complete`}
-        />
-        <small>{progress.done} of {progress.total} lessons complete</small>
+        <h2>{course.title}</h2>
+        {progress.total ? (
+          <>
+            <ProgressBar
+              percent={progress.percent}
+              label={`${progress.done} of ${progress.total} lessons complete`}
+            />
+            <small>{progress.done} of {progress.total} lessons complete</small>
+          </>
+        ) : (
+          <small>Lessons are published module by module.</small>
+        )}
       </div>
-      <CourseOutline currentDay={day} openAll />
+      <CourseOutline course={course} currentId={lesson.id} openAll={course.groups.length <= 8} />
     </>
   );
 }
@@ -56,7 +63,7 @@ export function AppShell({ children }) {
           </button>
         </div>
         <div className="sidebar-scroll">
-          {lessonMatch ? <LessonSidebar day={lessonMatch.day} /> : null}
+          {lessonMatch ? <LessonSidebar lesson={lessonMatch} /> : null}
         </div>
         <div className="sidebar-foot">
           <Link className="sidebar-home" to="/">Home</Link>
