@@ -70,6 +70,15 @@ export function collectPacks(pages) {
   return [...packs.values()];
 }
 
+// Pack code is for importing, so the lines that only demonstrate it (a top-level print call) are left out.
+const withoutDemo = (source) =>
+  source
+    .split("\n")
+    .filter((line) => !/^print\(.*\)\s*$/.test(line))
+    .join("\n")
+    .replace(/\n{3,}/g, "\n\n")
+    .trimEnd();
+
 // The two files of a pack. `useSolutions` builds the answer key, which the verifier runs the tests against.
 export function packFiles(pack, { useSolutions = false } = {}) {
   const heading = (exercise) => `# ---------- Exercise ${exercise.n}: ${exercise.title} (${exercise.lessonTitle}) ----------`;
@@ -83,10 +92,14 @@ export function packFiles(pack, { useSolutions = false } = {}) {
     "(On macOS and Linux, use python3 if python is not found.)",
     '"""',
     "",
-    ...pack.exercises.flatMap((exercise) => [heading(exercise), "", (useSolutions ? exercise.solution.code : exercise.starter || exercise.code).trimEnd(), "", ""]),
+    ...pack.exercises.flatMap((exercise) => [heading(exercise), "", withoutDemo(useSolutions ? exercise.solution.code : exercise.starter || exercise.code), "", ""]),
   ].join("\n");
+  // import lines inside a test are moved to the top of the file, where Python expects them.
+  const isImport = (line) => /^(import|from) \S+/.test(line);
+  const imports = [...new Set(pack.exercises.flatMap((exercise) => exercise.tests.split("\n").filter(isImport)))];
   const testsPy = [
     "import unittest",
+    ...imports,
     "",
     "import exercises as ex",
     "",
@@ -95,7 +108,7 @@ export function packFiles(pack, { useSolutions = false } = {}) {
       `class TestExercise${exercise.n}(unittest.TestCase):`,
       `    """${exercise.title}"""`,
       "",
-      ...exercise.tests.trimEnd().split("\n").map((line) => (line ? `    ${line}` : line)),
+      ...exercise.tests.trimEnd().split("\n").filter((line) => !isImport(line)).map((line) => (line ? `    ${line}` : line)),
       "",
       "",
     ]),

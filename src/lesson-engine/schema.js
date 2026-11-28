@@ -40,6 +40,14 @@ export function validatePythonLesson(lesson) {
   need(Array.isArray(lesson.learningObjectives) && lesson.learningObjectives.length > 0, "missing learningObjectives");
   const ids = new Set();
   const exerciseIds = new Set();
+  if (lesson.quizQuestions?.length) {
+    lesson.quizQuestions.forEach((item) => {
+      need(item.options?.length >= 3 && Number.isInteger(item.correct) && item.correct >= 0 && item.correct < item.options.length, `quiz question "${item.prompt}" needs 3+ options and a valid correct index`);
+      need(new Set(item.options).size === item.options.length, `quiz question "${item.prompt}" repeats an option`);
+      need(item.explanation, `quiz question "${item.prompt}" has no explanation`);
+    });
+    need(lesson.quizQuestions.length >= 10, "a quiz needs at least 10 questions");
+  }
   (lesson.sections || []).forEach((section) => {
     need(section.sectionId && !ids.has(section.sectionId), `section "${section.sectionId}" is missing or repeated`);
     ids.add(section.sectionId);
@@ -59,6 +67,7 @@ export function validatePythonLesson(lesson) {
           need(block.steps?.length > 1, "a trace needs steps");
           (block.steps || []).forEach((step, i) => need(step.line >= 1 && step.line <= lines, `trace step ${i + 1} points at line ${step.line}, which does not exist`));
         }
+        if (block.type === "table") (block.rows || []).forEach((row) => need(row.cells.length === block.columns.length, `table in ${section.sectionId}: row "${row.label}" has ${row.cells.length} cells but the table has ${block.columns.length} columns`));
         if (block.type === "os") (block.tabs || []).forEach((tab) => walk(tab.blocks));
         walk(block.blocks);
       });

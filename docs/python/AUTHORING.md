@@ -43,3 +43,24 @@ optional `url`, which links the title under "Further reading". Crawler summaries
   Set it to `"live"` only when the first release is ready to be public.
 - Write in your own words, from the official documentation or other sources you list under `references`.
 - Platform-specific steps go in an `os` block. Features that need a newer Python carry `since`.
+
+## Short builders (Modules 2 onwards)
+
+`src/content/python/_kit.js` also has builders that keep a page to its teaching content:
+
+- `lesson({...})`: an introduction, `parts`, common `mistakes` and six `exercises`. The first sentence of `intro` becomes the page header, and the rest opens the first section.
+- `overview`, `review` (recap, mini project, real-world case, 15-question quiz), `interview` (basic, intermediate, advanced) and `project` (plan, build, extend), for the other page types.
+- Small helpers: `p`, `lead`, `h3`, `ul`, `ol`, `t`, `note`, `warn`, `analogy`, `code`, `repl`, `sh`, `table`, `pair`, `under`, `part`, `ex`, `q`, `qs`, `a`, `qa`, `osTabs`.
+- `ex(id, kind, title, prompt, code, expected, hints, solution, explanation, more)`: `more` takes `filename`, `stdin`, `args`, `files`, `starter`, `tests`, `verify: false` and `reason`.
+- `q()` moves the right answer to a position that depends on the question, so it is not always in the same place.
+
+## What `npm run verify:python` checks, beyond running the code
+
+- every page is listed in `src/data/courses/python.json` with the same title and kind, and every published entry has a page
+- tables have as many cells in each row as columns, and quizzes have 10 or more questions, no repeated options and an explanation each
+- an exercise's tests pass against its solution and fail against its starter code
+- a code block cannot be named like a standard module (`json.py` would shadow it)
+
+## Real-world cases
+
+Each module review has an "In real projects" case. State only what a source you could read says, cite it under "Further reading", and leave out anything you could not check (a number, a date, a cost). If no readable source exists, pick another case.

@@ -119,7 +119,69 @@
           "topicCount": 20,
           "projectCount": 0,
           "plannedLessons": 5,
-          "items": []
+          "items": [
+            {
+              "id": "m02-overview",
+              "kind": "overview",
+              "title": "Module 2: Variables and Data Types",
+              "topic": "Names, the built-in types, conversion and mutability",
+              "published": true
+            },
+            {
+              "id": "m02-variables",
+              "kind": "lesson",
+              "number": 7,
+              "title": "A variable is a name for a value",
+              "topic": "Variables, assignment, dynamic typing, naming and constants",
+              "published": true
+            },
+            {
+              "id": "m02-numbers",
+              "kind": "lesson",
+              "number": 8,
+              "title": "Whole numbers, decimals and complex numbers",
+              "topic": "Built-in data types, int, float and complex",
+              "published": true
+            },
+            {
+              "id": "m02-bool-text-none",
+              "kind": "lesson",
+              "number": 9,
+              "title": "True, False, text and nothing",
+              "topic": "Booleans, strings and None",
+              "published": true
+            },
+            {
+              "id": "m02-types-and-conversion",
+              "kind": "lesson",
+              "number": 10,
+              "title": "Asking for a type, and changing one into another",
+              "topic": "type(), isinstance() and type conversion",
+              "published": true
+            },
+            {
+              "id": "m02-mutability-and-identity",
+              "kind": "lesson",
+              "number": 11,
+              "title": "Some objects change, some never do",
+              "topic": "Mutable and immutable objects, identity and id()",
+              "published": true
+            },
+            {
+              "id": "m02-review",
+              "kind": "review",
+              "title": "Module 2 review: check yourself and build a tip calculator",
+              "topic": "Recap, quiz, real-world case and mini project",
+              "published": true
+            },
+            {
+              "id": "m02-interview",
+              "kind": "interview",
+              "title": "Module 2 interview questions: Variables and Data Types",
+              "topic": "Questions asked about variables, types and conversion, with answers",
+              "published": true
+            }
+          ]
         },
         {
           "id": "m03",
@@ -129,7 +191,61 @@
           "topicCount": 13,
           "projectCount": 0,
           "plannedLessons": 4,
-          "items": []
+          "items": [
+            {
+              "id": "m03-overview",
+              "kind": "overview",
+              "title": "Module 3: Operators and Expressions",
+              "topic": "Arithmetic, comparison, logic, bits and precedence",
+              "published": true
+            },
+            {
+              "id": "m03-arithmetic",
+              "kind": "lesson",
+              "number": 12,
+              "title": "Doing arithmetic, and updating a value in place",
+              "topic": "Operators, arithmetic operators, assignment and compound assignment",
+              "published": true
+            },
+            {
+              "id": "m03-comparison-logic",
+              "kind": "lesson",
+              "number": 13,
+              "title": "Asking yes-or-no questions: comparisons and logic",
+              "topic": "Comparison and logical operators, and short-circuit evaluation",
+              "published": true
+            },
+            {
+              "id": "m03-membership-identity-bitwise",
+              "kind": "lesson",
+              "number": 14,
+              "title": "Is it in there? Is it the same? Bit by bit",
+              "topic": "Membership, identity and bitwise operators",
+              "published": true
+            },
+            {
+              "id": "m03-precedence-expressions",
+              "kind": "lesson",
+              "number": 15,
+              "title": "Which part is worked out first",
+              "topic": "Operator precedence and associativity, expressions and statements",
+              "published": true
+            },
+            {
+              "id": "m03-review",
+              "kind": "review",
+              "title": "Module 3 review: check yourself and build a time converter",
+              "topic": "Recap, quiz, real-world case and mini project",
+              "published": true
+            },
+            {
+              "id": "m03-interview",
+              "kind": "interview",
+              "title": "Module 3 interview questions: Operators and Expressions",
+              "topic": "Questions asked about operators and expressions, with answers",
+              "published": true
+            }
+          ]
         },
         {
           "id": "m04",
@@ -139,7 +255,69 @@
           "topicCount": 18,
           "projectCount": 0,
           "plannedLessons": 5,
-          "items": []
+          "items": [
+            {
+              "id": "m04-overview",
+              "kind": "overview",
+              "title": "Module 4: Conditional Statements and Loops",
+              "topic": "Making decisions and repeating work",
+              "published": true
+            },
+            {
+              "id": "m04-if-elif-else",
+              "kind": "lesson",
+              "number": 16,
+              "title": "Choosing what to do: if, elif and else",
+              "topic": "Decision making, if, if-else, if-elif-else, nested conditions and conditional expressions",
+              "published": true
+            },
+            {
+              "id": "m04-match-case",
+              "kind": "lesson",
+              "number": 17,
+              "title": "Matching a value against patterns",
+              "topic": "The match-case statement",
+              "published": true
+            },
+            {
+              "id": "m04-for-loops",
+              "kind": "lesson",
+              "number": 18,
+              "title": "Repeating work: for loops and range",
+              "topic": "Introduction to loops, the for loop and range()",
+              "published": true
+            },
+            {
+              "id": "m04-while-loops",
+              "kind": "lesson",
+              "number": 19,
+              "title": "Repeating until something changes: while, break and continue",
+              "topic": "while loops, break, continue, pass, loop else and infinite loops",
+              "published": true
+            },
+            {
+              "id": "m04-nested-loops",
+              "kind": "lesson",
+              "number": 20,
+              "title": "Loops inside loops, and patterns made of text",
+              "topic": "Nested loops and pattern-based programming exercises",
+              "published": true
+            },
+            {
+              "id": "m04-review",
+              "kind": "review",
+              "title": "Module 4 review: check yourself and build FizzBuzz",
+              "topic": "Recap, quiz, real-world case and mini project",
+              "published": true
+            },
+            {
+              "id": "m04-interview",
+              "kind": "interview",
+              "title": "Module 4 interview questions: Conditional Statements and Loops",
+              "topic": "Questions asked about conditions and loops, with answers",
+              "published": true
+            }
+          ]
         },
         {
           "id": "m05",
@@ -149,7 +327,117 @@
           "topicCount": 41,
           "projectCount": 0,
           "plannedLessons": 11,
-          "items": []
+          "items": [
+            {
+              "id": "m05-overview",
+              "kind": "overview",
+              "title": "Module 5: Python Data Structures",
+              "topic": "Strings, lists, tuples, sets and dictionaries",
+              "published": true
+            },
+            {
+              "id": "m05-text-indexing",
+              "kind": "lesson",
+              "number": 21,
+              "title": "Text is a sequence: indexing and slicing",
+              "topic": "Strings: creation, indexing, slicing, immutability, concatenation and repetition",
+              "published": true
+            },
+            {
+              "id": "m05-text-methods",
+              "kind": "lesson",
+              "number": 22,
+              "title": "Text methods: cleaning, searching and changing text",
+              "topic": "String methods",
+              "published": true
+            },
+            {
+              "id": "m05-formatting",
+              "kind": "lesson",
+              "number": 23,
+              "title": "Building text with f-strings",
+              "topic": "String formatting and f-strings",
+              "published": true
+            },
+            {
+              "id": "m05-lists-basics",
+              "kind": "lesson",
+              "number": 24,
+              "title": "Lists: an ordered, changeable collection",
+              "topic": "Introduction to lists, creating, indexing, slicing and updating",
+              "published": true
+            },
+            {
+              "id": "m05-lists-methods",
+              "kind": "lesson",
+              "number": 25,
+              "title": "Adding, removing and sorting list items",
+              "topic": "List methods, adding and removing elements, and sorting",
+              "published": true
+            },
+            {
+              "id": "m05-lists-nested",
+              "kind": "lesson",
+              "number": 26,
+              "title": "Lists of lists, and building lists in one line",
+              "topic": "Nested lists and basic list comprehensions",
+              "published": true
+            },
+            {
+              "id": "m05-tuples",
+              "kind": "lesson",
+              "number": 27,
+              "title": "Tuples: fixed groups of values",
+              "topic": "Tuples: creation, indexing, slicing, packing, unpacking and methods",
+              "published": true
+            },
+            {
+              "id": "m05-sets",
+              "kind": "lesson",
+              "number": 28,
+              "title": "Sets: collections with no duplicates",
+              "topic": "Introduction to sets, creating, adding and removing elements",
+              "published": true
+            },
+            {
+              "id": "m05-set-operations",
+              "kind": "lesson",
+              "number": 29,
+              "title": "Combining sets: union, intersection and difference",
+              "topic": "Union, intersection, difference, symmetric difference and frozen sets",
+              "published": true
+            },
+            {
+              "id": "m05-dict-basics",
+              "kind": "lesson",
+              "number": 30,
+              "title": "Dictionaries: looking things up by key",
+              "topic": "Introduction to dictionaries, creating, accessing, adding, updating and removing",
+              "published": true
+            },
+            {
+              "id": "m05-dict-tools",
+              "kind": "lesson",
+              "number": 31,
+              "title": "More dictionary tools, and choosing the right collection",
+              "topic": "Dictionary methods, nested dictionaries, mutability and collection selection",
+              "published": true
+            },
+            {
+              "id": "m05-review",
+              "kind": "review",
+              "title": "Module 5 review: check yourself and build a word counter",
+              "topic": "Recap, quiz, real-world case and mini project",
+              "published": true
+            },
+            {
+              "id": "m05-interview",
+              "kind": "interview",
+              "title": "Module 5 interview questions: Python Data Structures",
+              "topic": "Questions asked about strings, lists, tuples, sets and dictionaries, with answers",
+              "published": true
+            }
+          ]
         },
         {
           "id": "m06",
@@ -159,7 +447,69 @@
           "topicCount": 17,
           "projectCount": 0,
           "plannedLessons": 5,
-          "items": []
+          "items": [
+            {
+              "id": "m06-overview",
+              "kind": "overview",
+              "title": "Module 6: Functions Fundamentals",
+              "topic": "Defining, calling and documenting your own functions",
+              "published": true
+            },
+            {
+              "id": "m06-defining-functions",
+              "kind": "lesson",
+              "number": 32,
+              "title": "Packaging code into a function",
+              "topic": "Introduction to functions, defining and calling them, and return statements",
+              "published": true
+            },
+            {
+              "id": "m06-arguments",
+              "kind": "lesson",
+              "number": 33,
+              "title": "Arguments: by position, by name and with defaults",
+              "topic": "Function parameters and arguments, positional, keyword and default arguments",
+              "published": true
+            },
+            {
+              "id": "m06-return-and-scope",
+              "kind": "lesson",
+              "number": 34,
+              "title": "Returning several values, and which names a function can see",
+              "topic": "Returning multiple values, local and global variables, and scope fundamentals",
+              "published": true
+            },
+            {
+              "id": "m06-lambdas-builtins",
+              "kind": "lesson",
+              "number": 35,
+              "title": "Small functions, ready-made functions and documenting your own",
+              "topic": "Lambda functions, built-in functions and function documentation",
+              "published": true
+            },
+            {
+              "id": "m06-recursion",
+              "kind": "lesson",
+              "number": 36,
+              "title": "Functions that call themselves",
+              "topic": "Basic recursive functions",
+              "published": true
+            },
+            {
+              "id": "m06-review",
+              "kind": "review",
+              "title": "Module 6 review: check yourself and build a report card",
+              "topic": "Recap, quiz, real-world case and mini project",
+              "published": true
+            },
+            {
+              "id": "m06-interview",
+              "kind": "interview",
+              "title": "Module 6 interview questions: Functions Fundamentals",
+              "topic": "Questions asked about functions, with answers",
+              "published": true
+            }
+          ]
         },
         {
           "id": "m07",
@@ -169,7 +519,61 @@
           "topicCount": 14,
           "projectCount": 0,
           "plannedLessons": 4,
-          "items": []
+          "items": [
+            {
+              "id": "m07-overview",
+              "kind": "overview",
+              "title": "Module 7: Exception Handling Basics",
+              "topic": "Reading errors, catching them and raising your own",
+              "published": true
+            },
+            {
+              "id": "m07-errors-exceptions",
+              "kind": "lesson",
+              "number": 37,
+              "title": "When things go wrong: errors and exceptions",
+              "topic": "Errors versus exceptions, syntax and runtime errors, tracebacks and the exception hierarchy",
+              "published": true
+            },
+            {
+              "id": "m07-try-except",
+              "kind": "lesson",
+              "number": 38,
+              "title": "Catching exceptions: try, except, else and finally",
+              "topic": "The try, except, else and finally blocks, and handling several exceptions",
+              "published": true
+            },
+            {
+              "id": "m07-raise-custom",
+              "kind": "lesson",
+              "number": 39,
+              "title": "Raising your own exceptions",
+              "topic": "The raise statement and custom exceptions",
+              "published": true
+            },
+            {
+              "id": "m07-best-practices",
+              "kind": "lesson",
+              "number": 40,
+              "title": "Handling errors well",
+              "topic": "Exception handling best practices",
+              "published": true
+            },
+            {
+              "id": "m07-review",
+              "kind": "review",
+              "title": "Module 7 review: check yourself and build a safe calculator",
+              "topic": "Recap, quiz, real-world case and mini project",
+              "published": true
+            },
+            {
+              "id": "m07-interview",
+              "kind": "interview",
+              "title": "Module 7 interview questions: Exception Handling Basics",
+              "topic": "Questions asked about exceptions, with answers",
+              "published": true
+            }
+          ]
         },
         {
           "id": "m08",
@@ -179,7 +583,69 @@
           "topicCount": 21,
           "projectCount": 0,
           "plannedLessons": 5,
-          "items": []
+          "items": [
+            {
+              "id": "m08-overview",
+              "kind": "overview",
+              "title": "Module 8: Modules and Packages",
+              "topic": "Organising code across files, and using other people’s",
+              "published": true
+            },
+            {
+              "id": "m08-modules",
+              "kind": "lesson",
+              "number": 41,
+              "title": "Splitting a program across files: modules and import",
+              "topic": "Introduction to modules, creating them, and the import and from import statements",
+              "published": true
+            },
+            {
+              "id": "m08-name-main",
+              "kind": "lesson",
+              "number": 42,
+              "title": "Running or importing: __name__ and __main__",
+              "topic": "The __name__ variable, __main__ and where Python looks for modules",
+              "published": true
+            },
+            {
+              "id": "m08-packages",
+              "kind": "lesson",
+              "number": 43,
+              "title": "Packages: folders of modules",
+              "topic": "Packages, __init__.py, and absolute and relative imports",
+              "published": true
+            },
+            {
+              "id": "m08-pip",
+              "kind": "lesson",
+              "number": 44,
+              "title": "Installing other people’s code with pip",
+              "topic": "The Python standard library, pip and installing packages",
+              "published": true
+            },
+            {
+              "id": "m08-venv",
+              "kind": "lesson",
+              "number": 45,
+              "title": "Virtual environments and requirements.txt",
+              "topic": "Virtual environments: creating, activating, deactivating, and requirements.txt",
+              "published": true
+            },
+            {
+              "id": "m08-review",
+              "kind": "review",
+              "title": "Module 8 review: check yourself and build a unit converter module",
+              "topic": "Recap, quiz, real-world case and mini project",
+              "published": true
+            },
+            {
+              "id": "m08-interview",
+              "kind": "interview",
+              "title": "Module 8 interview questions: Modules and Packages",
+              "topic": "Questions asked about modules, packages and environments, with answers",
+              "published": true
+            }
+          ]
         },
         {
           "id": "m09",
@@ -189,7 +655,61 @@
           "topicCount": 16,
           "projectCount": 0,
           "plannedLessons": 4,
-          "items": []
+          "items": [
+            {
+              "id": "m09-overview",
+              "kind": "overview",
+              "title": "Module 9: File Handling",
+              "topic": "Reading, writing and organising files",
+              "published": true
+            },
+            {
+              "id": "m09-text-files",
+              "kind": "lesson",
+              "number": 46,
+              "title": "Opening, reading and writing text files",
+              "topic": "Introduction to file handling, opening, closing, modes, reading, writing, appending and the with statement",
+              "published": true
+            },
+            {
+              "id": "m09-paths-folders",
+              "kind": "lesson",
+              "number": 47,
+              "title": "Paths, folders and finding files",
+              "topic": "File paths and basic directory operations",
+              "published": true
+            },
+            {
+              "id": "m09-binary-position",
+              "kind": "lesson",
+              "number": 48,
+              "title": "Binary files, and moving around in a file",
+              "topic": "Binary files, bytes, file position and pointers",
+              "published": true
+            },
+            {
+              "id": "m09-csv-json",
+              "kind": "lesson",
+              "number": 49,
+              "title": "CSV and JSON, and when file operations fail",
+              "topic": "CSV file handling, JSON file handling and file handling exceptions",
+              "published": true
+            },
+            {
+              "id": "m09-review",
+              "kind": "review",
+              "title": "Module 9 review: check yourself and build an expense summary",
+              "topic": "Recap, quiz, real-world case and mini project",
+              "published": true
+            },
+            {
+              "id": "m09-interview",
+              "kind": "interview",
+              "title": "Module 9 interview questions: File Handling",
+              "topic": "Questions asked about files, with answers",
+              "published": true
+            }
+          ]
         },
         {
           "id": "m10",
@@ -199,7 +719,86 @@
           "topicCount": 0,
           "projectCount": 8,
           "plannedLessons": 0,
-          "items": [],
+          "items": [
+            {
+              "id": "m10-overview",
+              "kind": "overview",
+              "title": "Module 10: Beginner Python Projects",
+              "topic": "Eight small programs that use everything in Level 1",
+              "published": true
+            },
+            {
+              "id": "m10-calculator",
+              "kind": "project",
+              "number": 50,
+              "title": "Project 1: a calculator that never crashes",
+              "topic": "Calculator application",
+              "published": true
+            },
+            {
+              "id": "m10-guessing-game",
+              "kind": "project",
+              "number": 51,
+              "title": "Project 2: a number guessing game",
+              "topic": "Number guessing game",
+              "published": true
+            },
+            {
+              "id": "m10-student-manager",
+              "kind": "project",
+              "number": 52,
+              "title": "Project 3: a student management system",
+              "topic": "Student management system",
+              "published": true
+            },
+            {
+              "id": "m10-contact-book",
+              "kind": "project",
+              "number": 53,
+              "title": "Project 4: a contact book that remembers",
+              "topic": "Contact book application",
+              "published": true
+            },
+            {
+              "id": "m10-todo-list",
+              "kind": "project",
+              "number": 54,
+              "title": "Project 5: a to-do list that saves itself",
+              "topic": "To-do list application",
+              "published": true
+            },
+            {
+              "id": "m10-expense-tracker",
+              "kind": "project",
+              "number": 55,
+              "title": "Project 6: an expense tracker that spreadsheets can read",
+              "topic": "Expense tracker",
+              "published": true
+            },
+            {
+              "id": "m10-file-organizer",
+              "kind": "project",
+              "number": 56,
+              "title": "Project 7: a file organizer that asks before it moves",
+              "topic": "File organizer",
+              "published": true
+            },
+            {
+              "id": "m10-quiz-app",
+              "kind": "project",
+              "number": 57,
+              "title": "Project 8: a quiz that marks itself",
+              "topic": "Basic quiz application",
+              "published": true
+            },
+            {
+              "id": "m10-interview",
+              "kind": "interview",
+              "title": "Module 10 interview questions: Beginner Python Projects",
+              "topic": "Questions interviewers ask beginners, with answers",
+              "published": true
+            }
+          ],
           "projects": [
             "Calculator application",
             "Number guessing game",
