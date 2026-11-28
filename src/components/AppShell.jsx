@@ -18,11 +18,17 @@ function LessonSidebar({ lesson }) {
       <div className="outline-head">
         <span className="kicker">Course content</span>
         <h2>{course.title}</h2>
-        <ProgressBar
-          percent={progress.percent}
-          label={`${progress.done} of ${progress.total} lessons complete`}
-        />
-        <small>{progress.done} of {progress.total} lessons complete</small>
+        {progress.total ? (
+          <>
+            <ProgressBar
+              percent={progress.percent}
+              label={`${progress.done} of ${progress.total} lessons complete`}
+            />
+            <small>{progress.done} of {progress.total} lessons complete</small>
+          </>
+        ) : (
+          <small>Lessons are published module by module.</small>
+        )}
       </div>
       <CourseOutline course={course} currentId={lesson.id} openAll={course.groups.length <= 8} />
     </>

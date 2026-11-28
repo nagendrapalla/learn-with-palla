@@ -115,7 +115,7 @@ function StatusIcon({ done, current }) {
   return <span className="status-icon" />;
 }
 
-const label = (course, lesson) => `${course.unit} ${String(lesson.number).padStart(2, "0")}`;
+const label = (course, lesson) => (lesson.kind === "setup" ? "Start here" : `${course.unit} ${String(lesson.number).padStart(2, "0")}`);
 
 function LessonRow({ course, lesson, current, done }) {
   return (
@@ -147,7 +147,7 @@ function GroupPanel({ course, group, open, onToggle, currentId, completed }) {
             <span>{group.title}</span>
           </span>
           <span className="week-panel-meta">
-            {group.published.length ? `${doneCount}/${countable.length}` : "Soon"}
+            {group.published.length ? (countable.length ? `${doneCount}/${countable.length}` : "") : "Soon"}
             <Icon name="chevron" />
           </span>
         </button>
@@ -206,7 +206,7 @@ export function CourseOutline({ course, currentId = null, defaultOpenId = null, 
   return (
     <div className="outline">
       <div className="outline-tools">
-        <span>{groups.length} {course.groupWord}s · {course.lessons.length} lessons</span>
+        <span>{groups.filter((group) => group.id !== "start").length || groups.length} {course.groupWord}s{course.lessons.length ? ` · ${course.lessons.length} lessons` : ""}</span>
         <button type="button" onClick={() => setOpenGroups(allOpen ? new Set() : new Set(groups.map((group) => group.id)))}>
           {allOpen ? "Collapse all" : "Expand all"}
         </button>

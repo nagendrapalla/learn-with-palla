@@ -5,10 +5,12 @@
   "type": "module",
   "scripts": {
     "dev": "vite",
-    "build": "vite build && node scripts/prerender.mjs",
+    "build": "node scripts/practice-packs.mjs && vite build && node scripts/prerender.mjs",
     "preview": "vite preview",
     "seo:assets": "node scripts/seo-assets.mjs",
-    "check": "node scripts/check-site.mjs"
+    "check": "node scripts/check-site.mjs",
+    "packs": "node scripts/practice-packs.mjs",
+    "verify:python": "node scripts/verify-python.mjs"
   },
   "dependencies": {
     "react": "^19.1.0",

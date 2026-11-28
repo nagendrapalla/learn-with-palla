@@ -6,6 +6,8 @@ import { Footer, Header } from "./components/Chrome.jsx";
 import Home from "./pages/Home.jsx";
 // The lesson page (and the lesson engine behind it) is only needed on lesson URLs, so it loads on demand.
 const LessonPage = lazy(() => import("./pages/Lesson.jsx"));
+// A page that shows every lesson block, for development only. Dead code in the production build.
+const BlocksPreview = import.meta.env.DEV ? lazy(() => import("./pages/BlocksPreview.jsx")) : null;
 import { About, CoursePage, Courses, NotFound, SearchPage } from "./pages/Browse.jsx";
 import { startAnalyticsIfAllowed, trackPageView } from "./lib/analytics.js";
 import { ConsentBanner } from "./components/Consent.jsx";
@@ -64,6 +66,7 @@ function App() {
       {COURSES.map((course) => (
         <Route key={course.slug} path={course.path} element={<CoursePage course={course} />} />
       ))}
+      {BlocksPreview ? <Route path="/__blocks" element={<Suspense fallback={null}><BlocksPreview /></Suspense>} /> : null}
       <Route path="/:course/:slug" element={<LessonRoute />} />
       <Route path="/search" element={<SearchPage />} />
       <Route path="/about" element={<About />} />

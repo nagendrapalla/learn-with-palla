@@ -1,0 +1,38 @@
+# Writing a page of the Python course
+
+Pages are plain data in `src/content/python/<id>.js`, built with `makePythonPage` from `_kit.js`. The
+setup page (`setup.js`) uses every kind of block and is the example to copy. A page needs an entry in
+`src/data/courses/python.json` with `published: true` (the id is the file name and never changes after
+publishing, because progress is saved against it).
+
+## Blocks
+
+| Block | Fields | Notes |
+| --- | --- | --- |
+| `p`, `h3`, `list`, `aside`, `table`, `quote` | as in the Software Architecture lessons | `aside` also takes `tone: "warn"` |
+| `code` | `code`, `lang` (`python`, `bash`, `repl`, `text`), `filename`, `output`, `outputLabel`, `note`, `since` | Copy sends only what you type: prompts and REPL output are dropped. `since: "3.10"` shows a version badge. |
+| `exercise` | `id`, `kind` (`predict`, `fix`, `complete`, `build`, `challenge`), `title`, `prompt`, `code`, `expected`, `hints[]`, `solution { code, output, explanation }` | Numbered automatically ("Exercise 2 of 6"). "I solved it" is saved in the browser. |
+| `exercise` + `tests` | `tests` (unittest methods using `ex.`), `starter` | Goes into the practice pack of the page's `packSlug`. |
+| `os` | `tabs: [{ os: "windows" \| "macos" \| "linux", blocks }]` | The choice is remembered and shared by every `os` block. |
+| `internals` | `title`, `blocks` | A collapsed "Under the hood". |
+| `qa` | `items: [{ q, a, level, code }]` | Interview questions, each collapsed. |
+| `project` | `title`, `goal`, `requirements`, `steps`, `starter`, `stretch`, `solution` | Project template. |
+| `pack` | `slug`, `title`, `text` | Download link to `/practice/<slug>.zip`. |
+| `trace` | `code`, `steps`, `caption` | Generate `steps` with `node scripts/py-trace.mjs file.py`. |
+
+`npm run dev` and open `/__blocks` to see every block on one page (development only).
+
+## Checking a page
+
+- `npm run verify:python` runs every snippet, solution, REPL transcript, trace and pack test on each Python
+  found on the machine (`--python python3.12` to pick one). A block that cannot be run (it installs
+  software, or needs a keyboard) must say `verify: false` and a `reason`.
+- `npm run packs` writes `public/practice/*.zip` (the build does this itself; the folder is not committed).
+- `npm run build && npm run check` builds the site and confirms the Software Architecture addresses still work.
+
+## Rules
+
+- A course with `status: "soon"` in `src/lib/curriculum.js` keeps all its pages `noindex` and out of the sitemap.
+  Set it to `"live"` only when the first release is ready to be public.
+- Write in your own words, from the official documentation or other sources you list under `references`.
+- Platform-specific steps go in an `os` block. Features that need a newer Python carry `since`.

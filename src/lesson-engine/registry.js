@@ -21,6 +21,7 @@ function mulberry32(seed) {
 }
 
 export function balanceQuiz(lesson) {
+  if (!lesson.quizQuestions?.length) return lesson;
   const questions = lesson.quizQuestions.map((item, index) => {
     if (item.options.every((option) => option.length <= 18)) return item;
     const random = mulberry32((lesson.dayNumber || 1) * 1009 + index * 31 + 7);

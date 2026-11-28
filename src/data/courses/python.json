@@ -6,9 +6,10 @@
       {
         "id": "setup",
         "kind": "setup",
+        "number": 0,
         "title": "Set up Python on your computer",
         "topic": "Install Python, choose an editor and run your first file",
-        "published": false
+        "published": true
       }
     ]
   },

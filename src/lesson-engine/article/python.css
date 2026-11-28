@@ -1,0 +1,137 @@
+/* Blocks for hands-on lessons: code, exercises, OS tabs, under the hood, interview Q&A, projects, trace.
+   Scoped to .art. Code boxes are dark in both themes so the token colours stay readable and consistent. */
+
+.art {
+  --code-bg: #0B1830;
+  --code-ink: #E6EDF7;
+  --code-muted: #8EA0B8;
+  --code-line: rgba(255, 255, 255, 0.1);
+  --tok-keyword: #FFB454;
+  --tok-string: #8FD9A8;
+  --tok-number: #7CC6FF;
+  --tok-comment: #7F90A8;
+  --tok-function: #C9B3FF;
+  --tok-builtin: #7CC6FF;
+  --tok-decorator: #F28FAD;
+  --tok-flag: #7CC6FF;
+}
+:root[data-theme="dark"] .art { --code-bg: #060F1E; --code-line: rgba(255, 255, 255, 0.12); }
+
+.tok-keyword { color: var(--tok-keyword); font-weight: 500; }
+.tok-string { color: var(--tok-string); }
+.tok-number { color: var(--tok-number); }
+.tok-comment { color: var(--tok-comment); font-style: italic; }
+.tok-function, .tok-class { color: var(--tok-function); }
+.tok-builtin { color: var(--tok-builtin); }
+.tok-decorator { color: var(--tok-decorator); }
+.tok-prompt { color: var(--code-muted); user-select: none; }
+.tok-command { color: var(--tok-function); }
+.tok-flag { color: var(--tok-flag); }
+.tok-variable { color: var(--tok-keyword); }
+.tok-output { color: var(--code-muted); }
+
+/* ---------- Code ---------- */
+.py-code { position: relative; margin: 22px 0; border-radius: 12px; background: var(--code-bg); color: var(--code-ink); overflow: hidden; border: 1px solid var(--code-line); }
+.py-code-bar { display: flex; align-items: center; gap: 10px; padding: 8px 8px 8px 16px; border-bottom: 1px solid var(--code-line); color: var(--code-muted); font: 500 0.76rem var(--font-mono); }
+.py-code-name { flex: 1; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.py-badge { padding: 2px 8px; border-radius: 99px; background: rgba(248, 161, 8, 0.18); color: var(--amber-soft); font-size: 0.7rem; white-space: nowrap; }
+.py-copy { padding: 5px 12px; border: 1px solid var(--code-line); border-radius: 8px; background: rgba(255, 255, 255, 0.06); color: var(--code-ink); font: 500 0.76rem var(--font-mono); cursor: pointer; }
+.py-copy:hover { background: rgba(255, 255, 255, 0.14); }
+.py-code > .py-copy { position: absolute; top: 8px; right: 8px; }
+.py-code pre { margin: 0; padding: 16px 18px; overflow-x: auto; font: 400 0.9rem/1.65 var(--font-mono); tab-size: 4; }
+.py-code > .py-copy + pre { padding-right: 90px; }
+.py-code code { font: inherit; }
+.py-output { border-top: 1px dashed var(--code-line); padding: 10px 18px 14px; background: rgba(255, 255, 255, 0.04); }
+.py-output > span { display: block; margin-bottom: 4px; color: var(--code-muted); font: 500 0.7rem var(--font-mono); letter-spacing: 0.08em; text-transform: uppercase; }
+.py-output pre { padding: 0; color: var(--tok-string); font-size: 0.88rem; }
+.py-code-out { margin-top: -10px; }
+.py-code-out .py-output { border-top: 0; }
+.py-code-note { margin: 0 !important; padding: 10px 18px 14px; color: var(--code-muted); font-size: 0.9rem !important; line-height: 1.6 !important; border-top: 1px solid var(--code-line); }
+.art-aside.is-warn { border-left-color: var(--amber); }
+.art-aside.is-warn b { color: var(--accent); }
+
+/* ---------- Exercises ---------- */
+.py-ex { margin: 28px 0; padding: 18px 20px 14px; border: 1px solid var(--line); border-radius: 14px; background: var(--bg-soft); }
+.py-ex.is-solved { border-color: var(--good); }
+.py-ex header { display: flex; align-items: center; justify-content: space-between; gap: 12px; margin-bottom: 6px; }
+.py-ex-kind { padding: 3px 10px; border-radius: 99px; background: var(--navy); color: #fff; font: 500 0.7rem var(--font-mono); letter-spacing: 0.06em; text-transform: uppercase; }
+:root[data-theme="dark"] .py-ex-kind { background: var(--amber); color: var(--navy); }
+.py-ex-n { color: var(--muted); font: 500 0.72rem var(--font-mono); letter-spacing: 0.06em; text-transform: uppercase; }
+.art .py-ex h3 { margin: 4px 0 8px; font-size: 1.15rem; }
+.art .py-ex > p { margin: 0 0 12px; }
+.py-hints p { margin: 0 0 10px; padding-left: 14px; border-left: 2px solid var(--amber); color: var(--muted); font-size: 0.98rem; }
+.py-link { padding: 0; border: 0; background: none; color: var(--accent); font-weight: 600; text-decoration: underline; text-underline-offset: 3px; cursor: pointer; }
+.py-solution { margin: 12px 0 6px; border-top: 1px solid var(--line); }
+.py-solution > summary { padding: 12px 0; font-weight: 650; cursor: pointer; }
+.art .py-solution-warn { color: var(--muted); font-size: 0.95rem; }
+.py-solved { display: inline-flex; align-items: center; gap: 8px; margin-top: 8px; font-weight: 600; cursor: pointer; }
+.py-solved input { width: 18px; height: 18px; accent-color: var(--good); }
+
+/* ---------- OS tabs ---------- */
+.py-os { margin: 22px 0; border: 1px solid var(--line); border-radius: 14px; overflow: hidden; }
+.py-os-tabs { display: flex; gap: 4px; padding: 8px 8px 0; background: var(--bg-soft); border-bottom: 1px solid var(--line); }
+.py-os-tabs button { padding: 9px 16px; border: 1px solid transparent; border-bottom: 0; border-radius: 10px 10px 0 0; background: none; color: var(--muted); font-weight: 650; cursor: pointer; }
+.py-os-tabs button[aria-selected="true"] { background: var(--bg); border-color: var(--line); color: var(--ink); margin-bottom: -1px; padding-bottom: 10px; }
+.py-os-panel { padding: 4px 20px 8px; }
+.py-os-panel > :first-child { margin-top: 16px; }
+
+/* ---------- Under the hood ---------- */
+.py-internals { margin: 30px 0; border: 1px dashed var(--line-strong); border-radius: 14px; }
+.py-internals > summary { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 12px; padding: 14px 18px; font-weight: 650; cursor: pointer; list-style: none; }
+.py-internals > summary::-webkit-details-marker { display: none; }
+.py-internals > summary::after { content: "+"; margin-left: auto; color: var(--muted); font-size: 1.3rem; line-height: 1; }
+.py-internals[open] > summary::after { content: "\2013"; }
+.py-internals-label { color: var(--accent); font: 600 0.72rem var(--font-mono); letter-spacing: 0.08em; text-transform: uppercase; }
+.py-internals > summary small { color: var(--muted); font: 400 0.72rem var(--font-mono); }
+.py-internals-body { padding: 0 18px 12px; }
+
+/* ---------- Interview Q&A ---------- */
+.py-qa { margin: 18px 0; border-top: 1px solid var(--line); }
+.py-qa-item { border-bottom: 1px solid var(--line); }
+.py-qa-item > summary { display: flex; align-items: baseline; gap: 12px; padding: 14px 0; font-weight: 650; line-height: 1.45; cursor: pointer; list-style: none; }
+.py-qa-item > summary::-webkit-details-marker { display: none; }
+.py-qa-item > summary > span:nth-child(2) { flex: 1; }
+.py-qa-item > summary small { color: var(--muted); font: 500 0.68rem var(--font-mono); letter-spacing: 0.06em; text-transform: uppercase; white-space: nowrap; }
+.py-qa-n { color: var(--accent); font: 600 0.8rem var(--font-mono); }
+.py-qa-body { padding: 0 0 8px 28px; }
+
+/* ---------- Project ---------- */
+.py-project { margin: 36px 0; padding: 22px 24px 12px; border: 1px solid var(--line); border-top: 4px solid var(--amber); border-radius: 14px; background: var(--bg-soft); }
+.py-project-label { color: var(--accent); font: 600 0.72rem var(--font-mono); letter-spacing: 0.1em; text-transform: uppercase; }
+.art .py-project h3 { margin-top: 6px; }
+.art .py-project h4 { margin-top: 18px; }
+
+/* ---------- Practice pack ---------- */
+.py-pack { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 14px; margin: 28px 0; padding: 16px 20px; border: 1px solid var(--line); border-radius: 14px; background: var(--bg-soft); }
+.art .py-pack p { margin: 4px 0 0; color: var(--muted); font-size: 0.98rem; line-height: 1.55; }
+.py-pack .eng-btn { text-decoration: none; }
+
+/* ---------- Trace ---------- */
+.py-trace { margin: 26px 0; border: 1px solid var(--code-line); border-radius: 14px; background: var(--code-bg); color: var(--code-ink); overflow: hidden; }
+.py-trace > figcaption { padding: 10px 16px; border-bottom: 1px solid var(--code-line); color: var(--code-muted); font: 500 0.76rem var(--font-mono); letter-spacing: 0.04em; }
+.py-trace-grid { display: grid; grid-template-columns: minmax(0, 3fr) minmax(0, 2fr); }
+.py-trace-grid > pre { margin: 0; padding: 12px 0; overflow-x: auto; font: 400 0.88rem/1.7 var(--font-mono); border-right: 1px solid var(--code-line); }
+.py-trace-grid code { display: block; font: inherit; }
+.py-trace-line { display: flex; gap: 14px; padding: 0 16px 0 10px; border-left: 3px solid transparent; white-space: pre; }
+.py-trace-line.is-here { background: rgba(248, 161, 8, 0.16); border-left-color: var(--amber); }
+.py-trace-no { width: 1.6em; flex: none; text-align: right; color: var(--code-muted); user-select: none; }
+.py-trace-state { padding: 12px 16px; font-family: var(--font-mono); font-size: 0.86rem; }
+.art .py-trace-state h4 { margin: 0 0 6px; color: var(--code-muted); }
+.py-trace-state h4:not(:first-child) { margin-top: 16px; }
+.py-trace-state dl { display: grid; gap: 4px; margin: 0; }
+.py-trace-state dl div { display: flex; gap: 10px; }
+.py-trace-state dt { color: var(--tok-function); }
+.py-trace-state dt::after { content: " ="; color: var(--code-muted); }
+.py-trace-state dd { margin: 0; color: var(--tok-string); overflow-wrap: anywhere; }
+.py-trace-empty { margin: 0; color: var(--code-muted); }
+.py-trace-out { margin: 0; min-height: 1.6em; color: var(--tok-string); white-space: pre-wrap; }
+.py-trace-controls { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; padding: 10px 16px; border-top: 1px solid var(--code-line); }
+.py-trace-controls button { padding: 6px 14px; border: 1px solid var(--code-line); border-radius: 8px; background: rgba(255, 255, 255, 0.06); color: var(--code-ink); font: 500 0.8rem var(--font-body); cursor: pointer; }
+.py-trace-controls button:hover:not(:disabled) { background: rgba(255, 255, 255, 0.14); }
+.py-trace-controls button:disabled { opacity: 0.4; cursor: default; }
+.py-trace-controls span { margin-left: auto; color: var(--code-muted); font: 500 0.76rem var(--font-mono); }
+@container (max-width: 560px) {
+  .py-trace-grid { grid-template-columns: minmax(0, 1fr); }
+  .py-trace-grid > pre { border-right: 0; border-bottom: 1px solid var(--code-line); }
+  .py-os-panel { padding-inline: 14px; }
+}

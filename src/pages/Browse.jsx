@@ -149,7 +149,7 @@ export function CoursePage({ course }) {
 
           <aside className="enroll-card" aria-label="Course summary">
             <div className="enroll-price">Free <small>No account needed</small></div>
-            {progress.started ? (
+            {progress.started && progress.total ? (
               <div className="card-progress">
                 <ProgressBar
                   percent={progress.percent}

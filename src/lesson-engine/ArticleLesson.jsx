@@ -7,6 +7,7 @@ import { ReflectionPanel } from "./blocks/Closing.jsx";
 import { ShareLinks } from "../components/Share.jsx";
 import { LessonContext } from "./context.js";
 import { FIGURES, SceneFigure } from "./article/figures.jsx";
+import { pythonBlocks } from "./article/pyblocks.jsx";
 import { lessonActions, useLessonState } from "./lessonState.js";
 import { outlineActions, scrollToSection, useOutline } from "./nav.js";
 import "./engine.css";
@@ -115,12 +116,15 @@ const BLOCKS = {
   ),
 };
 
-function Blocks({ blocks }) {
+export function Blocks({ blocks }) {
   return blocks.map((block, i) => {
     const Component = BLOCKS[block.type];
     return Component ? <Component key={`${block.type}-${i}`} block={block} /> : null;
   });
 }
+
+// Blocks for hands-on lessons (code, exercises, OS tabs and so on).
+Object.assign(BLOCKS, pythonBlocks(Blocks));
 
 function Recap({ items }) {
   return (
@@ -132,16 +136,16 @@ function Recap({ items }) {
 
 function Next({ preview, lesson }) {
   const course = getCourse(lesson.courseSlug);
-  const entry = course?.byNumber.get(preview.day);
+  const entry = preview.id ? course?.byId.get(preview.id) : course?.byNumber.get(preview.day);
   const title = entry?.title || preview.title;
-  const index = course ? course.lessons.findIndex((item) => item.id === lesson.lessonId) : -1;
-  const previous = index > 0 ? course.lessons[index - 1] : null;
+  const index = course ? course.pages.findIndex((item) => item.id === lesson.lessonId) : -1;
+  const previous = index > 0 ? course.pages[index - 1] : null;
   return (
     <aside className="art-next" aria-label="Next lesson">
-      <span className="art-eyebrow">Next · {course?.unit || "Lesson"} {preview.day}</span>
+      <span className="art-eyebrow">Next{preview.label ? ` · ${preview.label}` : ` · ${course?.unit || "Lesson"} ${preview.day}`}</span>
       {entry ? <Link to={lessonPath(entry)}>{title}</Link> : <strong>{title}</strong>}
       <p>{preview.connection}</p>
-      {previous ? <Link className="art-prev" to={lessonPath(previous)}>← Previous: {course.unit} {previous.number}, {previous.title}</Link> : null}
+      {previous ? <Link className="art-prev" to={lessonPath(previous)}>← Previous: {previous.kind === "setup" ? "" : `${course.unit} ${previous.number}, `}{previous.title}</Link> : null}
     </aside>
   );
 }
@@ -237,6 +241,10 @@ export default function ArticleLesson({ lesson }) {
   doneRef.current = state.done;
   const value = useMemo(() => ({ lesson, day }), [lesson, day]);
   const sections = lesson.sections;
+  // A lesson with a quiz closes in its "assessment" section. One without (the hands-on lessons) closes
+  // in its last section, and counts as read once the reader reaches the end of the page.
+  const hasQuiz = sections.some((s) => s.sectionId === "assessment");
+  const closingId = hasQuiz ? "assessment" : sections[sections.length - 1].sectionId;
 
   // Publish the outline to the sidebar and keep the current section in step with scrolling.
   useEffect(() => {
@@ -275,7 +283,8 @@ export default function ArticleLesson({ lesson }) {
       sections.forEach((s) => {
         if (s.sectionId === "assessment" || doneRef.current.includes(s.sectionId)) return;
         const node = document.getElementById(`sec-${s.sectionId}`);
-        if (node && node.getBoundingClientRect().bottom < window.innerHeight * 0.4) lessonActions.setSectionDone(day, s.sectionId, true);
+        const limit = !hasQuiz && s.sectionId === closingId ? window.innerHeight : window.innerHeight * 0.4;
+        if (node && node.getBoundingClientRect().bottom < limit) lessonActions.setSectionDone(day, s.sectionId, true);
       });
     };
     const onScroll = () => {
@@ -289,7 +298,7 @@ export default function ArticleLesson({ lesson }) {
       window.removeEventListener("resize", onScroll);
       if (frame) cancelAnimationFrame(frame);
     };
-  }, [day, sections]);
+  }, [day, sections, hasQuiz, closingId]);
 
   useEffect(() => {
     if (state.quiz.submitted) lessonActions.setSectionDone(day, "assessment", true);
@@ -306,7 +315,7 @@ export default function ArticleLesson({ lesson }) {
       <div className="art-cols">
       <article className="art" ref={rootRef}>
         <header className="art-head">
-          <p className="art-eyebrow">{course?.unit || "Lesson"} {lesson.dayNumber} · {course?.groupLabel || "Chapter"} {lesson.chapterNumber} · {lesson.estimatedMinutes || parseInt(lesson.estimatedDuration, 10)} min read</p>
+          <p className="art-eyebrow">{lesson.eyebrow || `${course?.unit || "Lesson"} ${lesson.dayNumber} · ${course?.groupLabel || "Chapter"} ${lesson.chapterNumber}`} · {lesson.estimatedMinutes || parseInt(lesson.estimatedDuration, 10)} min{lesson.format === "python" ? "" : " read"}</p>
           <h1 style={{ "--chars": lesson.title.length }}>{lesson.title}</h1>
           <p className="art-dek">{lesson.introduction}</p>
         </header>
@@ -323,7 +332,7 @@ export default function ArticleLesson({ lesson }) {
               </>
             ) : null}
 
-            {section.sectionId === "assessment" ? (
+            {section.sectionId === closingId ? (
               <>
                 {section.blocks.filter((b) => b.type === "takeaways").map((b) => (
                   <div key="recap">
@@ -331,14 +340,18 @@ export default function ArticleLesson({ lesson }) {
                     <Recap items={b.items} />
                   </div>
                 ))}
-                <h3>Check yourself</h3>
-                <QuizLauncher lesson={lesson} state={state} />
+                {lesson.quizQuestions?.length ? (
+                  <>
+                    <h3>Check yourself</h3>
+                    <QuizLauncher lesson={lesson} state={state} />
+                  </>
+                ) : null}
                 {section.blocks.some((b) => b.type === "reflection") ? <ReflectionPanel block={{ title: "Reflect" }} /> : null}
                 <div className="art-share">
                   <h3>Share this lesson</h3>
                   <ShareLinks title={`${lesson.title} — Learn With Palla`} />
                 </div>
-                <Next preview={lesson.nextDayPreview} lesson={lesson} />
+                {lesson.nextDayPreview ? <Next preview={lesson.nextDayPreview} lesson={lesson} /> : null}
                 <Sources sections={sections} />
               </>
             ) : null}
