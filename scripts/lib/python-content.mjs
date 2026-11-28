@@ -94,8 +94,12 @@ export function packFiles(pack, { useSolutions = false } = {}) {
     "",
     ...pack.exercises.flatMap((exercise) => [heading(exercise), "", withoutDemo(useSolutions ? exercise.solution.code : exercise.starter || exercise.code), "", ""]),
   ].join("\n");
+  // import lines inside a test are moved to the top of the file, where Python expects them.
+  const isImport = (line) => /^(import|from) \S+/.test(line);
+  const imports = [...new Set(pack.exercises.flatMap((exercise) => exercise.tests.split("\n").filter(isImport)))];
   const testsPy = [
     "import unittest",
+    ...imports,
     "",
     "import exercises as ex",
     "",
@@ -104,7 +108,7 @@ export function packFiles(pack, { useSolutions = false } = {}) {
       `class TestExercise${exercise.n}(unittest.TestCase):`,
       `    """${exercise.title}"""`,
       "",
-      ...exercise.tests.trimEnd().split("\n").map((line) => (line ? `    ${line}` : line)),
+      ...exercise.tests.trimEnd().split("\n").filter((line) => !isImport(line)).map((line) => (line ? `    ${line}` : line)),
       "",
       "",
     ]),

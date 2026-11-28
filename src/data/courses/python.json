@@ -655,7 +655,61 @@
           "topicCount": 16,
           "projectCount": 0,
           "plannedLessons": 4,
-          "items": []
+          "items": [
+            {
+              "id": "m09-overview",
+              "kind": "overview",
+              "title": "Module 9: File Handling",
+              "topic": "Reading, writing and organising files",
+              "published": true
+            },
+            {
+              "id": "m09-text-files",
+              "kind": "lesson",
+              "number": 46,
+              "title": "Opening, reading and writing text files",
+              "topic": "Introduction to file handling, opening, closing, modes, reading, writing, appending and the with statement",
+              "published": true
+            },
+            {
+              "id": "m09-paths-folders",
+              "kind": "lesson",
+              "number": 47,
+              "title": "Paths, folders and finding files",
+              "topic": "File paths and basic directory operations",
+              "published": true
+            },
+            {
+              "id": "m09-binary-position",
+              "kind": "lesson",
+              "number": 48,
+              "title": "Binary files, and moving around in a file",
+              "topic": "Binary files, bytes, file position and pointers",
+              "published": true
+            },
+            {
+              "id": "m09-csv-json",
+              "kind": "lesson",
+              "number": 49,
+              "title": "CSV and JSON, and when file operations fail",
+              "topic": "CSV file handling, JSON file handling and file handling exceptions",
+              "published": true
+            },
+            {
+              "id": "m09-review",
+              "kind": "review",
+              "title": "Module 9 review: check yourself and build an expense summary",
+              "topic": "Recap, quiz, real-world case and mini project",
+              "published": true
+            },
+            {
+              "id": "m09-interview",
+              "kind": "interview",
+              "title": "Module 9 interview questions: File Handling",
+              "topic": "Questions asked about files, with answers",
+              "published": true
+            }
+          ]
         },
         {
           "id": "m10",
