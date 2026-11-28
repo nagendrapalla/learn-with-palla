@@ -327,7 +327,117 @@
           "topicCount": 41,
           "projectCount": 0,
           "plannedLessons": 11,
-          "items": []
+          "items": [
+            {
+              "id": "m05-overview",
+              "kind": "overview",
+              "title": "Module 5: Python Data Structures",
+              "topic": "Strings, lists, tuples, sets and dictionaries",
+              "published": true
+            },
+            {
+              "id": "m05-text-indexing",
+              "kind": "lesson",
+              "number": 21,
+              "title": "Text is a sequence: indexing and slicing",
+              "topic": "Strings: creation, indexing, slicing, immutability, concatenation and repetition",
+              "published": true
+            },
+            {
+              "id": "m05-text-methods",
+              "kind": "lesson",
+              "number": 22,
+              "title": "Text methods: cleaning, searching and changing text",
+              "topic": "String methods",
+              "published": true
+            },
+            {
+              "id": "m05-formatting",
+              "kind": "lesson",
+              "number": 23,
+              "title": "Building text with f-strings",
+              "topic": "String formatting and f-strings",
+              "published": true
+            },
+            {
+              "id": "m05-lists-basics",
+              "kind": "lesson",
+              "number": 24,
+              "title": "Lists: an ordered, changeable collection",
+              "topic": "Introduction to lists, creating, indexing, slicing and updating",
+              "published": true
+            },
+            {
+              "id": "m05-lists-methods",
+              "kind": "lesson",
+              "number": 25,
+              "title": "Adding, removing and sorting list items",
+              "topic": "List methods, adding and removing elements, and sorting",
+              "published": true
+            },
+            {
+              "id": "m05-lists-nested",
+              "kind": "lesson",
+              "number": 26,
+              "title": "Lists of lists, and building lists in one line",
+              "topic": "Nested lists and basic list comprehensions",
+              "published": true
+            },
+            {
+              "id": "m05-tuples",
+              "kind": "lesson",
+              "number": 27,
+              "title": "Tuples: fixed groups of values",
+              "topic": "Tuples: creation, indexing, slicing, packing, unpacking and methods",
+              "published": true
+            },
+            {
+              "id": "m05-sets",
+              "kind": "lesson",
+              "number": 28,
+              "title": "Sets: collections with no duplicates",
+              "topic": "Introduction to sets, creating, adding and removing elements",
+              "published": true
+            },
+            {
+              "id": "m05-set-operations",
+              "kind": "lesson",
+              "number": 29,
+              "title": "Combining sets: union, intersection and difference",
+              "topic": "Union, intersection, difference, symmetric difference and frozen sets",
+              "published": true
+            },
+            {
+              "id": "m05-dict-basics",
+              "kind": "lesson",
+              "number": 30,
+              "title": "Dictionaries: looking things up by key",
+              "topic": "Introduction to dictionaries, creating, accessing, adding, updating and removing",
+              "published": true
+            },
+            {
+              "id": "m05-dict-tools",
+              "kind": "lesson",
+              "number": 31,
+              "title": "More dictionary tools, and choosing the right collection",
+              "topic": "Dictionary methods, nested dictionaries, mutability and collection selection",
+              "published": true
+            },
+            {
+              "id": "m05-review",
+              "kind": "review",
+              "title": "Module 5 review: check yourself and build a word counter",
+              "topic": "Recap, quiz, real-world case and mini project",
+              "published": true
+            },
+            {
+              "id": "m05-interview",
+              "kind": "interview",
+              "title": "Module 5 interview questions: Python Data Structures",
+              "topic": "Questions asked about strings, lists, tuples, sets and dictionaries, with answers",
+              "published": true
+            }
+          ]
         },
         {
           "id": "m06",
