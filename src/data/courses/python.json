@@ -2164,7 +2164,61 @@
           "topicCount": 15,
           "projectCount": 0,
           "plannedLessons": 4,
-          "items": []
+          "items": [
+            {
+              "id": "m28-overview",
+              "kind": "overview",
+              "title": "Module 28: Advanced File Handling and Serialization",
+              "topic": "Buffering, large files, mmap, atomic writes, binary formats, JSON, pickle and choosing a format",
+              "published": true
+            },
+            {
+              "id": "m28-buffered-io",
+              "kind": "lesson",
+              "number": 146,
+              "title": "Files in depth: buffering, large files, memory mapping and safe writes",
+              "topic": "Buffered and binary I/O, reading in chunks, mmap, flush and fsync, and atomic file replacement",
+              "published": true
+            },
+            {
+              "id": "m28-binary-formats",
+              "kind": "lesson",
+              "number": 147,
+              "title": "Binary data, compression and tabular files: struct, gzip, zipfile and csv",
+              "topic": "Packing and unpacking binary records with struct, byte order, gzip and zip files, and the csv module in depth",
+              "published": true
+            },
+            {
+              "id": "m28-serialization",
+              "kind": "lesson",
+              "number": 148,
+              "title": "Serialization: JSON in depth, custom types, TOML and shelve",
+              "topic": "Serialization formats, JSON encoding and decoding of your own types, JSON Lines, tomllib and shelve",
+              "published": true
+            },
+            {
+              "id": "m28-pickle-safety",
+              "kind": "lesson",
+              "number": 149,
+              "title": "pickle: power, risk and choosing a format",
+              "topic": "How pickle works, __reduce__ and __getstate__, why loading untrusted pickles is unsafe, safer alternatives and choosing formats",
+              "published": true
+            },
+            {
+              "id": "m28-review",
+              "kind": "review",
+              "title": "Module 28 review: check yourself and build an indexed record store",
+              "topic": "Recap, quiz, real-world case and mini project",
+              "published": true
+            },
+            {
+              "id": "m28-interview",
+              "kind": "interview",
+              "title": "Module 28 interview questions: Advanced File Handling and Serialization",
+              "topic": "Questions asked about file handling and serialization, with answers",
+              "published": true
+            }
+          ]
         },
         {
           "id": "m29",
