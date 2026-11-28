@@ -61,6 +61,7 @@ export function makePythonPage(c) {
     title: c.title,
     subtitle: c.subtitle,
     introduction: c.introduction,
+    dek: c.dek,
     estimatedMinutes: c.minutes,
     estimatedDuration: `${c.minutes} minutes`,
     learningObjectives: c.objectives.map((text, i) => ({ id: `o${i + 1}`, text })),
@@ -133,10 +134,17 @@ export const qa = (...items) => ({ type: "qa", items });
 const SETUP = "[the setup page](/python/set-up-python-on-your-computer)";
 export { SETUP };
 
+// The page header shows the first sentence of the introduction, and the first section shows the rest.
+function splitIntro(text) {
+  const match = text.match(/^(.+?[.!?])\s+([\s\S]*)$/);
+  return match ? [match[1], match[2]] : [text, ""];
+}
+
 // A lesson: an introduction, parts, common mistakes and six exercises.
 export function lesson(c) {
+  const [dek, rest] = splitIntro(c.intro);
   const sections = [
-    { id: "introduction", short: "Introduction", title: c.introTitle || "Where this fits", blocks: [lead(c.intro), ...(c.introExtra || [])] },
+    { id: "introduction", short: "Introduction", title: c.introTitle || "Where this fits", blocks: [lead(rest || c.intro), ...(c.introExtra || [])] },
     ...c.parts,
     ...(c.mistakes ? [{ id: "mistakes", short: "Common mistakes", title: "Common mistakes at this stage", minutes: 1, blocks: [{ type: "list", items: c.mistakes }] }] : []),
     { id: "practice", short: "Practice", title: "Practice", minutes: 4, blocks: [...(c.practiceIntro ? [p(c.practiceIntro)] : []), ...c.exercises] },
@@ -145,7 +153,7 @@ export function lesson(c) {
     id: c.id, number: c.n, module: c.module,
     eyebrow: `Lesson ${c.n} · Module ${c.module}`,
     packSlug: c.packSlug || `m${String(c.module).padStart(2, "0")}`, packTitle: c.packTitle,
-    title: c.title, subtitle: c.subtitle, introduction: c.dek || c.intro, minutes: c.minutes || 11,
+    title: c.title, subtitle: c.subtitle, introduction: c.intro, dek, minutes: c.minutes || 11,
     objectives: c.objectives, sections, takeaways: c.takeaways, next: c.next, references: c.references,
   });
 }
@@ -204,13 +212,24 @@ export function interview(c) {
   });
 }
 
-// A project page of the "projects" modules.
+// A project page of the "projects" modules. The sample run is taken from the verified solution.
 export function project(c) {
+  const sample = c.project.solution;
+  const typed = sample.stdin ? sample.stdin.trimEnd().split("\n") : null;
+  const [dek, rest] = splitIntro(c.intro);
   return makePythonPage({
     id: c.id, number: c.n, module: c.module, kind: "project", eyebrow: `Project ${c.n - c.base} · Module ${c.module}`,
-    title: c.title, subtitle: c.subtitle, introduction: c.intro, minutes: c.minutes || 25, objectives: c.objectives,
+    title: c.title, subtitle: c.subtitle, introduction: c.intro, dek, minutes: c.minutes || 25, objectives: c.objectives,
     sections: [
-      { id: "introduction", short: "Introduction", title: "What you will build", blocks: [lead(c.intro), p("This project uses ideas from " + c.uses + ". If one of them feels unfamiliar, the lesson is one click away."), ...(c.demo ? [code(c.demo.code, c.demo.output, { filename: c.demo.filename, stdin: c.demo.stdin, outputLabel: "A sample run" })] : [])] },
+      { id: "introduction", short: "Introduction", title: "What you will build", blocks: [
+        lead(rest || c.intro),
+        p("This project uses ideas from " + c.uses + ". If one of them feels unfamiliar, the lesson is one click away."),
+        ...(sample.output ? [
+          h3("What a run looks like"),
+          ...(typed ? [p("Typed by the user, one line each: " + typed.map((line) => (line === "" ? "(Enter)" : line)).join(" · "))] : []),
+          code(sample.output, undefined, { lang: "text", filename: "What it prints", verify: false, reason: "The output of the checked sample solution, shown for the plan." }),
+        ] : []),
+      ] },
       part("plan", "Plan it first", 3, ...c.plan),
       part("build", "Build it", 15, { type: "project", ...c.project }),
       part("extend", "Make it your own", 4, ul(...c.extend), ...(c.extendNote ? [note(c.extendNote[0], c.extendNote[1])] : [])),

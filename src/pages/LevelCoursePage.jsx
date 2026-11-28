@@ -21,7 +21,7 @@ const FAQ = [
   { q: "Do I need to know programming already?", a: "No. The setup page starts from installing Python, and Module 1 assumes nothing. If you already program in another language, you can move through the early modules quickly." },
   { q: "What do I need?", a: "A computer running Windows, macOS or Linux, an internet connection for the install, and a text editor. Python and every tool the course uses are free." },
   { q: "Which version of Python is it written for?", a: "Python 3.12 or newer, and most lessons also run on 3.11. When a lesson needs a newer version, its code carries a badge such as “Python 3.10+”." },
-  { q: "Why are most modules not open yet?", a: "Each lesson is written, and every example in it is run on real Python, before it is published. So modules open one at a time, in order. The setup page and Module 1 are open now." },
+  { q: "Why are some modules not open yet?", a: "Each lesson is written, and every example in it is run on real Python, before it is published. So modules open in order, a level at a time." },
   { q: "Is it free? Do I need an account?", a: "It is free and there is no account. Your progress and your ticked exercises are saved in your own browser." },
 ];
 
@@ -156,7 +156,13 @@ export default function LevelCoursePage({ course }) {
             <div className="enroll-price">Open now <small>{openModules} of {course.groups.length - 1} modules</small></div>
             <ul className="lvl-open">
               {setup ? <li><Icon name="check" /> Setup guide</li> : null}
-              {firstModule ? <li><Icon name="check" /> {firstModule.name}: {firstModule.title}</li> : null}
+              {levels.map((level, index) =>
+                level.openModules === level.modules.length ? (
+                  <li key={level.id}><Icon name="check" /> Level {index + 1}, {level.short}: all {level.modules.length} modules</li>
+                ) : level.openModules ? (
+                  <li key={level.id}><Icon name="check" /> Level {index + 1}, {level.short}: {level.openModules} of {level.modules.length} modules</li>
+                ) : null,
+              )}
             </ul>
             {progress.total && progress.started ? (
               <div className="card-progress">
@@ -281,7 +287,7 @@ export default function LevelCoursePage({ course }) {
               </header>
               <ol className="lvl-mods">
                 {level.modules.map((module) => (
-                  <ModuleRow key={module.id} course={course} module={module} completed={progress.completed} open={module.published.length > 0 && !continuing} />
+                  <ModuleRow key={module.id} course={course} module={module} completed={progress.completed} open={module === firstModule && !continuing} />
                 ))}
               </ol>
             </section>
@@ -295,7 +301,7 @@ export default function LevelCoursePage({ course }) {
             <span className="kicker">Questions</span>
             <h2 id="faq-heading">Good to know before you start</h2>
             <div className="faq-cta">
-              <p>Ready? Module 1 is open and takes about an afternoon.</p>
+              <p>Ready? The Beginner level is open, and Module 1 takes about an afternoon.</p>
               <Link className="btn btn-primary" to={startPath}>
                 {continuing ? "Continue learning" : "Start Module 1"} <Icon name="arrow" />
               </Link>

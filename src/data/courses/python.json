@@ -719,7 +719,86 @@
           "topicCount": 0,
           "projectCount": 8,
           "plannedLessons": 0,
-          "items": [],
+          "items": [
+            {
+              "id": "m10-overview",
+              "kind": "overview",
+              "title": "Module 10: Beginner Python Projects",
+              "topic": "Eight small programs that use everything in Level 1",
+              "published": true
+            },
+            {
+              "id": "m10-calculator",
+              "kind": "project",
+              "number": 50,
+              "title": "Project 1: a calculator that never crashes",
+              "topic": "Calculator application",
+              "published": true
+            },
+            {
+              "id": "m10-guessing-game",
+              "kind": "project",
+              "number": 51,
+              "title": "Project 2: a number guessing game",
+              "topic": "Number guessing game",
+              "published": true
+            },
+            {
+              "id": "m10-student-manager",
+              "kind": "project",
+              "number": 52,
+              "title": "Project 3: a student management system",
+              "topic": "Student management system",
+              "published": true
+            },
+            {
+              "id": "m10-contact-book",
+              "kind": "project",
+              "number": 53,
+              "title": "Project 4: a contact book that remembers",
+              "topic": "Contact book application",
+              "published": true
+            },
+            {
+              "id": "m10-todo-list",
+              "kind": "project",
+              "number": 54,
+              "title": "Project 5: a to-do list that saves itself",
+              "topic": "To-do list application",
+              "published": true
+            },
+            {
+              "id": "m10-expense-tracker",
+              "kind": "project",
+              "number": 55,
+              "title": "Project 6: an expense tracker that spreadsheets can read",
+              "topic": "Expense tracker",
+              "published": true
+            },
+            {
+              "id": "m10-file-organizer",
+              "kind": "project",
+              "number": 56,
+              "title": "Project 7: a file organizer that asks before it moves",
+              "topic": "File organizer",
+              "published": true
+            },
+            {
+              "id": "m10-quiz-app",
+              "kind": "project",
+              "number": 57,
+              "title": "Project 8: a quiz that marks itself",
+              "topic": "Basic quiz application",
+              "published": true
+            },
+            {
+              "id": "m10-interview",
+              "kind": "interview",
+              "title": "Module 10 interview questions: Beginner Python Projects",
+              "topic": "Questions interviewers ask beginners, with answers",
+              "published": true
+            }
+          ],
           "projects": [
             "Calculator application",
             "Number guessing game",

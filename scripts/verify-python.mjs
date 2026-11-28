@@ -105,7 +105,7 @@ for (const { id, lesson } of pages) {
       }
     }
     if (block.type === "project") {
-      if (block.solution?.code && block.solution.verify !== false && (block.solution.lang || "python") === "python") targets.push({ kind: "program", code: block.solution.code, expected: block.solution.output, files: block.solution.files, stdin: block.solution.stdin, since: block.solution.since, label: "the sample solution" });
+      if (block.solution?.code && block.solution.verify !== false && (block.solution.lang || "python") === "python") targets.push({ kind: "program", code: block.solution.code, expected: block.solution.output, files: block.solution.files, stdin: block.solution.stdin, args: block.solution.args, since: block.solution.since, label: "the sample solution" });
     }
     if (block.type === "qa") {
       block.items.forEach((item, i) => {

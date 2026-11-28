@@ -330,7 +330,7 @@ export default function ArticleLesson({ lesson }) {
         <header className="art-head">
           <p className="art-eyebrow">{lesson.eyebrow || `${course?.unit || "Lesson"} ${lesson.dayNumber} · ${course?.groupLabel || "Chapter"} ${lesson.chapterNumber}`} · {lesson.estimatedMinutes || parseInt(lesson.estimatedDuration, 10)} min{lesson.format === "python" ? "" : " read"}</p>
           <h1 style={{ "--chars": lesson.title.length }}>{lesson.title}</h1>
-          <p className="art-dek">{lesson.introduction}</p>
+          <p className="art-dek">{lesson.dek || lesson.introduction}</p>
         </header>
 
         {sections.map((section) => (
