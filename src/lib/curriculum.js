@@ -107,7 +107,7 @@ const pythonModules = pythonData.levels.flatMap((level) =>
     name: `Module ${module.number}`,
     range: module.projectCount
       ? `${module.projectCount} projects`
-      : `${module.plannedLessons} ${module.plannedLessons === 1 ? "lesson" : "lessons"} planned`,
+      : `${module.plannedLessons} ${module.plannedLessons === 1 ? "lesson" : "lessons"}${(module.items || []).some((item) => item.published) ? "" : " planned"}`,
     title: module.title,
     level: level.short,
     summary: module.summary,

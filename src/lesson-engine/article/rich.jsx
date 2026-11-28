@@ -1,7 +1,10 @@
-// Text with links. Lesson text can contain [label](https://address) and it is shown as a link that opens in
-// a new tab. Only http and https addresses become links, so a typo can never produce a script link.
+// Text with links. Lesson text can contain [label](https://address), shown as a link that opens in a new tab,
+// and [label](/path/on/this/site), shown as a normal link inside the app. Only http, https and site paths
+// become links, so a typo can never produce a script link.
 
-const LINK = /\[([^\]]+)\]\((https?:\/\/[^\s)]+)\)/g;
+import { Link } from "react-router-dom";
+
+const LINK = /\[([^\]]+)\]\((https?:\/\/[^\s)]+|\/[^\s)]*)\)/g;
 
 export function ExternalLink({ href, children }) {
   return (
@@ -18,7 +21,8 @@ export function Rich({ text }) {
   let last = 0;
   for (const match of text.matchAll(LINK)) {
     if (match.index > last) parts.push(text.slice(last, match.index));
-    parts.push(<ExternalLink key={`${match.index}-${match[2]}`} href={match[2]}>{match[1]}</ExternalLink>);
+    const key = `${match.index}-${match[2]}`;
+    parts.push(match[2].startsWith("/") ? <Link key={key} to={match[2]}>{match[1]}</Link> : <ExternalLink key={key} href={match[2]}>{match[1]}</ExternalLink>);
     last = match.index + match[0].length;
   }
   if (last < text.length) parts.push(text.slice(last));

@@ -63,7 +63,7 @@ export function collectPacks(pages) {
     if (!slug) return;
     walkBlocks(lesson, (block) => {
       if (block.type !== "exercise" || !block.tests) return;
-      if (!packs.has(slug)) packs.set(slug, { slug, title: lesson.title, exercises: [] });
+      if (!packs.has(slug)) packs.set(slug, { slug, title: lesson.packTitle || lesson.title, exercises: [] });
       packs.get(slug).exercises.push({ ...block, lessonTitle: lesson.title, lessonNumber: lesson.dayNumber });
     });
   });

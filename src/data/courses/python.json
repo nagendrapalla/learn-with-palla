@@ -39,7 +39,77 @@
           "topicCount": 18,
           "projectCount": 0,
           "plannedLessons": 6,
-          "items": []
+          "items": [
+            {
+              "id": "m01-overview",
+              "kind": "overview",
+              "title": "Module 1: Introduction to Python",
+              "topic": "What you will learn, in what order, and how to practise",
+              "published": true
+            },
+            {
+              "id": "m01-what-is-python",
+              "kind": "lesson",
+              "number": 1,
+              "title": "What Python is, and why so many people use it",
+              "topic": "Python, its history, its features and where it is used",
+              "published": true
+            },
+            {
+              "id": "m01-implementations-and-tools",
+              "kind": "lesson",
+              "number": 2,
+              "title": "One language, several implementations",
+              "topic": "CPython and the others, Python versions, editors and IDEs",
+              "published": true
+            },
+            {
+              "id": "m01-interpreter-modes",
+              "kind": "lesson",
+              "number": 3,
+              "title": "Two ways to run Python: the prompt and the script",
+              "topic": "The interpreter, interactive mode, script mode and running programs",
+              "published": true
+            },
+            {
+              "id": "m01-how-python-runs",
+              "kind": "lesson",
+              "number": 4,
+              "title": "What happens between your file and the output",
+              "topic": "Compiling to bytecode, the virtual machine and the execution process",
+              "published": true
+            },
+            {
+              "id": "m01-syntax-basics",
+              "kind": "lesson",
+              "number": 5,
+              "title": "Indentation, comments and names are Python’s grammar",
+              "topic": "Syntax, indentation, comments, docstrings, keywords and identifiers",
+              "published": true
+            },
+            {
+              "id": "m01-style-and-first-program",
+              "kind": "lesson",
+              "number": 6,
+              "title": "Write it the way other Python programmers do",
+              "topic": "PEP 8 and your first complete program",
+              "published": true
+            },
+            {
+              "id": "m01-review",
+              "kind": "review",
+              "title": "Module 1 review: check yourself and build a small program",
+              "topic": "Recap, quiz, real-world case and mini project",
+              "published": true
+            },
+            {
+              "id": "m01-interview",
+              "kind": "interview",
+              "title": "Module 1 interview questions: Introduction to Python",
+              "topic": "Questions asked about Python basics, with answers",
+              "published": true
+            }
+          ]
         },
         {
           "id": "m02",

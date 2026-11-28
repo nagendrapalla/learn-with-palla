@@ -115,7 +115,8 @@ function StatusIcon({ done, current }) {
   return <span className="status-icon" />;
 }
 
-const label = (course, lesson) => (lesson.kind === "setup" ? "Start here" : `${course.unit} ${String(lesson.number).padStart(2, "0")}`);
+const KIND_LABELS = { setup: "Start here", overview: "Overview", review: "Review", interview: "Interview questions" };
+const label = (course, lesson) => KIND_LABELS[lesson.kind] || `${course.unit} ${String(lesson.number).padStart(2, "0")}`;
 
 function LessonRow({ course, lesson, current, done }) {
   return (

@@ -3,7 +3,7 @@
 //   node scripts/verify-python.mjs --python python3.13     only that interpreter (repeatable)
 //
 // What is checked, for each page in src/content/python:
-//   - a code block with an `output` runs and prints exactly that
+//   - a code block with an `output` runs (with `stdin` and `args` if it has them) and prints exactly that
 //   - a code block marked `run: true` runs without an error
 //   - an exercise's solution runs, and prints its `output` (or the exercise's `expected`)
 //   - a "predict" exercise's own code prints its `expected`
@@ -47,9 +47,9 @@ function fail(where, python, message) {
 }
 
 // A program: write it to a file, run it, compare stdout.
-function checkProgram(python, where, { code, expected, files, stdin, filename }) {
+function checkProgram(python, where, { code, expected, files, stdin, filename, args = [] }) {
   const name = filename && filename.endsWith(".py") ? filename : "snippet.py";
-  const result = run(python, [name], { files: { ...files, [name]: code }, input: stdin || "" });
+  const result = run(python, [name, ...args], { files: { ...files, [name]: code }, input: stdin || "" });
   checks += 1;
   if (result.status !== 0) return fail(where, python, `exited with an error:\n${tidy(result.stderr).split("\n").slice(-4).join("\n")}`);
   if (expected !== undefined && tidy(result.stdout) !== tidy(expected)) fail(where, python, `printed\n${tidy(result.stdout)}\nbut the lesson says\n${tidy(expected)}`);
@@ -73,17 +73,19 @@ for (const { id, lesson } of pages) {
       problems.push(`${here}: a terminal command with output must say verify: false and why`);
     }
     if (block.verify === false && !block.reason) problems.push(`${here}: verify: false needs a reason`);
-    if (block.verify === false) return void (skipped += 1);
+    // An exercise may start from code that fails on purpose (verify: false), and still has a solution that is checked.
+    if (block.verify === false && block.type !== "exercise") return void (skipped += 1);
+    if (block.verify === false) skipped += 1;
 
     const targets = [];
     if (block.type === "code" && (block.lang || "python") === "python" && (block.output !== undefined || block.run)) {
-      targets.push({ kind: "program", code: block.code, expected: block.output, files: block.files, stdin: block.stdin, filename: block.filename, since: block.since });
+      targets.push({ kind: "program", code: block.code, expected: block.output, files: block.files, stdin: block.stdin, args: block.args, filename: block.filename, since: block.since });
     }
     if (block.type === "code" && block.lang === "repl") targets.push({ kind: "repl", code: block.code, files: block.files, since: block.since });
     if (block.type === "exercise") {
       if ((block.lang || "python") === "python") {
-        if (block.kind === "predict" && block.expected !== undefined) targets.push({ kind: "program", code: block.code, expected: block.expected, files: block.files, stdin: block.stdin, since: block.since, label: "its code" });
-        if (block.solution?.verify !== false) targets.push({ kind: "program", code: block.solution.code, expected: block.solution.output ?? block.expected, files: block.files, stdin: block.stdin, since: block.since, label: "its solution" });
+        if (block.kind === "predict" && block.expected !== undefined && block.verify !== false) targets.push({ kind: "program", code: block.code, expected: block.expected, files: block.files, stdin: block.stdin, args: block.args, since: block.since, label: "its code" });
+        if (block.solution?.verify !== false) targets.push({ kind: "program", code: block.solution.code, expected: block.solution.output ?? block.expected, files: block.files, stdin: block.stdin, args: block.args, since: block.since, label: "its solution" });
       }
     }
     if (block.type === "project") {

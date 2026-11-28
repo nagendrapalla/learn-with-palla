@@ -1,4 +1,6 @@
 import { useContext, useEffect, useRef, useState, useSyncExternalStore } from "react";
+import { Link } from "react-router-dom";
+import { getCourse, lessonPath } from "../../lib/curriculum.js";
 import { copyableText, highlight } from "../../lib/highlight.js";
 import { LessonContext } from "../context.js";
 import { lessonActions, useLessonState } from "../lessonState.js";
@@ -304,6 +306,27 @@ export function ProjectBlock({ block }) {
   );
 }
 
+// ---------- Links to other pages of the course ----------
+
+export function PagesBlock({ block }) {
+  const { lesson } = useContext(LessonContext);
+  const course = getCourse(lesson.courseSlug);
+  return (
+    <ol className="py-pages">
+      {block.ids.map((id, index) => {
+        const page = course?.byId.get(id);
+        const note = block.notes?.[index];
+        return (
+          <li key={id}>
+            {page ? <Link to={lessonPath(page)}>{page.title}</Link> : <span>{id}</span>}
+            {note || page?.topic ? <small>{note || page.topic}</small> : null}
+          </li>
+        );
+      })}
+    </ol>
+  );
+}
+
 // ---------- Practice pack ----------
 
 export function PackBlock({ block }) {
@@ -389,5 +412,6 @@ export const pythonBlocks = (Blocks) => ({
   qa: ({ block }) => <QaBlock block={block} Blocks={Blocks} />,
   project: ({ block }) => <ProjectBlock block={block} />,
   pack: ({ block }) => <PackBlock block={block} />,
+  pages: ({ block }) => <PagesBlock block={block} />,
   trace: ({ block }) => <TraceBlock block={block} />,
 });

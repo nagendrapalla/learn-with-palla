@@ -9,7 +9,7 @@
 //   takeaways: ["…"],
 //   next?: { id, label, connection },                  // the page that follows
 //   quiz?: [...],                                      // only module reviews have a quiz
-//   packSlug?: "m01",                                  // practice pack the exercises with `tests` go into
+//   packSlug?: "m01", packTitle?: "…",                 // practice pack the exercises with `tests` go into, and its name
 //   references?: [{ title, author, year, note }],
 // }
 
@@ -67,6 +67,7 @@ export function makePythonPage(c) {
     sections,
     quizQuestions: (c.quiz || []).map((item, i) => ({ id: `q${i + 1}`, ...item })),
     packSlug: c.packSlug,
+    packTitle: c.packTitle,
     nextDayPreview: c.next,
   };
 }

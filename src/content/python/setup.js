@@ -11,6 +11,7 @@ export default makePythonPage({
   kind: "setup",
   eyebrow: "Start here",
   packSlug: "setup",
+  packTitle: "Set up Python on your computer",
   title: "Set up Python on your computer",
   subtitle: "Install Python, choose an editor and run your first file",
   introduction:
@@ -282,6 +283,7 @@ export default makePythonPage({
     "The >>> prompt runs one expression at a time and is good for trying ideas. exit() leaves it.",
     "Exercises come with hints, a hidden solution and, for functions, a practice pack with tests.",
   ],
+  next: { id: "m01-overview", connection: "With Python installed and a first file run, start Module 1 and learn what Python is, how it runs your code and how to write it well." },
   references: [
     { title: "uv documentation: installation, installing Python versions and running scripts", author: "Astral", url: "https://docs.astral.sh/uv/getting-started/installation/", note: "The uv install commands and how uv manages Python." },
     { title: "Using Python on Windows", author: "Python Software Foundation", url: "https://docs.python.org/3/using/windows.html", note: "The install manager, the py command and troubleshooting." },

@@ -109,7 +109,14 @@
 .art .py-pack p { margin: 4px 0 0; color: var(--muted); font-size: 0.98rem; line-height: 1.55; }
 .py-pack .eng-btn { text-decoration: none; }
 
-/* ---------- Trace ---------- */
+/* ---------- Links to other pages ---------- */
+.py-pages { display: grid; gap: 0; margin: 18px 0; padding: 0; list-style: none; counter-reset: page; border-top: 1px solid var(--line); }
+.py-pages li { display: grid; grid-template-columns: 2.2rem minmax(0, 1fr); gap: 0 8px; padding: 14px 0; border-bottom: 1px solid var(--line); counter-increment: page; }
+.py-pages li::before { content: counter(page); grid-row: span 2; color: var(--accent); font: 600 0.85rem var(--font-mono); padding-top: 3px; }
+.py-pages a { font-weight: 650; font-size: 1.05rem; }
+.py-pages small { color: var(--muted); font-size: 0.95rem; line-height: 1.5; }
+
+/* ---------- Trace ----------
 .py-trace { margin: 26px 0; border: 1px solid var(--code-line); border-radius: 14px; background: var(--code-bg); color: var(--code-ink); overflow: hidden; }
 .py-trace > figcaption { padding: 10px 16px; border-bottom: 1px solid var(--code-line); color: var(--code-muted); font: 500 0.76rem var(--font-mono); letter-spacing: 0.04em; }
 .py-trace-grid { display: grid; grid-template-columns: minmax(0, 3fr) minmax(0, 2fr); }

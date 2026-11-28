@@ -141,6 +141,14 @@ function Next({ preview, lesson }) {
   const title = entry?.title || preview.title;
   const index = course ? course.pages.findIndex((item) => item.id === lesson.lessonId) : -1;
   const previous = index > 0 ? course.pages[index - 1] : null;
+  if (!preview) {
+    // The last page published so far: only a way back.
+    return previous ? (
+      <aside className="art-next" aria-label="Previous lesson">
+        <Link className="art-prev" to={lessonPath(previous)}>← Previous: {previous.title}</Link>
+      </aside>
+    ) : null;
+  }
   return (
     <aside className="art-next" aria-label="Next lesson">
       <span className="art-eyebrow">Next{preview.label ? ` · ${preview.label}` : ` · ${course?.unit || "Lesson"} ${preview.day}`}</span>
@@ -223,7 +231,7 @@ function QuizLauncher({ lesson, state }) {
   const label = state.quiz.submitted ? "Review your answers" : answered ? `Continue the quiz (${answered}/${all.length})` : `Take the quiz (${all.length} questions)`;
   return (
     <div className="art-quiz">
-      <p>{state.quiz.submitted ? <>You scored <b>{correct} / {all.length}</b>. Review the explanations or try again.</> : "Ten short questions on concepts, scenarios and one advanced case. Your answers are saved in this browser."}</p>
+      <p>{state.quiz.submitted ? <>You scored <b>{correct} / {all.length}</b>. Review the explanations or try again.</> : (lesson.format === "python" ? `${all.length} short questions on concepts, scenarios and a few harder cases. Your answers are saved in this browser.` : "Ten short questions on concepts, scenarios and one advanced case. Your answers are saved in this browser.")}</p>
       <button type="button" className="eng-btn" onClick={() => setOpen(true)}>{label}</button>
       <QuizDialog open={open} onClose={() => setOpen(false)} />
     </div>
@@ -352,7 +360,7 @@ export default function ArticleLesson({ lesson }) {
                   <h3>Share this lesson</h3>
                   <ShareLinks title={`${lesson.title} — Learn With Palla`} />
                 </div>
-                {lesson.nextDayPreview ? <Next preview={lesson.nextDayPreview} lesson={lesson} /> : null}
+                <Next preview={lesson.nextDayPreview} lesson={lesson} />
                 <Sources sections={sections} />
               </>
             ) : null}
