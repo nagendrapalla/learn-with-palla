@@ -1445,7 +1445,77 @@
           "topicCount": 22,
           "projectCount": 0,
           "plannedLessons": 6,
-          "items": []
+          "items": [
+            {
+              "id": "m19-overview",
+              "kind": "overview",
+              "title": "Module 19: Type Hints and Modern Python",
+              "topic": "Type hints, generics, dataclasses, pattern matching and recent syntax",
+              "published": true
+            },
+            {
+              "id": "m19-type-hints-basics",
+              "kind": "lesson",
+              "number": 102,
+              "title": "Type hints: saying what a value should be",
+              "topic": "Type annotations, the typing module, Optional and Union types, Any, and static type checkers",
+              "published": true
+            },
+            {
+              "id": "m19-typing-tools",
+              "kind": "lesson",
+              "number": 103,
+              "title": "More exact hints: Literal, TypedDict, Callable, aliases and Protocol",
+              "topic": "Literal, TypedDict, Callable, type aliases, Protocol, Final and NewType",
+              "published": true
+            },
+            {
+              "id": "m19-generics",
+              "kind": "lesson",
+              "number": 104,
+              "title": "Generics: types that depend on other types",
+              "topic": "Generic types, TypeVar, generic functions and classes, and variance",
+              "published": true
+            },
+            {
+              "id": "m19-dataclasses",
+              "kind": "lesson",
+              "number": 105,
+              "title": "Dataclasses: records without the boilerplate",
+              "topic": "The dataclass decorator, fields and defaults, frozen and ordered classes, post-init and keyword-only fields",
+              "published": true
+            },
+            {
+              "id": "m19-pattern-matching",
+              "kind": "lesson",
+              "number": 106,
+              "title": "Structural pattern matching: match and case in depth",
+              "topic": "Structural pattern matching, sequence, mapping and class patterns, guards and captures",
+              "published": true
+            },
+            {
+              "id": "m19-modern-syntax",
+              "kind": "lesson",
+              "number": 107,
+              "title": "Modern Python: the walrus operator and other recent features",
+              "topic": "The walrus operator, f-string features, dictionary union, tomllib, Self, override and the version where each arrived",
+              "published": true
+            },
+            {
+              "id": "m19-review",
+              "kind": "review",
+              "title": "Module 19 review: check yourself and build a typed inventory",
+              "topic": "Recap, quiz, real-world case and mini project",
+              "published": true
+            },
+            {
+              "id": "m19-interview",
+              "kind": "interview",
+              "title": "Module 19 interview questions: Type Hints and Modern Python",
+              "topic": "Questions asked about type hints and modern Python, with answers",
+              "published": true
+            }
+          ]
         },
         {
           "id": "m20",
