@@ -1,85 +1,130 @@
-# Deploying to Cloudflare Pages
+# Deploying to Cloudflare
 
-Learn With Palla is a static site: React 19 and Vite 6, built with npm, no backend. Cloudflare Pages builds it from GitHub and serves it from its global network over HTTPS. This guide uses Cloudflare's own Git integration, so there is no GitHub Actions workflow and no API token to manage.
+Learn With Palla is a static site: React 19 and Vite 6, built with npm, no backend. Cloudflare builds it from GitHub (**Workers Builds**) and serves the built files from its global network over HTTPS, as a Worker with static assets. There is no Worker code, no GitHub Actions workflow and no API token to manage.
 
-> Status: this repository is **prepared** for Cloudflare Pages and the configuration was tested locally. Nothing has been deployed yet. Steps 1 to 6 below need the Cloudflare dashboard.
+> Cloudflare also offers **Cloudflare Pages**, which works the same way for this site. The repository's `_headers` and `_redirects` files work on both. This guide covers Workers because that is what the project uses (`wrangler.jsonc`). A note at the end lists what differs on Pages.
 
 ## Settings at a glance
 
 | Setting | Value |
 | --- | --- |
-| Framework preset | None (or Vite, the values are the same) |
+| Project type | Workers (Workers & Pages > Create > Import a repository) |
+| Worker name | `learn-with-palla` (must match `name` in `wrangler.jsonc`) |
 | Production branch | `main` |
 | Build command | `npm run build` |
-| Build output directory | `dist` |
-| Root directory | `/` (the repository root) |
-| Node.js version | 22 (read from `.node-version`, nothing to set) |
-| Package manager | npm (`package-lock.json`, installed with `npm ci`) |
-| Environment variable (Production) | `VITE_SITE_URL` = your public address, for example `https://example.com` |
+| Deploy command | `npx wrangler deploy` (the default) |
+| Root directory | `/` |
+| Build output | `dist`, set in `wrangler.jsonc` (`assets.directory`) |
+| Node.js | 22, read from `.node-version` |
+| Package manager | npm (`package-lock.json`, installed with `npm clean-install`) |
+| **Build variable** | `VITE_SITE_URL` = your public address, for example `https://learnwithpalla.in` |
 
-`npm run build` runs `vite build` and then `scripts/prerender.mjs`. The second step writes one real HTML file for every page, `404.html`, `sitemap.xml`, `robots.txt` and `_redirects` into `dist/`. It needs no network access.
+`npm run build` runs `vite build` and then `scripts/prerender.mjs`, which writes one real HTML file for every page, `404.html`, `sitemap.xml`, `robots.txt` and `_redirects` into `dist/`. It needs no network access.
+
+## What `wrangler.jsonc` does
+
+| Key | Value | Why |
+| --- | --- | --- |
+| `name` | `learn-with-palla` | The Worker name. It must match the project in the dashboard, or the build fails. |
+| `assets.directory` | `./dist` | The folder the build writes. |
+| `assets.not_found_handling` | `404-page` | Unknown addresses get `404.html` with a real **404 status**. |
+| `assets.html_handling` | `drop-trailing-slash` | Pages are files like `about/index.html`. This serves `/about` directly and redirects `/about/` to `/about`, matching the canonical links. |
+| `workers_dev`, `preview_urls` | `true` | Keeps the `*.workers.dev` address and preview URLs. See section 5. |
+
+Without this file, Cloudflare's automatic setup (it runs when no config exists) writes `not_found_handling: "single-page-application"`. That answers every wrong address with the home page and a 200, which search engines treat as a "soft 404", and it leaves lesson URLs redirecting to a trailing slash that the canonical links do not use. It also installs extra packages during each build. Keep `wrangler.jsonc` committed.
 
 ## 1. Prerequisites
 
 - A Cloudflare account (the free plan is enough).
 - Access to the GitHub repository `nagendrapalla/learn-with-palla`. Cloudflare asks you to authorise its GitHub app, and you can limit it to this one repository.
-- Optional: a domain name. Without one the site is served at `https://<project>.pages.dev`.
+- A domain name (optional). Without one, the site is served at `https://learn-with-palla.<your-account>.workers.dev`.
 
 ## 2. Connect the repository
 
-1. In the dashboard open **Workers & Pages**, choose **Create**, then the **Pages** tab, then **Connect to Git**.
-2. Authorise GitHub and select the repository.
-3. Name the project. The name becomes `<name>.pages.dev`.
-4. Enter the build settings from the table above.
-5. Add the environment variable `VITE_SITE_URL` for **Production** (see section 6), then **Save and Deploy**.
+1. In the dashboard open **Workers & Pages > Create**, choose **Import a repository**, and authorise GitHub.
+2. Select the repository and name the project `learn-with-palla`.
+3. Under **Build settings** enter the build command `npm run build` and keep the deploy command `npx wrangler deploy`.
+4. Add the build variable from section 6, then **Save and Deploy**.
+
+To change these later, open the project, then **Settings > Build**.
 
 ## 3. Production branch
 
-Set **Production branch** to `main`. Every push to `main` builds and publishes to production.
-
-The work so far lives on the branch `portal-redesign` (pull request #1). Cloudflare deploys `main`, so production shows the new site only after that pull request is merged. Until then `portal-redesign` gets a preview deployment.
+Set **Production branch** to `main` (**Settings > Build > Branch control**). Every push to `main` builds and deploys to production.
 
 ## 4. Preview deployments
 
-Every pull request and every other branch gets its own preview URL (`<branch>.<project>.pages.dev` and a unique one per commit), and Cloudflare adds the link to the pull request. Previews are on by default under **Settings > Builds > Branch control**.
+Every other branch and every pull request is built and gets a preview URL, and Cloudflare adds the link to the pull request. These builds upload a new version without making it live.
 
-Cloudflare marks preview URLs so that search engines do not index them. You can check with `curl -I <preview url>` and look for `X-Robots-Tag`.
-
-Leave `VITE_SITE_URL` **unset for the Preview environment**. The build then leaves out canonical links, structured data and the sitemap, so a preview never claims to be the real site.
+Build variables apply to every build, previews included, so a preview's canonical links also point to the production address. That is harmless.
 
 ## 5. Custom domain
 
-1. Open the project, then **Custom domains > Set up a domain**, and enter the address you want to use (for example `www.example.com` or `example.com`).
-2. If the domain's DNS is on Cloudflare, the record is created for you. If DNS is elsewhere, add a `CNAME` from your hostname to `<project>.pages.dev`. An apex domain (`example.com` with no `www`) needs Cloudflare DNS, or a DNS provider that supports CNAME flattening.
+1. Open the project, then **Settings > Domains & Routes > Add > Custom domain**, and enter your address (for example `learnwithpalla.in`). Add the other version too (`www.learnwithpalla.in`), because it is needed for the redirect in the worked example below.
+2. The domain must use Cloudflare DNS (section "Worked example"). Cloudflare creates the DNS record for you. If an old `A`, `AAAA` or `CNAME` record already exists for that name, delete it first.
 3. HTTPS certificates are issued automatically. In **SSL/TLS > Edge Certificates** also turn on **Always Use HTTPS**.
-4. Choose one address as the main one and redirect the other to it (a Redirect Rule or Bulk Redirect in Cloudflare). Set `VITE_SITE_URL` to the main address.
-5. Optionally redirect `<project>.pages.dev` to the custom domain, so the site has one address. The canonical links already point to the custom domain either way.
+4. Choose one address as the main one and redirect the other to it (a Redirect Rule). Set `VITE_SITE_URL` to the main address.
+5. When the custom domain works, set `"workers_dev": false` in `wrangler.jsonc` and deploy, so the site has one public address instead of two. The canonical links already point to the custom domain either way.
 
 The site sends `Strict-Transport-Security: max-age=31536000`. Add `includeSubDomains` or `preload` only if every subdomain of your domain is served over HTTPS.
 
+### Worked example: `learnwithpalla.in`, registered at Hostinger
+
+The domain stays registered at Hostinger (renewals are paid there). Only its DNS moves to Cloudflare, which is free. The bare domain `learnwithpalla.in` is the main address, and `www` redirects to it.
+
+| Item | Value |
+| --- | --- |
+| `VITE_SITE_URL` (build variable) | `https://learnwithpalla.in` |
+| Custom domains on the Worker | `learnwithpalla.in` and `www.learnwithpalla.in` |
+| Redirect | `www.learnwithpalla.in` to `https://learnwithpalla.in`, status 301 |
+| Sitemap to submit | `https://learnwithpalla.in/sitemap.xml` |
+
+1. **Deploy once** (sections 2 to 4) and check that the `*.workers.dev` address works.
+2. **Add the domain to Cloudflare.** Choose **Add a site**, enter `learnwithpalla.in`, and pick the **Free** plan. Cloudflare shows two nameservers (names like `xxx.ns.cloudflare.com`). Keep that page open.
+3. **Review the DNS records Cloudflare found.** If the domain currently shows a Hostinger parking page or website, there is an `A` record on the bare domain (`@`). **Delete it**, because it blocks the connection in step 5. If you use Hostinger email on this domain, keep the `MX` and email `TXT` records.
+4. **Switch the nameservers in Hostinger.**
+   - In hPanel open **Domains > learnwithpalla.in > DNS / Nameservers**.
+   - If **DNSSEC** is on, turn it off first, or the domain can stop resolving after the switch.
+   - Choose **Change nameservers**, select custom nameservers, and enter the two from Cloudflare.
+   - Back in Cloudflare, click **Check nameservers**. This takes from a few minutes to several hours, sometimes up to a day for `.in`. Cloudflare emails you when the domain is **Active**.
+5. **Connect the domain to the Worker.** In **Settings > Domains & Routes > Add > Custom domain**, add `learnwithpalla.in`, then `www.learnwithpalla.in`. Wait a few minutes for each to become Active.
+6. **Redirect `www` to the main address.** In **Rules > Redirect Rules > Create rule**, choose the "Redirect from WWW to root" template if it is offered. Otherwise set: if hostname equals `www.learnwithpalla.in`, then a dynamic redirect to `concat("https://learnwithpalla.in", http.request.uri.path)`, status 301, with **Preserve query string** on. The rule runs before the Worker sees the request.
+7. **Turn on HTTPS everywhere.** In **SSL/TLS > Edge Certificates**, switch on **Always Use HTTPS**.
+8. **Verify:**
+   ```sh
+   curl -sI https://learnwithpalla.in/ | head -5
+   curl -sI https://www.learnwithpalla.in/ | grep -i -E "^HTTP|^location"
+   curl -sI https://learnwithpalla.in/day-01.html | grep -i -E "^HTTP|^location"
+   ```
+   The first should return 200, the second a 301 to `https://learnwithpalla.in/`, and the third a 301 to `/software-architecture/think-like-a-software-architect`.
+9. **Analytics and search.**
+   - In Google Search Console, add `learnwithpalla.in` as a **Domain** property. It verifies with a TXT record that you add in Cloudflare DNS.
+   - Submit `https://learnwithpalla.in/sitemap.xml`.
+   - In Google Analytics, open **Reports > Realtime**, visit a few pages, and check that hits arrive.
+
 ## 6. Environment variables
 
-Set these under **Settings > Variables and Secrets** (Production).
+**These are build variables.** The site reads them while it is built, not while it runs. Add them under **Settings > Build > Variables and secrets** (the build section). Variables added under the Worker's runtime settings are not seen by `npm run build`.
 
 | Name | Required | Purpose |
 | --- | --- | --- |
-| `VITE_SITE_URL` | Yes, for SEO | The public address with no trailing slash. Used for canonical links, social tags, structured data and `sitemap.xml`. Without it the build still passes and prints a warning. |
+| `VITE_SITE_URL` | Yes, for SEO | The public address with no trailing slash. Used for canonical links, social tags, structured data and `sitemap.xml`. Without it the build still passes and prints `VITE_SITE_URL is not set`. |
 | `VITE_GA_MEASUREMENT_ID` | No | Google Analytics 4 ID. Defaults to the ID built into `src/lib/analytics.js`. |
 | `VITE_GTM_ID` | No | Load Google Tag Manager instead of Google Analytics directly. This needs a looser Content Security Policy (see below). |
 
 Anything starting with `VITE_` is copied into the public JavaScript, so it is visible to every visitor. **Never put a password, API key or token in a `VITE_` variable.** This site needs no secrets. Analytics IDs are public by design. A `.env` file is ignored by git, and only `.env.example` is committed.
 
-After changing a variable, trigger a new deployment, because the values are read at build time.
+After adding or changing a variable, run a new build (**Deployments > Retry build**, or push a commit), because the values are read at build time.
 
 ## 7. Routing
 
 The site is a single-page React app, but the build writes a real HTML file for every page, so direct visits and refreshes work without a rewrite:
 
 - `/software-architecture/think-like-a-software-architect` is served from `software-architecture/think-like-a-software-architect/index.html`.
-- Unknown addresses get `404.html` with a real **404 status**. The React app loads from it and shows its "page not found" screen.
-- `_redirects` (generated) sends the old `/day-NN`, `/day-NN.html` and `/learning-path` addresses to the new ones with a permanent `301`.
+- Unknown addresses get `404.html` with a real **404 status** (`not_found_handling: "404-page"`). The React app loads from it and shows its "page not found" screen.
+- `_redirects` (generated by the build) sends the old `/day-NN`, `/day-NN.html` and `/learning-path` addresses to the new ones with a permanent `301`.
 
-There is deliberately **no** `/* /index.html 200` catch-all. That rule makes every wrong address answer "200 OK", and search engines treat those as low-quality "soft 404" pages. If you add a new kind of page, add it to `src/lib/seoRoutes.js` so it is prerendered.
+There is deliberately **no** `/* /index.html 200` rule and no `single-page-application` setting. Both make every wrong address answer "200 OK". If you add a new kind of page, add it to `src/lib/seoRoutes.js` so it is prerendered.
 
 ## 8. Security headers
 
@@ -116,7 +161,7 @@ If something is blocked, the browser console says which directive refused it.
 
 ### Caching
 
-Files in `/assets/` have a content hash in their name and are cached for a year (`immutable`). Images and icons are cached for a day. HTML uses Cloudflare's default (`max-age=0, must-revalidate`), so a new deployment is visible straight away.
+Files in `/assets/` have a content hash in their name and are cached for a year (`immutable`). Images and icons are cached for a day. HTML is revalidated, so a new deployment is visible straight away.
 
 ## 9. Build and performance notes
 
@@ -125,29 +170,36 @@ Files in `/assets/` have a content hash in their name and are cached for a year 
 - Each lesson is its own small file. Production builds are minified and tree-shaken by Vite.
 - The header logo is a 480 px copy (14 KB). The 2000 px original (101 KB) is kept for the social cards. If you change the logo, run `npm run seo:assets`, which redraws both.
 - Fonts come from Google Fonts. Self-hosting them would remove the third-party request and shorten the policy.
+- Static asset requests are free and unlimited on Cloudflare, and the build has about 300 files (the limit is 20,000, each up to 25 MiB).
 
 ## 10. Verify a deployment
 
-Replace `https://example.com` with your address.
+Replace the address with yours (`https://learnwithpalla.in`, or the `*.workers.dev` address before the domain is connected).
 
 ```sh
-# Pages return 200, with the security headers and a content type
-curl -sI https://example.com/ | head -20
-curl -sI https://example.com/software-architecture/think-like-a-software-architect
+B=https://learnwithpalla.in
 
-# A wrong address returns a real 404
-curl -s -o /dev/null -w "%{http_code}\n" https://example.com/no-such-page
+# Pages return 200 directly (no trailing-slash redirect), with the security headers
+curl -sI $B/software-architecture/think-like-a-software-architect | head -20
+
+# A wrong address returns a real 404, and a missing asset is a 404 too
+curl -s -o /dev/null -w "%{http_code}\n" $B/no-such-page
+curl -s -o /dev/null -w "%{http_code}\n" $B/assets/missing.js
+
+# A trailing slash redirects to the canonical address
+curl -sI $B/about/ | grep -i -E "^HTTP|^location"
 
 # Old addresses redirect permanently (301) to the new ones
-curl -sI https://example.com/day-01.html | grep -i -E "^HTTP|^location"
-curl -sI https://example.com/learning-path | grep -i -E "^HTTP|^location"
+curl -sI $B/day-01.html | grep -i -E "^HTTP|^location"
+curl -sI $B/learning-path | grep -i -E "^HTTP|^location"
 
 # Hashed files are cached for a year
-curl -sI https://example.com/assets/<a file from dist/assets> | grep -i cache-control
+curl -sI $B/assets/<a file from dist/assets> | grep -i cache-control
 
-# The sitemap and robots file use your domain
-curl -s https://example.com/sitemap.xml | head
-curl -s https://example.com/robots.txt
+# The canonical link, sitemap and robots file use your domain
+curl -s $B/ | grep -o '<link rel="canonical"[^>]*>'
+curl -s $B/sitemap.xml | head
+curl -s $B/robots.txt
 ```
 
 Then in a browser:
@@ -156,40 +208,47 @@ Then in a browser:
 2. Open the developer console. There should be no red `Refused to ...` messages. (One 404 for a deliberately wrong address is expected.)
 3. Share a link in a chat app, or use a social card validator, and check the preview image.
 4. In Google Analytics open **Reports > Realtime**, visit a few pages, and check they appear.
-5. In Google Search Console, add the site, submit `https://example.com/sitemap.xml`, and use URL Inspection on a lesson.
+5. In Google Search Console, add the site, submit the sitemap, and use URL Inspection on a lesson.
 
-Before pushing, you can check the same things locally with `VITE_SITE_URL=https://example.com npm run build`. The build prints a summary and an SEO audit. `npm run preview` serves `dist/`, though it does not apply `_headers` or `_redirects`.
+Before pushing, you can run `VITE_SITE_URL=https://learnwithpalla.in npm run build` locally. The build prints a summary and an SEO audit. `npm run preview` serves `dist/`, though it does not apply `_headers`, `_redirects` or `wrangler.jsonc`.
 
 ## 11. Roll back
 
 Builds are immutable, so rolling back is instant:
 
 1. Open the project and go to **Deployments**.
-2. Find the last good **Production** deployment.
-3. Choose **Rollback to this deployment**.
+2. Find the last good production version.
+3. Choose **Rollback** for that version.
 
-Or fix it in git: `git revert <bad commit>` on `main` and push, which deploys the fix. Rolling back does not undo changes to environment variables or the custom domain. Set those back by hand and redeploy.
+Or fix it in git: `git revert <bad commit>` on `main` and push, which deploys the fix. Rolling back does not undo changes to build variables or the custom domain. Set those back by hand.
 
 ## 12. Troubleshooting
 
 | Problem | Likely cause and fix |
 | --- | --- |
-| Build fails at `npm ci` | `package.json` and `package-lock.json` disagree. Run `npm install` locally and commit the lockfile. |
-| Build fails with a Node error | The build used an old Node version. Check that `.node-version` (22) is committed, or set `NODE_VERSION=22`. |
-| Build passes but prints `VITE_SITE_URL is not set` | Add the variable to the **Production** environment and redeploy. Until then canonical links, structured data and the sitemap are missing. |
-| Canonical links or the sitemap show the wrong domain | `VITE_SITE_URL` is wrong or set only for Preview. Fix it and redeploy. |
+| Build fails at `npm clean-install` | `package.json` and `package-lock.json` disagree. Run `npm install` locally and commit the lockfile. |
+| Build fails with a Node error | The build used an old Node version. Check that `.node-version` (22) is committed, or set `NODE_VERSION=22` as a build variable. |
+| Deploy fails with a name error | `name` in `wrangler.jsonc` must equal the Worker's name in the dashboard (`learn-with-palla`). |
+| The log shows "Detected Project Settings" and "Create wrangler.jsonc" | `wrangler.jsonc` is missing from the repository, so Cloudflare ran its automatic setup. Commit the file. |
+| Build passes but prints `VITE_SITE_URL is not set` | The variable is missing, or it was added as a runtime variable. Add it as a **build** variable and rebuild. Until then canonical links, structured data and the sitemap are missing. |
+| Canonical links or the sitemap show the wrong domain | `VITE_SITE_URL` is wrong. Fix it and rebuild. |
+| Unknown addresses return 200 instead of 404 | `not_found_handling` is `single-page-application` or a catch-all redirect was added. Use `404-page` and remove the rule. |
+| `/about` redirects to `/about/` | `html_handling` is the default. Set `drop-trailing-slash`. |
 | A page returns 404 | The page is not in `src/lib/seoRoutes.js`, so no file was built for it. Add it and redeploy. |
-| Unknown addresses return 200 instead of 404 | A catch-all redirect (`/* /index.html 200`) was added, or `404.html` is missing from `dist/`. Remove the rule. |
 | Blank page or missing fonts or analytics | A Content Security Policy violation. Read the console message, then change `public/_headers`. |
-| Headers are not applied | `_headers` must be at the root of the output directory (`dist/_headers`). Check that it is in `public/`. It must have at most 100 rules and 2000 characters per line. |
-| Old content after deploying | HTML is always revalidated. Hard refresh, and check that the deployment you expect is marked Production. |
+| Headers are not applied | `_headers` must be at the root of the output (`dist/_headers`), so it must be in `public/`. It may have at most 100 rules and 2000 characters per line. |
+| Old content after deploying | HTML is always revalidated. Hard refresh, and check that the build you expect is the production one. |
 | Analytics shows nothing | Tracking is off on `localhost`, in development, and for visitors who send "Do Not Track". Ad blockers also hide it. Test in a normal window on the live address. |
-| A preview shows the real site's address | `VITE_SITE_URL` is also set for Preview. Remove it from that environment. |
+
+## If you use Cloudflare Pages instead
+
+The same files work on Pages: set the build command to `npm run build` and the output directory to `dist`. Differences: there is no `wrangler.jsonc`, unknown addresses get `404.html` automatically as long as there is no catch-all rule, directory pages are served without a trailing slash by default, environment variables are set under **Settings > Variables and Secrets** (Production and Preview separately), and custom domains are added under the project's **Custom domains** tab, where Cloudflare creates the DNS record.
 
 ## Files that configure the deployment
 
 | File | What it does |
 | --- | --- |
+| `wrangler.jsonc` | Worker name, the `dist` folder, real 404s and no trailing slash. |
 | `.node-version` | Selects Node 22 on Cloudflare. |
 | `package.json` | `build` runs Vite and then the prerender step. `engines` states the Node range. |
 | `vite.config.js` | Puts React and the router in a separate cached `vendor` file. |
