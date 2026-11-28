@@ -85,7 +85,7 @@ public class Java19Cleanups {\n    public static void main(String[] args) throws
       undefined,
       "[A, B]",
       ["Submit items to try-with-resources ExecutorService, gather futures cleanly in input order."],
-      `import java.util.*;\nimport java.util.concurrent.*;\n\npublic class PoolCollector19 {\n    public static List<String> upperAll(List<String> items) throws Exception {\n        try (ExecutorService pool = Executors.newFixedThreadPool(2)) {\n            List<Future<String>> fs = items.stream().map(s -> pool.submit(s::toUpperCase)).toList();\n            List<String> out = new ArrayList<>(items.size());\n            for (Future<String> f : fs) out.add(f.get());\n            return out;\n        }\n    }\n\n    public static void main(String[] args) throws Exception {\n        System.out.println(upperAll(List.of("a", "b")));\n    }\n}`,
+      `import java.util.*;\nimport java.util.concurrent.*;\n\npublic class PoolCollector19 {\n    public static List<String> upperAll(List<String> items) throws Exception {\n        try (ExecutorService pool = Executors.newFixedThreadPool(2)) {\n            List<Future<String>> fs = items.stream().map(s -> pool.submit(() -> s.toUpperCase())).toList();\n            List<String> out = new ArrayList<>(items.size());\n            for (Future<String> f : fs) out.add(f.get());\n            return out;\n        }\n    }\n\n    public static void main(String[] args) throws Exception {\n        System.out.println(upperAll(List.of("a", "b")));\n    }\n}`,
       "Java 19 AutoCloseable ExecutorService joins all tasks cleanly before closing scope.",
       {
         filename: "PoolCollector19.java",

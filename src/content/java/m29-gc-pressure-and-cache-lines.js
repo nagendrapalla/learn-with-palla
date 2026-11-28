@@ -58,7 +58,7 @@ export default lesson({
       `public class JoinChurnFix {\n    public static String joinCsv(int n) {\n        StringBuilder sb = new StringBuilder(n * 2);\n        for (int i = 0; i < n; i++) {\n            if (i > 0) sb.append(',');\n            sb.append(i);\n        }\n        return sb.toString();\n    }\n    public static void main(String[] args) {\n        System.out.println(joinCsv(4));\n    }\n}`,
       "0,1,2,3",
       ["Reusing one StringBuilder across iterations drops complexity from O(n^2) to O(n) allocations cleanly."],
-      `public class JoinCsvFix {\n    public static String joinCsv(int n) {\n        StringBuilder sb = new StringBuilder(n * 2);\n        for (int i = 0; i < n; i++) {\n            if (i > 0) sb.append(',');\n            sb.append(i);\n        }\n        return sb.toString();\n    }\n    public static void main(String[] args) {\n        System.out.println(joinCsv(4));\n    }\n}`,
+      `public class JoinChurnFix {\n    public static String joinCsv(int n) {\n        StringBuilder sb = new StringBuilder(n * 2);\n        for (int i = 0; i < n; i++) {\n            if (i > 0) sb.append(',');\n            sb.append(i);\n        }\n        return sb.toString();\n    }\n    public static void main(String[] args) {\n        System.out.println(joinCsv(4));\n    }\n}`,
       "Remember javac optimizes single-expression concatenation via indify, NEVER cross-iteration `+=` inside loops!",
       { filename: "JoinChurnFix.java" }),
     ex("fix-padded-cache-lines", "fix", "Separate independent multi-core counters with LongAdder or cache-line padding",

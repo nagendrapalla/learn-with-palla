@@ -37,10 +37,10 @@ export default lesson({
   exercises: [
     ex("predict-helpful-npe", "predict", "Inspect JEP 358 Helpful NPE diagnostic detail cleanly",
       "Observe `NullPointerException.getMessage()` pinpointing `" + "s" + "` cleanly.",
-      `public class NpeMessage14 {\n    public static void main(String[] args) {\n        String text = null;\n        try {\n            text.trim();\n        } catch (NullPointerException e) {\n            System.out.println(e.getMessage().contains("\"text\" is null"));\n        }\n    }\n}`,
+      `public class NpeMessage14 {\n    public static void main(String[] args) {\n        String text = null;\n        try {\n            text.trim();\n        } catch (NullPointerException e) {\n            System.out.println(e.getMessage().contains("String.trim()") && e.getMessage().contains("is null"));\n        }\n    }\n}`,
       "true",
       ["JEP 358 analyzes bytecode cleanly only when an NPE actually throws—zero overhead on normal calls!"],
-      `public class NpeMessage14 {\n    public static void main(String[] args) {\n        String text = null;\n        try {\n            text.trim();\n        } catch (NullPointerException e) {\n            System.out.println(e.getMessage().contains("\"text\" is null"));\n        }\n    }\n}`,
+      `public class NpeMessage14 {\n    public static void main(String[] args) {\n        String text = null;\n        try {\n            text.trim();\n        } catch (NullPointerException e) {\n            System.out.println(e.getMessage().contains("String.trim()") && e.getMessage().contains("is null"));\n        }\n    }\n}`,
       "Enabled by default in Java 15+ (and available via -XX:+ShowCodeDetailsInExceptionMessages on Java 14).",
       { filename: "NpeMessage14.java", since: "15" }),
     ex("predict-switch-multi-case", "predict", "Combine multiple switch labels cleanly with commas",

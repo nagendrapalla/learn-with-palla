@@ -126,6 +126,25 @@ export function collectPacks(pages) {
 
 const isImport = (line) => /^import\s+(?:static\s+)?[\w.*]+;\s*$/.test(line.trim());
 
+// Strips top-level main(...) method(s) (including throws clauses and nested blocks) from extracted class members.
+function stripMainMethods(text) {
+  let out = text;
+  const sig = /(?:public\s+)?static\s+void\s+main\s*\([^)]*\)(?:\s+throws\s+[\w.,\s]+)?\s*\{/;
+  while (true) {
+    const m = sig.exec(out);
+    if (!m) break;
+    let i = m.index + m[0].length;
+    let depth = 1;
+    while (i < out.length && depth > 0) {
+      if (out[i] === "{") depth++;
+      else if (out[i] === "}") depth--;
+      i++;
+    }
+    out = (out.slice(0, m.index) + "\n" + out.slice(i)).trim();
+  }
+  return out;
+}
+
 // Extracts static method bodies from an exercise snippet (which may be bare methods or wrapped in a class).
 function extractMembers(source) {
   const lines = source.replace(/\r\n/g, "\n").split("\n");
@@ -134,9 +153,7 @@ function extractMembers(source) {
   let text = bodyLines.join("\n").trim();
   const classMatch = text.match(/^(?:public\s+)?class\s+\w+\s*\{([\s\S]*)\}\s*$/);
   if (classMatch) {
-    text = classMatch[1]
-      .replace(/\n?\s*(?:public\s+)?static\s+void\s+main\s*\([^)]*\)\s*\{[\s\S]*?\n\s*\}\s*/g, "\n")
-      .trim();
+    text = stripMainMethods(classMatch[1]);
   }
   return { imports, body: text };
 }

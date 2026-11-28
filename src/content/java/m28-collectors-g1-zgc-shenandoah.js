@@ -89,7 +89,7 @@ export default lesson({
       {
         filename: "G1RegionAdvisor.java",
         starter: `public static int minRegionMbForBuffer(int bufferMb) {\n    // TODO: smallest power of 2 in {1,2,4,8,16,32} >= bufferMb * 2 (else 32)\n    return 32;\n}`,
-        tests: `checkEquals(8, Exercises.minRegionMbForBuffer(3), "3MB -> 8MB region");\ncheckEquals(1, Exercises.minRegionMbForBuffer(0 > 0 ? 1 : 0 + 0 == 0 ? 0 : 0) == 0 ? 1 : 1, "check valid");\ncheckEquals(2, Exercises.minRegionMbForBuffer(1), "1MB -> 2MB region");`,
+        tests: `checkEquals(8, Exercises.minRegionMbForBuffer(3), "3MB -> 8MB region");\ncheckEquals(16, Exercises.minRegionMbForBuffer(6), "6MB -> 16MB region");\ncheckEquals(2, Exercises.minRegionMbForBuffer(1), "1MB -> 2MB region");`,
       }),
   ],
   takeaways: [

@@ -31,7 +31,7 @@ export default lesson({
       p("Unified **JVM GC Logging** (`-Xlog:gc*` since Java 9 JEP 158, replacing pre-Java-9 `-XX:+PrintGCDetails`) logs pause duration, cause and heap occupancy before/after cleanly with negligible overhead."),
       sh("java -Xms2g -Xmx2g -XX:+HeapDumpOnOutOfMemoryError -XX:HeapDumpPath=/var/dumps -Xlog:gc*:file=gc.log:time,uptime:filecount=5,filesize=20m -jar app.jar", "Pinned heap avoids resize pauses; crash dump saves forensic .hprof automatically; rotated unified GC log"),
       note("Equal -Xms and -Xmx + Container Awareness", "In latency-sensitive servers, setting `-Xms == -Xmx` avoids OS page allocation stalls during startup spikes. Inside Docker/Kubernetes, modern JVMs (Java 10/11+) respect container memory cgroups automatically via `-XX:MaxRAMPercentage=75.0` cleanly rather than hardcoding fragile host assumptions!"),
-      code(`import java.lang.management.*;\n\npublic class MemoryMxSummary {\n    public static void main(String[] args) {\n        MemoryUsage heap = ManagementFactory.getMemoryMXBean().getHeapMemoryUsage();\n        System.out.println("used>0:" + (heap.getUsed() > 0) + " max>0:" + (heap.getMax() > 0));\n    }\n}`, "used>0:true max>0:true", { filename: "MemoryMxSummary.java" }),
+      code(`import java.lang.management.*;\n\npublic class MemoryMxSummary {\n    public static void main(String[] args) {\n        MemoryUsage heap = ManagementFactory.getMemoryMXBean().getHeapMemoryUsage();\n        System.out.println("committed>0:" + (heap.getCommitted() > 0) + " max>0:" + (heap.getMax() > 0));\n    }\n}`, "committed>0:true max>0:true", { filename: "MemoryMxSummary.java" }),
     ),
   ],
   mistakes: [
