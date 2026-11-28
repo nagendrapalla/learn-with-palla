@@ -135,26 +135,30 @@ function Recap({ items }) {
   );
 }
 
+const KIND_NAMES = { setup: "Start here", overview: "Module overview", review: "Module review", interview: "Interview questions" };
+
 function Next({ preview, lesson }) {
   const course = getCourse(lesson.courseSlug);
-  const entry = preview.id ? course?.byId.get(preview.id) : course?.byNumber.get(preview.day);
-  const title = entry?.title || preview.title;
+  // "Day 5", "Lesson 3", or a page type such as "Module review".
+  const nameOf = (item) => KIND_NAMES[item.kind] || `${course?.unit || "Lesson"} ${item.number}`;
   const index = course ? course.pages.findIndex((item) => item.id === lesson.lessonId) : -1;
   const previous = index > 0 ? course.pages[index - 1] : null;
-  if (!preview) {
-    // The last page published so far: only a way back.
-    return previous ? (
-      <aside className="art-next" aria-label="Previous lesson">
-        <Link className="art-prev" to={lessonPath(previous)}>← Previous: {previous.title}</Link>
-      </aside>
-    ) : null;
-  }
+  const previousLink = previous ? (
+    <Link className="art-prev" to={lessonPath(previous)}>← Previous: {KIND_NAMES[previous.kind] ? "" : `${nameOf(previous)}, `}{previous.title}</Link>
+  ) : null;
+
+  // The last page published so far has nothing after it: only a way back.
+  if (!preview) return previousLink ? <aside className="art-next" aria-label="Previous lesson">{previousLink}</aside> : null;
+
+  const entry = preview.id ? course?.byId.get(preview.id) : course?.byNumber.get(preview.day);
+  const title = entry?.title || preview.title;
+  const label = preview.label || (entry ? nameOf(entry) : `${course?.unit || "Lesson"} ${preview.day}`);
   return (
     <aside className="art-next" aria-label="Next lesson">
-      <span className="art-eyebrow">Next{preview.label ? ` · ${preview.label}` : ` · ${course?.unit || "Lesson"} ${preview.day}`}</span>
+      <span className="art-eyebrow">Next · {label}</span>
       {entry ? <Link to={lessonPath(entry)}>{title}</Link> : <strong>{title}</strong>}
       <p>{preview.connection}</p>
-      {previous ? <Link className="art-prev" to={lessonPath(previous)}>← Previous: {previous.kind === "setup" ? "" : `${course.unit} ${previous.number}, `}{previous.title}</Link> : null}
+      {previousLink}
     </aside>
   );
 }
