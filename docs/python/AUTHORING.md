@@ -22,6 +22,13 @@ publishing, because progress is saved against it).
 
 `npm run dev` and open `/__blocks` to see every block on one page (development only).
 
+## Links
+
+Write an external link inside any text as `[label](https://address)`. It becomes a link that opens in a new
+tab (`target="_blank"`, `rel="noopener noreferrer"`, with a small arrow and a hidden "opens in a new tab"
+note for screen readers). Only `http` and `https` addresses are turned into links. References take an
+optional `url`, which links the title under "Further reading". Crawler summaries drop the link markup.
+
 ## Checking a page
 
 - `npm run verify:python` runs every snippet, solution, REPL transcript, trace and pack test on each Python

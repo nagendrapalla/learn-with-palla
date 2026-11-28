@@ -8,6 +8,7 @@ import { ShareLinks } from "../components/Share.jsx";
 import { LessonContext } from "./context.js";
 import { FIGURES, SceneFigure } from "./article/figures.jsx";
 import { pythonBlocks } from "./article/pyblocks.jsx";
+import { ExternalLink, Rich } from "./article/rich.jsx";
 import { lessonActions, useLessonState } from "./lessonState.js";
 import { outlineActions, scrollToSection, useOutline } from "./nav.js";
 import "./engine.css";
@@ -18,10 +19,10 @@ import "./article.css";
 // progress tracking as every other lesson; only the presentation and the set of blocks differ.
 
 const endsSentence = (text) => /[.?!”"')]$/.test(text);
-const Entry = ({ item }) => (typeof item === "string" ? item : <><b>{endsSentence(item.title) ? item.title : `${item.title}.`}</b> {item.text}</>);
+const Entry = ({ item }) => (typeof item === "string" ? <Rich text={item} /> : <><b>{endsSentence(item.title) ? item.title : `${item.title}.`}</b> <Rich text={item.text} /></>);
 
 const BLOCKS = {
-  p: ({ block }) => <p className={block.lead ? "is-lead" : undefined}>{block.text}</p>,
+  p: ({ block }) => <p className={block.lead ? "is-lead" : undefined}><Rich text={block.text} /></p>,
   h3: ({ block }) => <h3>{block.text}</h3>,
   list: ({ block }) => {
     const Tag = block.style === "numbered" ? "ol" : "ul";
@@ -33,13 +34,13 @@ const BLOCKS = {
   },
   quote: ({ block }) => (
     <blockquote className="art-quote">
-      <p><b>{block.term}.</b> {block.text}</p>
+      <p><b>{block.term}.</b> <Rich text={block.text} /></p>
       {block.note ? <small>{block.note}</small> : null}
     </blockquote>
   ),
   aside: ({ block }) => (
     <aside className={`art-aside${block.tone ? ` is-${block.tone}` : ""}`}>
-      <p>{block.title ? <b>{block.title}. </b> : null}{block.text}</p>
+      <p>{block.title ? <b>{block.title}. </b> : null}<Rich text={block.text} /></p>
     </aside>
   ),
   figure: ({ block }) => {
@@ -57,7 +58,7 @@ const BLOCKS = {
       {block.columns.map((column) => (
         <div key={column.title}>
           <h4>{column.title}</h4>
-          <ul className={`art-list is-${column.style}`}>{column.items.map((item) => <li key={item}>{item}</li>)}</ul>
+          <ul className={`art-list is-${column.style}`}>{column.items.map((item) => <li key={item}><Rich text={item} /></li>)}</ul>
         </div>
       ))}
     </div>
@@ -79,7 +80,7 @@ const BLOCKS = {
     <section className="art-case" aria-label={block.label}>
       <span className="art-case-label">{block.label}</span>
       <h3>{block.title}</h3>
-      {block.text.map((text) => <p key={text}>{text}</p>)}
+      {block.text.map((text) => <p key={text}><Rich text={text} /></p>)}
       <p className="art-case-take"><b>What to take from it.</b> {block.takeaway}</p>
     </section>
   ),
@@ -97,7 +98,7 @@ const BLOCKS = {
             <tr key={row.label}>
               <th scope="row">{row.label}</th>
               {row.cells.map((cell, i) => (
-                <td key={i}>{typeof cell === "string" ? cell : <><b>{cell.tag}.</b> {cell.text}</>}</td>
+                <td key={i}>{typeof cell === "string" ? <Rich text={cell} /> : <><b>{cell.tag}.</b> <Rich text={cell.text} /></>}</td>
               ))}
             </tr>
           ))}
@@ -159,7 +160,7 @@ function Sources({ sections }) {
       <h4>Further reading</h4>
       <ul>
         {items.map((r) => (
-          <li key={r.title}>{r.title}, {r.author}{r.year ? `, ${r.year}` : ""}.{r.note ? ` ${r.note}` : ""}</li>
+          <li key={r.title}>{r.url ? <ExternalLink href={r.url}>{r.title}</ExternalLink> : r.title}, {r.author}{r.year ? `, ${r.year}` : ""}.{r.note ? ` ${r.note}` : ""}</li>
         ))}
       </ul>
     </div>

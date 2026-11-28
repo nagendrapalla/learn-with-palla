@@ -17,7 +17,7 @@ export default makePythonPage({
     "Every lesson in this course ends with practice you do on your own computer. This page gets you ready: install Python, check that it works, and run a file you wrote yourself.",
   minutes: 15,
   objectives: [
-    "Install Python on Windows, macOS or Linux",
+    "Install Python with uv, or with the installer, on Windows, macOS or Linux",
     "Check which version of Python you have",
     "Create a file, run it from the terminal and read its output",
     "Open the interactive prompt and leave it again",
@@ -42,14 +42,41 @@ export default makePythonPage({
       id: "install",
       short: "Install",
       title: "Install Python",
-      minutes: 4,
+      minutes: 5,
       blocks: [
-        { type: "p", text: "Choose your system. The page remembers your choice, so the other system-specific steps on this page switch with it." },
+        { type: "p", text: "There are two ways to get Python. We recommend uv, a free tool that installs Python for you and works the same way on Windows, macOS and Linux. If you would rather download an installer and click through it, the manual route is further down. Either one is fine, so pick one and carry on." },
+        { type: "h3", text: "Recommended: install Python with uv" },
+        { type: "p", text: "[uv](https://docs.astral.sh/uv/) is a command-line tool from Astral that downloads and manages Python versions and runs your files with them. You can keep several Python versions side by side, and one you no longer want is easy to remove. You do not need Python installed before you start, because uv fetches it." },
+        { type: "p", text: "Step one is to install uv itself. Open a terminal (search for Terminal or PowerShell in the Start menu on Windows, Terminal on macOS and Linux) and run the line for your system." },
         { type: "os", tabs: [
           { os: "windows", blocks: [
-            { type: "p", text: "On Windows, Python is installed with the Python install manager. It is the tool the Python documentation recommends, and it gives you the python and py commands." },
+            { type: "code", lang: "bash", code: 'powershell -ExecutionPolicy ByPass -c "irm https://astral.sh/uv/install.ps1 | iex"', verify: false, reason: "Downloads and installs software." },
+            { type: "p", text: "That downloads uv’s [installer script](https://astral.sh/uv/install.ps1) and runs it. If you prefer a package manager, WinGet does the same job:" },
+            { type: "code", lang: "bash", code: "winget install --id=astral-sh.uv -e", verify: false, reason: "Installs software." },
+          ] },
+          { os: "macos", blocks: [
+            { type: "code", lang: "bash", code: "curl -LsSf https://astral.sh/uv/install.sh | sh", verify: false, reason: "Downloads and installs software." },
+            { type: "p", text: "That downloads uv’s [installer script](https://astral.sh/uv/install.sh) and runs it. If you use [Homebrew](https://brew.sh), brew install uv does the same job." },
+          ] },
+          { os: "linux", blocks: [
+            { type: "code", lang: "bash", code: "curl -LsSf https://astral.sh/uv/install.sh | sh", verify: false, reason: "Downloads and installs software." },
+            { type: "p", text: "That downloads uv’s [installer script](https://astral.sh/uv/install.sh) and runs it. If curl is not installed, wget works too: wget -qO- https://astral.sh/uv/install.sh | sh" },
+          ] },
+        ] },
+        { type: "aside", title: "A word of care", text: "These commands download a script and run it straight away. That is the documented way to install uv, and it is worth knowing what it means. You can read the script first by opening the address above in your browser, or by piping it to less (more in PowerShell) instead of running it. The installer also adds uv to your PATH, so open a new terminal window afterwards. The [uv installation guide](https://docs.astral.sh/uv/getting-started/installation/) lists every other way to install it." },
+        { type: "p", text: "Step two is to ask uv for Python. The first line installs the latest version. The second installs one you name. The third lists what is available and what you already have." },
+        { type: "code", lang: "bash", code: "uv python install\nuv python install 3.12\nuv python list", verify: false, reason: "Downloads Python." },
+        { type: "p", text: "uv gets its Python builds from a project called [python-build-standalone](https://github.com/astral-sh/python-build-standalone), because Python itself does not publish ready-made binaries for every system. You do not need to manage them yourself. uv also fetches a version on its own whenever one is needed, so even this step is often optional." },
+        { type: "p", text: "Step three is to run a file. uv finds a suitable Python and uses it, so you put uv run in front of the file name on every system. You will try it in the sections below." },
+        { type: "code", lang: "bash", code: "uv run hello.py", verify: false, reason: "Same program as hello.py below, which is checked." },
+        { type: "aside", tone: "warn", title: "Typing python after a uv install", text: "By default, uv puts only a version-numbered command on your PATH, for example python3.15, not plain python or python3. Use uv run, or the numbered command. uv can also add python and python3 with uv python install --default, but its [documentation](https://docs.astral.sh/uv/guides/install-python/) marks that option as experimental, so this course does not rely on it." },
+        { type: "h3", text: "Or: install Python yourself, with the installer" },
+        { type: "p", text: "You can also download Python’s own installer file from [python.org](https://www.python.org/downloads/) and run it, or install it from your system’s package manager. The steps differ by system, so choose yours. The page remembers your choice, so the other system-specific steps on this page switch with it." },
+        { type: "os", tabs: [
+          { os: "windows", blocks: [
+            { type: "p", text: "On Windows, Python is installed with the Python install manager. It is the tool the [Python documentation for Windows](https://docs.python.org/3/using/windows.html) recommends, and it gives you the python and py commands." },
             { type: "list", style: "numbered", items: [
-              "Open python.org/downloads, or search for Python in the Microsoft Store. The two give you the same program.",
+              "Download the installer from [python.org/downloads](https://www.python.org/downloads/), or get Python from the [Microsoft Store](https://apps.microsoft.com/detail/9NQ7512CXL7T). The two give you the same program.",
               "From python.org, double-click the file you downloaded and choose Install. From the Store, press Install.",
               "Open a terminal (search for Terminal or PowerShell in the Start menu) and type the command below.",
             ] },
@@ -58,7 +85,7 @@ export default makePythonPage({
             { type: "p", text: "The first time you install a version, the manager may offer to add a folder to your PATH. You can say no and keep using py. Adding it also makes commands that include the version number, such as python3.15, available." },
           ] },
           { os: "macos", blocks: [
-            { type: "p", text: "On macOS, use the installer from python.org. It is a single package that works on Apple Silicon and Intel Macs." },
+            { type: "p", text: "On macOS, use the installer from [python.org](https://www.python.org/downloads/). It is a single package (a .pkg file) that works on Apple Silicon and Intel Macs. The [Python documentation for macOS](https://docs.python.org/3/using/mac.html) describes it." },
             { type: "list", style: "numbered", items: [
               "Download the macOS installer from python.org/downloads and open it.",
               "Click through the introduction, licence and installation type steps, then Install. You will be asked for your administrator password.",
@@ -68,37 +95,11 @@ export default makePythonPage({
             { type: "aside", title: "About the Python that is already on your Mac", text: "macOS can have a python3 of its own, installed with Apple’s developer tools. Leave it alone: other software relies on it. Once you install from python.org, the python3 in your terminal normally comes from the new install. The next section shows how to check." },
           ] },
           { os: "linux", blocks: [
-            { type: "p", text: "Most Linux distributions come with Python already installed, and every other one has it as a package. Check first, as shown in the next section. If python3 is missing, install it with your package manager." },
+            { type: "p", text: "Most Linux distributions come with Python already installed, and every other one has it as a package (see [Python on Unix platforms](https://docs.python.org/3/using/unix.html)). Check first, as shown in the next section. If python3 is missing, install it with your package manager." },
             { type: "code", lang: "bash", code: "# Debian, Ubuntu and similar\nsudo apt update\nsudo apt install python3\n\n# Fedora, RHEL and similar\nsudo dnf install python3", verify: false, reason: "Installs system packages." },
-            { type: "p", text: "If your distribution ships a Python older than 3.11, install a newer one from python.org or with your distribution’s tools, as the official documentation describes. Do not remove the Python that came with the system, because parts of the system depend on it." },
+            { type: "p", text: "If your distribution ships a Python older than 3.11, install a newer one with uv (above), from [python.org](https://www.python.org/downloads/), or with your distribution’s tools. Do not remove the Python that came with the system, because parts of the system depend on it." },
           ] },
         ] },
-
-        { type: "h3", text: "Another way: install Python with uv" },
-        { type: "p", text: "uv is a free command-line tool from Astral that downloads and manages Python versions for you, and runs your files with them. It works the same way on every system, you can keep several Python versions side by side, and a version you no longer want is easy to remove. Many developers use it as their everyday Python tool. If the steps above worked, you do not need it yet. If they did not, or you like the idea, here is the route." },
-        { type: "p", text: "Step one is to install uv itself. Use the line for your system." },
-        { type: "os", tabs: [
-          { os: "windows", blocks: [
-            { type: "code", lang: "bash", code: 'powershell -ExecutionPolicy ByPass -c "irm https://astral.sh/uv/install.ps1 | iex"', verify: false, reason: "Downloads and installs software." },
-            { type: "p", text: "That downloads uv’s installer script and runs it. If you would rather use a package manager, winget does the same job:" },
-            { type: "code", lang: "bash", code: "winget install --id=astral-sh.uv -e", verify: false, reason: "Installs software." },
-          ] },
-          { os: "macos", blocks: [
-            { type: "code", lang: "bash", code: "curl -LsSf https://astral.sh/uv/install.sh | sh", verify: false, reason: "Downloads and installs software." },
-            { type: "p", text: "If you use Homebrew, brew install uv does the same job." },
-          ] },
-          { os: "linux", blocks: [
-            { type: "code", lang: "bash", code: "curl -LsSf https://astral.sh/uv/install.sh | sh", verify: false, reason: "Downloads and installs software." },
-            { type: "p", text: "If curl is not installed, wget works too: wget -qO- https://astral.sh/uv/install.sh | sh" },
-          ] },
-        ] },
-        { type: "aside", title: "A word of care", text: "Those commands download a script and run it straight away. That is the documented way to install uv, and it is worth knowing what it means. You can read the script first by opening the address in your browser or by piping it to less (or more in PowerShell) instead of running it. The installer also adds uv to your PATH, so open a new terminal window afterwards." },
-        { type: "p", text: "Step two is to ask uv for Python. The first line installs the latest version. The second installs one you name. The third lists what is available and what you already have." },
-        { type: "code", lang: "bash", code: "uv python install\nuv python install 3.12\nuv python list", verify: false, reason: "Downloads Python." },
-        { type: "p", text: "uv gets its Python builds from a project called python-build-standalone, because Python itself does not publish ready-made binaries for every system. You do not need to manage them yourself. You will also see that you did not have to install Python before this step: uv fetches a version whenever one is needed." },
-        { type: "p", text: "Step three is to run a file. uv finds a suitable Python and uses it, so you type uv run in front of the file name on every system. You will try this in the next sections." },
-        { type: "code", lang: "bash", code: "uv run hello.py", verify: false, reason: "Same program as hello.py below, which is checked." },
-        { type: "aside", tone: "warn", title: "Typing python after a uv install", text: "By default, uv puts only a version-numbered command on your PATH, for example python3.15, not plain python or python3. Use uv run, or the numbered command. uv can also add python and python3 with uv python install --default, but its documentation marks that option as experimental, so this course does not rely on it." },
       ],
     },
     {
@@ -107,14 +108,14 @@ export default makePythonPage({
       title: "Check that it works",
       minutes: 2,
       blocks: [
-        { type: "p", text: "Ask Python for its version. Use the command for your system: python on Windows (or py), and python3 on macOS and Linux." },
+        { type: "p", text: "Ask Python for its version. If you installed Python with uv, ask uv to run it. It works on every system." },
+        { type: "code", lang: "bash", code: "uv run python --version", output: "Python 3.x.y", outputLabel: "You should see something like", verify: false, reason: "The version number depends on the machine." },
+        { type: "p", text: "If you installed Python with the installer, use the command for your system instead: python on Windows (or py), and python3 on macOS and Linux." },
         { type: "os", tabs: [
           { os: "windows", blocks: [{ type: "code", lang: "bash", code: "python --version", output: "Python 3.x.y", outputLabel: "You should see something like", verify: false, reason: "The version number depends on the machine." }] },
           { os: "macos", blocks: [{ type: "code", lang: "bash", code: "python3 --version", output: "Python 3.x.y", outputLabel: "You should see something like", verify: false, reason: "The version number depends on the machine." }] },
           { os: "linux", blocks: [{ type: "code", lang: "bash", code: "python3 --version", output: "Python 3.x.y", outputLabel: "You should see something like", verify: false, reason: "The version number depends on the machine." }] },
         ] },
-        { type: "p", text: "If you installed Python with uv, ask uv to run it instead. It works on every system." },
-        { type: "code", lang: "bash", code: "uv run python --version", output: "Python 3.x.y", outputLabel: "You should see something like", verify: false, reason: "The version number depends on the machine." },
         { type: "p", text: "The numbers after the 3 will differ. What matters is the first two: 3.12 or higher is ideal, and 3.11 will do. If you see 3.10 or lower, install a newer version before you go on." },
         { type: "p", text: "Prefer to let Python answer the question? Start Python, paste the line below, and press Enter." },
         { type: "code", lang: "repl", code: ">>> import sys\n>>> sys.version_info >= (3, 11)\nTrue", note: "True means your Python is new enough. False means it is older than 3.11." },
@@ -128,8 +129,8 @@ export default makePythonPage({
       blocks: [
         { type: "p", text: "Python files are plain text, so any text editor can write them. A code editor adds colour, indentation help and a built-in terminal, which makes learning easier. Any of these is a fine choice, and you can change your mind later." },
         { type: "list", items: [
-          { title: "Visual Studio Code", text: "A free, popular editor. Install it, then add the Python extension from the Extensions panel. It has a terminal inside, so you can write and run in one window." },
-          { title: "IDLE", text: "A small editor that is part of Python on many systems. Nothing else to install, and it has its own prompt and a Run command." },
+          { title: "Visual Studio Code", text: "A free, popular editor ([download](https://code.visualstudio.com/)). Install it, then add the [Python extension](https://marketplace.visualstudio.com/items?itemName=ms-python.python) from the Extensions panel. It has a terminal inside, so you can write and run in one window." },
+          { title: "IDLE", text: "A small editor that is part of Python on many systems ([IDLE documentation](https://docs.python.org/3/library/idle.html)). Nothing else to install, and it has its own prompt and a Run command." },
           { title: "Any editor you already like", text: "If it can save a file with a .py ending, it works. Run the file from a terminal as shown below." },
         ] },
         { type: "aside", title: "One habit worth starting now", text: "Make a folder for this course, for example python-practice, and keep every file you write inside it. You will open a terminal in that folder to run your files." },
@@ -143,13 +144,14 @@ export default makePythonPage({
       blocks: [
         { type: "p", text: "In your python-practice folder, create a file called hello.py containing one line." },
         { type: "code", filename: "hello.py", code: hello, output: "Hello, Python!" },
-        { type: "p", text: "Open a terminal in that folder, then run the file with the command for your system." },
+        { type: "p", text: "Open a terminal in that folder. With uv, the command is the same on every system:" },
+        { type: "code", lang: "bash", code: "uv run hello.py", verify: false, reason: "Same program as hello.py above, which is checked." },
+        { type: "p", text: "If you installed Python with the installer, run the file with the command for your system instead." },
         { type: "os", tabs: [
           { os: "windows", blocks: [{ type: "code", lang: "bash", code: "python hello.py", verify: false, reason: "Same program as hello.py above, which is checked." }] },
           { os: "macos", blocks: [{ type: "code", lang: "bash", code: "python3 hello.py", verify: false, reason: "Same program as hello.py above, which is checked." }] },
           { os: "linux", blocks: [{ type: "code", lang: "bash", code: "python3 hello.py", verify: false, reason: "Same program as hello.py above, which is checked." }] },
         ] },
-        { type: "p", text: "Installed with uv? Run the file with uv run hello.py on any system, as in the install section." },
         { type: "p", text: "If you see Hello, Python! you have a working setup. The step-through below shows what Python did with a slightly longer file. Press Next to move one line at a time, or Play to watch it run." },
         {
           type: "trace",
@@ -181,6 +183,9 @@ export default makePythonPage({
       minutes: 1,
       blocks: [
         { type: "p", text: "A virtual environment is a private folder of Python packages for one project, so projects cannot disturb each other. You do not need one for the first modules. Module 8 teaches them properly. This is only so you have seen the commands." },
+        { type: "p", text: "With uv, one command creates the environment, in a folder called .venv. uv pip install then adds packages to it. Unlike pip, uv expects you to be inside an environment before it installs packages." },
+        { type: "code", lang: "bash", code: "uv venv", verify: false, reason: "Creates a folder." },
+        { type: "p", text: "The same environment can also be created and activated with Python’s own tools, as follows. Activating works the same way in both cases." },
         { type: "os", tabs: [
           { os: "windows", blocks: [
             { type: "code", lang: "bash", code: "python -m venv .venv\n.venv\\Scripts\\Activate.ps1\ndeactivate", verify: false, reason: "Creates a folder and changes the shell." },
@@ -193,7 +198,6 @@ export default makePythonPage({
             { type: "p", text: "On some distributions, such as Debian and Ubuntu, creating the environment can stop with a message that a package is missing. Install the package the message names (it is usually python3-venv) and run the command again." },
           ] },
         ] },
-        { type: "p", text: "With uv, uv venv creates the same .venv folder in one step, and you activate it the same way. uv pip install then adds packages to it. Unlike pip, uv expects you to be inside an environment before it installs packages." },
         { type: "p", text: "While an environment is active, your prompt starts with its name, and python means the Python inside that environment. Type deactivate to leave it." },
       ],
     },
@@ -271,18 +275,18 @@ export default makePythonPage({
     },
   ],
   takeaways: [
-    "Python runs on your own computer: you install it once and then run files from a terminal.",
-    "Use python on Windows and python3 on macOS and Linux, then check the version with --version.",
-    "uv is an alternative way to install and run Python: uv python install to get a version, uv run file.py to use it.",
+    "Python runs on your own computer. The recommended way to get it is uv: uv python install to fetch a version, uv run file.py to run a file with it.",
+    "You can also install it by hand with the installer from python.org or your system’s package manager.",
+    "After an installer-based install, use python on Windows and python3 on macOS and Linux, and check the version with --version.",
     "A .py file is plain text. python file.py runs it from the top, one line at a time.",
     "The >>> prompt runs one expression at a time and is good for trying ideas. exit() leaves it.",
     "Exercises come with hints, a hidden solution and, for functions, a practice pack with tests.",
   ],
   references: [
-    { title: "Using Python on Windows", author: "Python Software Foundation", note: "The install manager, the py command and troubleshooting." },
-    { title: "Using Python on macOS", author: "Python Software Foundation", note: "The python.org installer and installing certificates." },
-    { title: "Using Python on Unix platforms", author: "Python Software Foundation", note: "Python as a package on Linux." },
-    { title: "uv documentation: installation, installing Python versions and running scripts", author: "Astral", note: "The uv install commands and how uv manages Python." },
-    { title: "venv: creation of virtual environments", author: "Python Software Foundation", note: "How to activate an environment in each shell." },
+    { title: "uv documentation: installation, installing Python versions and running scripts", author: "Astral", url: "https://docs.astral.sh/uv/getting-started/installation/", note: "The uv install commands and how uv manages Python." },
+    { title: "Using Python on Windows", author: "Python Software Foundation", url: "https://docs.python.org/3/using/windows.html", note: "The install manager, the py command and troubleshooting." },
+    { title: "Using Python on macOS", author: "Python Software Foundation", url: "https://docs.python.org/3/using/mac.html", note: "The python.org installer and installing certificates." },
+    { title: "Using Python on Unix platforms", author: "Python Software Foundation", url: "https://docs.python.org/3/using/unix.html", note: "Python as a package on Linux." },
+    { title: "venv: creation of virtual environments", author: "Python Software Foundation", url: "https://docs.python.org/3/library/venv.html", note: "How to activate an environment in each shell." },
   ],
 });

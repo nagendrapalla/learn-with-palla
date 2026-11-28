@@ -2,6 +2,7 @@ import { useContext, useEffect, useRef, useState, useSyncExternalStore } from "r
 import { copyableText, highlight } from "../../lib/highlight.js";
 import { LessonContext } from "../context.js";
 import { lessonActions, useLessonState } from "../lessonState.js";
+import { Rich } from "./rich.jsx";
 import "./python.css";
 
 // Blocks for hands-on, code-heavy lessons (the Python course). They plug into the article layout:
@@ -78,7 +79,7 @@ export function CodeBlock({ block }) {
           <pre tabIndex={0}>{block.output}</pre>
         </div>
       ) : null}
-      {block.note ? <p className="py-code-note">{block.note}</p> : null}
+      {block.note ? <p className="py-code-note"><Rich text={block.note} /></p> : null}
     </figure>
   );
 }
@@ -107,7 +108,7 @@ export function ExerciseBlock({ block }) {
         <span className="py-ex-n">Exercise {block.n}{block.total ? ` of ${block.total}` : ""}</span>
       </header>
       <h3 id={`ex-${block.id}`}>{block.title}</h3>
-      <p>{block.prompt}</p>
+      <p><Rich text={block.prompt} /></p>
       {block.code ? <CodeBlock block={{ code: block.code, lang: block.lang || "python", filename: block.filename }} /> : null}
       {block.expected !== undefined ? (
         <figure className="py-code py-code-out">
@@ -120,7 +121,7 @@ export function ExerciseBlock({ block }) {
       {hints.length ? (
         <div className="py-hints">
           {hints.slice(0, shown).map((hint, i) => (
-            <p key={hint}><b>Hint {i + 1}.</b> {hint}</p>
+            <p key={hint}><b>Hint {i + 1}.</b> <Rich text={hint} /></p>
           ))}
           {shown < hints.length ? (
             <button type="button" className="py-link" onClick={() => setShown(shown + 1)}>
@@ -134,7 +135,7 @@ export function ExerciseBlock({ block }) {
           <summary>Show the solution</summary>
           <p className="py-solution-warn">Try it yourself first. Looking after a real attempt teaches more than looking first.</p>
           <CodeBlock block={{ code: block.solution.code, lang: block.lang || "python", filename: block.solution.filename || block.filename, output: block.solution.output }} />
-          {block.solution.explanation ? <p>{block.solution.explanation}</p> : null}
+          {block.solution.explanation ? <p><Rich text={block.solution.explanation} /></p> : null}
         </details>
       ) : null}
       <label className="py-solved">
@@ -254,7 +255,7 @@ export function QaBlock({ block, Blocks }) {
             {item.level ? <small>{LEVELS[item.level] || item.level}</small> : null}
           </summary>
           <div className="py-qa-body">
-            {(Array.isArray(item.a) ? item.a : [item.a]).map((text) => <p key={text}>{text}</p>)}
+            {(Array.isArray(item.a) ? item.a : [item.a]).map((text) => <p key={text}><Rich text={text} /></p>)}
             {item.code ? <CodeBlock block={item.code} /> : null}
             {item.blocks ? <Blocks blocks={item.blocks} /> : null}
           </div>
@@ -271,24 +272,24 @@ export function ProjectBlock({ block }) {
     <section className="py-project" aria-label={block.title}>
       <span className="py-project-label">Project</span>
       <h3>{block.title}</h3>
-      <p>{block.goal}</p>
+      <p><Rich text={block.goal} /></p>
       {block.requirements?.length ? (
         <>
           <h4>What it should do</h4>
-          <ul className="art-list is-check">{block.requirements.map((r) => <li key={r}>{r}</li>)}</ul>
+          <ul className="art-list is-check">{block.requirements.map((r) => <li key={r}><Rich text={r} /></li>)}</ul>
         </>
       ) : null}
       {block.steps?.length ? (
         <>
           <h4>Build it in steps</h4>
-          <ol className="art-list is-numbered">{block.steps.map((s) => <li key={s}>{s}</li>)}</ol>
+          <ol className="art-list is-numbered">{block.steps.map((s) => <li key={s}><Rich text={s} /></li>)}</ol>
         </>
       ) : null}
       {block.starter ? <CodeBlock block={block.starter} /> : null}
       {block.stretch?.length ? (
         <>
           <h4>Stretch goals</h4>
-          <ul className="art-list is-bullets">{block.stretch.map((s) => <li key={s}>{s}</li>)}</ul>
+          <ul className="art-list is-bullets">{block.stretch.map((s) => <li key={s}><Rich text={s} /></li>)}</ul>
         </>
       ) : null}
       {block.solution ? (
@@ -296,7 +297,7 @@ export function ProjectBlock({ block }) {
           <summary>Show a sample solution</summary>
           <p className="py-solution-warn">Build your own version first. There is more than one good answer.</p>
           <CodeBlock block={block.solution} />
-          {block.solutionNote ? <p>{block.solutionNote}</p> : null}
+          {block.solutionNote ? <p><Rich text={block.solutionNote} /></p> : null}
         </details>
       ) : null}
     </section>
@@ -310,7 +311,7 @@ export function PackBlock({ block }) {
     <aside className="py-pack">
       <div>
         <b>{block.title}</b>
-        <p>{block.text}</p>
+        <p><Rich text={block.text} /></p>
       </div>
       <a className="eng-btn" href={`/practice/${block.slug}.zip`} download>Download the practice pack</a>
     </aside>

@@ -8,7 +8,7 @@ import { aboutSeo, courseSeo, coursesSeo, homeSeo, lessonSeo, privacySeo, search
 const content = import.meta.glob(["../content/architecture/day-*.js", "../content/python/*.js"], { eager: true });
 const contentFor = (course, item) => content[`../content/${course.contentDir}/${course.contentFile(item)}.js`]?.default;
 
-const esc = (text = "") => String(text).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
+const esc = (text = "") => String(text).replace(/\[([^\]]+)\]\(https?:\/\/[^\s)]+\)/g, "$1").replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
 const link = (path, label) => `<a href="${esc(path)}">${esc(label)}</a>`;
 const list = (items) => `<ul>${items.map((item) => `<li>${item}</li>`).join("")}</ul>`;
 
