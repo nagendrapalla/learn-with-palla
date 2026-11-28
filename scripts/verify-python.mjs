@@ -1,6 +1,7 @@
 // Runs every piece of Python in the course on a real interpreter and checks it does what the lesson says.
 //   node scripts/verify-python.mjs                         every python3 / python3.NN found on this machine
 //   node scripts/verify-python.mjs --python python3.13     only that interpreter (repeatable)
+//   node scripts/verify-python.mjs --only m11              only the pages whose id starts with m11
 //
 // What is checked, for each page in src/content/python:
 //   - a code block with an `output` runs (with `stdin` and `args` if it has them) and prints exactly that
@@ -26,7 +27,11 @@ if (!pythons.length) {
   console.error("No Python interpreter found. Install Python, or pass --python <command>.");
   process.exit(1);
 }
-const pages = await loadPages();
+const allPages = await loadPages();
+// --only m11 checks just the pages whose id starts with m11 (the catalog checks still look at every page).
+const onlyAt = process.argv.indexOf("--only");
+const only = onlyAt >= 0 ? process.argv[onlyAt + 1] : "";
+const pages = only ? allPages.filter((page) => page.id.startsWith(only)) : allPages;
 const problems = [];
 let checks = 0;
 let skipped = 0;
@@ -70,7 +75,7 @@ function checkRepl(python, where, { code, files }) {
 // Every page must be listed in src/data/courses/python.json with the same title and kind (and the other way round).
 const roadmap = JSON.parse(fs.readFileSync(path.resolve("src/data/courses/python.json"), "utf8"));
 const listed = new Map([...roadmap.start.items, ...roadmap.levels.flatMap((level) => level.modules.flatMap((module) => module.items || []))].map((item) => [item.id, item]));
-for (const { id, lesson } of pages) {
+for (const { id, lesson } of allPages) {
   const item = listed.get(id);
   if (!item) problems.push(`${id}: not listed in src/data/courses/python.json`);
   else {
@@ -78,7 +83,7 @@ for (const { id, lesson } of pages) {
     if ((item.kind || "lesson") !== lesson.kind) problems.push(`${id}: kind ${lesson.kind} differs from python.json ${item.kind}`);
   }
 }
-const have = new Set(pages.map((page) => page.id));
+const have = new Set(allPages.map((page) => page.id));
 listed.forEach((item, id) => item.published && !have.has(id) && problems.push(`${id}: published in python.json but has no page`));
 
 for (const { id, lesson } of pages) {
