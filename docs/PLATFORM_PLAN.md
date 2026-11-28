@@ -252,9 +252,20 @@ zip packs), which any host can serve. Only these pieces are host-specific:
 **The move.** Start it at the "start preparing" tripwire in section 5, and finish it before the "fail"
 tripwire, so it is never done in a hurry.
 
-1. Choose the AWS hosting shape. The usual pattern for a static site is files in S3 served through CloudFront.
-   AWS Amplify Hosting is a managed alternative. Decide when the move starts, and check limits, features and
-   pricing against AWS's current documentation then. No figures are assumed here.
+1. **The AWS hosting shape is decided: a private S3 bucket served through CloudFront.** The bucket holds the
+   `dist` folder and only CloudFront can read it (Origin Access Control). CloudFront provides HTTPS on
+   `learnwithpalla.in` with an AWS certificate, the response headers policy, a small function for clean URLs,
+   and a custom 404 page that returns a real 404 status. A GitHub Actions job builds the site, syncs `dist` to
+   the bucket and clears the CloudFront cache. AWS Amplify Hosting is a managed way to get the same
+   arrangement, and can be used instead if it is simpler at the time. Check limits, features and pricing
+   against AWS's current documentation when the move starts. No figures are assumed here.
+
+   *Why not S3 alone:* the S3 website address serves plain HTTP only, cannot set the security headers, and
+   does not map `/about` to `about/index.html`. *Why not EC2:* it needs patching, certificate renewal and
+   monitoring by hand, is a single point of failure, has no CDN, and costs money while idle. A static site
+   gains nothing from it. EC2 (or a container service) becomes the right choice only if the portal later adds a
+   backend, such as accounts (D3). Then the backend runs there and the static files stay on S3 and
+   CloudFront.
 2. Work out what Cloudflare did that AWS must now do: HTTPS and the certificate for `learnwithpalla.in`, the
    response headers and content security policy, the redirects, clean URLs (so `/about` serves
    `about/index.html`), a real 404 status, the cache rules, deploying from GitHub, a way to preview a change,
@@ -349,7 +360,7 @@ and they remove the most common reason a beginner gives up.
 
 | # | Decision | Recommendation |
 | --- | --- | --- |
-| D1 | **Hosting plan.** *Decided by the author:* stay on Cloudflare's free plan while it supports the site, then move to AWS. The paid Cloudflare plan is not used | Follow W10: make the rules host-neutral and add the live-site smoke test now, start the move at 12,000 files, finish before 18,000. Still to confirm: where the domain's DNS is managed and who owns the AWS account |
+| D1 | **Hosting plan.** *Decided by the author:* stay on Cloudflare's free plan while it supports the site, then move to AWS, using S3 and CloudFront. The paid Cloudflare plan is not used | Follow W10: make the rules host-neutral and add the live-site smoke test now, start the move at 12,000 files, finish before 18,000. Still to confirm: where the domain's DNS is managed and who owns the AWS account |
 | D2 | **Which catalogue gaps in section 7 to adopt**, and when | Adopt Git and GitHub, Linux and the command line, and HTML and CSS now as Focused courses and recommended prerequisites. Decide the rest as each phase starts |
 | D3 | **Accounts.** None, or optional accounts for syncing progress | None for now. Build export and import (W4) first and look at what learners do before adding any server |
 | D4 | **In-browser code running.** None, or a browser-side runner for JavaScript, SQL and Python | Add JavaScript and SQL, which are small and need no server. Add Python for the early levels only after measuring the bundle cost. Keep Java and frameworks on the learner's own machine |
