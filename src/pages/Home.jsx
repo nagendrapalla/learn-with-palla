@@ -1,18 +1,7 @@
 import { Link } from "react-router-dom";
 import { Icon } from "../components/Icons.jsx";
 import { CourseCard, ProgressBar, UpcomingCard } from "../components/Course.jsx";
-import {
-  COURSE,
-  COURSE_PATH,
-  TOTAL_DAYS,
-  lessonByDay,
-  lessonPath,
-  lessons,
-  newsletterUrl,
-  publishedCount,
-  upcomingCourses,
-  weeks,
-} from "../lib/curriculum.js";
+import { LIVE_COURSES, getCourse, lessonPath, newsletterUrl, upcomingCourses } from "../lib/curriculum.js";
 import { useProgress } from "../lib/progress.js";
 import { homeSeo } from "../lib/seo.js";
 import { useSeo } from "../lib/useSeo.js";
@@ -60,9 +49,12 @@ const faqs = [
 
 export default function Home() {
   useSeo(homeSeo());
-  const progress = useProgress();
+  const COURSE = getCourse("software-architecture");
+  const { lessons, groups: weeks, totalLessons: TOTAL_DAYS } = COURSE;
+  const publishedCount = lessons.length;
+  const progress = useProgress(COURSE.slug);
   const latest = lessons[lessons.length - 1];
-  const resumeLesson = lessonByDay.get(progress.resume);
+  const resumeLesson = progress.resume;
 
   return (
     <main>
@@ -80,10 +72,10 @@ export default function Home() {
               behind great software. Free for anyone, at your own pace.
             </p>
             <div className="hero-actions">
-              <Link className="btn btn-primary btn-lg" to={lessonPath(progress.resume)}>
+              <Link className="btn btn-primary btn-lg" to={progress.resumePath}>
                 {progress.started ? "Continue learning" : "Start learning free"} <Icon name="arrow" />
               </Link>
-              <Link className="btn btn-outline-light btn-lg" to={COURSE_PATH}>
+              <Link className="btn btn-outline-light btn-lg" to={COURSE.path}>
                 View curriculum
               </Link>
             </div>
@@ -98,10 +90,10 @@ export default function Home() {
               <span className="packet" />
             </div>
             <div className="hero-card-body">
-              <span className="card-kicker">Latest lesson · Day {latest.day}</span>
+              <span className="card-kicker">Latest lesson · Day {latest.number}</span>
               <h2>{latest.title}</h2>
               <p>{latest.topic}</p>
-              <Link className="text-link-light" to={lessonPath(latest.day)}>
+              <Link className="text-link-light" to={lessonPath(latest)}>
                 Open this lesson <Icon name="arrow" />
               </Link>
             </div>
@@ -123,7 +115,7 @@ export default function Home() {
             <div className="resume-strip">
               <div className="resume-copy">
                 <span className="kicker">Pick up where you left off</span>
-                <strong>Day {resumeLesson.day}: {resumeLesson.title}</strong>
+                <strong>Day {resumeLesson.number}: {resumeLesson.title}</strong>
               </div>
               <div className="resume-progress">
                 <ProgressBar
@@ -132,7 +124,7 @@ export default function Home() {
                 />
                 <small>{progress.done} of {progress.total} complete</small>
               </div>
-              <Link className="btn btn-primary" to={lessonPath(resumeLesson.day)}>
+              <Link className="btn btn-primary" to={lessonPath(resumeLesson)}>
                 Resume <Icon name="arrow" />
               </Link>
             </div>
@@ -151,7 +143,9 @@ export default function Home() {
               Browse all courses <Icon name="arrow" />
             </Link>
           </div>
-          <CourseCard />
+          {LIVE_COURSES.map((course) => (
+            <CourseCard course={course} key={course.slug} />
+          ))}
           <div className="band-head band-head-sub">
             <div>
               <span className="kicker">More on the way</span>
@@ -182,7 +176,7 @@ export default function Home() {
                 <p className="topic-range">{week.range} · {week.published.length} lessons</p>
                 <ul>
                   {week.published.slice(0, 3).map((lesson) => (
-                    <li key={lesson.day}>{lesson.topic}</li>
+                    <li key={lesson.id}>{lesson.topic}</li>
                   ))}
                 </ul>
               </article>
@@ -244,7 +238,7 @@ export default function Home() {
             <h2 id="faq-heading">Good to know before you start</h2>
             <div className="faq-cta">
               <p>Ready to begin? Day 1 is the best place to start.</p>
-              <Link className="btn btn-primary" to={lessonPath(progress.resume)}>
+              <Link className="btn btn-primary" to={progress.resumePath}>
                 {progress.started ? "Continue learning" : "Start learning free"} <Icon name="arrow" />
               </Link>
             </div>

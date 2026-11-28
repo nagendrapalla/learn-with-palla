@@ -1,23 +1,44 @@
 import { trackEvent } from "./analytics.js";
 import { useMemo, useSyncExternalStore } from "react";
-import { lessons } from "./curriculum.js";
+import { DEFAULT_COURSE, getCourse, lessonPath } from "./curriculum.js";
 
-// Progress = completed days + the last lesson opened, saved only in this browser (no accounts).
-const KEY = "lwp-progress-v1";
+// Progress is saved only in this browser (no accounts), separately for each course:
+// the ids of the finished lessons, and the last lesson opened.
+//
+//   lwp-progress-v2  { courses: { "<course>": { completed: ["1", "2"], last: "2" } }, lastCourse: "<course>" }
+//   lwp-progress-v1  the original format ({ completed: [1, 2], last: 2 }), which only ever held the
+//                    Software Architecture course.
+//
+// Version 1 is read once to fill version 2 and is still kept up to date for the Software Architecture
+// course, so going back to an older copy of the site never loses anyone's progress.
+const KEY = "lwp-progress-v2";
+const LEGACY_KEY = "lwp-progress-v1";
+const LEGACY_COURSE = "software-architecture";
 const listeners = new Set();
 
+const ids = (list) => (Array.isArray(list) ? [...new Set(list.filter((x) => x !== null && x !== undefined).map(String))] : []);
+const blank = () => ({ completed: [], last: null });
+
 function normalize(raw) {
-  return {
-    completed: Array.isArray(raw?.completed)
-      ? [...new Set(raw.completed.filter(Number.isInteger))]
-      : [],
-    last: Number.isInteger(raw?.last) ? raw.last : null,
-  };
+  const courses = {};
+  Object.entries(raw?.courses || {}).forEach(([slug, value]) => {
+    courses[slug] = { completed: ids(value?.completed), last: value?.last == null ? null : String(value.last) };
+  });
+  return { courses, lastCourse: typeof raw?.lastCourse === "string" ? raw.lastCourse : null };
+}
+
+function fromLegacy(raw) {
+  const slot = { completed: ids(raw?.completed), last: Number.isInteger(raw?.last) ? String(raw.last) : null };
+  const started = slot.completed.length > 0 || slot.last !== null;
+  return { courses: started ? { [LEGACY_COURSE]: slot } : {}, lastCourse: slot.last !== null ? LEGACY_COURSE : null };
 }
 
 function readLocal() {
   try {
-    return normalize(JSON.parse(localStorage.getItem(KEY) || "{}"));
+    const current = localStorage.getItem(KEY);
+    if (current) return normalize(JSON.parse(current));
+    const legacy = localStorage.getItem(LEGACY_KEY);
+    return legacy ? fromLegacy(JSON.parse(legacy)) : normalize({});
   } catch {
     return normalize({});
   }
@@ -26,6 +47,15 @@ function readLocal() {
 function writeLocal(next) {
   try {
     localStorage.setItem(KEY, JSON.stringify(next));
+    // Keep the original format current for the Software Architecture course.
+    const slot = next.courses[LEGACY_COURSE] || blank();
+    localStorage.setItem(
+      LEGACY_KEY,
+      JSON.stringify({
+        completed: slot.completed.map(Number).filter(Number.isInteger),
+        last: slot.last !== null && Number.isInteger(Number(slot.last)) ? Number(slot.last) : null,
+      }),
+    );
   } catch {
     // Storage can be blocked (private mode); progress then lasts for this visit only.
   }
@@ -33,9 +63,7 @@ function writeLocal(next) {
 
 let state = readLocal();
 
-function emit() {
-  listeners.forEach((listener) => listener());
-}
+const emit = () => listeners.forEach((listener) => listener());
 
 function write(next) {
   state = next;
@@ -45,62 +73,83 @@ function write(next) {
 
 if (typeof window !== "undefined") {
   window.addEventListener("storage", (event) => {
-    if (event.key === KEY) {
+    if (event.key === KEY || event.key === LEGACY_KEY) {
       state = readLocal();
       emit();
     }
   });
 }
 
-function subscribe(listener) {
+const subscribe = (listener) => {
   listeners.add(listener);
   return () => listeners.delete(listener);
+};
+
+const slotOf = (slug) => state.courses[slug] || blank();
+const withSlot = (slug, change) => ({
+  ...state,
+  courses: { ...state.courses, [slug]: { ...slotOf(slug), ...change } },
+});
+
+function announce(courseSlug, id) {
+  const lesson = getCourse(courseSlug)?.byId.get(String(id));
+  trackEvent("lesson_complete", { lesson_day: lesson?.number ?? String(id), lesson_id: String(id), course: courseSlug });
 }
 
-export function toggleComplete(day) {
-  if (!state.completed.includes(day)) trackEvent("lesson_complete", { lesson_day: day, course: "software-architecture" });
-  const completed = state.completed.includes(day)
-    ? state.completed.filter((item) => item !== day)
-    : [...state.completed, day];
-  write({ ...state, completed });
+export function toggleComplete(courseSlug, id) {
+  const key = String(id);
+  const slot = slotOf(courseSlug);
+  const has = slot.completed.includes(key);
+  if (!has) announce(courseSlug, key);
+  write(withSlot(courseSlug, { completed: has ? slot.completed.filter((item) => item !== key) : [...slot.completed, key] }));
 }
 
-export function setComplete(day, value) {
-  const has = state.completed.includes(day);
+export function setComplete(courseSlug, id, value) {
+  const key = String(id);
+  const slot = slotOf(courseSlug);
+  const has = slot.completed.includes(key);
   if (value === has) return;
-  if (value) trackEvent("lesson_complete", { lesson_day: day, course: "software-architecture" });
-  write({ ...state, completed: value ? [...state.completed, day] : state.completed.filter((item) => item !== day) });
+  if (value) announce(courseSlug, key);
+  write(withSlot(courseSlug, { completed: value ? [...slot.completed, key] : slot.completed.filter((item) => item !== key) }));
 }
 
-export function markVisited(day) {
-  if (state.last !== day) write({ ...state, last: day });
+export function markVisited(courseSlug, id) {
+  const key = String(id);
+  if (slotOf(courseSlug).last === key && state.lastCourse === courseSlug) return;
+  write({ ...withSlot(courseSlug, { last: key }), lastCourse: courseSlug });
 }
 
-export function useProgress() {
+// Progress for one course. With no argument it describes the course the learner was last in, or the
+// Software Architecture course, which is what "Continue learning" in the header follows.
+export function useProgress(courseSlug) {
   const snapshot = useSyncExternalStore(subscribe, () => state);
   return useMemo(() => {
-    const completed = new Set(snapshot.completed);
-    const done = lessons.filter((lesson) => completed.has(lesson.day)).length;
-    const started = done > 0 || snapshot.last !== null;
+    const requested = courseSlug ? getCourse(courseSlug) : null;
+    const remembered = getCourse(snapshot.lastCourse);
+    const course = requested || (remembered?.lessons.length ? remembered : DEFAULT_COURSE);
+    const slot = snapshot.courses[course.slug] || blank();
+    const completed = new Set(slot.completed);
+    const lessons = course.lessons;
+    const done = lessons.filter((lesson) => completed.has(lesson.id)).length;
+    const started = done > 0 || slot.last !== null;
 
     // Where "Continue learning" should go.
-    let resume = 1;
-    if (snapshot.last !== null) {
-      const index = lessons.findIndex((lesson) => lesson.day === snapshot.last);
-      resume =
-        completed.has(snapshot.last) && index >= 0 && index < lessons.length - 1
-          ? lessons[index + 1].day
-          : snapshot.last;
+    let resume = lessons[0] || null;
+    if (slot.last !== null) {
+      const index = lessons.findIndex((lesson) => lesson.id === slot.last);
+      if (index >= 0) resume = completed.has(slot.last) && index < lessons.length - 1 ? lessons[index + 1] : lessons[index];
     }
 
     return {
+      course,
       completed,
       done,
       total: lessons.length,
       percent: lessons.length ? Math.round((done / lessons.length) * 100) : 0,
       started,
       resume,
-      last: snapshot.last,
+      resumePath: resume ? lessonPath(resume) : course.path,
+      last: slot.last,
     };
-  }, [snapshot]);
+  }, [snapshot, courseSlug]);
 }

@@ -1,6 +1,6 @@
 import { useLesson } from "../context.js";
 import { lessonActions, useLessonState } from "../lessonState.js";
-import { lessonByDay } from "../../lib/curriculum.js";
+import { getCourse, lessonPath } from "../../lib/curriculum.js";
 import { Icon } from "./ConceptExplanation.jsx";
 
 export function KeyTakeaways({ items, title = "Key takeaways", compact = false }) {
@@ -32,7 +32,7 @@ export function ReflectionPanel({ block }) {
 export function NextLessonPreview() {
   const { lesson } = useLesson();
   const next = lesson.nextDayPreview;
-  const entry = lessonByDay.get(next.day);
+  const entry = getCourse(lesson.courseSlug)?.byNumber.get(next.day);
   return (
     <aside className="eng-next" aria-label="Next day preview">
       <span className="eng-callout-title">Tomorrow · Day {next.day}</span>

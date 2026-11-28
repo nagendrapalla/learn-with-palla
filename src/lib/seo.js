@@ -4,7 +4,7 @@
 // the same tags into static HTML for every URL (scripts/prerender.mjs), so crawlers and link
 // previews get correct metadata without running JavaScript.
 
-import { COURSE, COURSE_PATH, TOTAL_DAYS, lessonPath, lessons } from "./curriculum.js";
+import { DEFAULT_COURSE, LIVE_COURSES, cardKey, courseOf, lessonPath } from "./curriculum.js";
 
 export const SITE = {
   name: "Learn With Palla",
@@ -67,8 +67,7 @@ export function lessonDescription(introduction = "", topic = "") {
   return text;
 }
 
-const COURSE_DESCRIPTION = "Learn to make better decisions about the systems you build, from architecture fundamentals to distributed systems. A free 60-day course.";
-const person = { "@type": "Person", name: COURSE.author };
+const person = { "@type": "Person", name: DEFAULT_COURSE.author };
 const organization = () => ({
   "@type": "Organization",
   name: SITE.name,
@@ -89,24 +88,24 @@ const breadcrumbs = (trail) => ({
   })),
 });
 
-const courseNode = (full = false) => ({
+const courseNode = (course, full = false) => ({
   "@type": "Course",
-  name: COURSE.title,
-  description: COURSE_DESCRIPTION,
-  url: absoluteUrl(COURSE_PATH),
-  image: absoluteUrl(ogImage(COURSE.slug)),
+  name: course.title,
+  description: course.seoDescription,
+  url: absoluteUrl(course.path),
+  image: absoluteUrl(ogImage(course.slug)),
   inLanguage: "en",
   isAccessibleForFree: true,
   educationalLevel: "Beginner",
-  keywords: "software architecture, system design, domain-driven design, microservices, distributed systems",
+  keywords: course.keywords,
   author: person,
   provider: organization(),
-  offers: { "@type": "Offer", price: "0", priceCurrency: "USD", category: "Free", availability: "https://schema.org/InStock", url: absoluteUrl(COURSE_PATH) },
-  hasCourseInstance: { "@type": "CourseInstance", courseMode: "Online", courseWorkload: "PT13M per lesson" },
+  offers: { "@type": "Offer", price: "0", priceCurrency: "USD", category: "Free", availability: "https://schema.org/InStock", url: absoluteUrl(course.path) },
+  hasCourseInstance: { "@type": "CourseInstance", courseMode: "Online", ...(course.workload ? { courseWorkload: course.workload } : {}) },
   ...(full
     ? {
-        numberOfLessons: lessons.length,
-        hasPart: lessons.map((l) => ({ "@type": "LearningResource", name: l.title, url: absoluteUrl(lessonPath(l.day)) })),
+        numberOfLessons: course.lessons.length,
+        hasPart: course.lessons.map((l) => ({ "@type": "LearningResource", name: l.title, url: absoluteUrl(lessonPath(l)) })),
       }
     : {}),
 });
@@ -148,28 +147,31 @@ export const coursesSeo = () => ({
       name: "Free software engineering courses",
       url: absoluteUrl("/courses"),
       isPartOf: { "@type": "WebSite", name: SITE.name, url: absoluteUrl("/") },
-      mainEntity: { "@type": "ItemList", itemListElement: [{ "@type": "ListItem", position: 1, url: absoluteUrl(COURSE_PATH), name: COURSE.title }] },
+      mainEntity: { "@type": "ItemList", itemListElement: LIVE_COURSES.map((course, index) => ({ "@type": "ListItem", position: index + 1, url: absoluteUrl(course.path), name: course.title })) },
     },
     breadcrumbs([["Home", "/"], ["Courses", "/courses"]]),
   ],
 });
 
-export const courseSeo = () => ({
-  title: titled(COURSE.title),
-  description: COURSE_DESCRIPTION,
-  path: COURSE_PATH,
+// A course that is not open yet (status "soon") has real pages, but they stay out of search results and
+// out of the sitemap until the course goes live.
+export const courseSeo = (course = DEFAULT_COURSE) => ({
+  title: titled(course.title),
+  description: course.seoDescription,
+  path: course.path,
   type: "website",
-  image: ogImage(COURSE.slug),
+  image: ogImage(course.slug),
+  ...(course.status === "live" ? {} : { noindex: true }),
   jsonLd: [
-    { "@context": "https://schema.org", ...courseNode(true) },
+    { "@context": "https://schema.org", ...courseNode(course, true) },
     {
       "@context": "https://schema.org",
       "@type": "ItemList",
-      name: `Lessons in ${COURSE.title}`,
-      numberOfItems: lessons.length,
-      itemListElement: lessons.map((l, i) => ({ "@type": "ListItem", position: i + 1, name: l.title, url: absoluteUrl(lessonPath(l.day)) })),
+      name: `Lessons in ${course.title}`,
+      numberOfItems: course.lessons.length,
+      itemListElement: course.lessons.map((l, i) => ({ "@type": "ListItem", position: i + 1, name: l.title, url: absoluteUrl(lessonPath(l)) })),
     },
-    breadcrumbs([["Home", "/"], ["Courses", "/courses"], [COURSE.title, COURSE_PATH]]),
+    breadcrumbs([["Home", "/"], ["Courses", "/courses"], [course.title, course.path]]),
   ],
 });
 
@@ -220,14 +222,16 @@ export const notFoundSeo = () => ({
 // topic stands in for the description.
 export function lessonSeo(lesson, { introduction = "", minutes = 13, objectives = [] } = {}) {
   if (!lesson) return notFoundSeo();
-  const path = lessonPath(lesson.day);
+  const course = courseOf(lesson);
+  const path = lessonPath(lesson);
   const description = lessonDescription(introduction, lesson.topic);
   return {
-    title: titled(SEO_TITLES[lesson.day] || lesson.title),
+    title: titled((course.slug === "software-architecture" && SEO_TITLES[lesson.number]) || lesson.title),
     description,
     path,
     type: "article",
-    image: ogImage(lesson.slug),
+    image: ogImage(cardKey(lesson)),
+    ...(course.status === "live" ? {} : { noindex: true }),
     jsonLd: [
       {
         "@context": "https://schema.org",
@@ -237,10 +241,10 @@ export function lessonSeo(lesson, { introduction = "", minutes = 13, objectives 
         description,
         url: absoluteUrl(path),
         mainEntityOfPage: absoluteUrl(path),
-        image: absoluteUrl(ogImage(lesson.slug)),
+        image: absoluteUrl(ogImage(cardKey(lesson))),
         inLanguage: "en",
-        articleSection: lesson.weekTitle,
-        keywords: [lesson.topic, "software architecture", lesson.weekTitle].filter(Boolean),
+        articleSection: lesson.groupTitle,
+        keywords: [lesson.topic, course.category === "Architecture" ? "software architecture" : course.title, lesson.groupTitle].filter(Boolean),
         about: { "@type": "Thing", name: lesson.topic },
         timeRequired: `PT${minutes}M`,
         educationalLevel: "Beginner",
@@ -249,10 +253,10 @@ export function lessonSeo(lesson, { introduction = "", minutes = 13, objectives 
         ...(objectives.length ? { teaches: objectives } : {}),
         author: person,
         publisher: organization(),
-        isPartOf: courseNode(),
-        position: lesson.day,
+        isPartOf: courseNode(course),
+        position: lesson.number,
       },
-      breadcrumbs([["Home", "/"], ["Courses", "/courses"], [COURSE.title, COURSE_PATH], [lesson.title, path]]),
+      breadcrumbs([["Home", "/"], ["Courses", "/courses"], [course.title, course.path], [lesson.title, path]]),
     ],
   };
 }
@@ -274,7 +278,7 @@ export function headTags(seo) {
     "robots",
     seo.noindex ? "noindex, follow" : "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
   );
-  meta("name", "author", COURSE.author);
+  meta("name", "author", DEFAULT_COURSE.author);
   if (url) {
     tags.push({ tag: "link", attrs: { rel: "canonical", href: url } });
     tags.push({ tag: "link", attrs: { rel: "alternate", hreflang: "en", href: url } });
@@ -324,4 +328,4 @@ export function applySeo(seo) {
 }
 
 // Keep the lesson count honest in one place for pages that mention it.
-export const publishedLessons = () => lessons.length;
+export const publishedLessons = () => DEFAULT_COURSE.lessons.length;

@@ -1,0 +1,415 @@
+{
+  "start": {
+    "id": "start",
+    "title": "Start here",
+    "items": [
+      {
+        "id": "setup",
+        "kind": "setup",
+        "title": "Set up Python on your computer",
+        "topic": "Install Python, choose an editor and run your first file",
+        "published": false
+      }
+    ]
+  },
+  "levels": [
+    {
+      "id": "beginner",
+      "name": "Level 1: Beginner Python",
+      "short": "Beginner",
+      "objective": "Build strong Python fundamentals and enable learners to write Python programs independently.",
+      "completion": [
+        "Write Python programs independently",
+        "Understand Python syntax and data types",
+        "Use conditional statements and loops",
+        "Work with lists, tuples, sets and dictionaries",
+        "Create reusable functions",
+        "Handle exceptions",
+        "Organize code into modules",
+        "Read and write files",
+        "Build small standalone applications"
+      ],
+      "modules": [
+        {
+          "id": "m01",
+          "number": 1,
+          "title": "Introduction to Python",
+          "summary": "What Python is, how to install it and how a Python program runs, ending with your first program.",
+          "topicCount": 18,
+          "projectCount": 0,
+          "plannedLessons": 6,
+          "items": []
+        },
+        {
+          "id": "m02",
+          "number": 2,
+          "title": "Variables and Data Types",
+          "summary": "Variables, the built-in types, type conversion and what it means for an object to be mutable.",
+          "topicCount": 20,
+          "projectCount": 0,
+          "plannedLessons": 5,
+          "items": []
+        },
+        {
+          "id": "m03",
+          "number": 3,
+          "title": "Operators and Expressions",
+          "summary": "Every operator Python has, how expressions are evaluated and why order and short-circuiting matter.",
+          "topicCount": 13,
+          "projectCount": 0,
+          "plannedLessons": 4,
+          "items": []
+        },
+        {
+          "id": "m04",
+          "number": 4,
+          "title": "Conditional Statements and Loops",
+          "summary": "Making decisions and repeating work with if, match, for and while.",
+          "topicCount": 18,
+          "projectCount": 0,
+          "plannedLessons": 5,
+          "items": []
+        },
+        {
+          "id": "m05",
+          "number": 5,
+          "title": "Python Data Structures",
+          "summary": "Strings, lists, tuples, sets and dictionaries, and how to choose between them.",
+          "topicCount": 41,
+          "projectCount": 0,
+          "plannedLessons": 11,
+          "items": []
+        },
+        {
+          "id": "m06",
+          "number": 6,
+          "title": "Functions Fundamentals",
+          "summary": "Defining and calling functions, arguments, return values and scope.",
+          "topicCount": 17,
+          "projectCount": 0,
+          "plannedLessons": 5,
+          "items": []
+        },
+        {
+          "id": "m07",
+          "number": 7,
+          "title": "Exception Handling Basics",
+          "summary": "Reading errors and handling them with try, except, finally and your own exceptions.",
+          "topicCount": 14,
+          "projectCount": 0,
+          "plannedLessons": 4,
+          "items": []
+        },
+        {
+          "id": "m08",
+          "number": 8,
+          "title": "Modules and Packages",
+          "summary": "Splitting code into modules and packages, installing libraries with pip and isolating projects with venv.",
+          "topicCount": 21,
+          "projectCount": 0,
+          "plannedLessons": 5,
+          "items": []
+        },
+        {
+          "id": "m09",
+          "number": 9,
+          "title": "File Handling",
+          "summary": "Reading and writing text, binary, CSV and JSON files, and working with folders.",
+          "topicCount": 16,
+          "projectCount": 0,
+          "plannedLessons": 4,
+          "items": []
+        },
+        {
+          "id": "m10",
+          "number": 10,
+          "title": "Beginner Python Projects",
+          "summary": "Eight small programs that combine everything in Level 1.",
+          "topicCount": 0,
+          "projectCount": 8,
+          "plannedLessons": 0,
+          "items": []
+        }
+      ]
+    },
+    {
+      "id": "intermediate",
+      "name": "Level 2: Intermediate Python",
+      "short": "Intermediate",
+      "objective": "Develop professional Python programming skills, understand advanced language features and build maintainable applications.",
+      "completion": [
+        "Build modular applications",
+        "Apply object-oriented programming",
+        "Implement decorators and generators",
+        "Understand iterators and lazy evaluation",
+        "Use Python's standard library effectively",
+        "Apply type hints",
+        "Write unit tests",
+        "Debug application issues",
+        "Develop maintainable Python applications"
+      ],
+      "modules": [
+        {
+          "id": "m11",
+          "number": 11,
+          "title": "Advanced Functions",
+          "summary": "*args and **kwargs, scope rules, closures, higher-order functions and type hints.",
+          "topicCount": 23,
+          "projectCount": 0,
+          "plannedLessons": 6,
+          "items": []
+        },
+        {
+          "id": "m12",
+          "number": 12,
+          "title": "Object-Oriented Programming",
+          "summary": "Classes, inheritance, polymorphism, properties and the choice between inheritance and composition.",
+          "topicCount": 30,
+          "projectCount": 0,
+          "plannedLessons": 8,
+          "items": []
+        },
+        {
+          "id": "m13",
+          "number": 13,
+          "title": "Advanced Collections and Comprehensions",
+          "summary": "Comprehensions, copying and references, hashable objects and the collections module.",
+          "topicCount": 20,
+          "projectCount": 0,
+          "plannedLessons": 5,
+          "items": []
+        },
+        {
+          "id": "m14",
+          "number": 14,
+          "title": "Iterators and Generators",
+          "summary": "Iterators, generators, lazy evaluation and memory-efficient pipelines.",
+          "topicCount": 20,
+          "projectCount": 0,
+          "plannedLessons": 5,
+          "items": []
+        },
+        {
+          "id": "m15",
+          "number": 15,
+          "title": "Decorators and Context Managers",
+          "summary": "Decorators that wrap functions and context managers that manage resources.",
+          "topicCount": 18,
+          "projectCount": 0,
+          "plannedLessons": 5,
+          "items": []
+        },
+        {
+          "id": "m16",
+          "number": 16,
+          "title": "Functional Programming",
+          "summary": "Pure functions, map, filter, reduce, functools, itertools and caching.",
+          "topicCount": 21,
+          "projectCount": 0,
+          "plannedLessons": 5,
+          "items": []
+        },
+        {
+          "id": "m17",
+          "number": 17,
+          "title": "Advanced Exception Handling",
+          "summary": "The exception hierarchy, chaining, tracebacks, assertions and cleanup.",
+          "topicCount": 13,
+          "projectCount": 0,
+          "plannedLessons": 3,
+          "items": []
+        },
+        {
+          "id": "m18",
+          "number": 18,
+          "title": "Python Standard Library",
+          "summary": "A guided tour of the standard library modules you will use every week.",
+          "topicCount": 25,
+          "projectCount": 0,
+          "plannedLessons": 6,
+          "items": []
+        },
+        {
+          "id": "m19",
+          "number": 19,
+          "title": "Type Hints and Modern Python",
+          "summary": "Type annotations, static checking, pattern matching, dataclasses and modern syntax.",
+          "topicCount": 22,
+          "projectCount": 0,
+          "plannedLessons": 6,
+          "items": []
+        },
+        {
+          "id": "m20",
+          "number": 20,
+          "title": "Testing and Debugging",
+          "summary": "Debugging with pdb and logging, and testing with unittest, mocks and doctest.",
+          "topicCount": 19,
+          "projectCount": 0,
+          "plannedLessons": 5,
+          "items": []
+        },
+        {
+          "id": "m21",
+          "number": 21,
+          "title": "Intermediate Python Projects",
+          "summary": "Eight larger applications that combine Level 2.",
+          "topicCount": 0,
+          "projectCount": 8,
+          "plannedLessons": 0,
+          "items": []
+        }
+      ]
+    },
+    {
+      "id": "advanced",
+      "name": "Level 3: Advanced Python",
+      "short": "Advanced",
+      "objective": "Develop deep technical knowledge of Python internals, memory management, concurrency, asynchronous programming and performance engineering.",
+      "completion": [
+        "Understand Python execution internals",
+        "Explain CPython architecture",
+        "Understand memory allocation and garbage collection",
+        "Work with advanced object-oriented Python",
+        "Build concurrent and asynchronous applications",
+        "Understand the GIL and free-threaded Python",
+        "Diagnose performance bottlenecks",
+        "Optimize memory and CPU usage",
+        "Understand Python version evolution",
+        "Build advanced Python applications"
+      ],
+      "modules": [
+        {
+          "id": "m22",
+          "number": 22,
+          "title": "Python Internals and Execution Model",
+          "summary": "How CPython compiles and runs your code: AST, bytecode, frames and the import system.",
+          "topicCount": 20,
+          "projectCount": 0,
+          "plannedLessons": 5,
+          "items": []
+        },
+        {
+          "id": "m23",
+          "number": 23,
+          "title": "Memory Management and Garbage Collection",
+          "summary": "Reference counting, garbage collection, interning, memory profiling and leaks.",
+          "topicCount": 21,
+          "projectCount": 0,
+          "plannedLessons": 5,
+          "items": []
+        },
+        {
+          "id": "m24",
+          "number": 24,
+          "title": "Advanced Object-Oriented Python",
+          "summary": "The Python data model: special methods, descriptors, metaclasses and __slots__.",
+          "topicCount": 26,
+          "projectCount": 0,
+          "plannedLessons": 6,
+          "items": []
+        },
+        {
+          "id": "m25",
+          "number": 25,
+          "title": "Multithreading and Concurrency",
+          "summary": "Threads, locks, race conditions, deadlocks, the GIL and free-threaded Python.",
+          "topicCount": 24,
+          "projectCount": 0,
+          "plannedLessons": 6,
+          "items": []
+        },
+        {
+          "id": "m26",
+          "number": 26,
+          "title": "Multiprocessing and Parallel Computing",
+          "summary": "Processes, pools, shared memory and when parallelism actually pays off.",
+          "topicCount": 20,
+          "projectCount": 0,
+          "plannedLessons": 5,
+          "items": []
+        },
+        {
+          "id": "m27",
+          "number": 27,
+          "title": "Asynchronous Programming",
+          "summary": "Coroutines, the event loop, tasks, cancellation, timeouts and backpressure.",
+          "topicCount": 26,
+          "projectCount": 0,
+          "plannedLessons": 6,
+          "items": []
+        },
+        {
+          "id": "m28",
+          "number": 28,
+          "title": "Advanced File Handling and Serialization",
+          "summary": "Buffered and memory-mapped I/O, serialization, pickle risks and large files.",
+          "topicCount": 15,
+          "projectCount": 0,
+          "plannedLessons": 4,
+          "items": []
+        },
+        {
+          "id": "m29",
+          "number": 29,
+          "title": "Networking and System Programming",
+          "summary": "Sockets, TCP and UDP, HTTP with the standard library, processes and signals.",
+          "topicCount": 17,
+          "projectCount": 0,
+          "plannedLessons": 4,
+          "items": []
+        },
+        {
+          "id": "m30",
+          "number": 30,
+          "title": "Advanced Security",
+          "summary": "Hashing, HMAC, tokens, safe deserialization and common Python security mistakes.",
+          "topicCount": 17,
+          "projectCount": 0,
+          "plannedLessons": 4,
+          "items": []
+        },
+        {
+          "id": "m31",
+          "number": 31,
+          "title": "Python Performance Optimization",
+          "summary": "Complexity, profiling, benchmarking and finding the real bottleneck.",
+          "topicCount": 22,
+          "projectCount": 0,
+          "plannedLessons": 5,
+          "items": []
+        },
+        {
+          "id": "m32",
+          "number": 32,
+          "title": "Advanced Python Language Features",
+          "summary": "Advanced typing, metaprogramming, import hooks and an introduction to the C API.",
+          "topicCount": 16,
+          "projectCount": 0,
+          "plannedLessons": 4,
+          "items": []
+        },
+        {
+          "id": "m33",
+          "number": 33,
+          "title": "Python Version Evolution",
+          "summary": "How Python changed from 3.0 to the latest releases, and how PEPs shape it.",
+          "topicCount": 21,
+          "projectCount": 0,
+          "plannedLessons": 5,
+          "items": []
+        },
+        {
+          "id": "m34",
+          "number": 34,
+          "title": "Advanced Python Projects",
+          "summary": "Ten advanced applications: crawler, async engine, cache, key-value store and more.",
+          "topicCount": 0,
+          "projectCount": 10,
+          "plannedLessons": 0,
+          "items": []
+        }
+      ]
+    }
+  ]
+}

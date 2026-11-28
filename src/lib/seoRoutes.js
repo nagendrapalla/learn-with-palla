@@ -2,34 +2,34 @@
 // Loaded by scripts/prerender.mjs through Vite, so it can read the lesson content directly.
 // It is never imported by the app itself.
 
-import { COURSE, COURSE_PATH, lessonPath, lessons, newsletterUrl, upcomingCourses, weeks } from "./curriculum.js";
+import { COURSES, DEFAULT_COURSE, LIVE_COURSES, cardKey, lessonPath, newsletterUrl, upcomingCourses } from "./curriculum.js";
 import { aboutSeo, courseSeo, coursesSeo, homeSeo, lessonSeo, privacySeo, searchSeo } from "./seo.js";
 
-const content = import.meta.glob("../content/architecture/day-*.js", { eager: true });
-const contentFor = (day) => content[`../content/architecture/day-${String(day).padStart(2, "0")}.js`]?.default;
+const content = import.meta.glob(["../content/architecture/day-*.js", "../content/python/*.js"], { eager: true });
+const contentFor = (course, item) => content[`../content/${course.contentDir}/${course.contentFile(item)}.js`]?.default;
 
 const esc = (text = "") => String(text).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
 const link = (path, label) => `<a href="${esc(path)}">${esc(label)}</a>`;
 const list = (items) => `<ul>${items.map((item) => `<li>${item}</li>`).join("")}</ul>`;
 
 const nav = () =>
-  `<nav aria-label="Main">${list([link("/", "Home"), link("/courses", "Courses"), link(COURSE_PATH, COURSE.title), link("/about", "About")])}</nav>`;
+  `<nav aria-label="Main">${list([link("/", "Home"), link("/courses", "Courses"), ...LIVE_COURSES.map((course) => link(course.path, course.title)), link("/about", "About")])}</nav>`;
 
-function lessonList() {
-  return weeks
-    .filter((week) => week.published.length)
-    .map((week) => `<h3>${esc(week.name)}: ${esc(week.title)}</h3>${list(week.published.map((l) => link(lessonPath(l.day), l.title)))}`)
+function lessonList(course) {
+  return course.groups
+    .filter((group) => group.published.length)
+    .map((group) => `<h3>${esc(group.name)}: ${esc(group.title)}</h3>${list(group.published.map((l) => link(lessonPath(l), l.title)))}`)
     .join("");
 }
 
 // ---------- Text a crawler (or a reader without JavaScript) can use ----------
 
 const summaries = {
-  home: () => `<h1>${esc("Learn With Palla")}</h1><p>${esc(homeSeo().description)}</p>${nav()}<h2>${esc(COURSE.title)}</h2><p>${esc(COURSE.description)}</p>${lessonList()}`,
-  courses: () => `<h1>Explore courses</h1><p>${esc(coursesSeo().description)}</p>${nav()}${list([`${link(COURSE_PATH, COURSE.title)}: ${esc(COURSE.description)}`, ...upcomingCourses.map((c) => `${esc(c.title)} (coming soon)`)])}`,
-  course: () => `<h1>${esc(COURSE.title)}</h1><p>${esc(COURSE.description)}</p>${nav()}<h2>Lessons</h2>${lessonList()}`,
+  home: () => `<h1>${esc("Learn With Palla")}</h1><p>${esc(homeSeo().description)}</p>${nav()}${LIVE_COURSES.map((course) => `<h2>${esc(course.title)}</h2><p>${esc(course.description)}</p>${lessonList(course)}`).join("")}`,
+  courses: () => `<h1>Explore courses</h1><p>${esc(coursesSeo().description)}</p>${nav()}${list([...LIVE_COURSES.map((course) => `${link(course.path, course.title)}: ${esc(course.description)}`), ...upcomingCourses.map((c) => `${esc(c.title)} (coming soon)`)])}`,
+  course: (course) => `<h1>${esc(course.title)}</h1><p>${esc(course.description)}</p>${nav()}<h2>Lessons</h2>${lessonList(course)}`,
   about: () => `<h1>About Learn With Palla</h1><p>${esc(aboutSeo().description)}</p>${nav()}<p>${link(newsletterUrl, "Follow the newsletter")}</p>`,
-  lesson(lesson, data) {
+  lesson(course, lesson, data) {
     const takeaways = (data?.sections || []).flatMap((s) => s.blocks || []).find((b) => b.type === "takeaways")?.items || [];
     const sections = (data?.sections || []).map((s) => `<li>${esc(s.title)}</li>`).join("");
     return [
@@ -39,43 +39,49 @@ const summaries = {
       data?.learningObjectives?.length ? `<h2>What you will learn</h2>${list(data.learningObjectives.map((o) => esc(o.text)))}` : "",
       sections ? `<h2>In this lesson</h2><ul>${sections}</ul>` : "",
       takeaways.length ? `<h2>Key takeaways</h2>${list(takeaways.map(esc))}` : "",
-      `<p>${link(COURSE_PATH, `More lessons in ${COURSE.title}`)}</p>`,
+      `<p>${link(course.path, `More lessons in ${course.title}`)}</p>`,
     ].join("");
   },
 };
 
-// Everything that should be indexed, in sitemap order.
+const lessonRoute = (course, lesson) => {
+  const data = contentFor(course, lesson);
+  return { path: lessonPath(lesson), seo: lessonSeo(lesson, { introduction: data?.introduction, minutes: data?.estimatedMinutes, objectives: data?.learningObjectives?.map((o) => o.text) }), body: summaries.lesson(course, lesson, data) };
+};
+const courseRoute = (course) => ({ path: course.path, seo: courseSeo(course), body: summaries.course(course) });
+
+// Everything that should be indexed, in sitemap order. Courses that are not open yet are left out.
 export function indexableRoutes() {
   return [
     { path: "/", seo: homeSeo(), body: summaries.home() },
     { path: "/courses", seo: coursesSeo(), body: summaries.courses() },
-    { path: COURSE_PATH, seo: courseSeo(), body: summaries.course() },
-    ...lessons.map((lesson) => {
-      const data = contentFor(lesson.day);
-      return { path: lessonPath(lesson.day), seo: lessonSeo(lesson, { introduction: data?.introduction, minutes: data?.estimatedMinutes, objectives: data?.learningObjectives?.map((o) => o.text) }), body: summaries.lesson(lesson, data) };
-    }),
+    ...LIVE_COURSES.flatMap((course) => [courseRoute(course), ...course.pages.map((lesson) => lessonRoute(course, lesson))]),
     { path: "/about", seo: aboutSeo(), body: summaries.about() },
   ];
 }
 
-// Old addresses that now redirect.
+// Old addresses that now redirect. They all belong to the Software Architecture course.
 export function legacyRedirects() {
   return [
-    { from: "/learning-path/index.html", to: COURSE_PATH },
-    ...lessons.map((lesson) => ({ from: `/day-${String(lesson.day).padStart(2, "0")}.html`, to: lessonPath(lesson.day) })),
+    { from: "/learning-path/index.html", to: DEFAULT_COURSE.path },
+    ...DEFAULT_COURSE.lessons.map((lesson) => ({ from: `/day-${String(lesson.number).padStart(2, "0")}.html`, to: lessonPath(lesson) })),
   ];
 }
 
 export function duplicateSlugs() {
-  const seen = new Map();
-  return lessons.filter((l) => (seen.has(l.slug) ? true : (seen.set(l.slug, l.day), false))).map((l) => l.slug);
+  return COURSES.flatMap((course) => {
+    const seen = new Set();
+    return course.pages.filter((l) => (seen.has(l.slug) ? true : (seen.add(l.slug), false))).map((l) => `${course.slug}/${l.slug}`);
+  });
 }
 
-// Pages that are real URLs but are kept out of search results (and out of the sitemap).
+// Pages that are real URLs but are kept out of search results (and out of the sitemap): search, privacy,
+// and every page of a course that is not open yet.
 export function utilityRoutes() {
   return [
     { path: "/search", seo: searchSeo(), body: `<h1>Search lessons</h1><p>${esc(searchSeo().description)}</p>${nav()}` },
     { path: "/privacy", seo: privacySeo(), body: `<h1>Privacy and cookies</h1><p>${esc(privacySeo().description)}</p>${nav()}` },
+    ...COURSES.filter((course) => course.status !== "live").flatMap((course) => [courseRoute(course), ...course.pages.map((lesson) => lessonRoute(course, lesson))]),
   ];
 }
 
@@ -84,8 +90,10 @@ export function socialCards() {
   return [
     { key: "home", kicker: "Free · No sign-up", title: "Learn software architecture, one story at a time." },
     { key: "courses", kicker: "Free courses", title: "Explore software engineering courses" },
-    { key: COURSE.slug, kicker: "Free course · 60 days", title: COURSE.title },
+    ...LIVE_COURSES.flatMap((course) => [
+      { key: course.slug, kicker: `Free course · ${course.totalLessons} ${course.unit.toLowerCase()}s`, title: course.title },
+      ...course.pages.map((lesson) => ({ key: cardKey(lesson), kicker: `${course.unit} ${lesson.number} · ${lesson.groupTitle}`, title: lesson.title })),
+    ]),
     { key: "about", kicker: "About Learn With Palla", title: "Software engineering, made more human." },
-    ...lessons.map((lesson) => ({ key: lesson.slug, kicker: `Day ${lesson.day} · ${lesson.weekTitle}`, title: lesson.title })),
   ];
 }

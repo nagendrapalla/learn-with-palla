@@ -3,39 +3,40 @@ import { Link, useNavigate } from "react-router-dom";
 import { initializeStory } from "../../app.js";
 import { Icon } from "../components/Icons.jsx";
 import { ShareMenu } from "../components/Share.jsx";
-import { COURSE, COURSE_PATH, lessonByDay } from "../lib/curriculum.js";
+import { getCourse } from "../lib/curriculum.js";
 import { markVisited, toggleComplete, useProgress } from "../lib/progress.js";
 import { getLesson } from "../lessons.js";
 import { lessonSeo } from "../lib/seo.js";
 import { useSeo } from "../lib/useSeo.js";
 import { ArticleLesson, StructuredLesson, hasStructuredLesson, loadStructuredLesson, useLessonState, useOutline } from "../lesson-engine/index.js";
 
-function CompleteButton({ day, done }) {
+function CompleteButton({ courseSlug, id, done }) {
   return (
     <button
       type="button"
       className={`btn ${done ? "btn-done" : "btn-outline"}`}
       aria-pressed={done}
-      onClick={() => toggleComplete(day)}
+      onClick={() => toggleComplete(courseSlug, id)}
     >
       <Icon name="check" /> {done ? "Completed" : "Mark as complete"}
     </button>
   );
 }
 
-export default function LessonPage({ day }) {
-  const dayNumber = Number(day);
-  const meta = lessonByDay.get(dayNumber);
+export default function LessonPage({ courseSlug, id }) {
+  const course = getCourse(courseSlug);
+  const meta = course.byId.get(String(id));
+  const dayNumber = meta.number;
   const navigate = useNavigate();
-  const progress = useProgress();
+  const progress = useProgress(courseSlug);
   const [lesson, setLesson] = useState(null);
   const [status, setStatus] = useState("loading");
   const [structured, setStructured] = useState(null);
   const contentRef = useRef(null);
-  const done = progress.completed.has(dayNumber);
+  const done = progress.completed.has(meta.id);
   const outline = useOutline();
-  const lessonState = useLessonState(dayNumber);
-  const isStructured = hasStructuredLesson(dayNumber);
+  const lessonState = useLessonState(course.stateKey(meta));
+  const isStructured = hasStructuredLesson(course, meta);
 
   // Title, description, canonical URL and structured data for this lesson.
   const intro = structured?.introduction || lesson?.description || "";
@@ -51,13 +52,13 @@ export default function LessonPage({ day }) {
     setLesson(null);
     setStructured(null);
     setStatus("loading");
-    loadStructuredLesson(dayNumber)
+    loadStructuredLesson(course, meta)
       .then((result) => {
         if (!active) return;
         setStructured(result);
         setStatus(result ? "structured" : "missing");
         if (result) {
-          markVisited(dayNumber);
+          markVisited(courseSlug, meta.id);
         }
       })
       .catch((error) => {
@@ -67,7 +68,7 @@ export default function LessonPage({ day }) {
     return () => {
       active = false;
     };
-  }, [dayNumber, isStructured]);
+  }, [courseSlug, meta, course, isStructured]);
 
   useEffect(() => {
     if (isStructured) return undefined;
@@ -91,13 +92,13 @@ export default function LessonPage({ day }) {
 
   useEffect(() => {
     if (!lesson) return;
-    markVisited(dayNumber);
+    markVisited(courseSlug, meta.id);
     const content = contentRef.current;
     const cleanupStory = initializeStory(content, lesson.story);
     return () => {
       cleanupStory?.();
     };
-  }, [lesson, dayNumber]);
+  }, [lesson, courseSlug, meta.id]);
 
   // Keep links inside lesson HTML on the client router.
   useEffect(() => {
@@ -139,9 +140,9 @@ export default function LessonPage({ day }) {
             <nav className="crumbs" aria-label="Breadcrumb">
               <Link to="/">Home</Link>
               <span aria-hidden="true">/</span>
-              <Link to={COURSE_PATH}>{COURSE.title}</Link>
+              <Link to={course.path}>{course.title}</Link>
               <span aria-hidden="true">/</span>
-              <span aria-current="page">{meta ? `Day ${meta.day}` : `Day ${dayNumber}`}</span>
+              <span aria-current="page">{course.unit === "Day" ? `Day ${meta.number}` : meta.title}</span>
             </nav>
             {status === "ready" || status === "structured" ? (
               <div className="toolbar-actions">
@@ -150,8 +151,8 @@ export default function LessonPage({ day }) {
                     {lessonState.done.length} / {structured.sections.length} sections
                   </span>
                 ) : null}
-                {meta ? <ShareMenu title={`${meta.title} — ${COURSE.title}`} /> : null}
-                <CompleteButton day={dayNumber} done={done} />
+                {meta ? <ShareMenu title={`${meta.title} — ${course.title}`} /> : null}
+                <CompleteButton courseSlug={courseSlug} id={meta.id} done={done} />
               </div>
             ) : null}
             {status === "structured" ? (
@@ -181,7 +182,7 @@ export default function LessonPage({ day }) {
               <span className="kicker">Lesson not found</span>
               <h1>That lesson isn't available yet.</h1>
               <p>New lessons are published on LinkedIn first, then added here.</p>
-              <Link className="btn btn-primary" to={COURSE_PATH}>Browse the course</Link>
+              <Link className="btn btn-primary" to={course.path}>Browse the course</Link>
             </section>
           ) : null}
 

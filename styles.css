@@ -486,6 +486,29 @@ a:focus-visible, button:focus-visible, summary:focus-visible, input:focus-visibl
 .roadmap-tabs button[aria-pressed="true"] svg { color: var(--stage-good); }
 :root[data-theme="dark"] .roadmap-tabs button[aria-pressed="true"] { border-color: var(--amber); background: var(--amber); color: var(--navy); }
 
+/* Courses made of levels and modules (Python) */
+.roadmap-summary .badge { justify-self: start; }
+.level-block { display: grid; gap: 16px; margin-top: 28px; }
+.level-block > .badge, .level-block > .btn { justify-self: start; }
+.level-head h3 { font-size: clamp(1.35rem, 2.2vw, 1.8rem); line-height: 1.2; }
+.level-head p { max-width: 70ch; margin-top: 6px; color: var(--muted); }
+.level-outcomes { margin-top: 10px; font-size: 0.92rem; }
+.level-outcomes summary { cursor: pointer; color: var(--accent); font-weight: 600; }
+.level-outcomes ul { margin: 8px 0 0; padding-left: 20px; color: var(--muted); }
+.module-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 300px), 1fr)); gap: 14px; }
+.module-card { display: grid; align-content: start; gap: 8px; padding: 16px 18px 18px; border: 1px solid var(--line); border-radius: 14px; background: var(--surface); box-shadow: var(--shadow-sm); }
+.module-card.is-soon { background: var(--bg-soft); box-shadow: none; }
+.module-card header { display: flex; align-items: center; justify-content: space-between; gap: 10px; min-height: 28px; }
+.module-card header .kicker { margin: 0; }
+.module-card h4 { font-family: var(--font-display); font-size: 1.12rem; line-height: 1.25; }
+.module-card p { color: var(--muted); font-size: 0.92rem; }
+.module-card small { color: var(--muted); font-family: var(--font-mono); font-size: 0.74rem; letter-spacing: 0.04em; }
+.module-pages { display: grid; gap: 4px; margin: 4px 0; padding: 0; list-style: none; font-size: 0.92rem; }
+.module-pages a { display: flex; align-items: center; gap: 6px; color: var(--ink); text-decoration: none; }
+.module-pages a:hover { color: var(--accent); }
+.module-pages svg { width: 14px; height: 14px; color: var(--good); stroke-width: 2.8; }
+.module-card .btn { justify-self: start; min-height: 40px; padding: 0 14px; font-size: 0.88rem; }
+
 .road { display: grid; }
 .road-week { display: grid; grid-template-columns: 44px minmax(0, 1fr); gap: 20px; }
 .road-rail { position: relative; display: flex; justify-content: center; padding-top: 22px; }

@@ -5,13 +5,10 @@ import { ShareMenu } from "../components/Share.jsx";
 import { CourseCard, LessonLink, ProgressBar, UpcomingCard } from "../components/Course.jsx";
 import { Roadmap } from "../components/Roadmap.jsx";
 import {
-  COURSE,
-  COURSE_PATH,
-  TOTAL_DAYS,
+  DEFAULT_COURSE,
   lessonPath,
-  matchesCourse,
+  matchingCourses,
   newsletterUrl,
-  publishedCount,
   searchLessons,
   searchUpcoming,
 } from "../lib/curriculum.js";
@@ -34,9 +31,10 @@ function PageHero({ kicker, title, children }) {
 export function Courses() {
   useSeo(coursesSeo());
   const [query, setQuery] = useState("");
-  const showMain = !query.trim() || matchesCourse(query);
+  const live = query.trim() ? matchingCourses(query) : matchingCourses("");
+  const showMain = live.length > 0;
   const soon = searchUpcoming(query);
-  const total = (showMain ? 1 : 0) + soon.length;
+  const total = live.length + soon.length;
 
   return (
     <main>
@@ -61,7 +59,9 @@ export function Courses() {
           {showMain ? (
             <>
               <h2 className="result-heading">Available now</h2>
-              <CourseCard />
+              {live.map((course) => (
+                <CourseCard course={course} key={course.slug} />
+              ))}
             </>
           ) : null}
           {soon.length ? (
@@ -98,10 +98,20 @@ const includes = [
   ["device", "Works on desktop, tablet and phone"],
 ];
 
-export function CoursePage() {
-  useSeo(courseSeo());
-  const progress = useProgress();
-  const resumeDay = progress.resume;
+export function CoursePage({ course }) {
+  useSeo(courseSeo(course));
+  const progress = useProgress(course.slug);
+  const live = course.status === "live";
+  const facts = live
+    ? includes
+    : [
+        ["target", "Practice questions in every lesson, with hints and solutions"],
+        ["book", "Short explanations, then you run the code yourself"],
+        ["layers", "Beginner, Intermediate and Advanced levels"],
+        ["device", "Runs on your own computer: Windows, macOS or Linux"],
+        ["trend", "Progress saved in your browser"],
+        ["infinity", "Self-paced, learn on your schedule"],
+      ];
 
   return (
     <main>
@@ -113,21 +123,28 @@ export function CoursePage() {
               <span aria-hidden="true">/</span>
               <Link to="/courses">Courses</Link>
               <span aria-hidden="true">/</span>
-              <span aria-current="page">{COURSE.category}</span>
+              <span aria-current="page">{course.category}</span>
             </nav>
-            <h1>{COURSE.title}</h1>
-            <p className="hero-lede">
-              A practical path from the foundations to the decisions behind resilient,
-              distributed systems.
-            </p>
+            <h1>{course.title}</h1>
+            <p className="hero-lede">{course.lede}</p>
             <ul className="chip-row">
               <li><b>Free</b></li>
-              <li>Beginner friendly</li>
-              <li>Self-paced</li>
-              <li>{publishedCount} of {TOTAL_DAYS} lessons published</li>
+              {live ? (
+                <>
+                  <li>Beginner friendly</li>
+                  <li>Self-paced</li>
+                  <li>{course.lessons.length} of {course.totalLessons} lessons published</li>
+                </>
+              ) : (
+                <>
+                  <li>Coming soon</li>
+                  <li>{course.levels.length} levels · {course.groups.length - 1} modules</li>
+                  <li>About {course.totalLessons} lessons · {course.totalProjects} projects</li>
+                </>
+              )}
             </ul>
-            <p className="byline">Created by <b>{COURSE.author}</b></p>
-            <div className="hero-share"><ShareMenu title={COURSE.title} className="btn btn-outline-light" align="start" /></div>
+            <p className="byline">Created by <b>{course.author}</b></p>
+            <div className="hero-share"><ShareMenu title={course.title} className="btn btn-outline-light" align="start" /></div>
           </div>
 
           <aside className="enroll-card" aria-label="Course summary">
@@ -141,9 +158,15 @@ export function CoursePage() {
                 <small>{progress.done} of {progress.total} lessons complete</small>
               </div>
             ) : null}
-            <Link className="btn btn-primary btn-block" to={lessonPath(resumeDay)}>
-              {progress.started ? "Continue learning" : "Start learning free"} <Icon name="arrow" />
-            </Link>
+            {live ? (
+              <Link className="btn btn-primary btn-block" to={progress.resumePath}>
+                {progress.started ? "Continue learning" : "Start learning free"} <Icon name="arrow" />
+              </Link>
+            ) : (
+              <a className="btn btn-primary btn-block" href={newsletterUrl} target="_blank" rel="noopener noreferrer">
+                Get notified when it opens <Icon name="external" />
+              </a>
+            )}
           </aside>
         </div>
       </section>
@@ -151,7 +174,7 @@ export function CoursePage() {
       <section className="includes-strip" aria-label="This course includes">
         <div className="container">
           <ul className="include-grid">
-            {includes.map(([icon, text]) => (
+            {facts.map(([icon, text]) => (
               <li key={text}><Icon name={icon} /> {text}</li>
             ))}
           </ul>
@@ -166,22 +189,27 @@ export function CoursePage() {
               <h2 id="syllabus-heading">Course curriculum</h2>
             </div>
           </div>
-          <Roadmap />
+          <Roadmap course={course} />
         </div>
       </section>
     </main>
   );
 }
 
+function SearchResult({ lesson }) {
+  const progress = useProgress(lesson.courseSlug);
+  return <LessonLink lesson={lesson} done={progress.completed.has(lesson.id)} />;
+}
+
 export function SearchPage() {
   const [params, setParams] = useSearchParams();
   const query = (params.get("q") || "").trim();
   useSeo(searchSeo(query));
-  const progress = useProgress();
   const results = searchLessons(query);
-  const courseMatch = query ? matchesCourse(query) : false;
+  const courseMatches = query ? matchingCourses(query) : [];
+  const courseMatch = courseMatches.length > 0;
   const soonMatches = query ? searchUpcoming(query) : [];
-  const courseCount = (courseMatch ? 1 : 0) + soonMatches.length;
+  const courseCount = courseMatches.length + soonMatches.length;
 
   return (
     <main>
@@ -210,7 +238,9 @@ export function SearchPage() {
               {courseMatch ? (
                 <>
                   <h2 className="result-heading">Courses</h2>
-                  <CourseCard />
+                  {courseMatches.map((course) => (
+                    <CourseCard course={course} key={course.slug} />
+                  ))}
                 </>
               ) : null}
               {soonMatches.length ? (
@@ -228,11 +258,7 @@ export function SearchPage() {
                   <h2 className="result-heading">Lessons ({results.length})</h2>
                   <div className="result-list">
                     {results.map((lesson) => (
-                      <LessonLink
-                        key={lesson.day}
-                        lesson={lesson}
-                        done={progress.completed.has(lesson.day)}
-                      />
+                      <SearchResult key={`${lesson.courseSlug}/${lesson.id}`} lesson={lesson} />
                     ))}
                   </div>
                 </>
@@ -241,7 +267,7 @@ export function SearchPage() {
                 <div className="empty-state">
                   <h2>Nothing matched “{query}”</h2>
                   <p>Try a broader word such as “testing”, “events” or “database”.</p>
-                  <Link className="btn btn-outline" to={COURSE_PATH}>Browse the curriculum</Link>
+                  <Link className="btn btn-outline" to={DEFAULT_COURSE.path}>Browse the curriculum</Link>
                 </div>
               ) : null}
             </>
@@ -249,7 +275,7 @@ export function SearchPage() {
             <div className="empty-state">
               <h2>Try “caching”, “saga” or “microservices”</h2>
               <p>Or browse every lesson in the curriculum.</p>
-              <Link className="btn btn-primary" to={COURSE_PATH}>Browse the curriculum</Link>
+              <Link className="btn btn-primary" to={DEFAULT_COURSE.path}>Browse the curriculum</Link>
             </div>
           )}
         </div>
@@ -282,7 +308,7 @@ export function About() {
               It is free, it needs no account, and you can learn at whatever pace suits you.
             </p>
             <div className="card-actions">
-              <Link className="btn btn-primary" to={lessonPath(1)}>
+              <Link className="btn btn-primary" to={lessonPath(DEFAULT_COURSE.byNumber.get(1))}>
                 Start learning free <Icon name="arrow" />
               </Link>
               <a className="btn btn-outline" href={newsletterUrl} target="_blank" rel="noopener noreferrer">

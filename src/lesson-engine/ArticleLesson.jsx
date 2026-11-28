@@ -1,6 +1,6 @@
 import { useEffect, useMemo, useRef, useState } from "react";
 import { Link } from "react-router-dom";
-import { lessonByDay, lessonPath } from "../lib/curriculum.js";
+import { getCourse, lessonPath } from "../lib/curriculum.js";
 import { setComplete, useProgress } from "../lib/progress.js";
 import { KnowledgeAssessment } from "./blocks/KnowledgeAssessment.jsx";
 import { ReflectionPanel } from "./blocks/Closing.jsx";
@@ -130,16 +130,18 @@ function Recap({ items }) {
   );
 }
 
-function Next({ preview }) {
-  const entry = lessonByDay.get(preview.day);
+function Next({ preview, lesson }) {
+  const course = getCourse(lesson.courseSlug);
+  const entry = course?.byNumber.get(preview.day);
   const title = entry?.title || preview.title;
-  const previous = lessonByDay.get(preview.day - 2);
+  const index = course ? course.lessons.findIndex((item) => item.id === lesson.lessonId) : -1;
+  const previous = index > 0 ? course.lessons[index - 1] : null;
   return (
     <aside className="art-next" aria-label="Next lesson">
-      <span className="art-eyebrow">Next · Day {preview.day}</span>
-      {entry ? <Link to={lessonPath(preview.day)}>{title}</Link> : <strong>{title}</strong>}
+      <span className="art-eyebrow">Next · {course?.unit || "Lesson"} {preview.day}</span>
+      {entry ? <Link to={lessonPath(entry)}>{title}</Link> : <strong>{title}</strong>}
       <p>{preview.connection}</p>
-      {previous ? <Link className="art-prev" to={lessonPath(previous.day)}>← Previous: Day {previous.day}, {previous.title}</Link> : null}
+      {previous ? <Link className="art-prev" to={lessonPath(previous)}>← Previous: {course.unit} {previous.number}, {previous.title}</Link> : null}
     </aside>
   );
 }
@@ -224,9 +226,10 @@ function QuizLauncher({ lesson, state }) {
 }
 
 export default function ArticleLesson({ lesson }) {
-  const day = lesson.dayNumber;
+  const day = lesson.stateKey ?? lesson.dayNumber;
+  const course = getCourse(lesson.courseSlug);
   const state = useLessonState(day);
-  const progress = useProgress();
+  const progress = useProgress(lesson.courseSlug);
   const { reading } = useOutline();
   const [active, setActive] = useState(lesson.sections[0].sectionId);
   const rootRef = useRef(null);
@@ -294,8 +297,8 @@ export default function ArticleLesson({ lesson }) {
 
   const allDone = sections.every((s) => state.done.includes(s.sectionId));
   useEffect(() => {
-    if (allDone && !progress.completed.has(day)) setComplete(day, true);
-  }, [allDone, day, progress.completed]);
+    if (allDone && !progress.completed.has(String(lesson.lessonId))) setComplete(lesson.courseSlug, lesson.lessonId, true);
+  }, [allDone, lesson.courseSlug, lesson.lessonId, progress.completed]);
 
   return (
     <LessonContext.Provider value={value}>
@@ -303,7 +306,7 @@ export default function ArticleLesson({ lesson }) {
       <div className="art-cols">
       <article className="art" ref={rootRef}>
         <header className="art-head">
-          <p className="art-eyebrow">Day {lesson.dayNumber} · Chapter {lesson.chapterNumber} · {lesson.estimatedMinutes || parseInt(lesson.estimatedDuration, 10)} min read</p>
+          <p className="art-eyebrow">{course?.unit || "Lesson"} {lesson.dayNumber} · {course?.groupLabel || "Chapter"} {lesson.chapterNumber} · {lesson.estimatedMinutes || parseInt(lesson.estimatedDuration, 10)} min read</p>
           <h1 style={{ "--chars": lesson.title.length }}>{lesson.title}</h1>
           <p className="art-dek">{lesson.introduction}</p>
         </header>
@@ -335,7 +338,7 @@ export default function ArticleLesson({ lesson }) {
                   <h3>Share this lesson</h3>
                   <ShareLinks title={`${lesson.title} — Learn With Palla`} />
                 </div>
-                <Next preview={lesson.nextDayPreview} />
+                <Next preview={lesson.nextDayPreview} lesson={lesson} />
                 <Sources sections={sections} />
               </>
             ) : null}

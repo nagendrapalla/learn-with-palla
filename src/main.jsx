@@ -10,16 +10,16 @@ import { About, CoursePage, Courses, NotFound, SearchPage } from "./pages/Browse
 import { startAnalyticsIfAllowed, trackPageView } from "./lib/analytics.js";
 import { ConsentBanner } from "./components/Consent.jsx";
 import Privacy from "./pages/Privacy.jsx";
-import { COURSE_PATH, legacyTarget, lessonBySlug, lessonFromPath } from "./lib/curriculum.js";
+import { COURSES, getCourse, legacyTarget, lessonFromPath } from "./lib/curriculum.js";
 import "../styles.css";
 
 // URL structure: /<course-name>/<page-title>, for example /software-architecture/think-like-a-software-architect.
 function LessonRoute() {
-  const { slug } = useParams();
-  const lesson = lessonBySlug.get(slug);
+  const { course, slug } = useParams();
+  const lesson = getCourse(course)?.bySlug.get(slug);
   return lesson ? (
     <Suspense fallback={null}>
-      <LessonPage day={lesson.day} />
+      <LessonPage key={`${course}/${lesson.id}`} courseSlug={course} id={lesson.id} />
     </Suspense>
   ) : (
     <NotFound />
@@ -61,8 +61,10 @@ function App() {
     <Routes>
       <Route path="/" element={<Home />} />
       <Route path="/courses" element={<Courses />} />
-      <Route path={COURSE_PATH} element={<CoursePage />} />
-      <Route path={`${COURSE_PATH}/:slug`} element={<LessonRoute />} />
+      {COURSES.map((course) => (
+        <Route key={course.slug} path={course.path} element={<CoursePage course={course} />} />
+      ))}
+      <Route path="/:course/:slug" element={<LessonRoute />} />
       <Route path="/search" element={<SearchPage />} />
       <Route path="/about" element={<About />} />
       <Route path="/privacy" element={<Privacy />} />
