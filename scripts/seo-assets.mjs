@@ -1,5 +1,6 @@
 // Makes the image assets that search engines and social networks use:
 //   public/og/<page>.jpg       a 1200 x 630 social card for every indexable page (home, courses, the course, about, each lesson)
+//   public/brand/learn-with-palla-wordmark-480.png   the header logo at the size it is shown (the original is 2000 px wide)
 //   public/favicon.ico, favicon-48x48.png, apple-touch-icon.png, icon-192.png, icon-512.png, site.webmanifest
 // They are drawn with headless Chrome, and committed, so a normal build does not need Chrome.
 // Run it again (npm run seo:assets) after adding a lesson or changing a title.
@@ -93,6 +94,12 @@ try {
     pngs[name] = Buffer.from(shot.data, "base64");
     fs.writeFileSync(path.join(publicDir, name), pngs[name]);
   }
+
+  // The header logo is shown at about 200 px wide, so a 480 px copy is plenty (about 10 KB instead of 100 KB).
+  await send("Emulation.setDeviceMetricsOverride", { width: 480, height: 168, deviceScaleFactor: 1, mobile: false });
+  await show(`<!doctype html><html><body style="margin:0;background:transparent"><img src="${wordmark}" width="480" height="168" style="display:block"></body></html>`);
+  const logo = await send("Page.captureScreenshot", { format: "png", clip: { x: 0, y: 0, width: 480, height: 168, scale: 1 } });
+  fs.writeFileSync(path.join(publicDir, "brand", "learn-with-palla-wordmark-480.png"), Buffer.from(logo.data, "base64"));
 
   // favicon.ico: an ICO file that holds the 48 x 48 PNG.
   const png = pngs["favicon-48x48.png"];
