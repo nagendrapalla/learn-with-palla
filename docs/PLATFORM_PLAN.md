@@ -37,9 +37,9 @@ courses are as big as stated.
 | Average course is about 150 pages | about 9,600 | about 31,300 | about 11,500 |
 
 At today's rate even the smaller scenario passes the 20,000-file free limit, at around 6,000 pages, which is
-about 20 Python-sized courses' worth. The paid plan raises the limit to 100,000. Both are fixable, so the plan
-does both: reduce files per page, and treat the paid plan as available if it is needed. Nothing here needs a
-server.
+about 20 Python-sized courses' worth. The hosting decision is made: **stay on Cloudflare's free plan for as long
+as it supports the site, then move to AWS** (W10). So the plan reduces files per page to stay on the free plan
+as long as possible, and prepares the move so that it is not rushed when the limit gets close.
 
 ## 2. Principles
 
@@ -54,6 +54,8 @@ server.
 5. **Scale by tripwire.** Each limit has a number, CI measures it, and the work is done *before* the number
    is reached (see section 5).
 6. **Existing courses never break.** Architecture and Python URLs, progress and lesson IDs stay as they are.
+7. **Portable hosting.** The site is plain static files, and the few rules that belong to a host are kept in
+   one host-neutral place, so changing host is a build setting and not a rewrite (W10).
 
 ## 3. Workstreams
 
@@ -72,11 +74,11 @@ Goal: the deployed folder stays well under the file limit at 64 courses.
   module opens with one request and the file count drops by about a hundred for each Python-sized course.
 - **Practice packs** are small. Keep them per lesson only where a lesson has exercises.
 - Add a check that fails the build when the number of files passes a stated budget (section 5).
-- Decide the hosting plan. The paid Workers plan is the fallback if the budget cannot hold. It is a small
-  monthly cost that lifts the limit to 100,000 files, so the plan does not depend on staying free.
+- The aim is to stay on Cloudflare's free plan as long as it fits, so these savings buy time. They do not
+  remove the limit, and the move to AWS in W10 is what does.
 
-Done: a build with every catalogue course at its planned size stays under the budget, estimated from the real
-files-per-page figure.
+Done: the build measures its own file count against the budget, and the estimate for the courses that are
+Published or in progress stays under it.
 
 ### W2. A data-driven course registry
 
@@ -217,6 +219,61 @@ privacy-first way: which courses and paths people start and finish, where in a c
 searches find nothing. These decide what to write next, so the plan is led by what learners need and not
 by the order in this document.
 
+### W10. Hosting: Cloudflare free now, AWS when the site outgrows it
+
+Goal: stay free while that works, and make the move to AWS a planned, low-risk change.
+
+**Decision.** The site stays on Cloudflare's free plan (Workers static assets) while it supports the site. It
+moves to AWS when the number of files approaches the free limit, or earlier if the portal needs something a
+static host cannot do. The paid Cloudflare plan is not part of the plan.
+
+**What is tied to Cloudflare today.** The build output is plain static files (HTML, JavaScript, CSS, images,
+zip packs), which any host can serve. Only these pieces are host-specific:
+
+| Piece | Where | What it controls |
+| --- | --- | --- |
+| Response headers | `public/_headers` | The security headers, the content security policy, the cache lifetimes |
+| Redirects | `_redirects`, written by `scripts/prerender.mjs` and checked by `scripts/check-site.mjs` | The old addresses that redirect to the current ones |
+| Clean URLs and 404 | `wrangler.jsonc` | `/about/` redirecting to `/about`, and a real 404 status for unknown addresses |
+| Deployment | Cloudflare's GitHub build, `docs/CLOUDFLARE_DEPLOYMENT.md` | Build and deploy on push to `main`, previews, rollback |
+
+**Prepare now, while it is cheap.**
+
+1. **Make the rules host-neutral.** Describe headers, redirects, the trailing-slash rule and the 404 rule once,
+   in a host-independent file. The build turns it into `_headers` and `_redirects` for Cloudflare today, and
+   into the equivalent for AWS later. Nothing changes for Cloudflare.
+2. **Test the live site, not only the build folder.** A smoke test takes a base URL and checks status codes,
+   headers, redirects, trailing-slash behaviour and the 404 for a list of addresses (including every
+   Architecture address in `scripts/architecture-urls.json`). It runs against the current site now and against
+   AWS during the move, so the same test proves both hosts behave the same.
+3. **Keep addresses identical.** The domain, every URL and the canonical links stay the same after the move, so
+   search rankings and the Search Console property are unaffected.
+
+**The move.** Start it at the "start preparing" tripwire in section 5, and finish it before the "fail"
+tripwire, so it is never done in a hurry.
+
+1. Choose the AWS hosting shape. The usual pattern for a static site is files in S3 served through CloudFront.
+   AWS Amplify Hosting is a managed alternative. Decide when the move starts, and check limits, features and
+   pricing against AWS's current documentation then. No figures are assumed here.
+2. Work out what Cloudflare did that AWS must now do: HTTPS and the certificate for `learnwithpalla.in`, the
+   response headers and content security policy, the redirects, clean URLs (so `/about` serves
+   `about/index.html`), a real 404 status, the cache rules, deploying from GitHub, a way to preview a change,
+   and a way to roll back.
+3. Stand up the AWS site on a test address. Run the smoke test against it until it passes.
+4. Estimate the monthly cost from real traffic and from the size of the build, set a billing alert, and keep
+   the cost within what the portal can carry. Storage, requests and data transfer all count, and the social
+   cards and practice packs are the largest files.
+5. Switch DNS with a short cache time. Leave the Cloudflare deployment in place as the rollback until the AWS
+   site has been stable for a while.
+6. Remove what is no longer needed and update `docs/CLOUDFLARE_DEPLOYMENT.md` and this plan.
+
+**What AWS makes possible.** Static hosting on AWS does not have the Cloudflare file-count limit. A move also
+opens the way to server-side features, such as optional accounts (D3), if the author later decides to build
+them. The move does not require them, and the portal remains static unless that decision is made.
+
+**Open points.** Where the domain's DNS is managed today, and who owns the AWS account, need confirming before
+the move starts. They are not needed to prepare.
+
 ## 4. Sequencing
 
 Content and platform work run side by side. The content phases are in
@@ -224,7 +281,7 @@ Content and platform work run side by side. The content phases are in
 
 | Stage | Platform work first | Why now |
 | --- | --- | --- |
-| **0. Before more courses** | W2 (registry, split catalogue and outline), W1 (cards per module or at build time, module chunks, file budget check), W8 (shared guide, checklist), the budgets in section 5 | Every later course makes the current approach more expensive. These are cheapest to change while there are two courses |
+| **0. Before more courses** | W2 (registry, split catalogue and outline), W1 (cards per module or at build time, module chunks, file budget check), W10 preparation (host-neutral rules, the live-site smoke test), W8 (shared guide, checklist), the budgets in section 5 | Every later course makes the current approach more expensive. These are cheapest to change while there are two courses |
 | **Phase 1 (Core engineering)** | W5 runners for Java, JavaScript and SQL; W3 tracks and course filters; W4 export and import | Java and JavaScript are the next courses, and the catalogue needs structure before the list grows |
 | **Phase 2 to 3 (Advanced engineering, Architecture)** | W3 paths and prerequisite view; W6 diagram types; W7 internal linking | Paths A and C become followable, and architecture courses lean on diagrams |
 | **Phase 4 to 5 (Generative AI)** | W5 AI-course rules, the fake model and recorded-response approach, version freshness; W6 interactive demos | These courses depend on the part of verification that has no precedent here |
@@ -238,8 +295,8 @@ proposals, to be set when W1 is built.
 
 | Measure | Why | Proposed warning |
 | --- | --- | --- |
-| Files in the deployed folder | The hosting limit is 20,000 on the free plan, 100,000 on the paid plan | Warn at 12,000, fail at 18,000, unless the paid plan is in use |
-| Largest file | The hosting limit is 25 MiB | Fail at 20 MiB |
+| Files in the deployed folder | Cloudflare's free plan allows 20,000 | Warn at 12,000: start the move to AWS (W10). Fail at 18,000: the move must be finished or the build is blocked |
+| Largest file | Cloudflare's limit is 25 MiB per file | Fail at 20 MiB |
 | Main JavaScript bundle | Everyone downloads it on the first visit | Fail when it grows by more than a set amount in one change |
 | Page weight of a lesson page | Learners on slow connections | A budget per page type |
 | Build time | Contributors wait for it | Warn when it passes a minute |
@@ -292,7 +349,7 @@ and they remove the most common reason a beginner gives up.
 
 | # | Decision | Recommendation |
 | --- | --- | --- |
-| D1 | **Hosting plan.** Stay on the free Workers plan, or move to the paid plan | Do the file-count work in W1 either way. Treat the paid plan as the planned fallback, since it costs little and lifts the limit to 100,000 files |
+| D1 | **Hosting plan.** *Decided by the author:* stay on Cloudflare's free plan while it supports the site, then move to AWS. The paid Cloudflare plan is not used | Follow W10: make the rules host-neutral and add the live-site smoke test now, start the move at 12,000 files, finish before 18,000. Still to confirm: where the domain's DNS is managed and who owns the AWS account |
 | D2 | **Which catalogue gaps in section 7 to adopt**, and when | Adopt Git and GitHub, Linux and the command line, and HTML and CSS now as Focused courses and recommended prerequisites. Decide the rest as each phase starts |
 | D3 | **Accounts.** None, or optional accounts for syncing progress | None for now. Build export and import (W4) first and look at what learners do before adding any server |
 | D4 | **In-browser code running.** None, or a browser-side runner for JavaScript, SQL and Python | Add JavaScript and SQL, which are small and need no server. Add Python for the early levels only after measuring the bundle cost. Keep Java and frameworks on the learner's own machine |
