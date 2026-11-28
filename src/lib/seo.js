@@ -4,7 +4,7 @@
 // the same tags into static HTML for every URL (scripts/prerender.mjs), so crawlers and link
 // previews get correct metadata without running JavaScript.
 
-import { DEFAULT_COURSE, LIVE_COURSES, cardKey, courseOf, lessonPath } from "./curriculum.js";
+import { COURSES, DEFAULT_COURSE, LIVE_COURSES, cardKey, courseOf, lessonPath } from "./curriculum.js";
 
 export const SITE = {
   name: "Learn With Palla",
@@ -55,13 +55,29 @@ function shortTitle(title) {
   return `${cut.slice(0, cut.lastIndexOf(" ")).replace(/[,;:\s]+$/, "")}…`;
 }
 
+// The same lesson title in two courses (for example "Module 3: Operators and Expressions" in Python and
+// in Java) would give two pages one title tag, so those get the course name added.
+const titleCount = new Map();
+COURSES.forEach((course) => (course.pages || course.lessons).forEach((lesson) => titleCount.set(lesson.title, (titleCount.get(lesson.title) || 0) + 1)));
+
 // Lesson titles that are too long for a search result get a shorter title tag (the page heading is unchanged).
 const SEO_TITLES = { 16: "One word, different meanings: bounded contexts" };
 
 // A description that reads as whole sentences within about 158 characters. If the lesson's opening is
 // short, the lesson topic is added so the description says what the lesson covers.
-export function lessonDescription(introduction = "", topic = "", kind = "") {
-  if (kind === "interview" && topic) return `${topic.charAt(0).toUpperCase()}${topic.slice(1)}. Free interview practice for Python learners, with clear answers.`;
+export function lessonDescription(introduction = "", topic = "", kind = "", courseName = "Python") {
+  if (kind === "interview" && topic) {
+    const head = `${topic.charAt(0).toUpperCase()}${topic.slice(1)}`;
+    const tail = ` Free interview practice for ${courseName} learners, with clear answers.`;
+    const room = 159 - tail.length;
+    if (head.length <= room) return `${head}.${tail}`;
+    // A long topic is cut at a comma or a word, so that the whole description stays within a search result.
+    const cut = head.slice(0, room);
+    const comma = cut.lastIndexOf(",");
+    const stop = comma > 20 ? comma : cut.lastIndexOf(" ");
+    const clipped = (stop > 20 ? cut.slice(0, stop) : cut).replace(/[,;:.\s]+$/, "").replace(/\s+(and|or|with|of|the|to|in|for)$/i, "");
+    return `${clipped}.${tail}`;
+  }
   const sentences = introduction.replace(/\s+/g, " ").trim().match(/[^.!?]+[.!?]+(?=\s|$)/g) || [];
   let text = "";
   for (const sentence of sentences) {
@@ -242,9 +258,10 @@ export function lessonSeo(lesson, { introduction = "", minutes = 13, objectives 
   if (!lesson) return notFoundSeo();
   const course = courseOf(lesson);
   const path = lessonPath(lesson);
-  const description = lessonDescription(introduction, lesson.topic, lesson.kind);
+  const description = lessonDescription(introduction, lesson.topic, lesson.kind, course.shortTitle);
+  const heading = (course.slug === "software-architecture" && SEO_TITLES[lesson.number]) || lesson.title;
   return {
-    title: titled((course.slug === "software-architecture" && SEO_TITLES[lesson.number]) || lesson.title),
+    title: titled(titleCount.get(lesson.title) > 1 ? `${heading} (${course.shortTitle})` : heading),
     description,
     path,
     type: "article",

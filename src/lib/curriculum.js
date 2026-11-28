@@ -189,7 +189,7 @@ const java = makeLeveledCourse(
     description:
       "Learn Pure Core Java from your first program to JVM internals, concurrency, Virtual Threads and Java 8-27 evolution. Short lessons, then practice on your own computer.",
     seoDescription:
-      "Learn Pure Core Java from your first program to JVM internals, concurrency and Java version evolution. A free course with short lessons and practice on your own computer.",
+      "Learn Java from your first program to JVM internals, concurrency and version evolution. A free course with short lessons and practice on your own computer.",
     lede: "From your first program to JVM internals, concurrency and Java 8 to 27 evolution, with a lot of practice on your own computer.",
     keywords: "java, core java, learn java, java course, java tutorial, jvm internals, java concurrency",
     tags: ["Beginner to advanced", "Pure Core Java", "Free"],
