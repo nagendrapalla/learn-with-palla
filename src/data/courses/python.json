@@ -2228,7 +2228,61 @@
           "topicCount": 17,
           "projectCount": 0,
           "plannedLessons": 4,
-          "items": []
+          "items": [
+            {
+              "id": "m29-overview",
+              "kind": "overview",
+              "title": "Module 29: Networking and System Programming",
+              "topic": "Sockets, HTTP, subprocesses, signals, selectors and the environment",
+              "published": true
+            },
+            {
+              "id": "m29-sockets",
+              "kind": "lesson",
+              "number": 150,
+              "title": "Sockets: TCP, UDP and talking over a network",
+              "topic": "Network basics, the socket module, TCP clients and servers, message framing, UDP datagrams and timeouts",
+              "published": true
+            },
+            {
+              "id": "m29-http",
+              "kind": "lesson",
+              "number": 151,
+              "title": "HTTP with the standard library: servers, clients and URLs",
+              "topic": "HTTP requests and responses, http.server, urllib.request, http.client, status codes, URL parsing and error handling",
+              "published": true
+            },
+            {
+              "id": "m29-subprocess",
+              "kind": "lesson",
+              "number": 152,
+              "title": "Running other programs: subprocess",
+              "topic": "subprocess.run and Popen, capturing output, exit codes, timeouts, pipes, environment and shell safety",
+              "published": true
+            },
+            {
+              "id": "m29-signals-system",
+              "kind": "lesson",
+              "number": 153,
+              "title": "Signals, many sockets at once, and the system around your program",
+              "topic": "The signal module, graceful shutdown, selectors for many connections, environment variables and platform facts",
+              "published": true
+            },
+            {
+              "id": "m29-review",
+              "kind": "review",
+              "title": "Module 29 review: check yourself and build a key-value server",
+              "topic": "Recap, quiz, real-world case and mini project",
+              "published": true
+            },
+            {
+              "id": "m29-interview",
+              "kind": "interview",
+              "title": "Module 29 interview questions: Networking and System Programming",
+              "topic": "Questions asked about networking and system programming, with answers",
+              "published": true
+            }
+          ]
         },
         {
           "id": "m30",
