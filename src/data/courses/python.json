@@ -1165,7 +1165,69 @@
           "topicCount": 18,
           "projectCount": 0,
           "plannedLessons": 5,
-          "items": []
+          "items": [
+            {
+              "id": "m15-overview",
+              "kind": "overview",
+              "title": "Module 15: Decorators and Context Managers",
+              "topic": "Wrapping functions and classes, and managing resources with with",
+              "published": true
+            },
+            {
+              "id": "m15-decorator-basics",
+              "kind": "lesson",
+              "number": 83,
+              "title": "Function decorators: wrapping a function to add behaviour",
+              "topic": "Introduction to decorators, functions as objects, wrappers, the @ syntax and functools.wraps",
+              "published": true
+            },
+            {
+              "id": "m15-decorator-patterns",
+              "kind": "lesson",
+              "number": 84,
+              "title": "Decorators with options, stacked decorators and class-based decorators",
+              "topic": "Decorators with arguments, nested decorators, decorator chaining and decorators written as classes",
+              "published": true
+            },
+            {
+              "id": "m15-class-decorators",
+              "kind": "lesson",
+              "number": 85,
+              "title": "Decorating classes, useful decorators and good habits",
+              "topic": "Class decorators, practical decorator examples and decorator best practices",
+              "published": true
+            },
+            {
+              "id": "m15-context-managers",
+              "kind": "lesson",
+              "number": 86,
+              "title": "The with statement: writing your own context managers",
+              "topic": "Introduction to context managers, with statement internals, __enter__ and __exit__",
+              "published": true
+            },
+            {
+              "id": "m15-contextlib",
+              "kind": "lesson",
+              "number": 87,
+              "title": "contextlib: context managers from a single function",
+              "topic": "The contextlib module, the contextmanager decorator and resource management",
+              "published": true
+            },
+            {
+              "id": "m15-review",
+              "kind": "review",
+              "title": "Module 15 review: check yourself and build an audit log",
+              "topic": "Recap, quiz, real-world case and mini project",
+              "published": true
+            },
+            {
+              "id": "m15-interview",
+              "kind": "interview",
+              "title": "Module 15 interview questions: Decorators and Context Managers",
+              "topic": "Questions asked about decorators and context managers, with answers",
+              "published": true
+            }
+          ]
         },
         {
           "id": "m16",
