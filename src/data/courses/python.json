@@ -837,7 +837,77 @@
           "topicCount": 23,
           "projectCount": 0,
           "plannedLessons": 6,
-          "items": []
+          "items": [
+            {
+              "id": "m11-overview",
+              "kind": "overview",
+              "title": "Module 11: Advanced Functions",
+              "topic": "Flexible parameters, scope, closures and functions as values",
+              "published": true
+            },
+            {
+              "id": "m11-args-kwargs",
+              "kind": "lesson",
+              "number": 58,
+              "title": "Collecting arguments: *args and **kwargs",
+              "topic": "Variable-length arguments, *args, **kwargs and passing arguments through",
+              "published": true
+            },
+            {
+              "id": "m11-parameter-kinds",
+              "kind": "lesson",
+              "number": 59,
+              "title": "Reading a signature: keyword-only, positional-only and annotations",
+              "topic": "Keyword-only and positional-only parameters, the full order of a signature and function annotations",
+              "published": true
+            },
+            {
+              "id": "m11-scope",
+              "kind": "lesson",
+              "number": 60,
+              "title": "Where a name lives: the LEGB rule, global and nonlocal",
+              "topic": "Variable scope, the LEGB rule, the global and nonlocal keywords",
+              "published": true
+            },
+            {
+              "id": "m11-closures",
+              "kind": "lesson",
+              "number": 61,
+              "title": "Functions inside functions: nested functions and closures",
+              "topic": "Nested functions, closures, function factories and the late-binding trap",
+              "published": true
+            },
+            {
+              "id": "m11-higher-order",
+              "kind": "lesson",
+              "number": 62,
+              "title": "Functions as values: higher-order functions, composition and partial",
+              "topic": "First-class functions, higher-order functions, lambda expressions, composition and partial functions",
+              "published": true
+            },
+            {
+              "id": "m11-recursion",
+              "kind": "lesson",
+              "number": 63,
+              "title": "Recursion in depth: nested data, repeated work and limits",
+              "topic": "Recursive functions on nested data, divide and conquer, repeated work and the recursion limit",
+              "published": true
+            },
+            {
+              "id": "m11-review",
+              "kind": "review",
+              "title": "Module 11 review: check yourself and build a command runner",
+              "topic": "Recap, quiz, real-world case and mini project",
+              "published": true
+            },
+            {
+              "id": "m11-interview",
+              "kind": "interview",
+              "title": "Module 11 interview questions: Advanced Functions",
+              "topic": "Questions asked about advanced functions, with answers",
+              "published": true
+            }
+          ]
         },
         {
           "id": "m12",
