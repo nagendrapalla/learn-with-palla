@@ -1,0 +1,108 @@
+// Java course, Module 31, Lesson 12 (n: 151): Java 19 (2022).
+import { lesson, part, p, t, note, code, table, ex } from "./_kit.js";
+
+export default lesson({
+  id: "m31-java-19",
+  n: 151,
+  module: 31,
+  packSlug: "m31",
+  title: "Java 19 (2022) — Project Loom Preview & AutoCloseable Pools",
+  subtitle: "Release 2022: Virtual Threads Preview 1, HashMap.newHashMap, AutoCloseable ExecutorService & Record Patterns Preview",
+  intro:
+    "Java 19 (September 2022) kicked off the public Project Loom and Pattern-Matching previews—letting developers test Virtual Threads and Record Patterns under --enable-preview while shipping handy stdlib helpers like HashMap.newHashMap and AutoCloseable ExecutorService right away!",
+  minutes: 9,
+  objectives: [
+    "Track Java 19 preview & incubator milestones honestly: Virtual Threads Preview 1 (JEP 425), Structured Concurrency Incubator 1 (JEP 428), Record Patterns Preview 1 (JEP 405), Pattern Switch Preview 3 (JEP 427), FFM Preview 1 (JEP 424)",
+    "Apply finalized Java 19 APIs: HashMap.newHashMap/newLinkedHashMap, ExecutorService extends AutoCloseable, Thread.threadId(), Locale.of()",
+    "Recognize Java 19 deprecations & ports: Thread.getId() & ThreadGroup.stop/destroy deprecated, Linux/RISC-V port (JEP 422)",
+  ],
+  parts: [
+    part("java19-table", "Java 19 (2022) Lifecycle & Feature Summary", 4,
+      table(["Category", "Java 19 Highlights (Released September 2022)"],
+        ["**Finalized Stdlib & Ports**", "**`ExecutorService extends AutoCloseable`** (try-with-resources shutdown!); **`HashMap.newHashMap(n)` / `HashSet.newHashSet(n)`** (exact load-factor pre-sizing!); **`Thread.threadId()`** (`final` safe replacement for overridable `getId()`); **`Locale.of(...)`** (replacing `new Locale(...)` constructors); Linux/RISC-V Port (`JEP 422`)"],
+        ["**Preview Features**", "**Virtual Threads Preview 1** (`JEP 425`); **Record Patterns Preview 1** (`JEP 405`); **Pattern Matching `switch` Preview 3** (`JEP 427`, replacing guarded `&&` syntax cleanly with **`when`** guards!); **Foreign Function & Memory Preview 1** (`JEP 424`)"],
+        ["**Incubator Features**", "**Structured Concurrency Incubator 1** (`JEP 428` `jdk.incubator.concurrent`); Vector API **Incubator 4** (`JEP 426`)"],
+        ["**Deprecated**", "`new Locale(...)` constructors deprecated cleanly in favor of `Locale.of(...)`; `Thread.getId()` deprecated (`final threadId()`); `ThreadGroup.destroy/stop/suspend` deprecated cleanly"],
+      ),
+    ),
+    part("java19-before-after", "Before & After + Upgrading pools & maps cleanly", 4,
+      p("**Migration convenience:** Notice two quiet boilerplate killers finalized right in Java 19 without preview flags: `try (ExecutorService pool = Executors.newFixedThreadPool(2))` eliminated manual `shutdown()` + `awaitTermination()` boilerplate, and `HashMap.newHashMap(expected)` ended the classic `new HashMap<>(100)` 0.75-load-factor off-by-one resize bug!"),
+      code(`// BEFORE Java 19: manual pool.shutdown()/awaitTermination + (int)(n / 0.75 + 1) map sizing
+// AFTER Java 19 (2022): try (ExecutorService) + HashMap.newHashMap + Locale.of
+import java.util.*;
+import java.util.concurrent.*;
+
+public class Java19Cleanups {\n    public static void main(String[] args) throws Exception {\n        Map<String, Integer> m = HashMap.newHashMap(100);\n        try (ExecutorService pool = Executors.newSingleThreadExecutor()) {\n            String tag = pool.submit(() -> Locale.of("en", "IN").toLanguageTag()).get();\n            m.put(tag, 1);\n        }\n        System.out.println(m);\n    }\n}`, "{en-IN=1}", { filename: "Java19Cleanups.java", since: "19" }),
+    ),
+  ],
+  mistakes: [
+    t("Calling `Thread.getId()` in new Java 19+ code", "`Thread.getId()` wasn't `final`, so subclasses could override it dangerously—Java 19 deprecated `getId()` cleanly in favor of `final long threadId()`."),
+    t("Using `new Locale(\"en\", \"US\")` in Java 19+", "Deprecated cleanly in Java 19 (`Locale.of(\"en\", \"US\")` avoids invalid inputs and reuses pooled canonical instances cleanly)."),
+  ],
+  exercises: [
+    ex("predict-threadid-final", "predict", "Use final Thread.threadId() cleanly (Java 19+)",
+      "Verify positive thread IDs returned via `Thread.currentThread().threadId()`.",
+      `public class ThreadId19 {\n    public static void main(String[] args) {\n        long id = Thread.currentThread().threadId();\n        System.out.println(id > 0);\n    }\n}`,
+      "true",
+      ["Java 19 introduced final threadId() so monitors/logs get tamper-proof thread IDs."],
+      `public class ThreadId19 {\n    public static void main(String[] args) {\n        long id = Thread.currentThread().threadId();\n        System.out.println(id > 0);\n    }\n}`,
+      "Replace deprecated Thread.getId() cleanly with threadId().",
+      { filename: "ThreadId19.java", since: "19" }),
+    ex("predict-new-hashset", "predict", "Pre-size HashSet cleanly via HashSet.newHashSet(expected)",
+      "Verify `HashSet.newHashSet(50)` builds a populated immutable/mutable set cleanly.",
+      `import java.util.HashSet;\n\npublic class NewSet19 {\n    public static void main(String[] args) {\n        HashSet<String> s = HashSet.newHashSet(50);\n        s.add("ok");\n        System.out.println(s);\n    }\n}`,
+      "[ok]",
+      ["HashSet.newHashSet(n), HashMap.newHashMap(n), WeakHashMap.newWeakHashMap(n) and LinkedHashMap.newLinkedHashMap(n) all arrived in Java 19."],
+      `import java.util.HashSet;\n\npublic class NewSet19 {\n    public static void main(String[] args) {\n        HashSet<String> s = HashSet.newHashSet(50);\n        s.add("ok");\n        System.out.println(s);\n    }\n}`,
+      "No more mental ceil(expected / 0.75) arithmetic needed.",
+      { filename: "NewSet19.java", since: "19" }),
+    ex("fix-locale-of", "fix", "Replace deprecated new Locale(...) with Locale.of(...)",
+      "Migrate deprecated `new Locale(\"fr\", \"FR\")` cleanly to `Locale.of(\"fr\", \"FR\")` (`fr-FR`).",
+      `import java.util.Locale;\n\npublic class LocaleOfFix19 {\n    public static void main(String[] args) {\n        Locale loc = Locale.of("fr", "FR");\n        System.out.println(loc.toLanguageTag());\n    }\n}`,
+      "fr-FR",
+      ["Locale.of(lang, country) caches normalized Locale objects cleanly without deprecated constructors."],
+      `import java.util.Locale;\n\npublic class LocaleOfFix19 {\n    public static void main(String[] args) {\n        Locale loc = Locale.of("fr", "FR");\n        System.out.println(loc.toLanguageTag());\n    }\n}`,
+      "Warning-free internationalization helper in Java 19+.",
+      { filename: "LocaleOfFix19.java", since: "19" }),
+    ex("fix-autoclose-executor", "fix", "Close ExecutorService automatically via try-with-resources (Java 19+)",
+      "Wrap `Executors.newFixedThreadPool(2)` inside `try (var pool = ...)` removing manual shutdown calls (`done`).",
+      `import java.util.concurrent.*;\n\npublic class ExecAutoClose19Fix {\n    public static void main(String[] args) throws Exception {\n        String out;\n        try (ExecutorService pool = Executors.newFixedThreadPool(2)) {\n            out = pool.submit(() -> "done").get();\n        }\n        System.out.println(out);\n    }\n}`,
+      "done",
+      ["try (ExecutorService pool = ...) initiates orderly shutdown and awaits completion cleanly."],
+      `import java.util.concurrent.*;\n\npublic class ExecAutoClose19Fix {\n    public static void main(String[] args) throws Exception {\n        String out;\n        try (ExecutorService pool = Executors.newFixedThreadPool(2)) {\n            out = pool.submit(() -> "done").get();\n        }\n        System.out.println(out);\n    }\n}`,
+      "Zero boilerplate leaks on one-off concurrent tasks.",
+      { filename: "ExecAutoClose19Fix.java", since: "19" }),
+    ex("complete-when-guard-history", "complete", "Compute pre-sized capacity formula used inside HashMap.newHashMap(n)",
+      "Verify `HashMap.newHashMap(numMappings)` creates capacity via `(int) Math.ceil(numMappings / 0.75)` cleanly for `n = 12` (`16`).",
+      `public class CapFormula19 {\n    public static int minTableCapacity(int n) {\n        // TODO: compute ceil(n / 0.75) cleanly and print for n=12\n        return (int) Math.ceil(n / 0.75);\n    }\n    public static void main(String[] args) {\n        System.out.println(minTableCapacity(12));\n    }\n}`,
+      "16",
+      ["12 / 0.75 = 16 exact capacity threshold before resize triggers!"],
+      `public class CapFormula19 {\n    public static int minTableCapacity(int n) {\n        return (int) Math.ceil(n / 0.75);\n    }\n    public static void main(String[] args) {\n        System.out.println(minTableCapacity(12));\n    }\n}`,
+      "Understanding HashMap.newHashMap's threshold formula clarifies Java 19's clean helper.",
+      { filename: "CapFormula19.java" }),
+    ex("build-run-and-collect", "build", "Run multiple tasks concurrently in Java 19 AutoCloseable pool cleanly",
+      "Write `PoolCollector19` with `public static java.util.List<String> upperAll(java.util.List<String> items) throws Exception` creating `var results = new java.util.ArrayList<String>()`, submitting uppercase conversions to `try (var pool = java.util.concurrent.Executors.newFixedThreadPool(2))`, collecting results cleanly in order, and returning `results`. Test `[\"a\", \"b\"]` -> `[A, B]` in `main`.",
+      undefined,
+      "[A, B]",
+      ["Submit items to try-with-resources ExecutorService, gather futures cleanly in input order."],
+      `import java.util.*;\nimport java.util.concurrent.*;\n\npublic class PoolCollector19 {\n    public static List<String> upperAll(List<String> items) throws Exception {\n        try (ExecutorService pool = Executors.newFixedThreadPool(2)) {\n            List<Future<String>> fs = items.stream().map(s -> pool.submit(s::toUpperCase)).toList();\n            List<String> out = new ArrayList<>(items.size());\n            for (Future<String> f : fs) out.add(f.get());\n            return out;\n        }\n    }\n\n    public static void main(String[] args) throws Exception {\n        System.out.println(upperAll(List.of("a", "b")));\n    }\n}`,
+      "Java 19 AutoCloseable ExecutorService joins all tasks cleanly before closing scope.",
+      {
+        filename: "PoolCollector19.java",
+        starter: `public static java.util.List<String> upperAll(java.util.List<String> items) throws Exception {\n    // TODO: uppercase items via try (ExecutorService pool = Executors.newFixedThreadPool(2))\n    return java.util.List.of();\n}`,
+        tests: `try { checkEquals(java.util.List.of("A", "B"), Exercises.upperAll(java.util.List.of("a", "b")), "pool upper"); } catch (Exception e) { throw new AssertionError(e); }`,
+      }),
+  ],
+  takeaways: [
+    "Java 19 (2022) launched previews of Virtual Threads & Record Patterns, updated pattern guards to `when`, and finalized `AutoCloseable` `ExecutorService` + `HashMap.newHashMap`.",
+  ],
+  next: {
+    id: "m31-java-20",
+    label: "Next: Java 20 (2023)",
+    connection: "Inspect Java 20: Scoped Values Incubator debut, new URL(String) deprecation, Float16 conversions and LTS-21 staging.",
+  },
+  references: [
+    { title: "Java 19 Release Notes & JEPs 405, 424, 425, 427, 428", author: "OpenJDK", year: 2022, note: "Loom previews, pattern refinements and AutoCloseable pools." },
+  ],
+});
+

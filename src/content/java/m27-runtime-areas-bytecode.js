@@ -102,7 +102,7 @@ export default lesson({
     "Bytecode dispatches dynamically across `invokestatic`, `invokespecial`, `invokevirtual`, `invokeinterface` and `invokedynamic` cleanly with table-driven `try/catch`.",
   ],
   next: {
-    id: "m27-jit-and-aot",
+    id: "m27-jit-tiered-and-aot",
     label: "Next: Tiered JIT Compilation, Escape Analysis & AOT Linking",
     connection: "Finish Module 27 by seeing how HotSpot profiles hot methods cleanly into C2 machine code and caches AOT metadata.",
   },

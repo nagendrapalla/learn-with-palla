@@ -17,7 +17,7 @@ export default review({
     "m27-jvm-and-classfile",
     "m27-classloading-delegation",
     "m27-runtime-areas-bytecode",
-    "m27-jit-and-aot",
+    "m27-jit-tiered-and-aot",
   ],
   notes: [
     ".class contains 0xCAFEBABE, major version (44 + release), Constant Pool, fields, methods and attributes; Java 24 JEP 484 provides java.lang.classfile.ClassFile.",

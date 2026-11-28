@@ -6,6 +6,7 @@ export default lesson({
   n: 123,
   module: 27,
   packSlug: "m27",
+  packTitle: "Module 27 — JVM Architecture, Class Loading and Bytecode",
   title: "JVM Architecture, .class Structure and the Java 24 Class-File API",
   subtitle: "HotSpot subsystems, 0xCAFEBABE, Constant Pool, ClassFile.latestMajorVersion() and JEP 484 ClassFile API",
   intro:

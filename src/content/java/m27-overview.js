@@ -19,9 +19,9 @@ export default overview({
   before: ["m26-review"],
   beforeNotes: ["Remember javac -> .class bytecode -> java execution flow from Module 1 as we zoom straight inside the JVM."],
   ids: [
-    "m27-bytecode-and-classfile-api",
+    "m27-jvm-and-classfile",
     "m27-classloading-delegation",
-    "m27-runtime-areas-and-opcodes",
+    "m27-runtime-areas-bytecode",
     "m27-jit-tiered-and-aot",
     "m27-review",
     "m27-interview",
@@ -43,7 +43,7 @@ export default overview({
     "Tested ClassFile inspection and ClassLoader helpers compile into the Module 27 practice pack.",
   ],
   next: {
-    id: "m27-bytecode-and-classfile-api",
+    id: "m27-jvm-and-classfile",
     connection: "Start inside .class files with 0xCAFEBABE headers, Constant Pools and Java 24's Class-File API (JEP 484).",
   },
 });

@@ -19,11 +19,11 @@ export default overview({
   before: ["m27-review"],
   beforeNotes: ["Remember Heap (objects) vs Metaspace (native class metadata) vs Direct off-heap buffers from Module 27."],
   ids: [
-    "m28-object-layout-and-tlab",
-    "m28-gc-roots-and-barriers",
+    "m28-object-layout-tlabs",
+    "m28-gc-roots-phases",
     "m28-references-and-cleaner",
     "m28-collectors-g1-zgc-shenandoah",
-    "m28-leaks-oom-and-tuning",
+    "m28-leaks-metaspace-flags",
     "m28-review",
     "m28-interview",
   ],
@@ -45,7 +45,7 @@ export default overview({
     "Tested Cleaner, WeakReference, object-alignment and GC-tuning helpers compile into the Module 28 practice pack.",
   ],
   next: {
-    id: "m28-object-layout-and-tlab",
+    id: "m28-object-layout-tlabs",
     connection: "Start with what an object actually looks like in HotSpot RAM: headers, padding, Compressed OOPs and TLAB pointer-bumping.",
   },
 });

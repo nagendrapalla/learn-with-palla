@@ -144,7 +144,8 @@ export default review({
         "Syntax error.",
         "String becomes Object.",
       ], 0, "Write new Box<>(\"text\") to invoke diamond inference cleanly."),
-    qs("You pass `List<String>` through an old raw `List` helper that inserts `Integer 42`. When does `ClassCastException` occur?", [
+    qs("You pass `List<String>` through an old raw `List` helper that inserts `Integer 42`.",
+      "When does `ClassCastException` occur?", [
       "Later when generic code reads an item out of the List<String> and hits the compiler-inserted (String) cast.",
       "Immediately inside raw.add(42).",
       "Never; 42 turns into \"42\".",

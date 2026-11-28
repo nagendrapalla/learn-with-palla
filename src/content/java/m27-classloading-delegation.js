@@ -97,7 +97,7 @@ export default lesson({
     "Parent Delegation secures core `java.*` classes, while runtime class identity equals `(name, definingClassLoader)`.",
   ],
   next: {
-    id: "m27-runtime-areas-and-opcodes",
+    id: "m27-runtime-areas-bytecode",
     label: "Next: Runtime Data Areas, Stack Frames & Opcodes",
     connection: "Inspect shared Heap/Metaspace vs per-thread JVM Stacks, operand stack slots and Exception Tables.",
   },

@@ -30,7 +30,6 @@ for (const from of manifest.redirects) {
 // A course that is not open yet must stay out of the sitemap.
 for (const page of listed) {
   if (page.startsWith("/python")) problems.push(`${page}: Python is not open yet but is in the sitemap`);
-  if (page.startsWith("/java")) problems.push(`${page}: Java is not open yet but is in the sitemap`);
 }
 
 console.log(`Site check: ${manifest.pages.length} pages and ${manifest.redirects.length} redirects checked, ${problems.length} ${problems.length === 1 ? "problem" : "problems"}.`);

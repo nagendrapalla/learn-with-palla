@@ -3,14 +3,7 @@
     "id": "start",
     "title": "Start here",
     "items": [
-      {
-        "id": "setup",
-        "kind": "setup",
-        "number": 0,
-        "title": "Set up Java on your computer",
-        "topic": "Install JDK 21 LTS, choose an editor and run your first file",
-        "published": true
-      }
+      { "id": "setup", "kind": "setup", "number": 0, "title": "Set up Java on your computer", "topic": "Install JDK 21 LTS, choose an editor and run your first file", "published": true }
     ]
   },
   "levels": [
@@ -40,78 +33,15 @@
           "projectCount": 0,
           "plannedLessons": 6,
           "items": [
-            {
-              "id": "m01-overview",
-              "kind": "overview",
-              "number": 0,
-              "title": "Module 1: Introduction to Java and JVM Architecture",
-              "topic": "What Module 1 covers, in what order, and how to practise",
-              "published": true
-            },
-            {
-              "id": "m01-what-is-java",
-              "kind": "lesson",
-              "number": 1,
-              "title": "What Java is, and why so many systems run on it",
-              "topic": "Java's story, core design goals, portability and where it is used",
-              "published": true
-            },
-            {
-              "id": "m01-jdk-jre-jvm",
-              "kind": "lesson",
-              "number": 2,
-              "title": "JDK, JRE and JVM: what runs your Java code",
-              "topic": "The JVM specification vs HotSpot, JRE vs JDK, OpenJDK vendors and tools",
-              "published": true
-            },
-            {
-              "id": "m01-jshell-and-running",
-              "kind": "lesson",
-              "number": 3,
-              "title": "Two ways to run Java: JShell and compiled files",
-              "topic": "JShell REPL, javac + java, single-file launch and command-line arguments",
-              "published": true
-            },
-            {
-              "id": "m01-how-java-runs",
-              "kind": "lesson",
-              "number": 4,
-              "title": "How Java runs your code",
-              "topic": "Bytecode compilation, class loading, verification, JIT and javap -c",
-              "published": true
-            },
-            {
-              "id": "m01-syntax-and-structure",
-              "kind": "lesson",
-              "number": 5,
-              "title": "Java syntax, structure and keywords",
-              "topic": "Class-file rules, main anatomy, blocks, comments, keywords and identifiers",
-              "published": true
-            },
-            {
-              "id": "m01-style-and-first-program",
-              "kind": "lesson",
-              "number": 6,
-              "title": "Code style and your first interactive program",
-              "topic": "Java naming conventions, println/printf formatting and Scanner input",
-              "published": true
-            },
-            {
-              "id": "m01-review",
-              "kind": "review",
-              "number": 0,
-              "title": "Module 1 review",
-              "topic": "Recap, NameCard mini project, real-world case and 15-question quiz",
-              "published": true
-            },
-            {
-              "id": "m01-interview",
-              "kind": "interview",
-              "number": 0,
-              "title": "Module 1 interview questions",
-              "topic": "Beginner, intermediate and advanced Q&A on Java and JVM basics",
-              "published": true
-            }
+            { "id": "m01-overview", "kind": "overview", "number": 0, "title": "Module 1: Introduction to Java and JVM Architecture", "topic": "What Module 1 covers, in what order, and how to practise", "published": true },
+            { "id": "m01-what-is-java", "kind": "lesson", "number": 1, "title": "What Java is, and why so many systems run on it", "topic": "Java's story, core design goals, portability and where it is used", "published": true },
+            { "id": "m01-jdk-jre-jvm", "kind": "lesson", "number": 2, "title": "JDK, JRE and JVM: what runs your Java code", "topic": "The JVM specification vs HotSpot, JRE vs JDK, OpenJDK vendors and tools", "published": true },
+            { "id": "m01-jshell-and-running", "kind": "lesson", "number": 3, "title": "Two ways to run Java: JShell and compiled files", "topic": "JShell REPL, javac + java, single-file launch and command-line arguments", "published": true },
+            { "id": "m01-how-java-runs", "kind": "lesson", "number": 4, "title": "How Java runs your code", "topic": "Bytecode compilation, class loading, verification, JIT and javap -c", "published": true },
+            { "id": "m01-syntax-and-structure", "kind": "lesson", "number": 5, "title": "Java syntax, structure and keywords", "topic": "Class-file rules, main anatomy, blocks, comments, keywords and identifiers", "published": true },
+            { "id": "m01-style-and-first-program", "kind": "lesson", "number": 6, "title": "Code style and your first interactive program", "topic": "Java naming conventions, println/printf formatting and Scanner input", "published": true },
+            { "id": "m01-review", "kind": "review", "number": 0, "title": "Module 1 review", "topic": "Recap, NameCard mini project, real-world case and 15-question quiz", "published": true },
+            { "id": "m01-interview", "kind": "interview", "number": 0, "title": "Module 1 interview questions", "topic": "Beginner, intermediate and advanced Q&A on Java and JVM basics", "published": true }
           ]
         },
         {
@@ -323,7 +253,15 @@
           "topicCount": 15,
           "projectCount": 0,
           "plannedLessons": 4,
-          "items": []
+          "items": [
+            { "id": "m11-overview", "kind": "overview", "number": 0, "title": "Module 11: Generics and Type Safety", "topic": "What Module 11 covers, in what order, and how to practise", "published": true },
+            { "id": "m11-generic-basics", "kind": "lesson", "number": 54, "title": "Why generics exist: classes, methods and diamond inference", "topic": "Eliminating unsafe Object casts with type parameters <T> and Java 7+ <>", "published": true },
+            { "id": "m11-bounds-wildcards", "kind": "lesson", "number": 55, "title": "Bounded types, invariance and unbounded wildcards", "topic": "<T extends Bound>, multiple bounds with &, why generics are invariant and using ?", "published": true },
+            { "id": "m11-pecs-capture", "kind": "lesson", "number": 56, "title": "Bounded wildcards and PECS", "topic": "Producer Extends, Consumer Super (? extends T vs ? super T) and wildcard capture", "published": true },
+            { "id": "m11-erasure-restrictions", "kind": "lesson", "number": 57, "title": "Type erasure, bridge methods and @SafeVarargs", "topic": "How generics compile down to Object/bounds, synthetic bridge methods, restrictions and heap pollution", "published": true },
+            { "id": "m11-review", "kind": "review", "number": 0, "title": "Module 11 review: generics, PECS and typed stack", "topic": "Recap, quiz, real-world case and mini project", "published": true },
+            { "id": "m11-interview", "kind": "interview", "number": 0, "title": "Module 11 interview questions", "topic": "Questions asked about Java generics, invariance, PECS, type erasure and bridge methods, with answers", "published": true }
+          ]
         },
         {
           "id": "m12",
@@ -333,7 +271,17 @@
           "topicCount": 23,
           "projectCount": 0,
           "plannedLessons": 6,
-          "items": []
+          "items": [
+            { "id": "m12-overview", "kind": "overview", "number": 0, "title": "Module 12: Collections Framework — Lists, Sets, Queues and Maps", "topic": "What Module 12 covers, in what order, and how to practise", "published": true },
+            { "id": "m12-hierarchy-and-iterators", "kind": "lesson", "number": 58, "title": "Collections hierarchy, fail-fast Iterators and Sequenced collections", "topic": "Iterable, Collection vs Map, removing safely during iteration and Java 21 JEP 431", "published": true },
+            { "id": "m12-lists", "kind": "lesson", "number": 59, "title": "Lists: ArrayList, LinkedList and legacy replacements", "topic": "Random access vs node links, remove(int) vs remove(Integer) and why Stack/Vector are obsolete", "published": true },
+            { "id": "m12-sets", "kind": "lesson", "number": 60, "title": "Sets: HashSet, LinkedHashSet, TreeSet and EnumSet", "topic": "Uniqueness contracts, ordering guarantees, NavigableSet range queries and bit-packed EnumSet", "published": true },
+            { "id": "m12-queues-deques", "kind": "lesson", "number": 61, "title": "Queues and Deques: ArrayDeque and PriorityQueue", "topic": "Throwing vs special-value methods, why ArrayDeque replaces Stack, and heap ordering", "published": true },
+            { "id": "m12-maps", "kind": "lesson", "number": 62, "title": "Maps: HashMap, LinkedHashMap, TreeMap, EnumMap and merge", "topic": "Null rules, insertion vs access-order LRU preview, NavigableMap and computeIfAbsent / merge", "published": true },
+            { "id": "m12-contracts-unmodifiable", "kind": "lesson", "number": 63, "title": "Unmodifiable collections, equals/hashCode and Comparators", "topic": "List.of vs List.copyOf vs unmodifiableList, mutable key traps and Comparator composition", "published": true },
+            { "id": "m12-review", "kind": "review", "number": 0, "title": "Module 12 review: collections, maps and word frequency ranker", "topic": "Recap, quiz, real-world case and mini project", "published": true },
+            { "id": "m12-interview", "kind": "interview", "number": 0, "title": "Module 12 interview questions", "topic": "Questions asked about Lists, Sets, Queues, Maps, SequencedCollection, fail-fast iterators and Comparators, with answers", "published": true }
+          ]
         },
         {
           "id": "m13",
@@ -343,7 +291,15 @@
           "topicCount": 13,
           "projectCount": 0,
           "plannedLessons": 4,
-          "items": []
+          "items": [
+            { "id": "m13-overview", "kind": "overview", "number": 0, "title": "Module 13: Functional Programming — Lambdas, Functional Interfaces and Method References", "topic": "What Module 13 covers, in what order, and how to practise", "published": true },
+            { "id": "m13-lambdas-target-typing", "kind": "lesson", "number": 64, "title": "Lambdas, @FunctionalInterface and target typing", "topic": "Behavior parameterization, SAM contracts, anonymous class vs lambda this and var parameters", "published": true },
+            { "id": "m13-capture-and-standard-fi", "kind": "lesson", "number": 65, "title": "Effectively final capture and java.util.function", "topic": "Stack-vs-heap lifetime rules, Predicate, Function, Consumer, Supplier, Operators and Bi-variants", "published": true },
+            { "id": "m13-primitives-composition", "kind": "lesson", "number": 66, "title": "Primitive functional interfaces and composition", "topic": "Avoiding autoboxing with IntPredicate/ToIntFunction and chaining andThen, compose, and, or, negate", "published": true },
+            { "id": "m13-method-refs-indify", "kind": "lesson", "number": 67, "title": "Method references and invokedynamic under the hood", "topic": "Static, bound instance, unbound instance, constructor ::new and LambdaMetafactory", "published": true },
+            { "id": "m13-review", "kind": "review", "number": 0, "title": "Module 13 review: lambdas, functional interfaces and pipeline filter", "topic": "Recap, quiz, real-world case and mini project", "published": true },
+            { "id": "m13-interview", "kind": "interview", "number": 0, "title": "Module 13 interview questions", "topic": "Questions asked about lambdas, @FunctionalInterface, effectively final, boxing interfaces and invokedynamic, with answers", "published": true }
+          ]
         },
         {
           "id": "m14",
@@ -353,7 +309,16 @@
           "topicCount": 19,
           "projectCount": 0,
           "plannedLessons": 5,
-          "items": []
+          "items": [
+            { "id": "m14-overview", "kind": "overview", "number": 0, "title": "Module 14: Stream API, Collectors and Optional", "topic": "What Module 14 covers, in what order, and how to practise", "published": true },
+            { "id": "m14-stream-pipelines", "kind": "lesson", "number": 68, "title": "Lazy stream pipelines: filter, map, flatMap and mapMulti", "topic": "External vs internal iteration, single-use streams and flattening nested sequences", "published": true },
+            { "id": "m14-stream-ops-and-primitives", "kind": "lesson", "number": 69, "title": "Stream operations, reduce and primitive streams", "topic": "distinct, sorted, takeWhile/dropWhile, terminal matches, reduce and IntStream", "published": true },
+            { "id": "m14-collectors-gatherers", "kind": "lesson", "number": 70, "title": "Collectors, groupingBy, teeing and Stream Gatherers", "topic": "toList vs Collectors.toList, duplicate keys in toMap, downstream collectors and Java 24 JEP 485", "published": true },
+            { "id": "m14-parallel-streams", "kind": "lesson", "number": 71, "title": "Parallel streams and when they hurt performance", "topic": "ForkJoinPool.commonPool, splittability, shared-state races and blocking I/O hazards", "published": true },
+            { "id": "m14-optional", "kind": "lesson", "number": 72, "title": "Optional: modeling absent return values cleanly", "topic": "of vs ofNullable, map/flatMap/filter, orElse vs orElseGet trap and Optional anti-patterns", "published": true },
+            { "id": "m14-review", "kind": "review", "number": 0, "title": "Module 14 review: streams, collectors, Optional and sales analyzer", "topic": "Recap, quiz, real-world case and mini project", "published": true },
+            { "id": "m14-interview", "kind": "interview", "number": 0, "title": "Module 14 interview questions", "topic": "Questions asked about Streams, lazy evaluation, Collectors, Gatherers, parallel streams and Optional, with answers", "published": true }
+          ]
         },
         {
           "id": "m15",
@@ -363,7 +328,15 @@
           "topicCount": 13,
           "projectCount": 0,
           "plannedLessons": 4,
-          "items": []
+          "items": [
+            { "id": "m15-overview", "kind": "overview", "number": 0, "title": "Module 15: Java 8+ Date and Time API", "topic": "What Module 15 covers, in what order, and how to practise", "published": true },
+            { "id": "m15-local-and-instant", "kind": "lesson", "number": 73, "title": "Immutable java.time: Instant, LocalDate, LocalTime and LocalDateTime", "topic": "Why legacy Date/Calendar/SimpleDateFormat failed, ISO-8601 and machine vs human time", "published": true },
+            { "id": "m15-zones-and-dst", "kind": "lesson", "number": 74, "title": "Time zones, OffsetDateTime, ZonedDateTime and DST", "topic": "IANA ZoneId rules vs fixed ZoneOffset, and Daylight Saving Time spring-forward gaps", "published": true },
+            { "id": "m15-duration-period-adjusters", "kind": "lesson", "number": 75, "title": "Duration, Period, ChronoUnit and TemporalAdjusters", "topic": "Time-based durations vs calendar periods, exact intervals and calendar navigation", "published": true },
+            { "id": "m15-formatting-clock-legacy", "kind": "lesson", "number": 76, "title": "Formatting, testable Clock and legacy Date interop", "topic": "Thread-safe DateTimeFormatter, DateTimeParseException, Clock.fixed and java.util.Date/SQL bridging", "published": true },
+            { "id": "m15-review", "kind": "review", "number": 0, "title": "Module 15 review: java.time and global meeting converter", "topic": "Recap, quiz, real-world case and mini project", "published": true },
+            { "id": "m15-interview", "kind": "interview", "number": 0, "title": "Module 15 interview questions", "topic": "Questions asked about java.time immutability, Instant vs ZonedDateTime, DST gaps, Duration vs Period and Clock, with answers", "published": true }
+          ]
         },
         {
           "id": "m16",
@@ -373,7 +346,16 @@
           "topicCount": 19,
           "projectCount": 0,
           "plannedLessons": 5,
-          "items": []
+          "items": [
+            { "id": "m16-overview", "kind": "overview", "number": 0, "title": "Module 16: Java I/O, NIO.2 and Serialization", "topic": "What Module 16 covers, in what order, and how to practise", "published": true },
+            { "id": "m16-io-streams", "kind": "lesson", "number": 77, "title": "Byte streams, character streams and buffering", "topic": "InputStream/OutputStream vs Reader/Writer, decorators, flushing and Java 18 UTF-8 default", "published": true },
+            { "id": "m16-nio2-files", "kind": "lesson", "number": 78, "title": "Modern NIO.2: Path, Files utilities and Files.lines", "topic": "Path.of, readString, writeString, copy/move/mismatch and streaming large files safely", "published": true },
+            { "id": "m16-walking-and-watching", "kind": "lesson", "number": 79, "title": "Directory walking, attributes and WatchService", "topic": "Files.walk, Files.find, SimpleFileVisitor, BasicFileAttributes and filesystem change events", "published": true },
+            { "id": "m16-channels-buffers", "kind": "lesson", "number": 80, "title": "FileChannel and the ByteBuffer state machine", "topic": "Capacity, position, limit, flip(), clear(), compact(), direct buffers and MappedByteBuffer", "published": true },
+            { "id": "m16-serialization-security", "kind": "lesson", "number": 81, "title": "Java Serialization and deserialization security", "topic": "Serializable, serialVersionUID, transient, records, gadget chains and ObjectInputFilter", "published": true },
+            { "id": "m16-review", "kind": "review", "number": 0, "title": "Module 16 review: Java I/O, NIO.2 and Serialization", "topic": "Recap, quiz, real-world case and mini project", "published": true },
+            { "id": "m16-interview", "kind": "interview", "number": 0, "title": "Module 16 interview questions", "topic": "Questions asked about java.io decorators, NIO.2 Path/Files handles, ByteBuffer states and deserialization security, with answers", "published": true }
+          ]
         },
         {
           "id": "m17",
@@ -383,7 +365,15 @@
           "topicCount": 16,
           "projectCount": 0,
           "plannedLessons": 4,
-          "items": []
+          "items": [
+            { "id": "m17-overview", "kind": "overview", "number": 0, "title": "Module 17: Regular Expressions, Annotations and Reflection", "topic": "What Module 17 covers, in what order, and how to practise", "published": true },
+            { "id": "m17-regex-pattern-matcher", "kind": "lesson", "number": 82, "title": "Regular expressions with Pattern and Matcher", "topic": "Pre-compiled Pattern, find() vs matches(), named groups, lookarounds and ReDoS defense", "published": true },
+            { "id": "m17-annotations", "kind": "lesson", "number": 83, "title": "Annotations — custom metadata from SOURCE to RUNTIME", "topic": "@interface declarations, @Retention policies, @Target, defaults and @Repeatable", "published": true },
+            { "id": "m17-reflection-and-encapsulation", "kind": "lesson", "number": 84, "title": "Runtime Reflection and Strong Encapsulation", "topic": "Class<?>, getDeclared* vs public APIs, RecordComponent, setAccessible and JDK 17–26+ encapsulation", "published": true },
+            { "id": "m17-proxies-methodhandles", "kind": "lesson", "number": 85, "title": "Dynamic Proxies and MethodHandles", "topic": "java.lang.reflect.Proxy, InvocationHandler, MethodHandles.Lookup and when NOT to use reflection", "published": true },
+            { "id": "m17-review", "kind": "review", "number": 0, "title": "Module 17 review: Regex, Annotations and Reflection", "topic": "Recap, quiz, real-world case and mini project", "published": true },
+            { "id": "m17-interview", "kind": "interview", "number": 0, "title": "Module 17 interview questions", "topic": "Questions asked about Regex ReDoS & anchors, annotation RetentionPolicy, Reflection encapsulation and MethodHandles, with answers", "published": true }
+          ]
         },
         {
           "id": "m18",
@@ -393,7 +383,14 @@
           "topicCount": 12,
           "projectCount": 0,
           "plannedLessons": 3,
-          "items": []
+          "items": [
+            { "id": "m18-overview", "kind": "overview", "number": 0, "title": "Module 18: Core Java Networking", "topic": "What Module 18 covers, in what order, and how to practise", "published": true },
+            { "id": "m18-sockets-uri", "kind": "lesson", "number": 86, "title": "InetAddress, URI vs URL, TCP/UDP Sockets and Timeouts", "topic": "Why URL(String) was deprecated in Java 20, Socket/ServerSocket, DatagramSocket and read timeouts", "published": true },
+            { "id": "m18-httpclient", "kind": "lesson", "number": 87, "title": "Modern java.net.http.HttpClient — Sync and Async", "topic": "HttpClient.Builder, HttpRequest, BodyHandlers, send vs sendAsync, timeouts and Java 21 AutoCloseable", "published": true },
+            { "id": "m18-simple-server-and-framing", "kind": "lesson", "number": 88, "title": "Simple Web Server, TCP Framing and Concurrent Sockets", "topic": "Java 18 jwebserver / SimpleFileServer, HttpServer routing and length-prefixed framing", "published": true },
+            { "id": "m18-review", "kind": "review", "number": 0, "title": "Module 18 review: Core Java Networking", "topic": "Recap, quiz, real-world case and mini project", "published": true },
+            { "id": "m18-interview", "kind": "interview", "number": 0, "title": "Module 18 interview questions", "topic": "Questions asked about URI vs URL DNS flaw, TCP byte streams & framing, timeouts, HttpClient and Virtual Threads, with answers", "published": true }
+          ]
         },
         {
           "id": "m19",
@@ -403,7 +400,15 @@
           "topicCount": 14,
           "projectCount": 0,
           "plannedLessons": 4,
-          "items": []
+          "items": [
+            { "id": "m19-overview", "kind": "overview", "number": 0, "title": "Module 19: JDBC — Core Database Connectivity", "topic": "What Module 19 covers, in what order, and how to practise", "published": true },
+            { "id": "m19-jdbc-architecture", "kind": "lesson", "number": 89, "title": "JDBC Architecture, Drivers and Connections", "topic": "java.sql abstractions, Type-4 thin drivers, ServiceLoader discovery and LIFO resource closing", "published": true },
+            { "id": "m19-prepared-statements-and-resultset", "kind": "lesson", "number": 90, "title": "PreparedStatement, SQL Injection Prevention and ResultSet", "topic": "Parameterized ? placeholders, plan caching, NULL semantics (wasNull), generated keys and java.time mapping", "published": true },
+            { "id": "m19-transactions-and-batching", "kind": "lesson", "number": 91, "title": "Transactions, Savepoints, Isolation Levels and Batching", "topic": "setAutoCommit(false), commit/rollback, Savepoint, ANSI isolation anomalies and chunked executeBatch", "published": true },
+            { "id": "m19-datasource-and-dao-patterns", "kind": "lesson", "number": 92, "title": "DataSource, Connection Pooling and Clean DAO Structure", "topic": "DriverManager vs javax.sql.DataSource, pool lease leaks, Virtual Threads and pure DAO boundaries", "published": true },
+            { "id": "m19-review", "kind": "review", "number": 0, "title": "Module 19 review: JDBC Core Database Connectivity", "topic": "Recap, quiz, real-world case and mini project", "published": true },
+            { "id": "m19-interview", "kind": "interview", "number": 0, "title": "Module 19 interview questions", "topic": "Questions asked about PreparedStatement SQL-injection safety, NULL/java.time mapping, transactions, batching and DataSource pooling, with answers", "published": true }
+          ]
         },
         {
           "id": "m20",
@@ -413,7 +418,14 @@
           "topicCount": 11,
           "projectCount": 0,
           "plannedLessons": 3,
-          "items": []
+          "items": [
+            { "id": "m20-overview", "kind": "overview", "number": 0, "title": "Module 20: Debugging, Logging and Plain-Java Testing", "topic": "What Module 20 covers, in what order, and how to practise", "published": true },
+            { "id": "m20-debugging-assertions-jdb", "kind": "lesson", "number": 93, "title": "Stack Traces, Assertions (-ea) and the jdb Debugger", "topic": "Caused-by chains, suppressed exceptions, assert invariants vs public validation and JDK jdb", "published": true },
+            { "id": "m20-jul-and-system-logger", "kind": "lesson", "number": 94, "title": "Logging in Core Java — java.util.logging and System.Logger", "topic": "JUL Levels/Handlers vs Java 9 System.Logger (JEP 264) SPI and lazy Supplier evaluation", "published": true },
+            { "id": "m20-plain-java-testing", "kind": "lesson", "number": 95, "title": "Designing Testable Code and Plain-Java Test Harnesses", "topic": "Dependency injection via constructors, fakes/stubs without frameworks and self-contained Core Java tests", "published": true },
+            { "id": "m20-review", "kind": "review", "number": 0, "title": "Module 20 review: Debugging, Logging and Plain-Java Testing", "topic": "Recap, quiz, real-world case and mini project", "published": true },
+            { "id": "m20-interview", "kind": "interview", "number": 0, "title": "Module 20 interview questions", "topic": "Questions asked about Stack trace forensics, assert vs validation, System.Logger lazy logging and testable architecture, with answers", "published": true }
+          ]
         },
         {
           "id": "m21",
@@ -423,7 +435,18 @@
           "topicCount": 0,
           "projectCount": 8,
           "plannedLessons": 0,
-          "items": [],
+          "items": [
+            { "id": "m21-overview", "kind": "overview", "number": 0, "title": "Module 21: Intermediate Java Projects", "topic": "What Module 21 covers, in what order, and how to practise", "published": true },
+            { "id": "m21-socket-chat", "kind": "project", "number": 96, "title": "Project 1: Multi-client socket chat server and client", "topic": "TCP ServerSocket, line framing, ConcurrentHashMap active clients and Virtual Threads", "published": true },
+            { "id": "m21-async-http-analyzer", "kind": "project", "number": 97, "title": "Project 2: Async HTTP client and response analyzer", "topic": "HttpClient.sendAsync fan-out, CompletableFuture.allOf, timeouts and status reporting", "published": true },
+            { "id": "m21-log-analyzer", "kind": "project", "number": 98, "title": "Project 3: High-volume log file analyzer", "topic": "Streaming Files.lines, pre-compiled Pattern named groups and Collectors frequency maps", "published": true },
+            { "id": "m21-finance-ledger", "kind": "project", "number": 99, "title": "Project 4: Personal finance ledger", "topic": "BigDecimal exact currency, YearMonth grouping, SequencedCollection ordering and CSV storage", "published": true },
+            { "id": "m21-dir-sync", "kind": "project", "number": 100, "title": "Project 5: Directory watch and file sync utility", "topic": "NIO.2 Files.walk tree traversal, Files.mismatch delta detection and safe incremental copy", "published": true },
+            { "id": "m21-generic-repo", "kind": "project", "number": 101, "title": "Project 6: Generic in-memory repository and query engine", "topic": "Generic Repository<T, ID>, PECS wildcards (? super T), Predicate filters and Optional results", "published": true },
+            { "id": "m21-jdbc-registry", "kind": "project", "number": 102, "title": "Project 7: JDBC student and course registry CLI", "topic": "PreparedStatement DAO contract, SQL injection allowlists, transactional enrollment and Scanner CLI", "published": true },
+            { "id": "m21-reflection-runner", "kind": "project", "number": 103, "title": "Project 8: Plain-Java reflection validator and test runner", "topic": "Custom @UnitTest/@BeforeEach annotations, MethodHandles/reflection discovery and failure reports", "published": true },
+            { "id": "m21-interview", "kind": "interview", "number": 0, "title": "Module 21 interview questions — Level 2 synthesis", "topic": "Questions asked about Generics PECS, Collections contracts, Streams, java.time, NIO.2, Networking, JDBC and Reflection, with answers", "published": true }
+          ],
           "projects": [
             "Multi-client socket chat server and client",
             "Async HTTP client and response analyzer",
@@ -463,7 +486,15 @@
           "topicCount": 15,
           "projectCount": 0,
           "plannedLessons": 4,
-          "items": []
+          "items": [
+            { "id": "m22-overview", "kind": "overview", "number": 0, "title": "Module 22: Collections Framework Internals", "topic": "What Module 22 covers, in what order, and how to practise", "published": true },
+            { "id": "m22-arraylist-linkedlist-heap", "kind": "lesson", "number": 104, "title": "ArrayList Growth, Cache Locality, modCount and Binary Heaps", "topic": "Arrays.copyOf 1.5x growth, LinkedList pointer chasing, fail-fast modCount and PriorityQueue array heaps", "published": true },
+            { "id": "m22-hashmap-internals", "kind": "lesson", "number": 105, "title": "HashMap Internal Working — Hashing, Buckets, Treeification and Resizing", "topic": "Power-of-two capacity, hash perturbation (h ^ (h >>> 16)), treeify thresholds (8 / 64) and Java 8 resize", "published": true },
+            { "id": "m22-linkedhashmap-treemap-weak", "kind": "lesson", "number": 106, "title": "LinkedHashMap, TreeMap, IdentityHashMap and WeakHashMap", "topic": "Doubly-linked LRU caches, Red-Black trees, reference equality linear probing and weak-key GC pitfalls", "published": true },
+            { "id": "m22-concurrenthashmap-internals", "kind": "lesson", "number": 107, "title": "ConcurrentHashMap Internal Working", "topic": "Java 7 Segments vs Java 8+ CAS + bin-head locking, ForwardingNode, CounterCell[] and compound ops", "published": true },
+            { "id": "m22-review", "kind": "review", "number": 0, "title": "Module 22 review: Collections Framework Internals", "topic": "Recap, quiz, real-world case and mini project", "published": true },
+            { "id": "m22-interview", "kind": "interview", "number": 0, "title": "Module 22 interview questions", "topic": "Questions asked about ArrayList vs LinkedList cache lines, HashMap treeification/resizing, LRU LinkedHashMap and ConcurrentHashMap, with answers", "published": true }
+          ]
         },
         {
           "id": "m23",
@@ -473,7 +504,16 @@
           "topicCount": 17,
           "projectCount": 0,
           "plannedLessons": 5,
-          "items": []
+          "items": [
+            { "id": "m23-overview", "kind": "overview", "number": 0, "title": "Module 23: Multithreading Fundamentals, Synchronization and Locks", "topic": "What Module 23 covers, in what order, and how to practise", "published": true },
+            { "id": "m23-threads-and-lifecycle", "kind": "lesson", "number": 108, "title": "Thread Lifecycle, Daemons and Cooperative Interruption", "topic": "Runnable vs Thread, start() vs run(), Thread.State (NEW..TERMINATED), join() and InterruptedException", "published": true },
+            { "id": "m23-races-deadlocks-starvation", "kind": "lesson", "number": 109, "title": "Race Conditions, Deadlocks, Livelocks and Starvation", "topic": "Read-modify-write & check-then-act races, Coffman deadlock conditions and global lock ordering", "published": true },
+            { "id": "m23-synchronized-and-monitors", "kind": "lesson", "number": 110, "title": "synchronized, Object Monitors and wait()/notifyAll()", "topic": "Intrinsic monitor locks, lock granularity, reentrancy, wait vs sleep and spurious wakeup loops", "published": true },
+            { "id": "m23-explicit-locks-and-stamped", "kind": "lesson", "number": 111, "title": "Explicit Locks — ReentrantLock, ReadWriteLock and StampedLock", "topic": "tryLock timeouts, lockInterruptibly, multiple Conditions, read/write splitting and StampedLock optimistic reads", "published": true },
+            { "id": "m23-cas-varhandle-atomics", "kind": "lesson", "number": 112, "title": "Hardware CAS, VarHandle, Atomic Variables and LongAdder", "topic": "Compare-And-Swap, AtomicInteger/Reference, LongAdder cache striping, ABA & AtomicStampedReference", "published": true },
+            { "id": "m23-review", "kind": "review", "number": 0, "title": "Module 23 review: Multithreading, Synchronization and Locks", "topic": "Recap, quiz, real-world case and mini project", "published": true },
+            { "id": "m23-interview", "kind": "interview", "number": 0, "title": "Module 23 interview questions", "topic": "Questions asked about Thread.State, InterruptedException handling, deadlocks, monitors vs ReentrantLock, StampedLock and CAS/LongAdder, with answers", "published": true }
+          ]
         },
         {
           "id": "m24",
@@ -483,7 +523,14 @@
           "topicCount": 11,
           "projectCount": 0,
           "plannedLessons": 3,
-          "items": []
+          "items": [
+            { "id": "m24-overview", "kind": "overview", "number": 0, "title": "Module 24: Java Memory Model (JMM)", "topic": "What Module 24 covers, in what order, and how to practise", "published": true },
+            { "id": "m24-caches-reordering-hb", "kind": "lesson", "number": 113, "title": "CPU Caches, Reordering and Happens-Before Rules", "topic": "Store buffers, JIT hoisting, JSR-133 memory visibility and the core happens-before edges", "published": true },
+            { "id": "m24-volatile-and-visibility", "kind": "lesson", "number": 114, "title": "volatile — Visibility, Ordering and What It Cannot Make Atomic", "topic": "Memory barriers, volatile arrays pitfall, 64-bit long/double word tearing and volatile++ failure", "published": true },
+            { "id": "m24-final-and-safe-publication", "kind": "lesson", "number": 115, "title": "final Field Safety, 'this' Escape and Safe Publication", "topic": "JSR-133 final freeze barrier, constructor 'this' escape, Double-Checked Locking and Holder idiom", "published": true },
+            { "id": "m24-review", "kind": "review", "number": 0, "title": "Module 24 review: The Java Memory Model (JMM)", "topic": "Recap, quiz, real-world case and mini project", "published": true },
+            { "id": "m24-interview", "kind": "interview", "number": 0, "title": "Module 24 interview questions", "topic": "Questions asked about CPU reordering, happens-before edges, volatile vs synchronized/atomics, this-escape, DCL & Safe Publication, with answers", "published": true }
+          ]
         },
         {
           "id": "m25",
@@ -493,7 +540,15 @@
           "topicCount": 16,
           "projectCount": 0,
           "plannedLessons": 4,
-          "items": []
+          "items": [
+            { "id": "m25-overview", "kind": "overview", "number": 0, "title": "Module 25: Modern Concurrency — Executors, ForkJoin, Synchronizers and CompletableFuture", "topic": "What Module 25 covers, in what order, and how to practise", "published": true },
+            { "id": "m25-executors-and-pools", "kind": "lesson", "number": 116, "title": "Executors, ThreadPoolExecutor Internals and Scheduled Pools", "topic": "Java 19 AutoCloseable executors, core -> queue -> max escalation, OOM factory traps and rejection policies", "published": true },
+            { "id": "m25-forkjoin-and-workstealing", "kind": "lesson", "number": 117, "title": "ForkJoinPool and Work-Stealing Architecture", "topic": "Per-worker double-ended queues (FIFO steal vs LIFO pop), RecursiveTask and commonPool() hazards", "published": true },
+            { "id": "m25-completablefuture", "kind": "lesson", "number": 118, "title": "CompletableFuture — Non-Blocking Pipelines, Timeouts and Error Recovery", "topic": "thenApply vs thenCompose, thenCombine, allOf/anyOf, Async executor threading and Java 9 orTimeout", "published": true },
+            { "id": "m25-synchronizers-and-queues", "kind": "lesson", "number": 119, "title": "Synchronizers, Barriers and Thread-Safe Collections", "topic": "CountDownLatch vs CyclicBarrier vs Phaser, Semaphore, BlockingQueues and CopyOnWriteArrayList", "published": true },
+            { "id": "m25-review", "kind": "review", "number": 0, "title": "Module 25 review: Executors, ForkJoin, Synchronizers & CompletableFuture", "topic": "Recap, quiz, real-world case and mini project", "published": true },
+            { "id": "m25-interview", "kind": "interview", "number": 0, "title": "Module 25 interview questions", "topic": "Questions asked about ThreadPoolExecutor queue order, OOM factory risks, ForkJoinPool work-stealing, CompletableFuture & synchronizers, with answers", "published": true }
+          ]
         },
         {
           "id": "m26",
@@ -503,7 +558,14 @@
           "topicCount": 12,
           "projectCount": 0,
           "plannedLessons": 3,
-          "items": []
+          "items": [
+            { "id": "m26-overview", "kind": "overview", "number": 0, "title": "Module 26: Virtual Threads and Modern Java Concurrency", "topic": "What Module 26 covers, in what order, and how to practise", "published": true },
+            { "id": "m26-virtual-threads-loom", "kind": "lesson", "number": 120, "title": "Virtual Threads — Carriers, Unmounting and Per-Task Concurrency", "topic": "Java 21 JEP 444 M:N scheduling, continuation stack chunks, Blocking I/O unmounting and Semaphore limits", "published": true },
+            { "id": "m26-pinning-and-synchronization", "kind": "lesson", "number": 121, "title": "Carrier Thread Pinning and the Java 24 synchronized Fix", "topic": "Pinning causes (Java 21–23 synchronized vs native JNI frames), ReentrantLock & Java 24 JEP 491", "published": true },
+            { "id": "m26-scopedvalues-and-structured", "kind": "lesson", "number": 122, "title": "ScopedValue and Structured Concurrency", "topic": "Java 25 JEP 506 immutable ScopedValues vs ThreadLocal, and StructuredTaskScope preview lifecycle", "published": true },
+            { "id": "m26-review", "kind": "review", "number": 0, "title": "Module 26 review: Virtual Threads and Modern Concurrency", "topic": "Recap, quiz, real-world case and mini project", "published": true },
+            { "id": "m26-interview", "kind": "interview", "number": 0, "title": "Module 26 interview questions", "topic": "Questions asked about Virtual Threads vs Platform Threads, never pooling VTs, JEP 491 pinning, ScopedValue & Structured Concurrency, with answers", "published": true }
+          ]
         },
         {
           "id": "m27",
@@ -513,7 +575,15 @@
           "topicCount": 16,
           "projectCount": 0,
           "plannedLessons": 4,
-          "items": []
+          "items": [
+            { "id": "m27-overview", "kind": "overview", "number": 0, "title": "Module 27: JVM Architecture, Class Loading and Bytecode Execution", "topic": "What Module 27 covers, in what order, and how to practise", "published": true },
+            { "id": "m27-jvm-and-classfile", "kind": "lesson", "number": 123, "title": "JVM Architecture, .class Structure and the Java 24 Class-File API", "topic": "HotSpot subsystems, 0xCAFEBABE, Constant Pool, ClassFile.latestMajorVersion() and JEP 484 ClassFile API", "published": true },
+            { "id": "m27-classloading-delegation", "kind": "lesson", "number": 124, "title": "Class Loading Phases and Parent Delegation", "topic": "Loading -> Verification -> Preparation -> Resolution -> Initialization (<clinit>) & ClassLoader hierarchy", "published": true },
+            { "id": "m27-runtime-areas-bytecode", "kind": "lesson", "number": 125, "title": "Runtime Data Areas, Stack Frames and Bytecode Execution", "topic": "Thread-private vs shared JVM memory, operand stacks, javap instructions, invoke* and exception tables", "published": true },
+            { "id": "m27-jit-tiered-and-aot", "kind": "lesson", "number": 126, "title": "JIT Tiered Compilation, Escape Analysis and AOT Class Linking", "topic": "Interpreter -> C1 -> C2 speculative optimization, Inlining, Scalar Replacement, Deopt and Java 24 JEP 483", "published": true },
+            { "id": "m27-review", "kind": "review", "number": 0, "title": "Module 27 review: JVM Architecture, Class Loading & Bytecode", "topic": "Recap, quiz, real-world case and mini project", "published": true },
+            { "id": "m27-interview", "kind": "interview", "number": 0, "title": "Module 27 interview questions", "topic": "Questions asked about JVM Runtime Areas, PermGen->Metaspace, ClassLoader delegation, ClassNotFound vs NoClassDefFound, Escape Analysis & JIT, with answers", "published": true }
+          ]
         },
         {
           "id": "m28",
@@ -523,7 +593,16 @@
           "topicCount": 17,
           "projectCount": 0,
           "plannedLessons": 5,
-          "items": []
+          "items": [
+            { "id": "m28-overview", "kind": "overview", "number": 0, "title": "Module 28: Memory Management, Garbage Collection and JVM Tuning", "topic": "What Module 28 covers, in what order, and how to practise", "published": true },
+            { "id": "m28-object-layout-tlabs", "kind": "lesson", "number": 127, "title": "Object Layout, Headers, Compressed OOPs and TLAB Allocation", "topic": "Mark Word + Klass pointer, 8-byte alignment padding, ~32 GB Compressed OOP cliff, JEP 519 & TLABs", "published": true },
+            { "id": "m28-gc-roots-phases", "kind": "lesson", "number": 128, "title": "GC Roots, Generational Collection, Barriers and Safepoints", "topic": "Reachability tracing vs reference counting, Eden/Survivor/Old spaces, Write Barriers and Time-To-Safepoint", "published": true },
+            { "id": "m28-references-and-cleaner", "kind": "lesson", "number": 129, "title": "Reference Strengths and Cleaner (Replacing finalize())", "topic": "Strong, SoftReference, WeakReference, PhantomReference, ReferenceQueue and Java 9 Cleaner", "published": true },
+            { "id": "m28-collectors-g1-zgc-shenandoah", "kind": "lesson", "number": 130, "title": "GC Algorithms Compared — Serial, Parallel, G1, ZGC, Shenandoah and Epsilon", "topic": "Throughput vs Pause Time vs Footprint, G1 Regions & Humongous objects, Generational ZGC & Shenandoah", "published": true },
+            { "id": "m28-leaks-metaspace-flags", "kind": "lesson", "number": 131, "title": "Memory Leaks, Metaspace, OutOfMemoryError Types and JVM Flags", "topic": "Unbounded caches/listeners/ClassLoaders, every HotSpot OOM flavor and -Xms/-Xmx/-Xss/-Xlog:gc*", "published": true },
+            { "id": "m28-review", "kind": "review", "number": 0, "title": "Module 28 review: Memory Management, Garbage Collection & Tuning", "topic": "Recap, quiz, real-world case and mini project", "published": true },
+            { "id": "m28-interview", "kind": "interview", "number": 0, "title": "Module 28 interview questions", "topic": "Questions asked about TLABs, Compressed OOPs, GC Roots & STW Safepoints, G1 vs ZGC vs Shenandoah, Cleaner vs finalize() & OOM triage, with answers", "published": true }
+          ]
         },
         {
           "id": "m29",
@@ -533,7 +612,15 @@
           "topicCount": 13,
           "projectCount": 0,
           "plannedLessons": 4,
-          "items": []
+          "items": [
+            { "id": "m29-overview", "kind": "overview", "number": 0, "title": "Module 29: Diagnostics, Profiling and Performance Engineering", "topic": "What Module 29 covers, in what order, and how to practise", "published": true },
+            { "id": "m29-diagnostic-cli-tools", "kind": "lesson", "number": 132, "title": "JDK Diagnostic Tools — jps, jstat, jstack, jmap and jcmd", "topic": "Finding PIDs, reading GC telemetry, interpreting BLOCKED/WAITING thread dumps and dominator heap analysis", "published": true },
+            { "id": "m29-jfr-and-jmc", "kind": "lesson", "number": 133, "title": "Java Flight Recorder (JFR) and JDK Mission Control (JMC)", "topic": "Continuous <1% profiling, custom jdk.jfr.Event, JFR Event Streaming and Java 25 JFR enhancements", "published": true },
+            { "id": "m29-microbenchmark-traps", "kind": "lesson", "number": 134, "title": "Microbenchmarking Traps — Warmup, Dead-Code Elimination and Constant Folding", "topic": "Why naive System.nanoTime() loops lie, JMH principles, Blackhole consumers and coordinated omission", "published": true },
+            { "id": "m29-gc-pressure-and-cache-lines", "kind": "lesson", "number": 135, "title": "Reducing GC Pressure, CPU Cache Locality and False Sharing", "topic": "Allocation rate optimization, boxing avoidance, 64-byte L1/L2 cache lines, row/column stride and @Contended", "published": true },
+            { "id": "m29-review", "kind": "review", "number": 0, "title": "Module 29 review: Diagnostics, Profiling & Performance Engineering", "topic": "Recap, quiz, real-world case and mini project", "published": true },
+            { "id": "m29-interview", "kind": "interview", "number": 0, "title": "Module 29 interview questions", "topic": "Questions asked about jcmd & thread/heap triage, JFR & Java 25 sampling, Microbenchmarking traps & Mechanical Sympathy, with answers", "published": true }
+          ]
         },
         {
           "id": "m30",
@@ -543,7 +630,15 @@
           "topicCount": 14,
           "projectCount": 0,
           "plannedLessons": 4,
-          "items": []
+          "items": [
+            { "id": "m30-overview", "kind": "overview", "number": 0, "title": "Module 30: Java Platform Module System (JPMS) and Advanced Core APIs", "topic": "What Module 30 covers, in what order, and how to practise", "published": true },
+            { "id": "m30-jpms-modules", "kind": "lesson", "number": 136, "title": "Java Platform Module System (JPMS)", "topic": "Reliable configuration, strong encapsulation, module-info.java directives, unnamed/automatic modules & Java 25 import module", "published": true },
+            { "id": "m30-jlink-jpackage-jdeps", "kind": "lesson", "number": 137, "title": "jdeps, jlink Custom Runtimes and jpackage Native Bundles", "topic": "Analyzing module dependencies, shrinking container images with jlink, Java 24 JEP 493 & jpackage installers", "published": true },
+            { "id": "m30-ffm-and-vector", "kind": "lesson", "number": 138, "title": "Foreign Function & Memory (FFM) API and the Vector API", "topic": "Arena, MemorySegment, MemoryLayout, Linker (Java 22 JEP 454), sun.misc.Unsafe deprecation & Vector incubator status", "published": true },
+            { "id": "m30-process-and-security", "kind": "lesson", "number": 139, "title": "OS Processes (ProcessBuilder) and Core Java Security", "topic": "Child pipe deadlock traps, ProcessHandle trees, SHA-256/HMAC/KEM/KDF, Post-Quantum ML-KEM & SecurityManager removal", "published": true },
+            { "id": "m30-review", "kind": "review", "number": 0, "title": "Module 30 review: JPMS and Advanced Core Java APIs", "topic": "Recap, quiz, real-world case and mini project", "published": true },
+            { "id": "m30-interview", "kind": "interview", "number": 0, "title": "Module 30 interview questions", "topic": "Questions asked about JPMS exports vs opens, split packages, jdeps/jlink/jpackage, FFM vs Unsafe/JNI, Vector Incubator & Process/Security, with answers", "published": true }
+          ]
         },
         {
           "id": "m31",
@@ -553,7 +648,31 @@
           "topicCount": 20,
           "projectCount": 0,
           "plannedLessons": 20,
-          "items": []
+          "items": [
+            { "id": "m31-overview", "kind": "overview", "number": 0, "title": "Module 31: Java Version Evolution (Java 8 through Java 27)", "topic": "What Module 31 covers, in what order, and how to practise", "published": true },
+            { "id": "m31-java-08", "kind": "lesson", "number": 140, "title": "Java 8 (2014 LTS) — Lambdas, Streams, java.time and Metaspace", "topic": "Release 2014 LTS: Functional Java arrives alongside CompletableFuture, StampedLock and PermGen removal", "published": true },
+            { "id": "m31-java-09", "kind": "lesson", "number": 141, "title": "Java 9 (2017) — Modules, JShell, Collection Factories and Compact Strings", "topic": "Release 2017: JPMS, List.of/Map.of, try-with-resources effectively final vars, G1 default & Unified GC Logging", "published": true },
+            { "id": "m31-java-10", "kind": "lesson", "number": 142, "title": "Java 10 (2018) — Local var Inference and Container Awareness", "topic": "Release 2018: First 6-month train release, JEP 286 var, copyOf collections & Docker/cgroup heap sizing", "published": true },
+            { "id": "m31-java-11", "kind": "lesson", "number": 143, "title": "Java 11 (2018 LTS) — HttpClient, String Utilities and ZGC Debut", "topic": "Release 2018 LTS: java.net.http finalized, String isBlank/strip/lines, JFR open-sourced & Java EE removed", "published": true },
+            { "id": "m31-java-12", "kind": "lesson", "number": 144, "title": "Java 12 (2019) — Switch Expressions (Preview), Files.mismatch & Teeing", "topic": "Release 2019: Switch expression arrow/break preview, Collectors.teeing, CompactNumberFormat & Shenandoah", "published": true },
+            { "id": "m31-java-13", "kind": "lesson", "number": 145, "title": "Java 13 (2019) — Text Blocks (Preview), yield & Dynamic CDS", "topic": "Release 2019: yield keyword in switch (2nd Preview), Text Blocks debut, Dynamic CDS & Reimplemented Socket", "published": true },
+            { "id": "m31-java-14", "kind": "lesson", "number": 146, "title": "Java 14 (2020) — Switch Expressions Finalized, Helpful NPEs & JFR Streaming", "topic": "Release 2020: Final Switch Expressions, JEP 358 NPE diagnostics, Records & instanceof Preview 1, Pack200 & CMS removed", "published": true },
+            { "id": "m31-java-15", "kind": "lesson", "number": 147, "title": "Java 15 (2020) — Text Blocks Finalized, Hidden Classes & Production ZGC/Shenandoah", "topic": "Release 2020: Finalized Text Blocks, CharSequence.isEmpty, EdDSA, Production ZGC/Shenandoah & Nashorn removal", "published": true },
+            { "id": "m31-java-16", "kind": "lesson", "number": 148, "title": "Java 16 (2021) — Records Finalized, Pattern instanceof & Stream.toList()", "topic": "Release 2021: Finalized Records, Pattern instanceof, jpackage, Stream.toList(), strong encapsulation & Vector Incubator 1", "published": true },
+            { "id": "m31-java-17", "kind": "lesson", "number": 149, "title": "Java 17 (2021 LTS) — Sealed Classes, HexFormat & Strict Encapsulation", "topic": "Release 2021 LTS: Sealed types finalized, HexFormat, Context Serialization Filters, Deprecating SecurityManager & Applet", "published": true },
+            { "id": "m31-java-18", "kind": "lesson", "number": 150, "title": "Java 18 (2022) — UTF-8 by Default, Simple Web Server & Deprecating finalize()", "topic": "Release 2022: JEP 400 UTF-8 default, jwebserver (JEP 408), @snippet Javadoc & finalize() removal prep", "published": true },
+            { "id": "m31-java-19", "kind": "lesson", "number": 151, "title": "Java 19 (2022) — Project Loom Preview & AutoCloseable Pools", "topic": "Release 2022: Virtual Threads Preview 1, HashMap.newHashMap, AutoCloseable ExecutorService & Record Patterns Preview", "published": true },
+            { "id": "m31-java-20", "kind": "lesson", "number": 152, "title": "Java 20 (2023) — Pre-LTS Refinement, Scoped Values & URL Deprecation", "topic": "Release 2023: Scoped Values Incubator, Virtual Threads & Pattern Matching final previews, IEEE 754 Float16 & URL deprecations", "published": true },
+            { "id": "m31-java-21", "kind": "lesson", "number": 153, "title": "Java 21 (2023 LTS) — Virtual Threads, Pattern Switch, Record Patterns & Sequenced Collections", "topic": "Release 2023 LTS: Project Loom & Amber major LTS convergence, SequencedCollection, KEM API & Generational ZGC opt-in", "published": true },
+            { "id": "m31-java-22", "kind": "lesson", "number": 154, "title": "Java 22 (2024) — FFM API Finalized, Unnamed (_) & Multi-File Source Launch", "topic": "Release 2024: FFM Arena/Linker finalized, Unnamed Variables/Patterns (_), G1 Region Pinning & Gatherers debut", "published": true },
+            { "id": "m31-java-23", "kind": "lesson", "number": 155, "title": "Java 23 (2024) — Markdown JavaDoc, Default Generational ZGC & Unsafe Deprecation", "topic": "Release 2024: JEP 467 /// Markdown Javadoc, JEP 474 Generational ZGC default, JEP 471 Unsafe deprecation & withdrawn Templates", "published": true },
+            { "id": "m31-java-24", "kind": "lesson", "number": 156, "title": "Java 24 (2025) — Gatherers, Class-File API, VT Unpinning, AOT & Quantum Crypto", "topic": "Release 2025: Huge wave of finalized JEPs (483, 484, 485, 486, 491, 493, 496, 497) + Unsafe/JNI warnings", "published": true },
+            { "id": "m31-java-25", "kind": "lesson", "number": 157, "title": "Java 25 (2025 LTS) — Compact Sources, Scoped Values, Flexible Constructors & Compact Headers", "topic": "Release September 2025 LTS: Finalized JEPs 506, 510, 511, 512, 513, 514, 515, 518, 519, 520, 521 + JEP 503", "published": true },
+            { "id": "m31-java-26", "kind": "lesson", "number": 158, "title": "Java 26 (2026) — HTTP/3, Final-Field Integrity, AOT Objects & G1 Throughput", "topic": "Release March 2026: HTTP/3 HttpClient (JEP 517), JEP 500 Final-Field Warnings, AOT Object Caching (516) & Applet Removal (504)", "published": true },
+            { "id": "m31-java-27", "kind": "lesson", "number": 159, "title": "Java 27 (2026) and Ongoing Feature Evolution", "topic": "Release September 2026: Six-month train after 25 LTS, preview maturation & preparing for Valhalla & Integrity", "published": true },
+            { "id": "m31-review", "kind": "review", "number": 0, "title": "Module 31 review: Java Version Evolution (Java 8–27)", "topic": "Recap, quiz, real-world case and mini project", "published": true },
+            { "id": "m31-interview", "kind": "interview", "number": 0, "title": "Module 31 interview questions — Java Version Evolution (8–27)", "topic": "Questions asked about LTS milestones, 8->11->17->21->25->26+ upgrades, Preview vs Incubator lifecycles & breaking removals, with answers", "published": true }
+          ]
         },
         {
           "id": "m32",
@@ -563,7 +682,20 @@
           "topicCount": 0,
           "projectCount": 10,
           "plannedLessons": 0,
-          "items": [],
+          "items": [
+            { "id": "m32-overview", "kind": "overview", "number": 0, "title": "Module 32: Advanced Java Projects", "topic": "What Module 32 covers, in what order, and how to practise", "published": true },
+            { "id": "m32-web-crawler", "kind": "project", "number": 160, "title": "Project 1: High-throughput concurrent web crawler", "topic": "Virtual Threads, Semaphore politeness limit, ConcurrentHashMap dedup and BFS frontier", "published": true },
+            { "id": "m32-lru-ttl-cache", "kind": "project", "number": 161, "title": "Project 2: Thread-safe in-memory LRU and TTL cache engine", "topic": "ReentrantLock-guarded LinkedHashMap accessOrder, Duration TTL expiry & Clock injection", "published": true },
+            { "id": "m32-log-pipeline", "kind": "project", "number": 162, "title": "Project 3: Multi-threaded log ingestion and aggregation pipeline", "topic": "Bounded ArrayBlockingQueue backpressure, poison-pill shutdown, ConcurrentHashMap & LongAdder", "published": true },
+            { "id": "m32-kv-store", "kind": "project", "number": 163, "title": "Project 4: Socket-based key-value store", "topic": "Redis-style line TCP protocol (SET/GET/DEL/INCR), ConcurrentHashMap atomics & Virtual Threads", "published": true },
+            { "id": "m32-async-orchestrator", "kind": "project", "number": 164, "title": "Project 5: CompletableFuture async workflow and retry orchestrator", "topic": "Asynchronous retry loop via exceptionallyCompose, bounded retries, timeouts & thenCombine", "published": true },
+            { "id": "m32-task-scheduler", "kind": "project", "number": 165, "title": "Project 6: Dependency-free scheduled task engine", "topic": "java.util.concurrent.DelayQueue heap, LockSupport/Delayed wakeup, error isolation & clean cancellation", "published": true },
+            { "id": "m32-jvm-diagnostics", "kind": "project", "number": 166, "title": "Project 7: JVM memory and thread diagnostic utility", "topic": "MemoryMXBean, GarbageCollectorMXBean, ThreadMXBean deadlock scanner & JFR snapshot check", "published": true },
+            { "id": "m32-spliterator-gatherer", "kind": "project", "number": 167, "title": "Project 8: Custom Spliterator and Stream Gatherer data pipeline", "topic": "Range Spliterator with trySplit() parallelism + Java 24 JEP 485 custom Gatherer<T, A, R>", "published": true },
+            { "id": "m32-reflection-router", "kind": "project", "number": 168, "title": "Project 9: Annotation and reflection-driven CLI command router", "topic": "@Command/@Param annotations, startup MethodHandle registration & strongly typed parameter coercion", "published": true },
+            { "id": "m32-rate-limiter", "kind": "project", "number": 169, "title": "Project 10: Lock-free sliding-window rate limiter", "topic": "Immutable Token-Bucket / Sliding-Window CAS state in AtomicReference + Clock injection", "published": true },
+            { "id": "m32-interview", "kind": "interview", "number": 0, "title": "Module 32 interview questions — Advanced Core Java Capstone", "topic": "Questions asked about High-concurrency systems design, JMM + CAS architecture, Loom scaling, GC tuning and JDK evolution mastery, with answers", "published": true }
+          ],
           "projects": [
             "High-throughput concurrent web crawler",
             "Thread-safe in-memory LRU and TTL cache engine",
@@ -591,4 +723,3 @@
     "JVM memory and thread diagnostic utility"
   ]
 }
-

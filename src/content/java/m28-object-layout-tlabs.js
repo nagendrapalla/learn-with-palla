@@ -6,6 +6,7 @@ export default lesson({
   n: 127,
   module: 28,
   packSlug: "m28",
+  packTitle: "Module 28 — Memory Management, Garbage Collection and JVM Tuning",
   title: "Object Layout, Headers, Compressed OOPs and TLAB Allocation",
   subtitle: "Mark Word + Klass pointer, 8-byte alignment padding, ~32 GB Compressed OOP cliff, JEP 519 & TLABs",
   intro:
