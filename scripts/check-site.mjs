@@ -2,7 +2,7 @@
 // (or changing shared code) cannot silently break the Software Architecture course.
 //   - every address in scripts/architecture-urls.json is a real page in dist/ and listed in sitemap.xml
 //   - every old redirect is still in dist/_redirects
-//   - pages of courses that are not open yet are not in the sitemap
+//   - the Python course, which is open, is in the sitemap
 // Run with: node scripts/check-site.mjs   (exit code 1 when something is wrong)
 
 import fs from "node:fs";
@@ -27,9 +27,11 @@ for (const from of manifest.redirects) {
   if (!redirects.split("\n").some((line) => line.split(" ")[0] === from)) problems.push(`${from}: redirect is missing from _redirects`);
 }
 
-// A course that is not open yet must stay out of the sitemap.
-for (const page of listed) {
-  if (page.startsWith("/python")) problems.push(`${page}: Python is not open yet but is in the sitemap`);
+// The Python course is open, so its pages must be listed.
+if (sitemap) {
+  const python = [...listed].filter((page) => page === "/python" || page.startsWith("/python/"));
+  if (!listed.has("/python")) problems.push("/python: the open Python course is not in sitemap.xml");
+  if (python.length < 200) problems.push(`/python: only ${python.length} Python pages are in sitemap.xml`);
 }
 
 console.log(`Site check: ${manifest.pages.length} pages and ${manifest.redirects.length} redirects checked, ${problems.length} ${problems.length === 1 ? "problem" : "problems"}.`);
