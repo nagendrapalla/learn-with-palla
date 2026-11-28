@@ -19,7 +19,7 @@ Level 1 means Modules 1 to 10 of T1-03.
 | ID | Course | Mandatory | Recommended |
 | --- | --- | --- | --- |
 | T1-01 | Core Java | none | Having seen any programming language |
-| T1-02 | Advanced Java | T1-01 | Some experience writing a multi-class Java program |
+| T1-02 | Advanced Java | Retired: merged into T1-01. For "advanced Java", use T1-01 Levels 2 and 3 | |
 | T1-03 | Python Programming | none | none |
 | T1-04 | DSA using Python | Python fundamentals (T1-03 Level 1, and object-oriented Python from Level 2) | Basic school mathematics, mainly powers and logarithms |
 | T1-05 | JavaScript | none | Basic HTML and CSS |
@@ -31,14 +31,14 @@ Level 1 means Modules 1 to 10 of T1-03.
 
 | ID | Course | Mandatory | Recommended |
 | --- | --- | --- | --- |
-| T2-01 | Spring Framework | T1-01 | T1-02 (reflection, annotations, concurrency) |
+| T2-01 | Spring Framework | T1-01 (Levels 1 and 2) | T1-01 Level 3 (reflection, annotations, concurrency) |
 | T2-02 | Spring Boot | T1-01, foundation F-WEB | T2-01. Boot teaches the dependency injection it uses, so the framework course is not required |
 | T2-03 | Spring Security | T2-02 | F-SEC; T2-01 |
 | T2-04 | Spring Data JPA | T2-02, T1-06 | T2-05. The course teaches the JPA it needs, and T2-05 goes deeper |
 | T2-05 | Hibernate and JPA | T1-01, T1-06 | T2-02, T1-08 or T1-07 |
 | T2-06 | Microservices using Spring Boot | T2-02, foundation F-DIST | T3-01 (survey, Weeks 5 and 6) or T3-08; T2-07 |
 | T2-07 | Event-Driven Architecture | T1-01 or any language, foundation F-DIST | T2-06 |
-| T2-08 | Distributed Systems Engineering | T2-02, T1-02 (concurrency), foundation F-DIST | T3-08; T2-06; T2-07 |
+| T2-08 | Distributed Systems Engineering | T2-02, T1-01 Level 3 (concurrency), foundation F-DIST | T3-08; T2-06; T2-07 |
 
 ## Track 3: Software Architecture and System Design
 

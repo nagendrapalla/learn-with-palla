@@ -1,6 +1,6 @@
 # Master course catalogue
 
-Eight tracks, 64 courses. Each course has an ID, the levels it covers (B = Beginner, I = Intermediate,
+Eight tracks, 63 courses. The IDs go up to 64, because T1-02 is retired and its ID is kept (IDs are never reused). Each course has an ID, the levels it covers (B = Beginner, I = Intermediate,
 A = Advanced), its status (see the vocabulary in [README.md](README.md)), and a one-sentence scope.
 Prerequisites are in [PREREQUISITES.md](PREREQUISITES.md); the order of publishing is in
 [PUBLISHING_ROADMAP.md](PUBLISHING_ROADMAP.md).
@@ -14,8 +14,8 @@ projects. "B–A" means the course has modules at all three levels.
 
 | ID | Course | Levels | Status | Scope |
 | --- | --- | --- | --- | --- |
-| T1-01 | Core Java | B–A | **Published** (32 modules, 143 lessons, 26 projects) | The existing course *Complete Core Java* (`/java`): the language, the JVM, collections, streams, concurrency and virtual threads, JDBC, and Java 8 to 27 evolution. Frameworks, build tools and design patterns are excluded and belong to other courses |
-| T1-02 | Advanced Java | I–A | Planned. Scope to be decided | Open. Level 3 of T1-01 already covers concurrency, the memory model, JVM internals and Java version evolution, so this course needs a new scope or should be merged into T1-01 (decision 10 in the roadmap) |
+| T1-01 | Core Java | B–A | **Published** (32 modules, 143 lessons, 26 projects) | The existing course *Complete Core Java* (`/java`): the language, the JVM, collections, streams, concurrency and virtual threads, JDBC, and Java 8 to 27 evolution. Frameworks, build tools and design patterns are excluded and belong to other courses. This course absorbed what the plan first called Advanced Java |
+| T1-02 | Advanced Java | n/a | **Retired**, merged into T1-01 | Its planned scope (concurrency, the memory model, JVM internals, streams, Java version evolution) is Level 3 of T1-01, *Complete Core Java*. The ID stays so references remain valid, and is never reused |
 | T1-03 | Python Programming | B–A | **Published** (34 modules, 162 lessons, 26 projects) | The existing course *Complete Python Programming*, from the first program to internals, concurrency and performance |
 | T1-04 | Data Structures and Algorithms using Python | B–A | Planned | Structures, algorithms, complexity and problem solving, implemented in Python |
 | T1-05 | JavaScript | B–I | Planned (announced on the site) | The language, the browser and the runtime, asynchronous code, and modern JavaScript |

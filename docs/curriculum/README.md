@@ -49,8 +49,8 @@ Three courses are already Published and are kept exactly as they are:
   This is `T1-03`.
 
 - **Complete Core Java** (`/java`): 32 modules in three levels, with 143 lessons and 26 projects. This is `T1-01`.
-  The catalogue's separate Advanced Java course (`T1-02`) overlaps its third level, so its scope is an open
-  decision in [PUBLISHING_ROADMAP.md](PUBLISHING_ROADMAP.md).
+  The catalogue's separate Advanced Java course (`T1-02`) was merged into it and is retired, because its
+  scope is the course's third level.
 
 **JavaScript** is announced on the site and has no content yet. Everything else is Planned.
 
