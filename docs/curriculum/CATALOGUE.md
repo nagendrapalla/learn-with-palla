@@ -14,8 +14,8 @@ projects. "B–A" means the course has modules at all three levels.
 
 | ID | Course | Levels | Status | Scope |
 | --- | --- | --- | --- | --- |
-| T1-01 | Core Java | B–I | In progress (written separately) | The Java language and its core library: syntax, object orientation, collections, exceptions, I/O and the tooling around them |
-| T1-02 | Advanced Java | I–A | Planned | What sits beyond the basics: generics in depth, concurrency, the memory model, JVM internals, streams, modules and performance |
+| T1-01 | Core Java | B–A | **Published** (32 modules, 143 lessons, 26 projects) | The existing course *Complete Core Java* (`/java`): the language, the JVM, collections, streams, concurrency and virtual threads, JDBC, and Java 8 to 27 evolution. Frameworks, build tools and design patterns are excluded and belong to other courses |
+| T1-02 | Advanced Java | I–A | Planned. Scope to be decided | Open. Level 3 of T1-01 already covers concurrency, the memory model, JVM internals and Java version evolution, so this course needs a new scope or should be merged into T1-01 (decision 10 in the roadmap) |
 | T1-03 | Python Programming | B–A | **Published** (34 modules, 162 lessons, 26 projects) | The existing course *Complete Python Programming*, from the first program to internals, concurrency and performance |
 | T1-04 | Data Structures and Algorithms using Python | B–A | Planned | Structures, algorithms, complexity and problem solving, implemented in Python |
 | T1-05 | JavaScript | B–I | Planned (announced on the site) | The language, the browser and the runtime, asynchronous code, and modern JavaScript |

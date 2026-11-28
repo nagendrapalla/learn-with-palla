@@ -17,7 +17,7 @@ because it needs everything else.
 | --- | --- | --- |
 | Python Programming (T1-03) | 1 | **Published** |
 | Software Architecture Fundamentals (T3-01) | 3 (published before the phases were drawn up) | **Published**, 38 of 60 lessons |
-| Core Java (T1-01) | 1 | In progress, written separately |
+| Core Java (T1-01) | 1 | **Published**: 32 modules, 143 lessons, 26 projects |
 | JavaScript (T1-05) | 1 | Planned, announced on the site |
 | Every other course | see below | Planned |
 
@@ -27,7 +27,7 @@ because it needs everything else.
 
 | Course | ID | Status |
 | --- | --- | --- |
-| Core Java | T1-01 | In progress |
+| Core Java | T1-01 | **Published** |
 | Python Programming | T1-03 | **Published** |
 | Spring Boot | T2-02 | Planned |
 | JavaScript | T1-05 | Planned |
@@ -40,7 +40,7 @@ application.
 
 | Course | ID | Status |
 | --- | --- | --- |
-| Advanced Java | T1-02 | Planned |
+| Advanced Java | T1-02 | Planned (scope to be decided, decision 10) |
 | DSA using Python | T1-04 | Planned |
 | Design Patterns | T3-05 | Planned |
 | SOLID Principles | T3-06 | Planned |
@@ -160,7 +160,7 @@ These need an answer from the author. Each has a recommendation so work is not b
 
 | # | Decision | Recommendation |
 | --- | --- | --- |
-| 1 | **Java: one course or two.** The site announces a single "Java" course. The catalogue has Core Java and Advanced Java | Confirm what the in-progress course covers. Publish it as Core Java (T1-01) if it stops at the core language. If it already reaches advanced material, split it by level and let the advanced modules become T1-02. Keep the slug `java` for the first one that ships, since the site already announces it |
+| 1 | **Java: one course or two.** *Resolved:* it shipped as one course, *Complete Core Java*, with three levels, as Python did. It is T1-01 and keeps the slug `java` | Nothing further. See decision 10 for what is left of T1-02 |
 | 2 | **Java ecosystem order.** Boot is in Phase 1 and the Framework course in Phase 2 | Keep it. Boot teaches the dependency injection it uses, so the Framework course is depth, not a prerequisite |
 | 3 | **LLM course: one course or two.** T5-02 has a fundamentals part and an application-development part | One course with two clearly separate levels, unless it grows past what a learner finishes in one go. Split then, and register the second as T5-10 |
 | 4 | **Distributed systems: design or engineering.** The sequence names "Distributed Systems" once | Treat the sequence entry as T3-08 (design) and add T2-08 (engineering) after Microservices. If one course is wanted, merge T2-08 into T3-08 and keep the Java-specific labs as a module |
@@ -169,6 +169,7 @@ These need an answer from the author. Each has a recommendation so work is not b
 | 7 | **Equation rendering for Track 4** | Decide the approach before T4-01. This is an engineering task and sits outside the courses |
 | 8 | **Python extensions.** Frameworks (Django, Flask, FastAPI) and data libraries are not in this catalogue | Add them as Track 1 or Track 7 courses only when wanted. The Python outline already excludes them on purpose |
 | 9 | **Solution Architect: vendor neutrality.** The course touches cloud hosting and cost | Teach the method vendor-neutrally, with examples from named providers each checked against that provider's documentation. Do not tie the course to one provider |
+| 10 | **What Advanced Java is now.** Level 3 of T1-01 already covers concurrency, the memory model, JVM internals and Java 8 to 27 evolution, and the course leaves out frameworks and build tools on purpose | Merge T1-02 into T1-01 and keep the ID as a retired entry, because IDs are never reused. If the author wants the name, repoint it at what T1-01 excludes and nothing else teaches: build tools (Maven and Gradle), packaging and module deployment, and profiling the JVM in production. Update the prerequisites that name T1-02 (T2-01, T2-08) whichever way it goes |
 
 ## Moving a course forward
 
