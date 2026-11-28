@@ -57,6 +57,43 @@ Leave `VITE_SITE_URL` **unset for the Preview environment**. The build then leav
 
 The site sends `Strict-Transport-Security: max-age=31536000`. Add `includeSubDomains` or `preload` only if every subdomain of your domain is served over HTTPS.
 
+### Worked example: `learnwithpalla.in`, registered at Hostinger
+
+The domain stays registered at Hostinger (renewals are paid there). Only its DNS moves to Cloudflare, which is free. The bare domain `learnwithpalla.in` is the main address, and `www` redirects to it.
+
+| Item | Value |
+| --- | --- |
+| `VITE_SITE_URL` (Production only) | `https://learnwithpalla.in` |
+| Pages custom domain | `learnwithpalla.in` |
+| DNS record for `www` | `CNAME`, name `www`, target `<your-project>.pages.dev`, proxied (orange cloud) |
+| Sitemap to submit | `https://learnwithpalla.in/sitemap.xml` |
+
+1. **Create the Pages project** (sections 2 to 4) and set `VITE_SITE_URL` to `https://learnwithpalla.in` for Production. Deploy, and check that `https://<your-project>.pages.dev` works.
+2. **Add the domain to Cloudflare.** Choose **Add a site**, enter `learnwithpalla.in`, and pick the **Free** plan. Cloudflare shows two nameservers (names like `xxx.ns.cloudflare.com`). Keep that page open.
+3. **Review the DNS records Cloudflare found.** If the domain currently shows a Hostinger parking page or website, there is an `A` record on the bare domain (`@`). **Delete it**, because it blocks the Pages connection in step 5. If you use Hostinger email on this domain, keep the `MX` and email `TXT` records.
+4. **Switch the nameservers in Hostinger.**
+   - In hPanel open **Domains > learnwithpalla.in > DNS / Nameservers**.
+   - If **DNSSEC** is on, turn it off first, or the domain can stop resolving after the switch.
+   - Choose **Change nameservers**, select custom nameservers, and enter the two from Cloudflare.
+   - Back in Cloudflare, click **Check nameservers**. This takes from a few minutes to several hours, sometimes up to a day for `.in`. Cloudflare emails you when the domain is **Active**.
+5. **Connect the domain to the project.** In **Workers & Pages > your project > Custom domains > Set up a domain**, enter `learnwithpalla.in` and confirm. Cloudflare creates the DNS record. Wait a few minutes for the status to turn Active.
+6. **Redirect `www` to the main address.**
+   - In **DNS > Records**, add a `CNAME`: name `www`, target `<your-project>.pages.dev`, **Proxied** on.
+   - In **Rules > Redirect Rules > Create rule**, choose the "Redirect from WWW to root" template if it is offered.
+   - Otherwise set: if hostname equals `www.learnwithpalla.in`, then a dynamic redirect to `concat("https://learnwithpalla.in", http.request.uri.path)`, status 301, with **Preserve query string** on.
+7. **Turn on HTTPS everywhere.** In **SSL/TLS > Edge Certificates**, switch on **Always Use HTTPS**. The certificate is issued automatically.
+8. **Verify:**
+   ```sh
+   curl -sI https://learnwithpalla.in/ | head -5
+   curl -sI https://www.learnwithpalla.in/ | grep -i -E "^HTTP|^location"
+   curl -sI https://learnwithpalla.in/day-01.html | grep -i -E "^HTTP|^location"
+   ```
+   The first should return 200, the second a 301 to `https://learnwithpalla.in/`, and the third a 301 to `/software-architecture/think-like-a-software-architect`.
+9. **Analytics and search.**
+   - In Google Search Console, add `learnwithpalla.in` as a **Domain** property. It verifies with a TXT record that you add in Cloudflare DNS.
+   - Submit `https://learnwithpalla.in/sitemap.xml`.
+   - In Google Analytics, open **Reports > Realtime**, visit a few pages, and check that hits arrive.
+
 ## 6. Environment variables
 
 Set these under **Settings > Variables and Secrets** (Production).
