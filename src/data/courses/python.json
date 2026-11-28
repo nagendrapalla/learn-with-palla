@@ -255,7 +255,69 @@
           "topicCount": 18,
           "projectCount": 0,
           "plannedLessons": 5,
-          "items": []
+          "items": [
+            {
+              "id": "m04-overview",
+              "kind": "overview",
+              "title": "Module 4: Conditional Statements and Loops",
+              "topic": "Making decisions and repeating work",
+              "published": true
+            },
+            {
+              "id": "m04-if-elif-else",
+              "kind": "lesson",
+              "number": 16,
+              "title": "Choosing what to do: if, elif and else",
+              "topic": "Decision making, if, if-else, if-elif-else, nested conditions and conditional expressions",
+              "published": true
+            },
+            {
+              "id": "m04-match-case",
+              "kind": "lesson",
+              "number": 17,
+              "title": "Matching a value against patterns",
+              "topic": "The match-case statement",
+              "published": true
+            },
+            {
+              "id": "m04-for-loops",
+              "kind": "lesson",
+              "number": 18,
+              "title": "Repeating work: for loops and range",
+              "topic": "Introduction to loops, the for loop and range()",
+              "published": true
+            },
+            {
+              "id": "m04-while-loops",
+              "kind": "lesson",
+              "number": 19,
+              "title": "Repeating until something changes: while, break and continue",
+              "topic": "while loops, break, continue, pass, loop else and infinite loops",
+              "published": true
+            },
+            {
+              "id": "m04-nested-loops",
+              "kind": "lesson",
+              "number": 20,
+              "title": "Loops inside loops, and patterns made of text",
+              "topic": "Nested loops and pattern-based programming exercises",
+              "published": true
+            },
+            {
+              "id": "m04-review",
+              "kind": "review",
+              "title": "Module 4 review: check yourself and build FizzBuzz",
+              "topic": "Recap, quiz, real-world case and mini project",
+              "published": true
+            },
+            {
+              "id": "m04-interview",
+              "kind": "interview",
+              "title": "Module 4 interview questions: Conditional Statements and Loops",
+              "topic": "Questions asked about conditions and loops, with answers",
+              "published": true
+            }
+          ]
         },
         {
           "id": "m05",
