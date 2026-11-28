@@ -1860,7 +1860,77 @@
           "topicCount": 26,
           "projectCount": 0,
           "plannedLessons": 6,
-          "items": []
+          "items": [
+            {
+              "id": "m24-overview",
+              "kind": "overview",
+              "title": "Module 24: Advanced Object-Oriented Python",
+              "topic": "The data model, descriptors, object creation, dynamic attributes, metaclasses and the internals of ABCs and dataclasses",
+              "published": true
+            },
+            {
+              "id": "m24-data-model",
+              "kind": "lesson",
+              "number": 124,
+              "title": "The data model: how operators and built-ins call your methods",
+              "topic": "Special methods, operator overloading, reflected and in-place operators, NotImplemented, __call__ and container protocols",
+              "published": true
+            },
+            {
+              "id": "m24-descriptors",
+              "kind": "lesson",
+              "number": 125,
+              "title": "Descriptors: the machinery behind attributes",
+              "topic": "The descriptor protocol, data and non-data descriptors, how property and methods work, and __set_name__",
+              "published": true
+            },
+            {
+              "id": "m24-new-init-slots",
+              "kind": "lesson",
+              "number": 126,
+              "title": "Making objects: __new__ and __init__, __slots__ and the MRO",
+              "topic": "__new__ compared with __init__, immutable subclasses, singletons, slots in detail and how super() follows the MRO",
+              "published": true
+            },
+            {
+              "id": "m24-dynamic-attributes",
+              "kind": "lesson",
+              "number": 127,
+              "title": "Dynamic attributes: __getattr__, __getattribute__ and friends",
+              "topic": "Dynamic attributes, __getattr__, __getattribute__, __setattr__, __delattr__, proxies and delegation",
+              "published": true
+            },
+            {
+              "id": "m24-metaclasses",
+              "kind": "lesson",
+              "number": 128,
+              "title": "Metaclasses: the classes that make classes",
+              "topic": "Dynamic class creation with type, custom metaclasses, __init_subclass__ and when not to use a metaclass",
+              "published": true
+            },
+            {
+              "id": "m24-abc-dataclass-internals",
+              "kind": "lesson",
+              "number": 129,
+              "title": "Inside abstract base classes and dataclasses",
+              "topic": "Abstract base class internals, register and __subclasshook__, and how dataclasses generate their methods",
+              "published": true
+            },
+            {
+              "id": "m24-review",
+              "kind": "review",
+              "title": "Module 24 review: check yourself and build a tiny model system",
+              "topic": "Recap, quiz, real-world case and mini project",
+              "published": true
+            },
+            {
+              "id": "m24-interview",
+              "kind": "interview",
+              "title": "Module 24 interview questions: Advanced Object-Oriented Python",
+              "topic": "Questions asked about advanced object-oriented Python, with answers",
+              "published": true
+            }
+          ]
         },
         {
           "id": "m25",
