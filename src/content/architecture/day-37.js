@@ -165,7 +165,7 @@ export default makeArticle({
 
   next: {
     day: 38,
-    title: "Data ownership and data products",
-    connection: "That completes the lessons currently on this portal. The next lesson in the series, on data ownership and data products, is published on LinkedIn first and is not here yet.",
+    title: "Publish the data like a product",
+    connection: "Today covered coordinating one action across services. Tomorrow covers the data those services share: who answers for what it means, and how to publish it so a change never breaks a reader.",
   },
 });

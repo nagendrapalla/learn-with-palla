@@ -214,8 +214,7 @@ function practiceSection(practice) {
 }
 
 // Adds that section (before the quiz) to an article-style lesson, and the two minutes it takes to read.
-export function withPractice(lesson) {
-  const practice = PRACTICE[lesson.dayNumber];
+export function withPractice(lesson, practice = PRACTICE[lesson.dayNumber]) {
   if (!practice || lesson.sections.some((section) => section.sectionId === "case-study")) return lesson;
   const sections = [...lesson.sections];
   sections.splice(sections.findIndex((section) => section.sectionId === "assessment"), 0, practiceSection(practice));
@@ -223,9 +222,11 @@ export function withPractice(lesson) {
   return { ...lesson, sections, estimatedMinutes: minutes, estimatedDuration: `${minutes} minutes` };
 }
 
+// `config.practice` (optional) carries the "In real projects" content with the lesson itself. Days 1 to 37
+// keep theirs in _practice.js and _practice-11-37.js.
 export function makeArticle(config) {
   const lesson = makeLesson(config);
-  return withPractice({
+  const article = {
     ...lesson,
     layout: "article",
     sections: lesson.sections.map((section) => ({
@@ -236,5 +237,6 @@ export function makeArticle(config) {
       blocks: convert(section.blocks, { adrs: lesson.architectureDecisions || [] }),
       ...(section.references ? { references: section.references } : {}),
     })),
-  });
+  };
+  return withPractice(article, config.practice || PRACTICE[lesson.dayNumber]);
 }

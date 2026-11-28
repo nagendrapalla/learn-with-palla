@@ -331,11 +331,11 @@
       },
       {
         "day": 38,
-        "href": null,
-        "date": "Coming next",
-        "title": "",
-        "topic": "Published on LinkedIn first, then here.",
-        "published": false
+        "href": "day-38.html",
+        "date": "Sat 28 Nov",
+        "title": "Publish the data like a product",
+        "topic": "Data ownership and data products",
+        "published": true
       }
     ]
   }
