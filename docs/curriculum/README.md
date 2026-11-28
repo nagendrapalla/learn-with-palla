@@ -41,17 +41,18 @@ separate and is fixed when a course is published (progress is saved against it).
 
 ## How this plan relates to what exists
 
-Two courses are already Published and are kept exactly as they are:
+Three courses are already Published and are kept exactly as they are:
 
 - **60 Days of Software Architecture** (`/software-architecture`): 38 of 60 lessons published. It is the
   architecture backbone of the catalogue (see `T3-01` and the overlap rule in [CATALOGUE.md](CATALOGUE.md)).
 - **Complete Python Programming** (`/python`): 34 modules, 162 lessons and 26 projects across three levels.
   This is `T1-03`.
 
-**Java** is in progress and is being written separately. The site lists a single announced "Java" course; the
-catalogue splits Java into Core and Advanced. How the two line up is an open decision, recorded in
-[PUBLISHING_ROADMAP.md](PUBLISHING_ROADMAP.md). **JavaScript** is announced on the site and has no content yet.
-Everything else is Planned.
+- **Complete Core Java** (`/java`): 32 modules in three levels, with 143 lessons and 26 projects. This is `T1-01`.
+  The catalogue's separate Advanced Java course (`T1-02`) overlaps its third level, so its scope is an open
+  decision in [PUBLISHING_ROADMAP.md](PUBLISHING_ROADMAP.md).
+
+**JavaScript** is announced on the site and has no content yet. Everything else is Planned.
 
 ## Rules for changing this folder
 

@@ -5,7 +5,8 @@ Learn With Palla is a React learning portal built with Vite. Lessons use short s
 ## Courses
 - **60 Days of Software Architecture** (`/software-architecture`): available now, with 38 of 60 lessons published.
 - **Complete Python Programming** (`/python`): available now. 34 modules in three levels, with 162 lessons and 26 projects.
-- **Java** is being written separately and **JavaScript** has no content yet. Both are listed as "Coming soon" (see `upcomingCourses` in `src/lib/curriculum.js`).
+- **Complete Core Java** (`/java`): available now. 32 modules in three levels, with 143 lessons and 26 projects.
+- **JavaScript** has no content yet and is listed as "Coming soon" (see `upcomingCourses` in `src/lib/curriculum.js`).
 
 The full plan, with every course, its prerequisites, the learning paths, the course standards and the order of publishing, is in [`docs/curriculum/`](docs/curriculum/README.md). What the platform itself must become to hold them all (build size, catalogue, search, verification) is in [`docs/PLATFORM_PLAN.md`](docs/PLATFORM_PLAN.md). It is the source of truth for what the platform will teach; `src/lib/curriculum.js` is what is live.
 

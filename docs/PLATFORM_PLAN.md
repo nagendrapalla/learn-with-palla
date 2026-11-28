@@ -9,19 +9,19 @@ It is a plan only. No application code changes with it.
 
 ## 1. Where the platform stands
 
-Measured from a production build of the current `main` (two Published courses):
+Measured from a production build of `main` once Java was added (three Published courses):
 
 | Fact | Today |
 | --- | --- |
-| Pages | 331, of which 288 are Python. The rest are the Architecture course and the site pages |
-| Files in the deployed folder | 1,079: 373 HTML, 332 JavaScript chunks, 331 social-card images, 28 practice packs, and a few others |
-| Files per page | about 3.3 |
-| Size | 36 MB deployed, of which 26 MB is the social cards. The repository's history is about 28 MB |
+| Pages | 595: Python 288, Java 264, and the Architecture course and site pages |
+| Files in the deployed folder | 1,901: 637 HTML, 596 JavaScript chunks, 595 social-card images, 58 practice packs, and a few others |
+| Files per page | about 3.2 (it was 3.3 with two courses, so the ratio is stable) |
+| Size | 65 MB deployed, of which 47 MB is the social cards. The repository's history was 29 MB before the Java cards were committed |
 | Build time | about 3 seconds for the full build, prerender and SEO audit |
-| Main JavaScript bundle | 154 KB (41 KB compressed). It includes the full outline of every course, because the course data is imported directly |
+| Main JavaScript bundle | 229 KB (60 KB compressed). It was 154 KB before Java. Each course outline is imported directly into it (Python 109 KB, Java 85 KB of data), so every course added makes the first visit heavier. This is W2 |
 | Lesson content | Loaded on demand, one chunk per lesson. Python's lesson source is 3.5 MB |
 | Learner progress | Saved in the browser only. No accounts, no server |
-| Verification | The Python verifier runs 6,514 checks on three Python versions. CI runs the build, the site check and the verifier on every pull request |
+| Verification | The Python verifier runs 6,514 checks on three Python versions, and the Java verifier 1,407 checks. CI runs the build, the site check and the Python verifier (on one version) on every pull request. It does not run the Java verifier |
 | Hosting | Cloudflare Workers static assets. The limits are 20,000 files per version on the free plan and 100,000 on the paid plan, and 25 MiB per file ([Cloudflare limits](https://developers.cloudflare.com/workers/platform/limits)) |
 
 What the plan has to deal with is the gap between two courses and the 64 in the catalogue.
@@ -31,13 +31,13 @@ What the plan has to deal with is the gap between two courses and the 64 in the 
 The deployed folder must stay under the file limit. The two figures below are estimates, and they assume the
 courses are as big as stated.
 
-| Scenario | Pages | Files at today's 3.3 per page | Files at about 1.2 per page (see W1) |
+| Scenario | Pages | Files at today's 3.2 per page | Files at about 1.2 per page (see W1) |
 | --- | --- | --- | --- |
-| Every course is as large as Python (about 290 pages) | about 18,500 | about 60,500 | about 22,300 |
-| Average course is about 150 pages | about 9,600 | about 31,300 | about 11,500 |
+| Every course is as large as Python or Java (about 290 pages) | about 18,500 | about 59,400 | about 22,300 |
+| Average course is about 150 pages | about 9,600 | about 30,700 | about 11,500 |
 
-At today's rate even the smaller scenario passes the 20,000-file free limit, at around 6,000 pages, which is
-about 20 Python-sized courses' worth. The hosting decision is made: **stay on Cloudflare's free plan for as long
+At today's rate even the smaller scenario passes the 20,000-file free limit, at around 6,200 pages, which is
+about 21 courses of Python or Java size. With three courses published the site is at 1,901 files. The hosting decision is made: **stay on Cloudflare's free plan for as long
 as it supports the site, then move to AWS** (W10). So the plan reduces files per page to stay on the free plan
 as long as possible, and prepares the move so that it is not rushed when the limit gets close.
 
@@ -66,7 +66,7 @@ sequencing in section 4 says when each is needed.
 
 Goal: the deployed folder stays well under the file limit at 64 courses.
 
-- **Social cards per page are a third of all files and most of the size.** 331 cards are 26 MB. At 10,000 pages
+- **Social cards per page are a third of all files and most of the size.** 595 cards are 47 MB. At 10,000 pages
   they would be about 800 MB and would make the repository unmanageable. Move to cards per course and per
   module (the lesson pages share their module's card), or draw them at build time and do not commit them.
   Either way the cards stop being one file and one committed image per lesson.

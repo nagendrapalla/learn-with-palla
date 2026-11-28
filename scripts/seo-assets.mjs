@@ -126,5 +126,5 @@ try {
 } finally {
   ws.close();
   chrome.kill();
-  fs.rmSync(profile, { recursive: true, force: true });
+  fs.rmSync(profile, { recursive: true, force: true, maxRetries: 10, retryDelay: 300 });
 }
