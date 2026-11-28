@@ -519,7 +519,61 @@
           "topicCount": 14,
           "projectCount": 0,
           "plannedLessons": 4,
-          "items": []
+          "items": [
+            {
+              "id": "m07-overview",
+              "kind": "overview",
+              "title": "Module 7: Exception Handling Basics",
+              "topic": "Reading errors, catching them and raising your own",
+              "published": true
+            },
+            {
+              "id": "m07-errors-exceptions",
+              "kind": "lesson",
+              "number": 37,
+              "title": "When things go wrong: errors and exceptions",
+              "topic": "Errors versus exceptions, syntax and runtime errors, tracebacks and the exception hierarchy",
+              "published": true
+            },
+            {
+              "id": "m07-try-except",
+              "kind": "lesson",
+              "number": 38,
+              "title": "Catching exceptions: try, except, else and finally",
+              "topic": "The try, except, else and finally blocks, and handling several exceptions",
+              "published": true
+            },
+            {
+              "id": "m07-raise-custom",
+              "kind": "lesson",
+              "number": 39,
+              "title": "Raising your own exceptions",
+              "topic": "The raise statement and custom exceptions",
+              "published": true
+            },
+            {
+              "id": "m07-best-practices",
+              "kind": "lesson",
+              "number": 40,
+              "title": "Handling errors well",
+              "topic": "Exception handling best practices",
+              "published": true
+            },
+            {
+              "id": "m07-review",
+              "kind": "review",
+              "title": "Module 7 review: check yourself and build a safe calculator",
+              "topic": "Recap, quiz, real-world case and mini project",
+              "published": true
+            },
+            {
+              "id": "m07-interview",
+              "kind": "interview",
+              "title": "Module 7 interview questions: Exception Handling Basics",
+              "topic": "Questions asked about exceptions, with answers",
+              "published": true
+            }
+          ]
         },
         {
           "id": "m08",

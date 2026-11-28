@@ -63,6 +63,7 @@ for name in sorted(students):
   },
   takeaways: ["A function is defined once and called many times, takes parameters and returns a result.", "Choose positional, keyword or default arguments for clarity, and never use a mutable default.", "Names in a function are local. Return values rather than reaching for global.", "Built-ins replace loops, lambdas serve as short keys, and a docstring documents a function.", "Most bugs are at the boundaries between functions, so make each contract explicit."],
   next: { id: "m06-interview", connection: "Finish the module with the questions that interviewers and colleagues ask about these ideas, and practise answering them out loud." },
+  references: [{ title: "Mars Climate Orbiter", author: "NASA Science", url: "https://science.nasa.gov/mission/mars-climate-orbiter/", note: "The mission page, with the cause of the loss." }],
   quiz: [
     q("concept", "What does a function without a return statement return?", ["0", "None", "An empty string", "An error"], 1, "A function that reaches its end without a return, or has a bare return, gives back None."),
     q("concept", "What is the difference between a parameter and an argument?", ["There is none", "A parameter is a name in the definition, and an argument is the value passed in a call", "An argument is a name in the definition", "A parameter is always a default"], 1, "In def f(x), x is a parameter. In f(5), 5 is an argument."),

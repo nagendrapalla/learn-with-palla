@@ -45,6 +45,7 @@ for number in range(1, 16):
   },
   takeaways: ["if, elif and else choose, and the first true condition wins, so order matters.", "match is a tidy way to compare one value with many patterns (Python 3.10+).", "for repeats over a sequence and range counts. while repeats until a condition changes.", "break, continue, pass and loop else steer a loop.", "A nested loop runs the inner loop fully for each outer step, and is how patterns are drawn."],
   next: { id: "m04-interview", connection: "Finish the module with the questions that interviewers and colleagues ask about these ideas, and practise answering them out loud." },
+  references: [{ title: "Unreachable code: the goto fail bug", author: "Wikipedia", url: "https://en.wikipedia.org/wiki/Unreachable_code", note: "A short account of CVE-2014-1266." }],
   quiz: [
     q("concept", "What ends the first line of an if statement?", ["A semicolon", "A colon", "A closing bracket", "A full stop"], 1, "Every if, elif, else, for and while line ends with a colon, and its block is indented below it."),
     q("concept", "In an if-elif-else chain, how many blocks can run?", ["All the true ones", "At most one", "At least two", "Only the else"], 1, "The first true condition wins, its block runs, and the rest are skipped. If none is true, the else runs."),

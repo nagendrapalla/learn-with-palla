@@ -44,6 +44,7 @@ print(hours, "hour(s)", minutes, "minute(s)", seconds, "second(s)")` },
   },
   takeaways: ["// and % split a number into whole units and a remainder.", "Comparisons and logical operators ask and combine questions, and short-circuiting makes guards possible.", "in, is and the bitwise operators complete the set. Use is for None, and flags for many choices in one number.", "Precedence decides what runs first. Parentheses make it plain."],
   next: { id: "m03-interview", connection: "Finish the module with the questions that interviewers and colleagues ask about these ideas, and practise answering them out loud." },
+  references: [{ title: "stat: interpreting stat() results", author: "Python Software Foundation", url: "https://docs.python.org/3/library/stat.html", note: "The permission constants such as S_IRUSR." }],
   quiz: [
     q("concept", "What is the result of 7 // 2?", ["3.5", "3", "4", "1"], 1, "// is floor division: it divides and rounds down, so 7 // 2 is 3."),
     q("concept", "What does -7 // 2 give?", ["-3", "-4", "3", "-3.5"], 1, "Floor division rounds toward negative infinity. -3.5 rounds down to -4."),

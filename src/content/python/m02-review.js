@@ -47,6 +47,7 @@ print("Total:", round(total, 2))` },
   },
   takeaways: ["A variable is a name that points at a value. It can later point at another kind of value.", "int is exact and unlimited, float is approximate, and bool, str and None complete the basic types.", "type() and isinstance() ask, and int(), float() and str() convert. input() returns text.", "Mutable objects can be changed in place and are shared by assignment. Immutable ones are replaced.", "A type has a range, and a conversion can fail."],
   next: { id: "m02-interview", connection: "Finish the module with the questions that interviewers and colleagues ask about these ideas, and practise answering them out loud." },
+  references: [{ title: "Ariane flight V88", author: "Wikipedia", url: "https://en.wikipedia.org/wiki/Ariane_flight_V88", note: "The Ariane 5 flight 501 failure, with a link to the inquiry board’s report." }],
   quiz: [
     q("concept", "What does the line count = 5 do?", ["Makes the name count point at the value 5", "Checks whether count equals 5", "Declares count as an int that can never change", "Stores the text count in the number 5"], 0, "A single equals sign is assignment. It creates the name if needed, and points it at the value."),
     q("concept", "Which is the Python convention for a constant?", ["maxSize", "MAX_SIZE", "max-size", "Max Size"], 1, "Constants are written in capital letters with underscores. Python does not enforce it, but everyone expects it."),

@@ -182,7 +182,7 @@ export function review(c) {
       part("case-study", "In real projects", 3, lead(c.real.lead), h3("How this module helps on a real project"), ul(...c.real.helps), { type: "case", label: "Real-world example", title: c.real.title, text: c.real.text, takeaway: c.real.takeaway }, h3("Try it on your own work"), ol(...c.real.tryIt)),
       part("assessment", "Check yourself and recap", 6, p("Fifteen questions across the whole module. Answer them without looking back, submit, and read the explanations, especially for the ones you got wrong.")),
     ],
-    takeaways: c.takeaways, next: c.next, quiz: c.quiz,
+    takeaways: c.takeaways, next: c.next, quiz: c.quiz, references: c.references,
   });
 }
 
