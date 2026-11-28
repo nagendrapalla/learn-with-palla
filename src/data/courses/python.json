@@ -2019,8 +2019,25 @@
           "summary": "Processes, pools, shared memory and when parallelism actually pays off.",
           "topicCount": 20,
           "projectCount": 0,
-          "plannedLessons": 5,
-          "items": []
+          "plannedLessons": 2,
+          "items": [
+            {
+              "id": "m26-processes-basics",
+              "kind": "lesson",
+              "number": 136,
+              "title": "Processes: the multiprocessing module and how processes start",
+              "topic": "Multiprocessing architecture, creating and joining processes, the process lifecycle and the start methods",
+              "published": true
+            },
+            {
+              "id": "m26-communication",
+              "kind": "lesson",
+              "number": 137,
+              "title": "Talking between processes: queues, pipes, shared values and shared memory",
+              "topic": "Process communication with Queue and Pipe, shared Value and Array, Manager, shared memory and process synchronization",
+              "published": true
+            }
+          ]
         },
         {
           "id": "m27",
