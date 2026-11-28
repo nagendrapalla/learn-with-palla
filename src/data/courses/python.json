@@ -1093,7 +1093,69 @@
           "topicCount": 20,
           "projectCount": 0,
           "plannedLessons": 5,
-          "items": []
+          "items": [
+            {
+              "id": "m14-overview",
+              "kind": "overview",
+              "title": "Module 14: Iterators and Generators",
+              "topic": "The iterator protocol, generators, lazy pipelines and two-way generators",
+              "published": true
+            },
+            {
+              "id": "m14-iterables-iterators",
+              "kind": "lesson",
+              "number": 78,
+              "title": "Iterables and iterators: how a for loop really works",
+              "topic": "Introduction to iterables, the iterator protocol, iter() and next()",
+              "published": true
+            },
+            {
+              "id": "m14-custom-iterators",
+              "kind": "lesson",
+              "number": 79,
+              "title": "Writing your own iterators",
+              "topic": "Custom iterators, iterator classes, iterable classes and infinite iterators",
+              "published": true
+            },
+            {
+              "id": "m14-generators",
+              "kind": "lesson",
+              "number": 80,
+              "title": "Generators: functions that pause and resume",
+              "topic": "Generator functions, the yield keyword, yield from and generator expressions",
+              "published": true
+            },
+            {
+              "id": "m14-lazy-pipelines",
+              "kind": "lesson",
+              "number": 81,
+              "title": "Lazy evaluation: infinite streams and generator pipelines",
+              "topic": "Lazy evaluation, infinite generators, generator pipelines and memory-efficient iteration",
+              "published": true
+            },
+            {
+              "id": "m14-generator-methods",
+              "kind": "lesson",
+              "number": 82,
+              "title": "Generators that listen: send(), throw(), close() and state",
+              "topic": "Generator send(), throw() and close(), generator state, and iterators compared with generators",
+              "published": true
+            },
+            {
+              "id": "m14-review",
+              "kind": "review",
+              "title": "Module 14 review: check yourself and build a log pipeline",
+              "topic": "Recap, quiz, real-world case and mini project",
+              "published": true
+            },
+            {
+              "id": "m14-interview",
+              "kind": "interview",
+              "title": "Module 14 interview questions: Iterators and Generators",
+              "topic": "Questions asked about iterators and generators, with answers",
+              "published": true
+            }
+          ]
         },
         {
           "id": "m15",
