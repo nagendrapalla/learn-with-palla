@@ -1012,8 +1012,78 @@
           "summary": "Comprehensions, copying and references, hashable objects and the collections module.",
           "topicCount": 20,
           "projectCount": 0,
-          "plannedLessons": 5,
-          "items": []
+          "plannedLessons": 6,
+          "items": [
+            {
+              "id": "m13-overview",
+              "kind": "overview",
+              "title": "Module 13: Advanced Collections and Comprehensions",
+              "topic": "Comprehensions, unpacking, copying, hashing and the collections module",
+              "published": true
+            },
+            {
+              "id": "m13-comprehensions",
+              "kind": "lesson",
+              "number": 72,
+              "title": "Comprehensions: building collections in one expression",
+              "topic": "List, dictionary and set comprehensions, conditions, nesting and when to stop",
+              "published": true
+            },
+            {
+              "id": "m13-unpacking",
+              "kind": "lesson",
+              "number": 73,
+              "title": "Unpacking: taking a collection apart into names",
+              "topic": "Iterable unpacking, extended unpacking with *, nested unpacking and swapping",
+              "published": true
+            },
+            {
+              "id": "m13-copying",
+              "kind": "lesson",
+              "number": 74,
+              "title": "References and copies: shallow and deep",
+              "topic": "Mutable object references, shallow copy, deep copy and the copy module",
+              "published": true
+            },
+            {
+              "id": "m13-hashing",
+              "kind": "lesson",
+              "number": 75,
+              "title": "Hashable objects: what can be a key or a set member",
+              "topic": "hash(), hashable and unhashable objects, tuples and frozensets as keys",
+              "published": true
+            },
+            {
+              "id": "m13-counter-defaultdict-namedtuple",
+              "kind": "lesson",
+              "number": 76,
+              "title": "The collections module (1): Counter, defaultdict and namedtuple",
+              "topic": "Introduction to the collections module, Counter, defaultdict and namedtuple",
+              "published": true
+            },
+            {
+              "id": "m13-deque-chainmap",
+              "kind": "lesson",
+              "number": 77,
+              "title": "The collections module (2): deque, OrderedDict, ChainMap and choosing well",
+              "topic": "deque, OrderedDict, ChainMap, and collection selection and performance",
+              "published": true
+            },
+            {
+              "id": "m13-review",
+              "kind": "review",
+              "title": "Module 13 review: check yourself and build a word counter",
+              "topic": "Recap, quiz, real-world case and mini project",
+              "published": true
+            },
+            {
+              "id": "m13-interview",
+              "kind": "interview",
+              "title": "Module 13 interview questions: Advanced Collections and Comprehensions",
+              "topic": "Questions asked about collections and comprehensions, with answers",
+              "published": true
+            }
+          ]
         },
         {
           "id": "m14",
