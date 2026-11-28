@@ -2492,7 +2492,69 @@
           "topicCount": 21,
           "projectCount": 0,
           "plannedLessons": 5,
-          "items": []
+          "items": [
+            {
+              "id": "m33-overview",
+              "kind": "overview",
+              "title": "Module 33: Python Version Evolution",
+              "topic": "From Python 2 to the latest releases, and how Python decides what changes",
+              "published": true
+            },
+            {
+              "id": "m33-python2-to-3",
+              "kind": "lesson",
+              "number": 167,
+              "title": "From Python 2 to Python 3: the break that shaped the language",
+              "topic": "Why Python 3 broke compatibility, what changed in print, text, division and iteration, the long migration and the end of Python 2",
+              "published": true
+            },
+            {
+              "id": "m33-3x-early",
+              "kind": "lesson",
+              "number": 168,
+              "title": "Python 3.5 to 3.9: type hints, f-strings, dataclasses and the walrus",
+              "topic": "async and await, type hints, f-strings, dataclasses, the walrus operator, positional-only parameters, dictionary union and built-in generics",
+              "published": true
+            },
+            {
+              "id": "m33-3x-middle",
+              "kind": "lesson",
+              "number": 169,
+              "title": "Python 3.10 to 3.12: pattern matching, exception groups, a faster interpreter and new generics",
+              "topic": "match statements, union types with |, exception groups, tomllib, speed-ups, the type statement and generic syntax, and f-string changes",
+              "published": true
+            },
+            {
+              "id": "m33-3x-recent",
+              "kind": "lesson",
+              "number": 170,
+              "title": "Python 3.13 to 3.15: free threading, template strings, lazy imports and more",
+              "topic": "The new interactive interpreter, the experimental JIT, free-threaded Python, template strings, deferred annotations, zstd, lazy imports, frozendict and UTF-8 by default",
+              "published": true
+            },
+            {
+              "id": "m33-how-python-changes",
+              "kind": "lesson",
+              "number": 171,
+              "title": "How Python changes: PEPs, governance, deprecation and upgrading safely",
+              "topic": "Python Enhancement Proposals, who decides, the annual release cycle, deprecation warnings, the warnings module and a safe way to upgrade",
+              "published": true
+            },
+            {
+              "id": "m33-review",
+              "kind": "review",
+              "title": "Module 33 review: check yourself and build a minimum-version finder",
+              "topic": "Recap, quiz, real-world case and mini project",
+              "published": true
+            },
+            {
+              "id": "m33-interview",
+              "kind": "interview",
+              "title": "Module 33 interview questions: Python Version Evolution",
+              "topic": "Questions asked about Python versions and their history, with answers",
+              "published": true
+            }
+          ]
         },
         {
           "id": "m34",
