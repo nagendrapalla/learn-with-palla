@@ -1309,7 +1309,53 @@
           "topicCount": 13,
           "projectCount": 0,
           "plannedLessons": 3,
-          "items": []
+          "items": [
+            {
+              "id": "m17-overview",
+              "kind": "overview",
+              "title": "Module 17: Advanced Exception Handling",
+              "topic": "The hierarchy, custom errors, chaining, tracebacks, groups and good habits",
+              "published": true
+            },
+            {
+              "id": "m17-hierarchy-custom",
+              "kind": "lesson",
+              "number": 93,
+              "title": "The exception hierarchy, custom exceptions and how errors travel",
+              "topic": "The exception hierarchy, custom exception classes and exception propagation",
+              "published": true
+            },
+            {
+              "id": "m17-chaining-tracebacks",
+              "kind": "lesson",
+              "number": 94,
+              "title": "Linking errors to their causes: chaining, tracebacks and assertions",
+              "topic": "Exception chaining, raise from, traceback objects, the traceback module and assertions",
+              "published": true
+            },
+            {
+              "id": "m17-groups-cleanup",
+              "kind": "lesson",
+              "number": 95,
+              "title": "Exception groups, safe clean-up and good habits",
+              "topic": "Exception groups, suppressing exceptions, resource clean-up, exceptions in context managers and best practices",
+              "published": true
+            },
+            {
+              "id": "m17-review",
+              "kind": "review",
+              "title": "Module 17 review: check yourself and build an order checker",
+              "topic": "Recap, quiz, real-world case and mini project",
+              "published": true
+            },
+            {
+              "id": "m17-interview",
+              "kind": "interview",
+              "title": "Module 17 interview questions: Advanced Exception Handling",
+              "topic": "Questions asked about exception handling, with answers",
+              "published": true
+            }
+          ]
         },
         {
           "id": "m18",
