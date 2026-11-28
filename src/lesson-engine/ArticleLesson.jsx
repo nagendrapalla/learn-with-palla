@@ -94,8 +94,8 @@ const BLOCKS = {
           </tr>
         </thead>
         <tbody>
-          {block.rows.map((row) => (
-            <tr key={row.label}>
+          {block.rows.map((row, rowIndex) => (
+            <tr key={`${row.label}-${rowIndex}`}>
               <th scope="row">{row.label}</th>
               {row.cells.map((cell, i) => (
                 <td key={i}>{typeof cell === "string" ? <Rich text={cell} /> : <><b>{cell.tag}.</b> <Rich text={cell.text} /></>}</td>

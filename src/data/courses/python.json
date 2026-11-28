@@ -119,7 +119,69 @@
           "topicCount": 20,
           "projectCount": 0,
           "plannedLessons": 5,
-          "items": []
+          "items": [
+            {
+              "id": "m02-overview",
+              "kind": "overview",
+              "title": "Module 2: Variables and Data Types",
+              "topic": "Names, the built-in types, conversion and mutability",
+              "published": true
+            },
+            {
+              "id": "m02-variables",
+              "kind": "lesson",
+              "number": 7,
+              "title": "A variable is a name for a value",
+              "topic": "Variables, assignment, dynamic typing, naming and constants",
+              "published": true
+            },
+            {
+              "id": "m02-numbers",
+              "kind": "lesson",
+              "number": 8,
+              "title": "Whole numbers, decimals and complex numbers",
+              "topic": "Built-in data types, int, float and complex",
+              "published": true
+            },
+            {
+              "id": "m02-bool-text-none",
+              "kind": "lesson",
+              "number": 9,
+              "title": "True, False, text and nothing",
+              "topic": "Booleans, strings and None",
+              "published": true
+            },
+            {
+              "id": "m02-types-and-conversion",
+              "kind": "lesson",
+              "number": 10,
+              "title": "Asking for a type, and changing one into another",
+              "topic": "type(), isinstance() and type conversion",
+              "published": true
+            },
+            {
+              "id": "m02-mutability-and-identity",
+              "kind": "lesson",
+              "number": 11,
+              "title": "Some objects change, some never do",
+              "topic": "Mutable and immutable objects, identity and id()",
+              "published": true
+            },
+            {
+              "id": "m02-review",
+              "kind": "review",
+              "title": "Module 2 review: check yourself and build a tip calculator",
+              "topic": "Recap, quiz, real-world case and mini project",
+              "published": true
+            },
+            {
+              "id": "m02-interview",
+              "kind": "interview",
+              "title": "Module 2 interview questions: Variables and Data Types",
+              "topic": "Questions asked about variables, types and conversion, with answers",
+              "published": true
+            }
+          ]
         },
         {
           "id": "m03",

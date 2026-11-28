@@ -17,6 +17,7 @@ import fs from "node:fs";
 import os from "node:os";
 import path from "node:path";
 import { spawnSync } from "node:child_process";
+import { validatePythonLesson } from "../src/lesson-engine/schema.js";
 import { atLeast, collectPacks, findPythons, loadPages, packFiles, walkBlocks } from "./lib/python-content.mjs";
 import { traceFile } from "./py-trace.mjs";
 
@@ -66,7 +67,22 @@ function checkRepl(python, where, { code, files }) {
   if (tidy(result.stdout) !== tidy(shown.join("\n"))) fail(where, python, `the session printed\n${tidy(result.stdout)}\nbut the lesson shows\n${tidy(shown.join("\n"))}`);
 }
 
+// Every page must be listed in src/data/courses/python.json with the same title and kind (and the other way round).
+const roadmap = JSON.parse(fs.readFileSync(path.resolve("src/data/courses/python.json"), "utf8"));
+const listed = new Map([...roadmap.start.items, ...roadmap.levels.flatMap((level) => level.modules.flatMap((module) => module.items || []))].map((item) => [item.id, item]));
 for (const { id, lesson } of pages) {
+  const item = listed.get(id);
+  if (!item) problems.push(`${id}: not listed in src/data/courses/python.json`);
+  else {
+    if (item.title !== lesson.title) problems.push(`${id}: title "${lesson.title}" differs from python.json "${item.title}"`);
+    if ((item.kind || "lesson") !== lesson.kind) problems.push(`${id}: kind ${lesson.kind} differs from python.json ${item.kind}`);
+  }
+}
+const have = new Set(pages.map((page) => page.id));
+listed.forEach((item, id) => item.published && !have.has(id) && problems.push(`${id}: published in python.json but has no page`));
+
+for (const { id, lesson } of pages) {
+  validatePythonLesson(lesson).forEach((problem) => problems.push(`${id}: ${problem}`));
   walkBlocks(lesson, (block, where) => {
     const here = `${where} (${block.type}${block.id ? ` ${block.id}` : ""})`;
     if (block.type === "code" && (block.lang || "python") === "bash" && block.verify !== false && block.output !== undefined) {
