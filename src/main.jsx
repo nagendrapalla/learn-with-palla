@@ -7,7 +7,9 @@ import Home from "./pages/Home.jsx";
 // The lesson page (and the lesson engine behind it) is only needed on lesson URLs, so it loads on demand.
 const LessonPage = lazy(() => import("./pages/Lesson.jsx"));
 import { About, CoursePage, Courses, NotFound, SearchPage } from "./pages/Browse.jsx";
-import { initAnalytics, trackPageView } from "./lib/analytics.js";
+import { startAnalyticsIfAllowed, trackPageView } from "./lib/analytics.js";
+import { ConsentBanner } from "./components/Consent.jsx";
+import Privacy from "./pages/Privacy.jsx";
 import { COURSE_PATH, legacyTarget, lessonBySlug, lessonFromPath } from "./lib/curriculum.js";
 import "../styles.css";
 
@@ -35,7 +37,7 @@ function App() {
   const location = useLocation();
 
   useEffect(() => {
-    initAnalytics();
+    startAnalyticsIfAllowed();
   }, []);
 
   useEffect(() => {
@@ -63,12 +65,13 @@ function App() {
       <Route path={`${COURSE_PATH}/:slug`} element={<LessonRoute />} />
       <Route path="/search" element={<SearchPage />} />
       <Route path="/about" element={<About />} />
+      <Route path="/privacy" element={<Privacy />} />
       <Route path="*" element={<Fallback />} />
     </Routes>
   );
 
   // Lesson pages use the sidebar + content window layout.
-  if (isLesson) return <AppShell>{routes}</AppShell>;
+  if (isLesson) return <><AppShell>{routes}</AppShell><ConsentBanner /></>;
 
   return (
     <div className="app-shell">
@@ -76,6 +79,7 @@ function App() {
       <Header />
       <div id="main-content" className="app-content">{routes}</div>
       <Footer />
+      <ConsentBanner />
     </div>
   );
 }

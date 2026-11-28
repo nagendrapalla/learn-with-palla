@@ -1,5 +1,6 @@
 import { useEffect, useState } from "react";
 import { Link, NavLink, useLocation } from "react-router-dom";
+import { CookieSettingsLink } from "./Consent.jsx";
 import { Icon } from "./Icons.jsx";
 import { COURSE, COURSE_PATH, lessonPath, newsletterUrl, upcomingCourses } from "../lib/curriculum.js";
 import { useProgress } from "../lib/progress.js";
@@ -105,6 +106,8 @@ export function Footer() {
           <Link to="/courses">All courses</Link>
           <Link to={COURSE_PATH}>Curriculum</Link>
           <Link to="/about">About</Link>
+          <Link to="/privacy">Privacy</Link>
+          <CookieSettingsLink className="link-button footer-cookie" />
         </nav>
         <nav aria-label="Courses">
           <h2>Courses</h2>

@@ -200,6 +200,14 @@ export const searchSeo = (query = "") => ({
   noindex: true,
 });
 
+// The privacy page is public but not worth ranking: noindex, and left out of the sitemap.
+export const privacySeo = () => ({
+  title: titled("Privacy and cookies"),
+  description: "What Learn With Palla stores in your browser, and the cookies it sets only if you accept analytics.",
+  path: "/privacy",
+  noindex: true,
+});
+
 export const notFoundSeo = () => ({
   title: titled("Page not found"),
   description: "That page could not be found.",
