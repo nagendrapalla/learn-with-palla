@@ -218,3 +218,6 @@ export function project(c) {
     takeaways: c.takeaways, next: c.next, references: c.references,
   });
 }
+
+// Steps that differ per system: osTabs({ windows: [...blocks], macos: [...], linux: [...] })
+export const osTabs = (byOs) => ({ type: "os", tabs: Object.entries(byOs).map(([os, blocks]) => ({ os, blocks })) });

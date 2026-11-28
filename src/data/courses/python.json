@@ -583,7 +583,69 @@
           "topicCount": 21,
           "projectCount": 0,
           "plannedLessons": 5,
-          "items": []
+          "items": [
+            {
+              "id": "m08-overview",
+              "kind": "overview",
+              "title": "Module 8: Modules and Packages",
+              "topic": "Organising code across files, and using other people’s",
+              "published": true
+            },
+            {
+              "id": "m08-modules",
+              "kind": "lesson",
+              "number": 41,
+              "title": "Splitting a program across files: modules and import",
+              "topic": "Introduction to modules, creating them, and the import and from import statements",
+              "published": true
+            },
+            {
+              "id": "m08-name-main",
+              "kind": "lesson",
+              "number": 42,
+              "title": "Running or importing: __name__ and __main__",
+              "topic": "The __name__ variable, __main__ and where Python looks for modules",
+              "published": true
+            },
+            {
+              "id": "m08-packages",
+              "kind": "lesson",
+              "number": 43,
+              "title": "Packages: folders of modules",
+              "topic": "Packages, __init__.py, and absolute and relative imports",
+              "published": true
+            },
+            {
+              "id": "m08-pip",
+              "kind": "lesson",
+              "number": 44,
+              "title": "Installing other people’s code with pip",
+              "topic": "The Python standard library, pip and installing packages",
+              "published": true
+            },
+            {
+              "id": "m08-venv",
+              "kind": "lesson",
+              "number": 45,
+              "title": "Virtual environments and requirements.txt",
+              "topic": "Virtual environments: creating, activating, deactivating, and requirements.txt",
+              "published": true
+            },
+            {
+              "id": "m08-review",
+              "kind": "review",
+              "title": "Module 8 review: check yourself and build a unit converter module",
+              "topic": "Recap, quiz, real-world case and mini project",
+              "published": true
+            },
+            {
+              "id": "m08-interview",
+              "kind": "interview",
+              "title": "Module 8 interview questions: Modules and Packages",
+              "topic": "Questions asked about modules, packages and environments, with answers",
+              "published": true
+            }
+          ]
         },
         {
           "id": "m09",
