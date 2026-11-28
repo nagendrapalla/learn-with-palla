@@ -2019,8 +2019,15 @@
           "summary": "Processes, pools, shared memory and when parallelism actually pays off.",
           "topicCount": 20,
           "projectCount": 0,
-          "plannedLessons": 2,
+          "plannedLessons": 4,
           "items": [
+            {
+              "id": "m26-overview",
+              "kind": "overview",
+              "title": "Module 26: Multiprocessing and Parallel Computing",
+              "topic": "Processes, communication, pools and when parallelism pays",
+              "published": true
+            },
             {
               "id": "m26-processes-basics",
               "kind": "lesson",
@@ -2035,6 +2042,36 @@
               "number": 137,
               "title": "Talking between processes: queues, pipes, shared values and shared memory",
               "topic": "Process communication with Queue and Pipe, shared Value and Array, Manager, shared memory and process synchronization",
+              "published": true
+            },
+            {
+              "id": "m26-pools",
+              "kind": "lesson",
+              "number": 138,
+              "title": "Process pools: Pool and ProcessPoolExecutor",
+              "topic": "Multiprocessing pools, map, starmap and apply_async, chunks, initializers, ProcessPoolExecutor and error handling",
+              "published": true
+            },
+            {
+              "id": "m26-parallel-practice",
+              "kind": "lesson",
+              "number": 139,
+              "title": "When parallelism pays: speed-up, overhead and process pitfalls",
+              "topic": "Parallel computing in practice, Amdahl’s law, overhead, shared state, zombies, signals and choosing between threads, processes and asyncio",
+              "published": true
+            },
+            {
+              "id": "m26-review",
+              "kind": "review",
+              "title": "Module 26 review: check yourself and build a parallel prime counter",
+              "topic": "Recap, quiz, real-world case and mini project",
+              "published": true
+            },
+            {
+              "id": "m26-interview",
+              "kind": "interview",
+              "title": "Module 26 interview questions: Multiprocessing and Parallel Computing",
+              "topic": "Questions asked about multiprocessing and parallelism, with answers",
               "published": true
             }
           ]
