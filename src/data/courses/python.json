@@ -447,7 +447,69 @@
           "topicCount": 17,
           "projectCount": 0,
           "plannedLessons": 5,
-          "items": []
+          "items": [
+            {
+              "id": "m06-overview",
+              "kind": "overview",
+              "title": "Module 6: Functions Fundamentals",
+              "topic": "Defining, calling and documenting your own functions",
+              "published": true
+            },
+            {
+              "id": "m06-defining-functions",
+              "kind": "lesson",
+              "number": 32,
+              "title": "Packaging code into a function",
+              "topic": "Introduction to functions, defining and calling them, and return statements",
+              "published": true
+            },
+            {
+              "id": "m06-arguments",
+              "kind": "lesson",
+              "number": 33,
+              "title": "Arguments: by position, by name and with defaults",
+              "topic": "Function parameters and arguments, positional, keyword and default arguments",
+              "published": true
+            },
+            {
+              "id": "m06-return-and-scope",
+              "kind": "lesson",
+              "number": 34,
+              "title": "Returning several values, and which names a function can see",
+              "topic": "Returning multiple values, local and global variables, and scope fundamentals",
+              "published": true
+            },
+            {
+              "id": "m06-lambdas-builtins",
+              "kind": "lesson",
+              "number": 35,
+              "title": "Small functions, ready-made functions and documenting your own",
+              "topic": "Lambda functions, built-in functions and function documentation",
+              "published": true
+            },
+            {
+              "id": "m06-recursion",
+              "kind": "lesson",
+              "number": 36,
+              "title": "Functions that call themselves",
+              "topic": "Basic recursive functions",
+              "published": true
+            },
+            {
+              "id": "m06-review",
+              "kind": "review",
+              "title": "Module 6 review: check yourself and build a report card",
+              "topic": "Recap, quiz, real-world case and mini project",
+              "published": true
+            },
+            {
+              "id": "m06-interview",
+              "kind": "interview",
+              "title": "Module 6 interview questions: Functions Fundamentals",
+              "topic": "Questions asked about functions, with answers",
+              "published": true
+            }
+          ]
         },
         {
           "id": "m07",

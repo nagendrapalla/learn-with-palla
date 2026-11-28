@@ -70,6 +70,15 @@ export function collectPacks(pages) {
   return [...packs.values()];
 }
 
+// Pack code is for importing, so the lines that only demonstrate it (a top-level print call) are left out.
+const withoutDemo = (source) =>
+  source
+    .split("\n")
+    .filter((line) => !/^print\(.*\)\s*$/.test(line))
+    .join("\n")
+    .replace(/\n{3,}/g, "\n\n")
+    .trimEnd();
+
 // The two files of a pack. `useSolutions` builds the answer key, which the verifier runs the tests against.
 export function packFiles(pack, { useSolutions = false } = {}) {
   const heading = (exercise) => `# ---------- Exercise ${exercise.n}: ${exercise.title} (${exercise.lessonTitle}) ----------`;
@@ -83,7 +92,7 @@ export function packFiles(pack, { useSolutions = false } = {}) {
     "(On macOS and Linux, use python3 if python is not found.)",
     '"""',
     "",
-    ...pack.exercises.flatMap((exercise) => [heading(exercise), "", (useSolutions ? exercise.solution.code : exercise.starter || exercise.code).trimEnd(), "", ""]),
+    ...pack.exercises.flatMap((exercise) => [heading(exercise), "", withoutDemo(useSolutions ? exercise.solution.code : exercise.starter || exercise.code), "", ""]),
   ].join("\n");
   const testsPy = [
     "import unittest",
