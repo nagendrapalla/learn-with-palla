@@ -1788,7 +1788,69 @@
           "topicCount": 21,
           "projectCount": 0,
           "plannedLessons": 5,
-          "items": []
+          "items": [
+            {
+              "id": "m23-overview",
+              "kind": "overview",
+              "title": "Module 23: Memory Management and Garbage Collection",
+              "topic": "Reference counting, the cyclic collector, weak references, object sizes and memory profiling",
+              "published": true
+            },
+            {
+              "id": "m23-refcounting",
+              "kind": "lesson",
+              "number": 119,
+              "title": "The memory model and reference counting",
+              "topic": "Python’s memory model, object references, reference counting and the life of an object",
+              "published": true
+            },
+            {
+              "id": "m23-garbage-collection",
+              "kind": "lesson",
+              "number": 120,
+              "title": "Reference cycles and the cyclic garbage collector",
+              "topic": "Garbage collection, cyclic garbage, generations, the gc module and the memory manager",
+              "published": true
+            },
+            {
+              "id": "m23-weakrefs-lifecycle",
+              "kind": "lesson",
+              "number": 121,
+              "title": "Weak references: pointing at an object without keeping it alive",
+              "topic": "Weak references, weak collections, finalize callbacks and breaking cycles",
+              "published": true
+            },
+            {
+              "id": "m23-sizes-interning",
+              "kind": "lesson",
+              "number": 122,
+              "title": "How big are objects, and which ones are shared?",
+              "topic": "Object sizes, list over-allocation, __slots__, small-integer caching and string interning",
+              "published": true
+            },
+            {
+              "id": "m23-tracemalloc-leaks",
+              "kind": "lesson",
+              "number": 123,
+              "title": "Measuring memory and finding leaks with tracemalloc",
+              "topic": "tracemalloc, memory profiling, memory leaks, the usual causes and memory management best practices",
+              "published": true
+            },
+            {
+              "id": "m23-review",
+              "kind": "review",
+              "title": "Module 23 review: check yourself and build a memory report",
+              "topic": "Recap, quiz, real-world case and mini project",
+              "published": true
+            },
+            {
+              "id": "m23-interview",
+              "kind": "interview",
+              "title": "Module 23 interview questions: Memory Management and Garbage Collection",
+              "topic": "Questions asked about memory management, with answers",
+              "published": true
+            }
+          ]
         },
         {
           "id": "m24",
