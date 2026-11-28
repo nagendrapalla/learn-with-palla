@@ -13,8 +13,8 @@ Goal: build backend systems in the Java ecosystem, then design them.
 
 | Step | Course | ID | Status |
 | --- | --- | --- | --- |
-| 1 | Core Java | T1-01 | **Published** |
-| 2 | Advanced Java | T1-02 | Planned (scope open; Level 3 of T1-01 covers much of it) |
+| 1 | Core Java | T1-01, Level 1 | **Published** |
+| 2 | Advanced Java | T1-01, Levels 2 and 3 | **Published** |
 | 3 | Spring Boot | T2-02 | Planned |
 | 4 | Microservices using Spring Boot | T2-06 | Planned |
 | 5 | Design Patterns | T3-05 | Planned |

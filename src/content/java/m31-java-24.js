@@ -89,6 +89,7 @@ public class Java24GathererShowcase {\n    public static void main(String[] args
       "Built-in sliding windows make rolling averages, deltas and telemetry anomalies expressive one-liners.",
       {
         filename: "SlidingStats24.java",
+        since: "24",
         starter: `public static java.util.List<Integer> slidingMax(java.util.List<Integer> nums, int k) {\n    // TODO: Java 24 Gatherers.windowSliding(k) mapping each window to Collections.max\n    return java.util.List.of();\n}`,
         tests: `checkEquals(java.util.List.of(5, 5, 8), Exercises.slidingMax(java.util.List.of(1, 5, 2, 8), 2), "sliding max k=2");`,
       }),

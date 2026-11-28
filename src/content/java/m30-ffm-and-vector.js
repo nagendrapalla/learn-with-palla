@@ -85,6 +85,7 @@ export default lesson({
       "Confined off-heap Arena lifetimes free deterministic native blocks with zero GC footprint.",
       {
         filename: "FfmSum.java",
+        since: "22",
         starter: `public static long sumOffHeap(int[] nums) {\n    // TODO: copy nums into an FFM Arena.ofConfined() MemorySegment and return sum\n    return 0L;\n}`,
         tests: `checkEquals(60L, Exercises.sumOffHeap(new int[]{10, 20, 30}), "FFM sum");\ncheckEquals(0L, Exercises.sumOffHeap(new int[0]), "empty array");`,
       }),

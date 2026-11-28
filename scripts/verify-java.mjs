@@ -10,7 +10,7 @@
 //   - a jshell> transcript (lang "jshell") replays in jshell and matches the shown output
 //   - the tests of every practice pack compile and pass against the pack's answer key, and fail against starter code
 // Blocks that cannot be run (they install software, or need interactive keyboard/external DB) say so with
-// `verify: false` and a `reason`. A block with `since: "25"` is only run on that JDK version or newer.
+// `verify: false` and a `reason`. A block, exercise or project with `since: "25"` is only run on that JDK version or newer (a pack leaves such exercises out on an older JDK).
 // Exit code 1 on any failure.
 
 import fs from "node:fs";
@@ -234,9 +234,13 @@ for (const { id, lesson } of pages) {
 // Practice packs: compile and pass against the answer key, and fail against starter code.
 const packs = collectPacks(pages);
 for (const pack of packs) {
-  const answer = packFiles(pack, { useSolutions: true });
-  const starter = packFiles(pack);
   jdks.forEach((jdk) => {
+    // An exercise that needs a newer JDK (`since`) is left out of the pack on an older JDK, with its tests.
+    const usable = { ...pack, exercises: pack.exercises.filter((exercise) => !exercise.since || atLeast(jdk.version, exercise.since)) };
+    skipped += pack.exercises.length - usable.exercises.length;
+    if (!usable.exercises.length) return;
+    const answer = packFiles(usable, { useSolutions: true });
+    const starter = packFiles(usable);
     tasks.push(async () => {
       checks += 1;
       const goodDir = fs.mkdtempSync(path.join(temp, "pack-good-"));

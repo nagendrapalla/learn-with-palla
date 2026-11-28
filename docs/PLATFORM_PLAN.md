@@ -21,10 +21,10 @@ Measured from a production build of `main` once Java was added (three Published 
 | Main JavaScript bundle | 229 KB (60 KB compressed). It was 154 KB before Java. Each course outline is imported directly into it (Python 109 KB, Java 85 KB of data), so every course added makes the first visit heavier. This is W2 |
 | Lesson content | Loaded on demand, one chunk per lesson. Python's lesson source is 3.5 MB |
 | Learner progress | Saved in the browser only. No accounts, no server |
-| Verification | The Python verifier runs 6,514 checks on three Python versions, and the Java verifier 1,407 checks. CI runs the build, the site check and the Python verifier (on one version) on every pull request. It does not run the Java verifier |
+| Verification | The Python verifier runs 6,514 checks on three Python versions, and the Java verifier 1,407 checks. CI runs the build, the site check and the Python verifier (on one version) on every pull request, and the Java verifier on JDK 21 and 25 when Java content changes |
 | Hosting | Cloudflare Workers static assets. The limits are 20,000 files per version on the free plan and 100,000 on the paid plan, and 25 MiB per file ([Cloudflare limits](https://developers.cloudflare.com/workers/platform/limits)) |
 
-What the plan has to deal with is the gap between two courses and the 64 in the catalogue.
+What the plan has to deal with is the gap between three courses and the 63 in the catalogue.
 
 ### The file-count limit is the first wall
 
@@ -33,8 +33,8 @@ courses are as big as stated.
 
 | Scenario | Pages | Files at today's 3.2 per page | Files at about 1.2 per page (see W1) |
 | --- | --- | --- | --- |
-| Every course is as large as Python or Java (about 290 pages) | about 18,500 | about 59,400 | about 22,300 |
-| Average course is about 150 pages | about 9,600 | about 30,700 | about 11,500 |
+| Every course is as large as Python or Java (about 290 pages) | about 18,300 | about 58,500 | about 21,900 |
+| Average course is about 150 pages | about 9,500 | about 30,200 | about 11,300 |
 
 At today's rate even the smaller scenario passes the 20,000-file free limit, at around 6,200 pages, which is
 about 21 courses of Python or Java size. With three courses published the site is at 1,901 files. The hosting decision is made: **stay on Cloudflare's free plan for as long
@@ -64,7 +64,7 @@ sequencing in section 4 says when each is needed.
 
 ### W1. Build output that scales
 
-Goal: the deployed folder stays well under the file limit at 64 courses.
+Goal: the deployed folder stays well under the file limit at 63 courses.
 
 - **Social cards per page are a third of all files and most of the size.** 595 cards are 47 MB. At 10,000 pages
   they would be about 800 MB and would make the repository unmanageable. Move to cards per course and per
@@ -86,7 +86,7 @@ Goal: adding a course means adding data, not editing application code.
 
 Today `src/lib/curriculum.js` builds each course by hand and also keeps a separate hand-written list of
 announced courses. Course outlines are imported directly, so all of them ship in the main bundle: Python's
-outline alone is 109 KB uncompressed, and 64 of them would be several megabytes loaded on the first visit.
+outline alone is 109 KB uncompressed, and 63 of them would be several megabytes loaded on the first visit.
 
 - **Split the catalogue from the outline.** A small index (slug, title, track, level range, status, summary,
   lesson count) loads everywhere. A course's full outline loads only on that course's pages.
@@ -141,10 +141,10 @@ Done: a learner can move their progress to another browser without an account.
 
 ### W5. Verification that scales to every kind of course
 
-Goal: "real output only" holds for 64 courses, not just Python.
+Goal: "real output only" holds for 63 courses, not just Python.
 
 Python's verifier runs every code block on three interpreters. That cannot be copied unchanged, and it cannot
-be run in full on every pull request at 64 courses. The plan:
+be run in full on every pull request at 63 courses. The plan:
 
 - **A shared verifier framework** with one runner per kind of course, all reporting the same way: a Java runner
   (compile and run on the supported JDKs), a JavaScript and Node runner, a SQL runner (against the real
@@ -316,7 +316,7 @@ proposals, to be set when W1 is built.
 
 ## 6. Course tiers
 
-Writing 64 courses at the depth of the Python course (34 modules, 162 lessons, 26 projects, a full verifier)
+Writing 63 courses at the depth of the Python course (34 modules, 162 lessons, 26 projects, a full verifier)
 is a very large amount of work, and not every course needs it. Tiers make that choice on purpose, and they feed
 the file and verification budgets. These are proposals for the author to confirm.
 
@@ -332,7 +332,7 @@ mix is an assumption, and the arithmetic shows why tiers matter for planning.
 
 ## 7. What a one-stop portal still lacks: gaps in the catalogue
 
-The 64 courses cover languages, backend, architecture, AI and engineering practice. For a portal meant to cover
+The 63 courses cover languages, backend, architecture, AI and engineering practice. For a portal meant to cover
 "all software development and AI", these areas are not in the catalogue yet. Each is a candidate for a new
 course or track, recorded here so the catalogue can grow by decision. None has been added. The recommendation
 column says how soon it matters. The catalogue rules (one entry per course, no renumbering) apply when any is
