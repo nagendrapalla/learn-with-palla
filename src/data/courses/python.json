@@ -1716,7 +1716,69 @@
           "topicCount": 20,
           "projectCount": 0,
           "plannedLessons": 5,
-          "items": []
+          "items": [
+            {
+              "id": "m22-overview",
+              "kind": "overview",
+              "title": "Module 22: Python Internals and Execution Model",
+              "topic": "Compilation, the syntax tree, bytecode, frames, namespaces and the import system",
+              "published": true
+            },
+            {
+              "id": "m22-execution-pipeline",
+              "kind": "lesson",
+              "number": 114,
+              "title": "From source text to running code: how CPython executes a program",
+              "topic": "CPython architecture, source compilation, the compile, exec and eval built-ins, and the stages between text and result",
+              "published": true
+            },
+            {
+              "id": "m22-ast",
+              "kind": "lesson",
+              "number": 115,
+              "title": "The abstract syntax tree: reading and rewriting programs",
+              "topic": "The ast module: parsing, walking, visiting and transforming the tree of a program",
+              "published": true
+            },
+            {
+              "id": "m22-bytecode",
+              "kind": "lesson",
+              "number": 116,
+              "title": "Code objects and bytecode: what the interpreter really runs",
+              "topic": "Code objects, the dis module, bytecode inspection and the Python virtual machine",
+              "published": true
+            },
+            {
+              "id": "m22-frames-namespaces",
+              "kind": "lesson",
+              "number": 117,
+              "title": "Frames, namespaces and the way that Python finds names",
+              "topic": "Frame objects, the call stack, global and local namespaces, name resolution, attribute lookup and the object model",
+              "published": true
+            },
+            {
+              "id": "m22-import-system",
+              "kind": "lesson",
+              "number": 118,
+              "title": "The import system: how a module is found, loaded and cached",
+              "topic": "Import system fundamentals: sys.modules, sys.path, finders, loaders, module specs and reloading",
+              "published": true
+            },
+            {
+              "id": "m22-review",
+              "kind": "review",
+              "title": "Module 22 review: check yourself and build a code inspector",
+              "topic": "Recap, quiz, real-world case and mini project",
+              "published": true
+            },
+            {
+              "id": "m22-interview",
+              "kind": "interview",
+              "title": "Module 22 interview questions: Python Internals and Execution Model",
+              "topic": "Questions asked about Python internals, with answers",
+              "published": true
+            }
+          ]
         },
         {
           "id": "m23",
