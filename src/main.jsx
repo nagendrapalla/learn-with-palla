@@ -1,10 +1,11 @@
-import React, { useEffect } from "react";
+import React, { Suspense, lazy, useEffect } from "react";
 import { createRoot } from "react-dom/client";
 import { BrowserRouter, Navigate, Route, Routes, useLocation, useParams } from "react-router-dom";
 import { AppShell } from "./components/AppShell.jsx";
 import { Footer, Header } from "./components/Chrome.jsx";
 import Home from "./pages/Home.jsx";
-import LessonPage from "./pages/Lesson.jsx";
+// The lesson page (and the lesson engine behind it) is only needed on lesson URLs, so it loads on demand.
+const LessonPage = lazy(() => import("./pages/Lesson.jsx"));
 import { About, CoursePage, Courses, NotFound, SearchPage } from "./pages/Browse.jsx";
 import { initAnalytics, trackPageView } from "./lib/analytics.js";
 import { COURSE_PATH, legacyTarget, lessonBySlug, lessonFromPath } from "./lib/curriculum.js";
@@ -14,7 +15,13 @@ import "../styles.css";
 function LessonRoute() {
   const { slug } = useParams();
   const lesson = lessonBySlug.get(slug);
-  return lesson ? <LessonPage day={lesson.day} /> : <NotFound />;
+  return lesson ? (
+    <Suspense fallback={null}>
+      <LessonPage day={lesson.day} />
+    </Suspense>
+  ) : (
+    <NotFound />
+  );
 }
 
 // Old links (/day-01.html, /learning-path) go to the new address; anything else is a 404.

@@ -16,10 +16,10 @@ export function Brand() {
   return (
     <Link className="brand" to="/" aria-label="Learn With Palla home">
       <img
-        src="/brand/learn-with-palla-wordmark.png"
+        src="/brand/learn-with-palla-wordmark-480.png"
         alt="Learn With Palla"
-        width="2000"
-        height="700"
+        width="480"
+        height="168"
       />
     </Link>
   );

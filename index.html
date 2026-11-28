@@ -10,14 +10,7 @@
     />
     <meta name="theme-color" content="#011229" />
     <meta name="color-scheme" content="light dark" />
-    <script>
-      try {
-        var theme = localStorage.getItem("lwp-theme");
-        if (theme === "dark" || theme === "light") {
-          document.documentElement.setAttribute("data-theme", theme);
-        }
-      } catch (e) {}
-    </script>
+    <script src="/theme-init.js"></script>
     <title>Learn With Palla — Free courses for software engineers</title>
     <link rel="icon" href="/favicon.ico" sizes="48x48" />
     <link rel="icon" type="image/png" sizes="48x48" href="/favicon-48x48.png" />

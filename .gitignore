@@ -1,2 +1,8 @@
 node_modules/
 dist/
+
+# Local environment files can hold private settings. Only .env.example is committed.
+.env
+.env.*
+!.env.example
+.wrangler/
