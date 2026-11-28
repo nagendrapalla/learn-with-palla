@@ -40,7 +40,7 @@ if __name__ == "__main__":
 
 print(type(sys.path).__name__)
 print(len(sys.path) > 0)
-print("math" in sys.builtin_module_names)`, `list
+print("sys" in sys.builtin_module_names)`, `list
 True
 True`, { filename: "path.py", note: "sys.path is an ordinary list. Print it to see your own search path." }),
       p("If an import fails with ModuleNotFoundError, check that the file is where you think, that its name is spelled right, and, for installed packages, that you are using the Python in which they were installed. Lessons 44 and 45 return to that last point."),
