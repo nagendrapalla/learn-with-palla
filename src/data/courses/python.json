@@ -917,7 +917,93 @@
           "topicCount": 30,
           "projectCount": 0,
           "plannedLessons": 8,
-          "items": []
+          "items": [
+            {
+              "id": "m12-overview",
+              "kind": "overview",
+              "title": "Module 12: Object-Oriented Programming",
+              "topic": "Classes, special methods, inheritance, polymorphism and composition",
+              "published": true
+            },
+            {
+              "id": "m12-classes-objects",
+              "kind": "lesson",
+              "number": 64,
+              "title": "Classes and objects: bundling data with the code that uses it",
+              "topic": "Introduction to OOP, classes and objects, __init__, self and instance variables",
+              "published": true
+            },
+            {
+              "id": "m12-class-members",
+              "kind": "lesson",
+              "number": 65,
+              "title": "Data and methods that belong to the class",
+              "topic": "Class variables, instance methods, class methods and static methods",
+              "published": true
+            },
+            {
+              "id": "m12-special-methods",
+              "kind": "lesson",
+              "number": 66,
+              "title": "Special methods: making objects print, compare and calculate",
+              "topic": "__repr__, __str__, __eq__, __hash__, operators and container methods",
+              "published": true
+            },
+            {
+              "id": "m12-encapsulation",
+              "kind": "lesson",
+              "number": 67,
+              "title": "Encapsulation: protecting an object’s data with properties",
+              "topic": "Encapsulation, naming conventions, properties, getters and setters",
+              "published": true
+            },
+            {
+              "id": "m12-inheritance",
+              "kind": "lesson",
+              "number": 68,
+              "title": "Inheritance: building one class on another",
+              "topic": "Single, multilevel and hierarchical inheritance, overriding, super(), isinstance and issubclass",
+              "published": true
+            },
+            {
+              "id": "m12-polymorphism-abc",
+              "kind": "lesson",
+              "number": 69,
+              "title": "Polymorphism and abstract classes",
+              "topic": "Polymorphism, duck typing, abstraction and abstract base classes",
+              "published": true
+            },
+            {
+              "id": "m12-mro",
+              "kind": "lesson",
+              "number": 70,
+              "title": "Multiple inheritance and the method resolution order",
+              "topic": "Multiple inheritance, MRO, cooperative super() and mixins",
+              "published": true
+            },
+            {
+              "id": "m12-composition",
+              "kind": "lesson",
+              "number": 71,
+              "title": "Composition or inheritance: has-a, or is-a?",
+              "topic": "Composition, delegation, swapping parts, and choosing between composition and inheritance",
+              "published": true
+            },
+            {
+              "id": "m12-review",
+              "kind": "review",
+              "title": "Module 12 review: check yourself and build a playlist",
+              "topic": "Recap, quiz, real-world case and mini project",
+              "published": true
+            },
+            {
+              "id": "m12-interview",
+              "kind": "interview",
+              "title": "Module 12 interview questions: Object-Oriented Programming",
+              "topic": "Questions asked about object-oriented programming, with answers",
+              "published": true
+            }
+          ]
         },
         {
           "id": "m13",
