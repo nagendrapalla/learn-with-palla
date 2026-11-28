@@ -10,15 +10,15 @@ export default review({
   project: {
     short: "a parallel prime counter", block: {
       title: "Parallel prime counter",
-      goal: "Count the primes below 300,000 in serial and in a process pool, check that the answers agree, and report whether the parallel version was faster, without printing times.",
-      requirements: ["Starts with a docstring, and each function has one", "is_prime(n) tests by trial division, using odd divisors up to the square root", "count_primes(bounds) counts the primes in a half-open range, given as a tuple, so that it can be mapped", "split(start, stop, parts) cuts a range into nearly equal ranges", "run_serial and run_parallel return the total and the seconds taken", "The program prints the total, whether the answers are the same, the number of pieces for eight parts, and whether the parallel run was faster"],
+      goal: "Count the primes below 300,000 in serial and in a process pool, and check that the answers agree. The two functions measure their time, but the program does not print it, because times change from machine to machine and from run to run.",
+      requirements: ["Starts with a docstring, and each function has one", "is_prime(n) tests by trial division, using odd divisors up to the square root", "count_primes(bounds) counts the primes in a half-open range, given as a tuple, so that it can be mapped", "split(start, stop, parts) cuts a range into nearly equal ranges", "run_serial and run_parallel return the total and the seconds taken", "The program prints the total, whether the answers are the same, the number of pieces for eight parts, and the number of workers"],
       steps: ["Write is_prime, and test it on small numbers.", "Write count_primes and split.", "Write run_serial, and then run_parallel with ProcessPoolExecutor and map.", "Compare the two, and print the four lines.", "Put the program under the main guard."],
       starter: { filename: "prime_counter.py", code: `"""..."""\nimport time\nfrom concurrent.futures import ProcessPoolExecutor\n\n\ndef is_prime(n):\n    ...\n` },
       stretch: ["Try different numbers of pieces, and find where adding more stops helping.", "Print the speed-up, and compare it with Amdahl’s law for your serial fraction.", "Replace the pool with threads, and observe what the GIL does."],
       solution: { filename: "prime_counter.py", output: `primes below 300000 = 25997
 same answer: True
 pieces: 8
-parallel faster: True`, code: `"""Count primes in a range, in serial and in parallel, and compare the two."""
+workers: 2`, code: `"""Count primes in a range, in serial and in parallel, and compare the two."""
 import time
 from concurrent.futures import ProcessPoolExecutor
 
@@ -65,16 +65,17 @@ def run_parallel(start, stop, workers):
 def main():
     start, stop = 0, 300_000
     serial_total, serial_time = run_serial(start, stop)
-    parallel_total, parallel_time = run_parallel(start, stop, workers=2)
+    workers = 2
+    parallel_total, parallel_time = run_parallel(start, stop, workers)
     print("primes below", stop, "=", serial_total)
     print("same answer:", serial_total == parallel_total)
     print("pieces:", len(split(start, stop, 8)))
-    print("parallel faster:", parallel_time < serial_time)
+    print("workers:", workers)
 
 
 if __name__ == "__main__":
     main()` },
-      solutionNote: "The range is cut into more pieces than workers, so that an uneven piece does not leave a worker idle. The tasks are functions at the top level, so they can be pickled. The times are not printed, because they change on every run. On a machine with one processor, the last line may be False. There are many correct answers.",
+      solutionNote: "The range is cut into more pieces than workers, so that an uneven piece does not leave a worker idle. The tasks are functions at the top level, so they can be pickled. The times are measured but not printed, because they change on every run and depend on what else the machine is doing. Print the speed-up as the first stretch goal to see how much the pool helped. There are many correct answers.",
     },
   },
   real: {

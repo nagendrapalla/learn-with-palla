@@ -20,7 +20,7 @@ print(round(speedup(0.5, 1000), 2))`, `3.08
 2.0`, { filename: "amdahl.py", note: "With a tenth of the work serial, even a thousand workers give less than ten times. With half serial, the limit is two." }),
     ),
     part("measure", "Measuring honestly", 4,
-      p("Time the serial version and the parallel version on the same input, and compare. The numbers depend on the machine, so a program that you want to check automatically should print only a relation, such as whether the parallel run was faster. The work must be large enough to hide the start-up cost, and the results must be the same."),
+      p("Time the serial version and the parallel version on the same input, and compare. The numbers depend on the machine and on what else it is doing, so a program that you want to check automatically should print only what does not change, such as whether the answers agree. The work must be large enough to hide the start-up cost, and the results must be the same."),
       code(`import time
 from concurrent.futures import ProcessPoolExecutor
 
@@ -43,8 +43,10 @@ if __name__ == "__main__":
     parallel_time = time.perf_counter() - start
 
     print(serial == parallel)
-    print(parallel_time < serial_time)`, `True
-True`, { filename: "measure.py", note: "The answers agree, and with two workers on a machine with at least two processors, the parallel run is faster. On a machine with one processor, the second line would be False, which is why a real benchmark states the machine." }),
+    print(len(parallel))`, `True
+4`, { filename: "measure.py", note: "The answers agree, and all four jobs finished. The two times are measured but not printed here, because they change from run to run and from machine to machine. Print them to see yours." }),
+      p("Make the jobs ten times larger, [20_000_000] * 4, and print the two times. One run on Python 3.14, on a machine with several processors that was not busy, gave this:"),
+      code(`serial 2.2 s, parallel 1.3 s, speed-up 1.7x`, undefined, { lang: "text", filename: "A sample run", verify: false, reason: "Timings differ on every machine and every run, so this is a sample from a real run and not a promised output.", note: "Two workers could at best halve the time. With the small jobs above, start-up took most of the gain, and the speed-up was only about 1.2 times on the same machine. That is the first rule again: the work must be large enough to hide the start-up cost." }),
       table(["Cost"], ["Start-up", "Each worker is an interpreter, with the cost of starting it, and of importing the main module under spawn"], ["Copying", "Arguments and results are pickled and sent"], ["Imbalance", "The job ends when the slowest worker ends, so uneven pieces waste the others’ time"], ["Serial part", "Splitting the input and combining the results"]),
     ),
     part("traps", "Traps with processes", 4,

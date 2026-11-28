@@ -86,7 +86,16 @@ for (const { id, lesson } of allPages) {
 const have = new Set(allPages.map((page) => page.id));
 listed.forEach((item, id) => item.published && !have.has(id) && problems.push(`${id}: published in python.json but has no page`));
 
+// Running every code block takes a few minutes, so say so, and show which module is being checked.
+// Progress goes to stderr, so the summary on stdout stays the same.
+console.error(`Checking ${pages.length} page${pages.length === 1 ? "" : "s"} on ${pythons.map((p) => p.label).join(", ")}. This can take a few minutes.`);
+let currentModule = "";
 for (const { id, lesson } of pages) {
+  const moduleName = (id.match(/^(m\d+|setup)/) || [id])[0];
+  if (moduleName !== currentModule) {
+    currentModule = moduleName;
+    console.error(`  ${moduleName}...`);
+  }
   validatePythonLesson(lesson).forEach((problem) => problems.push(`${id}: ${problem}`));
   walkBlocks(lesson, (block, where) => {
     const here = `${where} (${block.type}${block.id ? ` ${block.id}` : ""})`;
@@ -142,6 +151,7 @@ for (const { id, lesson } of pages) {
 }
 
 // Practice packs: the tests must pass against the answer key, and fail against the starter code.
+console.error("  practice packs...");
 for (const pack of collectPacks(pages)) {
   const answer = packFiles(pack, { useSolutions: true });
   const starter = packFiles(pack);
