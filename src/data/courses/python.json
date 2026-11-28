@@ -2564,7 +2564,102 @@
           "topicCount": 0,
           "projectCount": 10,
           "plannedLessons": 0,
-          "items": [],
+          "items": [
+            {
+              "id": "m34-overview",
+              "kind": "overview",
+              "title": "Module 34: Advanced Python Projects",
+              "topic": "Ten advanced programs that combine everything in Level 3",
+              "published": true
+            },
+            {
+              "id": "m34-crawler",
+              "kind": "project",
+              "number": 172,
+              "title": "Project 1: a concurrent web crawler",
+              "topic": "Concurrent web crawler",
+              "published": true
+            },
+            {
+              "id": "m34-async-files",
+              "kind": "project",
+              "number": 173,
+              "title": "Project 2: an asynchronous file processing engine",
+              "topic": "Async file processing engine",
+              "published": true
+            },
+            {
+              "id": "m34-log-threads",
+              "kind": "project",
+              "number": 174,
+              "title": "Project 3: a multithreaded log processor",
+              "topic": "Multithreaded log processor",
+              "published": true
+            },
+            {
+              "id": "m34-cache-engine",
+              "kind": "project",
+              "number": 175,
+              "title": "Project 4: a custom caching engine",
+              "topic": "Custom caching engine",
+              "published": true
+            },
+            {
+              "id": "m34-kv-store",
+              "kind": "project",
+              "number": 176,
+              "title": "Project 5: an in-memory key-value store",
+              "topic": "In-memory key-value store",
+              "published": true
+            },
+            {
+              "id": "m34-scheduler",
+              "kind": "project",
+              "number": 177,
+              "title": "Project 6: a task scheduling system",
+              "topic": "Task scheduling system",
+              "published": true
+            },
+            {
+              "id": "m34-memory-profiler",
+              "kind": "project",
+              "number": 178,
+              "title": "Project 7: a memory profiling utility",
+              "topic": "Memory profiling utility",
+              "published": true
+            },
+            {
+              "id": "m34-iterator-library",
+              "kind": "project",
+              "number": 179,
+              "title": "Project 8: a custom iterator and generator library",
+              "topic": "Custom iterator and generator library",
+              "published": true
+            },
+            {
+              "id": "m34-event-bus",
+              "kind": "project",
+              "number": 180,
+              "title": "Project 9: an event-driven application",
+              "topic": "Event-driven application",
+              "published": true
+            },
+            {
+              "id": "m34-data-processing",
+              "kind": "project",
+              "number": 181,
+              "title": "Project 10: a high-performance data processing tool",
+              "topic": "High-performance data processing tool",
+              "published": true
+            },
+            {
+              "id": "m34-interview",
+              "kind": "interview",
+              "title": "Module 34 interview questions: advanced Python",
+              "topic": "Questions asked about advanced Python, across Level 3, with answers",
+              "published": true
+            }
+          ],
           "projects": [
             "Concurrent web crawler",
             "Async file processing engine",
