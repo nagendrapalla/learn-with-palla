@@ -31,8 +31,9 @@ export default lesson({
 // AFTER Java 22 (2024): clean Unnamed '_' everywhere + ListFormat
 import java.text.ListFormat;
 import java.util.List;
+import java.util.Locale;
 
-public class Java22UnnamedDemo {\n    record Box(int w, int h) {}\n    static int widthOrDefault(Object o, String num) {\n        try {\n            int _ = Integer.parseInt(num); // checks validity without binding variable\n            return (o instanceof Box(int w, _)) ? w : 0;\n        } catch (NumberFormatException _) {\n            return -1;\n        }\n    }\n    public static void main(String[] args) {\n        System.out.println(widthOrDefault(new Box(8, 2), "42") + " | " + ListFormat.getInstance().format(List.of("a", "b", "c")));\n    }\n}`, "8 | a, b and c", { filename: "Java22UnnamedDemo.java", since: "22" }),
+public class Java22UnnamedDemo {\n    record Box(int w, int h) {}\n    static int widthOrDefault(Object o, String num) {\n        try {\n            int _ = Integer.parseInt(num); // checks validity without binding variable\n            return (o instanceof Box(int w, _)) ? w : 0;\n        } catch (NumberFormatException _) {\n            return -1;\n        }\n    }\n    public static void main(String[] args) {\n        System.out.println(widthOrDefault(new Box(8, 2), "42") + " | " + ListFormat.getInstance(Locale.US, ListFormat.Type.STANDARD, ListFormat.Style.FULL).format(List.of("a", "b", "c")));\n    }\n}`, "8 | a, b, and c", { filename: "Java22UnnamedDemo.java", since: "22" }),
       sh("java AppMain.java", "JEP 458 automatically resolves sibling Helper.java files in source tree cleanly!"),
     ),
   ],

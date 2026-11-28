@@ -21,7 +21,7 @@ Measured from a production build of `main` once Java was added (three Published 
 | Main JavaScript bundle | 229 KB (60 KB compressed). It was 154 KB before Java. Each course outline is imported directly into it (Python 109 KB, Java 85 KB of data), so every course added makes the first visit heavier. This is W2 |
 | Lesson content | Loaded on demand, one chunk per lesson. Python's lesson source is 3.5 MB |
 | Learner progress | Saved in the browser only. No accounts, no server |
-| Verification | The Python verifier runs 6,514 checks on three Python versions, and the Java verifier 1,407 checks. CI runs the build, the site check and the Python verifier (on one version) on every pull request. It does not run the Java verifier |
+| Verification | The Python verifier runs 6,514 checks on three Python versions, and the Java verifier 1,407 checks. CI runs the build, the site check and the Python verifier (on one version) on every pull request, and the Java verifier on JDK 21 and 25 when Java content changes |
 | Hosting | Cloudflare Workers static assets. The limits are 20,000 files per version on the free plan and 100,000 on the paid plan, and 25 MiB per file ([Cloudflare limits](https://developers.cloudflare.com/workers/platform/limits)) |
 
 What the plan has to deal with is the gap between three courses and the 63 in the catalogue.

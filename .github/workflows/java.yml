@@ -1,7 +1,8 @@
 name: Java lessons
 
-# Compiles and runs every Java example in the course on JDK 21. It is slow (several minutes of work on many
-# processors), so it only runs when the Java course or its tooling changes.
+# Compiles and runs every Java example in the course on JDK 21 (the course baseline) and JDK 25 (which can run
+# the examples marked for Java 22 to 25, that JDK 21 skips). It is slow (many minutes of work), so it only runs
+# when the Java course or its tooling changes.
 on:
   pull_request:
     paths:
@@ -28,7 +29,7 @@ permissions:
 
 jobs:
   java:
-    name: Java lessons (JDK 21)
+    name: Java lessons (JDK 21 and 25)
     runs-on: ubuntu-latest
     timeout-minutes: 45
     steps:
@@ -39,6 +40,9 @@ jobs:
       - uses: actions/setup-java@v4
         with:
           distribution: temurin
-          java-version: "21"
-      # Examples for Java 22 and later carry `since`, so JDK 21 skips them (and says how many).
-      - run: node scripts/verify-java.mjs
+          java-version: |
+            21
+            25
+      # The runner has older JDKs installed too (8, 11, 17), and the verifier uses every JDK it finds, so name
+      # the two that the course supports. Examples for a newer Java carry `since` and are skipped on older ones.
+      - run: node scripts/verify-java.mjs --jdk "$JAVA_HOME_21_X64" --jdk "$JAVA_HOME_25_X64"
