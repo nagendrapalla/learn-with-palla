@@ -1,0 +1,31 @@
+import { interview, a, code } from "./_kit.js";
+
+export default interview({
+  id: "m12-interview", module: 12,
+  title: "Module 12 interview questions: Object-Oriented Programming",
+  about: "object-oriented programming",
+  basic: [
+    a("What is the difference between a class and an object?", "basic", ["A class is the definition, the plan for a kind of thing, with the data and methods it has. An object, or instance, is one thing made from that plan. Many objects can come from one class, and each has its own data."]),
+    a("What is self?", "basic", ["The first parameter of an instance method, which Python fills in with the object the method was called on. rex.bark() is the same as Dog.bark(rex). The name self is a convention, but a universal one."]),
+    a("What does __init__ do?", "basic", ["It runs automatically when an object is created, and sets up its instance variables. It is often called the constructor, though strictly the object is made by __new__ first, and __init__ then initialises it."]),
+    a("What is the difference between a class variable and an instance variable?", "basic", ["A class variable is written in the class body and shared by all objects, so there is one copy. An instance variable is set on self, usually in __init__, and each object has its own."]),
+    a("What is inheritance?", "basic", ["A way to define a class based on another, so that it gets the parent’s attributes and methods and can add or override them. It models an is-a relationship, as in a Dog is an Animal."]),
+  ],
+  intermediate: [
+    a("What is the difference between @classmethod, @staticmethod and an ordinary method?", "intermediate", ["An ordinary method receives the object as self. A class method receives the class as cls, and is often used as an alternative constructor. A static method receives neither, and is a plain function placed in the class for organisation."], code("class Temp:\n    def __init__(self, c):\n        self.c = c\n\n    @classmethod\n    def from_f(cls, f):\n        return cls((f - 32) * 5 / 9)\n\nprint(Temp.from_f(212).c)", "100.0")),
+    a("What is the difference between __str__ and __repr__?", "intermediate", ["__repr__ gives an unambiguous text for programmers, ideally like the code that makes the object, and __str__ gives a friendly text for users. print uses __str__ and falls back to __repr__. A container shows what it holds with __repr__."]),
+    a("What is a property, and why use one?", "intermediate", ["A method that is read like an attribute, marked @property, optionally with a setter. It lets a class validate a value or compute one on demand while keeping the simple obj.x syntax. You can start with a plain attribute and turn it into a property later without changing callers."]),
+    a("What is polymorphism?", "intermediate", ["Using one interface for objects of different classes, so the same call, such as shape.area(), does the right thing for each. It removes the need to check types with an if chain."]),
+    a("What is duck typing?", "intermediate", ["Python cares what an object can do, and not what class it is. Anything with the needed method will work, with no shared parent. len works on any object with __len__."]),
+    a("What does it mean that Python has no private attributes?", "intermediate", ["There is no way to forbid access. A leading underscore marks a name as internal by convention, and a double leading underscore triggers name mangling to avoid clashes in subclasses. Both rely on programmers respecting them."]),
+  ],
+  advanced: [
+    a("What is the MRO, and how do you see it?", "advanced", ["The method resolution order is the list of classes that Python searches, in order, for an attribute. It comes from C3 linearization, which keeps each class before its parents and keeps the order of the parent list. You see it with Class.__mro__ or Class.mro()."], code("class A: pass\nclass B(A): pass\nclass C(A): pass\nclass D(B, C): pass\n\nprint([c.__name__ for c in D.__mro__])", "['D', 'B', 'C', 'A', 'object']")),
+    a("What does super() actually return?", "advanced", ["A proxy that looks up attributes starting after the current class in the MRO of the object’s class. It is not simply the direct parent, so in multiple inheritance it may reach a sibling. That is what makes cooperative multiple inheritance work, provided every method calls super()."]),
+    a("Why does defining __eq__ make a class unhashable, and how do you fix it?", "advanced", ["Equal objects must have equal hashes, so Python removes the default __hash__ when you define __eq__. If the objects are unchangeable, define __hash__ from the same values, such as hash((self.x, self.y)). If they can change, leave them unhashable."]),
+    a("When would you choose composition over inheritance?", "advanced", ["When the relationship is has-a rather than is-a, when you want only part of another class’s interface, or when you want to swap behaviour by passing in a different part. Composition keeps classes loosely coupled. A Stack that holds a list is safer than one that inherits from list, because it offers only the methods that belong to a stack."]),
+    a("What does an abstract base class give you that duck typing does not?", "advanced", ["A declared contract that is checked when an object is created. A subclass that does not implement every abstract method cannot be instantiated, so the mistake appears early instead of as an AttributeError in the middle of a run. Duck typing is lighter and fine inside your own code."]),
+  ],
+  takeaways: ["Explain class, object, self and __init__ in plain words.", "Know class, instance, static and class methods, and the special methods that matter most.", "Describe properties, underscores and why Python trusts programmers.", "Be able to read an MRO and say what super() does.", "Give a reason to choose composition over inheritance, and the reverse."],
+  references: [{ title: "Python tutorial: classes", author: "Python Software Foundation", url: "https://docs.python.org/3/tutorial/classes.html", note: "Classes, inheritance and private variables." }, { title: "Data model", author: "Python Software Foundation", url: "https://docs.python.org/3/reference/datamodel.html", note: "Special methods and how attributes are found." }],
+});

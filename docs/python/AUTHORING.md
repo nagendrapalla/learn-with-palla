@@ -32,7 +32,7 @@ optional `url`, which links the title under "Further reading". Crawler summaries
 ## Checking a page
 
 - `npm run verify:python` runs every snippet, solution, REPL transcript, trace and pack test on each Python
-  found on the machine (`--python python3.12` to pick one). A block that cannot be run (it installs
+  found on the machine (`--python python3.12` to pick one, `--only m14` for the pages whose id starts with m14). A block that cannot be run (it installs
   software, or needs a keyboard) must say `verify: false` and a `reason`.
 - `npm run packs` writes `public/practice/*.zip` (the build does this itself; the folder is not committed).
 - `npm run build && npm run check` builds the site and confirms the Software Architecture addresses still work.
@@ -64,3 +64,23 @@ optional `url`, which links the title under "Further reading". Crawler summaries
 ## Real-world cases
 
 Each module review has an "In real projects" case. State only what a source you could read says, cite it under "Further reading", and leave out anything you could not check (a number, a date, a cost). If no readable source exists, pick another case.
+
+## Level 2 additions
+
+- A code block that shows the output of another tool (mypy, coverage, a debugger session) says `verify: false` and a `reason`. Record that output by really running the tool, on the exact snippet that the page shows, and keep the file name and line numbers the same as on the page.
+- A code block's `filename` must not be the name of a standard module (`operator.py`, `traceback.py`, `abc.py`): the file is run as a script, and the module that it imports would be itself.
+- A program that prints something that depends on the machine (time, memory, a random value, a path) prints a check that always holds instead, such as `value >= 0`.
+- A `project` page's `solution` may carry `files` (extra modules and data that the program needs), `args` and `stdin`. Show the extra files in the plan as `verify: false` blocks.
+- An exercise that asks the learner to write tests can be checked by running the learner’s `TestCase` against the right function and against buggy copies, patched in with `unittest.mock.patch.object`.
+- Features that need a newer Python carry `since`, and the verifier skips them on older versions.
+
+## Level 3 additions
+
+- Every exercise in one lesson goes into one practice pack, so a helper function or class in two exercises must have two different names. A second `send_msg` silently replaced the first, and the tests of the first ran against the second.
+- A table's `columns` list does not include the label column. A row is `[label, cell, ...]`, so the headers are one fewer than the cells.
+- A program that starts processes needs the main guard and top-level functions. Under `spawn` and `forkserver` the child imports the module again, and a lambda cannot be pickled.
+- Examples that use threads, sockets, signals or time are written so that the output is the same on every run: ports come from `bind(("127.0.0.1", 0))`, clocks are injected, and results are sorted or reduced to a check that always holds. A timing check compares a relation with a wide margin, and never an absolute time.
+- A digest, a size or a count in an expected output is copied from a real run, never written from memory. The verifier caught a SHA-256 prefix and a sum that were wrong.
+- A lesson about a newer Python marks each example with `since`, for example `since: "3.14"` for template strings and `since: "3.15"` for lazy imports, so that older interpreters skip it. Check the claims about a release against its "What's New" page.
+- A real-world case states only what the source says. The Module 34 review is replaced by ten projects, and its interview page covers the whole level.
+- `npm run verify:python -- --only m26` checks one module while you write it. The full run takes several minutes.

@@ -837,7 +837,77 @@
           "topicCount": 23,
           "projectCount": 0,
           "plannedLessons": 6,
-          "items": []
+          "items": [
+            {
+              "id": "m11-overview",
+              "kind": "overview",
+              "title": "Module 11: Advanced Functions",
+              "topic": "Flexible parameters, scope, closures and functions as values",
+              "published": true
+            },
+            {
+              "id": "m11-args-kwargs",
+              "kind": "lesson",
+              "number": 58,
+              "title": "Collecting arguments: *args and **kwargs",
+              "topic": "Variable-length arguments, *args, **kwargs and passing arguments through",
+              "published": true
+            },
+            {
+              "id": "m11-parameter-kinds",
+              "kind": "lesson",
+              "number": 59,
+              "title": "Reading a signature: keyword-only, positional-only and annotations",
+              "topic": "Keyword-only and positional-only parameters, the full order of a signature and function annotations",
+              "published": true
+            },
+            {
+              "id": "m11-scope",
+              "kind": "lesson",
+              "number": 60,
+              "title": "Where a name lives: the LEGB rule, global and nonlocal",
+              "topic": "Variable scope, the LEGB rule, the global and nonlocal keywords",
+              "published": true
+            },
+            {
+              "id": "m11-closures",
+              "kind": "lesson",
+              "number": 61,
+              "title": "Functions inside functions: nested functions and closures",
+              "topic": "Nested functions, closures, function factories and the late-binding trap",
+              "published": true
+            },
+            {
+              "id": "m11-higher-order",
+              "kind": "lesson",
+              "number": 62,
+              "title": "Functions as values: higher-order functions, composition and partial",
+              "topic": "First-class functions, higher-order functions, lambda expressions, composition and partial functions",
+              "published": true
+            },
+            {
+              "id": "m11-recursion",
+              "kind": "lesson",
+              "number": 63,
+              "title": "Recursion in depth: nested data, repeated work and limits",
+              "topic": "Recursive functions on nested data, divide and conquer, repeated work and the recursion limit",
+              "published": true
+            },
+            {
+              "id": "m11-review",
+              "kind": "review",
+              "title": "Module 11 review: check yourself and build a command runner",
+              "topic": "Recap, quiz, real-world case and mini project",
+              "published": true
+            },
+            {
+              "id": "m11-interview",
+              "kind": "interview",
+              "title": "Module 11 interview questions: Advanced Functions",
+              "topic": "Questions asked about advanced functions, with answers",
+              "published": true
+            }
+          ]
         },
         {
           "id": "m12",
@@ -847,7 +917,93 @@
           "topicCount": 30,
           "projectCount": 0,
           "plannedLessons": 8,
-          "items": []
+          "items": [
+            {
+              "id": "m12-overview",
+              "kind": "overview",
+              "title": "Module 12: Object-Oriented Programming",
+              "topic": "Classes, special methods, inheritance, polymorphism and composition",
+              "published": true
+            },
+            {
+              "id": "m12-classes-objects",
+              "kind": "lesson",
+              "number": 64,
+              "title": "Classes and objects: bundling data with the code that uses it",
+              "topic": "Introduction to OOP, classes and objects, __init__, self and instance variables",
+              "published": true
+            },
+            {
+              "id": "m12-class-members",
+              "kind": "lesson",
+              "number": 65,
+              "title": "Data and methods that belong to the class",
+              "topic": "Class variables, instance methods, class methods and static methods",
+              "published": true
+            },
+            {
+              "id": "m12-special-methods",
+              "kind": "lesson",
+              "number": 66,
+              "title": "Special methods: making objects print, compare and calculate",
+              "topic": "__repr__, __str__, __eq__, __hash__, operators and container methods",
+              "published": true
+            },
+            {
+              "id": "m12-encapsulation",
+              "kind": "lesson",
+              "number": 67,
+              "title": "Encapsulation: protecting an object’s data with properties",
+              "topic": "Encapsulation, naming conventions, properties, getters and setters",
+              "published": true
+            },
+            {
+              "id": "m12-inheritance",
+              "kind": "lesson",
+              "number": 68,
+              "title": "Inheritance: building one class on another",
+              "topic": "Single, multilevel and hierarchical inheritance, overriding, super(), isinstance and issubclass",
+              "published": true
+            },
+            {
+              "id": "m12-polymorphism-abc",
+              "kind": "lesson",
+              "number": 69,
+              "title": "Polymorphism and abstract classes",
+              "topic": "Polymorphism, duck typing, abstraction and abstract base classes",
+              "published": true
+            },
+            {
+              "id": "m12-mro",
+              "kind": "lesson",
+              "number": 70,
+              "title": "Multiple inheritance and the method resolution order",
+              "topic": "Multiple inheritance, MRO, cooperative super() and mixins",
+              "published": true
+            },
+            {
+              "id": "m12-composition",
+              "kind": "lesson",
+              "number": 71,
+              "title": "Composition or inheritance: has-a, or is-a?",
+              "topic": "Composition, delegation, swapping parts, and choosing between composition and inheritance",
+              "published": true
+            },
+            {
+              "id": "m12-review",
+              "kind": "review",
+              "title": "Module 12 review: check yourself and build a playlist",
+              "topic": "Recap, quiz, real-world case and mini project",
+              "published": true
+            },
+            {
+              "id": "m12-interview",
+              "kind": "interview",
+              "title": "Module 12 interview questions: Object-Oriented Programming",
+              "topic": "Questions asked about object-oriented programming, with answers",
+              "published": true
+            }
+          ]
         },
         {
           "id": "m13",
@@ -856,8 +1012,78 @@
           "summary": "Comprehensions, copying and references, hashable objects and the collections module.",
           "topicCount": 20,
           "projectCount": 0,
-          "plannedLessons": 5,
-          "items": []
+          "plannedLessons": 6,
+          "items": [
+            {
+              "id": "m13-overview",
+              "kind": "overview",
+              "title": "Module 13: Advanced Collections and Comprehensions",
+              "topic": "Comprehensions, unpacking, copying, hashing and the collections module",
+              "published": true
+            },
+            {
+              "id": "m13-comprehensions",
+              "kind": "lesson",
+              "number": 72,
+              "title": "Comprehensions: building collections in one expression",
+              "topic": "List, dictionary and set comprehensions, conditions, nesting and when to stop",
+              "published": true
+            },
+            {
+              "id": "m13-unpacking",
+              "kind": "lesson",
+              "number": 73,
+              "title": "Unpacking: taking a collection apart into names",
+              "topic": "Iterable unpacking, extended unpacking with *, nested unpacking and swapping",
+              "published": true
+            },
+            {
+              "id": "m13-copying",
+              "kind": "lesson",
+              "number": 74,
+              "title": "References and copies: shallow and deep",
+              "topic": "Mutable object references, shallow copy, deep copy and the copy module",
+              "published": true
+            },
+            {
+              "id": "m13-hashing",
+              "kind": "lesson",
+              "number": 75,
+              "title": "Hashable objects: what can be a key or a set member",
+              "topic": "hash(), hashable and unhashable objects, tuples and frozensets as keys",
+              "published": true
+            },
+            {
+              "id": "m13-counter-defaultdict-namedtuple",
+              "kind": "lesson",
+              "number": 76,
+              "title": "The collections module (1): Counter, defaultdict and namedtuple",
+              "topic": "Introduction to the collections module, Counter, defaultdict and namedtuple",
+              "published": true
+            },
+            {
+              "id": "m13-deque-chainmap",
+              "kind": "lesson",
+              "number": 77,
+              "title": "The collections module (2): deque, OrderedDict, ChainMap and choosing well",
+              "topic": "deque, OrderedDict, ChainMap, and collection selection and performance",
+              "published": true
+            },
+            {
+              "id": "m13-review",
+              "kind": "review",
+              "title": "Module 13 review: check yourself and build a word counter",
+              "topic": "Recap, quiz, real-world case and mini project",
+              "published": true
+            },
+            {
+              "id": "m13-interview",
+              "kind": "interview",
+              "title": "Module 13 interview questions: Advanced Collections and Comprehensions",
+              "topic": "Questions asked about collections and comprehensions, with answers",
+              "published": true
+            }
+          ]
         },
         {
           "id": "m14",
@@ -867,7 +1093,69 @@
           "topicCount": 20,
           "projectCount": 0,
           "plannedLessons": 5,
-          "items": []
+          "items": [
+            {
+              "id": "m14-overview",
+              "kind": "overview",
+              "title": "Module 14: Iterators and Generators",
+              "topic": "The iterator protocol, generators, lazy pipelines and two-way generators",
+              "published": true
+            },
+            {
+              "id": "m14-iterables-iterators",
+              "kind": "lesson",
+              "number": 78,
+              "title": "Iterables and iterators: how a for loop really works",
+              "topic": "Introduction to iterables, the iterator protocol, iter() and next()",
+              "published": true
+            },
+            {
+              "id": "m14-custom-iterators",
+              "kind": "lesson",
+              "number": 79,
+              "title": "Writing your own iterators",
+              "topic": "Custom iterators, iterator classes, iterable classes and infinite iterators",
+              "published": true
+            },
+            {
+              "id": "m14-generators",
+              "kind": "lesson",
+              "number": 80,
+              "title": "Generators: functions that pause and resume",
+              "topic": "Generator functions, the yield keyword, yield from and generator expressions",
+              "published": true
+            },
+            {
+              "id": "m14-lazy-pipelines",
+              "kind": "lesson",
+              "number": 81,
+              "title": "Lazy evaluation: infinite streams and generator pipelines",
+              "topic": "Lazy evaluation, infinite generators, generator pipelines and memory-efficient iteration",
+              "published": true
+            },
+            {
+              "id": "m14-generator-methods",
+              "kind": "lesson",
+              "number": 82,
+              "title": "Generators that listen: send(), throw(), close() and state",
+              "topic": "Generator send(), throw() and close(), generator state, and iterators compared with generators",
+              "published": true
+            },
+            {
+              "id": "m14-review",
+              "kind": "review",
+              "title": "Module 14 review: check yourself and build a log pipeline",
+              "topic": "Recap, quiz, real-world case and mini project",
+              "published": true
+            },
+            {
+              "id": "m14-interview",
+              "kind": "interview",
+              "title": "Module 14 interview questions: Iterators and Generators",
+              "topic": "Questions asked about iterators and generators, with answers",
+              "published": true
+            }
+          ]
         },
         {
           "id": "m15",
@@ -877,7 +1165,69 @@
           "topicCount": 18,
           "projectCount": 0,
           "plannedLessons": 5,
-          "items": []
+          "items": [
+            {
+              "id": "m15-overview",
+              "kind": "overview",
+              "title": "Module 15: Decorators and Context Managers",
+              "topic": "Wrapping functions and classes, and managing resources with with",
+              "published": true
+            },
+            {
+              "id": "m15-decorator-basics",
+              "kind": "lesson",
+              "number": 83,
+              "title": "Function decorators: wrapping a function to add behaviour",
+              "topic": "Introduction to decorators, functions as objects, wrappers, the @ syntax and functools.wraps",
+              "published": true
+            },
+            {
+              "id": "m15-decorator-patterns",
+              "kind": "lesson",
+              "number": 84,
+              "title": "Decorators with options, stacked decorators and class-based decorators",
+              "topic": "Decorators with arguments, nested decorators, decorator chaining and decorators written as classes",
+              "published": true
+            },
+            {
+              "id": "m15-class-decorators",
+              "kind": "lesson",
+              "number": 85,
+              "title": "Decorating classes, useful decorators and good habits",
+              "topic": "Class decorators, practical decorator examples and decorator best practices",
+              "published": true
+            },
+            {
+              "id": "m15-context-managers",
+              "kind": "lesson",
+              "number": 86,
+              "title": "The with statement: writing your own context managers",
+              "topic": "Introduction to context managers, with statement internals, __enter__ and __exit__",
+              "published": true
+            },
+            {
+              "id": "m15-contextlib",
+              "kind": "lesson",
+              "number": 87,
+              "title": "contextlib: context managers from a single function",
+              "topic": "The contextlib module, the contextmanager decorator and resource management",
+              "published": true
+            },
+            {
+              "id": "m15-review",
+              "kind": "review",
+              "title": "Module 15 review: check yourself and build an audit log",
+              "topic": "Recap, quiz, real-world case and mini project",
+              "published": true
+            },
+            {
+              "id": "m15-interview",
+              "kind": "interview",
+              "title": "Module 15 interview questions: Decorators and Context Managers",
+              "topic": "Questions asked about decorators and context managers, with answers",
+              "published": true
+            }
+          ]
         },
         {
           "id": "m16",
@@ -887,7 +1237,69 @@
           "topicCount": 21,
           "projectCount": 0,
           "plannedLessons": 5,
-          "items": []
+          "items": [
+            {
+              "id": "m16-overview",
+              "kind": "overview",
+              "title": "Module 16: Functional Programming",
+              "topic": "Pure functions, map and filter, functools, itertools and choosing a style",
+              "published": true
+            },
+            {
+              "id": "m16-functional-ideas",
+              "kind": "lesson",
+              "number": 88,
+              "title": "Thinking functionally: pure functions and immutability",
+              "topic": "Introduction to functional programming, pure functions, immutability and side effects",
+              "published": true
+            },
+            {
+              "id": "m16-map-filter-reduce",
+              "kind": "lesson",
+              "number": 89,
+              "title": "Transforming collections: map, filter, reduce, zip, any and all",
+              "topic": "map(), filter(), reduce(), zip(), enumerate(), any() and all()",
+              "published": true
+            },
+            {
+              "id": "m16-functools-caching",
+              "kind": "lesson",
+              "number": 90,
+              "title": "functools: partial functions, caching and memoization",
+              "topic": "The functools module, partial functions, memoization, lru_cache, cache and cached_property",
+              "published": true
+            },
+            {
+              "id": "m16-itertools-operator",
+              "kind": "lesson",
+              "number": 91,
+              "title": "itertools and operator: building blocks for iterators and functions",
+              "topic": "The itertools module, the operator module and function composition",
+              "published": true
+            },
+            {
+              "id": "m16-fp-vs-oop",
+              "kind": "lesson",
+              "number": 92,
+              "title": "Functional or object-oriented? Choosing a style",
+              "topic": "Functional programming compared with object-oriented programming, and mixing the two",
+              "published": true
+            },
+            {
+              "id": "m16-review",
+              "kind": "review",
+              "title": "Module 16 review: check yourself and build a sales report",
+              "topic": "Recap, quiz, real-world case and mini project",
+              "published": true
+            },
+            {
+              "id": "m16-interview",
+              "kind": "interview",
+              "title": "Module 16 interview questions: Functional Programming",
+              "topic": "Questions asked about functional programming, with answers",
+              "published": true
+            }
+          ]
         },
         {
           "id": "m17",
@@ -897,7 +1309,53 @@
           "topicCount": 13,
           "projectCount": 0,
           "plannedLessons": 3,
-          "items": []
+          "items": [
+            {
+              "id": "m17-overview",
+              "kind": "overview",
+              "title": "Module 17: Advanced Exception Handling",
+              "topic": "The hierarchy, custom errors, chaining, tracebacks, groups and good habits",
+              "published": true
+            },
+            {
+              "id": "m17-hierarchy-custom",
+              "kind": "lesson",
+              "number": 93,
+              "title": "The exception hierarchy, custom exceptions and how errors travel",
+              "topic": "The exception hierarchy, custom exception classes and exception propagation",
+              "published": true
+            },
+            {
+              "id": "m17-chaining-tracebacks",
+              "kind": "lesson",
+              "number": 94,
+              "title": "Linking errors to their causes: chaining, tracebacks and assertions",
+              "topic": "Exception chaining, raise from, traceback objects, the traceback module and assertions",
+              "published": true
+            },
+            {
+              "id": "m17-groups-cleanup",
+              "kind": "lesson",
+              "number": 95,
+              "title": "Exception groups, safe clean-up and good habits",
+              "topic": "Exception groups, suppressing exceptions, resource clean-up, exceptions in context managers and best practices",
+              "published": true
+            },
+            {
+              "id": "m17-review",
+              "kind": "review",
+              "title": "Module 17 review: check yourself and build an order checker",
+              "topic": "Recap, quiz, real-world case and mini project",
+              "published": true
+            },
+            {
+              "id": "m17-interview",
+              "kind": "interview",
+              "title": "Module 17 interview questions: Advanced Exception Handling",
+              "topic": "Questions asked about exception handling, with answers",
+              "published": true
+            }
+          ]
         },
         {
           "id": "m18",
@@ -907,7 +1365,77 @@
           "topicCount": 25,
           "projectCount": 0,
           "plannedLessons": 6,
-          "items": []
+          "items": [
+            {
+              "id": "m18-overview",
+              "kind": "overview",
+              "title": "Module 18: The Python Standard Library",
+              "topic": "A guided tour of the modules that you will use every week",
+              "published": true
+            },
+            {
+              "id": "m18-system-files",
+              "kind": "lesson",
+              "number": 96,
+              "title": "Talking to the system: sys, os, pathlib, shutil and tempfile",
+              "topic": "The sys, os, pathlib, shutil and tempfile modules",
+              "published": true
+            },
+            {
+              "id": "m18-time-dates",
+              "kind": "lesson",
+              "number": 97,
+              "title": "Dates and times: datetime, time and calendar",
+              "topic": "The datetime, time and calendar modules, time zones and formatting",
+              "published": true
+            },
+            {
+              "id": "m18-math-random",
+              "kind": "lesson",
+              "number": 98,
+              "title": "Numbers and chance: math, random, secrets, statistics and uuid",
+              "topic": "The math, random, secrets, statistics and uuid modules",
+              "published": true
+            },
+            {
+              "id": "m18-data-formats",
+              "kind": "lesson",
+              "number": 99,
+              "title": "Describing and exchanging data: enum, dataclasses, json and csv",
+              "topic": "The enum, dataclasses, json and csv modules",
+              "published": true
+            },
+            {
+              "id": "m18-regex",
+              "kind": "lesson",
+              "number": 100,
+              "title": "Searching text with patterns: the re module",
+              "topic": "Regular expressions: search, match, findall, groups, substitution and flags",
+              "published": true
+            },
+            {
+              "id": "m18-logging-cli",
+              "kind": "lesson",
+              "number": 101,
+              "title": "Programs that run on their own: logging, argparse and subprocess",
+              "topic": "The logging, argparse and subprocess modules",
+              "published": true
+            },
+            {
+              "id": "m18-review",
+              "kind": "review",
+              "title": "Module 18 review: check yourself and build a log summary",
+              "topic": "Recap, quiz, real-world case and mini project",
+              "published": true
+            },
+            {
+              "id": "m18-interview",
+              "kind": "interview",
+              "title": "Module 18 interview questions: The Python Standard Library",
+              "topic": "Questions asked about the standard library, with answers",
+              "published": true
+            }
+          ]
         },
         {
           "id": "m19",
@@ -917,7 +1445,77 @@
           "topicCount": 22,
           "projectCount": 0,
           "plannedLessons": 6,
-          "items": []
+          "items": [
+            {
+              "id": "m19-overview",
+              "kind": "overview",
+              "title": "Module 19: Type Hints and Modern Python",
+              "topic": "Type hints, generics, dataclasses, pattern matching and recent syntax",
+              "published": true
+            },
+            {
+              "id": "m19-type-hints-basics",
+              "kind": "lesson",
+              "number": 102,
+              "title": "Type hints: saying what a value should be",
+              "topic": "Type annotations, the typing module, Optional and Union types, Any, and static type checkers",
+              "published": true
+            },
+            {
+              "id": "m19-typing-tools",
+              "kind": "lesson",
+              "number": 103,
+              "title": "More exact hints: Literal, TypedDict, Callable, aliases and Protocol",
+              "topic": "Literal, TypedDict, Callable, type aliases, Protocol, Final and NewType",
+              "published": true
+            },
+            {
+              "id": "m19-generics",
+              "kind": "lesson",
+              "number": 104,
+              "title": "Generics: types that depend on other types",
+              "topic": "Generic types, TypeVar, generic functions and classes, and variance",
+              "published": true
+            },
+            {
+              "id": "m19-dataclasses",
+              "kind": "lesson",
+              "number": 105,
+              "title": "Dataclasses: records without the boilerplate",
+              "topic": "The dataclass decorator, fields and defaults, frozen and ordered classes, post-init and keyword-only fields",
+              "published": true
+            },
+            {
+              "id": "m19-pattern-matching",
+              "kind": "lesson",
+              "number": 106,
+              "title": "Structural pattern matching: match and case in depth",
+              "topic": "Structural pattern matching, sequence, mapping and class patterns, guards and captures",
+              "published": true
+            },
+            {
+              "id": "m19-modern-syntax",
+              "kind": "lesson",
+              "number": 107,
+              "title": "Modern Python: the walrus operator and other recent features",
+              "topic": "The walrus operator, f-string features, dictionary union, tomllib, Self, override and the version where each arrived",
+              "published": true
+            },
+            {
+              "id": "m19-review",
+              "kind": "review",
+              "title": "Module 19 review: check yourself and build a typed inventory",
+              "topic": "Recap, quiz, real-world case and mini project",
+              "published": true
+            },
+            {
+              "id": "m19-interview",
+              "kind": "interview",
+              "title": "Module 19 interview questions: Type Hints and Modern Python",
+              "topic": "Questions asked about type hints and modern Python, with answers",
+              "published": true
+            }
+          ]
         },
         {
           "id": "m20",
@@ -927,7 +1525,69 @@
           "topicCount": 19,
           "projectCount": 0,
           "plannedLessons": 5,
-          "items": []
+          "items": [
+            {
+              "id": "m20-overview",
+              "kind": "overview",
+              "title": "Module 20: Testing and Debugging",
+              "topic": "Finding bugs, logging, unit tests, mocks, doctest and coverage",
+              "published": true
+            },
+            {
+              "id": "m20-debugging",
+              "kind": "lesson",
+              "number": 108,
+              "title": "Debugging: finding out why code does not do what you meant",
+              "topic": "Debugging fundamentals, reading errors, print-based debugging, breakpoints and the pdb debugger",
+              "published": true
+            },
+            {
+              "id": "m20-logging-config",
+              "kind": "lesson",
+              "number": 109,
+              "title": "Logging properly: levels, handlers and configuration",
+              "topic": "Logging fundamentals, levels, logger hierarchy, handlers, formatters and dictConfig",
+              "published": true
+            },
+            {
+              "id": "m20-unittest",
+              "kind": "lesson",
+              "number": 110,
+              "title": "Automated tests with unittest",
+              "topic": "Introduction to testing, the unittest module, test cases, assertions, fixtures and discovery",
+              "published": true
+            },
+            {
+              "id": "m20-mocking-doctest",
+              "kind": "lesson",
+              "number": 111,
+              "title": "Mocks, doctest, coverage and the habits of good tests",
+              "topic": "Mocking fundamentals, doctest, code coverage concepts and testing best practices",
+              "published": true
+            },
+            {
+              "id": "m20-debug-issues",
+              "kind": "lesson",
+              "number": 112,
+              "title": "A field guide to common bugs, and finding what is slow",
+              "topic": "Debugging common application issues, finding the source of a module, timing and profiling",
+              "published": true
+            },
+            {
+              "id": "m20-review",
+              "kind": "review",
+              "title": "Module 20 review: check yourself and test a small toolkit",
+              "topic": "Recap, quiz, real-world case and mini project",
+              "published": true
+            },
+            {
+              "id": "m20-interview",
+              "kind": "interview",
+              "title": "Module 20 interview questions: Testing and Debugging",
+              "topic": "Questions asked about testing and debugging, with answers",
+              "published": true
+            }
+          ]
         },
         {
           "id": "m21",
@@ -937,7 +1597,86 @@
           "topicCount": 0,
           "projectCount": 8,
           "plannedLessons": 0,
-          "items": [],
+          "items": [
+            {
+              "id": "m21-overview",
+              "kind": "overview",
+              "title": "Module 21: Intermediate Python Projects",
+              "topic": "Eight larger programs that combine everything in Level 2",
+              "published": true
+            },
+            {
+              "id": "m21-api-client",
+              "kind": "project",
+              "number": 113,
+              "title": "Project 1: a REST API client with only the standard library",
+              "topic": "REST API client using standard libraries",
+              "published": true
+            },
+            {
+              "id": "m21-inventory",
+              "kind": "project",
+              "number": 114,
+              "title": "Project 2: an inventory that cannot get into a nonsense state",
+              "topic": "Inventory management application",
+              "published": true
+            },
+            {
+              "id": "m21-library",
+              "kind": "project",
+              "number": 115,
+              "title": "Project 3: a library that lends books, and charges for late ones",
+              "topic": "Library management system",
+              "published": true
+            },
+            {
+              "id": "m21-banking",
+              "kind": "project",
+              "number": 116,
+              "title": "Project 4: a bank that never loses a cent",
+              "topic": "Banking application",
+              "published": true
+            },
+            {
+              "id": "m21-log-analyzer",
+              "kind": "project",
+              "number": 117,
+              "title": "Project 5: a log analyser built from generators",
+              "topic": "Log analysis tool",
+              "published": true
+            },
+            {
+              "id": "m21-multi-file",
+              "kind": "project",
+              "number": 118,
+              "title": "Project 6: a data-processing program in several files",
+              "topic": "Multi-file data processing application",
+              "published": true
+            },
+            {
+              "id": "m21-task-cli",
+              "kind": "project",
+              "number": 119,
+              "title": "Project 7: a task manager for the command line",
+              "topic": "CLI task management tool",
+              "published": true
+            },
+            {
+              "id": "m21-file-sync",
+              "kind": "project",
+              "number": 120,
+              "title": "Project 8: a file synchronizer that copies only what changed",
+              "topic": "File synchronization utility",
+              "published": true
+            },
+            {
+              "id": "m21-interview",
+              "kind": "interview",
+              "title": "Module 21 interview questions: Level 2 in review",
+              "topic": "Questions asked about intermediate Python, with answers",
+              "published": true
+            }
+          ],
           "projects": [
             "REST API client using standard libraries",
             "Inventory management application",
@@ -977,7 +1716,69 @@
           "topicCount": 20,
           "projectCount": 0,
           "plannedLessons": 5,
-          "items": []
+          "items": [
+            {
+              "id": "m22-overview",
+              "kind": "overview",
+              "title": "Module 22: Python Internals and Execution Model",
+              "topic": "Compilation, the syntax tree, bytecode, frames, namespaces and the import system",
+              "published": true
+            },
+            {
+              "id": "m22-execution-pipeline",
+              "kind": "lesson",
+              "number": 114,
+              "title": "From source text to running code: how CPython executes a program",
+              "topic": "CPython architecture, source compilation, the compile, exec and eval built-ins, and the stages between text and result",
+              "published": true
+            },
+            {
+              "id": "m22-ast",
+              "kind": "lesson",
+              "number": 115,
+              "title": "The abstract syntax tree: reading and rewriting programs",
+              "topic": "The ast module: parsing, walking, visiting and transforming the tree of a program",
+              "published": true
+            },
+            {
+              "id": "m22-bytecode",
+              "kind": "lesson",
+              "number": 116,
+              "title": "Code objects and bytecode: what the interpreter really runs",
+              "topic": "Code objects, the dis module, bytecode inspection and the Python virtual machine",
+              "published": true
+            },
+            {
+              "id": "m22-frames-namespaces",
+              "kind": "lesson",
+              "number": 117,
+              "title": "Frames, namespaces and the way that Python finds names",
+              "topic": "Frame objects, the call stack, global and local namespaces, name resolution, attribute lookup and the object model",
+              "published": true
+            },
+            {
+              "id": "m22-import-system",
+              "kind": "lesson",
+              "number": 118,
+              "title": "The import system: how a module is found, loaded and cached",
+              "topic": "Import system fundamentals: sys.modules, sys.path, finders, loaders, module specs and reloading",
+              "published": true
+            },
+            {
+              "id": "m22-review",
+              "kind": "review",
+              "title": "Module 22 review: check yourself and build a code inspector",
+              "topic": "Recap, quiz, real-world case and mini project",
+              "published": true
+            },
+            {
+              "id": "m22-interview",
+              "kind": "interview",
+              "title": "Module 22 interview questions: Python Internals and Execution Model",
+              "topic": "Questions asked about Python internals, with answers",
+              "published": true
+            }
+          ]
         },
         {
           "id": "m23",
@@ -987,7 +1788,69 @@
           "topicCount": 21,
           "projectCount": 0,
           "plannedLessons": 5,
-          "items": []
+          "items": [
+            {
+              "id": "m23-overview",
+              "kind": "overview",
+              "title": "Module 23: Memory Management and Garbage Collection",
+              "topic": "Reference counting, the cyclic collector, weak references, object sizes and memory profiling",
+              "published": true
+            },
+            {
+              "id": "m23-refcounting",
+              "kind": "lesson",
+              "number": 119,
+              "title": "The memory model and reference counting",
+              "topic": "Python’s memory model, object references, reference counting and the life of an object",
+              "published": true
+            },
+            {
+              "id": "m23-garbage-collection",
+              "kind": "lesson",
+              "number": 120,
+              "title": "Reference cycles and the cyclic garbage collector",
+              "topic": "Garbage collection, cyclic garbage, generations, the gc module and the memory manager",
+              "published": true
+            },
+            {
+              "id": "m23-weakrefs-lifecycle",
+              "kind": "lesson",
+              "number": 121,
+              "title": "Weak references: pointing at an object without keeping it alive",
+              "topic": "Weak references, weak collections, finalize callbacks and breaking cycles",
+              "published": true
+            },
+            {
+              "id": "m23-sizes-interning",
+              "kind": "lesson",
+              "number": 122,
+              "title": "How big are objects, and which ones are shared?",
+              "topic": "Object sizes, list over-allocation, __slots__, small-integer caching and string interning",
+              "published": true
+            },
+            {
+              "id": "m23-tracemalloc-leaks",
+              "kind": "lesson",
+              "number": 123,
+              "title": "Measuring memory and finding leaks with tracemalloc",
+              "topic": "tracemalloc, memory profiling, memory leaks, the usual causes and memory management best practices",
+              "published": true
+            },
+            {
+              "id": "m23-review",
+              "kind": "review",
+              "title": "Module 23 review: check yourself and build a memory report",
+              "topic": "Recap, quiz, real-world case and mini project",
+              "published": true
+            },
+            {
+              "id": "m23-interview",
+              "kind": "interview",
+              "title": "Module 23 interview questions: Memory Management and Garbage Collection",
+              "topic": "Questions asked about memory management, with answers",
+              "published": true
+            }
+          ]
         },
         {
           "id": "m24",
@@ -997,7 +1860,77 @@
           "topicCount": 26,
           "projectCount": 0,
           "plannedLessons": 6,
-          "items": []
+          "items": [
+            {
+              "id": "m24-overview",
+              "kind": "overview",
+              "title": "Module 24: Advanced Object-Oriented Python",
+              "topic": "The data model, descriptors, object creation, dynamic attributes, metaclasses and the internals of ABCs and dataclasses",
+              "published": true
+            },
+            {
+              "id": "m24-data-model",
+              "kind": "lesson",
+              "number": 124,
+              "title": "The data model: how operators and built-ins call your methods",
+              "topic": "Special methods, operator overloading, reflected and in-place operators, NotImplemented, __call__ and container protocols",
+              "published": true
+            },
+            {
+              "id": "m24-descriptors",
+              "kind": "lesson",
+              "number": 125,
+              "title": "Descriptors: the machinery behind attributes",
+              "topic": "The descriptor protocol, data and non-data descriptors, how property and methods work, and __set_name__",
+              "published": true
+            },
+            {
+              "id": "m24-new-init-slots",
+              "kind": "lesson",
+              "number": 126,
+              "title": "Making objects: __new__ and __init__, __slots__ and the MRO",
+              "topic": "__new__ compared with __init__, immutable subclasses, singletons, slots in detail and how super() follows the MRO",
+              "published": true
+            },
+            {
+              "id": "m24-dynamic-attributes",
+              "kind": "lesson",
+              "number": 127,
+              "title": "Dynamic attributes: __getattr__, __getattribute__ and friends",
+              "topic": "Dynamic attributes, __getattr__, __getattribute__, __setattr__, __delattr__, proxies and delegation",
+              "published": true
+            },
+            {
+              "id": "m24-metaclasses",
+              "kind": "lesson",
+              "number": 128,
+              "title": "Metaclasses: the classes that make classes",
+              "topic": "Dynamic class creation with type, custom metaclasses, __init_subclass__ and when not to use a metaclass",
+              "published": true
+            },
+            {
+              "id": "m24-abc-dataclass-internals",
+              "kind": "lesson",
+              "number": 129,
+              "title": "Inside abstract base classes and dataclasses",
+              "topic": "Abstract base class internals, register and __subclasshook__, and how dataclasses generate their methods",
+              "published": true
+            },
+            {
+              "id": "m24-review",
+              "kind": "review",
+              "title": "Module 24 review: check yourself and build a tiny model system",
+              "topic": "Recap, quiz, real-world case and mini project",
+              "published": true
+            },
+            {
+              "id": "m24-interview",
+              "kind": "interview",
+              "title": "Module 24 interview questions: Advanced Object-Oriented Python",
+              "topic": "Questions asked about advanced object-oriented Python, with answers",
+              "published": true
+            }
+          ]
         },
         {
           "id": "m25",
@@ -1007,7 +1940,77 @@
           "topicCount": 24,
           "projectCount": 0,
           "plannedLessons": 6,
-          "items": []
+          "items": [
+            {
+              "id": "m25-overview",
+              "kind": "overview",
+              "title": "Module 25: Multithreading and Concurrency",
+              "topic": "Threads, locks, synchronization tools, queues, thread pools and the GIL",
+              "published": true
+            },
+            {
+              "id": "m25-threads-basics",
+              "kind": "lesson",
+              "number": 130,
+              "title": "Concurrency, processes and threads: your first threads",
+              "topic": "Concurrency compared with parallelism, processes and threads, the threading module, the thread lifecycle and thread scheduling",
+              "published": true
+            },
+            {
+              "id": "m25-race-locks",
+              "kind": "lesson",
+              "number": 131,
+              "title": "Race conditions, locks and deadlocks",
+              "topic": "Race conditions, thread safety, Lock, atomic operations and deadlocks",
+              "published": true
+            },
+            {
+              "id": "m25-sync-primitives",
+              "kind": "lesson",
+              "number": 132,
+              "title": "Synchronization tools: RLock, Semaphore, Event, Condition and Barrier",
+              "topic": "Re-entrant locks, semaphores, events, conditions, barriers and how threads wait for each other",
+              "published": true
+            },
+            {
+              "id": "m25-queue-communication",
+              "kind": "lesson",
+              "number": 133,
+              "title": "Passing work between threads with queues",
+              "topic": "Thread communication, queue.Queue, producers and consumers, sentinels, task_done and join",
+              "published": true
+            },
+            {
+              "id": "m25-executors-futures",
+              "kind": "lesson",
+              "number": 134,
+              "title": "Thread pools and futures: ThreadPoolExecutor",
+              "topic": "ThreadPoolExecutor, submit and map, Future objects, as_completed, exceptions and cancellation",
+              "published": true
+            },
+            {
+              "id": "m25-gil-free-threading",
+              "kind": "lesson",
+              "number": 135,
+              "title": "The GIL, free-threaded Python and thread performance",
+              "topic": "The global interpreter lock, thread scheduling and the switch interval, free-threaded Python, performance and best practices",
+              "published": true
+            },
+            {
+              "id": "m25-review",
+              "kind": "review",
+              "title": "Module 25 review: check yourself and build a task runner",
+              "topic": "Recap, quiz, real-world case and mini project",
+              "published": true
+            },
+            {
+              "id": "m25-interview",
+              "kind": "interview",
+              "title": "Module 25 interview questions: Multithreading and Concurrency",
+              "topic": "Questions asked about threads and concurrency, with answers",
+              "published": true
+            }
+          ]
         },
         {
           "id": "m26",
@@ -1016,8 +2019,62 @@
           "summary": "Processes, pools, shared memory and when parallelism actually pays off.",
           "topicCount": 20,
           "projectCount": 0,
-          "plannedLessons": 5,
-          "items": []
+          "plannedLessons": 4,
+          "items": [
+            {
+              "id": "m26-overview",
+              "kind": "overview",
+              "title": "Module 26: Multiprocessing and Parallel Computing",
+              "topic": "Processes, communication, pools and when parallelism pays",
+              "published": true
+            },
+            {
+              "id": "m26-processes-basics",
+              "kind": "lesson",
+              "number": 136,
+              "title": "Processes: the multiprocessing module and how processes start",
+              "topic": "Multiprocessing architecture, creating and joining processes, the process lifecycle and the start methods",
+              "published": true
+            },
+            {
+              "id": "m26-communication",
+              "kind": "lesson",
+              "number": 137,
+              "title": "Talking between processes: queues, pipes, shared values and shared memory",
+              "topic": "Process communication with Queue and Pipe, shared Value and Array, Manager, shared memory and process synchronization",
+              "published": true
+            },
+            {
+              "id": "m26-pools",
+              "kind": "lesson",
+              "number": 138,
+              "title": "Process pools: Pool and ProcessPoolExecutor",
+              "topic": "Multiprocessing pools, map, starmap and apply_async, chunks, initializers, ProcessPoolExecutor and error handling",
+              "published": true
+            },
+            {
+              "id": "m26-parallel-practice",
+              "kind": "lesson",
+              "number": 139,
+              "title": "When parallelism pays: speed-up, overhead and process pitfalls",
+              "topic": "Parallel computing in practice, Amdahl’s law, overhead, shared state, zombies, signals and choosing between threads, processes and asyncio",
+              "published": true
+            },
+            {
+              "id": "m26-review",
+              "kind": "review",
+              "title": "Module 26 review: check yourself and build a parallel prime counter",
+              "topic": "Recap, quiz, real-world case and mini project",
+              "published": true
+            },
+            {
+              "id": "m26-interview",
+              "kind": "interview",
+              "title": "Module 26 interview questions: Multiprocessing and Parallel Computing",
+              "topic": "Questions asked about multiprocessing and parallelism, with answers",
+              "published": true
+            }
+          ]
         },
         {
           "id": "m27",
@@ -1027,7 +2084,77 @@
           "topicCount": 26,
           "projectCount": 0,
           "plannedLessons": 6,
-          "items": []
+          "items": [
+            {
+              "id": "m27-overview",
+              "kind": "overview",
+              "title": "Module 27: Asynchronous Programming",
+              "topic": "Coroutines, the event loop, tasks, cancellation, timeouts, queues and async iteration",
+              "published": true
+            },
+            {
+              "id": "m27-coroutines",
+              "kind": "lesson",
+              "number": 140,
+              "title": "Coroutines, async and await, and the event loop",
+              "topic": "Why asynchronous programming exists, async def, await, coroutine objects, asyncio.run and how the event loop works",
+              "published": true
+            },
+            {
+              "id": "m27-tasks",
+              "kind": "lesson",
+              "number": 141,
+              "title": "Running many coroutines together: tasks, gather and TaskGroup",
+              "topic": "Tasks and concurrent execution, create_task, gather, as_completed, TaskGroup and exception groups",
+              "published": true
+            },
+            {
+              "id": "m27-cancel-timeouts",
+              "kind": "lesson",
+              "number": 142,
+              "title": "Cancellation and timeouts",
+              "topic": "Cancelling tasks, CancelledError, clean-up, asyncio.timeout, wait_for and shielding",
+              "published": true
+            },
+            {
+              "id": "m27-sync-queues",
+              "kind": "lesson",
+              "number": 143,
+              "title": "Locks, semaphores and queues in asyncio, and back-pressure",
+              "topic": "asyncio.Lock, Semaphore, Event, Queue, producers and consumers, rate limits and back-pressure",
+              "published": true
+            },
+            {
+              "id": "m27-async-iteration",
+              "kind": "lesson",
+              "number": 144,
+              "title": "Async iterators, async generators and async context managers",
+              "topic": "async for, __aiter__ and __anext__, async generators, async comprehensions, async with and contextlib.asynccontextmanager",
+              "published": true
+            },
+            {
+              "id": "m27-integration",
+              "kind": "lesson",
+              "number": 145,
+              "title": "asyncio in practice: blocking code, threads, processes and debugging",
+              "topic": "to_thread and run_in_executor, mixing asyncio with threads and processes, debug mode, testing, and common pitfalls",
+              "published": true
+            },
+            {
+              "id": "m27-review",
+              "kind": "review",
+              "title": "Module 27 review: check yourself and build an async fetcher",
+              "topic": "Recap, quiz, real-world case and mini project",
+              "published": true
+            },
+            {
+              "id": "m27-interview",
+              "kind": "interview",
+              "title": "Module 27 interview questions: Asynchronous Programming",
+              "topic": "Questions asked about asyncio and asynchronous programming, with answers",
+              "published": true
+            }
+          ]
         },
         {
           "id": "m28",
@@ -1037,7 +2164,61 @@
           "topicCount": 15,
           "projectCount": 0,
           "plannedLessons": 4,
-          "items": []
+          "items": [
+            {
+              "id": "m28-overview",
+              "kind": "overview",
+              "title": "Module 28: Advanced File Handling and Serialization",
+              "topic": "Buffering, large files, mmap, atomic writes, binary formats, JSON, pickle and choosing a format",
+              "published": true
+            },
+            {
+              "id": "m28-buffered-io",
+              "kind": "lesson",
+              "number": 146,
+              "title": "Files in depth: buffering, large files, memory mapping and safe writes",
+              "topic": "Buffered and binary I/O, reading in chunks, mmap, flush and fsync, and atomic file replacement",
+              "published": true
+            },
+            {
+              "id": "m28-binary-formats",
+              "kind": "lesson",
+              "number": 147,
+              "title": "Binary data, compression and tabular files: struct, gzip, zipfile and csv",
+              "topic": "Packing and unpacking binary records with struct, byte order, gzip and zip files, and the csv module in depth",
+              "published": true
+            },
+            {
+              "id": "m28-serialization",
+              "kind": "lesson",
+              "number": 148,
+              "title": "Serialization: JSON in depth, custom types, TOML and shelve",
+              "topic": "Serialization formats, JSON encoding and decoding of your own types, JSON Lines, tomllib and shelve",
+              "published": true
+            },
+            {
+              "id": "m28-pickle-safety",
+              "kind": "lesson",
+              "number": 149,
+              "title": "pickle: power, risk and choosing a format",
+              "topic": "How pickle works, __reduce__ and __getstate__, why loading untrusted pickles is unsafe, safer alternatives and choosing formats",
+              "published": true
+            },
+            {
+              "id": "m28-review",
+              "kind": "review",
+              "title": "Module 28 review: check yourself and build an indexed record store",
+              "topic": "Recap, quiz, real-world case and mini project",
+              "published": true
+            },
+            {
+              "id": "m28-interview",
+              "kind": "interview",
+              "title": "Module 28 interview questions: Advanced File Handling and Serialization",
+              "topic": "Questions asked about file handling and serialization, with answers",
+              "published": true
+            }
+          ]
         },
         {
           "id": "m29",
@@ -1047,7 +2228,61 @@
           "topicCount": 17,
           "projectCount": 0,
           "plannedLessons": 4,
-          "items": []
+          "items": [
+            {
+              "id": "m29-overview",
+              "kind": "overview",
+              "title": "Module 29: Networking and System Programming",
+              "topic": "Sockets, HTTP, subprocesses, signals, selectors and the environment",
+              "published": true
+            },
+            {
+              "id": "m29-sockets",
+              "kind": "lesson",
+              "number": 150,
+              "title": "Sockets: TCP, UDP and talking over a network",
+              "topic": "Network basics, the socket module, TCP clients and servers, message framing, UDP datagrams and timeouts",
+              "published": true
+            },
+            {
+              "id": "m29-http",
+              "kind": "lesson",
+              "number": 151,
+              "title": "HTTP with the standard library: servers, clients and URLs",
+              "topic": "HTTP requests and responses, http.server, urllib.request, http.client, status codes, URL parsing and error handling",
+              "published": true
+            },
+            {
+              "id": "m29-subprocess",
+              "kind": "lesson",
+              "number": 152,
+              "title": "Running other programs: subprocess",
+              "topic": "subprocess.run and Popen, capturing output, exit codes, timeouts, pipes, environment and shell safety",
+              "published": true
+            },
+            {
+              "id": "m29-signals-system",
+              "kind": "lesson",
+              "number": 153,
+              "title": "Signals, many sockets at once, and the system around your program",
+              "topic": "The signal module, graceful shutdown, selectors for many connections, environment variables and platform facts",
+              "published": true
+            },
+            {
+              "id": "m29-review",
+              "kind": "review",
+              "title": "Module 29 review: check yourself and build a key-value server",
+              "topic": "Recap, quiz, real-world case and mini project",
+              "published": true
+            },
+            {
+              "id": "m29-interview",
+              "kind": "interview",
+              "title": "Module 29 interview questions: Networking and System Programming",
+              "topic": "Questions asked about networking and system programming, with answers",
+              "published": true
+            }
+          ]
         },
         {
           "id": "m30",
@@ -1057,7 +2292,61 @@
           "topicCount": 17,
           "projectCount": 0,
           "plannedLessons": 4,
-          "items": []
+          "items": [
+            {
+              "id": "m30-overview",
+              "kind": "overview",
+              "title": "Module 30: Advanced Security",
+              "topic": "Hashing, passwords, signed tokens, injection, safe loading and defence in depth",
+              "published": true
+            },
+            {
+              "id": "m30-hashing-passwords",
+              "kind": "lesson",
+              "number": 154,
+              "title": "Hashing, passwords and secure randomness",
+              "topic": "hashlib, why plain hashes are not enough for passwords, salts, pbkdf2 and scrypt, constant-time comparison and the secrets module",
+              "published": true
+            },
+            {
+              "id": "m30-tokens-signing",
+              "kind": "lesson",
+              "number": 155,
+              "title": "Proving where data came from: HMAC, signed tokens and expiry",
+              "topic": "Message authentication, hmac, signing and verifying data, tokens with an expiry time, replay and key handling",
+              "published": true
+            },
+            {
+              "id": "m30-injection",
+              "kind": "lesson",
+              "number": 156,
+              "title": "Injection and untrusted input: SQL, paths, HTML and eval",
+              "topic": "Common vulnerabilities, SQL injection and parameterized queries, path traversal, output escaping, eval and input validation",
+              "published": true
+            },
+            {
+              "id": "m30-safe-loading",
+              "kind": "lesson",
+              "number": 157,
+              "title": "Loading from outside safely: archives, secrets, dependencies and defence in depth",
+              "topic": "Extracting archives, tarfile filters, handling secrets and configuration, limiting input size, dependency risk and layered defence",
+              "published": true
+            },
+            {
+              "id": "m30-review",
+              "kind": "review",
+              "title": "Module 30 review: check yourself and build a safe account service",
+              "topic": "Recap, quiz, real-world case and mini project",
+              "published": true
+            },
+            {
+              "id": "m30-interview",
+              "kind": "interview",
+              "title": "Module 30 interview questions: Advanced Security",
+              "topic": "Questions asked about security in Python, with answers",
+              "published": true
+            }
+          ]
         },
         {
           "id": "m31",
@@ -1067,7 +2356,69 @@
           "topicCount": 22,
           "projectCount": 0,
           "plannedLessons": 5,
-          "items": []
+          "items": [
+            {
+              "id": "m31-overview",
+              "kind": "overview",
+              "title": "Module 31: Python Performance Optimization",
+              "topic": "Complexity, measuring, profiling, optimization techniques and the workflow",
+              "published": true
+            },
+            {
+              "id": "m31-complexity",
+              "kind": "lesson",
+              "number": 158,
+              "title": "Complexity: how work grows, and which data structure to choose",
+              "topic": "Big-O thinking, counting operations, the cost of list, set, dict and deque operations, and choosing algorithms",
+              "published": true
+            },
+            {
+              "id": "m31-measuring",
+              "kind": "lesson",
+              "number": 159,
+              "title": "Measuring speed correctly: timeit, perf_counter and benchmarks",
+              "topic": "Timing code, timeit and repeat, the pitfalls of benchmarking, warm-up, noise, comparing implementations and regression checks",
+              "published": true
+            },
+            {
+              "id": "m31-profiling",
+              "kind": "lesson",
+              "number": 160,
+              "title": "Profiling: finding where the time and the memory go",
+              "topic": "cProfile and pstats, reading a profile, call counts and cumulative time, tracemalloc snapshots and finding the bottleneck",
+              "published": true
+            },
+            {
+              "id": "m31-optimizing",
+              "kind": "lesson",
+              "number": 161,
+              "title": "Optimization techniques: caching, built-ins, generators and memory",
+              "topic": "Algorithmic fixes, memoization with lru_cache, using built-ins and comprehensions, avoiding repeated work, generators, slots and arrays",
+              "published": true
+            },
+            {
+              "id": "m31-practice",
+              "kind": "lesson",
+              "number": 162,
+              "title": "Performance in practice: workflow, limits of Python and what is changing",
+              "topic": "The optimisation workflow, premature optimisation, when Python is the wrong tool, native code, the experimental JIT, free threading and regression tests",
+              "published": true
+            },
+            {
+              "id": "m31-review",
+              "kind": "review",
+              "title": "Module 31 review: check yourself and build a bottleneck hunter",
+              "topic": "Recap, quiz, real-world case and mini project",
+              "published": true
+            },
+            {
+              "id": "m31-interview",
+              "kind": "interview",
+              "title": "Module 31 interview questions: Python Performance Optimization",
+              "topic": "Questions asked about performance optimization, with answers",
+              "published": true
+            }
+          ]
         },
         {
           "id": "m32",
@@ -1077,7 +2428,61 @@
           "topicCount": 16,
           "projectCount": 0,
           "plannedLessons": 4,
-          "items": []
+          "items": [
+            {
+              "id": "m32-overview",
+              "kind": "overview",
+              "title": "Module 32: Advanced Python Language Features",
+              "topic": "Advanced typing, metaprogramming, import hooks and an introduction to the C API",
+              "published": true
+            },
+            {
+              "id": "m32-typing",
+              "kind": "lesson",
+              "number": 163,
+              "title": "Advanced typing: protocols, generics, type aliases and what runs",
+              "topic": "Structural typing with Protocol, generic functions and classes, the type statement, Literal, TypedDict, overload, and how annotations behave at runtime",
+              "published": true
+            },
+            {
+              "id": "m32-metaprogramming",
+              "kind": "lesson",
+              "number": 164,
+              "title": "Metaprogramming: code that writes and inspects code",
+              "topic": "Creating classes with type, __init_subclass__, class decorators, plugin registries, inspect and the types module, and the limits of exec and eval",
+              "published": true
+            },
+            {
+              "id": "m32-import-hooks",
+              "kind": "lesson",
+              "number": 165,
+              "title": "Import hooks: finders, loaders and loading code on demand",
+              "topic": "importlib, import_module, find_spec, sys.meta_path, writing a finder and a loader, plugin discovery and the risks",
+              "published": true
+            },
+            {
+              "id": "m32-c-api",
+              "kind": "lesson",
+              "number": 166,
+              "title": "Crossing into C: ctypes, memoryview and what an extension module is",
+              "topic": "Calling C libraries with ctypes, C types and structures, sharing memory with memoryview and the buffer protocol, and an introduction to the C API",
+              "published": true
+            },
+            {
+              "id": "m32-review",
+              "kind": "review",
+              "title": "Module 32 review: check yourself and build a plugin framework",
+              "topic": "Recap, quiz, real-world case and mini project",
+              "published": true
+            },
+            {
+              "id": "m32-interview",
+              "kind": "interview",
+              "title": "Module 32 interview questions: Advanced Python Language Features",
+              "topic": "Questions asked about advanced language features, with answers",
+              "published": true
+            }
+          ]
         },
         {
           "id": "m33",
@@ -1087,7 +2492,69 @@
           "topicCount": 21,
           "projectCount": 0,
           "plannedLessons": 5,
-          "items": []
+          "items": [
+            {
+              "id": "m33-overview",
+              "kind": "overview",
+              "title": "Module 33: Python Version Evolution",
+              "topic": "From Python 2 to the latest releases, and how Python decides what changes",
+              "published": true
+            },
+            {
+              "id": "m33-python2-to-3",
+              "kind": "lesson",
+              "number": 167,
+              "title": "From Python 2 to Python 3: the break that shaped the language",
+              "topic": "Why Python 3 broke compatibility, what changed in print, text, division and iteration, the long migration and the end of Python 2",
+              "published": true
+            },
+            {
+              "id": "m33-3x-early",
+              "kind": "lesson",
+              "number": 168,
+              "title": "Python 3.5 to 3.9: type hints, f-strings, dataclasses and the walrus",
+              "topic": "async and await, type hints, f-strings, dataclasses, the walrus operator, positional-only parameters, dictionary union and built-in generics",
+              "published": true
+            },
+            {
+              "id": "m33-3x-middle",
+              "kind": "lesson",
+              "number": 169,
+              "title": "Python 3.10 to 3.12: pattern matching, exception groups, a faster interpreter and new generics",
+              "topic": "match statements, union types with |, exception groups, tomllib, speed-ups, the type statement and generic syntax, and f-string changes",
+              "published": true
+            },
+            {
+              "id": "m33-3x-recent",
+              "kind": "lesson",
+              "number": 170,
+              "title": "Python 3.13 to 3.15: free threading, template strings, lazy imports and more",
+              "topic": "The new interactive interpreter, the experimental JIT, free-threaded Python, template strings, deferred annotations, zstd, lazy imports, frozendict and UTF-8 by default",
+              "published": true
+            },
+            {
+              "id": "m33-how-python-changes",
+              "kind": "lesson",
+              "number": 171,
+              "title": "How Python changes: PEPs, governance, deprecation and upgrading safely",
+              "topic": "Python Enhancement Proposals, who decides, the annual release cycle, deprecation warnings, the warnings module and a safe way to upgrade",
+              "published": true
+            },
+            {
+              "id": "m33-review",
+              "kind": "review",
+              "title": "Module 33 review: check yourself and build a minimum-version finder",
+              "topic": "Recap, quiz, real-world case and mini project",
+              "published": true
+            },
+            {
+              "id": "m33-interview",
+              "kind": "interview",
+              "title": "Module 33 interview questions: Python Version Evolution",
+              "topic": "Questions asked about Python versions and their history, with answers",
+              "published": true
+            }
+          ]
         },
         {
           "id": "m34",
@@ -1097,7 +2564,102 @@
           "topicCount": 0,
           "projectCount": 10,
           "plannedLessons": 0,
-          "items": [],
+          "items": [
+            {
+              "id": "m34-overview",
+              "kind": "overview",
+              "title": "Module 34: Advanced Python Projects",
+              "topic": "Ten advanced programs that combine everything in Level 3",
+              "published": true
+            },
+            {
+              "id": "m34-crawler",
+              "kind": "project",
+              "number": 172,
+              "title": "Project 1: a concurrent web crawler",
+              "topic": "Concurrent web crawler",
+              "published": true
+            },
+            {
+              "id": "m34-async-files",
+              "kind": "project",
+              "number": 173,
+              "title": "Project 2: an asynchronous file processing engine",
+              "topic": "Async file processing engine",
+              "published": true
+            },
+            {
+              "id": "m34-log-threads",
+              "kind": "project",
+              "number": 174,
+              "title": "Project 3: a multithreaded log processor",
+              "topic": "Multithreaded log processor",
+              "published": true
+            },
+            {
+              "id": "m34-cache-engine",
+              "kind": "project",
+              "number": 175,
+              "title": "Project 4: a custom caching engine",
+              "topic": "Custom caching engine",
+              "published": true
+            },
+            {
+              "id": "m34-kv-store",
+              "kind": "project",
+              "number": 176,
+              "title": "Project 5: an in-memory key-value store",
+              "topic": "In-memory key-value store",
+              "published": true
+            },
+            {
+              "id": "m34-scheduler",
+              "kind": "project",
+              "number": 177,
+              "title": "Project 6: a task scheduling system",
+              "topic": "Task scheduling system",
+              "published": true
+            },
+            {
+              "id": "m34-memory-profiler",
+              "kind": "project",
+              "number": 178,
+              "title": "Project 7: a memory profiling utility",
+              "topic": "Memory profiling utility",
+              "published": true
+            },
+            {
+              "id": "m34-iterator-library",
+              "kind": "project",
+              "number": 179,
+              "title": "Project 8: a custom iterator and generator library",
+              "topic": "Custom iterator and generator library",
+              "published": true
+            },
+            {
+              "id": "m34-event-bus",
+              "kind": "project",
+              "number": 180,
+              "title": "Project 9: an event-driven application",
+              "topic": "Event-driven application",
+              "published": true
+            },
+            {
+              "id": "m34-data-processing",
+              "kind": "project",
+              "number": 181,
+              "title": "Project 10: a high-performance data processing tool",
+              "topic": "High-performance data processing tool",
+              "published": true
+            },
+            {
+              "id": "m34-interview",
+              "kind": "interview",
+              "title": "Module 34 interview questions: advanced Python",
+              "topic": "Questions asked about advanced Python, across Level 3, with answers",
+              "published": true
+            }
+          ],
           "projects": [
             "Concurrent web crawler",
             "Async file processing engine",

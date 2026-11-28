@@ -122,6 +122,13 @@ export default function LevelCoursePage({ course }) {
   const openModules = levels.reduce((total, level) => total + level.openModules, 0);
   const how = makeHow(course);
   const faq = makeFaq(course);
+  const openLevelNames = levels.filter((level) => level.openModules === level.modules.length).map((level) => level.short);
+  const joinNames = (names) => (names.length > 1 ? `${names.slice(0, -1).join(", ")} and ${names[names.length - 1]}` : names[0]);
+  const readyLine = !openLevelNames.length
+    ? "Ready? Module 1 takes about an afternoon."
+    : openLevelNames.length === levels.length
+      ? "Ready? Every level is open, and Module 1 takes about an afternoon."
+      : `Ready? The ${joinNames(openLevelNames)} ${openLevelNames.length > 1 ? "levels are" : "level is"} open, and Module 1 takes about an afternoon.`;
 
   return (
     <main className="lvl">
@@ -311,7 +318,7 @@ export default function LevelCoursePage({ course }) {
             <span className="kicker">Questions</span>
             <h2 id="faq-heading">Good to know before you start</h2>
             <div className="faq-cta">
-              <p>{course.runtimeCopy?.readyNote || "Ready? The Beginner level is open, and Module 1 takes about an afternoon."}</p>
+              <p>{readyLine}</p>
               <Link className="btn btn-primary" to={startPath}>
                 {startLabel} <Icon name="arrow" />
               </Link>
