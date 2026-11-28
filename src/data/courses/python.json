@@ -2084,7 +2084,77 @@
           "topicCount": 26,
           "projectCount": 0,
           "plannedLessons": 6,
-          "items": []
+          "items": [
+            {
+              "id": "m27-overview",
+              "kind": "overview",
+              "title": "Module 27: Asynchronous Programming",
+              "topic": "Coroutines, the event loop, tasks, cancellation, timeouts, queues and async iteration",
+              "published": true
+            },
+            {
+              "id": "m27-coroutines",
+              "kind": "lesson",
+              "number": 140,
+              "title": "Coroutines, async and await, and the event loop",
+              "topic": "Why asynchronous programming exists, async def, await, coroutine objects, asyncio.run and how the event loop works",
+              "published": true
+            },
+            {
+              "id": "m27-tasks",
+              "kind": "lesson",
+              "number": 141,
+              "title": "Running many coroutines together: tasks, gather and TaskGroup",
+              "topic": "Tasks and concurrent execution, create_task, gather, as_completed, TaskGroup and exception groups",
+              "published": true
+            },
+            {
+              "id": "m27-cancel-timeouts",
+              "kind": "lesson",
+              "number": 142,
+              "title": "Cancellation and timeouts",
+              "topic": "Cancelling tasks, CancelledError, clean-up, asyncio.timeout, wait_for and shielding",
+              "published": true
+            },
+            {
+              "id": "m27-sync-queues",
+              "kind": "lesson",
+              "number": 143,
+              "title": "Locks, semaphores and queues in asyncio, and back-pressure",
+              "topic": "asyncio.Lock, Semaphore, Event, Queue, producers and consumers, rate limits and back-pressure",
+              "published": true
+            },
+            {
+              "id": "m27-async-iteration",
+              "kind": "lesson",
+              "number": 144,
+              "title": "Async iterators, async generators and async context managers",
+              "topic": "async for, __aiter__ and __anext__, async generators, async comprehensions, async with and contextlib.asynccontextmanager",
+              "published": true
+            },
+            {
+              "id": "m27-integration",
+              "kind": "lesson",
+              "number": 145,
+              "title": "asyncio in practice: blocking code, threads, processes and debugging",
+              "topic": "to_thread and run_in_executor, mixing asyncio with threads and processes, debug mode, testing, and common pitfalls",
+              "published": true
+            },
+            {
+              "id": "m27-review",
+              "kind": "review",
+              "title": "Module 27 review: check yourself and build an async fetcher",
+              "topic": "Recap, quiz, real-world case and mini project",
+              "published": true
+            },
+            {
+              "id": "m27-interview",
+              "kind": "interview",
+              "title": "Module 27 interview questions: Asynchronous Programming",
+              "topic": "Questions asked about asyncio and asynchronous programming, with answers",
+              "published": true
+            }
+          ]
         },
         {
           "id": "m28",
