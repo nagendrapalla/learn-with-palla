@@ -88,6 +88,7 @@ public class Java26Http3Check {\n    public static void main(String[] args) {\n 
       "Finalized JEP 517 integrates HTTP/3 cleanly alongside HTTP/2 in standard java.net.http.HttpClient.",
       {
         filename: "Http3Config26.java",
+        since: "26",
         starter: `public static java.net.http.HttpClient.Version pickVersion(boolean allowHttp3) {\n    // TODO: return HTTP_3 if allowHttp3 else HTTP_2 (Java 26 JEP 517)\n    return java.net.http.HttpClient.Version.HTTP_2;\n}`,
         tests: `checkEquals(java.net.http.HttpClient.Version.HTTP_3, Exercises.pickVersion(true), "HTTP_3 enabled");\ncheckEquals(java.net.http.HttpClient.Version.HTTP_2, Exercises.pickVersion(false), "HTTP_2 fallback");`,
       }),

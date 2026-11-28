@@ -49,6 +49,7 @@ export default review({
         "Time and verify multi-megabyte off-heap segment hashing cleanly.",
       ],
       solution: {
+        since: "22",
         filename: "FfmDigestApp.java",
         output: "SHA256 len: 64\nAfter close guarded: true",
         code: `import java.lang.foreign.*;\nimport java.nio.charset.StandardCharsets;\nimport java.security.MessageDigest;\nimport java.util.HexFormat;\n\npublic class FfmDigestApp {\n    public static void main(String[] args) throws Exception {\n        MemorySegment saved;\n        String hex;\n        try (Arena arena = Arena.ofConfined()) {\n            byte[] src = "secret-offheap".getBytes(StandardCharsets.UTF_8);\n            MemorySegment seg = arena.allocate(src.length);\n            seg.copyFrom(MemorySegment.ofArray(src));\n            saved = seg;\n            MessageDigest md = MessageDigest.getInstance("SHA-256");\n            md.update(seg.asByteBuffer());\n            hex = HexFormat.of().formatHex(md.digest());\n            seg.fill((byte) 0); // zero native secrets before freeing!\n        }\n        boolean guarded = false;\n        try { saved.get(ValueLayout.JAVA_BYTE, 0); } catch (IllegalStateException e) { guarded = true; }\n        System.out.println("SHA256 len: " + hex.length());\n        System.out.println("After close guarded: " + guarded);\n    }\n}`,

@@ -88,6 +88,7 @@ public class Java25Showcase {\n    static class Base { Base(int id) { if (id <= 
       "Java 25 KDF standardizes TLS 1.3 and key-derivation pipelines inside javax.crypto cleanly.",
       {
         filename: "HkdfHelper25.java",
+        since: "25",
         starter: `public static int deriveKeyByteLength(String secret, int outBytes) throws Exception {\n    // TODO: derive outBytes via Java 25 javax.crypto.KDF ("HKDF-SHA256") cleanly\n    return 0;\n}`,
         tests: `try { checkEquals(16, Exercises.deriveKeyByteLength("my-ikm", 16), "hkdf 16 bytes"); } catch (Exception e) { throw new AssertionError(e); }`,
       }),

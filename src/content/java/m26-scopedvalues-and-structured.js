@@ -85,6 +85,7 @@ export default lesson({
       "Lexical Carrier binding guarantees PREFIX cleans up immediately upon return.",
       {
         filename: "ScopedPrefix.java",
+        since: "25",
         starter: `public static final ScopedValue<String> PREFIX = ScopedValue.newInstance();\n\npublic static String formatWithPrefix(String prefix, String text) {\n    // TODO: bind PREFIX to prefix via ScopedValue.where(...) and return PREFIX.get() + ":" + text\n    return text;\n}`,
         tests: `checkEquals("API:ready", Exercises.formatWithPrefix("API", "ready"), "scoped call");\ncheck(!Exercises.PREFIX.isBound(), "unbound outside scope");`,
       }),

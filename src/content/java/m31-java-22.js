@@ -90,6 +90,7 @@ public class Java22UnnamedDemo {\n    record Box(int w, int h) {}\n    static in
       "Unnamed catch parameters make defensive fallbacks crisp without unused identifier clutter.",
       {
         filename: "IntCheck22.java",
+        since: "22",
         starter: `public static int parseOrDefault(String s, int fallback) {\n    // TODO: parse trimmed integer returning fallback using catch (NumberFormatException _)\n    return fallback;\n}`,
         tests: `checkEquals(19, Exercises.parseOrDefault(" 19 ", 0), "parsed 19");\ncheckEquals(-1, Exercises.parseOrDefault("bad", -1), "bad -> fallback");`,
       }),
