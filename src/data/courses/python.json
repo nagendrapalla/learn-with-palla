@@ -1525,7 +1525,69 @@
           "topicCount": 19,
           "projectCount": 0,
           "plannedLessons": 5,
-          "items": []
+          "items": [
+            {
+              "id": "m20-overview",
+              "kind": "overview",
+              "title": "Module 20: Testing and Debugging",
+              "topic": "Finding bugs, logging, unit tests, mocks, doctest and coverage",
+              "published": true
+            },
+            {
+              "id": "m20-debugging",
+              "kind": "lesson",
+              "number": 108,
+              "title": "Debugging: finding out why code does not do what you meant",
+              "topic": "Debugging fundamentals, reading errors, print-based debugging, breakpoints and the pdb debugger",
+              "published": true
+            },
+            {
+              "id": "m20-logging-config",
+              "kind": "lesson",
+              "number": 109,
+              "title": "Logging properly: levels, handlers and configuration",
+              "topic": "Logging fundamentals, levels, logger hierarchy, handlers, formatters and dictConfig",
+              "published": true
+            },
+            {
+              "id": "m20-unittest",
+              "kind": "lesson",
+              "number": 110,
+              "title": "Automated tests with unittest",
+              "topic": "Introduction to testing, the unittest module, test cases, assertions, fixtures and discovery",
+              "published": true
+            },
+            {
+              "id": "m20-mocking-doctest",
+              "kind": "lesson",
+              "number": 111,
+              "title": "Mocks, doctest, coverage and the habits of good tests",
+              "topic": "Mocking fundamentals, doctest, code coverage concepts and testing best practices",
+              "published": true
+            },
+            {
+              "id": "m20-debug-issues",
+              "kind": "lesson",
+              "number": 112,
+              "title": "A field guide to common bugs, and finding what is slow",
+              "topic": "Debugging common application issues, finding the source of a module, timing and profiling",
+              "published": true
+            },
+            {
+              "id": "m20-review",
+              "kind": "review",
+              "title": "Module 20 review: check yourself and test a small toolkit",
+              "topic": "Recap, quiz, real-world case and mini project",
+              "published": true
+            },
+            {
+              "id": "m20-interview",
+              "kind": "interview",
+              "title": "Module 20 interview questions: Testing and Debugging",
+              "topic": "Questions asked about testing and debugging, with answers",
+              "published": true
+            }
+          ]
         },
         {
           "id": "m21",
