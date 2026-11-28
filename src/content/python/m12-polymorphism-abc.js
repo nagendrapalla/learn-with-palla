@@ -73,7 +73,7 @@ try:
     Shape()
 except TypeError:
     print("cannot make a Shape")`, `Square with area 9
-cannot make a Shape`, { filename: "abc.py", note: "The abstract class cannot be instantiated. describe is shared by every subclass, and it uses the abstract area, which each one must supply." }),
+cannot make a Shape`, { filename: "abc_demo.py", note: "The abstract class cannot be instantiated. describe is shared by every subclass, and it uses the abstract area, which each one must supply." }),
       p("A subclass that forgets to define every abstract method is itself abstract, and Python refuses to create an object of it. The mistake is found at the moment of creation, not in the middle of a calculation."),
       code(`from abc import ABC, abstractmethod
 

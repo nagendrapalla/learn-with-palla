@@ -1237,7 +1237,69 @@
           "topicCount": 21,
           "projectCount": 0,
           "plannedLessons": 5,
-          "items": []
+          "items": [
+            {
+              "id": "m16-overview",
+              "kind": "overview",
+              "title": "Module 16: Functional Programming",
+              "topic": "Pure functions, map and filter, functools, itertools and choosing a style",
+              "published": true
+            },
+            {
+              "id": "m16-functional-ideas",
+              "kind": "lesson",
+              "number": 88,
+              "title": "Thinking functionally: pure functions and immutability",
+              "topic": "Introduction to functional programming, pure functions, immutability and side effects",
+              "published": true
+            },
+            {
+              "id": "m16-map-filter-reduce",
+              "kind": "lesson",
+              "number": 89,
+              "title": "Transforming collections: map, filter, reduce, zip, any and all",
+              "topic": "map(), filter(), reduce(), zip(), enumerate(), any() and all()",
+              "published": true
+            },
+            {
+              "id": "m16-functools-caching",
+              "kind": "lesson",
+              "number": 90,
+              "title": "functools: partial functions, caching and memoization",
+              "topic": "The functools module, partial functions, memoization, lru_cache, cache and cached_property",
+              "published": true
+            },
+            {
+              "id": "m16-itertools-operator",
+              "kind": "lesson",
+              "number": 91,
+              "title": "itertools and operator: building blocks for iterators and functions",
+              "topic": "The itertools module, the operator module and function composition",
+              "published": true
+            },
+            {
+              "id": "m16-fp-vs-oop",
+              "kind": "lesson",
+              "number": 92,
+              "title": "Functional or object-oriented? Choosing a style",
+              "topic": "Functional programming compared with object-oriented programming, and mixing the two",
+              "published": true
+            },
+            {
+              "id": "m16-review",
+              "kind": "review",
+              "title": "Module 16 review: check yourself and build a sales report",
+              "topic": "Recap, quiz, real-world case and mini project",
+              "published": true
+            },
+            {
+              "id": "m16-interview",
+              "kind": "interview",
+              "title": "Module 16 interview questions: Functional Programming",
+              "topic": "Questions asked about functional programming, with answers",
+              "published": true
+            }
+          ]
         },
         {
           "id": "m17",
