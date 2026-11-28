@@ -32,7 +32,7 @@ optional `url`, which links the title under "Further reading". Crawler summaries
 ## Checking a page
 
 - `npm run verify:python` runs every snippet, solution, REPL transcript, trace and pack test on each Python
-  found on the machine (`--python python3.12` to pick one). A block that cannot be run (it installs
+  found on the machine (`--python python3.12` to pick one, `--only m14` for the pages whose id starts with m14). A block that cannot be run (it installs
   software, or needs a keyboard) must say `verify: false` and a `reason`.
 - `npm run packs` writes `public/practice/*.zip` (the build does this itself; the folder is not committed).
 - `npm run build && npm run check` builds the site and confirms the Software Architecture addresses still work.
@@ -64,3 +64,12 @@ optional `url`, which links the title under "Further reading". Crawler summaries
 ## Real-world cases
 
 Each module review has an "In real projects" case. State only what a source you could read says, cite it under "Further reading", and leave out anything you could not check (a number, a date, a cost). If no readable source exists, pick another case.
+
+## Level 2 additions
+
+- A code block that shows the output of another tool (mypy, coverage, a debugger session) says `verify: false` and a `reason`. Record that output by really running the tool, on the exact snippet that the page shows, and keep the file name and line numbers the same as on the page.
+- A code block's `filename` must not be the name of a standard module (`operator.py`, `traceback.py`, `abc.py`): the file is run as a script, and the module that it imports would be itself.
+- A program that prints something that depends on the machine (time, memory, a random value, a path) prints a check that always holds instead, such as `value >= 0`.
+- A `project` page's `solution` may carry `files` (extra modules and data that the program needs), `args` and `stdin`. Show the extra files in the plan as `verify: false` blocks.
+- An exercise that asks the learner to write tests can be checked by running the learner’s `TestCase` against the right function and against buggy copies, patched in with `unittest.mock.patch.object`.
+- Features that need a newer Python carry `since`, and the verifier skips them on older versions.

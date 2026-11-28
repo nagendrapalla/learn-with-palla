@@ -118,6 +118,10 @@ export default function LevelCoursePage({ course }) {
   const continuing = progress.done > 0;
   const startPath = continuing ? progress.resumePath : firstPage ? lessonPath(firstPage) : setup ? lessonPath(setup) : course.path;
   const openModules = levels.reduce((total, level) => total + level.openModules, 0);
+  const openLevelNames = levels.filter((level) => level.openModules === level.modules.length).map((level) => level.short);
+  const readyLine = openLevelNames.length
+    ? `Ready? The ${openLevelNames.join(" and ")} ${openLevelNames.length > 1 ? "levels are" : "level is"} open, and Module 1 takes about an afternoon.`
+    : "Ready? Module 1 takes about an afternoon.";
 
   return (
     <main className="lvl">
@@ -301,7 +305,7 @@ export default function LevelCoursePage({ course }) {
             <span className="kicker">Questions</span>
             <h2 id="faq-heading">Good to know before you start</h2>
             <div className="faq-cta">
-              <p>Ready? The Beginner level is open, and Module 1 takes about an afternoon.</p>
+              <p>{readyLine}</p>
               <Link className="btn btn-primary" to={startPath}>
                 {continuing ? "Continue learning" : "Start Module 1"} <Icon name="arrow" />
               </Link>
