@@ -10,18 +10,18 @@ import { useSeo } from "../lib/useSeo.js";
 // The page of a course that is organised in levels and modules (Complete Python Programming).
 // Weeks-of-daily-lessons courses use CoursePage in Browse.jsx.
 
-const HOW = [
+const makeHow = (course) => [
   ["book", "Read a short lesson", "Plain explanations with small examples you can copy."],
-  ["device", "Run it on your computer", "Nothing runs on this site. You use your own Python, as you will at work."],
+  ["device", "Run it on your computer", course.runtimeCopy?.runDetail || "Nothing runs on this site. You use your own tools, as you will at work."],
   ["target", "Practise with six exercises", "Predict, fix, complete, build and take on a challenge, with hints and solutions."],
   ["check", "Check and build", "Each module ends with a quiz, a mini project and interview questions."],
 ];
 
-const FAQ = [
-  { q: "Do I need to know programming already?", a: "No. The setup page starts from installing Python, and Module 1 assumes nothing. If you already program in another language, you can move through the early modules quickly." },
-  { q: "What do I need?", a: "A computer running Windows, macOS or Linux, an internet connection for the install, and a text editor. Python and every tool the course uses are free." },
-  { q: "Which version of Python is it written for?", a: "Python 3.12 or newer, and most lessons also run on 3.11. When a lesson needs a newer version, its code carries a badge such as “Python 3.10+”." },
-  { q: "Why are some modules not open yet?", a: "Each lesson is written, and every example in it is run on real Python, before it is published. So modules open in order, a level at a time." },
+const makeFaq = (course) => [
+  { q: "Do I need to know programming already?", a: `No. The setup page starts from installing ${course.shortTitle || course.title}, and Module 1 assumes nothing. If you already program in another language, you can move through the early modules quickly.` },
+  { q: "What do I need?", a: `A computer running Windows, macOS or Linux, an internet connection for the install, and a text editor. ${course.shortTitle || course.title} and every tool the course uses are free.` },
+  ...(course.runtimeCopy?.versionQuestion ? [{ q: course.runtimeCopy.versionQuestion, a: course.runtimeCopy.versionAnswer }] : []),
+  { q: "Why are some modules not open yet?", a: "Each lesson is written, and every example in it is run and verified, before it is published. So modules open in order, a level at a time." },
   { q: "Is it free? Do I need an account?", a: "It is free and there is no account. Your progress and your ticked exercises are saved in your own browser." },
 ];
 
@@ -116,8 +116,12 @@ export default function LevelCoursePage({ course }) {
   const firstModule = course.groups.find((group) => group.id !== "start" && group.published.length);
   const firstPage = firstModule?.published[0];
   const continuing = progress.done > 0;
-  const startPath = continuing ? progress.resumePath : firstPage ? lessonPath(firstPage) : setup ? lessonPath(setup) : course.path;
+  const hasOpenContent = Boolean(firstPage || setup);
+  const startPath = continuing ? progress.resumePath : firstPage ? lessonPath(firstPage) : setup ? lessonPath(setup) : `${course.path}#curriculum-heading`;
+  const startLabel = continuing ? "Continue learning" : firstPage ? "Start Module 1" : setup ? (course.setupCta || "Start setup") : "See the curriculum";
   const openModules = levels.reduce((total, level) => total + level.openModules, 0);
+  const how = makeHow(course);
+  const faq = makeFaq(course);
   const openLevelNames = levels.filter((level) => level.openModules === level.modules.length).map((level) => level.short);
   const joinNames = (names) => (names.length > 1 ? `${names.slice(0, -1).join(", ")} and ${names[names.length - 1]}` : names[0]);
   const readyLine = !openLevelNames.length
@@ -149,10 +153,10 @@ export default function LevelCoursePage({ course }) {
             </ul>
             <div className="lvl-actions">
               <Link className="btn btn-primary btn-lg" to={startPath}>
-                {continuing ? "Continue learning" : "Start Module 1"} <Icon name="arrow" />
+                {startLabel} <Icon name="arrow" />
               </Link>
               {setup ? (
-                <Link className="btn btn-outline-light btn-lg" to={lessonPath(setup)}>Set up Python first</Link>
+                <Link className="btn btn-outline-light btn-lg" to={lessonPath(setup)}>{course.setupCta || `Set up ${course.shortTitle || course.title} first`}</Link>
               ) : null}
               <ShareMenu title={course.title} className="btn btn-outline-light" align="start" />
             </div>
@@ -160,24 +164,30 @@ export default function LevelCoursePage({ course }) {
           </div>
 
           <aside className="enroll-card" aria-label="Course status">
-            <div className="enroll-price">Open now <small>{openModules} of {course.groups.length - 1} modules</small></div>
-            <ul className="lvl-open">
-              {setup ? <li><Icon name="check" /> Setup guide</li> : null}
-              {levels.map((level, index) =>
-                level.openModules === level.modules.length ? (
-                  <li key={level.id}><Icon name="check" /> Level {index + 1}, {level.short}: all {level.modules.length} modules</li>
-                ) : level.openModules ? (
-                  <li key={level.id}><Icon name="check" /> Level {index + 1}, {level.short}: {level.openModules} of {level.modules.length} modules</li>
-                ) : null,
-              )}
-            </ul>
+            {openModules || setup ? (
+              <>
+                <div className="enroll-price">Open now <small>{openModules} of {course.groups.length - 1} modules</small></div>
+                <ul className="lvl-open">
+                  {setup ? <li><Icon name="check" /> Setup guide</li> : null}
+                  {levels.map((level, index) =>
+                    level.openModules === level.modules.length ? (
+                      <li key={level.id}><Icon name="check" /> Level {index + 1}, {level.short}: all {level.modules.length} modules</li>
+                    ) : level.openModules ? (
+                      <li key={level.id}><Icon name="check" /> Level {index + 1}, {level.short}: {level.openModules} of {level.modules.length} modules</li>
+                    ) : null,
+                  )}
+                </ul>
+              </>
+            ) : (
+              <div className="enroll-price">Coming soon <small>{course.groups.length - 1} modules planned</small></div>
+            )}
             {progress.total && progress.started ? (
               <div className="card-progress">
                 <ProgressBar percent={progress.percent} label={`${progress.done} of ${progress.total} lessons complete`} />
                 <small>{progress.done} of {progress.total} open lessons complete</small>
               </div>
             ) : null}
-            <p className="lvl-note">More modules open one at a time, in order.</p>
+            <p className="lvl-note">{hasOpenContent ? "More modules open one at a time, in order." : "Modules open one at a time, starting with setup and Module 1."}</p>
             <a className="text-link" href={newsletterUrl} target="_blank" rel="noopener noreferrer">
               Hear when the next one opens <Icon name="external" />
             </a>
@@ -194,7 +204,7 @@ export default function LevelCoursePage({ course }) {
             </div>
           </div>
           <ol className="lvl-how">
-            {HOW.map(([icon, title, text], index) => (
+            {how.map(([icon, title, text], index) => (
               <li key={title}>
                 <span className="lvl-how-icon"><Icon name={icon} /></span>
                 <span className="lvl-how-n">Step {index + 1}</span>
@@ -302,7 +312,7 @@ export default function LevelCoursePage({ course }) {
         </div>
       </section>
 
-      <section className="band" aria-labelledby="faq-heading">
+          <section className="band" aria-labelledby="faq-heading">
         <div className="container faq">
           <div>
             <span className="kicker">Questions</span>
@@ -310,12 +320,12 @@ export default function LevelCoursePage({ course }) {
             <div className="faq-cta">
               <p>{readyLine}</p>
               <Link className="btn btn-primary" to={startPath}>
-                {continuing ? "Continue learning" : "Start Module 1"} <Icon name="arrow" />
+                {startLabel} <Icon name="arrow" />
               </Link>
             </div>
           </div>
           <div className="faq-list">
-            {FAQ.map((item) => (
+            {faq.map((item) => (
               <details key={item.q}>
                 <summary>{item.q}<Icon name="chevron" /></summary>
                 <p>{item.a}</p>

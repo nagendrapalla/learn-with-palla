@@ -31,9 +31,9 @@ export const SECTION_IDS = [
   "assessment",
 ];
 
-// The hands-on lessons (Python course): sections are free-form; what matters is that every block is
-// complete, so a half-written exercise or an empty snippet is caught while writing.
-export function validatePythonLesson(lesson) {
+// The hands-on lessons (Python and Java courses): sections are free-form; what matters is that every block
+// is complete, so a half-written exercise or an empty snippet is caught while writing.
+export function validateHandsOnLesson(lesson) {
   const problems = [];
   const need = (cond, text) => !cond && problems.push(text);
   ["dayId", "dayNumber", "title", "subtitle", "introduction", "estimatedMinutes"].forEach((key) => need(lesson[key] !== undefined, `missing ${key}`));
@@ -76,8 +76,10 @@ export function validatePythonLesson(lesson) {
   return problems;
 }
 
+export const validatePythonLesson = validateHandsOnLesson;
+
 export function validateLesson(lesson) {
-  if (lesson?.format === "python") return validatePythonLesson(lesson);
+  if (lesson?.format === "python" || lesson?.format === "java") return validateHandsOnLesson(lesson);
   const problems = [];
   const need = (cond, text) => !cond && problems.push(text);
   need(lesson && typeof lesson === "object", "lesson must be an object");

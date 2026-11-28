@@ -1,0 +1,108 @@
+// Java course, Module 31, Lesson 17 (n: 156): Java 24 (2025).
+import { lesson, part, p, t, note, code, table, ex } from "./_kit.js";
+
+export default lesson({
+  id: "m31-java-24",
+  n: 156,
+  module: 31,
+  packSlug: "m31",
+  title: "Java 24 (2025) — Gatherers, Class-File API, VT Unpinning, AOT & Quantum Crypto",
+  subtitle: "Release 2025: Huge wave of finalized JEPs (483, 484, 485, 486, 491, 493, 496, 497) + Unsafe/JNI warnings",
+  intro:
+    "Java 24 (March 2025) shipped one of the richest non-LTS JEP rosters ever cleanly: finalizing Stream Gatherers, the Class-File API, synchronized Virtual Thread unpinning, Leyden AOT Class Linking, JMOD-less jlink, Post-Quantum ML-KEM/ML-DSA—while permanently disabling SecurityManager and warning on Unsafe!",
+  minutes: 12,
+  objectives: [
+    "Apply major Java 24 finalized features: Stream Gatherers (JEP 485), Class-File API (JEP 484), Virtual Thread synchronized unpinning (JEP 491), AOT Class Loading/Linking (JEP 483), ML-KEM (JEP 496) & ML-DSA (JEP 497)",
+    "Understand Java 24 JVM/tooling milestones: G1 Late Barrier Expansion (475), Link Run-Time Images without JMODs (493), Compact Object Headers Exp (450) & Generational Shenandoah Exp (404)",
+    "Track removals/warnings & previews: Permanently Disable SecurityManager (486), Remove Non-Generational ZGC (490), Remove Windows 32-bit x86 (479), Warn Unsafe Memory (498), Prepare JNI Restrict (472); plus Previews (478 KDF, 487 ScopedValues, 488 Primitives, 492/494/495/499) & Vector Incubator 9 (489)",
+  ],
+  parts: [
+    part("java24-table", "Java 24 (2025) Lifecycle & Feature Summary", 5,
+      table(["Category", "Java 24 Highlights (Released March 2025)"],
+        ["**Finalized Language & Libs**", "**Stream Gatherers Finalized (`JEP 485`)** (`Gatherers.windowFixed`, `windowSliding`, `fold`, `scan`); **Class-File API Finalized (`JEP 484`)**; **Quantum-Resistant ML-KEM (`496`) & ML-DSA (`497`)**"],
+        ["**Finalized Concurrency, JVM & Tools**", "**Synchronize Virtual Threads without Pinning (`JEP 491`)**!; **AOT Class Loading & Linking (`JEP 483`)**; **Link Images without JMODs (`JEP 493`)**; Late Barrier Expansion G1 (`475`)"],
+        ["**Experimental / Preview / Incubator**", "**Compact Object Headers Exp** (`450`); **Generational Shenandoah Exp** (`404`); Key Derivation Function KDF **Prev 1** (`478`); ScopedValues Prev 4 (`487`), Structured Concurrency Prev 4 (`499`), Flexible Constructors Prev 3 (`492`), Module Import Prev 2 (`494`), Simple Files Prev 4 (`495`), Primitive Patterns Prev 2 (`488`); Vector **Incubator 9** (`489`)"],
+        ["**Disabled / Removed / Warnings**", "**Permanently Disable Security Manager (`JEP 486`)**; **Remove ZGC Non-Generational Mode (`JEP 490`)**; **Remove Windows 32-bit x86 (`JEP 479`)**; **Warn on `Unsafe` Memory Access (`JEP 498`)**; Warn on Restricted JNI (`JEP 472`)"],
+      ),
+    ),
+    part("java24-before-after", "Before & After + Key Upgrade Warnings (21 -> 24+)", 4,
+      p("**Migration reality check:** Any legacy code calling `System.setSecurityManager(...)` now throws `UnsupportedOperationException` unconditionally (`JEP 486`). Old frameworks touching `sun.misc.Unsafe` off-heap/field offset methods emit clear first-use runtime warnings (`JEP 498`). Meanwhile custom intermediate stream operations (`Stream.gather`) became built-in cleanly!"),
+      code(`// BEFORE Java 24: awkward IntStream index chunking + synchronized Virtual Thread carrier pinning
+// AFTER Java 24 (2025): Stream.gather(Gatherers.windowSliding) + ClassFile.JAVA_24_VERSION
+import java.util.List;
+import java.util.stream.Gatherers;
+
+public class Java24GathererShowcase {\n    public static void main(String[] args) {\n        var windows = List.of(10, 20, 30, 40).stream()\n            .gather(Gatherers.windowSliding(2))\n            .toList();\n        System.out.println(windows);\n    }\n}`, "[[10, 20], [20, 30], [30, 40]]", { filename: "Java24GathererShowcase.java", since: "24" }),
+    ),
+  ],
+  mistakes: [
+    t("Continuing to pass `-XX:+ZGenerational` or `new SecurityManager()` on Java 24+", "Non-generational ZGC (`JEP 490`) was removed cleanly (making generational mode sole ZGC!), and SecurityManager was permanently disabled (`JEP 486`)."),
+    t("Thinking `Compact Object Headers` or `KDF` finalized in Java 24", "Both shipped in Java 24 as **Experimental (`JEP 450`)** / **Preview 1 (`JEP 478`)** before finalizing cleanly in **Java 25** (`JEP 519` / `JEP 510`)!"),
+  ],
+  exercises: [
+    ex("predict-gatherers-scan", "predict", "Compute running prefix totals with Java 24 Gatherers.scan",
+      "Trace `Gatherers.scan(() -> 0, Integer::sum)` accumulating `[1, 2, 3]` cleanly.",
+      `import java.util.List;\nimport java.util.stream.Gatherers;\n\npublic class GatherScan24 {\n    public static void main(String[] args) {\n        var running = List.of(1, 2, 3, 4).stream()\n            .gather(Gatherers.scan(() -> 0, Integer::sum))\n            .toList();\n        System.out.println(running);\n    }\n}`,
+      "[1, 3, 6, 10]",
+      ["Gatherers.scan maintains per-element intermediate state cleanly inside lazy streams."],
+      `import java.util.List;\nimport java.util.stream.Gatherers;\n\npublic class GatherScan24 {\n    public static void main(String[] args) {\n        var running = List.of(1, 2, 3, 4).stream()\n            .gather(Gatherers.scan(() -> 0, Integer::sum))\n            .toList();\n        System.out.println(running);\n    }\n}`,
+      "Java 24 JEP 485 gave streams arbitrary custom stateful intermediate transformations cleanly.",
+      { filename: "GatherScan24.java", since: "24" }),
+    ex("predict-sm-disabled", "predict", "Verify SecurityManager disabled behavior cleanly on Java 24+",
+      "Check `System.getSecurityManager() == null` and calling `System.setSecurityManager(...)` throws `UnsupportedOperationException`.",
+      `public class SecurityDisabled24 {\n    public static void main(String[] args) {\n        boolean unsupported = false;\n        try {\n            System.setSecurityManager(null);\n        } catch (UnsupportedOperationException e) { unsupported = true; }\n        System.out.println((System.getSecurityManager() == null) + " unsupported=" + unsupported);\n    }\n}`,
+      "true unsupported=true",
+      ["JEP 486 made System.setSecurityManager always throw UnsupportedOperationException cleanly in Java 24+."],
+      `public class SecurityDisabled24 {\n    public static void main(String[] args) {\n        boolean unsupported = false;\n        try {\n            System.setSecurityManager(null);\n        } catch (UnsupportedOperationException e) { unsupported = true; }\n        System.out.println((System.getSecurityManager() == null) + " unsupported=" + unsupported);\n    }\n}`,
+      "Security checks moved to OS containers, module encapsulation and memory-safe APIs.",
+      { filename: "SecurityDisabled24.java", since: "24" }),
+    ex("fix-windowfixed-batch", "fix", "Batch stream items cleanly with Java 24 Gatherers.windowFixed(2)",
+      "Replace manual `IntStream` range chunking with `items.stream().gather(Gatherers.windowFixed(2)).toList()` (`[[1, 2], [3, 4], [5]]`).",
+      `import java.util.List;\nimport java.util.stream.Gatherers;\n\npublic class WindowBatchFix24 {\n    public static void main(String[] args) {\n        System.out.println(List.of(1, 2, 3, 4, 5).stream().gather(Gatherers.windowFixed(2)).toList());\n    }\n}`,
+      "[[1, 2], [3, 4], [5]]",
+      ["windowFixed emits fixed batches preserving any smaller remainder batch cleanly at the end."],
+      `import java.util.List;\nimport java.util.stream.Gatherers;\n\npublic class WindowBatchFix24 {\n    public static void main(String[] args) {\n        System.out.println(List.of(1, 2, 3, 4, 5).stream().gather(Gatherers.windowFixed(2)).toList());\n    }\n}`,
+      "Lazy chunking ideal for DB batch inserts or paginated API requests!",
+      { filename: "WindowBatchFix24.java", since: "24" }),
+    ex("fix-ml-dsa-signing", "fix", "Sign & verify messages cleanly with Post-Quantum ML-DSA (Java 24 JEP 497)",
+      "Use standard `KeyPairGenerator.getInstance(\"ML-DSA\")` + `Signature.getInstance(\"ML-DSA\")` cleanly (`true`).",
+      `import java.nio.charset.StandardCharsets;\nimport java.security.*;\n\npublic class MlDsaSignFix24 {\n    public static void main(String[] args) throws Exception {\n        KeyPair kp = KeyPairGenerator.getInstance("ML-DSA").generateKeyPair();\n        byte[] data = "verified".getBytes(StandardCharsets.UTF_8);\n        Signature s = Signature.getInstance("ML-DSA");\n        s.initSign(kp.getPrivate()); s.update(data); byte[] sig = s.sign();\n        Signature v = Signature.getInstance("ML-DSA");\n        v.initVerify(kp.getPublic()); v.update(data);\n        System.out.println(v.verify(sig));\n    }\n}`,
+      "true",
+      ["ML-DSA (FIPS 204) ships built into JDK 24+ security providers natively cleanly."],
+      `import java.nio.charset.StandardCharsets;\nimport java.security.*;\n\npublic class MlDsaSignFix24 {\n    public static void main(String[] args) throws Exception {\n        KeyPair kp = KeyPairGenerator.getInstance("ML-DSA").generateKeyPair();\n        byte[] data = "verified".getBytes(StandardCharsets.UTF_8);\n        Signature s = Signature.getInstance("ML-DSA");\n        s.initSign(kp.getPrivate()); s.update(data); byte[] sig = s.sign();\n        Signature v = Signature.getInstance("ML-DSA");\n        v.initVerify(kp.getPublic()); v.update(data);\n        System.out.println(v.verify(sig));\n    }\n}`,
+      "Future-proofs Core Java applications cleanly against quantum signature forgery.",
+      { filename: "MlDsaSignFix24.java", since: "24" }),
+    ex("complete-gather-fold", "complete", "Compute single-emission Gatherers.fold cleanly inside a stream",
+      "Use `Gatherers.fold(() -> 1, (acc, n) -> acc * n)` cleanly computing product of `[2, 3, 4]` (`[24]`).",
+      `import java.util.List;\nimport java.util.stream.Gatherers;\n\npublic class GatherFold24 {\n    public static void main(String[] args) {\n        // TODO: use Gatherers.fold(() -> 1, (a, b) -> a * b)\n        var res = List.of(2, 3, 4).stream().gather(Gatherers.fold(() -> 1, (a, b) -> a * b)).toList();\n        System.out.println(res);\n    }\n}`,
+      "[24]",
+      ["Gatherers.fold emits the folded result downstream as an intermediate Stream step unlike terminal reduce!"],
+      `import java.util.List;\nimport java.util.stream.Gatherers;\n\npublic class GatherFold24 {\n    public static void main(String[] args) {\n        var res = List.of(2, 3, 4).stream().gather(Gatherers.fold(() -> 1, (a, b) -> a * b)).toList();\n        System.out.println(res);\n    }\n}`,
+      "Lets pipelines map/filter the folded aggregate fluently afterward cleanly.",
+      { filename: "GatherFold24.java", since: "24" }),
+    ex("build-sliding-max", "build", "Compute sliding window maximums using Java 24 Gatherers.windowSliding",
+      "Write `SlidingStats24` with `public static java.util.List<Integer> slidingMax(java.util.List<Integer> nums, int k)` using `nums.stream().gather(java.util.stream.Gatherers.windowSliding(k)).map(w -> java.util.Collections.max(w)).toList()`. Test `([1, 5, 2, 8], 2)` -> `[5, 5, 8]` in `main`.",
+      undefined,
+      "[5, 5, 8]",
+      ["Validate k > 0; gather(Gatherers.windowSliding(k)) -> map(Collections::max) -> toList()."],
+      `import java.util.*;\nimport java.util.stream.Gatherers;\n\npublic class SlidingStats24 {\n    public static List<Integer> slidingMax(List<Integer> nums, int k) {\n        if (k <= 0) throw new IllegalArgumentException("k <= 0");\n        return nums.stream()\n            .gather(Gatherers.windowSliding(k))\n            .map(Collections::max)\n            .toList();\n    }\n\n    public static void main(String[] args) {\n        System.out.println(slidingMax(List.of(1, 5, 2, 8), 2));\n    }\n}`,
+      "Built-in sliding windows make rolling averages, deltas and telemetry anomalies expressive one-liners.",
+      {
+        filename: "SlidingStats24.java",
+        starter: `public static java.util.List<Integer> slidingMax(java.util.List<Integer> nums, int k) {\n    // TODO: Java 24 Gatherers.windowSliding(k) mapping each window to Collections.max\n    return java.util.List.of();\n}`,
+        tests: `checkEquals(java.util.List.of(5, 5, 8), Exercises.slidingMax(java.util.List.of(1, 5, 2, 8), 2), "sliding max k=2");`,
+      }),
+  ],
+  takeaways: [
+    "Java 24 (2025) finalized Stream Gatherers (`485`), Class-File API (`484`), unpinned `synchronized` Virtual Threads (`491`), AOT caching (`483`), ML-KEM/ML-DSA, and retired SecurityManager (`486`).",
+  ],
+  next: {
+    id: "m31-java-25",
+    label: "Next: Java 25 (2025 LTS)",
+    connection: "Inspect milestone Java 25 LTS: Scoped Values, Compact Source Files & Instance Main, Module Imports, Compact Headers & JFR upgrades!",
+  },
+  references: [
+    { title: "Java 24 Release Notes & JEPs 483, 484, 485, 486, 491, 493, 496, 497", author: "OpenJDK", year: 2025, note: "Gatherers, Class-File API, VT unpinning, AOT and Post-Quantum crypto." },
+  ],
+});
+

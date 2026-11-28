@@ -5,7 +5,7 @@
 import { COURSES, DEFAULT_COURSE, LIVE_COURSES, cardKey, lessonPath, newsletterUrl, upcomingCourses } from "./curriculum.js";
 import { aboutSeo, courseSeo, coursesSeo, homeSeo, lessonSeo, privacySeo, searchSeo } from "./seo.js";
 
-const content = import.meta.glob(["../content/architecture/day-*.js", "../content/python/*.js"], { eager: true });
+const content = import.meta.glob(["../content/architecture/day-*.js", "../content/python/*.js", "../content/java/*.js"], { eager: true });
 const contentFor = (course, item) => content[`../content/${course.contentDir}/${course.contentFile(item)}.js`]?.default;
 
 const esc = (text = "") => String(text).replace(/\[([^\]]+)\]\((?:https?:\/\/|\/)[^\s)]*\)/g, "$1").replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
