@@ -1,22 +1,39 @@
 import React, { useEffect } from "react";
 import { createRoot } from "react-dom/client";
-import { BrowserRouter, Route, Routes, useLocation } from "react-router-dom";
+import { BrowserRouter, Navigate, Route, Routes, useLocation, useParams } from "react-router-dom";
 import { AppShell } from "./components/AppShell.jsx";
 import { Footer, Header } from "./components/Chrome.jsx";
 import Home from "./pages/Home.jsx";
 import LessonPage from "./pages/Lesson.jsx";
 import { About, CoursePage, Courses, NotFound, SearchPage } from "./pages/Browse.jsx";
+import { initAnalytics, trackPageView } from "./lib/analytics.js";
+import { COURSE_PATH, legacyTarget, lessonBySlug, lessonFromPath } from "./lib/curriculum.js";
 import "../styles.css";
 
-// Lesson URLs such as /day-01.html are served by the React router.
-function LessonOrNotFound() {
-  const { pathname } = useLocation();
-  const lessonRoute = pathname.match(/^\/day-(\d+)\.html$/);
-  return lessonRoute ? <LessonPage day={lessonRoute[1]} /> : <NotFound />;
+// URL structure: /<course-name>/<page-title>, for example /software-architecture/think-like-a-software-architect.
+function LessonRoute() {
+  const { slug } = useParams();
+  const lesson = lessonBySlug.get(slug);
+  return lesson ? <LessonPage day={lesson.day} /> : <NotFound />;
+}
+
+// Old links (/day-01.html, /learning-path) go to the new address; anything else is a 404.
+function Fallback() {
+  const { pathname, search, hash } = useLocation();
+  const target = legacyTarget(pathname);
+  return target ? <Navigate to={`${target}${search}${hash}`} replace /> : <NotFound />;
 }
 
 function App() {
   const location = useLocation();
+
+  useEffect(() => {
+    initAnalytics();
+  }, []);
+
+  useEffect(() => {
+    trackPageView(location.pathname);
+  }, [location.pathname]);
 
   useEffect(() => {
     if (location.hash) {
@@ -30,15 +47,16 @@ function App() {
     }
   }, [location.pathname, location.hash]);
 
-  const isLesson = /^\/day-\d+\.html$/.test(location.pathname);
+  const isLesson = Boolean(lessonFromPath(location.pathname));
   const routes = (
     <Routes>
       <Route path="/" element={<Home />} />
       <Route path="/courses" element={<Courses />} />
-      <Route path="/learning-path" element={<CoursePage />} />
+      <Route path={COURSE_PATH} element={<CoursePage />} />
+      <Route path={`${COURSE_PATH}/:slug`} element={<LessonRoute />} />
       <Route path="/search" element={<SearchPage />} />
       <Route path="/about" element={<About />} />
-      <Route path="*" element={<LessonOrNotFound />} />
+      <Route path="*" element={<Fallback />} />
     </Routes>
   );
 

@@ -3,6 +3,7 @@ import { Icon } from "../components/Icons.jsx";
 import { CourseCard, ProgressBar, UpcomingCard } from "../components/Course.jsx";
 import {
   COURSE,
+  COURSE_PATH,
   TOTAL_DAYS,
   lessonByDay,
   lessonPath,
@@ -13,7 +14,8 @@ import {
   weeks,
 } from "../lib/curriculum.js";
 import { useProgress } from "../lib/progress.js";
-import { usePageMeta } from "../lib/usePageMeta.js";
+import { homeSeo } from "../lib/seo.js";
+import { useSeo } from "../lib/useSeo.js";
 
 const steps = [
   {
@@ -57,7 +59,7 @@ const faqs = [
 ];
 
 export default function Home() {
-  usePageMeta("Learn With Palla — Free courses for software engineers");
+  useSeo(homeSeo());
   const progress = useProgress();
   const latest = lessons[lessons.length - 1];
   const resumeLesson = lessonByDay.get(progress.resume);
@@ -81,7 +83,7 @@ export default function Home() {
               <Link className="btn btn-primary btn-lg" to={lessonPath(progress.resume)}>
                 {progress.started ? "Continue learning" : "Start learning free"} <Icon name="arrow" />
               </Link>
-              <Link className="btn btn-outline-light btn-lg" to="/learning-path">
+              <Link className="btn btn-outline-light btn-lg" to={COURSE_PATH}>
                 View curriculum
               </Link>
             </div>

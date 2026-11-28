@@ -1,6 +1,7 @@
 // Day 23 · Parts that change together belong together.
 // Based on the "Coupling and cohesion" carousel, written up in our own words.
-import { makeLesson, N, E, scene, step, q } from "./_kit.js";
+import { N, E, scene, step, q } from "./_kit.js";
+import { makeArticle } from "./_article.js";
 
 const pricing = scene({
   label: "One home for the discount rule",
@@ -22,7 +23,7 @@ const steps = [
   step("invoice", "pricing", "Invoice asks Pricing", "Before this fix, Invoice was the part that got missed, and its total no longer matched checkout."),
 ];
 
-export default makeLesson({
+export default makeArticle({
   day: 23,
   week: 4,
   title: "Parts that change together belong together",

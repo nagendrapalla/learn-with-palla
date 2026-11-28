@@ -1,6 +1,7 @@
 // Day 33 · Pick the database by the question you ask it.
 // Based on the "Choosing a database, including vector databases" slides, written up in our own words.
-import { makeLesson, N, E, scene, step, q } from "./_kit.js";
+import { N, E, scene, step, q } from "./_kit.js";
+import { makeArticle } from "./_article.js";
 
 const shop = scene({
   label: "Two databases, two questions",
@@ -24,7 +25,7 @@ const steps = [
   step("checkout", "orders", "Orders stay where they are", "Checkout needs exactly this order, saved safely. A vector database finds the closest match, which is the wrong question for an order."),
 ];
 
-export default makeLesson({
+export default makeArticle({
   day: 33,
   week: 6,
   title: "Pick the database by the question you ask it",

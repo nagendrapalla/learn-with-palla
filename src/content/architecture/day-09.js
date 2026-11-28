@@ -1,6 +1,7 @@
 // Day 9 · Each stakeholder needs a different answer from the architecture.
 // Based on the "Stakeholders: who needs what" carousel, written up in our own words.
-import { makeLesson, N, E, scene, step, q } from "./_kit.js";
+import { N, E, scene, step, q } from "./_kit.js";
+import { makeArticle } from "./_article.js";
 
 const voices = scene({
   label: "One system, many voices",
@@ -26,7 +27,7 @@ const steps = [
   step("sys", "sec", "Security needs evidence", "A promise is not enough. They want to see who accessed what, where data lives, proof that rules are followed, and a plan for when something goes wrong."),
 ];
 
-export default makeLesson({
+export default makeArticle({
   day: 9,
   week: 2,
   title: "Each stakeholder needs a different answer from the architecture",

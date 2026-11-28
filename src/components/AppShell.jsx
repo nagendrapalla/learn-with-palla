@@ -3,14 +3,14 @@ import { Link, useLocation } from "react-router-dom";
 import { Brand, ThemeToggle } from "./Chrome.jsx";
 import { CourseOutline, ProgressBar } from "./Course.jsx";
 import { Icon } from "./Icons.jsx";
-import { COURSE } from "../lib/curriculum.js";
+import { COURSE, COURSE_PATH, lessonFromPath } from "../lib/curriculum.js";
 import { useProgress } from "../lib/progress.js";
 
 function LessonSidebar({ day }) {
   const progress = useProgress();
   return (
     <>
-      <Link className="sidebar-back" to="/learning-path">
+      <Link className="sidebar-back" to={COURSE_PATH}>
         <Icon name="arrowLeft" /> Course overview
       </Link>
       <div className="outline-head">
@@ -30,7 +30,7 @@ function LessonSidebar({ day }) {
 // Sidebar (course outline) + content window, used on lesson pages.
 export function AppShell({ children }) {
   const { pathname } = useLocation();
-  const lessonMatch = pathname.match(/^\/day-(\d+)\.html$/);
+  const lessonMatch = lessonFromPath(pathname);
   const [open, setOpen] = useState(false);
 
   useEffect(() => {
@@ -55,7 +55,7 @@ export function AppShell({ children }) {
           </button>
         </div>
         <div className="sidebar-scroll">
-          {lessonMatch ? <LessonSidebar day={Number(lessonMatch[1])} /> : null}
+          {lessonMatch ? <LessonSidebar day={lessonMatch.day} /> : null}
         </div>
         <div className="sidebar-foot">
           <Link className="sidebar-home" to="/">Home</Link>

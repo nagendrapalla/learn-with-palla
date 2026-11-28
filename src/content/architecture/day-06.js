@@ -1,6 +1,7 @@
 // Day 6 · A good design still needs people to agree to it.
 // Based on the "Office politics for architects" carousel, written up in our own words.
-import { makeLesson, N, E, scene, step, q } from "./_kit.js";
+import { N, E, scene, step, q } from "./_kit.js";
+import { makeArticle } from "./_article.js";
 
 const talk = scene({
   label: "Build agreement before the meeting",
@@ -25,7 +26,7 @@ const steps = [
   step("b", "api", "Team B adopts it", "The new layer gets used, and the meeting only confirms what is already settled."),
 ];
 
-export default makeLesson({
+export default makeArticle({
   day: 6,
   week: 1,
   title: "A good design still needs people to agree to it",

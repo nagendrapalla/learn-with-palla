@@ -1,6 +1,7 @@
 // Day 17 · Spend your best effort where the business competes.
 // Based on the "Core, supporting and generic subdomains" carousel, written up in our own words.
-import { makeLesson, N, E, scene, step, q } from "./_kit.js";
+import { N, E, scene, step, q } from "./_kit.js";
+import { makeArticle } from "./_article.js";
 
 const effort = scene({
   label: "Where the effort goes",
@@ -22,7 +23,7 @@ const steps = [
   step("team", "generic", "Generic: buy or adopt", "Everyone has these, and good solutions exist. Login, payments and notifications are examples. Teams that build their own auth when vendors solved it years ago leak money.", { fail: ["generic"] }),
 ];
 
-export default makeLesson({
+export default makeArticle({
   day: 17,
   week: 3,
   title: "Spend your best effort where the business competes",

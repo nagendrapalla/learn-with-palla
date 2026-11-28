@@ -1,10 +1,12 @@
 import { useState } from "react";
 import { Link, useSearchParams } from "react-router-dom";
 import { Icon } from "../components/Icons.jsx";
+import { ShareMenu } from "../components/Share.jsx";
 import { CourseCard, LessonLink, ProgressBar, UpcomingCard } from "../components/Course.jsx";
 import { Roadmap } from "../components/Roadmap.jsx";
 import {
   COURSE,
+  COURSE_PATH,
   TOTAL_DAYS,
   lessonPath,
   matchesCourse,
@@ -14,7 +16,8 @@ import {
   searchUpcoming,
 } from "../lib/curriculum.js";
 import { useProgress } from "../lib/progress.js";
-import { usePageMeta } from "../lib/usePageMeta.js";
+import { aboutSeo, courseSeo, coursesSeo, notFoundSeo, searchSeo } from "../lib/seo.js";
+import { useSeo } from "../lib/useSeo.js";
 
 function PageHero({ kicker, title, children }) {
   return (
@@ -29,7 +32,7 @@ function PageHero({ kicker, title, children }) {
 }
 
 export function Courses() {
-  usePageMeta("Courses — Learn With Palla");
+  useSeo(coursesSeo());
   const [query, setQuery] = useState("");
   const showMain = !query.trim() || matchesCourse(query);
   const soon = searchUpcoming(query);
@@ -96,10 +99,7 @@ const includes = [
 ];
 
 export function CoursePage() {
-  usePageMeta(
-    `${COURSE.title} — Learn With Palla`,
-    "A free, practical path from the foundations to the decisions behind resilient, distributed systems.",
-  );
+  useSeo(courseSeo());
   const progress = useProgress();
   const resumeDay = progress.resume;
 
@@ -127,6 +127,7 @@ export function CoursePage() {
               <li>{publishedCount} of {TOTAL_DAYS} lessons published</li>
             </ul>
             <p className="byline">Created by <b>{COURSE.author}</b></p>
+            <div className="hero-share"><ShareMenu title={COURSE.title} className="btn btn-outline-light" align="start" /></div>
           </div>
 
           <aside className="enroll-card" aria-label="Course summary">
@@ -175,7 +176,7 @@ export function CoursePage() {
 export function SearchPage() {
   const [params, setParams] = useSearchParams();
   const query = (params.get("q") || "").trim();
-  usePageMeta(query ? `Search: ${query} — Learn With Palla` : "Search — Learn With Palla");
+  useSeo(searchSeo(query));
   const progress = useProgress();
   const results = searchLessons(query);
   const courseMatch = query ? matchesCourse(query) : false;
@@ -240,7 +241,7 @@ export function SearchPage() {
                 <div className="empty-state">
                   <h2>Nothing matched “{query}”</h2>
                   <p>Try a broader word such as “testing”, “events” or “database”.</p>
-                  <Link className="btn btn-outline" to="/learning-path">Browse the curriculum</Link>
+                  <Link className="btn btn-outline" to={COURSE_PATH}>Browse the curriculum</Link>
                 </div>
               ) : null}
             </>
@@ -248,7 +249,7 @@ export function SearchPage() {
             <div className="empty-state">
               <h2>Try “caching”, “saga” or “microservices”</h2>
               <p>Or browse every lesson in the curriculum.</p>
-              <Link className="btn btn-primary" to="/learning-path">Browse the curriculum</Link>
+              <Link className="btn btn-primary" to={COURSE_PATH}>Browse the curriculum</Link>
             </div>
           )}
         </div>
@@ -258,7 +259,7 @@ export function SearchPage() {
 }
 
 export function About() {
-  usePageMeta("About — Learn With Palla");
+  useSeo(aboutSeo());
   return (
     <main>
       <PageHero kicker="About Learn With Palla" title="Software engineering, made more human.">
@@ -281,7 +282,7 @@ export function About() {
               It is free, it needs no account, and you can learn at whatever pace suits you.
             </p>
             <div className="card-actions">
-              <Link className="btn btn-primary" to="/day-01.html">
+              <Link className="btn btn-primary" to={lessonPath(1)}>
                 Start learning free <Icon name="arrow" />
               </Link>
               <a className="btn btn-outline" href={newsletterUrl} target="_blank" rel="noopener noreferrer">
@@ -301,7 +302,7 @@ export function About() {
 }
 
 export function NotFound() {
-  usePageMeta("Page not found — Learn With Palla");
+  useSeo(notFoundSeo());
   return (
     <main className="band">
       <div className="container">

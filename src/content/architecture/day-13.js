@@ -1,6 +1,7 @@
 // Day 13 · Draw the system at the zoom level your reader needs.
 // Based on the "C4 model" carousel, written up in our own words.
-import { makeLesson, N, E, scene, step, q } from "./_kit.js";
+import { N, E, scene, step, q } from "./_kit.js";
+import { makeArticle } from "./_article.js";
 
 const cell = { w: 186, h: 100, nodeW: 120, nodeH: 56 };
 
@@ -58,7 +59,7 @@ const steps = [
   step("components", "code", "From the street to the house", "Classes and functions change every week. The code itself is the best source, and a hand-drawn version goes stale fast. Most teams skip this level."),
 ];
 
-export default makeLesson({
+export default makeArticle({
   day: 13,
   week: 2,
   title: "Draw the system at the zoom level your reader needs",

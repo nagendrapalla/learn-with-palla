@@ -1,6 +1,7 @@
 // Day 15 · Use the business's words in the code.
 // Based on the "One word. One meaning" carousel, written up in our own words.
-import { makeLesson, N, E, scene, step, q } from "./_kit.js";
+import { N, E, scene, step, q } from "./_kit.js";
+import { makeArticle } from "./_article.js";
 
 const names = scene({
   label: "One thing, four names",
@@ -23,7 +24,7 @@ const steps = [
   step("biz", "code", "The fix: one word everywhere", "Agree on one word with the business, then use it in conversation, documents, tickets, code and tables. Keep a one-line glossary owned by the business.", { dir: "reverse" }),
 ];
 
-export default makeLesson({
+export default makeArticle({
   day: 15,
   week: 3,
   title: "Use the business's words in the code",

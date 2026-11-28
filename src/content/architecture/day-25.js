@@ -1,6 +1,7 @@
 // Day 25 · Both services pass their tests. They still fail when they meet.
 // Based on the "Contract testing" slides, written up in our own words.
-import { makeLesson, N, E, scene, step, q } from "./_kit.js";
+import { N, E, scene, step, q } from "./_kit.js";
+import { makeArticle } from "./_article.js";
 
 const contract = scene({
   label: "A contract between two services",
@@ -21,7 +22,7 @@ const steps = [
   step("order", "contract", "The rename fails the build", "The Order team renames orderStatus to status. The contract check fails in their pipeline, and they fix it, or talk to Checkout, before anything ships.", { fail: ["order"] }),
 ];
 
-export default makeLesson({
+export default makeArticle({
   day: 25,
   week: 4,
   title: "Both services pass their tests. They still fail when they meet",

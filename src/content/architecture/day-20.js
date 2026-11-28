@@ -1,6 +1,7 @@
 // Day 20 · Your code should remember what happened.
 // Based on the "Domain events" carousel, written up in our own words.
-import { makeLesson, N, E, scene, step, q } from "./_kit.js";
+import { N, E, scene, step, q } from "./_kit.js";
+import { makeArticle } from "./_article.js";
 
 const events = scene({
   label: "An event instead of a status",
@@ -22,7 +23,7 @@ const steps = [
   step("events", "support", "Support sees the full history", "Support asks when the order shipped and what happened before. The history is there, because facts are kept instead of overwritten."),
 ];
 
-export default makeLesson({
+export default makeArticle({
   day: 20,
   week: 3,
   title: "Your code should remember what happened",

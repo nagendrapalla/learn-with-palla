@@ -1,6 +1,7 @@
 // Day 22 · Make change cheaper with SOLID.
 // Based on the "SOLID in practice" carousel, written up in our own words.
-import { makeLesson, N, E, scene, step, q } from "./_kit.js";
+import { N, E, scene, step, q } from "./_kit.js";
+import { makeArticle } from "./_article.js";
 
 const pay = scene({
   label: "Checkout and payment methods",
@@ -24,7 +25,7 @@ const steps = [
   step("iface", "newm", "A new payment method is one new class", "Checkout and card payments stay untouched. A small mistake can only break the new class, and its own test catches it."),
 ];
 
-export default makeLesson({
+export default makeArticle({
   day: 22,
   week: 4,
   title: "Make change cheaper with SOLID",

@@ -1,6 +1,7 @@
 // Day 37 · Undo each step when a later one fails.
 // Based on the "Sagas: transactions across services" slides, written up in our own words.
-import { makeLesson, N, E, scene, step, q } from "./_kit.js";
+import { N, E, scene, step, q } from "./_kit.js";
+import { makeArticle } from "./_article.js";
 
 const saga = scene({
   label: "Three services, three databases",
@@ -22,7 +23,7 @@ const steps = [
   step("orders", "payment", "Then Orders cancels Order A", "The customer sees a clear result. But an undo is not a perfect rollback: the charge and the refund both show up, and Order A stays pending until the saga ends.", { dir: "reverse" }),
 ];
 
-export default makeLesson({
+export default makeArticle({
   day: 37,
   week: 6,
   title: "Undo each step when a later one fails",

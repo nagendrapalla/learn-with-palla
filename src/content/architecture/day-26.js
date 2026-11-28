@@ -1,6 +1,7 @@
 // Day 26 · Small steps make refactoring safe.
 // Based on the "Refactoring in small, safe steps" slides, written up in our own words.
-import { makeLesson, N, E, scene, step, q } from "./_kit.js";
+import { N, E, scene, step, q } from "./_kit.js";
+import { makeArticle } from "./_article.js";
 
 const safe = scene({
   label: "Change a little, run the tests",
@@ -22,7 +23,7 @@ const steps = [
   step("tests", "undo", "Move applyDiscount into its own class: red", "Only the last step can be the cause, so the team undoes that one step and tries again.", { fail: ["undo"] }),
 ];
 
-export default makeLesson({
+export default makeArticle({
   day: 26,
   week: 4,
   title: "Small steps make refactoring safe",

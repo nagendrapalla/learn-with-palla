@@ -1,6 +1,7 @@
 // Day 11 · Every design choice gives something up.
 // Based on the "Constraints and trade-offs" carousel, written up in our own words.
-import { makeLesson, N, E, scene, step, q } from "./_kit.js";
+import { N, E, scene, step, q } from "./_kit.js";
+import { makeArticle } from "./_article.js";
 
 const four = scene({
   label: "Four questions for every trade-off",
@@ -24,7 +25,7 @@ const steps = [
   step("choice", "when", "When would we revisit this?", "A trade-off made for a reason today may stop making sense. Pick the trigger or the date to look again."),
 ];
 
-export default makeLesson({
+export default makeArticle({
   day: 11,
   week: 2,
   title: "Every design choice gives something up",

@@ -1,6 +1,7 @@
 // Day 27 · Use a pattern when the problem shows up.
 // Based on the "Design patterns that still matter" slides, written up in our own words.
-import { makeLesson, N, E, scene, step, q } from "./_kit.js";
+import { N, E, scene, step, q } from "./_kit.js";
+import { makeArticle } from "./_article.js";
 
 const strategy = scene({
   label: "Strategy: one interface, many rules",
@@ -24,7 +25,7 @@ const steps = [
   step("rule", "carrier", "A new carrier is a new class", "New variants arrive as new code, not as edits to working code. A typo can only break the new class, and its own test catches it."),
 ];
 
-export default makeLesson({
+export default makeArticle({
   day: 27,
   week: 5,
   title: "Use a pattern when the problem shows up",

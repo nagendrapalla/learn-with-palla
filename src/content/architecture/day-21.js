@@ -1,6 +1,7 @@
 // Day 21 · Test your business logic without a database.
 // Based on the "Hexagonal and clean architecture" carousel, written up in our own words.
-import { makeLesson, N, E, scene, step, q } from "./_kit.js";
+import { N, E, scene, step, q } from "./_kit.js";
+import { makeArticle } from "./_article.js";
 
 const hexagon = scene({
   label: "Rules in the middle, tools at the edges",
@@ -31,7 +32,7 @@ const steps = [
   step("dist", "maps", "The same idea for the maps service", "Production calls the real service through its own adapter. Tests use a fake that returns a fixed distance."),
 ];
 
-export default makeLesson({
+export default makeArticle({
   day: 21,
   week: 3,
   title: "Test your business logic without a database",

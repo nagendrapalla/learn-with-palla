@@ -1,6 +1,7 @@
 // Day 5 · A late project needs less scope, not more people.
 // Based on the "Getting a late project back on track" carousel, written up in our own words.
-import { makeLesson, N, E, scene, step, q } from "./_kit.js";
+import { N, E, scene, step, q } from "./_kit.js";
+import { makeArticle } from "./_article.js";
 
 const levers = scene({
   label: "Four ways to recover",
@@ -24,7 +25,7 @@ const steps = [
   step("late", "realloc", "Option 4: reallocate", "Sometimes it is about the right people, not more people. Move people off non-critical work and run tasks in parallel."),
 ];
 
-export default makeLesson({
+export default makeArticle({
   day: 5,
   week: 1,
   title: "A late project needs less scope, not more people",

@@ -1,6 +1,7 @@
 // Day 30 · Announce what happened, do not call everyone.
 // Based on the "Event-driven architecture" slides, written up in our own words.
-import { makeLesson, N, E, scene, step, q } from "./_kit.js";
+import { N, E, scene, step, q } from "./_kit.js";
+import { makeArticle } from "./_article.js";
 
 const broker = scene({
   label: "Checkout announces, others react",
@@ -25,7 +26,7 @@ const steps = [
   step("broker", "analytics", "Analytics subscribes", "Analytics subscribes to OrderPlaced, and Checkout does not change."),
 ];
 
-export default makeLesson({
+export default makeArticle({
   day: 30,
   week: 5,
   title: "Announce what happened, do not call everyone",

@@ -1,6 +1,7 @@
 // Day 18 · Map your whole business on one wall.
 // Based on the "Event storming" carousel, written up in our own words.
-import { makeLesson, N, E, scene, step, q } from "./_kit.js";
+import { N, E, scene, step, q } from "./_kit.js";
+import { makeArticle } from "./_article.js";
 
 const wall = scene({
   label: "A wall of events",
@@ -25,7 +26,7 @@ const steps = [
   step("e3", "hot", "mark the hot spots", "Spots where people disagree, or nobody knows. Two teams use one word differently, or nobody can say who decides.", { fail: ["hot"] }),
 ];
 
-export default makeLesson({
+export default makeArticle({
   day: 18,
   week: 3,
   title: "Map your whole business on one wall",

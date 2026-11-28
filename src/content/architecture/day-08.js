@@ -1,6 +1,7 @@
 // Day 8 · Learn how the business makes money before you design.
 // Based on the "The business behind the system" carousel, written up in our own words.
-import { makeLesson, N, E, scene, step, q } from "./_kit.js";
+import { N, E, scene, step, q } from "./_kit.js";
+import { makeArticle } from "./_article.js";
 
 const biz = scene({
   label: "Four questions about the business",
@@ -24,7 +25,7 @@ const steps = [
   step("goal", "edge", "Question 4: what makes the business different?", "The features customers choose you for deserve care. Login, email sending, payments and file storage are things everyone has. Teams often spend months building what they could have bought."),
 ];
 
-export default makeLesson({
+export default makeArticle({
   day: 8,
   week: 2,
   title: "Learn how the business makes money before you design",

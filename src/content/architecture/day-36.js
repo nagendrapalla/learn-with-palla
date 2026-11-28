@@ -1,6 +1,7 @@
 // Day 36 · Save the order and its message in one step.
 // Based on the "Queues, streams and the outbox pattern" slides, written up in our own words.
-import { makeLesson, N, E, scene, step, q } from "./_kit.js";
+import { N, E, scene, step, q } from "./_kit.js";
+import { makeArticle } from "./_article.js";
 
 const outbox = scene({
   label: "The outbox pattern",
@@ -24,7 +25,7 @@ const steps = [
   step("queue", "shipping", "Shipping receives and checks", "A message can be sent twice, for example if the relay crashes before marking the row. So Shipping checks whether it already handled Order A."),
 ];
 
-export default makeLesson({
+export default makeArticle({
   day: 36,
   week: 6,
   title: "Save the order and its message in one step",

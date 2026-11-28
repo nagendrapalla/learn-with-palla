@@ -1,6 +1,7 @@
 // Day 31 · Saving and reading orders need different models.
 // Based on the "CQRS and event sourcing" slides, written up in our own words.
-import { makeLesson, N, E, scene, step, q } from "./_kit.js";
+import { N, E, scene, step, q } from "./_kit.js";
+import { makeArticle } from "./_article.js";
 
 const cqrs = scene({
   label: "Saving and reading get their own side",
@@ -24,7 +25,7 @@ const steps = [
   step("report", "read", "The report reads its own view", "The sales report reads SalesTotals and never touches the write side, so sale day does not slow Checkout."),
 ];
 
-export default makeLesson({
+export default makeArticle({
   day: 31,
   week: 5,
   title: "Saving and reading orders need different models",
