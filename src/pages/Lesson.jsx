@@ -2,10 +2,13 @@ import { useEffect, useRef, useState } from "react";
 import { Link, useNavigate } from "react-router-dom";
 import { initializeStory } from "../../app.js";
 import { Icon } from "../components/Icons.jsx";
-import { COURSE, lessonByDay } from "../lib/curriculum.js";
+import { ShareMenu } from "../components/Share.jsx";
+import { COURSE, COURSE_PATH, lessonByDay } from "../lib/curriculum.js";
 import { markVisited, toggleComplete, useProgress } from "../lib/progress.js";
 import { getLesson } from "../lessons.js";
-import { StructuredLesson, hasStructuredLesson, loadStructuredLesson, useLessonState, useOutline } from "../lesson-engine/index.js";
+import { lessonSeo } from "../lib/seo.js";
+import { useSeo } from "../lib/useSeo.js";
+import { ArticleLesson, StructuredLesson, hasStructuredLesson, loadStructuredLesson, useLessonState, useOutline } from "../lesson-engine/index.js";
 
 function CompleteButton({ day, done }) {
   return (
@@ -34,6 +37,10 @@ export default function LessonPage({ day }) {
   const lessonState = useLessonState(dayNumber);
   const isStructured = hasStructuredLesson(dayNumber);
 
+  // Title, description, canonical URL and structured data for this lesson.
+  const intro = structured?.introduction || lesson?.description || "";
+  useSeo(lessonSeo(meta, { introduction: intro, minutes: structured?.estimatedMinutes, objectives: structured?.learningObjectives?.map((o) => o.text) }));
+
   // Structured lessons are rendered by the lesson engine; older lessons keep using their HTML.
   useEffect(() => {
     if (!isStructured) {
@@ -51,8 +58,6 @@ export default function LessonPage({ day }) {
         setStatus(result ? "structured" : "missing");
         if (result) {
           markVisited(dayNumber);
-          document.title = `${result.title} — Learn With Palla`;
-          document.querySelector('meta[name="description"]')?.setAttribute("content", result.introduction);
         }
       })
       .catch((error) => {
@@ -89,10 +94,6 @@ export default function LessonPage({ day }) {
     markVisited(dayNumber);
     const content = contentRef.current;
     const cleanupStory = initializeStory(content, lesson.story);
-    document.title = `${lesson.title} — Learn With Palla`;
-    document
-      .querySelector('meta[name="description"]')
-      ?.setAttribute("content", lesson.description);
     return () => {
       cleanupStory?.();
     };
@@ -138,7 +139,7 @@ export default function LessonPage({ day }) {
             <nav className="crumbs" aria-label="Breadcrumb">
               <Link to="/">Home</Link>
               <span aria-hidden="true">/</span>
-              <Link to="/learning-path">{COURSE.title}</Link>
+              <Link to={COURSE_PATH}>{COURSE.title}</Link>
               <span aria-hidden="true">/</span>
               <span aria-current="page">{meta ? `Day ${meta.day}` : `Day ${dayNumber}`}</span>
             </nav>
@@ -149,6 +150,7 @@ export default function LessonPage({ day }) {
                     {lessonState.done.length} / {structured.sections.length} sections
                   </span>
                 ) : null}
+                {meta ? <ShareMenu title={`${meta.title} — ${COURSE.title}`} /> : null}
                 <CompleteButton day={dayNumber} done={done} />
               </div>
             ) : null}
@@ -179,11 +181,11 @@ export default function LessonPage({ day }) {
               <span className="kicker">Lesson not found</span>
               <h1>That lesson isn't available yet.</h1>
               <p>New lessons are published on LinkedIn first, then added here.</p>
-              <Link className="btn btn-primary" to="/learning-path">Browse the course</Link>
+              <Link className="btn btn-primary" to={COURSE_PATH}>Browse the course</Link>
             </section>
           ) : null}
 
-          {status === "structured" && structured ? <StructuredLesson lesson={structured} /> : null}
+          {status === "structured" && structured ? (structured.layout === "article" ? <ArticleLesson lesson={structured} /> : <StructuredLesson lesson={structured} />) : null}
 
           {status === "ready" ? (
             <div className="lesson-body">

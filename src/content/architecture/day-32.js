@@ -1,6 +1,7 @@
 // Day 32 · Serverless pays per run, not per idle hour.
 // Based on the "Serverless and edge computing" slides, written up in our own words.
-import { makeLesson, N, E, scene, step, q } from "./_kit.js";
+import { N, E, scene, step, q } from "./_kit.js";
+import { makeArticle } from "./_article.js";
 
 const fn = scene({
   label: "One copy runs for each upload",
@@ -23,7 +24,7 @@ const steps = [
   step("upload", "fn", "The trade: a cold start", "After a quiet spell the first run starts slower, because the platform must start a fresh copy. That is a cold start.", { fail: ["fn"] }),
 ];
 
-export default makeLesson({
+export default makeArticle({
   day: 32,
   week: 5,
   title: "Serverless pays per run, not per idle hour",

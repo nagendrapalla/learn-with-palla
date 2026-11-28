@@ -1,6 +1,7 @@
 // Day 29 · Every service adds a call that can fail.
 // Based on the "Microservices and their real costs" slides, written up in our own words.
-import { makeLesson, N, E, scene, step, q } from "./_kit.js";
+import { N, E, scene, step, q } from "./_kit.js";
+import { makeArticle } from "./_article.js";
 
 const calls = scene({
   label: "Checkout, Billing and Inventory",
@@ -24,7 +25,7 @@ const steps = [
   step("trace", "billing", "One request ID everywhere", "Every service logs the same request ID, so a slow service is easy to find. A tracing tool such as OpenTelemetry follows one request across services."),
 ];
 
-export default makeLesson({
+export default makeArticle({
   day: 29,
   week: 5,
   title: "Every service adds a call that can fail",

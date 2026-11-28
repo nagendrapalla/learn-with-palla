@@ -1,6 +1,7 @@
 // Day 24 · A test you have never seen fail has not proved anything.
 // Based on the "TDD: red, green, refactor" carousel, written up in our own words.
-import { makeLesson, N, E, scene, step, q } from "./_kit.js";
+import { N, E, scene, step, q } from "./_kit.js";
+import { makeArticle } from "./_article.js";
 
 const loop = scene({
   label: "Red, green, refactor",
@@ -23,7 +24,7 @@ const steps = [
   step("next", "red", "Then start again", "Each loop covers one small behaviour, so every failure is easy to trace."),
 ];
 
-export default makeLesson({
+export default makeArticle({
   day: 24,
   week: 4,
   title: "A test you have never seen fail has not proved anything",

@@ -1,6 +1,7 @@
 // Day 4 · Estimate in ranges, and say what the range depends on.
 // Based on the "Project estimation" carousel, written up in our own words.
-import { makeLesson, N, E, scene, step, q } from "./_kit.js";
+import { N, E, scene, step, q } from "./_kit.js";
+import { makeArticle } from "./_article.js";
 
 const loop = scene({
   label: "Estimate, measure, refine",
@@ -23,7 +24,7 @@ const steps = [
   step("better", "estimate", "Better results with every cycle", "The next estimate starts from what the last one taught, and the business learns to trust the range."),
 ];
 
-export default makeLesson({
+export default makeArticle({
   day: 4,
   week: 1,
   title: "Estimate in ranges, and say what the range depends on",

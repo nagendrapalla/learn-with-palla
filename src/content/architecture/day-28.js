@@ -1,6 +1,7 @@
 // Day 28 · Split the code, not the deployment.
 // Based on the "The modular monolith" slides, written up in our own words.
-import { makeLesson, N, E, scene, step, q } from "./_kit.js";
+import { N, E, scene, step, q } from "./_kit.js";
+import { makeArticle } from "./_article.js";
 
 const walls = scene({
   label: "One app, walls inside",
@@ -23,7 +24,7 @@ const steps = [
   step("check", "orders", "A reach past the wall fails the build", "If someone in Orders reads the invoices table anyway, the build fails. The change stays inside Billing, and the wall is checked at build time.", { fail: ["orders"] }),
 ];
 
-export default makeLesson({
+export default makeArticle({
   day: 28,
   week: 5,
   title: "Split the code, not the deployment",

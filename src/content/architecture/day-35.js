@@ -1,6 +1,7 @@
 // Day 35 · A cache is a copy, and copies go stale.
 // Based on the "Caching strategies" slides, written up in our own words.
-import { makeLesson, N, E, scene, step, q } from "./_kit.js";
+import { N, E, scene, step, q } from "./_kit.js";
+import { makeArticle } from "./_article.js";
 
 const cache = scene({
   label: "A cache in front of the database",
@@ -23,7 +24,7 @@ const steps = [
   step("admin", "cache", "Delete on change, with a TTL as a safety net", "When the Admin saves, the copy is deleted, and the next visit reloads the new price. A TTL makes sure an old copy cannot stay forever."),
 ];
 
-export default makeLesson({
+export default makeArticle({
   day: 35,
   week: 6,
   title: "A cache is a copy, and copies go stale",

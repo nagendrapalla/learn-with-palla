@@ -1,14 +1,14 @@
 import { useEffect, useState } from "react";
 import { Link, NavLink, useLocation } from "react-router-dom";
 import { Icon } from "./Icons.jsx";
-import { COURSE, lessonPath, newsletterUrl, upcomingCourses } from "../lib/curriculum.js";
+import { COURSE, COURSE_PATH, lessonPath, newsletterUrl, upcomingCourses } from "../lib/curriculum.js";
 import { useProgress } from "../lib/progress.js";
 import { toggleTheme, useTheme } from "../lib/theme.js";
 
 const navigation = [
   { to: "/", label: "Home" },
   { to: "/courses", label: "Courses" },
-  { to: "/learning-path", label: "Curriculum" },
+  { to: COURSE_PATH, label: "Curriculum" },
   { to: "/about", label: "About" },
 ];
 
@@ -103,12 +103,12 @@ export function Footer() {
           <h2>Explore</h2>
           <Link to="/">Home</Link>
           <Link to="/courses">All courses</Link>
-          <Link to="/learning-path">Curriculum</Link>
+          <Link to={COURSE_PATH}>Curriculum</Link>
           <Link to="/about">About</Link>
         </nav>
         <nav aria-label="Courses">
           <h2>Courses</h2>
-          <Link to="/learning-path">{COURSE.title}</Link>
+          <Link to={COURSE_PATH}>{COURSE.title}</Link>
           {upcomingCourses.map((course) => (
             <span className="footer-soon" key={course.slug}>
               {course.title} <em>Soon</em>

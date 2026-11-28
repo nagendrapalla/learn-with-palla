@@ -1,6 +1,7 @@
 // Day 16 · One word can mean different things in different parts of the business.
 // Based on the "Bounded contexts" carousel, written up in our own words.
-import { makeLesson, N, E, scene, step, q } from "./_kit.js";
+import { N, E, scene, step, q } from "./_kit.js";
+import { makeArticle } from "./_article.js";
 
 const contexts = scene({
   label: "Three contexts, one ID",
@@ -23,7 +24,7 @@ const steps = [
   step("id", "billing", "Billing changes its model", "It adds payment fields and changes a rule. Sales and Support carry on, because they never shared the class. Each team changes its own model without asking the others.", { dir: "reverse" }),
 ];
 
-export default makeLesson({
+export default makeArticle({
   day: 16,
   week: 3,
   title: "One word can mean different things in different parts of the business",

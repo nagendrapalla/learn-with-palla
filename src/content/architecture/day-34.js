@@ -1,6 +1,7 @@
 // Day 34 · When the link breaks, you pick: correct or available.
 // Based on the "Consistency, CAP and PACELC" slides, written up in our own words.
-import { makeLesson, N, E, scene, step, q } from "./_kit.js";
+import { N, E, scene, step, q } from "./_kit.js";
+import { makeArticle } from "./_article.js";
 
 const regions = scene({
   label: "Two regions, one kettle, one broken link",
@@ -24,7 +25,7 @@ const steps = [
   step("b", "page", "The product page stays available", "It keeps answering from its own region. An old count costs little. When the link returns, stock says 0 in both."),
 ];
 
-export default makeLesson({
+export default makeArticle({
   day: 34,
   week: 6,
   title: "When the link breaks, you pick: correct or available",

@@ -1,7 +1,7 @@
 import { useEffect, useState } from "react";
 import { Link } from "react-router-dom";
 import { Icon } from "./Icons.jsx";
-import { COURSE, TOTAL_DAYS, lessonPath, newsletterUrl, publishedCount, weeks } from "../lib/curriculum.js";
+import { COURSE, COURSE_PATH, TOTAL_DAYS, lessonPath, newsletterUrl, publishedCount, weeks } from "../lib/curriculum.js";
 import { useProgress } from "../lib/progress.js";
 
 export function ProgressBar({ percent, label }) {
@@ -41,7 +41,7 @@ export function CourseCard() {
   const progress = useProgress();
   return (
     <article className="course-card">
-      <Link className="course-card-art" to="/learning-path" tabIndex={-1} aria-hidden="true">
+      <Link className="course-card-art" to={COURSE_PATH} tabIndex={-1} aria-hidden="true">
         <CourseArt />
       </Link>
       <div className="course-card-body">
@@ -52,7 +52,7 @@ export function CourseCard() {
             <span className="live-status"><i aria-hidden="true" /> Available now</span>
           </div>
           <h3>
-            <Link to="/learning-path">{COURSE.title}</Link>
+            <Link to={COURSE_PATH}>{COURSE.title}</Link>
           </h3>
           <p className="course-card-by">By {COURSE.author}</p>
           <p className="course-card-desc">{COURSE.description}</p>
@@ -76,7 +76,7 @@ export function CourseCard() {
             <Link className="btn btn-primary" to={lessonPath(progress.resume)}>
               {progress.started ? "Continue learning" : "Start learning free"} <Icon name="arrow" />
             </Link>
-            <Link className="text-link" to="/learning-path">View curriculum</Link>
+            <Link className="text-link" to={COURSE_PATH}>View curriculum</Link>
           </div>
         </div>
       </div>

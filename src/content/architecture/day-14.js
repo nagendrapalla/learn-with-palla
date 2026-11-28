@@ -1,6 +1,7 @@
 // Day 14 · Your system ends up shaped like your teams.
 // Based on the "Conway's law and team topologies" carousel, written up in our own words.
-import { makeLesson, N, E, scene, step, q } from "./_kit.js";
+import { N, E, scene, step, q } from "./_kit.js";
+import { makeArticle } from "./_article.js";
 
 const gate = scene({
   label: "A gate at the end",
@@ -22,7 +23,7 @@ const steps = [
   step("risk", "dev", "The fix: change the teams", "Two developers moved to sit with risk and compliance. Reviews became weekly, and the gate stopped being a gate."),
 ];
 
-export default makeLesson({
+export default makeArticle({
   day: 14,
   week: 2,
   title: "Your system ends up shaped like your teams",

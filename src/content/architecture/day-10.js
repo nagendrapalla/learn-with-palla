@@ -1,6 +1,7 @@
 // Day 10 · Turn "the system shall be fast" into something you can measure.
 // Based on the "Turn fast into numbers" carousel, written up in our own words.
-import { makeLesson, N, E, scene, step, q } from "./_kit.js";
+import { N, E, scene, step, q } from "./_kit.js";
+import { makeArticle } from "./_article.js";
 
 const measure = scene({
   label: "From “fast” to a number",
@@ -22,7 +23,7 @@ const steps = [
   step("test", "dash", "Measure after release", "A target nobody measures after release stays an opinion. A dashboard shows whether the page meets the number."),
 ];
 
-export default makeLesson({
+export default makeArticle({
   day: 10,
   week: 2,
   title: "Turn “the system shall be fast” into something you can measure",

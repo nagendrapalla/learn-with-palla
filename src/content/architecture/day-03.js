@@ -1,6 +1,7 @@
 // Day 3 · Agile changes when you design, not whether you design.
 // Based on the "Software development methodologies" carousel, written up in our own words.
-import { makeLesson, N, E, scene, step, q } from "./_kit.js";
+import { N, E, scene, step, q } from "./_kit.js";
+import { makeArticle } from "./_article.js";
 
 const cycle = scene({
   label: "One Agile iteration",
@@ -23,7 +24,7 @@ const steps = [
   step("feedback", "plan", "Feed it into the next plan", "What was learned goes straight into the next iteration. Agile plans for the next step, then learns.", { fail: [] }),
 ];
 
-export default makeLesson({
+export default makeArticle({
   day: 3,
   week: 1,
   title: "Agile changes when you design, not whether you design",

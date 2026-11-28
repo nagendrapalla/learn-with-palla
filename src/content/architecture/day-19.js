@@ -1,6 +1,7 @@
 // Day 19 · Not every object deserves an ID.
 // Based on the "Entities, value objects and aggregates" carousel, written up in our own words.
-import { makeLesson, N, E, scene, step, q } from "./_kit.js";
+import { N, E, scene, step, q } from "./_kit.js";
+import { makeArticle } from "./_article.js";
 
 const model = scene({
   label: "An order, modelled three ways",
@@ -22,7 +23,7 @@ const steps = [
   step("order", "lines", "Aggregate: one unit of change", "The order is the root and its line items live inside it. Outside code talks only to the root, so its rules are always checked in one place."),
 ];
 
-export default makeLesson({
+export default makeArticle({
   day: 19,
   week: 3,
   title: "Not every object deserves an ID",

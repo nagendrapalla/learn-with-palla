@@ -1,6 +1,7 @@
 // Day 12 · Write down why, not only what.
 // Based on the "Architecture decision records" carousel, written up in our own words.
-import { makeLesson, N, E, scene, step, q } from "./_kit.js";
+import { N, E, scene, step, q } from "./_kit.js";
+import { makeArticle } from "./_article.js";
 
 const queueScene = scene({
   label: "Orders, a queue and Email",
@@ -22,7 +23,7 @@ const steps = [
   step("adr", "queue", "A new developer reads the record first", "Without it, they see a queue that looks like overkill and remove it, and confirmations are lost the next time Email fails. The ADR says why it is there.", { noPacket: false }),
 ];
 
-export default makeLesson({
+export default makeArticle({
   day: 12,
   week: 2,
   title: "Write down why, not only what",

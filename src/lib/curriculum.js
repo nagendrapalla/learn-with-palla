@@ -6,6 +6,7 @@ export const newsletterUrl =
 export const TOTAL_DAYS = 60;
 
 export const COURSE = {
+  slug: "software-architecture",
   title: "60 Days of Software Architecture",
   category: "Architecture",
   author: "Nagendra Palla",
@@ -13,6 +14,19 @@ export const COURSE = {
     "Learn to make better decisions about the systems you build, from architecture fundamentals to distributed systems, one short story at a time.",
   tags: ["Beginner friendly", "Story-led lessons", "Free"],
 };
+
+// URL structure: /<course-name>/<page-title>, for example /software-architecture/think-like-a-software-architect.
+export const COURSE_PATH = `/${COURSE.slug}`;
+
+export function slugify(text) {
+  return text
+    .toLowerCase()
+    .normalize("NFKD")
+    .replace(/[\u0300-\u036f]/g, "")
+    .replace(/['\u2019"\u201c\u201d]/g, "")
+    .replace(/[^a-z0-9]+/g, "-")
+    .replace(/^-+|-+$/g, "");
+}
 
 export const weeks = curriculum.map((week) => {
   const [name, range] = week.label.split(" · ");
@@ -28,6 +42,7 @@ export const weeks = curriculum.map((week) => {
 export const lessons = weeks.flatMap((week) =>
   week.published.map((lesson) => ({
     ...lesson,
+    slug: slugify(lesson.title),
     week: week.name,
     weekTitle: week.title,
   })),
@@ -36,7 +51,26 @@ export const lessons = weeks.flatMap((week) =>
 export const publishedCount = lessons.length;
 export const lessonByDay = new Map(lessons.map((lesson) => [lesson.day, lesson]));
 
-export const lessonPath = (day) => `/day-${String(day).padStart(2, "0")}.html`;
+export const lessonBySlug = new Map(lessons.map((lesson) => [lesson.slug, lesson]));
+
+// Link to a lesson. An unpublished day falls back to the course page.
+export const lessonPath = (day) => {
+  const lesson = lessonByDay.get(Number(day));
+  return lesson ? `${COURSE_PATH}/${lesson.slug}` : COURSE_PATH;
+};
+
+// The lesson open at a URL path, or null.
+export function lessonFromPath(pathname) {
+  const match = pathname.match(new RegExp(`^${COURSE_PATH}/([^/]+)/?$`));
+  return match ? lessonBySlug.get(match[1]) || null : null;
+}
+
+// Old URLs: /day-01.html and /learning-path. They redirect to the new structure.
+export function legacyTarget(pathname) {
+  if (/^\/learning-path\/?$/.test(pathname)) return COURSE_PATH;
+  const day = pathname.match(/^\/day-(\d+)\.html$/);
+  return day ? lessonPath(Number(day[1])) : null;
+}
 
 export function searchLessons(query) {
   const terms = query.toLowerCase().split(/\s+/).filter(Boolean);

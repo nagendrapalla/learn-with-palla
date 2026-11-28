@@ -1,3 +1,4 @@
+import { trackEvent } from "./analytics.js";
 import { useMemo, useSyncExternalStore } from "react";
 import { lessons } from "./curriculum.js";
 
@@ -57,6 +58,7 @@ function subscribe(listener) {
 }
 
 export function toggleComplete(day) {
+  if (!state.completed.includes(day)) trackEvent("lesson_complete", { lesson_day: day, course: "software-architecture" });
   const completed = state.completed.includes(day)
     ? state.completed.filter((item) => item !== day)
     : [...state.completed, day];
@@ -66,6 +68,7 @@ export function toggleComplete(day) {
 export function setComplete(day, value) {
   const has = state.completed.includes(day);
   if (value === has) return;
+  if (value) trackEvent("lesson_complete", { lesson_day: day, course: "software-architecture" });
   write({ ...state, completed: value ? [...state.completed, day] : state.completed.filter((item) => item !== day) });
 }
 

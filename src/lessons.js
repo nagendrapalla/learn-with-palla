@@ -1,3 +1,5 @@
+import { COURSE_PATH } from "./lib/curriculum.js";
+
 const lessonFiles = import.meta.glob("./content/lessons/day-*.html", {
   import: "default",
   query: "?raw",
@@ -37,7 +39,7 @@ export async function getLesson(day) {
   content.querySelectorAll('a[href^="index.html"]').forEach((link) => {
     link.setAttribute(
       "href",
-      link.getAttribute("href").replace("index.html", "/learning-path"),
+      link.getAttribute("href").replace("index.html", COURSE_PATH),
     );
   });
 

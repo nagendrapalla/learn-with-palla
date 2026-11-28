@@ -1,6 +1,7 @@
 // Day 7 · Every risk gets one of four answers.
 // Based on the "Software risk management" carousel, written up in our own words.
-import { makeLesson, N, E, scene, step, q } from "./_kit.js";
+import { N, E, scene, step, q } from "./_kit.js";
+import { makeArticle } from "./_article.js";
 
 const answers = scene({
   label: "Four answers to a risk",
@@ -24,7 +25,7 @@ const steps = [
   step("risk", "accept", "Accept: decide on purpose", "You started later, so you may not be first to market. You decide a better, unrushed product is worth it. Acceptance should come after analysis, not from ignoring the risk."),
 ];
 
-export default makeLesson({
+export default makeArticle({
   day: 7,
   week: 1,
   title: "Every risk gets one of four answers",

@@ -1,4 +1,5 @@
 import { useLesson } from "../context.js";
+import { trackEvent } from "../../lib/analytics.js";
 import { lessonActions, useLessonState } from "../lessonState.js";
 
 const GROUPS = [
@@ -68,7 +69,7 @@ export function KnowledgeAssessment() {
         </div>
       ) : (
         <div className="eng-row-actions">
-          <button type="button" className="eng-btn" disabled={answered < all.length} onClick={() => lessonActions.submitQuiz(day)}>Submit answers</button>
+          <button type="button" className="eng-btn" disabled={answered < all.length} onClick={() => { trackEvent("quiz_submit", { lesson_day: day, score: correct, total: all.length }); lessonActions.submitQuiz(day); }}>Submit answers</button>
           {answered < all.length ? <span className="eng-note">Answer every question to submit.</span> : null}
         </div>
       )}
