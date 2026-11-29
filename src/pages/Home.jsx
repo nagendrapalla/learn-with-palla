@@ -127,10 +127,18 @@ export default function Home() {
       <section className="lp-stats-wrap" aria-label="At a glance">
         <div className="container">
           <ul className="lp-stats">
-            <li><b>{totals.courses}</b><span>courses</span></li>
-            <li><b>{totals.lessons}</b><span>lessons planned</span></li>
-            <li><b>{totals.projects}</b><span>projects to keep</span></li>
-            <li><b>80%</b><span>hands-on practice</span></li>
+            {[
+              ["layers", totals.courses, "courses"],
+              ["book", totals.lessons, "lessons planned"],
+              ["check", totals.projects, "projects to keep"],
+              ["target", "80%", "hands-on practice"],
+            ].map(([icon, value, label]) => (
+              <li key={label}>
+                <span className="lp-stat-icon" aria-hidden="true"><Icon name={icon} /></span>
+                <b>{value}</b>
+                <span className="lp-stat-label">{label}</span>
+              </li>
+            ))}
           </ul>
         </div>
       </section>

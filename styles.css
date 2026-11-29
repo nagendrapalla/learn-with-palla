@@ -980,3 +980,14 @@ a.tile:hover .tile-status:not(.is-done) { color: var(--accent); }
 .lp-stats-wrap { padding-bottom: 36px; background: linear-gradient(to bottom, transparent 44px, var(--bg) 44px); }
 .lp-white { border-top: 1px solid var(--line); }
 .lp-stats-wrap + .lp-white { padding-top: 36px; }
+
+/* The numbers strip: each figure centred under its own icon. No line between this strip and the tools and skills section. */
+.lp-stats li { justify-items: center; align-content: start; gap: 6px; padding: 24px 16px 22px; text-align: center; }
+.lp-stats li b, .lp-stats li:nth-child(n) b { color: var(--ink); font-size: clamp(2rem, 3.4vw, 2.7rem); line-height: 1; }
+.lp-stat-icon { display: grid; place-items: center; width: 44px; height: 44px; margin-bottom: 4px; border-radius: 50%; background: color-mix(in srgb, var(--amber) 22%, var(--surface)); color: var(--accent); }
+.lp-stat-icon svg { width: 22px; height: 22px; }
+.lp-stats li > .lp-stat-label { color: var(--muted); font-size: 0.92rem; font-weight: 500; }
+:root[data-theme="dark"] .lp-stat-icon { color: var(--amber); }
+.lp-white { border-top: 0; }
+.lp-stats-wrap { padding-bottom: 12px; }
+.lp-stats-wrap + .lp-white { padding-top: 24px; }
