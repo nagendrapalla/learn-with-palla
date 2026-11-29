@@ -3,6 +3,7 @@
 //   - every address in scripts/architecture-urls.json is a real page in dist/ and listed in sitemap.xml
 //   - every old redirect is still in dist/_redirects
 //   - the Python course, which is open, is in the sitemap
+//   - the size of dist/ against the budget in docs/PLATFORM_PLAN.md section 5: the number of files, and the largest file
 // Run with: node scripts/check-site.mjs   (exit code 1 when something is wrong)
 
 import fs from "node:fs";
@@ -33,6 +34,28 @@ if (sitemap) {
   if (!listed.has("/python")) problems.push("/python: the open Python course is not in sitemap.xml");
   if (python.length < 200) problems.push(`/python: only ${python.length} Python pages are in sitemap.xml`);
 }
+
+// Size budget (Cloudflare's free plan allows 20,000 files per version and 25 MiB per file).
+const FILE_WARN = 12000; // start the move to AWS (docs/PLATFORM_PLAN.md, W10)
+const FILE_FAIL = 18000;
+const BIGGEST_FAIL = 20 * 1024 * 1024;
+let fileCount = 0;
+let biggest = { size: 0, file: "" };
+(function walk(dir) {
+  for (const entry of fs.readdirSync(dir, { withFileTypes: true })) {
+    const full = path.join(dir, entry.name);
+    if (entry.isDirectory()) walk(full);
+    else {
+      fileCount += 1;
+      const { size } = fs.statSync(full);
+      if (size > biggest.size) biggest = { size, file: path.relative(dist, full) };
+    }
+  }
+})(dist);
+console.log(`Build size: ${fileCount} files (warn at ${FILE_WARN}, fail at ${FILE_FAIL}); largest is ${biggest.file}, ${(biggest.size / 1048576).toFixed(1)} MiB.`);
+if (fileCount >= FILE_FAIL) problems.push(`dist/ has ${fileCount} files, over the budget of ${FILE_FAIL}. The Cloudflare free plan stops at 20,000. Finish the move to AWS (W10) or cut files.`);
+else if (fileCount >= FILE_WARN) console.warn(`Warning: dist/ has ${fileCount} files. At ${FILE_WARN} the plan says to start the move to AWS (docs/PLATFORM_PLAN.md, W10).`);
+if (biggest.size >= BIGGEST_FAIL) problems.push(`${biggest.file} is ${(biggest.size / 1048576).toFixed(1)} MiB, over the budget of 20 MiB (the host allows 25 MiB).`);
 
 console.log(`Site check: ${manifest.pages.length} pages and ${manifest.redirects.length} redirects checked, ${problems.length} ${problems.length === 1 ? "problem" : "problems"}.`);
 problems.forEach((problem) => console.error(`  - ${problem}`));

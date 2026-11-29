@@ -1,5 +1,5 @@
 {
-  "_about": "The one list of courses on the site. Adding a course means adding an entry here and its outline in src/data/courses/<slug>.json. Status is one of: live (open), soon (has pages and a roadmap, not open yet), announced (named on the site, no pages yet). Counts live in catalogue-index.json, which `npm run catalogue` writes.",
+  "_about": "The one list of courses on the site. Adding a course means adding an entry here and its outline in src/data/courses/<slug>.json. Status is one of: live (open), soon (has pages and a roadmap, not open yet), announced (named on the site, no pages yet). Counts live in catalogue-index.json, which `npm run catalogue` writes. The cards setting is \"page\" for a course whose every page has its own social card, and left out for the usual one card per module.",
   "courses": [
     {
       "slug": "software-architecture",
@@ -20,7 +20,8 @@
       "groupLabel": "Chapter",
       "totalLessons": 60,
       "workload": "PT13M per lesson",
-      "contentDir": "architecture"
+      "contentDir": "architecture",
+      "cards": "page"
     },
     {
       "slug": "python",
