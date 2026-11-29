@@ -8,7 +8,7 @@
 // scripts/hosting.mjs turns this file into what each host reads:
 //   Cloudflare (today)  dist/_headers, written on every `npm run build`. wrangler.jsonc carries the two address
 //                       rules, and dist/_redirects the redirects.
-//   AWS (for the move)  `npm run hosting:aws` writes the CloudFront pieces. See docs/PLATFORM_PLAN.md, W10.
+//   AWS (for the move)  `npm run hosting:aws` writes the CloudFront pieces. See docs/archive/PLATFORM_PLAN.md, W10.
 // scripts/smoke-test.mjs checks a running host against this file, so any host can be proved to match.
 //
 // The site is static: no workers, WebAssembly, iframes or eval. The only third parties are Google Fonts and

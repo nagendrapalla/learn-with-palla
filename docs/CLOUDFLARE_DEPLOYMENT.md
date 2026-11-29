@@ -1,6 +1,6 @@
 # Deploying to Cloudflare
 
-Learn With Palla is a static site: React 19 and Vite 6, built with npm, no backend. Cloudflare builds it from GitHub (**Workers Builds**) and serves the built files from its global network over HTTPS, as a Worker with static assets. There is no Worker code, no GitHub Actions workflow and no API token to manage.
+Learn With Palla is a static site: React 19 and Vite 6, built with npm, no backend. Cloudflare builds it from GitHub (**Workers Builds**) and serves the built files from its global network over HTTPS, as a Worker with static assets. There is no Worker code, no GitHub Actions workflow and no API token to manage. Login and a backend with a database are planned for later.
 
 > Cloudflare also offers **Cloudflare Pages**, which works the same way for this site. The repository's `_headers` and `_redirects` files work on both. This guide covers Workers because that is what the project uses (`wrangler.jsonc`). A note at the end lists what differs on Pages.
 
@@ -155,7 +155,6 @@ The policy was written for how this site actually works. It has no workers, WebA
 
 If something is blocked, the browser console says which directive refused it.
 
-**If you switch on Tag Manager** (`VITE_GTM_ID`), its tags can run inline scripts and load more hosts, so `script-src` will need `'unsafe-inline'` or nonces, and you must add the hosts your tags use. Test in Tag Manager's preview mode before publishing.
 
 **If you add an in-browser code editor later**, revisit the policy first. Editors that use Web Workers need `worker-src 'self' blob:`, WebAssembly runtimes need `'wasm-unsafe-eval'` in `script-src`, and runtimes loaded from a CDN need that host in `script-src` and `connect-src`. Running code in the browser protects the server, not the visitor's page: treat it as untrusted code and run it in a sandboxed frame or worker with the narrowest policy that works. The browser is not a secure server-side sandbox.
 
@@ -235,7 +234,7 @@ Or fix it in git: `git revert <bad commit>` on `main` and push, which deploys th
 | Unknown addresses return 200 instead of 404 | `not_found_handling` is `single-page-application` or a catch-all redirect was added. Use `404-page` and remove the rule. |
 | `/about` redirects to `/about/` | `html_handling` is the default. Set `drop-trailing-slash`. |
 | A page returns 404 | The page is not in `src/lib/seoRoutes.js`, so no file was built for it. Add it and redeploy. |
-| Blank page or missing fonts or analytics | A Content Security Policy violation. Read the console message, then change `hosting/rules.mjs`. |
+| Blank page or missing fonts | A Content Security Policy violation. Read the console message, then change `hosting/rules.mjs`. |
 | Headers are not applied | `dist/_headers` is written by the build from `hosting/rules.mjs`. Check it exists after `npm run build`. It may have at most 100 rules and 2000 characters per line. |
 | Old content after deploying | HTML is always revalidated. Hard refresh, and check that the build you expect is the production one. |
 | Analytics shows nothing | Tracking starts only after a visitor clicks **Accept** on the cookie banner, and never runs on `localhost` or in development. Click Accept first, then browse. Ad blockers also hide it. |

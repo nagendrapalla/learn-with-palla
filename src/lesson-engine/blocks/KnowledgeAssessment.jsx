@@ -1,5 +1,5 @@
-import { useLesson } from "../context.js";
 import { trackEvent } from "../../lib/analytics.js";
+import { useLesson } from "../context.js";
 import { lessonActions, useLessonState } from "../lessonState.js";
 
 const GROUPS = [

@@ -8,9 +8,9 @@ import { DEFAULT_COURSE, LIVE_COURSES, cardKey, getCourseMeta, lessonPath, share
 
 export const SITE = {
   name: "Learn With Palla",
-  tagline: "Learn software and AI, free",
+  tagline: "Become a data analyst, free",
   description:
-    "Free courses in programming, software architecture and AI engineering. Short lessons, hands-on practice and projects. No account, no cost.",
+    "Free, hands-on courses for the data analyst role: Excel, SQL, Python, Power BI and AI-assisted analytics. About 80% practice, 20% theory. Free for life.",
   logo: "/brand/learn-with-palla-icon.png",
   image: "/og/home.jpg",
   imageSize: [1200, 630],
@@ -169,15 +169,15 @@ export const homeSeo = () => ({
 });
 
 export const coursesSeo = () => ({
-  title: titled("Free software and AI courses"),
-  description: "Browse free courses in programming, software architecture and AI engineering, from first steps to production systems. No account, no cost.",
+  title: titled("Data analyst courses"),
+  description: "Free, hands-on courses for the data analyst role: Excel, SQL, Python, Power BI and AI-assisted analytics. About 80% practice. Free for life.",
   path: "/courses",
   image: ogImage("courses"),
   jsonLd: [
     {
       "@context": "https://schema.org",
       "@type": "CollectionPage",
-      name: "Free software engineering courses",
+      name: "Data analyst courses",
       url: absoluteUrl("/courses"),
       isPartOf: { "@type": "WebSite", name: SITE.name, url: absoluteUrl("/") },
       mainEntity: { "@type": "ItemList", itemListElement: LIVE_COURSES.map((course, index) => ({ "@type": "ListItem", position: index + 1, url: absoluteUrl(course.path), name: course.title })) },
@@ -210,7 +210,7 @@ export const courseSeo = (course) => ({
 
 export const aboutSeo = () => ({
   title: titled("About me"),
-  description: "Meet Nagendra Palla, the author of Learn With Palla: free courses in software and AI, how they are made, and how to chat on WhatsApp.",
+  description: "Meet Nagendra Palla, the author of Learn With Palla: free courses for the data analyst role, how they are made, and how to chat on WhatsApp.",
   path: "/about",
   image: ogImage("about"),
   jsonLd: [

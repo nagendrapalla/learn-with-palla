@@ -1,0 +1,329 @@
+{
+  "start": {
+    "id": "start",
+    "title": "Start here",
+    "items": [
+      {
+        "id": "setup",
+        "kind": "setup",
+        "number": 0,
+        "title": "Before you start: tools, datasets and how the course works",
+        "topic": "What you install, the practice datasets and the weekly rhythm",
+        "published": false
+      }
+    ]
+  },
+  "levels": [
+    {
+      "id": "ai",
+      "name": "Level 1: Generative AI, prompting and validation",
+      "short": "AI",
+      "objective": "Understand what AI can and cannot do, prompt it well, and prove every result before you use it.",
+      "completion": [
+        "Explain what language models can and cannot do with data",
+        "Write, test and version prompts for analysis tasks",
+        "Validate AI-produced analysis against trusted numbers and sign it off"
+      ],
+      "modules": [
+        {
+          "id": "m13",
+          "number": 1,
+          "title": "Generative AI and LLM Fundamentals",
+          "summary": "What language models are, why they hallucinate, and how to use them safely. Taught once here and in the Foundation courses, and not repeated later.",
+          "topicCount": 6,
+          "projectCount": 1,
+          "plannedLessons": 6,
+          "projects": [
+            "An analyst's guide to AI limits"
+          ],
+          "items": [
+            {
+              "id": "m13-overview",
+              "kind": "overview",
+              "title": "Module 1: Generative AI and LLM Fundamentals",
+              "topic": "What language models are, why they hallucinate, and how to use them safely. Taught once here and in the Foundation courses, and not repeated later.",
+              "published": false
+            },
+            {
+              "id": "m13-the-map-ai-ml-deep-learning-and-generati",
+              "kind": "lesson",
+              "number": 1,
+              "title": "The map: AI, ML, deep learning and generative AI",
+              "topic": "Generative AI and LLM Fundamentals",
+              "published": false
+            },
+            {
+              "id": "m13-tokens-and-context-windows",
+              "kind": "lesson",
+              "number": 2,
+              "title": "Tokens and context windows",
+              "topic": "Generative AI and LLM Fundamentals",
+              "published": false
+            },
+            {
+              "id": "m13-training-inference-and-fine-tuning-conce",
+              "kind": "lesson",
+              "number": 3,
+              "title": "Training, inference and fine-tuning (concepts)",
+              "topic": "Generative AI and LLM Fundamentals",
+              "published": false
+            },
+            {
+              "id": "m13-hallucinations-and-limits-in-data-work",
+              "kind": "lesson",
+              "number": 4,
+              "title": "Hallucinations and limits in data work",
+              "topic": "Generative AI and LLM Fundamentals",
+              "published": false
+            },
+            {
+              "id": "m13-multimodal-ai",
+              "kind": "lesson",
+              "number": 5,
+              "title": "Multimodal AI",
+              "topic": "Generative AI and LLM Fundamentals",
+              "published": false
+            },
+            {
+              "id": "m13-ai-security-privacy-and-responsible-use",
+              "kind": "lesson",
+              "number": 6,
+              "title": "AI security, privacy and responsible use for analysts",
+              "topic": "Generative AI and LLM Fundamentals",
+              "published": false
+            },
+            {
+              "id": "m13-project-an-analyst-s-guide-to-ai-limits",
+              "kind": "project",
+              "number": 7,
+              "title": "Project: An analyst's guide to AI limits",
+              "topic": "An analyst's guide to AI limits",
+              "published": false
+            },
+            {
+              "id": "m13-review",
+              "kind": "review",
+              "title": "Module 1 review",
+              "topic": "Check what you learned in Module 1",
+              "published": false
+            },
+            {
+              "id": "m13-interview",
+              "kind": "interview",
+              "title": "Module 1 interview questions",
+              "topic": "Interview questions on generative ai and llm fundamentals",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m14",
+          "number": 2,
+          "title": "Prompt Engineering and AI-Assisted Workflows",
+          "summary": "Write, test and validate prompts for analyst tasks. Taught once here and in the Foundation courses.",
+          "topicCount": 7,
+          "projectCount": 1,
+          "plannedLessons": 7,
+          "projects": [
+            "A prompt pack for analysts"
+          ],
+          "items": [
+            {
+              "id": "m14-overview",
+              "kind": "overview",
+              "title": "Module 2: Prompt Engineering and AI-Assisted Workflows",
+              "topic": "Write, test and validate prompts for analyst tasks. Taught once here and in the Foundation courses.",
+              "published": false
+            },
+            {
+              "id": "m14-clear-prompts-task-context-constraints-a",
+              "kind": "lesson",
+              "number": 8,
+              "title": "Clear prompts: task, context, constraints and format",
+              "topic": "Prompt Engineering and AI-Assisted Workflows",
+              "published": false
+            },
+            {
+              "id": "m14-zero-shot-few-shot-and-role-prompts",
+              "kind": "lesson",
+              "number": 9,
+              "title": "Zero-shot, few-shot and role prompts",
+              "topic": "Prompt Engineering and AI-Assisted Workflows",
+              "published": false
+            },
+            {
+              "id": "m14-structured-output-and-validating-it",
+              "kind": "lesson",
+              "number": 10,
+              "title": "Structured output and validating it",
+              "topic": "Prompt Engineering and AI-Assisted Workflows",
+              "published": false
+            },
+            {
+              "id": "m14-multi-step-prompts-and-task-decompositio",
+              "kind": "lesson",
+              "number": 11,
+              "title": "Multi-step prompts and task decomposition",
+              "topic": "Prompt Engineering and AI-Assisted Workflows",
+              "published": false
+            },
+            {
+              "id": "m14-context-management",
+              "kind": "lesson",
+              "number": 12,
+              "title": "Context management",
+              "topic": "Prompt Engineering and AI-Assisted Workflows",
+              "published": false
+            },
+            {
+              "id": "m14-testing-and-versioning-prompts",
+              "kind": "lesson",
+              "number": 13,
+              "title": "Testing and versioning prompts",
+              "topic": "Prompt Engineering and AI-Assisted Workflows",
+              "published": false
+            },
+            {
+              "id": "m14-drafting-and-critiquing-a-data-story-wit",
+              "kind": "lesson",
+              "number": 14,
+              "title": "Drafting and critiquing a data story with AI",
+              "topic": "Prompt Engineering and AI-Assisted Workflows",
+              "published": false
+            },
+            {
+              "id": "m14-project-a-prompt-pack-for-analysts",
+              "kind": "project",
+              "number": 15,
+              "title": "Project: A prompt pack for analysts",
+              "topic": "A prompt pack for analysts",
+              "published": false
+            },
+            {
+              "id": "m14-review",
+              "kind": "review",
+              "title": "Module 2 review",
+              "topic": "Check what you learned in Module 2",
+              "published": false
+            },
+            {
+              "id": "m14-interview",
+              "kind": "interview",
+              "title": "Module 2 interview questions",
+              "topic": "Interview questions on prompt engineering and ai-assisted workflows",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m19",
+          "number": 3,
+          "title": "Validating AI-Generated Analysis",
+          "summary": "A systematic way to check AI-produced queries, numbers and insights before they are used.",
+          "topicCount": 8,
+          "projectCount": 1,
+          "plannedLessons": 8,
+          "projects": [
+            "A validation suite and sign-off template"
+          ],
+          "items": [
+            {
+              "id": "m19-overview",
+              "kind": "overview",
+              "title": "Module 3: Validating AI-Generated Analysis",
+              "topic": "A systematic way to check AI-produced queries, numbers and insights before they are used.",
+              "published": false
+            },
+            {
+              "id": "m19-a-validation-framework-definition-data-m",
+              "kind": "lesson",
+              "number": 16,
+              "title": "A validation framework: definition, data, method, arithmetic and narrative",
+              "topic": "Validating AI-Generated Analysis",
+              "published": false
+            },
+            {
+              "id": "m19-reconciling-to-trusted-totals",
+              "kind": "lesson",
+              "number": 17,
+              "title": "Reconciling to trusted totals",
+              "topic": "Validating AI-Generated Analysis",
+              "published": false
+            },
+            {
+              "id": "m19-invariants-and-sanity-ranges",
+              "kind": "lesson",
+              "number": 18,
+              "title": "Invariants and sanity ranges",
+              "topic": "Validating AI-Generated Analysis",
+              "published": false
+            },
+            {
+              "id": "m19-independent-recomputation-and-comparing",
+              "kind": "lesson",
+              "number": 19,
+              "title": "Independent recomputation and comparing two methods",
+              "topic": "Validating AI-Generated Analysis",
+              "published": false
+            },
+            {
+              "id": "m19-sampling-and-spot-checks",
+              "kind": "lesson",
+              "number": 20,
+              "title": "Sampling and spot checks",
+              "topic": "Validating AI-Generated Analysis",
+              "published": false
+            },
+            {
+              "id": "m19-detecting-plausible-but-wrong-output",
+              "kind": "lesson",
+              "number": 21,
+              "title": "Detecting plausible-but-wrong output",
+              "topic": "Validating AI-Generated Analysis",
+              "published": false
+            },
+            {
+              "id": "m19-validation-test-sets-for-recurring-quest",
+              "kind": "lesson",
+              "number": 22,
+              "title": "Validation test sets for recurring questions",
+              "topic": "Validating AI-Generated Analysis",
+              "published": false
+            },
+            {
+              "id": "m19-documentation-escalation-and-sign-off",
+              "kind": "lesson",
+              "number": 23,
+              "title": "Documentation, escalation and sign-off",
+              "topic": "Validating AI-Generated Analysis",
+              "published": false
+            },
+            {
+              "id": "m19-project-a-validation-suite-and-sign-off",
+              "kind": "project",
+              "number": 24,
+              "title": "Project: A validation suite and sign-off template",
+              "topic": "A validation suite and sign-off template",
+              "published": false
+            },
+            {
+              "id": "m19-review",
+              "kind": "review",
+              "title": "Module 3 review",
+              "topic": "Check what you learned in Module 3",
+              "published": false
+            },
+            {
+              "id": "m19-interview",
+              "kind": "interview",
+              "title": "Module 3 interview questions",
+              "topic": "Interview questions on validating ai-generated analysis",
+              "published": false
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "capstone": []
+}

@@ -2,7 +2,7 @@ import { Link } from "react-router-dom";
 import { Icon } from "../components/Icons.jsx";
 import { ProgressBar } from "../components/Course.jsx";
 import { ShareMenu } from "../components/Share.jsx";
-import { faqSets, lessonPath, newsletterUrl } from "../lib/curriculum.js";
+import { faqSets, lessonPath } from "../lib/curriculum.js";
 import { useProgress } from "../lib/progress.js";
 import { courseSeo } from "../lib/seo.js";
 import { useSeo } from "../lib/useSeo.js";
@@ -35,7 +35,7 @@ const defaultFaq = (course, allOpen) => [
   { q: "What do I need?", a: `A computer running Windows, macOS or Linux, an internet connection for the install, and a text editor. ${course.shortTitle || course.title} and every tool the course uses are free.` },
   ...(course.runtimeCopy?.versionQuestion ? [{ q: course.runtimeCopy.versionQuestion, a: course.runtimeCopy.versionAnswer }] : []),
   ...(!allOpen ? [{ q: "Why are some modules not open yet?", a: "Each lesson is written, and every example in it is run and verified, before it is published. So modules open in order, a level at a time." }] : []),
-  { q: "Is it free? Do I need an account?", a: "It is free, and you do not need an account. Your progress is saved in your own browser. An optional free account syncs it across your devices." },
+  { q: "Is it free? How is my progress saved?", a: "It is free for life. For now your progress is saved in your own browser." },
 ];
 
 const sum = (list, pick) => list.reduce((total, item) => total + pick(item), 0);
@@ -47,6 +47,21 @@ function Stat({ value, label }) {
       <span>{label}</span>
     </li>
   );
+}
+
+const KIND_LABEL = { overview: "Overview", review: "Review", interview: "Interview", setup: "Setup", project: "Project" };
+
+// The lessons that are planned but not written yet, listed by title so a learner can see the whole module.
+function PlannedList({ items }) {
+  return items.map((page) => (
+    <li key={page.id} className="is-planned">
+      <span className="mod-plan">
+        <span className="mod-kind">{KIND_LABEL[page.kind] || `Lesson ${page.number}`}</span>
+        {page.title}
+        <em>Planned</em>
+      </span>
+    </li>
+  ));
 }
 
 function ModuleRow({ course, module, completed, open }) {
@@ -79,7 +94,23 @@ function ModuleRow({ course, module, completed, open }) {
       </span>
     </>
   );
-  if (!pages.length) return <li className="mod is-soon">{head}</li>;
+  if (!pages.length) {
+    return (
+      <li className="mod is-open is-planned-module">
+        <details open>
+          <summary>
+            {head}
+            <Icon name="chevron" />
+          </summary>
+          <div className="mod-body">
+            <ol>
+              <PlannedList items={module.upcoming} />
+            </ol>
+          </div>
+        </details>
+      </li>
+    );
+  }
   const target = pages.find((page) => course.lessons.includes(page) && !completed.has(page.id)) || pages[0];
   return (
     <li className="mod is-open">
@@ -99,6 +130,7 @@ function ModuleRow({ course, module, completed, open }) {
                 </Link>
               </li>
             ))}
+                      <PlannedList items={module.upcoming} />
           </ol>
           <Link className="btn btn-outline" to={lessonPath(target)}>
             {done > 0 ? "Continue this module" : "Start this module"} <Icon name="arrow" />
@@ -204,9 +236,7 @@ export default function LevelCoursePage({ course }) {
               </div>
             ) : null}
             <p className="lvl-note">{allOpen ? "Every module is open—start from setup or pick any module below." : hasOpenContent ? "More modules open one at a time, in order." : "Modules open one at a time, starting with setup and Module 1."}</p>
-            <a className="text-link" href={newsletterUrl} target="_blank" rel="noopener noreferrer">
-              {allOpen ? "Follow for new courses" : "Hear when the next one opens"} <Icon name="external" />
-            </a>
+            <Link className="text-link" to="/about#contact">Ask a question on WhatsApp</Link>
           </aside>
         </div>
       </section>
@@ -237,7 +267,7 @@ export default function LevelCoursePage({ course }) {
           <div className="band-head">
             <div>
               <span className="kicker">Your path</span>
-              <h2 id="path-heading">{({ 2: "Two", 3: "Three", 4: "Four", 5: "Five" }[levels.length] || levels.length)} {levels.length === 1 ? "level" : "levels"}, {faqSets[course.faqSet]?.levelsTail || "from first program to internals"}</h2>
+              <h2 id="path-heading">{({ 2: "Two", 3: "Three", 4: "Four", 5: "Five" }[levels.length] || levels.length)} {levels.length === 1 ? "level" : "levels"}, {course.levelsTail || faqSets[course.faqSet]?.levelsTail || "from first program to internals"}</h2>
             </div>
           </div>
           <ol className="lvl-path">
@@ -283,9 +313,11 @@ export default function LevelCoursePage({ course }) {
               )),
             )}
           </div>
-          <p className="lvl-capstone">
-            <b>Course completion projects.</b> {course.capstone.join(", ")}.
-          </p>
+          {course.capstone?.length ? (
+            <p className="lvl-capstone">
+              <b>Course completion projects.</b> {course.capstone.join(", ")}.
+            </p>
+          ) : null}
         </div>
       </section>
 

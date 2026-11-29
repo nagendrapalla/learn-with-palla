@@ -2,8 +2,8 @@
 // Loaded by scripts/prerender.mjs through Vite, so it can read the lesson content directly.
 // It is never imported by the app itself.
 
-import { cardKey, lessonPath, newsletterUrl, upcomingCourses } from "./curriculum.js";
-import { ARCHITECTURE as DEFAULT_COURSE, COURSES, LIVE_FULL as LIVE_COURSES } from "./allCourses.js";
+import { DEFAULT_COURSE, cardKey, lessonPath, newsletterUrl, upcomingCourses } from "./curriculum.js";
+import { COURSES, LIVE_FULL as LIVE_COURSES } from "./allCourses.js";
 import { aboutSeo, courseSeo, coursesSeo, homeSeo, lessonSeo, privacySeo, searchSeo } from "./seo.js";
 
 const content = import.meta.glob("../content/*/*.js", { eager: true });
@@ -61,12 +61,9 @@ export function indexableRoutes() {
   ];
 }
 
-// Old addresses that now redirect. They all belong to the Software Architecture course.
+// Old addresses that now redirect. The /day-NN.html pages belonged to the Software Architecture course, which is hidden.
 export function legacyRedirects() {
-  return [
-    { from: "/learning-path/index.html", to: DEFAULT_COURSE.path },
-    ...DEFAULT_COURSE.lessons.map((lesson) => ({ from: `/day-${String(lesson.number).padStart(2, "0")}.html`, to: lessonPath(lesson) })),
-  ];
+  return [{ from: "/learning-path/index.html", to: DEFAULT_COURSE.path }];
 }
 
 export function duplicateSlugs() {
@@ -82,10 +79,6 @@ export function utilityRoutes() {
   return [
     { path: "/search", seo: searchSeo(), body: `<h1>Search lessons</h1><p>${esc(searchSeo().description)}</p>${nav()}` },
     { path: "/privacy", seo: privacySeo(), body: `<h1>Privacy and cookies</h1><p>${esc(privacySeo().description)}</p>${nav()}` },
-    ...[["/sign-in", "Sign in"], ["/me", "My learning"], ["/admin", "Admin"], ["/certificate", "Certificate"]].map(([path, name]) => {
-      const seo = { title: `${name} | Learn With Palla`, description: `${name} on Learn With Palla.`, path, noindex: true };
-      return { path, seo, body: `<h1>${name}</h1>${nav()}` };
-    }),
     ...COURSES.filter((course) => course.status !== "live").flatMap((course) => [courseRoute(course), ...course.pages.map((lesson) => lessonRoute(course, lesson))]),
   ];
 }
@@ -105,7 +98,7 @@ function moduleCards(course) {
 // One social card (1200 x 630) for every indexable page, drawn by scripts/seo-assets.mjs.
 export function socialCards() {
   return [
-    { key: "home", kicker: "Free · No sign-up", title: "Learn software and AI, from first principles to production." },
+    { key: "home", kicker: "Free for life", title: "Learn software and AI, from first principles to production." },
     { key: "courses", kicker: "Free courses", title: "Explore courses in software and AI" },
     ...LIVE_COURSES.flatMap((course) => [
       { key: course.slug, kicker: `Free course · ${course.totalLessons} ${course.unit.toLowerCase()}s`, title: course.title },

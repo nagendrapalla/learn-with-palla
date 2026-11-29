@@ -5,7 +5,7 @@
   "type": "module",
   "scripts": {
     "dev": "vite",
-    "build": "node scripts/catalogue-index.mjs && node scripts/worker-data.mjs && node scripts/practice-packs.mjs && vite build && node scripts/prerender.mjs && node scripts/hosting.mjs",
+    "build": "node scripts/catalogue-index.mjs && node scripts/practice-packs.mjs && vite build && node scripts/prerender.mjs && node scripts/hosting.mjs",
     "preview": "vite preview",
     "seo:assets": "node scripts/seo-assets.mjs",
     "check": "node scripts/check-site.mjs",
@@ -13,8 +13,6 @@
     "render-check": "node scripts/render-check.mjs",
     "hosting:aws": "node scripts/hosting.mjs --aws",
     "catalogue": "node scripts/catalogue-index.mjs",
-    "api:test": "node scripts/api-test.mjs",
-    "db:local": "npx wrangler d1 migrations apply learn-with-palla --local",
     "new-course": "node scripts/new-course.mjs",
     "packs": "node scripts/practice-packs.mjs",
     "verify:python": "node scripts/verify-python.mjs",

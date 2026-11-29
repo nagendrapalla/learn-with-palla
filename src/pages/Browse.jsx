@@ -6,7 +6,6 @@ import { LessonLink, ProgressBar } from "../components/Course.jsx";
 import { CourseTile } from "../components/CourseTile.jsx";
 import { Roadmap } from "../components/Roadmap.jsx";
 import { PATHS, searchCourses, searchLessons } from "../lib/curriculum.js";
-import { coursesIn, topicByKey } from "../lib/topics.js";
 import { useProgress } from "../lib/progress.js";
 import { useAllCourses } from "../lib/useCourse.js";
 import { courseSeo, coursesSeo, notFoundSeo, searchSeo } from "../lib/seo.js";
@@ -21,25 +20,6 @@ function PageHero({ kicker, title, children }) {
         {children}
       </div>
     </section>
-  );
-}
-
-const ROLE_PATHS = PATHS.filter((path) => path.role);
-const sizeOf = (path) => ({ courses: path.steps.length, lessons: path.steps.reduce((sum, step) => sum + ((step.choose?.[0] || step).totalLessons || 0), 0) });
-
-// One role as a card: a picture from its first course, the goal, and the size of the route.
-function RoleCard({ path }) {
-  const size = sizeOf(path);
-  const first = path.coverCourse || path.steps[0].choose?.[0] || path.steps[0];
-  return (
-    <Link className="role-card" to={`/courses?role=${path.id}`}>
-      <span className="role-card-art" aria-hidden="true"><CourseArt course={first} /></span>
-      <span className="role-card-body">
-        <b>{path.role}</b>
-        <span>{path.goal}</span>
-        <em>{size.courses} courses · ~{size.lessons} lessons <Icon name="arrow" /></em>
-      </span>
-    </Link>
   );
 }
 
@@ -62,34 +42,24 @@ function StepCard({ course, step, pick }) {
 
 export function Courses() {
   useSeo(coursesSeo());
-  const [params] = useSearchParams();
-  const path = PATHS.find((item) => item.id === params.get("role")) || null;
-  const topic = path ? null : topicByKey(params.get("topic"));
-  const list = topic ? coursesIn(topic) : [];
-  const size = path ? sizeOf(path) : null;
-  const open = path ? path.steps.filter((step) => (step.choose ? step.choose.some((c) => c.status === "live") : step.status === "live")).length : 0;
+  const path = PATHS.find((item) => item.id === "data-analyst");
+  const open = path.steps.filter((course) => course.status === "live").length;
 
   return (
     <main>
       <section className="page-hero mini-hero">
         <div className="container">
-          {path || topic ? <Link className="back-link light" to="/courses">← All roles</Link> : <span className="kicker kicker-light">Free, with a clear route</span>}
-          <h1>{path ? path.role || path.title : topic ? topic.label : "What do you want to become?"}</h1>
-          <p>{path ? path.goal : topic ? topic.blurb : "Pick a role and follow the courses in order, from the first step to job-ready."}</p>
-          {path ? <ul className="chip-row"><li>{size.courses} courses</li><li>~{size.lessons} lessons</li><li>{open ? `${open} open now` : "Opens soon"}</li><li>Free</li></ul> : null}
+          <span className="kicker kicker-light">Free, with a clear route</span>
+          <h1>Become a data analyst</h1>
+          <p>{path.goal}</p>
+          <ul className="chip-row"><li>{path.steps.length} courses</li><li>{open ? `${open} open now` : "Opens soon"}</li><li>80% hands-on</li><li>Free</li></ul>
         </div>
       </section>
       <section className="band">
         <div className="container">
-          {path ? (
-            <div className="role-cards">
-              {path.steps.flatMap((step, index) => (step.choose || [step]).map((course) => <StepCard course={course} step={index + 1} pick={Boolean(step.choose)} key={course.slug} />))}
-            </div>
-          ) : topic ? (
-            <div className="role-cards">{list.map((course) => <StepCard course={course} key={course.slug} />)}</div>
-          ) : (
-            <div className="role-cards">{ROLE_PATHS.map((item) => <RoleCard path={item} key={item.id} />)}</div>
-          )}
+          <div className="role-cards">
+            {path.steps.map((course, index) => <StepCard course={course} step={index + 1} key={course.slug} />)}
+          </div>
         </div>
       </section>
     </main>
@@ -134,7 +104,7 @@ export function CoursePage({ course }) {
           </div>
 
           <aside className="enroll-card" aria-label="Course summary">
-            <div className="enroll-price">Free <small>No account needed</small></div>
+            <div className="enroll-price">Free <small>For life</small></div>
             {progress.started && progress.total ? (
               <div className="card-progress">
                 <ProgressBar

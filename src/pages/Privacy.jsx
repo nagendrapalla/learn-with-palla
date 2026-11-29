@@ -1,6 +1,5 @@
-import { Link } from "react-router-dom";
 import { CookieSettingsLink } from "../components/Consent.jsx";
-import { newsletterUrl } from "../lib/curriculum.js";
+import { Link } from "react-router-dom";
 import { privacySeo } from "../lib/seo.js";
 import { useSeo } from "../lib/useSeo.js";
 
@@ -12,7 +11,7 @@ export default function Privacy() {
         <div className="container">
           <span className="kicker kicker-light">Privacy</span>
           <h1>Privacy and cookies</h1>
-          <p>Learn With Palla is free, and you can learn without an account. This page explains what the site stores and what it shares.</p>
+          <p>Learn With Palla is free for life. This page explains what the site stores and what it shares.</p>
         </div>
       </section>
       <section className="band">
@@ -22,20 +21,6 @@ export default function Privacy() {
             Your progress (finished lessons and sections), bookmarks, quiz answers, reflections, your light or dark
             theme and your cookie choice are saved in your browser's local storage. They stay on your device. We
             cannot see them, and clearing the site's data in your browser removes them.
-          </p>
-
-          <h2>If you create an account</h2>
-          <p>
-            An account is optional. If you sign in with your email, we store your email address, the name you choose to
-            put on certificates, which lessons you finished and where you stopped, the roles you follow, the days you
-            learned (for your streak) and any certificates. We use them only to show you your own progress and to
-            count learners in total. We do not sell them or show them to other learners. A certificate can be checked
-            by anyone with its link, and shows only the name and course.
-          </p>
-          <p>
-            Signing in sets one cookie, <code>lwp_session</code>, which keeps you signed in for 30 days. It is
-            needed for the account to work, so it is not part of the analytics choice. You can sign out at any time, and{" "}
-            <b>Delete my account</b> on the My learning page removes everything we hold about you.
           </p>
 
           <h2>Analytics, only if you accept</h2>
@@ -80,8 +65,7 @@ export default function Privacy() {
 
           <h2>Questions</h2>
           <p>
-            Ask the author, Nagendra Palla, through the{" "}
-            <a href={newsletterUrl} target="_blank" rel="noopener noreferrer">Architect's Notebook newsletter on LinkedIn</a>.
+            Ask the author, Nagendra Palla, on WhatsApp: see <Link to="/about#contact">the contact section of the About page</Link>.
             Back to <Link to="/">the home page</Link>.
           </p>
         </div>

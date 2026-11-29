@@ -1,0 +1,438 @@
+{
+  "start": {
+    "id": "start",
+    "title": "Start here",
+    "items": [
+      {
+        "id": "setup",
+        "kind": "setup",
+        "number": 0,
+        "title": "Before you start: tools, datasets and how the course works",
+        "topic": "What you install, the practice datasets and the weekly rhythm",
+        "published": false
+      }
+    ]
+  },
+  "levels": [
+    {
+      "id": "beginner",
+      "name": "Level 1: SQL foundations",
+      "short": "Beginner",
+      "objective": "Write SQL to filter, aggregate and join data without double counting.",
+      "completion": [
+        "Filter, aggregate and join data",
+        "Clean data with SQL",
+        "Avoid fan-out and double counting"
+      ],
+      "modules": [
+        {
+          "id": "m03",
+          "number": 1,
+          "title": "SQL Foundations",
+          "summary": "Query a database in PostgreSQL: filtering, aggregation, CASE, dates, strings and joins, with 34 exercises.",
+          "topicCount": 6,
+          "projectCount": 1,
+          "plannedLessons": 6,
+          "projects": [
+            "Customer and revenue report for an online shop"
+          ],
+          "items": [
+            {
+              "id": "m03-overview",
+              "kind": "overview",
+              "title": "Module 1: SQL Foundations",
+              "topic": "Query a database in PostgreSQL: filtering, aggregation, CASE, dates, strings and joins, with 34 exercises.",
+              "published": false
+            },
+            {
+              "id": "m03-select-where-order-by-and-limit",
+              "kind": "lesson",
+              "number": 1,
+              "title": "SELECT, WHERE, ORDER BY and LIMIT",
+              "topic": "SQL Foundations",
+              "published": false
+            },
+            {
+              "id": "m03-aggregates-group-by-and-having",
+              "kind": "lesson",
+              "number": 2,
+              "title": "Aggregates, GROUP BY and HAVING",
+              "topic": "SQL Foundations",
+              "published": false
+            },
+            {
+              "id": "m03-case-date-and-string-functions",
+              "kind": "lesson",
+              "number": 3,
+              "title": "CASE, date and string functions",
+              "topic": "SQL Foundations",
+              "published": false
+            },
+            {
+              "id": "m03-nulls-and-cleaning-data-with-sql",
+              "kind": "lesson",
+              "number": 4,
+              "title": "NULLs and cleaning data with SQL",
+              "topic": "SQL Foundations",
+              "published": false
+            },
+            {
+              "id": "m03-joins-inner-left-full-and-self",
+              "kind": "lesson",
+              "number": 5,
+              "title": "Joins: inner, left, full and self",
+              "topic": "SQL Foundations",
+              "published": false
+            },
+            {
+              "id": "m03-join-traps-fan-out-and-double-counting",
+              "kind": "lesson",
+              "number": 6,
+              "title": "Join traps: fan-out and double counting",
+              "topic": "SQL Foundations",
+              "published": false
+            },
+            {
+              "id": "m03-project-customer-and-revenue-report-for",
+              "kind": "project",
+              "number": 7,
+              "title": "Project: Customer and revenue report for an online shop",
+              "topic": "Customer and revenue report for an online shop",
+              "published": false
+            },
+            {
+              "id": "m03-review",
+              "kind": "review",
+              "title": "Module 1 review",
+              "topic": "Check what you learned in Module 1",
+              "published": false
+            },
+            {
+              "id": "m03-interview",
+              "kind": "interview",
+              "title": "Module 1 interview questions",
+              "topic": "Interview questions on sql foundations",
+              "published": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "intermediate",
+      "name": "Level 2: Analytical SQL",
+      "short": "Intermediate",
+      "objective": "Answer real business questions with subqueries, CTEs and window functions.",
+      "completion": [
+        "Refactor nested queries into CTEs",
+        "Rank, total and compare with window functions",
+        "Deduplicate and run a Pareto analysis"
+      ],
+      "modules": [
+        {
+          "id": "m05",
+          "number": 2,
+          "title": "Analytical SQL",
+          "summary": "Subqueries, CTEs and window functions for real analysis, with 22 exercises.",
+          "topicCount": 7,
+          "projectCount": 1,
+          "plannedLessons": 7,
+          "projects": [
+            "Customer lifetime value and ranking report"
+          ],
+          "items": [
+            {
+              "id": "m05-overview",
+              "kind": "overview",
+              "title": "Module 2: Analytical SQL",
+              "topic": "Subqueries, CTEs and window functions for real analysis, with 22 exercises.",
+              "published": false
+            },
+            {
+              "id": "m05-subqueries",
+              "kind": "lesson",
+              "number": 8,
+              "title": "Subqueries",
+              "topic": "Analytical SQL",
+              "published": false
+            },
+            {
+              "id": "m05-ctes-and-refactoring-nested-queries",
+              "kind": "lesson",
+              "number": 9,
+              "title": "CTEs and refactoring nested queries",
+              "topic": "Analytical SQL",
+              "published": false
+            },
+            {
+              "id": "m05-window-functions-ranking",
+              "kind": "lesson",
+              "number": 10,
+              "title": "Window functions: ranking",
+              "topic": "Analytical SQL",
+              "published": false
+            },
+            {
+              "id": "m05-window-functions-running-totals-moving-a",
+              "kind": "lesson",
+              "number": 11,
+              "title": "Window functions: running totals, moving averages, LAG and LEAD",
+              "topic": "Analytical SQL",
+              "published": false
+            },
+            {
+              "id": "m05-window-frames-and-their-traps",
+              "kind": "lesson",
+              "number": 12,
+              "title": "Window frames and their traps",
+              "topic": "Analytical SQL",
+              "published": false
+            },
+            {
+              "id": "m05-deduplication-and-pareto-analysis",
+              "kind": "lesson",
+              "number": 13,
+              "title": "Deduplication and Pareto analysis",
+              "topic": "Analytical SQL",
+              "published": false
+            },
+            {
+              "id": "m05-recursive-queries-and-hierarchies",
+              "kind": "lesson",
+              "number": 14,
+              "title": "Recursive queries and hierarchies",
+              "topic": "Analytical SQL",
+              "published": false
+            },
+            {
+              "id": "m05-project-customer-lifetime-value-and-rank",
+              "kind": "project",
+              "number": 15,
+              "title": "Project: Customer lifetime value and ranking report",
+              "topic": "Customer lifetime value and ranking report",
+              "published": false
+            },
+            {
+              "id": "m05-review",
+              "kind": "review",
+              "title": "Module 2 review",
+              "topic": "Check what you learned in Module 2",
+              "published": false
+            },
+            {
+              "id": "m05-interview",
+              "kind": "interview",
+              "title": "Module 2 interview questions",
+              "topic": "Interview questions on analytical sql",
+              "published": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "advanced",
+      "name": "Level 3: Advanced SQL and the modern data stack",
+      "short": "Advanced",
+      "objective": "Run funnels and cohorts, tune queries and work with a warehouse and dbt.",
+      "completion": [
+        "Build funnel, cohort and retention analyses",
+        "Read an execution plan and fix a slow query",
+        "Model a warehouse and build tested dbt models"
+      ],
+      "modules": [
+        {
+          "id": "m09",
+          "number": 3,
+          "title": "Advanced SQL: Funnels, Cohorts and Performance",
+          "summary": "Funnels, cohorts, retention, execution plans and interview-style SQL, with 19 exercises.",
+          "topicCount": 7,
+          "projectCount": 1,
+          "plannedLessons": 7,
+          "projects": [
+            "Cohort and retention analysis"
+          ],
+          "items": [
+            {
+              "id": "m09-overview",
+              "kind": "overview",
+              "title": "Module 3: Advanced SQL: Funnels, Cohorts and Performance",
+              "topic": "Funnels, cohorts, retention, execution plans and interview-style SQL, with 19 exercises.",
+              "published": false
+            },
+            {
+              "id": "m09-funnels-and-conversion-analysis",
+              "kind": "lesson",
+              "number": 16,
+              "title": "Funnels and conversion analysis",
+              "topic": "Advanced SQL: Funnels, Cohorts and Performance",
+              "published": false
+            },
+            {
+              "id": "m09-cohorts-and-retention",
+              "kind": "lesson",
+              "number": 17,
+              "title": "Cohorts and retention",
+              "topic": "Advanced SQL: Funnels, Cohorts and Performance",
+              "published": false
+            },
+            {
+              "id": "m09-repeat-purchase-rfm-and-churn",
+              "kind": "lesson",
+              "number": 18,
+              "title": "Repeat purchase, RFM and churn",
+              "topic": "Advanced SQL: Funnels, Cohorts and Performance",
+              "published": false
+            },
+            {
+              "id": "m09-sessionisation-and-active-users",
+              "kind": "lesson",
+              "number": 19,
+              "title": "Sessionisation and active users",
+              "topic": "Advanced SQL: Funnels, Cohorts and Performance",
+              "published": false
+            },
+            {
+              "id": "m09-reading-execution-plans",
+              "kind": "lesson",
+              "number": 20,
+              "title": "Reading execution plans",
+              "topic": "Advanced SQL: Funnels, Cohorts and Performance",
+              "published": false
+            },
+            {
+              "id": "m09-indexes-and-query-optimisation",
+              "kind": "lesson",
+              "number": 21,
+              "title": "Indexes and query optimisation",
+              "topic": "Advanced SQL: Funnels, Cohorts and Performance",
+              "published": false
+            },
+            {
+              "id": "m09-interview-style-sql-challenges",
+              "kind": "lesson",
+              "number": 22,
+              "title": "Interview-style SQL challenges",
+              "topic": "Advanced SQL: Funnels, Cohorts and Performance",
+              "published": false
+            },
+            {
+              "id": "m09-project-cohort-and-retention-analysis",
+              "kind": "project",
+              "number": 23,
+              "title": "Project: Cohort and retention analysis",
+              "topic": "Cohort and retention analysis",
+              "published": false
+            },
+            {
+              "id": "m09-review",
+              "kind": "review",
+              "title": "Module 3 review",
+              "topic": "Check what you learned in Module 3",
+              "published": false
+            },
+            {
+              "id": "m09-interview",
+              "kind": "interview",
+              "title": "Module 3 interview questions",
+              "topic": "Interview questions on advanced sql: funnels, cohorts and performance",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m10",
+          "number": 4,
+          "title": "Modern Data Analytics",
+          "summary": "Warehouses, lakehouses, ELT, data modelling, dbt and data governance.",
+          "topicCount": 6,
+          "projectCount": 1,
+          "plannedLessons": 6,
+          "projects": [
+            "A small ELT with dbt"
+          ],
+          "items": [
+            {
+              "id": "m10-overview",
+              "kind": "overview",
+              "title": "Module 4: Modern Data Analytics",
+              "topic": "Warehouses, lakehouses, ELT, data modelling, dbt and data governance.",
+              "published": false
+            },
+            {
+              "id": "m10-warehouses-data-lakes-and-lakehouses-olt",
+              "kind": "lesson",
+              "number": 24,
+              "title": "Warehouses, data lakes and lakehouses; OLTP versus OLAP",
+              "topic": "Modern Data Analytics",
+              "published": false
+            },
+            {
+              "id": "m10-dimensional-modelling",
+              "kind": "lesson",
+              "number": 25,
+              "title": "Dimensional modelling",
+              "topic": "Modern Data Analytics",
+              "published": false
+            },
+            {
+              "id": "m10-etl-versus-elt-and-data-pipelines",
+              "kind": "lesson",
+              "number": 26,
+              "title": "ETL versus ELT and data pipelines",
+              "topic": "Modern Data Analytics",
+              "published": false
+            },
+            {
+              "id": "m10-dbt-fundamentals-models-tests-and-docume",
+              "kind": "lesson",
+              "number": 27,
+              "title": "dbt fundamentals: models, tests and documentation",
+              "topic": "Modern Data Analytics",
+              "published": false
+            },
+            {
+              "id": "m10-cloud-analytics-fundamentals",
+              "kind": "lesson",
+              "number": 28,
+              "title": "Cloud analytics fundamentals",
+              "topic": "Modern Data Analytics",
+              "published": false
+            },
+            {
+              "id": "m10-data-governance-and-quality",
+              "kind": "lesson",
+              "number": 29,
+              "title": "Data governance and quality",
+              "topic": "Modern Data Analytics",
+              "published": false
+            },
+            {
+              "id": "m10-project-a-small-elt-with-dbt",
+              "kind": "project",
+              "number": 30,
+              "title": "Project: A small ELT with dbt",
+              "topic": "A small ELT with dbt",
+              "published": false
+            },
+            {
+              "id": "m10-review",
+              "kind": "review",
+              "title": "Module 4 review",
+              "topic": "Check what you learned in Module 4",
+              "published": false
+            },
+            {
+              "id": "m10-interview",
+              "kind": "interview",
+              "title": "Module 4 interview questions",
+              "topic": "Interview questions on modern data analytics",
+              "published": false
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "capstone": []
+}

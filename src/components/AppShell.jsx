@@ -1,8 +1,8 @@
 import { useEffect, useState } from "react";
 import { Link, useLocation } from "react-router-dom";
 import { Brand, ThemeToggle } from "./Chrome.jsx";
-import { CourseOutline, ProgressBar } from "./Course.jsx";
 import { CookieSettingsLink } from "./Consent.jsx";
+import { CourseOutline, ProgressBar } from "./Course.jsx";
 import { Icon } from "./Icons.jsx";
 import { getCourse } from "../lib/curriculum.js";
 import { useProgress } from "../lib/progress.js";

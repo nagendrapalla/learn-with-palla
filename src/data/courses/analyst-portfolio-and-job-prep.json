@@ -1,0 +1,166 @@
+{
+  "start": {
+    "id": "start",
+    "title": "Start here",
+    "items": [
+      {
+        "id": "setup",
+        "kind": "setup",
+        "number": 0,
+        "title": "Before you start: tools, datasets and how the course works",
+        "topic": "What you install, the practice datasets and the weekly rhythm",
+        "published": false
+      }
+    ]
+  },
+  "levels": [
+    {
+      "id": "advanced",
+      "name": "Level 1: Portfolio and job preparation",
+      "short": "Advanced",
+      "objective": "Turn what you built into proof, a position and an offer.",
+      "completion": [
+        "Publish three documented portfolio projects",
+        "Choose a specialisation and tell your story",
+        "Pass SQL, Python, statistics and case interviews",
+        "Finish an end-to-end capstone"
+      ],
+      "modules": [
+        {
+          "id": "m20",
+          "number": 1,
+          "title": "Portfolio, Job Preparation and Capstone",
+          "summary": "Publish your work, prepare for interviews, and finish with an end-to-end analytics engagement.",
+          "topicCount": 11,
+          "projectCount": 1,
+          "plannedLessons": 11,
+          "projects": [
+            "an end-to-end analytics engagement"
+          ],
+          "items": [
+            {
+              "id": "m20-overview",
+              "kind": "overview",
+              "title": "Module 1: Portfolio, Job Preparation and Capstone",
+              "topic": "Publish your work, prepare for interviews, and finish with an end-to-end analytics engagement.",
+              "published": false
+            },
+            {
+              "id": "m20-git-and-github-for-analysts",
+              "kind": "lesson",
+              "number": 1,
+              "title": "Git and GitHub for analysts",
+              "topic": "Portfolio, Job Preparation and Capstone",
+              "published": false
+            },
+            {
+              "id": "m20-project-documentation",
+              "kind": "lesson",
+              "number": 2,
+              "title": "Project documentation",
+              "topic": "Portfolio, Job Preparation and Capstone",
+              "published": false
+            },
+            {
+              "id": "m20-choosing-a-specialisation-and-positionin",
+              "kind": "lesson",
+              "number": 3,
+              "title": "Choosing a specialisation and positioning yourself",
+              "topic": "Portfolio, Job Preparation and Capstone",
+              "published": false
+            },
+            {
+              "id": "m20-public-proof-linkedin-a-portfolio-site-a",
+              "kind": "lesson",
+              "number": 4,
+              "title": "Public proof: LinkedIn, a portfolio site and writing about your work",
+              "topic": "Portfolio, Job Preparation and Capstone",
+              "published": false
+            },
+            {
+              "id": "m20-resume-and-ats-preparation",
+              "kind": "lesson",
+              "number": 5,
+              "title": "Resume and ATS preparation",
+              "topic": "Portfolio, Job Preparation and Capstone",
+              "published": false
+            },
+            {
+              "id": "m20-python-and-pandas-interview-practice",
+              "kind": "lesson",
+              "number": 6,
+              "title": "Python and Pandas interview practice",
+              "topic": "Portfolio, Job Preparation and Capstone",
+              "published": false
+            },
+            {
+              "id": "m20-statistics-metrics-and-power-bi-intervie",
+              "kind": "lesson",
+              "number": 7,
+              "title": "Statistics, metrics and Power BI interview practice",
+              "topic": "Portfolio, Job Preparation and Capstone",
+              "published": false
+            },
+            {
+              "id": "m20-business-case-interviews-and-live-case-a",
+              "kind": "lesson",
+              "number": 8,
+              "title": "Business case interviews and live case analysis",
+              "topic": "Portfolio, Job Preparation and Capstone",
+              "published": false
+            },
+            {
+              "id": "m20-mock-interviews",
+              "kind": "lesson",
+              "number": 9,
+              "title": "Mock interviews",
+              "topic": "Portfolio, Job Preparation and Capstone",
+              "published": false
+            },
+            {
+              "id": "m20-offers-salary-negotiation-and-your-first",
+              "kind": "lesson",
+              "number": 10,
+              "title": "Offers, salary negotiation and your first 90 days",
+              "topic": "Portfolio, Job Preparation and Capstone",
+              "published": false
+            },
+            {
+              "id": "m20-scoping-and-planning-your-capstone",
+              "kind": "lesson",
+              "number": 11,
+              "title": "Scoping and planning your capstone",
+              "topic": "Portfolio, Job Preparation and Capstone",
+              "published": false
+            },
+            {
+              "id": "m20-capstone-an-end-to-end-analytics-engagem",
+              "kind": "project",
+              "number": 12,
+              "title": "Capstone: an end-to-end analytics engagement",
+              "topic": "an end-to-end analytics engagement",
+              "published": false
+            },
+            {
+              "id": "m20-review",
+              "kind": "review",
+              "title": "Module 1 review",
+              "topic": "Check what you learned in Module 1",
+              "published": false
+            },
+            {
+              "id": "m20-interview",
+              "kind": "interview",
+              "title": "Module 1 interview questions",
+              "topic": "Interview questions on portfolio, job preparation and capstone",
+              "published": false
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "capstone": [
+    "An end-to-end analytics engagement: a business question, cleaned data, SQL, an analysis, a dashboard, validated AI use and a recommendation"
+  ]
+}

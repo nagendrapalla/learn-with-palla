@@ -4,7 +4,7 @@ Status: **proposal for the author's review.** Curriculum only: no site code, no 
 becomes a catalogue course (see "How it fits the platform") and the dataset generator and reference solutions are built
 so every expected output is produced by a real run.
 
-**Philosophy: learn by doing, read less, practise more.** Students spend most of their time writing queries, cleaning
+**Philosophy: learn by doing, read less, practise more. About 80% hands-on practice and 20% theory.** Students spend most of their time writing queries, cleaning
 data, building dashboards, running projects and using AI tools. Theory appears only when a task needs it.
 
 | File | Contents |
@@ -48,7 +48,7 @@ The required learning mix, applied to 360 hours:
 | Hands-on exercises and coding challenges | 40% | 144 | The exercise library (280 exercises, about 30 minutes each on average) |
 | Real-world projects | 25% | 90 | Mini-projects in every module, three portfolio projects and the capstone |
 | AI-assisted practical exercises | 15% | 54 | AI-assisted exercises in every module and all of Layer C |
-| Concepts and theory | 10% | 36 | Short explanations, at most 10 minutes before a task |
+| Concepts and theory | 10% | 36 | Short explanations, at most 10 minutes before a task. Together with the assessment and review hours below (10%), this is the 20% that is not hands-on |
 | Assessments, revision and reviews | 10% | 36 | Module assessments, spaced revision, project reviews, mock interviews |
 
 Every module states its own hours and keeps the same mix. **Rule: no lesson starts with more than 10 minutes of explanation.**

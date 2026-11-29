@@ -1,7 +1,7 @@
+import { trackEvent } from "../lib/analytics.js";
 import { useEffect, useRef, useState } from "react";
 import { useLocation } from "react-router-dom";
 import { Icon } from "./Icons.jsx";
-import { trackEvent } from "../lib/analytics.js";
 import { absoluteUrl } from "../lib/seo.js";
 
 // Share a page on WhatsApp, LinkedIn, X (Twitter) and Facebook, or copy its link.

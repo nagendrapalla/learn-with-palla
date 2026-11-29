@@ -11,6 +11,7 @@ import { spawn } from "node:child_process";
 import fs from "node:fs";
 import os from "node:os";
 import path from "node:path";
+import { buildCourse } from "../src/lib/courseBuilder.js";
 
 const all = process.argv.includes("--all");
 const PORT = 4188, DEBUG = 9588;
@@ -19,12 +20,12 @@ const base = `http://127.0.0.1:${PORT}`;
 const dist = path.resolve("dist");
 if (!fs.existsSync(dist)) throw new Error("dist/ is missing. Run `npm run build` first.");
 
-const catalogue = JSON.parse(fs.readFileSync("src/data/catalogue.json", "utf8")).courses;
+const catalogue = JSON.parse(fs.readFileSync("src/data/catalogue.json", "utf8")).courses.filter((c) => !c.hidden); // hidden courses are not on the site
 const slugify = (text) => text.toLowerCase().normalize("NFKD").replace(/[̀-ͯ]/g, "").replace(/['’"“”]/g, "").replace(/[^a-z0-9]+/g, "-").replace(/^-+|-+$/g, "");
 
 // ---- the pages to open ----
-let pages = ["/", "/courses", "/courses?topic=ai", "/courses?role=java-backend", "/about", "/privacy", "/sign-in", "/me", "/certificate", "/search?q=test", "/this-page-does-not-exist"];
-for (const course of JSON.parse(fs.readFileSync("src/data/catalogue.json", "utf8")).courses.filter((c) => c.status === "soon")) pages.push(`/${course.slug}`); // every Coming soon roadmap page
+let pages = ["/", "/courses", "/about", "/privacy", "/search?q=test", "/this-page-does-not-exist"];
+for (const course of catalogue.filter((c) => c.status === "soon")) pages.push(`/${course.slug}`); // every Coming soon roadmap page
 if (all) {
   const sitemap = fs.readFileSync(path.join(dist, "sitemap.xml"), "utf8");
   pages.push(...[...sitemap.matchAll(/<loc>([^<]+)<\/loc>/g)].map((m) => new URL(m[1]).pathname));
@@ -33,7 +34,7 @@ if (all) {
     const file = `src/data/courses/${course.slug}.json`;
     const data = JSON.parse(fs.readFileSync(file, "utf8"));
     pages.push(course.path);
-    const items = course.kind === "weekly" ? (Array.isArray(data) ? data.flatMap((w) => w.lessons) : []) : [...(data.start ? data.start.items : []), ...data.levels.flatMap((l) => l.modules.flatMap((m) => m.items))];
+    const items = buildCourse(course, data).pages; // what the site shows: hidden modules and lessons are left out
     const byKind = new Map();
     for (const item of items.filter((i) => i.published)) byKind.set(item.kind || "lesson", [...(byKind.get(item.kind || "lesson") || []), item]);
     for (const list of byKind.values()) {
@@ -84,12 +85,13 @@ try {
     let state;
     for (let i = 0; i < PATIENCE * 4; i += 1) { // wait for the page (and its lazy chunks) to draw; a busy CI runner is slow
       await sleep(250);
-      state = await evaluate(`({ blank: document.getElementById("root").children.length === 0, h1: document.querySelector("h1")?.textContent || "", loading: /Getting your lesson ready/.test(document.body.textContent) })`);
+      state = await evaluate(`({ blank: document.getElementById("root").children.length === 0, h1: document.querySelector("h1")?.textContent || "", loading: /Getting your lesson ready/.test(document.body.textContent), failed: /We couldn.t load that lesson/.test(document.body.textContent) })`);
       if (state && !state.blank && state.h1 && !state.loading) break;
       if (errors.length) break;
     }
     const notFound = page.includes("this-page-does-not-exist");
     if (errors.length) problems.push(`${page}: ${errors[0]}`);
+    else if (state?.failed) problems.push(`${page}: the lesson could not be loaded (see the console)`);
     else if (state?.blank) problems.push(`${page}: nothing was drawn`);
     else if (!state?.h1 && !notFound) problems.push(`${page}: no heading after ${PATIENCE} seconds`);
     else if (state?.loading) problems.push(`${page}: still loading after ${PATIENCE} seconds`);

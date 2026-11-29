@@ -1,0 +1,297 @@
+{
+  "start": {
+    "id": "start",
+    "title": "Start here",
+    "items": [
+      {
+        "id": "setup",
+        "kind": "setup",
+        "number": 0,
+        "title": "Before you start: tools, datasets and how the course works",
+        "topic": "What you install, the practice datasets and the weekly rhythm",
+        "published": false
+      }
+    ]
+  },
+  "capstone": [],
+  "levels": [
+    {
+      "id": "advanced",
+      "name": "Level 1: Domain analytics",
+      "short": "Advanced",
+      "objective": "Apply the toolkit inside a business function and speak its language.",
+      "completion": [
+        "Run a product health review",
+        "Recommend a marketing budget from the evidence",
+        "Produce a monthly business review for finance and operations"
+      ],
+      "modules": [
+        {
+          "id": "dm01",
+          "number": 1,
+          "title": "Product Analytics",
+          "summary": "Measure and improve a digital product: metrics, instrumentation and the launch readout.",
+          "topicCount": 5,
+          "projectCount": 1,
+          "plannedLessons": 5,
+          "projects": [
+            "A product health review for a subscription app"
+          ],
+          "items": [
+            {
+              "id": "dm01-overview",
+              "kind": "overview",
+              "title": "Module 1: Product Analytics",
+              "topic": "Measure and improve a digital product: metrics, instrumentation and the launch readout.",
+              "published": false
+            },
+            {
+              "id": "dm01-product-metrics-the-north-star-activatio",
+              "kind": "lesson",
+              "number": 1,
+              "title": "Product metrics: the north star, activation and engagement",
+              "topic": "Product Analytics",
+              "published": false
+            },
+            {
+              "id": "dm01-instrumentation-and-event-tracking-plans",
+              "kind": "lesson",
+              "number": 2,
+              "title": "Instrumentation and event tracking plans",
+              "topic": "Product Analytics",
+              "published": false
+            },
+            {
+              "id": "dm01-feature-adoption-and-stickiness",
+              "kind": "lesson",
+              "number": 3,
+              "title": "Feature adoption and stickiness",
+              "topic": "Product Analytics",
+              "published": false
+            },
+            {
+              "id": "dm01-diagnosing-why-users-leave-a-product-ret",
+              "kind": "lesson",
+              "number": 4,
+              "title": "Diagnosing why users leave: a product retention review",
+              "topic": "Product Analytics",
+              "published": false
+            },
+            {
+              "id": "dm01-writing-the-experiment-readout-for-a-pro",
+              "kind": "lesson",
+              "number": 5,
+              "title": "Writing the experiment readout for a product launch",
+              "topic": "Product Analytics",
+              "published": false
+            },
+            {
+              "id": "dm01-project-a-product-health-review-for-a-subscripti",
+              "kind": "project",
+              "number": 6,
+              "title": "Project: A product health review for a subscription app",
+              "topic": "A product health review for a subscription app",
+              "published": false
+            },
+            {
+              "id": "dm01-review",
+              "kind": "review",
+              "title": "Module 1 review",
+              "topic": "Check what you learned in Module 1",
+              "published": false
+            },
+            {
+              "id": "dm01-interview",
+              "kind": "interview",
+              "title": "Module 1 interview questions",
+              "topic": "Interview questions on product analytics",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "dm02",
+          "number": 2,
+          "title": "Marketing Analytics",
+          "summary": "Judge channels and campaigns by what they really earn.",
+          "topicCount": 5,
+          "projectCount": 1,
+          "plannedLessons": 5,
+          "projects": [
+            "A channel budget recommendation"
+          ],
+          "items": [
+            {
+              "id": "dm02-overview",
+              "kind": "overview",
+              "title": "Module 2: Marketing Analytics",
+              "topic": "Judge channels and campaigns by what they really earn.",
+              "published": false
+            },
+            {
+              "id": "dm02-the-marketing-funnel-and-channel-metrics",
+              "kind": "lesson",
+              "number": 7,
+              "title": "The marketing funnel and channel metrics",
+              "topic": "Marketing Analytics",
+              "published": false
+            },
+            {
+              "id": "dm02-customer-acquisition-cost-payback-and-un",
+              "kind": "lesson",
+              "number": 8,
+              "title": "Customer acquisition cost, payback and unit economics",
+              "topic": "Marketing Analytics",
+              "published": false
+            },
+            {
+              "id": "dm02-attribution-models-and-their-blind-spots",
+              "kind": "lesson",
+              "number": 9,
+              "title": "Attribution models and their blind spots",
+              "topic": "Marketing Analytics",
+              "published": false
+            },
+            {
+              "id": "dm02-measuring-campaigns-with-holdouts-and-ge",
+              "kind": "lesson",
+              "number": 10,
+              "title": "Measuring campaigns with holdouts and geo tests",
+              "topic": "Marketing Analytics",
+              "published": false
+            },
+            {
+              "id": "dm02-media-mix-modelling-basics",
+              "kind": "lesson",
+              "number": 11,
+              "title": "Media mix modelling basics",
+              "topic": "Marketing Analytics",
+              "published": false
+            },
+            {
+              "id": "dm02-project-a-channel-budget-recommendation",
+              "kind": "project",
+              "number": 12,
+              "title": "Project: A channel budget recommendation",
+              "topic": "A channel budget recommendation",
+              "published": false
+            },
+            {
+              "id": "dm02-review",
+              "kind": "review",
+              "title": "Module 2 review",
+              "topic": "Check what you learned in Module 2",
+              "published": false
+            },
+            {
+              "id": "dm02-interview",
+              "kind": "interview",
+              "title": "Module 2 interview questions",
+              "topic": "Interview questions on marketing analytics",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "dm03",
+          "number": 3,
+          "title": "Finance and Operations Analytics",
+          "summary": "Read the numbers a business is run on, and the operations behind them.",
+          "topicCount": 7,
+          "projectCount": 1,
+          "plannedLessons": 7,
+          "projects": [
+            "A monthly business review pack for a retailer"
+          ],
+          "items": [
+            {
+              "id": "dm03-overview",
+              "kind": "overview",
+              "title": "Module 3: Finance and Operations Analytics",
+              "topic": "Read the numbers a business is run on, and the operations behind them.",
+              "published": false
+            },
+            {
+              "id": "dm03-reading-financial-statements-as-an-analy",
+              "kind": "lesson",
+              "number": 13,
+              "title": "Reading financial statements as an analyst",
+              "topic": "Finance and Operations Analytics",
+              "published": false
+            },
+            {
+              "id": "dm03-budget-versus-actual-variance-analysis",
+              "kind": "lesson",
+              "number": 14,
+              "title": "Budget versus actual: variance analysis",
+              "topic": "Finance and Operations Analytics",
+              "published": false
+            },
+            {
+              "id": "dm03-contribution-margin-and-cost-drivers",
+              "kind": "lesson",
+              "number": 15,
+              "title": "Contribution margin and cost drivers",
+              "topic": "Finance and Operations Analytics",
+              "published": false
+            },
+            {
+              "id": "dm03-pricing-and-discount-analysis",
+              "kind": "lesson",
+              "number": 16,
+              "title": "Pricing and discount analysis",
+              "topic": "Finance and Operations Analytics",
+              "published": false
+            },
+            {
+              "id": "dm03-operations-kpis-throughput-cycle-time-an",
+              "kind": "lesson",
+              "number": 17,
+              "title": "Operations KPIs: throughput, cycle time and service levels",
+              "topic": "Finance and Operations Analytics",
+              "published": false
+            },
+            {
+              "id": "dm03-inventory-and-supply-chain-analytics",
+              "kind": "lesson",
+              "number": 18,
+              "title": "Inventory and supply-chain analytics",
+              "topic": "Finance and Operations Analytics",
+              "published": false
+            },
+            {
+              "id": "dm03-fraud-and-risk-analytics-rules-scores-an",
+              "kind": "lesson",
+              "number": 19,
+              "title": "Fraud and risk analytics: rules, scores and review queues",
+              "topic": "Finance and Operations Analytics",
+              "published": false
+            },
+            {
+              "id": "dm03-project-a-monthly-business-review-pack-for-a-ret",
+              "kind": "project",
+              "number": 20,
+              "title": "Project: A monthly business review pack for a retailer",
+              "topic": "A monthly business review pack for a retailer",
+              "published": false
+            },
+            {
+              "id": "dm03-review",
+              "kind": "review",
+              "title": "Module 3 review",
+              "topic": "Check what you learned in Module 3",
+              "published": false
+            },
+            {
+              "id": "dm03-interview",
+              "kind": "interview",
+              "title": "Module 3 interview questions",
+              "topic": "Interview questions on finance and operations analytics",
+              "published": false
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

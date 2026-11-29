@@ -9,4 +9,3 @@ const outlines = import.meta.glob("../data/courses/*.json", { eager: true, impor
 
 export const COURSES = COURSE_ENTRIES.map((entry) => registerCourse(buildCourse(entry, outlines[`../data/courses/${entry.slug}.json`])));
 export const LIVE_FULL = COURSES.filter((course) => course.status === "live");
-export const ARCHITECTURE = COURSES.find((course) => course.slug === "software-architecture");

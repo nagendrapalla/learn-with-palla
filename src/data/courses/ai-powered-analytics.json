@@ -1,0 +1,353 @@
+{
+  "start": {
+    "id": "start",
+    "title": "Start here",
+    "items": [
+      {
+        "id": "setup",
+        "kind": "setup",
+        "number": 0,
+        "title": "Before you start: tools, datasets and how the course works",
+        "topic": "What you install, the practice datasets and the weekly rhythm",
+        "published": false
+      }
+    ]
+  },
+  "levels": [
+    {
+      "id": "ai",
+      "name": "Level 1: AI for SQL, Python and BI",
+      "short": "AI",
+      "objective": "Let AI draft SQL, Python and BI work, then apply the validation method from the previous course.",
+      "completion": [
+        "Build a safe text-to-SQL assistant",
+        "Run an AI-assisted EDA with a validation log",
+        "Build conversational BI over a governed semantic model"
+      ],
+      "modules": [
+        {
+          "id": "m15",
+          "number": 1,
+          "title": "AI-Powered SQL Analytics",
+          "summary": "Natural-language-to-SQL, schema-aware prompts, AI debugging and optimisation, validation and secure execution.",
+          "topicCount": 8,
+          "projectCount": 1,
+          "plannedLessons": 8,
+          "projects": [
+            "A safe text-to-SQL assistant"
+          ],
+          "items": [
+            {
+              "id": "m15-overview",
+              "kind": "overview",
+              "title": "Module 1: AI-Powered SQL Analytics",
+              "topic": "Natural-language-to-SQL, schema-aware prompts, AI debugging and optimisation, validation and secure execution.",
+              "published": false
+            },
+            {
+              "id": "m15-natural-language-to-sql-with-the-schema",
+              "kind": "lesson",
+              "number": 1,
+              "title": "Natural-language-to-SQL with the schema in context",
+              "topic": "AI-Powered SQL Analytics",
+              "published": false
+            },
+            {
+              "id": "m15-schema-aware-prompts-tables-sample-rows",
+              "kind": "lesson",
+              "number": 2,
+              "title": "Schema-aware prompts: tables, sample rows and business definitions",
+              "topic": "AI-Powered SQL Analytics",
+              "published": false
+            },
+            {
+              "id": "m15-ai-assisted-joins-ctes-and-window-functi",
+              "kind": "lesson",
+              "number": 3,
+              "title": "AI-assisted joins, CTEs and window functions",
+              "topic": "AI-Powered SQL Analytics",
+              "published": false
+            },
+            {
+              "id": "m15-debugging-explaining-and-optimising-quer",
+              "kind": "lesson",
+              "number": 4,
+              "title": "Debugging, explaining and optimising queries with AI",
+              "topic": "AI-Powered SQL Analytics",
+              "published": false
+            },
+            {
+              "id": "m15-handling-ambiguous-questions-and-self-re",
+              "kind": "lesson",
+              "number": 5,
+              "title": "Handling ambiguous questions and self-repair",
+              "topic": "AI-Powered SQL Analytics",
+              "published": false
+            },
+            {
+              "id": "m15-evaluating-a-text-to-sql-assistant",
+              "kind": "lesson",
+              "number": 6,
+              "title": "Evaluating a text-to-SQL assistant",
+              "topic": "AI-Powered SQL Analytics",
+              "published": false
+            },
+            {
+              "id": "m15-secure-execution-read-only-roles-limits",
+              "kind": "lesson",
+              "number": 7,
+              "title": "Secure execution: read-only roles, limits and allow-lists",
+              "topic": "AI-Powered SQL Analytics",
+              "published": false
+            },
+            {
+              "id": "m15-a-library-of-verified-queries",
+              "kind": "lesson",
+              "number": 8,
+              "title": "A library of verified queries",
+              "topic": "AI-Powered SQL Analytics",
+              "published": false
+            },
+            {
+              "id": "m15-project-a-safe-text-to-sql-assistant",
+              "kind": "project",
+              "number": 9,
+              "title": "Project: A safe text-to-SQL assistant",
+              "topic": "A safe text-to-SQL assistant",
+              "published": false
+            },
+            {
+              "id": "m15-review",
+              "kind": "review",
+              "title": "Module 1 review",
+              "topic": "Check what you learned in Module 1",
+              "published": false
+            },
+            {
+              "id": "m15-interview",
+              "kind": "interview",
+              "title": "Module 1 interview questions",
+              "topic": "Interview questions on ai-powered sql analytics",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m16",
+          "number": 2,
+          "title": "AI-Powered Python and Statistical Analysis",
+          "summary": "AI-assisted profiling, cleaning, Pandas code, charts, anomalies and statistics, always with checks.",
+          "topicCount": 8,
+          "projectCount": 1,
+          "plannedLessons": 8,
+          "projects": [
+            "AI-assisted EDA with a validation log"
+          ],
+          "items": [
+            {
+              "id": "m16-overview",
+              "kind": "overview",
+              "title": "Module 2: AI-Powered Python and Statistical Analysis",
+              "topic": "AI-assisted profiling, cleaning, Pandas code, charts, anomalies and statistics, always with checks.",
+              "published": false
+            },
+            {
+              "id": "m16-ai-assisted-data-profiling-and-explorati",
+              "kind": "lesson",
+              "number": 10,
+              "title": "AI-assisted data profiling and exploration",
+              "topic": "AI-Powered Python and Statistical Analysis",
+              "published": false
+            },
+            {
+              "id": "m16-cleaning-assistance-with-assertions",
+              "kind": "lesson",
+              "number": 11,
+              "title": "Cleaning assistance with assertions",
+              "topic": "AI-Powered Python and Statistical Analysis",
+              "published": false
+            },
+            {
+              "id": "m16-pandas-code-generation-and-review",
+              "kind": "lesson",
+              "number": 12,
+              "title": "Pandas code generation and review",
+              "topic": "AI-Powered Python and Statistical Analysis",
+              "published": false
+            },
+            {
+              "id": "m16-visualization-recommendations",
+              "kind": "lesson",
+              "number": 13,
+              "title": "Visualization recommendations",
+              "topic": "AI-Powered Python and Statistical Analysis",
+              "published": false
+            },
+            {
+              "id": "m16-anomaly-investigation",
+              "kind": "lesson",
+              "number": 14,
+              "title": "Anomaly investigation",
+              "topic": "AI-Powered Python and Statistical Analysis",
+              "published": false
+            },
+            {
+              "id": "m16-ai-assisted-statistics-choosing-a-method",
+              "kind": "lesson",
+              "number": 15,
+              "title": "AI-assisted statistics: choosing a method and checking assumptions",
+              "topic": "AI-Powered Python and Statistical Analysis",
+              "published": false
+            },
+            {
+              "id": "m16-checking-an-ai-s-reading-of-statistical",
+              "kind": "lesson",
+              "number": 16,
+              "title": "Checking an AI's reading of statistical results",
+              "topic": "AI-Powered Python and Statistical Analysis",
+              "published": false
+            },
+            {
+              "id": "m16-reproducibility-and-documenting-ai-assis",
+              "kind": "lesson",
+              "number": 17,
+              "title": "Reproducibility and documenting AI-assisted analysis",
+              "topic": "AI-Powered Python and Statistical Analysis",
+              "published": false
+            },
+            {
+              "id": "m16-project-ai-assisted-eda-with-a-validatio",
+              "kind": "project",
+              "number": 18,
+              "title": "Project: AI-assisted EDA with a validation log",
+              "topic": "AI-assisted EDA with a validation log",
+              "published": false
+            },
+            {
+              "id": "m16-review",
+              "kind": "review",
+              "title": "Module 2 review",
+              "topic": "Check what you learned in Module 2",
+              "published": false
+            },
+            {
+              "id": "m16-interview",
+              "kind": "interview",
+              "title": "Module 2 interview questions",
+              "topic": "Interview questions on ai-powered python and statistical analysis",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m17",
+          "number": 3,
+          "title": "AI-Powered BI and Conversational Analytics",
+          "summary": "Conversational BI, AI-assisted DAX, multi-turn analytic dialogue and AI summaries over a governed semantic model.",
+          "topicCount": 8,
+          "projectCount": 1,
+          "plannedLessons": 8,
+          "projects": [
+            "Conversational BI over a semantic model"
+          ],
+          "items": [
+            {
+              "id": "m17-overview",
+              "kind": "overview",
+              "title": "Module 3: AI-Powered BI and Conversational Analytics",
+              "topic": "Conversational BI, AI-assisted DAX, multi-turn analytic dialogue and AI summaries over a governed semantic model.",
+              "published": false
+            },
+            {
+              "id": "m17-conversational-bi-and-natural-language-b",
+              "kind": "lesson",
+              "number": 19,
+              "title": "Conversational BI and natural-language business questions",
+              "topic": "AI-Powered BI and Conversational Analytics",
+              "published": false
+            },
+            {
+              "id": "m17-ai-assisted-dax-with-tests",
+              "kind": "lesson",
+              "number": 20,
+              "title": "AI-assisted DAX with tests",
+              "topic": "AI-Powered BI and Conversational Analytics",
+              "published": false
+            },
+            {
+              "id": "m17-semantic-models-and-measure-descriptions",
+              "kind": "lesson",
+              "number": 21,
+              "title": "Semantic models and measure descriptions for AI",
+              "topic": "AI-Powered BI and Conversational Analytics",
+              "published": false
+            },
+            {
+              "id": "m17-multi-turn-analytic-dialogue-and-analyti",
+              "kind": "lesson",
+              "number": 22,
+              "title": "Multi-turn analytic dialogue and analytic state",
+              "topic": "AI-Powered BI and Conversational Analytics",
+              "published": false
+            },
+            {
+              "id": "m17-ai-generated-dashboards-and-summaries",
+              "kind": "lesson",
+              "number": 23,
+              "title": "AI-generated dashboards and summaries",
+              "topic": "AI-Powered BI and Conversational Analytics",
+              "published": false
+            },
+            {
+              "id": "m17-automated-insights-explaining-why-a-metr",
+              "kind": "lesson",
+              "number": 24,
+              "title": "Automated insights: explaining why a metric moved",
+              "topic": "AI-Powered BI and Conversational Analytics",
+              "published": false
+            },
+            {
+              "id": "m17-governing-ai-features-in-bi",
+              "kind": "lesson",
+              "number": 25,
+              "title": "Governing AI features in BI",
+              "topic": "AI-Powered BI and Conversational Analytics",
+              "published": false
+            },
+            {
+              "id": "m17-personalisation-and-permissions",
+              "kind": "lesson",
+              "number": 26,
+              "title": "Personalisation and permissions",
+              "topic": "AI-Powered BI and Conversational Analytics",
+              "published": false
+            },
+            {
+              "id": "m17-project-conversational-bi-over-a-semanti",
+              "kind": "project",
+              "number": 27,
+              "title": "Project: Conversational BI over a semantic model",
+              "topic": "Conversational BI over a semantic model",
+              "published": false
+            },
+            {
+              "id": "m17-review",
+              "kind": "review",
+              "title": "Module 3 review",
+              "topic": "Check what you learned in Module 3",
+              "published": false
+            },
+            {
+              "id": "m17-interview",
+              "kind": "interview",
+              "title": "Module 3 interview questions",
+              "topic": "Interview questions on ai-powered bi and conversational analytics",
+              "published": false
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "capstone": []
+}

@@ -9,16 +9,15 @@
       "moduleCount": 6
     },
     "python": {
-      "publishedCount": 188,
-      "totalLessons": 162,
-      "totalProjects": 26,
+      "publishedCount": 71,
+      "totalLessons": 69,
+      "totalProjects": 6,
       "firstPath": "/python/what-python-is-and-why-so-many-people-use-it",
       "levelIds": [
         "beginner",
-        "intermediate",
-        "advanced"
+        "intermediate"
       ],
-      "moduleCount": 34
+      "moduleCount": 14
     },
     "java": {
       "publishedCount": 169,
@@ -1018,6 +1017,109 @@
         "advanced"
       ],
       "moduleCount": 7
+    },
+    "analytics-foundations": {
+      "publishedCount": 0,
+      "totalLessons": 22,
+      "totalProjects": 3,
+      "firstPath": "/analytics-foundations",
+      "levelIds": [
+        "beginner"
+      ],
+      "moduleCount": 3
+    },
+    "sql-for-data-analysts": {
+      "publishedCount": 0,
+      "totalLessons": 26,
+      "totalProjects": 4,
+      "firstPath": "/sql-for-data-analysts",
+      "levelIds": [
+        "beginner",
+        "intermediate",
+        "advanced"
+      ],
+      "moduleCount": 4
+    },
+    "data-analysis-with-pandas": {
+      "publishedCount": 0,
+      "totalLessons": 14,
+      "totalProjects": 2,
+      "firstPath": "/data-analysis-with-pandas",
+      "levelIds": [
+        "intermediate"
+      ],
+      "moduleCount": 2
+    },
+    "power-bi-and-storytelling": {
+      "publishedCount": 0,
+      "totalLessons": 20,
+      "totalProjects": 3,
+      "firstPath": "/power-bi-and-storytelling",
+      "levelIds": [
+        "intermediate",
+        "advanced"
+      ],
+      "moduleCount": 3
+    },
+    "generative-ai-for-analysts": {
+      "publishedCount": 0,
+      "totalLessons": 21,
+      "totalProjects": 3,
+      "firstPath": "/generative-ai-for-analysts",
+      "levelIds": [
+        "ai"
+      ],
+      "moduleCount": 3
+    },
+    "ai-powered-analytics": {
+      "publishedCount": 0,
+      "totalLessons": 24,
+      "totalProjects": 3,
+      "firstPath": "/ai-powered-analytics",
+      "levelIds": [
+        "ai"
+      ],
+      "moduleCount": 3
+    },
+    "analyst-portfolio-and-job-prep": {
+      "publishedCount": 0,
+      "totalLessons": 11,
+      "totalProjects": 1,
+      "firstPath": "/analyst-portfolio-and-job-prep",
+      "levelIds": [
+        "advanced"
+      ],
+      "moduleCount": 1
+    },
+    "ai-agents-for-analysts": {
+      "publishedCount": 0,
+      "totalLessons": 8,
+      "totalProjects": 1,
+      "firstPath": "/ai-agents-for-analysts",
+      "levelIds": [
+        "ai"
+      ],
+      "moduleCount": 1
+    },
+    "advanced-analytics": {
+      "publishedCount": 0,
+      "totalLessons": 21,
+      "totalProjects": 3,
+      "firstPath": "/advanced-analytics",
+      "levelIds": [
+        "advanced"
+      ],
+      "moduleCount": 3
+    },
+    "domain-analytics": {
+      "publishedCount": 0,
+      "totalLessons": 17,
+      "totalProjects": 3,
+      "firstPath": "/domain-analytics",
+      "levelIds": [
+        "advanced"
+      ],
+      "moduleCount": 3
     }
   },
   "sharedTitles": [

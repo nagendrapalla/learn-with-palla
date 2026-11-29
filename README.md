@@ -1,18 +1,41 @@
 # Learn With Palla
 
-Learn With Palla is a free learning portal for software and AI, built with React and Vite. Courses cover programming, software architecture and AI engineering, with short lessons, hands-on practice and projects.
+Learn With Palla is a free learning portal, built with React and Vite. **The whole site is focused on one role: data analyst.** Every course aims for about **80% hands-on practice and 20% theory**.
 
-## Courses
-- **60 Days of Software Architecture** (`/software-architecture`): available now, with 38 of 60 lessons published.
-- **Complete Python Programming** (`/python`): available now. 34 modules in three levels, with 162 lessons and 26 projects.
-- **Complete Core Java** (`/java`): available now. 32 modules in three levels, with 143 lessons and 26 projects.
-- **JavaScript** has no content yet and is listed as "Coming soon" (it is `announced` in `src/data/catalogue.json`).
+## Courses (visible)
+The data analyst route, in order. It is `data-analyst` in `src/data/paths.json`. The order is the order to learn in: foundations, SQL, Python, Pandas, BI, advanced analytics, domain skills, then AI (prompting and validation first, then AI-powered analytics, then agents), then the portfolio.
 
-The full plan, with every course, its prerequisites, the learning paths, the course standards and the order of publishing, is in [`docs/curriculum/`](docs/curriculum/README.md). What the platform itself must become to hold them all (build size, catalogue, search, verification) is in [`docs/PLATFORM_PLAN.md`](docs/PLATFORM_PLAN.md). It is the source of truth for what the platform will teach; `src/data/catalogue.json` is what is live.
+1. **Analytics Foundations: Thinking, Excel and Statistics** (`/analytics-foundations`), coming soon: 3 modules, 22 lessons, 3 projects
+2. **SQL for Data Analysts** (`/sql-for-data-analysts`), coming soon: 4 modules, 26 lessons, 4 projects
+3. **Python for AI** (`/python`), **open now**: 14 modules, 69 lessons, 4 projects
+4. **Data Analysis with Pandas** (`/data-analysis-with-pandas`), coming soon: 2 modules, 14 lessons, 2 projects
+5. **Power BI, Metrics and Data Storytelling** (`/power-bi-and-storytelling`), coming soon: 3 modules, 20 lessons, 3 projects
+6. **Advanced Analytics: Experiments, Forecasting and Predictive Models** (`/advanced-analytics`), coming soon: 3 modules, 21 lessons, 3 projects
+7. **Domain Analytics: Product, Marketing, Finance and Operations** (`/domain-analytics`), coming soon: 3 modules, 17 lessons, 3 projects
+8. **Generative AI, Prompting and Validation for Analysts** (`/generative-ai-for-analysts`), coming soon: 3 modules, 21 lessons, 3 projects
+9. **AI-Powered SQL, Python and BI** (`/ai-powered-analytics`), coming soon: 3 modules, 24 lessons, 3 projects
+10. **Reporting Automation and AI Agents for Analysts** (`/ai-agents-for-analysts`), coming soon: 1 modules, 8 lessons, 1 projects
+11. **Analyst Portfolio, Job Preparation and Capstone** (`/analyst-portfolio-and-job-prep`), coming soon: 1 modules, 11 lessons, 1 projects
 
-The portal is free and needs no account. It has a home page (`/`), a course catalog with search (`/courses`), a course page with the full curriculum (`/learning-path`), site-wide lesson search (`/search`), and an about page (`/about`). Lesson pages use a sidebar + content-window layout: the course outline and progress sit in the sidebar, the lesson in the content window, with a "Mark as complete" button and previous/next navigation.
+Courses 1, 2 and 4 to 11 are roadmaps with no lessons written yet. Courses 1, 2, 4, 5 and 8 to 10 come from the old single "AI for Data Analysts" course (now hidden), split by module and de-duplicated; Advanced Analytics and Domain Analytics are new.
 
-Progress (completed lessons and the last lesson opened) is saved only in the visitor's browser (`localStorage`); there are no accounts or servers. Lesson source files live in `src/content/lessons/` and are rendered through the React lesson routes.
+**No duplicate lessons.** `npm run catalogue` (and so `npm run build`) fails if two lessons or projects in the visible courses share a title or are near copies. Teach a concept once, where it is first needed; a later course applies it and links back instead of teaching it again.
+
+## Design
+Minimal: a white page, one ink colour, hairlines instead of boxes, and amber only as a small accent. There are no images or gradients. The home page, the Courses page, About and the course pages share a few pieces: the course list (`src/components/CourseList.jsx`), `page-head`, `section` and `split` blocks. The styles are in `styles.css`; its unused rules can be removed with a class-usage check, so do not leave dead styles behind.
+
+## Hidden, not deleted
+Everything else (AI for Data Analysts as one course, SQL Fundamentals, Software Architecture, Java, JavaScript, and the other roadmap courses) is **hidden**: it stays in the repository with its outline and lessons, but is not shown anywhere on the site and its address returns "not found".
+- A course is hidden with `"hidden": true` on its entry in `src/data/catalogue.json`. Remove the flag to bring it back.
+- A module is hidden with `"hidden": true` on its entry in the course's outline file (`src/data/courses/<slug>.json`). The Python course hides the modules the analyst role does not need this way.
+- A learning path is hidden with `"hidden": true` in `src/data/paths.json`.
+
+## Plans
+The site has no plans page: it shows only the data analyst route. The earlier course and role plans are kept for reference in [`docs/archive/`](docs/archive/). The data analyst curriculum is in [`docs/data-analyst-2027/`](docs/data-analyst-2027/README.md). The standard for every course (including the 80/20 rule) is [`docs/curriculum/COURSE_STANDARDS.md`](docs/curriculum/COURSE_STANDARDS.md).
+
+The portal is free for life. It has a home page (`/`), a course catalog with search (`/courses`), a course page with the full curriculum (`/learning-path`), site-wide lesson search (`/search`), and an about page (`/about`). Lesson pages use a sidebar + content-window layout: the course outline and progress sit in the sidebar, the lesson in the content window, with a "Mark as complete" button and previous/next navigation.
+
+Progress (completed lessons and the last lesson opened) is saved only in the visitor's browser (`localStorage`); there are no accounts or servers yet (a login and a backend with a database are planned). Lesson source files live in `src/content/lessons/` and are rendered through the React lesson routes.
 
 **Lesson engine.** Architecture days can be authored as data and rendered by one reusable engine (`src/lesson-engine/`). A structured lesson is a file `src/content/architecture/day-NN.js` that follows the schema in `src/lesson-engine/schema.js`: standard sections (introduction, core concept, internals, approaches, trade-offs, case study, exercise, assessment; a lesson can use any subset, in that order) made of typed blocks such as diagrams, animated flows, sequence diagrams, comparisons, trade-off matrices, ADRs, case studies, exercises and a graded assessment. If a day has a structured file the engine renders it; every other day keeps using its HTML file in `src/content/lessons/`. Each section declares its `minutes`, which must add up to the lesson's `estimatedMinutes` (the schema check warns otherwise). Anything beyond the core path goes into an optional `deeper` block (closed by default and rendered only when opened), so a day can stay at about 15 minutes while still offering depth. Every lesson (Days 1 to 38) uses the engine in an article layout: a minimal header, one column of text with small figures, a floating "On this page" panel, and the quiz in a popup (`src/lesson-engine/ArticleLesson.jsx`, `article.css`, `article/figures.jsx`). A lesson has six sections (introduction, core concept, how it works, why it matters, in real projects, check yourself; about 13 minutes, no exercises). Day 1 and Day 2 are written directly in article blocks. Days 3 to 38 are written with the small helpers in `src/content/architecture/_kit.js` (`scene`, `step`, `q`) and turned into the article layout by `_article.js`, which draws each lesson's diagram as a static figure and turns interactive pieces (trees, simulators, matrices, comparisons) into lists and tables. The "In real projects" section is data in `_practice.js` (Days 1 to 10) and `_practice-11-37.js`: how the lesson helps on a real project, one documented real-world case shown in a dark highlighted block, and three things to try, with sources under "Further reading". Only add a case whose facts you have checked against a source. The classic layout (`StructuredLesson.jsx`, with animated flows and interactive blocks) is still available to any lesson that does not set `layout: "article"`. Quiz options are shuffled in a fixed order per lesson when it loads, so the right answer is not always in the same place. The older HTML lesson path in `src/lessons.js` is kept for any future day that is not yet converted. Per-lesson progress (finished sections, bookmarks, quiz answers, reflections) is saved in the browser only, and finishing every section of a lesson marks the day complete.
 

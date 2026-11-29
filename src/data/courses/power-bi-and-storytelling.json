@@ -1,0 +1,334 @@
+{
+  "start": {
+    "id": "start",
+    "title": "Start here",
+    "items": [
+      {
+        "id": "setup",
+        "kind": "setup",
+        "number": 0,
+        "title": "Before you start: tools, datasets and how the course works",
+        "topic": "What you install, the practice datasets and the weekly rhythm",
+        "published": false
+      }
+    ]
+  },
+  "levels": [
+    {
+      "id": "intermediate",
+      "name": "Level 1: Power BI and business intelligence",
+      "short": "Intermediate",
+      "objective": "Build a governed, interactive Power BI report on a proper model.",
+      "completion": [
+        "Connect, model and secure a dataset",
+        "Write DAX measures with time intelligence",
+        "Publish, refresh and tune a report"
+      ],
+      "modules": [
+        {
+          "id": "m08",
+          "number": 1,
+          "title": "Power BI and Business Intelligence",
+          "summary": "Power Query, data models, DAX, time intelligence, interactive reports and row-level security, with 30 exercises.",
+          "topicCount": 8,
+          "projectCount": 1,
+          "plannedLessons": 8,
+          "projects": [
+            "Executive dashboard with row-level security"
+          ],
+          "items": [
+            {
+              "id": "m08-overview",
+              "kind": "overview",
+              "title": "Module 1: Power BI and Business Intelligence",
+              "topic": "Power Query, data models, DAX, time intelligence, interactive reports and row-level security, with 30 exercises.",
+              "published": false
+            },
+            {
+              "id": "m08-connecting-power-bi-to-data-sources-stor",
+              "kind": "lesson",
+              "number": 1,
+              "title": "Connecting Power BI to data: sources, storage modes and gateways",
+              "topic": "Power BI and Business Intelligence",
+              "published": false
+            },
+            {
+              "id": "m08-relationships-cardinality-and-filter-dir",
+              "kind": "lesson",
+              "number": 2,
+              "title": "Relationships, cardinality and filter direction in a Power BI model",
+              "topic": "Power BI and Business Intelligence",
+              "published": false
+            },
+            {
+              "id": "m08-dax-measures-and-calculated-columns",
+              "kind": "lesson",
+              "number": 3,
+              "title": "DAX: measures and calculated columns",
+              "topic": "Power BI and Business Intelligence",
+              "published": false
+            },
+            {
+              "id": "m08-filter-context-and-calculate",
+              "kind": "lesson",
+              "number": 4,
+              "title": "Filter context and CALCULATE",
+              "topic": "Power BI and Business Intelligence",
+              "published": false
+            },
+            {
+              "id": "m08-time-intelligence",
+              "kind": "lesson",
+              "number": 5,
+              "title": "Time intelligence",
+              "topic": "Power BI and Business Intelligence",
+              "published": false
+            },
+            {
+              "id": "m08-interactive-reports-slicers-drill-throug",
+              "kind": "lesson",
+              "number": 6,
+              "title": "Interactive reports: slicers, drill-through and tooltips",
+              "topic": "Power BI and Business Intelligence",
+              "published": false
+            },
+            {
+              "id": "m08-row-level-security",
+              "kind": "lesson",
+              "number": 7,
+              "title": "Row-level security",
+              "topic": "Power BI and Business Intelligence",
+              "published": false
+            },
+            {
+              "id": "m08-publishing-refresh-and-performance",
+              "kind": "lesson",
+              "number": 8,
+              "title": "Publishing, refresh and performance",
+              "topic": "Power BI and Business Intelligence",
+              "published": false
+            },
+            {
+              "id": "m08-project-executive-dashboard-with-row-lev",
+              "kind": "project",
+              "number": 9,
+              "title": "Project: Executive dashboard with row-level security",
+              "topic": "Executive dashboard with row-level security",
+              "published": false
+            },
+            {
+              "id": "m08-review",
+              "kind": "review",
+              "title": "Module 1 review",
+              "topic": "Check what you learned in Module 1",
+              "published": false
+            },
+            {
+              "id": "m08-interview",
+              "kind": "interview",
+              "title": "Module 1 interview questions",
+              "topic": "Interview questions on power bi and business intelligence",
+              "published": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "advanced",
+      "name": "Level 2: Metrics, semantic layers and storytelling",
+      "short": "Advanced",
+      "objective": "Define metrics you can trust and present findings so stakeholders act on them.",
+      "completion": [
+        "Define, catalogue and test business metrics",
+        "Write an executive summary and a decision memo",
+        "Present findings and handle questions"
+      ],
+      "modules": [
+        {
+          "id": "m11",
+          "number": 2,
+          "title": "Business Metrics and Semantic Layers",
+          "summary": "Define metrics once so that people and tools get the same answer.",
+          "topicCount": 6,
+          "projectCount": 1,
+          "plannedLessons": 6,
+          "projects": [
+            "A semantic layer for a business domain"
+          ],
+          "items": [
+            {
+              "id": "m11-overview",
+              "kind": "overview",
+              "title": "Module 2: Business Metrics and Semantic Layers",
+              "topic": "Define metrics once so that people and tools get the same answer.",
+              "published": false
+            },
+            {
+              "id": "m11-why-metric-definitions-matter",
+              "kind": "lesson",
+              "number": 10,
+              "title": "Why metric definitions matter",
+              "topic": "Business Metrics and Semantic Layers",
+              "published": false
+            },
+            {
+              "id": "m11-defining-a-metric-grain-filters-time-and",
+              "kind": "lesson",
+              "number": 11,
+              "title": "Defining a metric: grain, filters, time and owner",
+              "topic": "Business Metrics and Semantic Layers",
+              "published": false
+            },
+            {
+              "id": "m11-hierarchies-and-drill-paths-in-a-semanti",
+              "kind": "lesson",
+              "number": 12,
+              "title": "Hierarchies and drill paths in a semantic layer",
+              "topic": "Business Metrics and Semantic Layers",
+              "published": false
+            },
+            {
+              "id": "m11-a-metric-catalogue-and-certification",
+              "kind": "lesson",
+              "number": 13,
+              "title": "A metric catalogue and certification",
+              "topic": "Business Metrics and Semantic Layers",
+              "published": false
+            },
+            {
+              "id": "m11-exposing-a-semantic-layer-to-bi-and-sql",
+              "kind": "lesson",
+              "number": 14,
+              "title": "Exposing a semantic layer to BI and SQL",
+              "topic": "Business Metrics and Semantic Layers",
+              "published": false
+            },
+            {
+              "id": "m11-testing-and-versioning-metric-definition",
+              "kind": "lesson",
+              "number": 15,
+              "title": "Testing and versioning metric definitions",
+              "topic": "Business Metrics and Semantic Layers",
+              "published": false
+            },
+            {
+              "id": "m11-project-a-semantic-layer-for-a-business",
+              "kind": "project",
+              "number": 16,
+              "title": "Project: A semantic layer for a business domain",
+              "topic": "A semantic layer for a business domain",
+              "published": false
+            },
+            {
+              "id": "m11-review",
+              "kind": "review",
+              "title": "Module 2 review",
+              "topic": "Check what you learned in Module 2",
+              "published": false
+            },
+            {
+              "id": "m11-interview",
+              "kind": "interview",
+              "title": "Module 2 interview questions",
+              "topic": "Interview questions on business metrics and semantic layers",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m12",
+          "number": 3,
+          "title": "Data Storytelling and Stakeholder Communication",
+          "summary": "Turn analysis into a clear, honest story that leads to a decision.",
+          "topicCount": 6,
+          "projectCount": 1,
+          "plannedLessons": 6,
+          "projects": [
+            "A decision memo with charts"
+          ],
+          "items": [
+            {
+              "id": "m12-overview",
+              "kind": "overview",
+              "title": "Module 3: Data Storytelling and Stakeholder Communication",
+              "topic": "Turn analysis into a clear, honest story that leads to a decision.",
+              "published": false
+            },
+            {
+              "id": "m12-audience-and-decision-first",
+              "kind": "lesson",
+              "number": 17,
+              "title": "Audience and decision first",
+              "topic": "Data Storytelling and Stakeholder Communication",
+              "published": false
+            },
+            {
+              "id": "m12-the-structure-of-a-data-story",
+              "kind": "lesson",
+              "number": 18,
+              "title": "The structure of a data story",
+              "topic": "Data Storytelling and Stakeholder Communication",
+              "published": false
+            },
+            {
+              "id": "m12-choosing-charts-and-avoiding-misleading",
+              "kind": "lesson",
+              "number": 19,
+              "title": "Choosing charts and avoiding misleading visuals",
+              "topic": "Data Storytelling and Stakeholder Communication",
+              "published": false
+            },
+            {
+              "id": "m12-presenting-uncertainty-and-limits-honest",
+              "kind": "lesson",
+              "number": 20,
+              "title": "Presenting uncertainty and limits honestly",
+              "topic": "Data Storytelling and Stakeholder Communication",
+              "published": false
+            },
+            {
+              "id": "m12-writing-an-executive-summary",
+              "kind": "lesson",
+              "number": 21,
+              "title": "Writing an executive summary",
+              "topic": "Data Storytelling and Stakeholder Communication",
+              "published": false
+            },
+            {
+              "id": "m12-presenting-and-handling-questions",
+              "kind": "lesson",
+              "number": 22,
+              "title": "Presenting and handling questions",
+              "topic": "Data Storytelling and Stakeholder Communication",
+              "published": false
+            },
+            {
+              "id": "m12-project-a-decision-memo-with-charts",
+              "kind": "project",
+              "number": 23,
+              "title": "Project: A decision memo with charts",
+              "topic": "A decision memo with charts",
+              "published": false
+            },
+            {
+              "id": "m12-review",
+              "kind": "review",
+              "title": "Module 3 review",
+              "topic": "Check what you learned in Module 3",
+              "published": false
+            },
+            {
+              "id": "m12-interview",
+              "kind": "interview",
+              "title": "Module 3 interview questions",
+              "topic": "Interview questions on data storytelling and stakeholder communication",
+              "published": false
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "capstone": []
+}

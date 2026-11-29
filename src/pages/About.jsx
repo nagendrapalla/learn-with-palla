@@ -2,8 +2,6 @@ import { Link } from "react-router-dom";
 import { useEffect, useState } from "react";
 import { useLocation } from "react-router-dom";
 import { Icon } from "../components/Icons.jsx";
-import { newsletterUrl } from "../lib/curriculum.js";
-import { TOPICS } from "../lib/topics.js";
 import { aboutSeo } from "../lib/seo.js";
 import { useSeo } from "../lib/useSeo.js";
 
@@ -35,7 +33,7 @@ function CopyNumber() {
 }
 
 const principles = [
-  ["gift", "Free for everyone", "No fees and nothing to unlock. Your progress stays in your own browser, or sync it across devices with an optional free account."],
+  ["gift", "Free for everyone", "No fees and nothing to unlock. Your progress stays in your own browser."],
   ["check", "Examples that really run", "Code is run automatically, and the output a lesson shows comes from a real run, never a guess."],
   ["layers", "In order, in depth", "Courses are planned as a whole, so each one builds on the last and nothing is taught twice."],
   ["target", "Practice over theory", "Every module has exercises, a project and interview questions, so you can use what you learn."],
@@ -57,8 +55,8 @@ export default function About() {
             <span className="kicker kicker-light">About me</span>
             <h1>Hi, I'm Nagendra Palla.</h1>
             <p>
-              I write the courses on Learn With Palla, from a first program to production AI systems.
-              My aim is simple: teach software and AI in order, in plain words, with practice you can run yourself.
+              I write every course on Learn With Palla.
+              My aim is simple: get you job-ready as a data analyst, in plain words, with practice you can run yourself.
             </p>
             <div className="hero-actions">
               <a className="btn btn-primary" href="#contact">Talk to me on WhatsApp <Icon name="arrow" /></a>
@@ -72,21 +70,19 @@ export default function About() {
         <div className="container about-grid">
           <div className="about-copy">
             <span className="kicker">Why this site exists</span>
-            <h2>One place to learn software and AI, properly.</h2>
+            <h2>One place to become a data analyst, properly.</h2>
             <p>
-              Learning to build software, and now AI systems, usually means stitching together scattered
+              Learning data analysis, and now AI-assisted analysis, usually means stitching together scattered
               tutorials. Each one teaches a piece, few explain how the pieces fit, and many show examples
               that were never run.
             </p>
             <p>
-              Learn With Palla is my answer: a single place where programming, software architecture and
-              AI engineering are taught as connected courses. Lessons are short, the practice is hands-on,
-              and the courses are free. You can start with any course and go as deep as you like.
+              Learn With Palla is my answer, and for now it is focused on one role: data analyst. Python for AI,
+              SQL and AI-assisted analytics are taught as connected courses. Lessons are short, about 80% of the
+              time is hands-on practice, and the courses are free.
             </p>
             <div className="card-actions">
-              {TOPICS.map((topic) => (
-                <Link className="chip" to={`/courses?topic=${topic.key}`} key={topic.key}>{topic.label}</Link>
-              ))}
+              <Link className="chip" to="/courses">Data analyst courses</Link>
             </div>
           </div>
           <ul className="principles">
@@ -108,7 +104,6 @@ export default function About() {
             </p>
             <ul className="contact-list">
               <li><Icon name="mail" /><span>WhatsApp: <b>{WHATSAPP_NUMBER}</b></span></li>
-              <li><Icon name="book" /><span>Weekly software architecture notes: <a href={newsletterUrl} target="_blank" rel="noopener noreferrer">Architect's Notebook</a></span></li>
             </ul>
             <a className="btn btn-primary" href={WHATSAPP_LINK} target="_blank" rel="noopener noreferrer">
               Open WhatsApp <Icon name="external" />
