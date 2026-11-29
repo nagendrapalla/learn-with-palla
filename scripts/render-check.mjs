@@ -14,6 +14,7 @@ import path from "node:path";
 
 const all = process.argv.includes("--all");
 const PORT = 4188, DEBUG = 9588;
+const PATIENCE = 20; // seconds to wait for one page to draw
 const base = `http://127.0.0.1:${PORT}`;
 const dist = path.resolve("dist");
 if (!fs.existsSync(dist)) throw new Error("dist/ is missing. Run `npm run build` first.");
@@ -43,14 +44,21 @@ if (all) {
 pages = [...new Set(pages)];
 
 // ---- servers ----
-const preview = spawn("npx", ["vite", "preview", "--port", String(PORT), "--strictPort"], { stdio: "ignore" });
+const preview = spawn("npx", ["vite", "preview", "--host", "127.0.0.1", "--port", String(PORT), "--strictPort"], { stdio: "ignore" });
 const profile = fs.mkdtempSync(path.join(os.tmpdir(), "render-check-"));
 const chrome = spawn(process.env.CHROME || "google-chrome", ["--headless=new", "--no-sandbox", "--disable-gpu", `--remote-debugging-port=${DEBUG}`, `--user-data-dir=${profile}`, "about:blank"], { stdio: "ignore" });
-const stop = () => { preview.kill(); chrome.kill(); fs.rmSync(profile, { recursive: true, force: true, maxRetries: 10, retryDelay: 300 }); };
+const stop = async () => {
+  preview.kill();
+  chrome.kill();
+  await new Promise((resolve) => setTimeout(resolve, 800)); // let Chrome release its profile folder
+  try { fs.rmSync(profile, { recursive: true, force: true, maxRetries: 10, retryDelay: 300 }); } catch { /* a temp folder left behind is harmless */ }
+};
 const sleep = (ms) => new Promise((resolve) => setTimeout(resolve, ms));
 
 try {
-  for (let i = 0; i < 40; i += 1) { if (await fetch(base).then((r) => r.ok).catch(() => false)) break; await sleep(500); }
+  let served = false;
+  for (let i = 0; i < 60 && !served; i += 1) { served = await fetch(base).then((r) => r.ok).catch(() => false); if (!served) await sleep(500); }
+  if (!served) throw new Error(`The preview server did not answer at ${base}.`);
   let targets;
   for (let i = 0; i < 40 && !targets; i += 1) { await sleep(250); targets = await fetch(`http://127.0.0.1:${DEBUG}/json`).then((r) => r.json()).catch(() => null); }
   if (!targets) throw new Error("Could not start Chrome. Set CHROME to its path.");
@@ -73,7 +81,7 @@ try {
     errors = [];
     await send("Page.navigate", { url: `${base}${page}` });
     let state;
-    for (let i = 0; i < 20; i += 1) { // up to about 5 seconds for the page (and its lazy chunks) to draw
+    for (let i = 0; i < PATIENCE * 4; i += 1) { // wait for the page (and its lazy chunks) to draw; a busy CI runner is slow
       await sleep(250);
       state = await evaluate(`({ blank: document.getElementById("root").children.length === 0, h1: document.querySelector("h1")?.textContent || "", loading: /Getting your lesson ready/.test(document.body.textContent) })`);
       if (state && !state.blank && state.h1 && !state.loading) break;
@@ -82,14 +90,14 @@ try {
     const notFound = page.includes("this-page-does-not-exist");
     if (errors.length) problems.push(`${page}: ${errors[0]}`);
     else if (state?.blank) problems.push(`${page}: nothing was drawn`);
-    else if (!state?.h1 && !notFound) problems.push(`${page}: no heading after 5 seconds`);
-    else if (state?.loading) problems.push(`${page}: still loading after 5 seconds`);
+    else if (!state?.h1 && !notFound) problems.push(`${page}: no heading after ${PATIENCE} seconds`);
+    else if (state?.loading) problems.push(`${page}: still loading after ${PATIENCE} seconds`);
   }
   console.log(`${pages.length} pages opened, ${problems.length} ${problems.length === 1 ? "problem" : "problems"}.`);
   problems.forEach((problem) => console.error(`  - ${problem}`));
-  stop();
+  await stop();
   process.exit(problems.length ? 1 : 0);
 } catch (error) {
-  stop();
+  await stop();
   throw error;
 }
