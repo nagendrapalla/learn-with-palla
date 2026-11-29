@@ -1,8 +1,33 @@
 import { Link } from "react-router-dom";
 import { Icon } from "../components/Icons.jsx";
 import { LIVE_COURSES, PATHS } from "../lib/curriculum.js";
+import { useProgress } from "../lib/progress.js";
 import { homeSeo } from "../lib/seo.js";
 import { useSeo } from "../lib/useSeo.js";
+
+// What each stage of the route is for, shown under its signboard.
+const STAGE_NOTES = {
+  Foundations: "Think like an analyst, query data with SQL and write the Python you need.",
+  "Core tools": "Clean and explore data with Pandas, then build dashboards and tell the story.",
+  Specialise: "Answer causal and forecasting questions, and speak the language of a business function.",
+  "With AI": "Prompt well, validate every result, and automate the routine work with AI you can trust.",
+  "Get hired": "Turn what you built into a portfolio, a position and an offer.",
+};
+
+// One milestone stone on the road. Status is written in words as well as colour, and the open course is marked.
+function Stone({ course, km }) {
+  const live = course.status === "live";
+  const progress = useProgress(course.slug);
+  const status = live ? (progress.started ? `${progress.percent}% done` : "Open now") : "Coming soon";
+  return (
+    <li className={`lp-road-card${live ? " is-open" : ""}`} aria-current={live ? "step" : undefined}>
+      <i className="lp-cap"><span className="sr-only">Milestone </span>KM {String(km).padStart(2, "0")}</i>
+      {live ? <span className="lp-here">You are here</span> : null}
+      <strong>{course.title}</strong>
+      <span className="lp-status">{status}</span>
+    </li>
+  );
+}
 
 const learn = [
   ["A little theory", "About 20% of each lesson: one idea in plain words, then straight to the task."],
@@ -109,7 +134,11 @@ export default function Home() {
             <h2 id="route-heading">{totals.courses} courses, five stages.</h2>
             <p>Take them in order. Each one builds on the last, and nothing is taught twice. The Courses page has the details of every course.</p>
           </div>
-          <ol className="lp-road">
+          <ul className="lp-legend" aria-label="How to read the road">
+            <li><i className="lp-dot is-open" aria-hidden="true" /> Open now: you can start today</li>
+            <li><i className="lp-dot" aria-hidden="true" /> Coming soon: the roadmap is public, lessons open in order</li>
+          </ul>
+          <ol className="lp-road" aria-labelledby="route-heading">
             <li className="lp-road-start" aria-hidden="true"><span className="lp-node">0</span><b>Start here <small>KM 00</small></b></li>
             {stages.map((stage, index) => {
               const start = stages.slice(0, index).reduce((sum, item) => sum + item.steps.length, 0);
@@ -120,15 +149,10 @@ export default function Home() {
                     <h3>{stage.title}</h3>
                     <span>Stage {index + 1} of {stages.length} · {stage.steps.length} {stage.steps.length === 1 ? "milestone" : "milestones"}</span>
                   </div>
-                  <div className="lp-road-cards">
-                    {stage.steps.map((course, position) => (
-                      <div className={`lp-road-card${course.status === "live" ? " is-open" : ""}`} key={course.slug}>
-                        <i className="lp-cap">KM {String(start + position + 1).padStart(2, "0")}</i>
-                        <strong>{course.title}</strong>
-                        <span>{course.status === "live" ? "Open now" : "Coming soon"}</span>
-                      </div>
-                    ))}
-                  </div>
+                  <p className="lp-road-note">{STAGE_NOTES[stage.title]}</p>
+                  <ul className="lp-road-cards" aria-label={`${stage.title}: courses in order`}>
+                    {stage.steps.map((course, position) => <Stone course={course} km={start + position + 1} key={course.slug} />)}
+                  </ul>
                 </li>
               );
             })}
