@@ -7,7 +7,6 @@ import { toggleTheme, useTheme } from "../lib/theme.js";
 const navigation = [
   { to: "/", label: "Home" },
   { to: "/courses", label: "Courses" },
-  { to: "/roles", label: "Roles" },
   { to: "/about", label: "About me" },
 ];
 
@@ -100,7 +99,6 @@ export function Footer() {
       <div className="container footer-base">
         <nav aria-label="Footer">
           <Link to="/courses">Courses</Link>
-          <Link to="/roles">Roles</Link>
           <Link to="/about">About</Link>
           <Link to="/about#contact">Contact</Link>
           <Link to="/privacy">Privacy</Link>

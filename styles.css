@@ -688,7 +688,6 @@ a.tile:hover .tile-status:not(.is-done) { color: var(--accent); }
 
 /* ---------- Home and course pictures (platform-wide landing page) ---------- */
 .badge-live { background: color-mix(in srgb, var(--good) 16%, var(--surface)); color: var(--good); }
-.band-lede { max-width: 62ch; margin-top: 10px; color: var(--muted); font-size: 1.04rem; }
 
 .tile-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 16px; }
 .ctile { display: flex; flex-direction: column; overflow: hidden; border: 1px solid var(--line); border-radius: 16px; background: var(--surface); box-shadow: var(--shadow-sm); transition: transform 0.2s ease, box-shadow 0.2s ease; }
@@ -955,7 +954,6 @@ a.tile:hover .tile-status:not(.is-done) { color: var(--accent); }
   .lp-learn-grid { grid-template-columns: minmax(0, 1fr); }
 }
 :root[data-theme="dark"] .lp-projects li:nth-child(even) { border-top-color: #6B7C93; }
-.courses-note { margin-top: 32px; }
 
 /* The strip under the numbers: tools and skills, instead of an empty band. */
 .lp-tools { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 20px 40px; padding: 28px 4px 4px; }

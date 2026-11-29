@@ -83,7 +83,6 @@ export default function About() {
             </p>
             <div className="card-actions">
               <Link className="chip" to="/courses">Data analyst courses</Link>
-              <Link className="chip" to="/roles">Roles</Link>
             </div>
           </div>
           <ul className="principles">
