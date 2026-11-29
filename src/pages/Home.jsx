@@ -119,31 +119,6 @@ export default function Home() {
         </div>
       </section>
 
-      <section className="lp-section lp-white lp-numbers-section" aria-labelledby="numbers-heading">
-        <div className="container">
-          <div className="lp-numbers-head">
-            <span className="kicker">Our numbers</span>
-            <h2 id="numbers-heading">The route <em>in numbers</em></h2>
-            <p>Everything on this site is free, planned in order and built around work you do yourself.</p>
-          </div>
-          <ul className="lp-numbers">
-            {[
-              [totals.courses, "", "courses"],
-              [stages.length, "", "stages in order"],
-              [totals.lessons, "", "lessons planned"],
-              [totals.projects, "", "projects to keep"],
-              [tools.length, "", "tools you will use"],
-              [80, "%", "hands-on practice"],
-            ].map(([value, unit, label]) => (
-              <li key={label}>
-                <b>{value}<small>{unit}</small></b>
-                <span>{label}</span>
-              </li>
-            ))}
-          </ul>
-        </div>
-      </section>
-
       <section className="lp-section lp-white" aria-label="Tools and skills">
         <div className="container">
           <div className="lp-tools">
@@ -172,6 +147,31 @@ export default function Home() {
               </ul>
             </div>
           </div>
+        </div>
+      </section>
+
+      <section className="lp-section lp-white lp-numbers-section" aria-labelledby="numbers-heading">
+        <div className="container">
+          <div className="lp-numbers-head">
+            <span className="kicker">Our numbers</span>
+            <h2 id="numbers-heading">The route <em>in numbers</em></h2>
+            <p>Everything on this site is free, planned in order and built around work you do yourself.</p>
+          </div>
+          <ul className="lp-numbers">
+            {[
+              [totals.courses, "", "courses"],
+              [stages.length, "", "stages in order"],
+              [totals.lessons, "", "lessons planned"],
+              [totals.projects, "", "projects to keep"],
+              [tools.length, "", "tools you will use"],
+              [80, "%", "hands-on practice"],
+            ].map(([value, unit, label]) => (
+              <li key={label}>
+                <b>{value}<small>{unit}</small></b>
+                <span>{label}</span>
+              </li>
+            ))}
+          </ul>
         </div>
       </section>
 
