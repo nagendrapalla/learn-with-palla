@@ -1127,3 +1127,10 @@ a.tile:hover .tile-status:not(.is-done) { color: var(--accent); }
 /* Sidebar: only the Course content block keeps a background. Modules and lessons sit directly on the sidebar. */
 .sidebar .week-panel, .sidebar .week-head { background: none; }
 .sidebar .week-panel { border-color: rgba(255, 255, 255, 0.1); }
+
+/* Sidebar: no borders either. Spacing separates modules and lessons. */
+.sidebar .week-panel, .sidebar .week-head, .sidebar .week-panel-body, .sidebar .lesson-row, .sidebar .outline-head { border: 0; }
+.sidebar .week-panel { overflow: visible; }
+.sidebar .week-head { padding: 12px 16px 6px; }
+.sidebar .outline-weeks { gap: 18px; }
+.sidebar .lesson-row { border-radius: 8px; }
