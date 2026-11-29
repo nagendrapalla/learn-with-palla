@@ -124,19 +124,25 @@ export default function Home() {
         </div>
       </section>
 
-      <section className="lp-stats-wrap" aria-label="At a glance">
+      <section className="lp-section lp-white lp-numbers-section" aria-labelledby="numbers-heading">
         <div className="container">
-          <ul className="lp-stats">
+          <div className="lp-numbers-head">
+            <span className="kicker">Our numbers</span>
+            <h2 id="numbers-heading">The route <em>in numbers</em></h2>
+            <p>Everything on this site is free, planned in order and built around work you do yourself.</p>
+          </div>
+          <ul className="lp-numbers">
             {[
-              ["layers", totals.courses, "courses"],
-              ["book", totals.lessons, "lessons planned"],
-              ["check", totals.projects, "projects to keep"],
-              ["target", "80%", "hands-on practice"],
-            ].map(([icon, value, label]) => (
+              [totals.courses, "", "courses"],
+              [stages.length, "", "stages in order"],
+              [totals.lessons, "", "lessons planned"],
+              [totals.projects, "", "projects to keep"],
+              [tools.length, "", "tools you will use"],
+              [80, "%", "hands-on practice"],
+            ].map(([value, unit, label]) => (
               <li key={label}>
-                <span className="lp-stat-icon" aria-hidden="true"><Icon name={icon} /></span>
-                <b>{value}</b>
-                <span className="lp-stat-label">{label}</span>
+                <b>{value}<small>{unit}</small></b>
+                <span>{label}</span>
               </li>
             ))}
           </ul>
