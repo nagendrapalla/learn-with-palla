@@ -1,8 +1,9 @@
 import { Link, useSearchParams } from "react-router-dom";
+import { CourseArt } from "../components/CourseArt.jsx";
 import { Icon } from "../components/Icons.jsx";
 import { ShareMenu } from "../components/Share.jsx";
 import { LessonLink, ProgressBar } from "../components/Course.jsx";
-import { CourseList } from "../components/CourseList.jsx";
+import { CourseTile } from "../components/CourseTile.jsx";
 import { Roadmap } from "../components/Roadmap.jsx";
 import { PATHS, searchCourses, searchLessons } from "../lib/curriculum.js";
 import { useProgress } from "../lib/progress.js";
@@ -10,11 +11,11 @@ import { useAllCourses } from "../lib/useCourse.js";
 import { courseSeo, coursesSeo, notFoundSeo, searchSeo } from "../lib/seo.js";
 import { useSeo } from "../lib/useSeo.js";
 
-function PageHead({ kicker, title, children }) {
+function PageHero({ kicker, title, children }) {
   return (
-    <section className="page-head">
+    <section className="page-hero">
       <div className="container">
-        {kicker ? <p className="eyebrow">{kicker}</p> : null}
+        <span className="kicker kicker-light">{kicker}</span>
         <h1>{title}</h1>
         {children}
       </div>
@@ -22,28 +23,44 @@ function PageHead({ kicker, title, children }) {
   );
 }
 
+// One course of a route as a card, in the same style as the role cards.
+function StepCard({ course, step, pick }) {
+  const live = course.status === "live";
+  const progress = useProgress(course.slug);
+  const state = live ? (progress.started ? `${progress.percent}% done` : "Open now") : "Coming soon";
+  return (
+    <Link className="role-card" to={live && progress.started ? progress.resumePath : course.path}>
+      <span className="role-card-art" aria-hidden="true"><CourseArt course={course} /></span>
+      <span className="role-card-body">
+        <b>{course.title}</b>
+        <span>{course.description}</span>
+        <em>{step ? `Step ${step}${pick ? ", pick one" : ""} · ` : ""}{state} <Icon name="arrow" /></em>
+      </span>
+    </Link>
+  );
+}
+
 export function Courses() {
   useSeo(coursesSeo());
   const path = PATHS.find((item) => item.id === "data-analyst");
-  let start = 1;
+  const open = path.steps.filter((course) => course.status === "live").length;
 
   return (
     <main>
-      <PageHead kicker="Courses" title="Become a data analyst.">
-        <p className="lede">{path.steps.length} courses, in the order to take them. {path.goal}</p>
-      </PageHead>
-      <section className="section">
+      <section className="page-hero mini-hero">
         <div className="container">
-          {path.stages.map((stage) => {
-            const from = start;
-            start += stage.steps.length;
-            return (
-              <div className="stage" key={stage.title}>
-                <h2>{stage.title}</h2>
-                <CourseList courses={stage.steps} start={from} />
-              </div>
-            );
-          })}
+          <span className="kicker kicker-light">Free, with a clear route</span>
+          <h1>Become a data analyst</h1>
+          <p>{path.goal}</p>
+          <ul className="chip-row"><li>{path.steps.length} courses</li><li>{open ? `${open} open now` : "Opens soon"}</li><li>80% hands-on</li><li>Free</li></ul>
+        </div>
+      </section>
+      <section className="band">
+        <div className="container">
+          <div className="role-cards">
+            {path.steps.map((course, index) => <StepCard course={course} step={index + 1} key={course.slug} />)}
+          </div>
+          <p className="band-lede">Other roles are only plans for now. <Link to="/roles">See the roles</Link>.</p>
         </div>
       </section>
     </main>
@@ -147,7 +164,7 @@ export function SearchPage() {
 
   return (
     <main>
-      <PageHead kicker="Search" title={query ? `Results for “${query}”` : "Search courses and lessons"}>
+      <PageHero kicker="Search" title={query ? `Results for “${query}”` : "Search courses and lessons"}>
         <label className="page-search">
           <Icon name="search" />
           <span className="sr-only">Search courses and lessons</span>
@@ -157,11 +174,11 @@ export function SearchPage() {
             onChange={(event) =>
               setParams(event.target.value ? { q: event.target.value } : {}, { replace: true })
             }
-            placeholder="Search by title or topic"
+            placeholder="Search by title, topic or day number"
             autoFocus
           />
         </label>
-      </PageHead>
+      </PageHero>
       <section className="band">
         <div className="container search-results">
           {query ? (
@@ -172,7 +189,11 @@ export function SearchPage() {
               {courseCount ? (
                 <>
                   <h2 className="result-heading">Courses</h2>
-                  <CourseList courses={courseMatches} numbered={false} />
+                  <div className="tile-grid">
+                    {courseMatches.map((course) => (
+                      <CourseTile course={course} key={course.slug} />
+                    ))}
+                  </div>
                 </>
               ) : null}
               {results.length ? (
@@ -188,14 +209,14 @@ export function SearchPage() {
               {allCourses && !results.length && !courseCount ? (
                 <div className="empty-state">
                   <h2>Nothing matched “{query}”</h2>
-                  <p>Try a broader word such as “sql”, “excel” or “pandas”.</p>
+                  <p>Try a broader word such as “testing”, “agents” or “database”.</p>
                   <Link className="btn btn-outline" to="/courses">Browse all courses</Link>
                 </div>
               ) : null}
             </>
           ) : (
             <div className="empty-state">
-              <h2>Try “join”, “pivot” or “forecast”</h2>
+              <h2>Try “closure”, “vector” or “microservices”</h2>
               <p>Or browse every course.</p>
               <Link className="btn btn-primary" to="/courses">Browse all courses</Link>
             </div>

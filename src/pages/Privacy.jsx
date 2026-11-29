@@ -7,11 +7,11 @@ export default function Privacy() {
   useSeo(privacySeo());
   return (
     <main>
-      <section className="page-head">
+      <section className="page-hero">
         <div className="container">
-          <p className="eyebrow">Privacy</p>
+          <span className="kicker kicker-light">Privacy</span>
           <h1>Privacy</h1>
-          <p className="lede">Learn With Palla is free, and you can learn without an account. This page explains what the site stores and what it shares.</p>
+          <p>Learn With Palla is free, and you can learn without an account. This page explains what the site stores and what it shares.</p>
         </div>
       </section>
       <section className="band">

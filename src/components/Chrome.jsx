@@ -1,18 +1,29 @@
 import { useEffect, useState } from "react";
 import { Link, NavLink, useLocation } from "react-router-dom";
 import { Icon } from "./Icons.jsx";
+import { LIVE_COURSES, upcomingCourses } from "../lib/curriculum.js";
 import { useProgress } from "../lib/progress.js";
 import { toggleTheme, useTheme } from "../lib/theme.js";
 
+// The footer names only the first few upcoming courses. The Courses page lists them all.
+const FOOTER_SOON = 5;
+
 const navigation = [
+  { to: "/", label: "Home" },
   { to: "/courses", label: "Courses" },
-  { to: "/about", label: "About" },
+  { to: "/roles", label: "Roles" },
+  { to: "/about", label: "About me" },
 ];
 
 export function Brand() {
   return (
-    <Link className="wordmark" to="/" aria-label="Learn With Palla home">
-      Learn With Palla
+    <Link className="brand" to="/" aria-label="Learn With Palla home">
+      <img
+        src="/brand/learn-with-palla-wordmark-480.png"
+        alt="Learn With Palla"
+        width="480"
+        height="168"
+      />
     </Link>
   );
 }
@@ -72,7 +83,7 @@ export function Header() {
             ))}
           </nav>
           <Link className="btn btn-primary header-cta" to={progress.started ? progress.resumePath : "/courses"}>
-            {progress.started ? "Continue" : "Start learning"}
+            {progress.started ? "Continue learning" : "Start learning"}
           </Link>
         </div>
       </div>
@@ -83,18 +94,47 @@ export function Header() {
 export function Footer() {
   return (
     <footer className="site-footer">
-      <div className="container footer-row">
-        <Brand />
-        <nav aria-label="Footer">
-          <Link to="/courses">Courses</Link>
-          <Link to="/search">Search</Link>
-          <Link to="/about">About</Link>
-          <Link to="/about#contact">Contact</Link>
+      <div className="container footer-grid">
+        <div className="footer-about">
+          <Brand />
+          <p>
+            Free, hands-on courses for the data analyst role: Excel, SQL, Python, Power BI and AI-assisted analytics.
+            About 80% practice, 20% theory, and no account needed.
+          </p>
+        </div>
+        <nav aria-label="Explore">
+          <h2>Explore</h2>
+          <Link to="/">Home</Link>
+          <Link to="/courses">All courses</Link>
+          <Link to="/roles">Roles</Link>
+          <Link to="/about">About me</Link>
+          <Link to="/about#contact">Chat on WhatsApp</Link>
+          <Link to="/about#support">Support this site</Link>
           <Link to="/privacy">Privacy</Link>
+        </nav>
+        <nav aria-label="Courses">
+          <h2>Courses</h2>
+          {LIVE_COURSES.map((course) => (
+            <Link to={course.path} key={course.slug}>{course.title}</Link>
+          ))}
+          {upcomingCourses.slice(0, FOOTER_SOON).map((course) =>
+            course.href ? (
+              <Link className="footer-soon" to={course.href} key={course.slug}>
+                {course.title} <em>Soon</em>
+              </Link>
+            ) : (
+              <span className="footer-soon" key={course.slug}>
+                {course.title} <em>Soon</em>
+              </span>
+            ),
+          )}
+          {upcomingCourses.length > FOOTER_SOON ? <Link className="footer-soon" to="/courses">{upcomingCourses.length - FOOTER_SOON} more coming soon</Link> : null}
+          <Link to="/search">Search lessons</Link>
         </nav>
       </div>
       <div className="container footer-base">
-        <p>Free, hands-on courses for data analysts. By Nagendra Palla.</p>
+        <p>Made by Nagendra Palla for people who like to build</p>
+        <p>Free to learn, with no account needed.</p>
       </div>
     </footer>
   );

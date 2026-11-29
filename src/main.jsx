@@ -10,6 +10,7 @@ const LessonPage = lazy(() => import("./pages/Lesson.jsx"));
 const BlocksPreview = import.meta.env.DEV ? lazy(() => import("./pages/BlocksPreview.jsx")) : null;
 import { CoursePage, Courses, NotFound, SearchPage } from "./pages/Browse.jsx";
 import About from "./pages/About.jsx";
+import Roles from "./pages/Roles.jsx";
 import LevelCoursePage from "./pages/LevelCoursePage.jsx";
 import Privacy from "./pages/Privacy.jsx";
 import { COURSE_ENTRIES, legacyTarget, lessonAddress } from "./lib/curriculum.js";
@@ -78,6 +79,7 @@ function App() {
       {BlocksPreview ? <Route path="/__blocks" element={<Suspense fallback={null}><BlocksPreview /></Suspense>} /> : null}
       <Route path="/:course/:slug" element={<LessonRoute />} />
       <Route path="/search" element={<SearchPage />} />
+      <Route path="/roles" element={<Roles />} />
       <Route path="/about" element={<About />} />
       <Route path="/privacy" element={<Privacy />} />
       <Route path="*" element={<Fallback />} />

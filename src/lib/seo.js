@@ -208,6 +208,14 @@ export const courseSeo = (course) => ({
   ],
 });
 
+export const rolesSeo = () => ({
+  title: titled("Roles"),
+  description: "Learn With Palla is focused on the data analyst role. See which roles are open now and which are only planned.",
+  path: "/roles",
+  image: ogImage("courses"),
+  jsonLd: [],
+});
+
 export const aboutSeo = () => ({
   title: titled("About me"),
   description: "Meet Nagendra Palla, the author of Learn With Palla: free courses for the data analyst role, how they are made, and how to chat on WhatsApp.",
