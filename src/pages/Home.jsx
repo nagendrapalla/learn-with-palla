@@ -119,7 +119,7 @@ export default function Home() {
         </div>
       </section>
 
-      <section className="lp-section lp-white" aria-label="Tools and skills">
+      <section className="lp-section lp-tools-section" aria-label="Tools and skills">
         <div className="container">
           <div className="lp-tools">
             <div>

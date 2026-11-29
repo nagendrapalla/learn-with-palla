@@ -997,5 +997,5 @@ a.tile:hover .tile-status:not(.is-done) { color: var(--accent); }
 
 /* Tools and skills come straight after the hero; the numbers follow. */
 .lp-numbers-section + .lp-white { padding-top: clamp(36px, 5vw, 64px); }
-.lp-hero + .lp-white { padding-block: clamp(28px, 4vw, 44px) 0; }
-.lp-hero + .lp-white + .lp-numbers-section { padding-top: clamp(40px, 5vw, 64px); }
+.lp-hero + .lp-tools-section { padding-block: clamp(28px, 4vw, 44px); background: var(--bg-soft); }
+.lp-tools-section + .lp-numbers-section { padding-top: clamp(40px, 5vw, 64px); }
