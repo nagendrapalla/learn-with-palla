@@ -2,7 +2,7 @@ import { Link } from "react-router-dom";
 import { Icon } from "../components/Icons.jsx";
 import { ProgressBar } from "../components/Course.jsx";
 import { ShareMenu } from "../components/Share.jsx";
-import { lessonPath, newsletterUrl } from "../lib/curriculum.js";
+import { faqSets, lessonPath, newsletterUrl } from "../lib/curriculum.js";
 import { useProgress } from "../lib/progress.js";
 import { courseSeo } from "../lib/seo.js";
 import { useSeo } from "../lib/useSeo.js";
@@ -10,14 +10,27 @@ import { useSeo } from "../lib/useSeo.js";
 // The page of a course that is organised in levels and modules (Complete Python Programming).
 // Weeks-of-daily-lessons courses use CoursePage in Browse.jsx.
 
-const makeHow = (course) => [
+const makeHow = (course) => {
+  const set = faqSets[course.faqSet];
+  if (set) return set.how.map(([icon, title, text]) => [icon, title, text.replace("{runDetail}", course.runtimeCopy?.runDetail || "You use your own tools, as you will at work.")]);
+  return defaultHow(course);
+};
+
+const defaultHow = (course) => [
   ["book", "Read a short lesson", "Plain explanations with small examples you can copy."],
   ["device", "Run it on your computer", course.runtimeCopy?.runDetail || "Nothing runs on this site. You use your own tools, as you will at work."],
   ["target", "Practise with six exercises", "Predict, fix, complete, build and take on a challenge, with hints and solutions."],
   ["check", "Check and build", "Each module ends with a quiz, a mini project and interview questions."],
 ];
 
-const makeFaq = (course, allOpen) => [
+const makeFaq = (course, allOpen) => {
+  const set = faqSets[course.faqSet];
+  if (!set) return defaultFaq(course, allOpen);
+  const version = course.runtimeCopy?.versionQuestion ? [{ q: course.runtimeCopy.versionQuestion, a: course.runtimeCopy.versionAnswer }] : [];
+  return [...set.faq.slice(0, 2), ...version, ...set.faq.slice(2)];
+};
+
+const defaultFaq = (course, allOpen) => [
   { q: "Do I need to know programming already?", a: `No. The setup page starts from installing ${course.shortTitle || course.title}, and Module 1 assumes nothing. If you already program in another language, you can move through the early modules quickly.` },
   { q: "What do I need?", a: `A computer running Windows, macOS or Linux, an internet connection for the install, and a text editor. ${course.shortTitle || course.title} and every tool the course uses are free.` },
   ...(course.runtimeCopy?.versionQuestion ? [{ q: course.runtimeCopy.versionQuestion, a: course.runtimeCopy.versionAnswer }] : []),
@@ -149,10 +162,10 @@ export default function LevelCoursePage({ course }) {
             <p className="hero-lede">{course.lede}</p>
             <ul className="chip-row">
               <li><b>Free</b></li>
-              <li>{course.levels.length} levels</li>
+              <li>{course.levels.length} {course.levels.length === 1 ? "level" : "levels"}</li>
               <li>{course.groups.length - 1} modules</li>
               <li>About {course.totalLessons} lessons</li>
-              <li>{course.totalProjects} projects</li>
+              <li>{course.totalProjects} {course.totalProjects === 1 ? "project" : "projects"}</li>
             </ul>
             <div className="lvl-actions">
               <Link className="btn btn-primary btn-lg" to={startPath}>
@@ -203,7 +216,7 @@ export default function LevelCoursePage({ course }) {
           <div className="band-head">
             <div>
               <span className="kicker">How it works</span>
-              <h2 id="how-heading">Learn by running real code</h2>
+              <h2 id="how-heading">{faqSets[course.faqSet]?.howTitle || "Learn by running real code"}</h2>
             </div>
           </div>
           <ol className="lvl-how">
@@ -254,7 +267,7 @@ export default function LevelCoursePage({ course }) {
           <div className="band-head">
             <div>
               <span className="kicker">What you will build</span>
-              <h2 id="build-heading">{course.totalProjects} projects, small to demanding</h2>
+              <h2 id="build-heading">{course.totalProjects} {course.totalProjects === 1 ? "project" : "projects, small to demanding"}</h2>
             </div>
           </div>
           <div className="lvl-build">

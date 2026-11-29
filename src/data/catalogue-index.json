@@ -29,6 +29,126 @@
       "totalLessons": 86,
       "totalProjects": 12,
       "firstPath": "/prompt-engineering"
+    },
+    "generative-ai-fundamentals": {
+      "publishedCount": 0,
+      "totalLessons": 46,
+      "totalProjects": 6,
+      "firstPath": "/generative-ai-fundamentals"
+    },
+    "large-language-models": {
+      "publishedCount": 0,
+      "totalLessons": 64,
+      "totalProjects": 5,
+      "firstPath": "/large-language-models"
+    },
+    "context-engineering": {
+      "publishedCount": 0,
+      "totalLessons": 56,
+      "totalProjects": 6,
+      "firstPath": "/context-engineering"
+    },
+    "memory-engineering": {
+      "publishedCount": 0,
+      "totalLessons": 49,
+      "totalProjects": 5,
+      "firstPath": "/memory-engineering"
+    },
+    "rag-knowledge-engineering": {
+      "publishedCount": 0,
+      "totalLessons": 79,
+      "totalProjects": 6,
+      "firstPath": "/rag-knowledge-engineering"
+    },
+    "tool-engineering-mcp": {
+      "publishedCount": 0,
+      "totalLessons": 71,
+      "totalProjects": 6,
+      "firstPath": "/tool-engineering-mcp"
+    },
+    "llm-application-engineering": {
+      "publishedCount": 0,
+      "totalLessons": 63,
+      "totalProjects": 6,
+      "firstPath": "/llm-application-engineering"
+    },
+    "multimodal-ai": {
+      "publishedCount": 0,
+      "totalLessons": 61,
+      "totalProjects": 8,
+      "firstPath": "/multimodal-ai"
+    },
+    "ai-agents": {
+      "publishedCount": 0,
+      "totalLessons": 74,
+      "totalProjects": 6,
+      "firstPath": "/ai-agents"
+    },
+    "harness-engineering": {
+      "publishedCount": 0,
+      "totalLessons": 62,
+      "totalProjects": 4,
+      "firstPath": "/harness-engineering"
+    },
+    "ai-workflow-orchestration": {
+      "publishedCount": 0,
+      "totalLessons": 52,
+      "totalProjects": 6,
+      "firstPath": "/ai-workflow-orchestration"
+    },
+    "evaluation-engineering": {
+      "publishedCount": 0,
+      "totalLessons": 72,
+      "totalProjects": 9,
+      "firstPath": "/evaluation-engineering"
+    },
+    "ai-security-governance": {
+      "publishedCount": 0,
+      "totalLessons": 87,
+      "totalProjects": 9,
+      "firstPath": "/ai-security-governance"
+    },
+    "llmops-observability": {
+      "publishedCount": 0,
+      "totalLessons": 55,
+      "totalProjects": 6,
+      "firstPath": "/llmops-observability"
+    },
+    "model-selection-cost": {
+      "publishedCount": 0,
+      "totalLessons": 81,
+      "totalProjects": 9,
+      "firstPath": "/model-selection-cost"
+    },
+    "architecting-ai-systems": {
+      "publishedCount": 0,
+      "totalLessons": 97,
+      "totalProjects": 10,
+      "firstPath": "/architecting-ai-systems"
+    },
+    "ai-for-backend-engineers": {
+      "publishedCount": 0,
+      "totalLessons": 111,
+      "totalProjects": 1,
+      "firstPath": "/ai-for-backend-engineers"
+    },
+    "ai-for-data-analysts": {
+      "publishedCount": 0,
+      "totalLessons": 93,
+      "totalProjects": 1,
+      "firstPath": "/ai-for-data-analysts"
+    },
+    "ai-for-data-engineers": {
+      "publishedCount": 0,
+      "totalLessons": 116,
+      "totalProjects": 1,
+      "firstPath": "/ai-for-data-engineers"
+    },
+    "ai-for-data-scientists": {
+      "publishedCount": 0,
+      "totalLessons": 133,
+      "totalProjects": 1,
+      "firstPath": "/ai-for-data-scientists"
     }
   },
   "sharedTitles": [

@@ -1,0 +1,1028 @@
+{
+  "start": {
+    "id": "start",
+    "title": "Start here",
+    "items": [
+      {
+        "id": "setup",
+        "kind": "setup",
+        "number": 0,
+        "title": "Before you start: prerequisites and tools",
+        "topic": "What you need, and how the course is organised",
+        "published": false
+      }
+    ]
+  },
+  "levels": [
+    {
+      "id": "intermediate",
+      "name": "Level 1: Intermediate",
+      "short": "Intermediate",
+      "objective": "Build one small, dependable LLM application.",
+      "completion": [
+        "Describe the parts of an LLM application and what each does",
+        "Call a model API with parameters, streaming and errors handled",
+        "Validate and repair model output",
+        "Add a fallback that keeps the application useful when the model fails"
+      ],
+      "modules": [
+        {
+          "id": "m01",
+          "number": 1,
+          "title": "Anatomy of an LLM application",
+          "summary": "Anatomy of an LLM application.",
+          "topicCount": 5,
+          "projectCount": 0,
+          "plannedLessons": 5,
+          "items": [
+            {
+              "id": "m01-overview",
+              "kind": "overview",
+              "title": "Module 1: Anatomy of an LLM application",
+              "topic": "Anatomy of an LLM application.",
+              "published": false
+            },
+            {
+              "id": "m01-input-prompt-assembly-model-call-validat",
+              "kind": "lesson",
+              "number": 1,
+              "title": "Input, prompt assembly, model call, validation and output",
+              "topic": "Anatomy of an LLM application",
+              "published": false
+            },
+            {
+              "id": "m01-where-the-model-sits-and-what-surrounds",
+              "kind": "lesson",
+              "number": 2,
+              "title": "Where the model sits and what surrounds it",
+              "topic": "Anatomy of an LLM application",
+              "published": false
+            },
+            {
+              "id": "m01-deterministic-and-probabilistic-parts",
+              "kind": "lesson",
+              "number": 3,
+              "title": "Deterministic and probabilistic parts",
+              "topic": "Anatomy of an LLM application",
+              "published": false
+            },
+            {
+              "id": "m01-a-first-application-end-to-end",
+              "kind": "lesson",
+              "number": 4,
+              "title": "A first application end to end",
+              "topic": "Anatomy of an LLM application",
+              "published": false
+            },
+            {
+              "id": "m01-what-makes-it-different-from-ordinary-so",
+              "kind": "lesson",
+              "number": 5,
+              "title": "What makes it different from ordinary software",
+              "topic": "Anatomy of an LLM application",
+              "published": false
+            },
+            {
+              "id": "m01-review",
+              "kind": "review",
+              "title": "Module 1 review",
+              "topic": "Check what you learned in Module 1",
+              "published": false
+            },
+            {
+              "id": "m01-interview",
+              "kind": "interview",
+              "title": "Module 1 interview questions",
+              "topic": "Interview questions on anatomy of an llm application",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m02",
+          "number": 2,
+          "title": "Calling a model",
+          "summary": "Calling a model.",
+          "topicCount": 6,
+          "projectCount": 0,
+          "plannedLessons": 6,
+          "items": [
+            {
+              "id": "m02-overview",
+              "kind": "overview",
+              "title": "Module 2: Calling a model",
+              "topic": "Calling a model.",
+              "published": false
+            },
+            {
+              "id": "m02-requests-messages-and-roles",
+              "kind": "lesson",
+              "number": 6,
+              "title": "Requests, messages and roles",
+              "topic": "Calling a model",
+              "published": false
+            },
+            {
+              "id": "m02-parameters-and-their-effects",
+              "kind": "lesson",
+              "number": 7,
+              "title": "Parameters and their effects",
+              "topic": "Calling a model",
+              "published": false
+            },
+            {
+              "id": "m02-responses-content-stop-reasons-and-usage",
+              "kind": "lesson",
+              "number": 8,
+              "title": "Responses: content, stop reasons and usage",
+              "topic": "Calling a model",
+              "published": false
+            },
+            {
+              "id": "m02-provider-sdks-and-plain-http",
+              "kind": "lesson",
+              "number": 9,
+              "title": "Provider SDKs and plain HTTP",
+              "topic": "Calling a model",
+              "published": false
+            },
+            {
+              "id": "m02-configuration-and-secrets",
+              "kind": "lesson",
+              "number": 10,
+              "title": "Configuration and secrets",
+              "topic": "Calling a model",
+              "published": false
+            },
+            {
+              "id": "m02-a-stand-in-model-for-development-and-tes",
+              "kind": "lesson",
+              "number": 11,
+              "title": "A stand-in model for development and tests",
+              "topic": "Calling a model",
+              "published": false
+            },
+            {
+              "id": "m02-review",
+              "kind": "review",
+              "title": "Module 2 review",
+              "topic": "Check what you learned in Module 2",
+              "published": false
+            },
+            {
+              "id": "m02-interview",
+              "kind": "interview",
+              "title": "Module 2 interview questions",
+              "topic": "Interview questions on calling a model",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m03",
+          "number": 3,
+          "title": "Streaming",
+          "summary": "Streaming.",
+          "topicCount": 5,
+          "projectCount": 0,
+          "plannedLessons": 5,
+          "items": [
+            {
+              "id": "m03-overview",
+              "kind": "overview",
+              "title": "Module 3: Streaming",
+              "topic": "Streaming.",
+              "published": false
+            },
+            {
+              "id": "m03-why-stream-perceived-speed-and-cancellin",
+              "kind": "lesson",
+              "number": 12,
+              "title": "Why stream: perceived speed and cancelling early",
+              "topic": "Streaming",
+              "published": false
+            },
+            {
+              "id": "m03-how-streaming-responses-arrive",
+              "kind": "lesson",
+              "number": 13,
+              "title": "How streaming responses arrive",
+              "topic": "Streaming",
+              "published": false
+            },
+            {
+              "id": "m03-handling-partial-output",
+              "kind": "lesson",
+              "number": 14,
+              "title": "Handling partial output",
+              "topic": "Streaming",
+              "published": false
+            },
+            {
+              "id": "m03-streaming-and-validation",
+              "kind": "lesson",
+              "number": 15,
+              "title": "Streaming and validation",
+              "topic": "Streaming",
+              "published": false
+            },
+            {
+              "id": "m03-cancelling-and-cleanup",
+              "kind": "lesson",
+              "number": 16,
+              "title": "Cancelling and cleanup",
+              "topic": "Streaming",
+              "published": false
+            },
+            {
+              "id": "m03-review",
+              "kind": "review",
+              "title": "Module 3 review",
+              "topic": "Check what you learned in Module 3",
+              "published": false
+            },
+            {
+              "id": "m03-interview",
+              "kind": "interview",
+              "title": "Module 3 interview questions",
+              "topic": "Interview questions on streaming",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m04",
+          "number": 4,
+          "title": "Errors, retries and rate limits",
+          "summary": "Errors, retries and rate limits.",
+          "topicCount": 6,
+          "projectCount": 0,
+          "plannedLessons": 6,
+          "items": [
+            {
+              "id": "m04-overview",
+              "kind": "overview",
+              "title": "Module 4: Errors, retries and rate limits",
+              "topic": "Errors, retries and rate limits.",
+              "published": false
+            },
+            {
+              "id": "m04-the-errors-a-model-api-returns",
+              "kind": "lesson",
+              "number": 17,
+              "title": "The errors a model API returns",
+              "topic": "Errors, retries and rate limits",
+              "published": false
+            },
+            {
+              "id": "m04-retry-with-backoff-and-jitter",
+              "kind": "lesson",
+              "number": 18,
+              "title": "Retry with backoff and jitter",
+              "topic": "Errors, retries and rate limits",
+              "published": false
+            },
+            {
+              "id": "m04-timeouts-at-each-layer",
+              "kind": "lesson",
+              "number": 19,
+              "title": "Timeouts at each layer",
+              "topic": "Errors, retries and rate limits",
+              "published": false
+            },
+            {
+              "id": "m04-rate-limits-and-quotas-queuing-and-backp",
+              "kind": "lesson",
+              "number": 20,
+              "title": "Rate limits and quotas: queuing and backpressure",
+              "topic": "Errors, retries and rate limits",
+              "published": false
+            },
+            {
+              "id": "m04-idempotency-of-calls",
+              "kind": "lesson",
+              "number": 21,
+              "title": "Idempotency of calls",
+              "topic": "Errors, retries and rate limits",
+              "published": false
+            },
+            {
+              "id": "m04-deciding-what-to-retry-and-what-to-fail",
+              "kind": "lesson",
+              "number": 22,
+              "title": "Deciding what to retry and what to fail",
+              "topic": "Errors, retries and rate limits",
+              "published": false
+            },
+            {
+              "id": "m04-review",
+              "kind": "review",
+              "title": "Module 4 review",
+              "topic": "Check what you learned in Module 4",
+              "published": false
+            },
+            {
+              "id": "m04-interview",
+              "kind": "interview",
+              "title": "Module 4 interview questions",
+              "topic": "Interview questions on errors, retries and rate limits",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m05",
+          "number": 5,
+          "title": "Validating and repairing output",
+          "summary": "Validating and repairing output.",
+          "topicCount": 5,
+          "projectCount": 0,
+          "plannedLessons": 5,
+          "items": [
+            {
+              "id": "m05-overview",
+              "kind": "overview",
+              "title": "Module 5: Validating and repairing output",
+              "topic": "Validating and repairing output.",
+              "published": false
+            },
+            {
+              "id": "m05-why-output-must-be-treated-as-untrusted",
+              "kind": "lesson",
+              "number": 23,
+              "title": "Why output must be treated as untrusted",
+              "topic": "Validating and repairing output",
+              "published": false
+            },
+            {
+              "id": "m05-parsing-and-schema-validation",
+              "kind": "lesson",
+              "number": 24,
+              "title": "Parsing and schema validation",
+              "topic": "Validating and repairing output",
+              "published": false
+            },
+            {
+              "id": "m05-repair-asking-again-fixing-in-code-or-fa",
+              "kind": "lesson",
+              "number": 25,
+              "title": "Repair: asking again, fixing in code, or failing",
+              "topic": "Validating and repairing output",
+              "published": false
+            },
+            {
+              "id": "m05-guarding-against-partial-and-malformed-o",
+              "kind": "lesson",
+              "number": 26,
+              "title": "Guarding against partial and malformed output",
+              "topic": "Validating and repairing output",
+              "published": false
+            },
+            {
+              "id": "m05-safe-handling-of-generated-content",
+              "kind": "lesson",
+              "number": 27,
+              "title": "Safe handling of generated content",
+              "topic": "Validating and repairing output",
+              "published": false
+            },
+            {
+              "id": "m05-review",
+              "kind": "review",
+              "title": "Module 5 review",
+              "topic": "Check what you learned in Module 5",
+              "published": false
+            },
+            {
+              "id": "m05-interview",
+              "kind": "interview",
+              "title": "Module 5 interview questions",
+              "topic": "Interview questions on validating and repairing output",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m06",
+          "number": 6,
+          "title": "Fallbacks and degradation",
+          "summary": "Fallbacks and degradation.",
+          "topicCount": 5,
+          "projectCount": 0,
+          "plannedLessons": 5,
+          "items": [
+            {
+              "id": "m06-overview",
+              "kind": "overview",
+              "title": "Module 6: Fallbacks and degradation",
+              "topic": "Fallbacks and degradation.",
+              "published": false
+            },
+            {
+              "id": "m06-another-model-as-fallback",
+              "kind": "lesson",
+              "number": 28,
+              "title": "Another model as fallback",
+              "topic": "Fallbacks and degradation",
+              "published": false
+            },
+            {
+              "id": "m06-cached-or-default-answers",
+              "kind": "lesson",
+              "number": 29,
+              "title": "Cached or default answers",
+              "topic": "Fallbacks and degradation",
+              "published": false
+            },
+            {
+              "id": "m06-failing-gracefully-to-the-user",
+              "kind": "lesson",
+              "number": 30,
+              "title": "Failing gracefully to the user",
+              "topic": "Fallbacks and degradation",
+              "published": false
+            },
+            {
+              "id": "m06-circuit-breakers-for-a-flaky-provider",
+              "kind": "lesson",
+              "number": 31,
+              "title": "Circuit breakers for a flaky provider",
+              "topic": "Fallbacks and degradation",
+              "published": false
+            },
+            {
+              "id": "m06-telling-the-user-what-happened",
+              "kind": "lesson",
+              "number": 32,
+              "title": "Telling the user what happened",
+              "topic": "Fallbacks and degradation",
+              "published": false
+            },
+            {
+              "id": "m06-review",
+              "kind": "review",
+              "title": "Module 6 review",
+              "topic": "Check what you learned in Module 6",
+              "published": false
+            },
+            {
+              "id": "m06-interview",
+              "kind": "interview",
+              "title": "Module 6 interview questions",
+              "topic": "Interview questions on fallbacks and degradation",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m07",
+          "number": 7,
+          "title": "Intermediate projects",
+          "summary": "Intermediate projects.",
+          "topicCount": 0,
+          "projectCount": 3,
+          "plannedLessons": 0,
+          "items": [
+            {
+              "id": "m07-overview",
+              "kind": "overview",
+              "title": "Module 7: Intermediate projects",
+              "topic": "Intermediate projects.",
+              "published": false
+            },
+            {
+              "id": "m07-project-1-a-document-summarizer-with-str",
+              "kind": "project",
+              "number": 64,
+              "title": "Project 1: A document summarizer with streaming, validation and a fallback",
+              "topic": "A document summarizer with streaming, validation and a fallback",
+              "published": false
+            },
+            {
+              "id": "m07-project-2-a-failure-injection-test-suite",
+              "kind": "project",
+              "number": 65,
+              "title": "Project 2: A failure-injection test suite for a model client",
+              "topic": "A failure-injection test suite for a model client",
+              "published": false
+            },
+            {
+              "id": "m07-project-3-a-classification-service-with",
+              "kind": "project",
+              "number": 66,
+              "title": "Project 3: A classification service with strict output validation",
+              "topic": "A classification service with strict output validation",
+              "published": false
+            },
+            {
+              "id": "m07-review",
+              "kind": "review",
+              "title": "Module 7 review",
+              "topic": "Check what you learned in Module 7",
+              "published": false
+            },
+            {
+              "id": "m07-interview",
+              "kind": "interview",
+              "title": "Module 7 interview questions",
+              "topic": "Interview questions on intermediate projects",
+              "published": false
+            }
+          ],
+          "projects": [
+            "Project 1: A document summarizer with streaming, validation and a fallback",
+            "Project 2: A failure-injection test suite for a model client",
+            "Project 3: A classification service with strict output validation"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "advanced",
+      "name": "Level 2: Advanced",
+      "short": "Advanced",
+      "objective": "Make the application portable, patterned, stateful and testable.",
+      "completion": [
+        "Keep the provider behind a thin interface and swap it",
+        "Choose application patterns for common tasks",
+        "Manage state and users safely",
+        "Test LLM applications at several levels",
+        "Apply a production checklist"
+      ],
+      "modules": [
+        {
+          "id": "m08",
+          "number": 8,
+          "title": "The provider boundary",
+          "summary": "The provider boundary.",
+          "topicCount": 6,
+          "projectCount": 0,
+          "plannedLessons": 6,
+          "items": [
+            {
+              "id": "m08-overview",
+              "kind": "overview",
+              "title": "Module 8: The provider boundary",
+              "topic": "The provider boundary.",
+              "published": false
+            },
+            {
+              "id": "m08-an-interface-that-hides-the-vendor",
+              "kind": "lesson",
+              "number": 33,
+              "title": "An interface that hides the vendor",
+              "topic": "The provider boundary",
+              "published": false
+            },
+            {
+              "id": "m08-differences-between-providers-that-leak",
+              "kind": "lesson",
+              "number": 34,
+              "title": "Differences between providers that leak through",
+              "topic": "The provider boundary",
+              "published": false
+            },
+            {
+              "id": "m08-portable-request-and-response-types",
+              "kind": "lesson",
+              "number": 35,
+              "title": "Portable request and response types",
+              "topic": "The provider boundary",
+              "published": false
+            },
+            {
+              "id": "m08-feature-detection-and-graceful-use-of-pr",
+              "kind": "lesson",
+              "number": 36,
+              "title": "Feature detection and graceful use of provider features",
+              "topic": "The provider boundary",
+              "published": false
+            },
+            {
+              "id": "m08-switching-providers-a-migration-checklis",
+              "kind": "lesson",
+              "number": 37,
+              "title": "Switching providers: a migration checklist",
+              "topic": "The provider boundary",
+              "published": false
+            },
+            {
+              "id": "m08-testing-against-several-providers",
+              "kind": "lesson",
+              "number": 38,
+              "title": "Testing against several providers",
+              "topic": "The provider boundary",
+              "published": false
+            },
+            {
+              "id": "m08-review",
+              "kind": "review",
+              "title": "Module 8 review",
+              "topic": "Check what you learned in Module 8",
+              "published": false
+            },
+            {
+              "id": "m08-interview",
+              "kind": "interview",
+              "title": "Module 8 interview questions",
+              "topic": "Interview questions on the provider boundary",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m09",
+          "number": 9,
+          "title": "Application patterns",
+          "summary": "Application patterns.",
+          "topicCount": 7,
+          "projectCount": 0,
+          "plannedLessons": 7,
+          "items": [
+            {
+              "id": "m09-overview",
+              "kind": "overview",
+              "title": "Module 9: Application patterns",
+              "topic": "Application patterns.",
+              "published": false
+            },
+            {
+              "id": "m09-classification",
+              "kind": "lesson",
+              "number": 39,
+              "title": "Classification",
+              "topic": "Application patterns",
+              "published": false
+            },
+            {
+              "id": "m09-extraction-into-structured-records",
+              "kind": "lesson",
+              "number": 40,
+              "title": "Extraction into structured records",
+              "topic": "Application patterns",
+              "published": false
+            },
+            {
+              "id": "m09-summarization",
+              "kind": "lesson",
+              "number": 41,
+              "title": "Summarization",
+              "topic": "Application patterns",
+              "published": false
+            },
+            {
+              "id": "m09-generation-and-rewriting",
+              "kind": "lesson",
+              "number": 42,
+              "title": "Generation and rewriting",
+              "topic": "Application patterns",
+              "published": false
+            },
+            {
+              "id": "m09-question-answering-over-a-source",
+              "kind": "lesson",
+              "number": 43,
+              "title": "Question answering over a source",
+              "topic": "Application patterns",
+              "published": false
+            },
+            {
+              "id": "m09-assistants-and-chat",
+              "kind": "lesson",
+              "number": 44,
+              "title": "Assistants and chat",
+              "topic": "Application patterns",
+              "published": false
+            },
+            {
+              "id": "m09-choosing-a-pattern-and-combining-them",
+              "kind": "lesson",
+              "number": 45,
+              "title": "Choosing a pattern, and combining them",
+              "topic": "Application patterns",
+              "published": false
+            },
+            {
+              "id": "m09-review",
+              "kind": "review",
+              "title": "Module 9 review",
+              "topic": "Check what you learned in Module 9",
+              "published": false
+            },
+            {
+              "id": "m09-interview",
+              "kind": "interview",
+              "title": "Module 9 interview questions",
+              "topic": "Interview questions on application patterns",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m10",
+          "number": 10,
+          "title": "State and users",
+          "summary": "State and users.",
+          "topicCount": 6,
+          "projectCount": 0,
+          "plannedLessons": 6,
+          "items": [
+            {
+              "id": "m10-overview",
+              "kind": "overview",
+              "title": "Module 10: State and users",
+              "topic": "State and users.",
+              "published": false
+            },
+            {
+              "id": "m10-what-state-an-application-keeps",
+              "kind": "lesson",
+              "number": 46,
+              "title": "What state an application keeps",
+              "topic": "State and users",
+              "published": false
+            },
+            {
+              "id": "m10-sessions-and-conversation-history",
+              "kind": "lesson",
+              "number": 47,
+              "title": "Sessions and conversation history",
+              "topic": "State and users",
+              "published": false
+            },
+            {
+              "id": "m10-user-data-and-privacy-in-prompts",
+              "kind": "lesson",
+              "number": 48,
+              "title": "User data and privacy in prompts",
+              "topic": "State and users",
+              "published": false
+            },
+            {
+              "id": "m10-per-user-limits-and-quotas",
+              "kind": "lesson",
+              "number": 49,
+              "title": "Per-user limits and quotas",
+              "topic": "State and users",
+              "published": false
+            },
+            {
+              "id": "m10-multi-turn-behaviour-and-consistency",
+              "kind": "lesson",
+              "number": 50,
+              "title": "Multi-turn behaviour and consistency",
+              "topic": "State and users",
+              "published": false
+            },
+            {
+              "id": "m10-where-memory-f05-and-persistence-b6-take",
+              "kind": "lesson",
+              "number": 51,
+              "title": "Where memory (F05) and persistence (B6) take over",
+              "topic": "State and users",
+              "published": false
+            },
+            {
+              "id": "m10-review",
+              "kind": "review",
+              "title": "Module 10 review",
+              "topic": "Check what you learned in Module 10",
+              "published": false
+            },
+            {
+              "id": "m10-interview",
+              "kind": "interview",
+              "title": "Module 10 interview questions",
+              "topic": "Interview questions on state and users",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m11",
+          "number": 11,
+          "title": "Testing LLM applications",
+          "summary": "Testing LLM applications.",
+          "topicCount": 6,
+          "projectCount": 0,
+          "plannedLessons": 6,
+          "items": [
+            {
+              "id": "m11-overview",
+              "kind": "overview",
+              "title": "Module 11: Testing LLM applications",
+              "topic": "Testing LLM applications.",
+              "published": false
+            },
+            {
+              "id": "m11-what-is-deterministic-and-what-is-not",
+              "kind": "lesson",
+              "number": 52,
+              "title": "What is deterministic and what is not",
+              "topic": "Testing LLM applications",
+              "published": false
+            },
+            {
+              "id": "m11-unit-tests-with-stand-in-models",
+              "kind": "lesson",
+              "number": 53,
+              "title": "Unit tests with stand-in models",
+              "topic": "Testing LLM applications",
+              "published": false
+            },
+            {
+              "id": "m11-contract-tests-for-model-clients",
+              "kind": "lesson",
+              "number": 54,
+              "title": "Contract tests for model clients",
+              "topic": "Testing LLM applications",
+              "published": false
+            },
+            {
+              "id": "m11-recorded-response-tests-and-their-limits",
+              "kind": "lesson",
+              "number": 55,
+              "title": "Recorded-response tests and their limits",
+              "topic": "Testing LLM applications",
+              "published": false
+            },
+            {
+              "id": "m11-evaluation-sets-for-behaviour-using-f13",
+              "kind": "lesson",
+              "number": 56,
+              "title": "Evaluation sets for behaviour (using F13)",
+              "topic": "Testing LLM applications",
+              "published": false
+            },
+            {
+              "id": "m11-failure-injection-and-load-tests",
+              "kind": "lesson",
+              "number": 57,
+              "title": "Failure-injection and load tests",
+              "topic": "Testing LLM applications",
+              "published": false
+            },
+            {
+              "id": "m11-review",
+              "kind": "review",
+              "title": "Module 11 review",
+              "topic": "Check what you learned in Module 11",
+              "published": false
+            },
+            {
+              "id": "m11-interview",
+              "kind": "interview",
+              "title": "Module 11 interview questions",
+              "topic": "Interview questions on testing llm applications",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m12",
+          "number": 12,
+          "title": "Production readiness",
+          "summary": "Production readiness.",
+          "topicCount": 6,
+          "projectCount": 0,
+          "plannedLessons": 6,
+          "items": [
+            {
+              "id": "m12-overview",
+              "kind": "overview",
+              "title": "Module 12: Production readiness",
+              "topic": "Production readiness.",
+              "published": false
+            },
+            {
+              "id": "m12-a-minimal-production-checklist",
+              "kind": "lesson",
+              "number": 58,
+              "title": "A minimal production checklist",
+              "topic": "Production readiness",
+              "published": false
+            },
+            {
+              "id": "m12-logging-tracing-and-redaction-basics",
+              "kind": "lesson",
+              "number": 59,
+              "title": "Logging, tracing and redaction basics",
+              "topic": "Production readiness",
+              "published": false
+            },
+            {
+              "id": "m12-cost-and-latency-guards",
+              "kind": "lesson",
+              "number": 60,
+              "title": "Cost and latency guards",
+              "topic": "Production readiness",
+              "published": false
+            },
+            {
+              "id": "m12-security-basics-for-llm-applications-f14",
+              "kind": "lesson",
+              "number": 61,
+              "title": "Security basics for LLM applications (F14)",
+              "topic": "Production readiness",
+              "published": false
+            },
+            {
+              "id": "m12-configuration-versions-and-rollout",
+              "kind": "lesson",
+              "number": 62,
+              "title": "Configuration, versions and rollout",
+              "topic": "Production readiness",
+              "published": false
+            },
+            {
+              "id": "m12-operating-the-application",
+              "kind": "lesson",
+              "number": 63,
+              "title": "Operating the application",
+              "topic": "Production readiness",
+              "published": false
+            },
+            {
+              "id": "m12-review",
+              "kind": "review",
+              "title": "Module 12 review",
+              "topic": "Check what you learned in Module 12",
+              "published": false
+            },
+            {
+              "id": "m12-interview",
+              "kind": "interview",
+              "title": "Module 12 interview questions",
+              "topic": "Interview questions on production readiness",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m13",
+          "number": 13,
+          "title": "Advanced projects and capstone",
+          "summary": "Advanced projects and capstone.",
+          "topicCount": 0,
+          "projectCount": 3,
+          "plannedLessons": 0,
+          "items": [
+            {
+              "id": "m13-overview",
+              "kind": "overview",
+              "title": "Module 13: Advanced projects and capstone",
+              "topic": "Advanced projects and capstone.",
+              "published": false
+            },
+            {
+              "id": "m13-project-4-a-provider-neutral-client-libr",
+              "kind": "project",
+              "number": 67,
+              "title": "Project 4: A provider-neutral client library with a contract test suite",
+              "topic": "A provider-neutral client library with a contract test suite",
+              "published": false
+            },
+            {
+              "id": "m13-project-5-a-multi-pattern-application-ex",
+              "kind": "project",
+              "number": 68,
+              "title": "Project 5: A multi-pattern application (extract, classify, summarize) with validation at every step",
+              "topic": "A multi-pattern application (extract, classify, summarize) with validation at every step",
+              "published": false
+            },
+            {
+              "id": "m13-capstone-a-complete-llm-application-with",
+              "kind": "project",
+              "number": 69,
+              "title": "Capstone: A complete LLM application with streaming, fallbacks, validation, portable providers, tests and a readiness review",
+              "topic": "A complete LLM application with streaming, fallbacks, validation, portable providers, tests and a readiness review",
+              "published": false
+            },
+            {
+              "id": "m13-review",
+              "kind": "review",
+              "title": "Module 13 review",
+              "topic": "Check what you learned in Module 13",
+              "published": false
+            },
+            {
+              "id": "m13-interview",
+              "kind": "interview",
+              "title": "Module 13 interview questions",
+              "topic": "Interview questions on advanced projects and capstone",
+              "published": false
+            }
+          ],
+          "projects": [
+            "Project 4: A provider-neutral client library with a contract test suite",
+            "Project 5: A multi-pattern application (extract, classify, summarize) with validation at every step",
+            "Capstone: A complete LLM application with streaming, fallbacks, validation, portable providers, tests and a readiness review"
+          ]
+        }
+      ]
+    }
+  ],
+  "capstone": [
+    "A complete LLM application with streaming, fallbacks, validation, portable providers, tests and a readiness review"
+  ]
+}

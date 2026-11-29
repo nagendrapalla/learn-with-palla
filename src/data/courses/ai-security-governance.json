@@ -1,0 +1,1455 @@
+{
+  "start": {
+    "id": "start",
+    "title": "Start here",
+    "items": [
+      {
+        "id": "setup",
+        "kind": "setup",
+        "number": 0,
+        "title": "Before you start: prerequisites and tools",
+        "topic": "What you need, and how the course is organised",
+        "published": false
+      }
+    ]
+  },
+  "levels": [
+    {
+      "id": "beginner",
+      "name": "Level 1: Beginner",
+      "short": "Beginner",
+      "objective": "Recognize the main threats to LLM applications and apply basic defences.",
+      "completion": [
+        "Draw a trust-boundary diagram for an AI system",
+        "Explain direct and indirect prompt injection and why prompting alone cannot prevent it",
+        "Prevent sensitive-data disclosure in prompts, outputs and logs",
+        "Limit what an agent can do (excessive agency)",
+        "Treat model output as untrusted input"
+      ],
+      "modules": [
+        {
+          "id": "m01",
+          "number": 1,
+          "title": "Threat modelling an AI system",
+          "summary": "Threat modelling an AI system.",
+          "topicCount": 5,
+          "projectCount": 0,
+          "plannedLessons": 5,
+          "items": [
+            {
+              "id": "m01-overview",
+              "kind": "overview",
+              "title": "Module 1: Threat modelling an AI system",
+              "topic": "Threat modelling an AI system.",
+              "published": false
+            },
+            {
+              "id": "m01-assets-actors-and-trust-boundaries",
+              "kind": "lesson",
+              "number": 1,
+              "title": "Assets, actors and trust boundaries",
+              "topic": "Threat modelling an AI system",
+              "published": false
+            },
+            {
+              "id": "m01-what-is-different-about-ai-threat-models",
+              "kind": "lesson",
+              "number": 2,
+              "title": "What is different about AI threat models",
+              "topic": "Threat modelling an AI system",
+              "published": false
+            },
+            {
+              "id": "m01-drawing-a-data-flow-diagram-with-boundar",
+              "kind": "lesson",
+              "number": 3,
+              "title": "Drawing a data-flow diagram with boundaries",
+              "topic": "Threat modelling an AI system",
+              "published": false
+            },
+            {
+              "id": "m01-listing-threats-by-class",
+              "kind": "lesson",
+              "number": 4,
+              "title": "Listing threats by class",
+              "topic": "Threat modelling an AI system",
+              "published": false
+            },
+            {
+              "id": "m01-prioritizing-by-impact-and-likelihood",
+              "kind": "lesson",
+              "number": 5,
+              "title": "Prioritizing by impact and likelihood",
+              "topic": "Threat modelling an AI system",
+              "published": false
+            },
+            {
+              "id": "m01-review",
+              "kind": "review",
+              "title": "Module 1 review",
+              "topic": "Check what you learned in Module 1",
+              "published": false
+            },
+            {
+              "id": "m01-interview",
+              "kind": "interview",
+              "title": "Module 1 interview questions",
+              "topic": "Interview questions on threat modelling an ai system",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m02",
+          "number": 2,
+          "title": "Prompt injection",
+          "summary": "Prompt injection.",
+          "topicCount": 6,
+          "projectCount": 0,
+          "plannedLessons": 6,
+          "items": [
+            {
+              "id": "m02-overview",
+              "kind": "overview",
+              "title": "Module 2: Prompt injection",
+              "topic": "Prompt injection.",
+              "published": false
+            },
+            {
+              "id": "m02-direct-injection",
+              "kind": "lesson",
+              "number": 6,
+              "title": "Direct injection",
+              "topic": "Prompt injection",
+              "published": false
+            },
+            {
+              "id": "m02-indirect-injection-through-documents-web",
+              "kind": "lesson",
+              "number": 7,
+              "title": "Indirect injection through documents, web pages and tools",
+              "topic": "Prompt injection",
+              "published": false
+            },
+            {
+              "id": "m02-what-injection-can-achieve",
+              "kind": "lesson",
+              "number": 8,
+              "title": "What injection can achieve",
+              "topic": "Prompt injection",
+              "published": false
+            },
+            {
+              "id": "m02-why-instructions-in-a-prompt-cannot-full",
+              "kind": "lesson",
+              "number": 9,
+              "title": "Why instructions in a prompt cannot fully stop it",
+              "topic": "Prompt injection",
+              "published": false
+            },
+            {
+              "id": "m02-layered-defences-structure-privilege-val",
+              "kind": "lesson",
+              "number": 10,
+              "title": "Layered defences: structure, privilege, validation and human checks",
+              "topic": "Prompt injection",
+              "published": false
+            },
+            {
+              "id": "m02-testing-for-injection",
+              "kind": "lesson",
+              "number": 11,
+              "title": "Testing for injection",
+              "topic": "Prompt injection",
+              "published": false
+            },
+            {
+              "id": "m02-review",
+              "kind": "review",
+              "title": "Module 2 review",
+              "topic": "Check what you learned in Module 2",
+              "published": false
+            },
+            {
+              "id": "m02-interview",
+              "kind": "interview",
+              "title": "Module 2 interview questions",
+              "topic": "Interview questions on prompt injection",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m03",
+          "number": 3,
+          "title": "Sensitive information disclosure",
+          "summary": "Sensitive information disclosure.",
+          "topicCount": 5,
+          "projectCount": 0,
+          "plannedLessons": 5,
+          "items": [
+            {
+              "id": "m03-overview",
+              "kind": "overview",
+              "title": "Module 3: Sensitive information disclosure",
+              "topic": "Sensitive information disclosure.",
+              "published": false
+            },
+            {
+              "id": "m03-what-can-leak-prompts-memory-documents-p",
+              "kind": "lesson",
+              "number": 12,
+              "title": "What can leak: prompts, memory, documents, personal data",
+              "topic": "Sensitive information disclosure",
+              "published": false
+            },
+            {
+              "id": "m03-system-prompt-leakage-and-what-it-implie",
+              "kind": "lesson",
+              "number": 13,
+              "title": "System-prompt leakage and what it implies",
+              "topic": "Sensitive information disclosure",
+              "published": false
+            },
+            {
+              "id": "m03-leakage-through-logs-caches-and-summarie",
+              "kind": "lesson",
+              "number": 14,
+              "title": "Leakage through logs, caches and summaries",
+              "topic": "Sensitive information disclosure",
+              "published": false
+            },
+            {
+              "id": "m03-data-minimization-in-prompts",
+              "kind": "lesson",
+              "number": 15,
+              "title": "Data minimization in prompts",
+              "topic": "Sensitive information disclosure",
+              "published": false
+            },
+            {
+              "id": "m03-output-filtering-and-its-limits",
+              "kind": "lesson",
+              "number": 16,
+              "title": "Output filtering and its limits",
+              "topic": "Sensitive information disclosure",
+              "published": false
+            },
+            {
+              "id": "m03-review",
+              "kind": "review",
+              "title": "Module 3 review",
+              "topic": "Check what you learned in Module 3",
+              "published": false
+            },
+            {
+              "id": "m03-interview",
+              "kind": "interview",
+              "title": "Module 3 interview questions",
+              "topic": "Interview questions on sensitive information disclosure",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m04",
+          "number": 4,
+          "title": "Excessive agency",
+          "summary": "Excessive agency.",
+          "topicCount": 5,
+          "projectCount": 0,
+          "plannedLessons": 5,
+          "items": [
+            {
+              "id": "m04-overview",
+              "kind": "overview",
+              "title": "Module 4: Excessive agency",
+              "topic": "Excessive agency.",
+              "published": false
+            },
+            {
+              "id": "m04-agents-with-too-much-authority",
+              "kind": "lesson",
+              "number": 17,
+              "title": "Agents with too much authority",
+              "topic": "Excessive agency",
+              "published": false
+            },
+            {
+              "id": "m04-least-privilege-for-tools-and-data",
+              "kind": "lesson",
+              "number": 18,
+              "title": "Least privilege for tools and data",
+              "topic": "Excessive agency",
+              "published": false
+            },
+            {
+              "id": "m04-human-approval-for-impactful-actions",
+              "kind": "lesson",
+              "number": 19,
+              "title": "Human approval for impactful actions",
+              "topic": "Excessive agency",
+              "published": false
+            },
+            {
+              "id": "m04-rate-and-scope-limits",
+              "kind": "lesson",
+              "number": 20,
+              "title": "Rate and scope limits",
+              "topic": "Excessive agency",
+              "published": false
+            },
+            {
+              "id": "m04-designing-for-the-failure-of-the-model-s",
+              "kind": "lesson",
+              "number": 21,
+              "title": "Designing for the failure of the model's judgement",
+              "topic": "Excessive agency",
+              "published": false
+            },
+            {
+              "id": "m04-review",
+              "kind": "review",
+              "title": "Module 4 review",
+              "topic": "Check what you learned in Module 4",
+              "published": false
+            },
+            {
+              "id": "m04-interview",
+              "kind": "interview",
+              "title": "Module 4 interview questions",
+              "topic": "Interview questions on excessive agency",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m05",
+          "number": 5,
+          "title": "Insecure output handling",
+          "summary": "Insecure output handling.",
+          "topicCount": 5,
+          "projectCount": 0,
+          "plannedLessons": 5,
+          "items": [
+            {
+              "id": "m05-overview",
+              "kind": "overview",
+              "title": "Module 5: Insecure output handling",
+              "topic": "Insecure output handling.",
+              "published": false
+            },
+            {
+              "id": "m05-model-output-as-untrusted-input",
+              "kind": "lesson",
+              "number": 22,
+              "title": "Model output as untrusted input",
+              "topic": "Insecure output handling",
+              "published": false
+            },
+            {
+              "id": "m05-rendering-execution-and-injection-into-d",
+              "kind": "lesson",
+              "number": 23,
+              "title": "Rendering, execution and injection into downstream systems",
+              "topic": "Insecure output handling",
+              "published": false
+            },
+            {
+              "id": "m05-validation-escaping-and-sandboxing",
+              "kind": "lesson",
+              "number": 24,
+              "title": "Validation, escaping and sandboxing",
+              "topic": "Insecure output handling",
+              "published": false
+            },
+            {
+              "id": "m05-links-code-and-markup-in-outputs",
+              "kind": "lesson",
+              "number": 25,
+              "title": "Links, code and markup in outputs",
+              "topic": "Insecure output handling",
+              "published": false
+            },
+            {
+              "id": "m05-safe-handling-checklist",
+              "kind": "lesson",
+              "number": 26,
+              "title": "Safe handling checklist",
+              "topic": "Insecure output handling",
+              "published": false
+            },
+            {
+              "id": "m05-review",
+              "kind": "review",
+              "title": "Module 5 review",
+              "topic": "Check what you learned in Module 5",
+              "published": false
+            },
+            {
+              "id": "m05-interview",
+              "kind": "interview",
+              "title": "Module 5 interview questions",
+              "topic": "Interview questions on insecure output handling",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m06",
+          "number": 6,
+          "title": "Beginner projects",
+          "summary": "Beginner projects.",
+          "topicCount": 0,
+          "projectCount": 3,
+          "plannedLessons": 0,
+          "items": [
+            {
+              "id": "m06-overview",
+              "kind": "overview",
+              "title": "Module 6: Beginner projects",
+              "topic": "Beginner projects.",
+              "published": false
+            },
+            {
+              "id": "m06-project-1-a-threat-model-for-a-support-a",
+              "kind": "project",
+              "number": 88,
+              "title": "Project 1: A threat model for a support assistant, with a data-flow diagram",
+              "topic": "A threat model for a support assistant, with a data-flow diagram",
+              "published": false
+            },
+            {
+              "id": "m06-project-2-an-injection-test-set-with-res",
+              "kind": "project",
+              "number": 89,
+              "title": "Project 2: An injection test set with results",
+              "topic": "An injection test set with results",
+              "published": false
+            },
+            {
+              "id": "m06-project-3-a-privacy-review-of-one-assist",
+              "kind": "project",
+              "number": 90,
+              "title": "Project 3: A privacy review of one assistant's prompts, memory and logs",
+              "topic": "A privacy review of one assistant's prompts, memory and logs",
+              "published": false
+            },
+            {
+              "id": "m06-review",
+              "kind": "review",
+              "title": "Module 6 review",
+              "topic": "Check what you learned in Module 6",
+              "published": false
+            },
+            {
+              "id": "m06-interview",
+              "kind": "interview",
+              "title": "Module 6 interview questions",
+              "topic": "Interview questions on beginner projects",
+              "published": false
+            }
+          ],
+          "projects": [
+            "Project 1: A threat model for a support assistant, with a data-flow diagram",
+            "Project 2: An injection test set with results",
+            "Project 3: A privacy review of one assistant's prompts, memory and logs"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "intermediate",
+      "name": "Level 2: Intermediate",
+      "short": "Intermediate",
+      "objective": "Build layered defences and cover privacy, fairness and transparency.",
+      "completion": [
+        "Assess data and supply-chain risks for models, tools and data",
+        "Design guardrails for inputs, outputs and actions, and state their limits",
+        "Manage identity, secrets and access for agents",
+        "Run a red-team exercise",
+        "Apply privacy, fairness and transparency practices in design"
+      ],
+      "modules": [
+        {
+          "id": "m07",
+          "number": 7,
+          "title": "Data and supply-chain risks",
+          "summary": "Data and supply-chain risks.",
+          "topicCount": 5,
+          "projectCount": 0,
+          "plannedLessons": 5,
+          "items": [
+            {
+              "id": "m07-overview",
+              "kind": "overview",
+              "title": "Module 7: Data and supply-chain risks",
+              "topic": "Data and supply-chain risks.",
+              "published": false
+            },
+            {
+              "id": "m07-poisoned-training-and-retrieval-data",
+              "kind": "lesson",
+              "number": 27,
+              "title": "Poisoned training and retrieval data",
+              "topic": "Data and supply-chain risks",
+              "published": false
+            },
+            {
+              "id": "m07-model-and-dependency-provenance",
+              "kind": "lesson",
+              "number": 28,
+              "title": "Model and dependency provenance",
+              "topic": "Data and supply-chain risks",
+              "published": false
+            },
+            {
+              "id": "m07-third-party-tools-servers-and-plugins",
+              "kind": "lesson",
+              "number": 29,
+              "title": "Third-party tools, servers and plugins",
+              "topic": "Data and supply-chain risks",
+              "published": false
+            },
+            {
+              "id": "m07-model-and-data-licences",
+              "kind": "lesson",
+              "number": 30,
+              "title": "Model and data licences",
+              "topic": "Data and supply-chain risks",
+              "published": false
+            },
+            {
+              "id": "m07-reviewing-a-component-before-use",
+              "kind": "lesson",
+              "number": 31,
+              "title": "Reviewing a component before use",
+              "topic": "Data and supply-chain risks",
+              "published": false
+            },
+            {
+              "id": "m07-review",
+              "kind": "review",
+              "title": "Module 7 review",
+              "topic": "Check what you learned in Module 7",
+              "published": false
+            },
+            {
+              "id": "m07-interview",
+              "kind": "interview",
+              "title": "Module 7 interview questions",
+              "topic": "Interview questions on data and supply-chain risks",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m08",
+          "number": 8,
+          "title": "Guardrails",
+          "summary": "Guardrails.",
+          "topicCount": 6,
+          "projectCount": 0,
+          "plannedLessons": 6,
+          "items": [
+            {
+              "id": "m08-overview",
+              "kind": "overview",
+              "title": "Module 8: Guardrails",
+              "topic": "Guardrails.",
+              "published": false
+            },
+            {
+              "id": "m08-input-output-and-action-guardrails",
+              "kind": "lesson",
+              "number": 32,
+              "title": "Input, output and action guardrails",
+              "topic": "Guardrails",
+              "published": false
+            },
+            {
+              "id": "m08-classifiers-rules-and-model-based-checks",
+              "kind": "lesson",
+              "number": 33,
+              "title": "Classifiers, rules and model-based checks",
+              "topic": "Guardrails",
+              "published": false
+            },
+            {
+              "id": "m08-policy-engines",
+              "kind": "lesson",
+              "number": 34,
+              "title": "Policy engines",
+              "topic": "Guardrails",
+              "published": false
+            },
+            {
+              "id": "m08-false-positives-and-false-negatives",
+              "kind": "lesson",
+              "number": 35,
+              "title": "False positives and false negatives",
+              "topic": "Guardrails",
+              "published": false
+            },
+            {
+              "id": "m08-guardrails-and-user-experience",
+              "kind": "lesson",
+              "number": 36,
+              "title": "Guardrails and user experience",
+              "topic": "Guardrails",
+              "published": false
+            },
+            {
+              "id": "m08-testing-guardrails",
+              "kind": "lesson",
+              "number": 37,
+              "title": "Testing guardrails",
+              "topic": "Guardrails",
+              "published": false
+            },
+            {
+              "id": "m08-review",
+              "kind": "review",
+              "title": "Module 8 review",
+              "topic": "Check what you learned in Module 8",
+              "published": false
+            },
+            {
+              "id": "m08-interview",
+              "kind": "interview",
+              "title": "Module 8 interview questions",
+              "topic": "Interview questions on guardrails",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m09",
+          "number": 9,
+          "title": "Identity, secrets and access for agents",
+          "summary": "Identity, secrets and access for agents.",
+          "topicCount": 5,
+          "projectCount": 0,
+          "plannedLessons": 5,
+          "items": [
+            {
+              "id": "m09-overview",
+              "kind": "overview",
+              "title": "Module 9: Identity, secrets and access for agents",
+              "topic": "Identity, secrets and access for agents.",
+              "published": false
+            },
+            {
+              "id": "m09-whose-authority-does-an-agent-use",
+              "kind": "lesson",
+              "number": 38,
+              "title": "Whose authority does an agent use",
+              "topic": "Identity, secrets and access for agents",
+              "published": false
+            },
+            {
+              "id": "m09-delegated-and-scoped-credentials",
+              "kind": "lesson",
+              "number": 39,
+              "title": "Delegated and scoped credentials",
+              "topic": "Identity, secrets and access for agents",
+              "published": false
+            },
+            {
+              "id": "m09-secrets-handling",
+              "kind": "lesson",
+              "number": 40,
+              "title": "Secrets handling",
+              "topic": "Identity, secrets and access for agents",
+              "published": false
+            },
+            {
+              "id": "m09-audit-of-agent-actions",
+              "kind": "lesson",
+              "number": 41,
+              "title": "Audit of agent actions",
+              "topic": "Identity, secrets and access for agents",
+              "published": false
+            },
+            {
+              "id": "m09-tenant-isolation",
+              "kind": "lesson",
+              "number": 42,
+              "title": "Tenant isolation",
+              "topic": "Identity, secrets and access for agents",
+              "published": false
+            },
+            {
+              "id": "m09-review",
+              "kind": "review",
+              "title": "Module 9 review",
+              "topic": "Check what you learned in Module 9",
+              "published": false
+            },
+            {
+              "id": "m09-interview",
+              "kind": "interview",
+              "title": "Module 9 interview questions",
+              "topic": "Interview questions on identity, secrets and access for agents",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m10",
+          "number": 10,
+          "title": "Abuse and cost attacks",
+          "summary": "Abuse and cost attacks.",
+          "topicCount": 5,
+          "projectCount": 0,
+          "plannedLessons": 5,
+          "items": [
+            {
+              "id": "m10-overview",
+              "kind": "overview",
+              "title": "Module 10: Abuse and cost attacks",
+              "topic": "Abuse and cost attacks.",
+              "published": false
+            },
+            {
+              "id": "m10-denial-of-service-and-cost-exhaustion",
+              "kind": "lesson",
+              "number": 43,
+              "title": "Denial of service and cost exhaustion",
+              "topic": "Abuse and cost attacks",
+              "published": false
+            },
+            {
+              "id": "m10-scraping-and-extraction-of-models-and-da",
+              "kind": "lesson",
+              "number": 44,
+              "title": "Scraping and extraction of models and data",
+              "topic": "Abuse and cost attacks",
+              "published": false
+            },
+            {
+              "id": "m10-abuse-monitoring",
+              "kind": "lesson",
+              "number": 45,
+              "title": "Abuse monitoring",
+              "topic": "Abuse and cost attacks",
+              "published": false
+            },
+            {
+              "id": "m10-rate-limiting-and-quotas",
+              "kind": "lesson",
+              "number": 46,
+              "title": "Rate limiting and quotas",
+              "topic": "Abuse and cost attacks",
+              "published": false
+            },
+            {
+              "id": "m10-incident-signals",
+              "kind": "lesson",
+              "number": 47,
+              "title": "Incident signals",
+              "topic": "Abuse and cost attacks",
+              "published": false
+            },
+            {
+              "id": "m10-review",
+              "kind": "review",
+              "title": "Module 10 review",
+              "topic": "Check what you learned in Module 10",
+              "published": false
+            },
+            {
+              "id": "m10-interview",
+              "kind": "interview",
+              "title": "Module 10 interview questions",
+              "topic": "Interview questions on abuse and cost attacks",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m11",
+          "number": 11,
+          "title": "Red teaming",
+          "summary": "Red teaming.",
+          "topicCount": 6,
+          "projectCount": 0,
+          "plannedLessons": 6,
+          "items": [
+            {
+              "id": "m11-overview",
+              "kind": "overview",
+              "title": "Module 11: Red teaming",
+              "topic": "Red teaming.",
+              "published": false
+            },
+            {
+              "id": "m11-goals-and-scope-of-a-red-team",
+              "kind": "lesson",
+              "number": 48,
+              "title": "Goals and scope of a red team",
+              "topic": "Red teaming",
+              "published": false
+            },
+            {
+              "id": "m11-attack-techniques-by-class",
+              "kind": "lesson",
+              "number": 49,
+              "title": "Attack techniques, by class",
+              "topic": "Red teaming",
+              "published": false
+            },
+            {
+              "id": "m11-running-an-exercise",
+              "kind": "lesson",
+              "number": 50,
+              "title": "Running an exercise",
+              "topic": "Red teaming",
+              "published": false
+            },
+            {
+              "id": "m11-recording-and-reproducing-findings",
+              "kind": "lesson",
+              "number": 51,
+              "title": "Recording and reproducing findings",
+              "topic": "Red teaming",
+              "published": false
+            },
+            {
+              "id": "m11-turning-findings-into-fixes-and-tests",
+              "kind": "lesson",
+              "number": 52,
+              "title": "Turning findings into fixes and tests",
+              "topic": "Red teaming",
+              "published": false
+            },
+            {
+              "id": "m11-automated-red-teaming-and-its-limits",
+              "kind": "lesson",
+              "number": 53,
+              "title": "Automated red teaming and its limits",
+              "topic": "Red teaming",
+              "published": false
+            },
+            {
+              "id": "m11-review",
+              "kind": "review",
+              "title": "Module 11 review",
+              "topic": "Check what you learned in Module 11",
+              "published": false
+            },
+            {
+              "id": "m11-interview",
+              "kind": "interview",
+              "title": "Module 11 interview questions",
+              "topic": "Interview questions on red teaming",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m12",
+          "number": 12,
+          "title": "Privacy and data protection",
+          "summary": "Privacy and data protection.",
+          "topicCount": 6,
+          "projectCount": 0,
+          "plannedLessons": 6,
+          "items": [
+            {
+              "id": "m12-overview",
+              "kind": "overview",
+              "title": "Module 12: Privacy and data protection",
+              "topic": "Privacy and data protection.",
+              "published": false
+            },
+            {
+              "id": "m12-personal-data-in-prompts-memory-logs-and",
+              "kind": "lesson",
+              "number": 54,
+              "title": "Personal data in prompts, memory, logs and training",
+              "topic": "Privacy and data protection",
+              "published": false
+            },
+            {
+              "id": "m12-purpose-limitation-and-minimization",
+              "kind": "lesson",
+              "number": 55,
+              "title": "Purpose limitation and minimization",
+              "topic": "Privacy and data protection",
+              "published": false
+            },
+            {
+              "id": "m12-consent-and-user-rights",
+              "kind": "lesson",
+              "number": 56,
+              "title": "Consent and user rights",
+              "topic": "Privacy and data protection",
+              "published": false
+            },
+            {
+              "id": "m12-retention-and-deletion",
+              "kind": "lesson",
+              "number": 57,
+              "title": "Retention and deletion",
+              "topic": "Privacy and data protection",
+              "published": false
+            },
+            {
+              "id": "m12-privacy-by-design",
+              "kind": "lesson",
+              "number": 58,
+              "title": "Privacy by design",
+              "topic": "Privacy and data protection",
+              "published": false
+            },
+            {
+              "id": "m12-privacy-impact-assessment",
+              "kind": "lesson",
+              "number": 59,
+              "title": "Privacy impact assessment",
+              "topic": "Privacy and data protection",
+              "published": false
+            },
+            {
+              "id": "m12-review",
+              "kind": "review",
+              "title": "Module 12 review",
+              "topic": "Check what you learned in Module 12",
+              "published": false
+            },
+            {
+              "id": "m12-interview",
+              "kind": "interview",
+              "title": "Module 12 interview questions",
+              "topic": "Interview questions on privacy and data protection",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m13",
+          "number": 13,
+          "title": "Fairness and bias",
+          "summary": "Fairness and bias.",
+          "topicCount": 5,
+          "projectCount": 0,
+          "plannedLessons": 5,
+          "items": [
+            {
+              "id": "m13-overview",
+              "kind": "overview",
+              "title": "Module 13: Fairness and bias",
+              "topic": "Fairness and bias.",
+              "published": false
+            },
+            {
+              "id": "m13-where-bias-comes-from-in-ai-applications",
+              "kind": "lesson",
+              "number": 60,
+              "title": "Where bias comes from in AI applications",
+              "topic": "Fairness and bias",
+              "published": false
+            },
+            {
+              "id": "m13-measuring-disparity-across-groups",
+              "kind": "lesson",
+              "number": 61,
+              "title": "Measuring disparity across groups",
+              "topic": "Fairness and bias",
+              "published": false
+            },
+            {
+              "id": "m13-mitigation-options-in-applications",
+              "kind": "lesson",
+              "number": 62,
+              "title": "Mitigation options in applications",
+              "topic": "Fairness and bias",
+              "published": false
+            },
+            {
+              "id": "m13-trade-offs-and-decisions-with-stakeholde",
+              "kind": "lesson",
+              "number": 63,
+              "title": "Trade-offs and decisions with stakeholders",
+              "topic": "Fairness and bias",
+              "published": false
+            },
+            {
+              "id": "m13-documenting-findings",
+              "kind": "lesson",
+              "number": 64,
+              "title": "Documenting findings",
+              "topic": "Fairness and bias",
+              "published": false
+            },
+            {
+              "id": "m13-review",
+              "kind": "review",
+              "title": "Module 13 review",
+              "topic": "Check what you learned in Module 13",
+              "published": false
+            },
+            {
+              "id": "m13-interview",
+              "kind": "interview",
+              "title": "Module 13 interview questions",
+              "topic": "Interview questions on fairness and bias",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m14",
+          "number": 14,
+          "title": "Transparency and explanation",
+          "summary": "Transparency and explanation.",
+          "topicCount": 5,
+          "projectCount": 0,
+          "plannedLessons": 5,
+          "items": [
+            {
+              "id": "m14-overview",
+              "kind": "overview",
+              "title": "Module 14: Transparency and explanation",
+              "topic": "Transparency and explanation.",
+              "published": false
+            },
+            {
+              "id": "m14-telling-users-they-are-dealing-with-ai",
+              "kind": "lesson",
+              "number": 65,
+              "title": "Telling users they are dealing with AI",
+              "topic": "Transparency and explanation",
+              "published": false
+            },
+            {
+              "id": "m14-explaining-outputs-and-their-limits",
+              "kind": "lesson",
+              "number": 66,
+              "title": "Explaining outputs and their limits",
+              "topic": "Transparency and explanation",
+              "published": false
+            },
+            {
+              "id": "m14-documentation-system-and-model-cards",
+              "kind": "lesson",
+              "number": 67,
+              "title": "Documentation: system and model cards",
+              "topic": "Transparency and explanation",
+              "published": false
+            },
+            {
+              "id": "m14-user-control-and-recourse",
+              "kind": "lesson",
+              "number": 68,
+              "title": "User control and recourse",
+              "topic": "Transparency and explanation",
+              "published": false
+            },
+            {
+              "id": "m14-content-provenance",
+              "kind": "lesson",
+              "number": 69,
+              "title": "Content provenance",
+              "topic": "Transparency and explanation",
+              "published": false
+            },
+            {
+              "id": "m14-review",
+              "kind": "review",
+              "title": "Module 14 review",
+              "topic": "Check what you learned in Module 14",
+              "published": false
+            },
+            {
+              "id": "m14-interview",
+              "kind": "interview",
+              "title": "Module 14 interview questions",
+              "topic": "Interview questions on transparency and explanation",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m15",
+          "number": 15,
+          "title": "Intermediate projects",
+          "summary": "Intermediate projects.",
+          "topicCount": 0,
+          "projectCount": 3,
+          "plannedLessons": 0,
+          "items": [
+            {
+              "id": "m15-overview",
+              "kind": "overview",
+              "title": "Module 15: Intermediate projects",
+              "topic": "Intermediate projects.",
+              "published": false
+            },
+            {
+              "id": "m15-project-4-a-guardrail-design-with-test-r",
+              "kind": "project",
+              "number": 91,
+              "title": "Project 4: A guardrail design with test results and stated limits",
+              "topic": "A guardrail design with test results and stated limits",
+              "published": false
+            },
+            {
+              "id": "m15-project-5-a-red-team-report-on-a-sample",
+              "kind": "project",
+              "number": 92,
+              "title": "Project 5: A red-team report on a sample assistant",
+              "topic": "A red-team report on a sample assistant",
+              "published": false
+            },
+            {
+              "id": "m15-project-6-a-fairness-assessment-for-a-sm",
+              "kind": "project",
+              "number": 93,
+              "title": "Project 6: A fairness assessment for a small decision-support feature",
+              "topic": "A fairness assessment for a small decision-support feature",
+              "published": false
+            },
+            {
+              "id": "m15-review",
+              "kind": "review",
+              "title": "Module 15 review",
+              "topic": "Check what you learned in Module 15",
+              "published": false
+            },
+            {
+              "id": "m15-interview",
+              "kind": "interview",
+              "title": "Module 15 interview questions",
+              "topic": "Interview questions on intermediate projects",
+              "published": false
+            }
+          ],
+          "projects": [
+            "Project 4: A guardrail design with test results and stated limits",
+            "Project 5: A red-team report on a sample assistant",
+            "Project 6: A fairness assessment for a small decision-support feature"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "advanced",
+      "name": "Level 3: Advanced",
+      "short": "Advanced",
+      "objective": "Run AI governance and respond to incidents.",
+      "completion": [
+        "Use risk-management and management-system frameworks to structure governance",
+        "Explain the risk-based structure of current AI regulation and how it reaches engineering work",
+        "Respond to and learn from an AI incident"
+      ],
+      "modules": [
+        {
+          "id": "m16",
+          "number": 16,
+          "title": "Governance frameworks",
+          "summary": "Governance frameworks.",
+          "topicCount": 6,
+          "projectCount": 0,
+          "plannedLessons": 6,
+          "items": [
+            {
+              "id": "m16-overview",
+              "kind": "overview",
+              "title": "Module 16: Governance frameworks",
+              "topic": "Governance frameworks.",
+              "published": false
+            },
+            {
+              "id": "m16-why-governance-and-who-owns-it",
+              "kind": "lesson",
+              "number": 70,
+              "title": "Why governance, and who owns it",
+              "topic": "Governance frameworks",
+              "published": false
+            },
+            {
+              "id": "m16-risk-management-frameworks-for-ai-as-a-s",
+              "kind": "lesson",
+              "number": 71,
+              "title": "Risk management frameworks for AI, as a structure",
+              "topic": "Governance frameworks",
+              "published": false
+            },
+            {
+              "id": "m16-management-system-standards-for-ai-as-a",
+              "kind": "lesson",
+              "number": 72,
+              "title": "Management-system standards for AI, as a structure",
+              "topic": "Governance frameworks",
+              "published": false
+            },
+            {
+              "id": "m16-inventories-risk-tiers-and-approval-flow",
+              "kind": "lesson",
+              "number": 73,
+              "title": "Inventories, risk tiers and approval flows",
+              "topic": "Governance frameworks",
+              "published": false
+            },
+            {
+              "id": "m16-policies-and-standards-that-engineers-ca",
+              "kind": "lesson",
+              "number": 74,
+              "title": "Policies and standards that engineers can follow",
+              "topic": "Governance frameworks",
+              "published": false
+            },
+            {
+              "id": "m16-evidence-and-audit",
+              "kind": "lesson",
+              "number": 75,
+              "title": "Evidence and audit",
+              "topic": "Governance frameworks",
+              "published": false
+            },
+            {
+              "id": "m16-review",
+              "kind": "review",
+              "title": "Module 16 review",
+              "topic": "Check what you learned in Module 16",
+              "published": false
+            },
+            {
+              "id": "m16-interview",
+              "kind": "interview",
+              "title": "Module 16 interview questions",
+              "topic": "Interview questions on governance frameworks",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m17",
+          "number": 17,
+          "title": "Regulation: structure, not dates",
+          "summary": "Regulation: structure, not dates.",
+          "topicCount": 6,
+          "projectCount": 0,
+          "plannedLessons": 6,
+          "items": [
+            {
+              "id": "m17-overview",
+              "kind": "overview",
+              "title": "Module 17: Regulation: structure, not dates",
+              "topic": "Regulation: structure, not dates.",
+              "published": false
+            },
+            {
+              "id": "m17-the-risk-based-approach-to-regulating-ai",
+              "kind": "lesson",
+              "number": 76,
+              "title": "The risk-based approach to regulating AI",
+              "topic": "Regulation: structure, not dates",
+              "published": false
+            },
+            {
+              "id": "m17-obligations-by-role-provider-deployer-us",
+              "kind": "lesson",
+              "number": 77,
+              "title": "Obligations by role: provider, deployer, user",
+              "topic": "Regulation: structure, not dates",
+              "published": false
+            },
+            {
+              "id": "m17-documentation-and-transparency-duties-in",
+              "kind": "lesson",
+              "number": 78,
+              "title": "Documentation and transparency duties, in outline",
+              "topic": "Regulation: structure, not dates",
+              "published": false
+            },
+            {
+              "id": "m17-sector-rules-that-meet-ai",
+              "kind": "lesson",
+              "number": 79,
+              "title": "Sector rules that meet AI",
+              "topic": "Regulation: structure, not dates",
+              "published": false
+            },
+            {
+              "id": "m17-keeping-up-tracking-change-with-a-dated",
+              "kind": "lesson",
+              "number": 80,
+              "title": "Keeping up: tracking change (with a dated, replaceable status lesson)",
+              "topic": "Regulation: structure, not dates",
+              "published": false
+            },
+            {
+              "id": "m17-turning-a-requirement-into-an-engineerin",
+              "kind": "lesson",
+              "number": 81,
+              "title": "Turning a requirement into an engineering task",
+              "topic": "Regulation: structure, not dates",
+              "published": false
+            },
+            {
+              "id": "m17-review",
+              "kind": "review",
+              "title": "Module 17 review",
+              "topic": "Check what you learned in Module 17",
+              "published": false
+            },
+            {
+              "id": "m17-interview",
+              "kind": "interview",
+              "title": "Module 17 interview questions",
+              "topic": "Interview questions on regulation: structure, not dates",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m18",
+          "number": 18,
+          "title": "Incident response for AI",
+          "summary": "Incident response for AI.",
+          "topicCount": 6,
+          "projectCount": 0,
+          "plannedLessons": 6,
+          "items": [
+            {
+              "id": "m18-overview",
+              "kind": "overview",
+              "title": "Module 18: Incident response for AI",
+              "topic": "Incident response for AI.",
+              "published": false
+            },
+            {
+              "id": "m18-what-an-ai-incident-is",
+              "kind": "lesson",
+              "number": 82,
+              "title": "What an AI incident is",
+              "topic": "Incident response for AI",
+              "published": false
+            },
+            {
+              "id": "m18-detection-and-triage",
+              "kind": "lesson",
+              "number": 83,
+              "title": "Detection and triage",
+              "topic": "Incident response for AI",
+              "published": false
+            },
+            {
+              "id": "m18-containment-switching-off-features-model",
+              "kind": "lesson",
+              "number": 84,
+              "title": "Containment: switching off features, models and tools",
+              "topic": "Incident response for AI",
+              "published": false
+            },
+            {
+              "id": "m18-communication-and-disclosure",
+              "kind": "lesson",
+              "number": 85,
+              "title": "Communication and disclosure",
+              "topic": "Incident response for AI",
+              "published": false
+            },
+            {
+              "id": "m18-post-incident-review",
+              "kind": "lesson",
+              "number": 86,
+              "title": "Post-incident review",
+              "topic": "Incident response for AI",
+              "published": false
+            },
+            {
+              "id": "m18-building-incident-learning-into-evaluati",
+              "kind": "lesson",
+              "number": 87,
+              "title": "Building incident learning into evaluation",
+              "topic": "Incident response for AI",
+              "published": false
+            },
+            {
+              "id": "m18-review",
+              "kind": "review",
+              "title": "Module 18 review",
+              "topic": "Check what you learned in Module 18",
+              "published": false
+            },
+            {
+              "id": "m18-interview",
+              "kind": "interview",
+              "title": "Module 18 interview questions",
+              "topic": "Interview questions on incident response for ai",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m19",
+          "number": 19,
+          "title": "Advanced projects and capstone",
+          "summary": "Advanced projects and capstone.",
+          "topicCount": 0,
+          "projectCount": 3,
+          "plannedLessons": 0,
+          "items": [
+            {
+              "id": "m19-overview",
+              "kind": "overview",
+              "title": "Module 19: Advanced projects and capstone",
+              "topic": "Advanced projects and capstone.",
+              "published": false
+            },
+            {
+              "id": "m19-project-7-a-model-use-policy-and-an-appr",
+              "kind": "project",
+              "number": 94,
+              "title": "Project 7: A model-use policy and an approval flow for new AI use cases",
+              "topic": "A model-use policy and an approval flow for new AI use cases",
+              "published": false
+            },
+            {
+              "id": "m19-project-8-an-incident-response-runbook-w",
+              "kind": "project",
+              "number": 95,
+              "title": "Project 8: An incident-response runbook with a tabletop exercise",
+              "topic": "An incident-response runbook with a tabletop exercise",
+              "published": false
+            },
+            {
+              "id": "m19-capstone-a-security-and-governance-pack",
+              "kind": "project",
+              "number": 96,
+              "title": "Capstone: A security and governance pack for one AI system: threat model, tested mitigations, risk assessment, policy, documentation, and an incident plan",
+              "topic": "A security and governance pack for one AI system: threat model, tested mitigations, risk assessment, policy, documentation, and an incident plan",
+              "published": false
+            },
+            {
+              "id": "m19-review",
+              "kind": "review",
+              "title": "Module 19 review",
+              "topic": "Check what you learned in Module 19",
+              "published": false
+            },
+            {
+              "id": "m19-interview",
+              "kind": "interview",
+              "title": "Module 19 interview questions",
+              "topic": "Interview questions on advanced projects and capstone",
+              "published": false
+            }
+          ],
+          "projects": [
+            "Project 7: A model-use policy and an approval flow for new AI use cases",
+            "Project 8: An incident-response runbook with a tabletop exercise",
+            "Capstone: A security and governance pack for one AI system: threat model, tested mitigations, risk assessment, policy, documentation, and an incident plan"
+          ]
+        }
+      ]
+    }
+  ],
+  "capstone": [
+    "A security and governance pack for one AI system: threat model, tested mitigations, risk assessment, policy, documentation, and an incident plan"
+  ]
+}

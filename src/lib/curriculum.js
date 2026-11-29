@@ -43,6 +43,9 @@ export const LIVE_COURSES = CATALOGUE.filter((entry) => entry.status === "live")
 export const DEFAULT_SLUG = "software-architecture";
 export const DEFAULT_COURSE = metaBySlug.get(DEFAULT_SLUG);
 
+// Shared wording for the course pages of a family of courses (a course names its set in "faqSet").
+export const faqSets = catalogueData.faqSets || {};
+
 // Lesson titles that two courses share. Their title tags get the course name added.
 export const sharedTitles = new Set(indexData.sharedTitles);
 

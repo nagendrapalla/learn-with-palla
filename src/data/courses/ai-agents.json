@@ -1,0 +1,1245 @@
+{
+  "start": {
+    "id": "start",
+    "title": "Start here",
+    "items": [
+      {
+        "id": "setup",
+        "kind": "setup",
+        "number": 0,
+        "title": "Before you start: prerequisites and tools",
+        "topic": "What you need, and how the course is organised",
+        "published": false
+      }
+    ]
+  },
+  "levels": [
+    {
+      "id": "intermediate",
+      "name": "Level 1: Intermediate",
+      "short": "Intermediate",
+      "objective": "Build and evaluate a single agent.",
+      "completion": [
+        "Define an agent precisely and tell it apart from a workflow",
+        "Build the agent loop in plain code with tools, state and stop conditions",
+        "Plan, replan and recover from tool errors",
+        "Add human approval where it is needed",
+        "Evaluate an agent on task success, trajectory and cost"
+      ],
+      "modules": [
+        {
+          "id": "m01",
+          "number": 1,
+          "title": "What an agent is",
+          "summary": "What an agent is.",
+          "topicCount": 5,
+          "projectCount": 0,
+          "plannedLessons": 5,
+          "items": [
+            {
+              "id": "m01-overview",
+              "kind": "overview",
+              "title": "Module 1: What an agent is",
+              "topic": "What an agent is.",
+              "published": false
+            },
+            {
+              "id": "m01-a-model-in-a-loop-observe-decide-act-upd",
+              "kind": "lesson",
+              "number": 1,
+              "title": "A model in a loop: observe, decide, act, update",
+              "topic": "What an agent is",
+              "published": false
+            },
+            {
+              "id": "m01-agent-versus-workflow-versus-chatbot",
+              "kind": "lesson",
+              "number": 2,
+              "title": "Agent versus workflow versus chatbot",
+              "topic": "What an agent is",
+              "published": false
+            },
+            {
+              "id": "m01-autonomy-as-a-dial",
+              "kind": "lesson",
+              "number": 3,
+              "title": "Autonomy as a dial",
+              "topic": "What an agent is",
+              "published": false
+            },
+            {
+              "id": "m01-what-agents-are-good-at-and-where-they-a",
+              "kind": "lesson",
+              "number": 4,
+              "title": "What agents are good at, and where they are not worth it",
+              "topic": "What an agent is",
+              "published": false
+            },
+            {
+              "id": "m01-the-cost-of-each-added-step",
+              "kind": "lesson",
+              "number": 5,
+              "title": "The cost of each added step",
+              "topic": "What an agent is",
+              "published": false
+            },
+            {
+              "id": "m01-review",
+              "kind": "review",
+              "title": "Module 1 review",
+              "topic": "Check what you learned in Module 1",
+              "published": false
+            },
+            {
+              "id": "m01-interview",
+              "kind": "interview",
+              "title": "Module 1 interview questions",
+              "topic": "Interview questions on what an agent is",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m02",
+          "number": 2,
+          "title": "The agent loop",
+          "summary": "The agent loop.",
+          "topicCount": 5,
+          "projectCount": 0,
+          "plannedLessons": 5,
+          "items": [
+            {
+              "id": "m02-overview",
+              "kind": "overview",
+              "title": "Module 2: The agent loop",
+              "topic": "The agent loop.",
+              "published": false
+            },
+            {
+              "id": "m02-a-minimal-loop-in-python-with-a-stand-in",
+              "kind": "lesson",
+              "number": 6,
+              "title": "A minimal loop in Python with a stand-in model",
+              "topic": "The agent loop",
+              "published": false
+            },
+            {
+              "id": "m02-messages-tool-calls-and-observations",
+              "kind": "lesson",
+              "number": 7,
+              "title": "Messages, tool calls and observations",
+              "topic": "The agent loop",
+              "published": false
+            },
+            {
+              "id": "m02-termination-done-stuck-and-over-budget",
+              "kind": "lesson",
+              "number": 8,
+              "title": "Termination: done, stuck and over budget",
+              "topic": "The agent loop",
+              "published": false
+            },
+            {
+              "id": "m02-parallel-tool-calls-inside-a-loop",
+              "kind": "lesson",
+              "number": 9,
+              "title": "Parallel tool calls inside a loop",
+              "topic": "The agent loop",
+              "published": false
+            },
+            {
+              "id": "m02-reading-a-run-as-a-trajectory",
+              "kind": "lesson",
+              "number": 10,
+              "title": "Reading a run as a trajectory",
+              "topic": "The agent loop",
+              "published": false
+            },
+            {
+              "id": "m02-review",
+              "kind": "review",
+              "title": "Module 2 review",
+              "topic": "Check what you learned in Module 2",
+              "published": false
+            },
+            {
+              "id": "m02-interview",
+              "kind": "interview",
+              "title": "Module 2 interview questions",
+              "topic": "Interview questions on the agent loop",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m03",
+          "number": 3,
+          "title": "Tool use in the loop",
+          "summary": "Tool use in the loop.",
+          "topicCount": 5,
+          "projectCount": 0,
+          "plannedLessons": 5,
+          "items": [
+            {
+              "id": "m03-overview",
+              "kind": "overview",
+              "title": "Module 3: Tool use in the loop",
+              "topic": "Tool use in the loop.",
+              "published": false
+            },
+            {
+              "id": "m03-choosing-a-tool-at-each-step",
+              "kind": "lesson",
+              "number": 11,
+              "title": "Choosing a tool at each step",
+              "topic": "Tool use in the loop",
+              "published": false
+            },
+            {
+              "id": "m03-reading-results-and-deciding-the-next-st",
+              "kind": "lesson",
+              "number": 12,
+              "title": "Reading results and deciding the next step",
+              "topic": "Tool use in the loop",
+              "published": false
+            },
+            {
+              "id": "m03-recovering-from-tool-errors",
+              "kind": "lesson",
+              "number": 13,
+              "title": "Recovering from tool errors",
+              "topic": "Tool use in the loop",
+              "published": false
+            },
+            {
+              "id": "m03-tool-set-design-for-agents-f07",
+              "kind": "lesson",
+              "number": 14,
+              "title": "Tool-set design for agents (F07)",
+              "topic": "Tool use in the loop",
+              "published": false
+            },
+            {
+              "id": "m03-too-many-tools-too-few-tools",
+              "kind": "lesson",
+              "number": 15,
+              "title": "Too many tools, too few tools",
+              "topic": "Tool use in the loop",
+              "published": false
+            },
+            {
+              "id": "m03-review",
+              "kind": "review",
+              "title": "Module 3 review",
+              "topic": "Check what you learned in Module 3",
+              "published": false
+            },
+            {
+              "id": "m03-interview",
+              "kind": "interview",
+              "title": "Module 3 interview questions",
+              "topic": "Interview questions on tool use in the loop",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m04",
+          "number": 4,
+          "title": "Planning",
+          "summary": "Planning.",
+          "topicCount": 5,
+          "projectCount": 0,
+          "plannedLessons": 5,
+          "items": [
+            {
+              "id": "m04-overview",
+              "kind": "overview",
+              "title": "Module 4: Planning",
+              "topic": "Planning.",
+              "published": false
+            },
+            {
+              "id": "m04-act-as-you-go-versus-plan-then-execute",
+              "kind": "lesson",
+              "number": 16,
+              "title": "Act-as-you-go versus plan-then-execute",
+              "topic": "Planning",
+              "published": false
+            },
+            {
+              "id": "m04-plans-as-data-steps-dependencies-status",
+              "kind": "lesson",
+              "number": 17,
+              "title": "Plans as data: steps, dependencies, status",
+              "topic": "Planning",
+              "published": false
+            },
+            {
+              "id": "m04-replanning-when-reality-differs",
+              "kind": "lesson",
+              "number": 18,
+              "title": "Replanning when reality differs",
+              "topic": "Planning",
+              "published": false
+            },
+            {
+              "id": "m04-decomposing-a-goal-into-sub-goals",
+              "kind": "lesson",
+              "number": 19,
+              "title": "Decomposing a goal into sub-goals",
+              "topic": "Planning",
+              "published": false
+            },
+            {
+              "id": "m04-planning-and-cost",
+              "kind": "lesson",
+              "number": 20,
+              "title": "Planning and cost",
+              "topic": "Planning",
+              "published": false
+            },
+            {
+              "id": "m04-review",
+              "kind": "review",
+              "title": "Module 4 review",
+              "topic": "Check what you learned in Module 4",
+              "published": false
+            },
+            {
+              "id": "m04-interview",
+              "kind": "interview",
+              "title": "Module 4 interview questions",
+              "topic": "Interview questions on planning",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m05",
+          "number": 5,
+          "title": "State and memory in an agent",
+          "summary": "State and memory in an agent.",
+          "topicCount": 4,
+          "projectCount": 0,
+          "plannedLessons": 4,
+          "items": [
+            {
+              "id": "m05-overview",
+              "kind": "overview",
+              "title": "Module 5: State and memory in an agent",
+              "topic": "State and memory in an agent.",
+              "published": false
+            },
+            {
+              "id": "m05-what-an-agent-must-carry-between-steps",
+              "kind": "lesson",
+              "number": 21,
+              "title": "What an agent must carry between steps",
+              "topic": "State and memory in an agent",
+              "published": false
+            },
+            {
+              "id": "m05-working-state-versus-long-term-memory-f0",
+              "kind": "lesson",
+              "number": 22,
+              "title": "Working state versus long-term memory (F05)",
+              "topic": "State and memory in an agent",
+              "published": false
+            },
+            {
+              "id": "m05-context-across-many-steps-f04",
+              "kind": "lesson",
+              "number": 23,
+              "title": "Context across many steps (F04)",
+              "topic": "State and memory in an agent",
+              "published": false
+            },
+            {
+              "id": "m05-checkpoints-and-resume",
+              "kind": "lesson",
+              "number": 24,
+              "title": "Checkpoints and resume",
+              "topic": "State and memory in an agent",
+              "published": false
+            },
+            {
+              "id": "m05-review",
+              "kind": "review",
+              "title": "Module 5 review",
+              "topic": "Check what you learned in Module 5",
+              "published": false
+            },
+            {
+              "id": "m05-interview",
+              "kind": "interview",
+              "title": "Module 5 interview questions",
+              "topic": "Interview questions on state and memory in an agent",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m06",
+          "number": 6,
+          "title": "Stopping and budgets",
+          "summary": "Stopping and budgets.",
+          "topicCount": 4,
+          "projectCount": 0,
+          "plannedLessons": 4,
+          "items": [
+            {
+              "id": "m06-overview",
+              "kind": "overview",
+              "title": "Module 6: Stopping and budgets",
+              "topic": "Stopping and budgets.",
+              "published": false
+            },
+            {
+              "id": "m06-step-token-time-and-money-limits",
+              "kind": "lesson",
+              "number": 25,
+              "title": "Step, token, time and money limits",
+              "topic": "Stopping and budgets",
+              "published": false
+            },
+            {
+              "id": "m06-detecting-loops-and-stalls",
+              "kind": "lesson",
+              "number": 26,
+              "title": "Detecting loops and stalls",
+              "topic": "Stopping and budgets",
+              "published": false
+            },
+            {
+              "id": "m06-giving-up-gracefully",
+              "kind": "lesson",
+              "number": 27,
+              "title": "Giving up gracefully",
+              "topic": "Stopping and budgets",
+              "published": false
+            },
+            {
+              "id": "m06-what-to-return-when-stopping-early",
+              "kind": "lesson",
+              "number": 28,
+              "title": "What to return when stopping early",
+              "topic": "Stopping and budgets",
+              "published": false
+            },
+            {
+              "id": "m06-review",
+              "kind": "review",
+              "title": "Module 6 review",
+              "topic": "Check what you learned in Module 6",
+              "published": false
+            },
+            {
+              "id": "m06-interview",
+              "kind": "interview",
+              "title": "Module 6 interview questions",
+              "topic": "Interview questions on stopping and budgets",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m07",
+          "number": 7,
+          "title": "Failure modes",
+          "summary": "Failure modes.",
+          "topicCount": 6,
+          "projectCount": 0,
+          "plannedLessons": 6,
+          "items": [
+            {
+              "id": "m07-overview",
+              "kind": "overview",
+              "title": "Module 7: Failure modes",
+              "topic": "Failure modes.",
+              "published": false
+            },
+            {
+              "id": "m07-looping-and-drifting",
+              "kind": "lesson",
+              "number": 29,
+              "title": "Looping and drifting",
+              "topic": "Failure modes",
+              "published": false
+            },
+            {
+              "id": "m07-over-confidence-and-premature-finish",
+              "kind": "lesson",
+              "number": 30,
+              "title": "Over-confidence and premature finish",
+              "topic": "Failure modes",
+              "published": false
+            },
+            {
+              "id": "m07-wrong-tool-wrong-arguments",
+              "kind": "lesson",
+              "number": 31,
+              "title": "Wrong tool, wrong arguments",
+              "topic": "Failure modes",
+              "published": false
+            },
+            {
+              "id": "m07-compounding-errors",
+              "kind": "lesson",
+              "number": 32,
+              "title": "Compounding errors",
+              "topic": "Failure modes",
+              "published": false
+            },
+            {
+              "id": "m07-cost-blow-ups",
+              "kind": "lesson",
+              "number": 33,
+              "title": "Cost blow-ups",
+              "topic": "Failure modes",
+              "published": false
+            },
+            {
+              "id": "m07-a-failure-catalogue-with-examples",
+              "kind": "lesson",
+              "number": 34,
+              "title": "A failure catalogue with examples",
+              "topic": "Failure modes",
+              "published": false
+            },
+            {
+              "id": "m07-review",
+              "kind": "review",
+              "title": "Module 7 review",
+              "topic": "Check what you learned in Module 7",
+              "published": false
+            },
+            {
+              "id": "m07-interview",
+              "kind": "interview",
+              "title": "Module 7 interview questions",
+              "topic": "Interview questions on failure modes",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m08",
+          "number": 8,
+          "title": "Human in the loop",
+          "summary": "Human in the loop.",
+          "topicCount": 4,
+          "projectCount": 0,
+          "plannedLessons": 4,
+          "items": [
+            {
+              "id": "m08-overview",
+              "kind": "overview",
+              "title": "Module 8: Human in the loop",
+              "topic": "Human in the loop.",
+              "published": false
+            },
+            {
+              "id": "m08-where-humans-add-the-most-safety-per-min",
+              "kind": "lesson",
+              "number": 35,
+              "title": "Where humans add the most safety per minute",
+              "topic": "Human in the loop",
+              "published": false
+            },
+            {
+              "id": "m08-approval-gates-and-escalation",
+              "kind": "lesson",
+              "number": 36,
+              "title": "Approval gates and escalation",
+              "topic": "Human in the loop",
+              "published": false
+            },
+            {
+              "id": "m08-asking-clarifying-questions",
+              "kind": "lesson",
+              "number": 37,
+              "title": "Asking clarifying questions",
+              "topic": "Human in the loop",
+              "published": false
+            },
+            {
+              "id": "m08-reviewing-and-correcting-a-trajectory",
+              "kind": "lesson",
+              "number": 38,
+              "title": "Reviewing and correcting a trajectory",
+              "topic": "Human in the loop",
+              "published": false
+            },
+            {
+              "id": "m08-review",
+              "kind": "review",
+              "title": "Module 8 review",
+              "topic": "Check what you learned in Module 8",
+              "published": false
+            },
+            {
+              "id": "m08-interview",
+              "kind": "interview",
+              "title": "Module 8 interview questions",
+              "topic": "Interview questions on human in the loop",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m09",
+          "number": 9,
+          "title": "Evaluating agents",
+          "summary": "Evaluating agents.",
+          "topicCount": 6,
+          "projectCount": 0,
+          "plannedLessons": 6,
+          "items": [
+            {
+              "id": "m09-overview",
+              "kind": "overview",
+              "title": "Module 9: Evaluating agents",
+              "topic": "Evaluating agents.",
+              "published": false
+            },
+            {
+              "id": "m09-task-success-and-partial-credit",
+              "kind": "lesson",
+              "number": 39,
+              "title": "Task success and partial credit",
+              "topic": "Evaluating agents",
+              "published": false
+            },
+            {
+              "id": "m09-trajectory-quality-unnecessary-steps-wro",
+              "kind": "lesson",
+              "number": 40,
+              "title": "Trajectory quality: unnecessary steps, wrong turns",
+              "topic": "Evaluating agents",
+              "published": false
+            },
+            {
+              "id": "m09-cost-and-time-per-task",
+              "kind": "lesson",
+              "number": 41,
+              "title": "Cost and time per task",
+              "topic": "Evaluating agents",
+              "published": false
+            },
+            {
+              "id": "m09-building-an-agent-test-set",
+              "kind": "lesson",
+              "number": 42,
+              "title": "Building an agent test set",
+              "topic": "Evaluating agents",
+              "published": false
+            },
+            {
+              "id": "m09-repeated-runs-and-variance",
+              "kind": "lesson",
+              "number": 43,
+              "title": "Repeated runs and variance",
+              "topic": "Evaluating agents",
+              "published": false
+            },
+            {
+              "id": "m09-debugging-by-replaying-a-run",
+              "kind": "lesson",
+              "number": 44,
+              "title": "Debugging by replaying a run",
+              "topic": "Evaluating agents",
+              "published": false
+            },
+            {
+              "id": "m09-review",
+              "kind": "review",
+              "title": "Module 9 review",
+              "topic": "Check what you learned in Module 9",
+              "published": false
+            },
+            {
+              "id": "m09-interview",
+              "kind": "interview",
+              "title": "Module 9 interview questions",
+              "topic": "Interview questions on evaluating agents",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m10",
+          "number": 10,
+          "title": "Intermediate projects",
+          "summary": "Intermediate projects.",
+          "topicCount": 0,
+          "projectCount": 3,
+          "plannedLessons": 0,
+          "items": [
+            {
+              "id": "m10-overview",
+              "kind": "overview",
+              "title": "Module 10: Intermediate projects",
+              "topic": "Intermediate projects.",
+              "published": false
+            },
+            {
+              "id": "m10-project-1-a-research-agent-with-three-to",
+              "kind": "project",
+              "number": 75,
+              "title": "Project 1: A research agent with three tools, a step budget and an approval gate",
+              "topic": "A research agent with three tools, a step budget and an approval gate",
+              "published": false
+            },
+            {
+              "id": "m10-project-2-the-same-task-as-a-fixed-workf",
+              "kind": "project",
+              "number": 76,
+              "title": "Project 2: The same task as a fixed workflow, compared on success and cost",
+              "topic": "The same task as a fixed workflow, compared on success and cost",
+              "published": false
+            },
+            {
+              "id": "m10-project-3-an-agent-trajectory-review-fin",
+              "kind": "project",
+              "number": 77,
+              "title": "Project 3: An agent trajectory review: find the first wrong step in five failed runs",
+              "topic": "An agent trajectory review: find the first wrong step in five failed runs",
+              "published": false
+            },
+            {
+              "id": "m10-review",
+              "kind": "review",
+              "title": "Module 10 review",
+              "topic": "Check what you learned in Module 10",
+              "published": false
+            },
+            {
+              "id": "m10-interview",
+              "kind": "interview",
+              "title": "Module 10 interview questions",
+              "topic": "Interview questions on intermediate projects",
+              "published": false
+            }
+          ],
+          "projects": [
+            "Project 1: A research agent with three tools, a step budget and an approval gate",
+            "Project 2: The same task as a fixed workflow, compared on success and cost",
+            "Project 3: An agent trajectory review: find the first wrong step in five failed runs"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "advanced",
+      "name": "Level 2: Advanced",
+      "short": "Advanced",
+      "objective": "Design multi-agent systems and agents for real products.",
+      "completion": [
+        "Decide when one agent is enough and when to split",
+        "Apply the main multi-agent patterns and say what each costs",
+        "Design delegation, communication, shared state and isolation between agents",
+        "Evaluate a multi-agent system and diagnose its failures",
+        "Describe how agents appear in coding, research, support and data products"
+      ],
+      "modules": [
+        {
+          "id": "m11",
+          "number": 11,
+          "title": "Multi-agent systems: when and why",
+          "summary": "Multi-agent systems: when and why.",
+          "topicCount": 4,
+          "projectCount": 0,
+          "plannedLessons": 4,
+          "items": [
+            {
+              "id": "m11-overview",
+              "kind": "overview",
+              "title": "Module 11: Multi-agent systems: when and why",
+              "topic": "Multi-agent systems: when and why.",
+              "published": false
+            },
+            {
+              "id": "m11-reasons-to-split-context-size-specializa",
+              "kind": "lesson",
+              "number": 45,
+              "title": "Reasons to split: context size, specialization, parallelism, separation of duty",
+              "topic": "Multi-agent systems: when and why",
+              "published": false
+            },
+            {
+              "id": "m11-reasons-not-to-coordination-cost-and-err",
+              "kind": "lesson",
+              "number": 46,
+              "title": "Reasons not to: coordination cost and error cascades",
+              "topic": "Multi-agent systems: when and why",
+              "published": false
+            },
+            {
+              "id": "m11-the-default-the-simplest-structure-that",
+              "kind": "lesson",
+              "number": 47,
+              "title": "The default: the simplest structure that works",
+              "topic": "Multi-agent systems: when and why",
+              "published": false
+            },
+            {
+              "id": "m11-measuring-whether-splitting-helped",
+              "kind": "lesson",
+              "number": 48,
+              "title": "Measuring whether splitting helped",
+              "topic": "Multi-agent systems: when and why",
+              "published": false
+            },
+            {
+              "id": "m11-review",
+              "kind": "review",
+              "title": "Module 11 review",
+              "topic": "Check what you learned in Module 11",
+              "published": false
+            },
+            {
+              "id": "m11-interview",
+              "kind": "interview",
+              "title": "Module 11 interview questions",
+              "topic": "Interview questions on multi-agent systems: when and why",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m12",
+          "number": 12,
+          "title": "Multi-agent patterns",
+          "summary": "Multi-agent patterns.",
+          "topicCount": 6,
+          "projectCount": 0,
+          "plannedLessons": 6,
+          "items": [
+            {
+              "id": "m12-overview",
+              "kind": "overview",
+              "title": "Module 12: Multi-agent patterns",
+              "topic": "Multi-agent patterns.",
+              "published": false
+            },
+            {
+              "id": "m12-orchestrator-and-workers",
+              "kind": "lesson",
+              "number": 49,
+              "title": "Orchestrator and workers",
+              "topic": "Multi-agent patterns",
+              "published": false
+            },
+            {
+              "id": "m12-pipeline-and-hand-off-chains",
+              "kind": "lesson",
+              "number": 50,
+              "title": "Pipeline and hand-off chains",
+              "topic": "Multi-agent patterns",
+              "published": false
+            },
+            {
+              "id": "m12-debate-and-critique",
+              "kind": "lesson",
+              "number": 51,
+              "title": "Debate and critique",
+              "topic": "Multi-agent patterns",
+              "published": false
+            },
+            {
+              "id": "m12-blackboard-and-shared-workspace",
+              "kind": "lesson",
+              "number": 52,
+              "title": "Blackboard and shared workspace",
+              "topic": "Multi-agent patterns",
+              "published": false
+            },
+            {
+              "id": "m12-hierarchical-teams",
+              "kind": "lesson",
+              "number": 53,
+              "title": "Hierarchical teams",
+              "topic": "Multi-agent patterns",
+              "published": false
+            },
+            {
+              "id": "m12-choosing-a-pattern",
+              "kind": "lesson",
+              "number": 54,
+              "title": "Choosing a pattern",
+              "topic": "Multi-agent patterns",
+              "published": false
+            },
+            {
+              "id": "m12-review",
+              "kind": "review",
+              "title": "Module 12 review",
+              "topic": "Check what you learned in Module 12",
+              "published": false
+            },
+            {
+              "id": "m12-interview",
+              "kind": "interview",
+              "title": "Module 12 interview questions",
+              "topic": "Interview questions on multi-agent patterns",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m13",
+          "number": 13,
+          "title": "Delegation and communication",
+          "summary": "Delegation and communication.",
+          "topicCount": 5,
+          "projectCount": 0,
+          "plannedLessons": 5,
+          "items": [
+            {
+              "id": "m13-overview",
+              "kind": "overview",
+              "title": "Module 13: Delegation and communication",
+              "topic": "Delegation and communication.",
+              "published": false
+            },
+            {
+              "id": "m13-writing-a-task-for-another-agent",
+              "kind": "lesson",
+              "number": 55,
+              "title": "Writing a task for another agent",
+              "topic": "Delegation and communication",
+              "published": false
+            },
+            {
+              "id": "m13-returning-results-summaries-and-artefact",
+              "kind": "lesson",
+              "number": 56,
+              "title": "Returning results: summaries and artefacts",
+              "topic": "Delegation and communication",
+              "published": false
+            },
+            {
+              "id": "m13-message-formats-between-agents",
+              "kind": "lesson",
+              "number": 57,
+              "title": "Message formats between agents",
+              "topic": "Delegation and communication",
+              "published": false
+            },
+            {
+              "id": "m13-agent-to-agent-protocols-and-when-they-m",
+              "kind": "lesson",
+              "number": 58,
+              "title": "Agent-to-agent protocols and when they matter (F07)",
+              "topic": "Delegation and communication",
+              "published": false
+            },
+            {
+              "id": "m13-trust-between-agents",
+              "kind": "lesson",
+              "number": 59,
+              "title": "Trust between agents",
+              "topic": "Delegation and communication",
+              "published": false
+            },
+            {
+              "id": "m13-review",
+              "kind": "review",
+              "title": "Module 13 review",
+              "topic": "Check what you learned in Module 13",
+              "published": false
+            },
+            {
+              "id": "m13-interview",
+              "kind": "interview",
+              "title": "Module 13 interview questions",
+              "topic": "Interview questions on delegation and communication",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m14",
+          "number": 14,
+          "title": "Shared state and isolation",
+          "summary": "Shared state and isolation.",
+          "topicCount": 5,
+          "projectCount": 0,
+          "plannedLessons": 5,
+          "items": [
+            {
+              "id": "m14-overview",
+              "kind": "overview",
+              "title": "Module 14: Shared state and isolation",
+              "topic": "Shared state and isolation.",
+              "published": false
+            },
+            {
+              "id": "m14-what-agents-should-share-and-what-they-s",
+              "kind": "lesson",
+              "number": 60,
+              "title": "What agents should share and what they should not",
+              "topic": "Shared state and isolation",
+              "published": false
+            },
+            {
+              "id": "m14-shared-workspaces-and-conflicts",
+              "kind": "lesson",
+              "number": 61,
+              "title": "Shared workspaces and conflicts",
+              "topic": "Shared state and isolation",
+              "published": false
+            },
+            {
+              "id": "m14-context-isolation-for-sub-agents-f04",
+              "kind": "lesson",
+              "number": 62,
+              "title": "Context isolation for sub-agents (F04)",
+              "topic": "Shared state and isolation",
+              "published": false
+            },
+            {
+              "id": "m14-permissions-per-agent-f11",
+              "kind": "lesson",
+              "number": 63,
+              "title": "Permissions per agent (F11)",
+              "topic": "Shared state and isolation",
+              "published": false
+            },
+            {
+              "id": "m14-consistency-and-ordering",
+              "kind": "lesson",
+              "number": 64,
+              "title": "Consistency and ordering",
+              "topic": "Shared state and isolation",
+              "published": false
+            },
+            {
+              "id": "m14-review",
+              "kind": "review",
+              "title": "Module 14 review",
+              "topic": "Check what you learned in Module 14",
+              "published": false
+            },
+            {
+              "id": "m14-interview",
+              "kind": "interview",
+              "title": "Module 14 interview questions",
+              "topic": "Interview questions on shared state and isolation",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m15",
+          "number": 15,
+          "title": "Multi-agent failure and evaluation",
+          "summary": "Multi-agent failure and evaluation.",
+          "topicCount": 5,
+          "projectCount": 0,
+          "plannedLessons": 5,
+          "items": [
+            {
+              "id": "m15-overview",
+              "kind": "overview",
+              "title": "Module 15: Multi-agent failure and evaluation",
+              "topic": "Multi-agent failure and evaluation.",
+              "published": false
+            },
+            {
+              "id": "m15-coordination-failures-and-deadlock",
+              "kind": "lesson",
+              "number": 65,
+              "title": "Coordination failures and deadlock",
+              "topic": "Multi-agent failure and evaluation",
+              "published": false
+            },
+            {
+              "id": "m15-error-cascades-and-verification",
+              "kind": "lesson",
+              "number": 66,
+              "title": "Error cascades and verification",
+              "topic": "Multi-agent failure and evaluation",
+              "published": false
+            },
+            {
+              "id": "m15-cost-multiplication",
+              "kind": "lesson",
+              "number": 67,
+              "title": "Cost multiplication",
+              "topic": "Multi-agent failure and evaluation",
+              "published": false
+            },
+            {
+              "id": "m15-evaluating-a-team-outcome-handoffs-cost",
+              "kind": "lesson",
+              "number": 68,
+              "title": "Evaluating a team: outcome, handoffs, cost",
+              "topic": "Multi-agent failure and evaluation",
+              "published": false
+            },
+            {
+              "id": "m15-debugging-a-multi-agent-run",
+              "kind": "lesson",
+              "number": 69,
+              "title": "Debugging a multi-agent run",
+              "topic": "Multi-agent failure and evaluation",
+              "published": false
+            },
+            {
+              "id": "m15-review",
+              "kind": "review",
+              "title": "Module 15 review",
+              "topic": "Check what you learned in Module 15",
+              "published": false
+            },
+            {
+              "id": "m15-interview",
+              "kind": "interview",
+              "title": "Module 15 interview questions",
+              "topic": "Interview questions on multi-agent failure and evaluation",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m16",
+          "number": 16,
+          "title": "Agents in products",
+          "summary": "Agents in products.",
+          "topicCount": 5,
+          "projectCount": 0,
+          "plannedLessons": 5,
+          "items": [
+            {
+              "id": "m16-overview",
+              "kind": "overview",
+              "title": "Module 16: Agents in products",
+              "topic": "Agents in products.",
+              "published": false
+            },
+            {
+              "id": "m16-coding-agents-what-works-and-the-review",
+              "kind": "lesson",
+              "number": 70,
+              "title": "Coding agents: what works and the review burden",
+              "topic": "Agents in products",
+              "published": false
+            },
+            {
+              "id": "m16-research-and-analysis-agents",
+              "kind": "lesson",
+              "number": 71,
+              "title": "Research and analysis agents",
+              "topic": "Agents in products",
+              "published": false
+            },
+            {
+              "id": "m16-customer-support-agents-and-escalation",
+              "kind": "lesson",
+              "number": 72,
+              "title": "Customer-support agents and escalation",
+              "topic": "Agents in products",
+              "published": false
+            },
+            {
+              "id": "m16-data-and-operations-agents",
+              "kind": "lesson",
+              "number": 73,
+              "title": "Data and operations agents",
+              "topic": "Agents in products",
+              "published": false
+            },
+            {
+              "id": "m16-choosing-the-first-agent-to-build",
+              "kind": "lesson",
+              "number": 74,
+              "title": "Choosing the first agent to build",
+              "topic": "Agents in products",
+              "published": false
+            },
+            {
+              "id": "m16-review",
+              "kind": "review",
+              "title": "Module 16 review",
+              "topic": "Check what you learned in Module 16",
+              "published": false
+            },
+            {
+              "id": "m16-interview",
+              "kind": "interview",
+              "title": "Module 16 interview questions",
+              "topic": "Interview questions on agents in products",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m17",
+          "number": 17,
+          "title": "Advanced projects and capstone",
+          "summary": "Advanced projects and capstone.",
+          "topicCount": 0,
+          "projectCount": 3,
+          "plannedLessons": 0,
+          "items": [
+            {
+              "id": "m17-overview",
+              "kind": "overview",
+              "title": "Module 17: Advanced projects and capstone",
+              "topic": "Advanced projects and capstone.",
+              "published": false
+            },
+            {
+              "id": "m17-project-4-an-orchestrator-and-workers-sy",
+              "kind": "project",
+              "number": 78,
+              "title": "Project 4: An orchestrator-and-workers system compared with a single agent on cost and success",
+              "topic": "An orchestrator-and-workers system compared with a single agent on cost and success",
+              "published": false
+            },
+            {
+              "id": "m17-project-5-a-multi-agent-failure-analysis",
+              "kind": "project",
+              "number": 79,
+              "title": "Project 5: A multi-agent failure analysis with fixes",
+              "topic": "A multi-agent failure analysis with fixes",
+              "published": false
+            },
+            {
+              "id": "m17-capstone-an-agent-system-for-one-real-ta",
+              "kind": "project",
+              "number": 80,
+              "title": "Capstone: An agent system for one real task: structure chosen and justified, evaluation set, budget and approval design, and a measured result",
+              "topic": "An agent system for one real task: structure chosen and justified, evaluation set, budget and approval design, and a measured result",
+              "published": false
+            },
+            {
+              "id": "m17-review",
+              "kind": "review",
+              "title": "Module 17 review",
+              "topic": "Check what you learned in Module 17",
+              "published": false
+            },
+            {
+              "id": "m17-interview",
+              "kind": "interview",
+              "title": "Module 17 interview questions",
+              "topic": "Interview questions on advanced projects and capstone",
+              "published": false
+            }
+          ],
+          "projects": [
+            "Project 4: An orchestrator-and-workers system compared with a single agent on cost and success",
+            "Project 5: A multi-agent failure analysis with fixes",
+            "Capstone: An agent system for one real task: structure chosen and justified, evaluation set, budget and approval design, and a measured result"
+          ]
+        }
+      ]
+    }
+  ],
+  "capstone": [
+    "An agent system for one real task: structure chosen and justified, evaluation set, budget and approval design, and a measured result"
+  ]
+}

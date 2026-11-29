@@ -1,0 +1,795 @@
+{
+  "start": {
+    "id": "start",
+    "title": "Start here",
+    "items": [
+      {
+        "id": "setup",
+        "kind": "setup",
+        "number": 0,
+        "title": "Before you start: prerequisites and tools",
+        "topic": "What you need, and how the course is organised",
+        "published": false
+      }
+    ]
+  },
+  "levels": [
+    {
+      "id": "beginner",
+      "name": "Level 1: Beginner",
+      "short": "Beginner",
+      "objective": "Understand what these systems are and use them with good judgment.",
+      "completion": [
+        "Explain the relationship between AI, ML, deep learning, generative AI and LLMs",
+        "Describe in plain words how a model learns from data, and the difference between training and using it",
+        "Say what a foundation model is and how models are delivered (hosted, open-weight, on-device)",
+        "Name what generative models do well and where they fail, and why confident wrong answers happen",
+        "Verify a model's answer before relying on it"
+      ],
+      "modules": [
+        {
+          "id": "m01",
+          "number": 1,
+          "title": "The map of AI",
+          "summary": "Five terms, one picture.",
+          "topicCount": 5,
+          "projectCount": 0,
+          "plannedLessons": 5,
+          "items": [
+            {
+              "id": "m01-overview",
+              "kind": "overview",
+              "title": "Module 1: The map of AI",
+              "topic": "Five terms, one picture.",
+              "published": false
+            },
+            {
+              "id": "m01-what-ai-means-and-what-it-has-meant-over",
+              "kind": "lesson",
+              "number": 1,
+              "title": "What AI means, and what it has meant over time: the field in one page",
+              "topic": "The map of AI",
+              "published": false
+            },
+            {
+              "id": "m01-machine-learning-programs-that-improve-f",
+              "kind": "lesson",
+              "number": 2,
+              "title": "Machine learning: programs that improve from data",
+              "topic": "The map of AI",
+              "published": false
+            },
+            {
+              "id": "m01-deep-learning-learning-with-many-layered",
+              "kind": "lesson",
+              "number": 3,
+              "title": "Deep learning: learning with many-layered networks",
+              "topic": "The map of AI",
+              "published": false
+            },
+            {
+              "id": "m01-generative-ai-models-that-produce-new-co",
+              "kind": "lesson",
+              "number": 4,
+              "title": "Generative AI: models that produce new content",
+              "topic": "The map of AI",
+              "published": false
+            },
+            {
+              "id": "m01-large-language-models-generative-ai-for",
+              "kind": "lesson",
+              "number": 5,
+              "title": "Large language models: generative AI for text, and how they fit the map",
+              "topic": "The map of AI",
+              "published": false
+            },
+            {
+              "id": "m01-review",
+              "kind": "review",
+              "title": "Module 1 review",
+              "topic": "Check what you learned in Module 1",
+              "published": false
+            },
+            {
+              "id": "m01-interview",
+              "kind": "interview",
+              "title": "Module 1 interview questions",
+              "topic": "Interview questions on the map of ai",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m02",
+          "number": 2,
+          "title": "How machines learn",
+          "summary": "Data, training and the idea of generalization.",
+          "topicCount": 6,
+          "projectCount": 0,
+          "plannedLessons": 6,
+          "items": [
+            {
+              "id": "m02-overview",
+              "kind": "overview",
+              "title": "Module 2: How machines learn",
+              "topic": "Data, training and the idea of generalization.",
+              "published": false
+            },
+            {
+              "id": "m02-learning-from-examples-supervised-learni",
+              "kind": "lesson",
+              "number": 6,
+              "title": "Learning from examples: supervised learning in plain words",
+              "topic": "How machines learn",
+              "published": false
+            },
+            {
+              "id": "m02-finding-structure-without-labels-unsuper",
+              "kind": "lesson",
+              "number": 7,
+              "title": "Finding structure without labels: unsupervised learning",
+              "topic": "How machines learn",
+              "published": false
+            },
+            {
+              "id": "m02-learning-from-raw-text-self-supervised-l",
+              "kind": "lesson",
+              "number": 8,
+              "title": "Learning from raw text: self-supervised learning",
+              "topic": "How machines learn",
+              "published": false
+            },
+            {
+              "id": "m02-learning-from-reward-reinforcement-learn",
+              "kind": "lesson",
+              "number": 9,
+              "title": "Learning from reward: reinforcement learning, briefly",
+              "topic": "How machines learn",
+              "published": false
+            },
+            {
+              "id": "m02-training-versus-using-a-model-what-chang",
+              "kind": "lesson",
+              "number": 10,
+              "title": "Training versus using a model: what changes and what stays fixed",
+              "topic": "How machines learn",
+              "published": false
+            },
+            {
+              "id": "m02-fitting-overfitting-and-generalization-b",
+              "kind": "lesson",
+              "number": 11,
+              "title": "Fitting, overfitting and generalization, by intuition",
+              "topic": "How machines learn",
+              "published": false
+            },
+            {
+              "id": "m02-review",
+              "kind": "review",
+              "title": "Module 2 review",
+              "topic": "Check what you learned in Module 2",
+              "published": false
+            },
+            {
+              "id": "m02-interview",
+              "kind": "interview",
+              "title": "Module 2 interview questions",
+              "topic": "Interview questions on how machines learn",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m03",
+          "number": 3,
+          "title": "Generative models and foundation models",
+          "summary": "What they produce and how one model serves many tasks.",
+          "topicCount": 5,
+          "projectCount": 0,
+          "plannedLessons": 5,
+          "items": [
+            {
+              "id": "m03-overview",
+              "kind": "overview",
+              "title": "Module 3: Generative models and foundation models",
+              "topic": "What they produce and how one model serves many tasks.",
+              "published": false
+            },
+            {
+              "id": "m03-what-a-generative-model-generates-text-i",
+              "kind": "lesson",
+              "number": 12,
+              "title": "What a generative model generates: text, images, audio, video, code",
+              "topic": "Generative models and foundation models",
+              "published": false
+            },
+            {
+              "id": "m03-prediction-versus-generation-two-differe",
+              "kind": "lesson",
+              "number": 13,
+              "title": "Prediction versus generation: two different jobs",
+              "topic": "Generative models and foundation models",
+              "published": false
+            },
+            {
+              "id": "m03-pretraining-and-adaptation-why-one-model",
+              "kind": "lesson",
+              "number": 14,
+              "title": "Pretraining and adaptation: why one model serves many tasks",
+              "topic": "Generative models and foundation models",
+              "published": false
+            },
+            {
+              "id": "m03-foundation-models-what-the-term-means-an",
+              "kind": "lesson",
+              "number": 15,
+              "title": "Foundation models: what the term means and why it matters",
+              "topic": "Generative models and foundation models",
+              "published": false
+            },
+            {
+              "id": "m03-how-models-are-delivered-hosted-open-wei",
+              "kind": "lesson",
+              "number": 16,
+              "title": "How models are delivered: hosted, open-weight and on-device, and what each means for control and cost",
+              "topic": "Generative models and foundation models",
+              "published": false
+            },
+            {
+              "id": "m03-review",
+              "kind": "review",
+              "title": "Module 3 review",
+              "topic": "Check what you learned in Module 3",
+              "published": false
+            },
+            {
+              "id": "m03-interview",
+              "kind": "interview",
+              "title": "Module 3 interview questions",
+              "topic": "Interview questions on generative models and foundation models",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m04",
+          "number": 4,
+          "title": "Using generative AI well",
+          "summary": "Strengths, limits and habits that keep you safe.",
+          "topicCount": 6,
+          "projectCount": 0,
+          "plannedLessons": 6,
+          "items": [
+            {
+              "id": "m04-overview",
+              "kind": "overview",
+              "title": "Module 4: Using generative AI well",
+              "topic": "Strengths, limits and habits that keep you safe.",
+              "published": false
+            },
+            {
+              "id": "m04-what-these-models-are-good-at",
+              "kind": "lesson",
+              "number": 17,
+              "title": "What these models are good at",
+              "topic": "Using generative AI well",
+              "published": false
+            },
+            {
+              "id": "m04-where-they-fail-reasoning-slips-arithmet",
+              "kind": "lesson",
+              "number": 18,
+              "title": "Where they fail: reasoning slips, arithmetic, stale knowledge, long-tail facts",
+              "topic": "Using generative AI well",
+              "published": false
+            },
+            {
+              "id": "m04-hallucination-why-it-happens-and-how-it",
+              "kind": "lesson",
+              "number": 19,
+              "title": "Hallucination: why it happens and how it looks",
+              "topic": "Using generative AI well",
+              "published": false
+            },
+            {
+              "id": "m04-verifying-an-answer-checking-claims-sour",
+              "kind": "lesson",
+              "number": 20,
+              "title": "Verifying an answer: checking claims, sources and numbers",
+              "topic": "Using generative AI well",
+              "published": false
+            },
+            {
+              "id": "m04-privacy-basics-what-you-should-not-paste",
+              "kind": "lesson",
+              "number": 21,
+              "title": "Privacy basics: what you should not paste into a model",
+              "topic": "Using generative AI well",
+              "published": false
+            },
+            {
+              "id": "m04-everyday-good-practice-a-short-checklist",
+              "kind": "lesson",
+              "number": 22,
+              "title": "Everyday good practice: a short checklist",
+              "topic": "Using generative AI well",
+              "published": false
+            },
+            {
+              "id": "m04-review",
+              "kind": "review",
+              "title": "Module 4 review",
+              "topic": "Check what you learned in Module 4",
+              "published": false
+            },
+            {
+              "id": "m04-interview",
+              "kind": "interview",
+              "title": "Module 4 interview questions",
+              "topic": "Interview questions on using generative ai well",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m05",
+          "number": 5,
+          "title": "Beginner projects",
+          "summary": "Beginner projects.",
+          "topicCount": 0,
+          "projectCount": 3,
+          "plannedLessons": 0,
+          "items": [
+            {
+              "id": "m05-overview",
+              "kind": "overview",
+              "title": "Module 5: Beginner projects",
+              "topic": "Beginner projects.",
+              "published": false
+            },
+            {
+              "id": "m05-project-1-classify-ten-real-tasks-as-rul",
+              "kind": "project",
+              "number": 47,
+              "title": "Project 1: Classify ten real tasks as rule, search, classical ML or generative",
+              "topic": "Classify ten real tasks as rule, search, classical ML or generative",
+              "published": false
+            },
+            {
+              "id": "m05-project-2-read-a-model-card-and-write-wh",
+              "kind": "project",
+              "number": 48,
+              "title": "Project 2: Read a model card and write what it does and does not promise",
+              "topic": "Read a model card and write what it does and does not promise",
+              "published": false
+            },
+            {
+              "id": "m05-project-3-a-verification-log-check-twent",
+              "kind": "project",
+              "number": 49,
+              "title": "Project 3: A verification log: check twenty model answers and record what you found",
+              "topic": "A verification log: check twenty model answers and record what you found",
+              "published": false
+            },
+            {
+              "id": "m05-review",
+              "kind": "review",
+              "title": "Module 5 review",
+              "topic": "Check what you learned in Module 5",
+              "published": false
+            },
+            {
+              "id": "m05-interview",
+              "kind": "interview",
+              "title": "Module 5 interview questions",
+              "topic": "Interview questions on beginner projects",
+              "published": false
+            }
+          ],
+          "projects": [
+            "Project 1: Classify ten real tasks as rule, search, classical ML or generative",
+            "Project 2: Read a model card and write what it does and does not promise",
+            "Project 3: A verification log: check twenty model answers and record what you found"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "intermediate",
+      "name": "Level 2: Intermediate",
+      "short": "Intermediate",
+      "objective": "Understand the landscape, judge claims about models, and reason about AI in an organization.",
+      "completion": [
+        "Describe the main families of generative models and products",
+        "Read a model card, a benchmark claim and a vendor announcement critically",
+        "Decide whether a use case needs a model, and which kind",
+        "Weigh build, buy and open-weight options at a high level",
+        "Describe the main risk areas and which Foundation course covers each"
+      ],
+      "modules": [
+        {
+          "id": "m06",
+          "number": 6,
+          "title": "The generative AI landscape",
+          "summary": "The generative AI landscape.",
+          "topicCount": 6,
+          "projectCount": 0,
+          "plannedLessons": 6,
+          "items": [
+            {
+              "id": "m06-overview",
+              "kind": "overview",
+              "title": "Module 6: The generative AI landscape",
+              "topic": "The generative AI landscape.",
+              "published": false
+            },
+            {
+              "id": "m06-text-image-audio-video-and-code-models-w",
+              "kind": "lesson",
+              "number": 23,
+              "title": "Text, image, audio, video and code models: what each can do",
+              "topic": "The generative AI landscape",
+              "published": false
+            },
+            {
+              "id": "m06-multimodal-models-and-where-they-fit",
+              "kind": "lesson",
+              "number": 24,
+              "title": "Multimodal models and where they fit",
+              "topic": "The generative AI landscape",
+              "published": false
+            },
+            {
+              "id": "m06-models-products-and-platforms-telling-th",
+              "kind": "lesson",
+              "number": 25,
+              "title": "Models, products and platforms: telling them apart",
+              "topic": "The generative AI landscape",
+              "published": false
+            },
+            {
+              "id": "m06-open-weight-open-source-and-proprietary",
+              "kind": "lesson",
+              "number": 26,
+              "title": "Open-weight, open-source and proprietary models: what the licences allow",
+              "topic": "The generative AI landscape",
+              "published": false
+            },
+            {
+              "id": "m06-small-models-and-large-models-the-capabi",
+              "kind": "lesson",
+              "number": 27,
+              "title": "Small models and large models: the capability and cost spread",
+              "topic": "The generative AI landscape",
+              "published": false
+            },
+            {
+              "id": "m06-agents-and-tools-where-generative-ai-is",
+              "kind": "lesson",
+              "number": 28,
+              "title": "Agents and tools: where generative AI is going next, and what is still hype",
+              "topic": "The generative AI landscape",
+              "published": false
+            },
+            {
+              "id": "m06-review",
+              "kind": "review",
+              "title": "Module 6 review",
+              "topic": "Check what you learned in Module 6",
+              "published": false
+            },
+            {
+              "id": "m06-interview",
+              "kind": "interview",
+              "title": "Module 6 interview questions",
+              "topic": "Interview questions on the generative ai landscape",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m07",
+          "number": 7,
+          "title": "Judging models and claims",
+          "summary": "Judging models and claims.",
+          "topicCount": 6,
+          "projectCount": 0,
+          "plannedLessons": 6,
+          "items": [
+            {
+              "id": "m07-overview",
+              "kind": "overview",
+              "title": "Module 7: Judging models and claims",
+              "topic": "Judging models and claims.",
+              "published": false
+            },
+            {
+              "id": "m07-what-a-benchmark-measures-and-what-it-do",
+              "kind": "lesson",
+              "number": 29,
+              "title": "What a benchmark measures, and what it does not",
+              "topic": "Judging models and claims",
+              "published": false
+            },
+            {
+              "id": "m07-model-cards-and-system-cards-reading-the",
+              "kind": "lesson",
+              "number": 30,
+              "title": "Model cards and system cards: reading them for limits",
+              "topic": "Judging models and claims",
+              "published": false
+            },
+            {
+              "id": "m07-why-a-model-that-scores-well-may-fail-yo",
+              "kind": "lesson",
+              "number": 31,
+              "title": "Why a model that scores well may fail your task",
+              "topic": "Judging models and claims",
+              "published": false
+            },
+            {
+              "id": "m07-contamination-and-cherry-picking-how-cla",
+              "kind": "lesson",
+              "number": 32,
+              "title": "Contamination and cherry-picking: how claims mislead",
+              "topic": "Judging models and claims",
+              "published": false
+            },
+            {
+              "id": "m07-a-first-look-at-testing-a-model-on-your",
+              "kind": "lesson",
+              "number": 33,
+              "title": "A first look at testing a model on your own task",
+              "topic": "Judging models and claims",
+              "published": false
+            },
+            {
+              "id": "m07-reading-a-vendor-announcement-with-care",
+              "kind": "lesson",
+              "number": 34,
+              "title": "Reading a vendor announcement with care",
+              "topic": "Judging models and claims",
+              "published": false
+            },
+            {
+              "id": "m07-review",
+              "kind": "review",
+              "title": "Module 7 review",
+              "topic": "Check what you learned in Module 7",
+              "published": false
+            },
+            {
+              "id": "m07-interview",
+              "kind": "interview",
+              "title": "Module 7 interview questions",
+              "topic": "Interview questions on judging models and claims",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m08",
+          "number": 8,
+          "title": "AI in organizations",
+          "summary": "AI in organizations.",
+          "topicCount": 6,
+          "projectCount": 0,
+          "plannedLessons": 6,
+          "items": [
+            {
+              "id": "m08-overview",
+              "kind": "overview",
+              "title": "Module 8: AI in organizations",
+              "topic": "AI in organizations.",
+              "published": false
+            },
+            {
+              "id": "m08-picking-a-use-case-value-feasibility-and",
+              "kind": "lesson",
+              "number": 35,
+              "title": "Picking a use case: value, feasibility and risk",
+              "topic": "AI in organizations",
+              "published": false
+            },
+            {
+              "id": "m08-build-buy-or-configure-the-options",
+              "kind": "lesson",
+              "number": 36,
+              "title": "Build, buy or configure: the options",
+              "topic": "AI in organizations",
+              "published": false
+            },
+            {
+              "id": "m08-data-what-a-use-case-needs-and-where-it",
+              "kind": "lesson",
+              "number": 37,
+              "title": "Data: what a use case needs and where it lives",
+              "topic": "AI in organizations",
+              "published": false
+            },
+            {
+              "id": "m08-people-and-process-who-owns-an-ai-featur",
+              "kind": "lesson",
+              "number": 38,
+              "title": "People and process: who owns an AI feature",
+              "topic": "AI in organizations",
+              "published": false
+            },
+            {
+              "id": "m08-measuring-value-what-to-count-before-you",
+              "kind": "lesson",
+              "number": 39,
+              "title": "Measuring value: what to count before you start",
+              "topic": "AI in organizations",
+              "published": false
+            },
+            {
+              "id": "m08-adoption-and-change-why-pilots-stall",
+              "kind": "lesson",
+              "number": 40,
+              "title": "Adoption and change: why pilots stall",
+              "topic": "AI in organizations",
+              "published": false
+            },
+            {
+              "id": "m08-review",
+              "kind": "review",
+              "title": "Module 8 review",
+              "topic": "Check what you learned in Module 8",
+              "published": false
+            },
+            {
+              "id": "m08-interview",
+              "kind": "interview",
+              "title": "Module 8 interview questions",
+              "topic": "Interview questions on ai in organizations",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m09",
+          "number": 9,
+          "title": "Responsible use: a primer",
+          "summary": "Responsible use: a primer.",
+          "topicCount": 6,
+          "projectCount": 0,
+          "plannedLessons": 6,
+          "items": [
+            {
+              "id": "m09-overview",
+              "kind": "overview",
+              "title": "Module 9: Responsible use: a primer",
+              "topic": "Responsible use: a primer.",
+              "published": false
+            },
+            {
+              "id": "m09-bias-where-it-comes-from-and-how-it-show",
+              "kind": "lesson",
+              "number": 41,
+              "title": "Bias: where it comes from and how it shows up",
+              "topic": "Responsible use: a primer",
+              "published": false
+            },
+            {
+              "id": "m09-privacy-and-data-protection-the-basics",
+              "kind": "lesson",
+              "number": 42,
+              "title": "Privacy and data protection: the basics",
+              "topic": "Responsible use: a primer",
+              "published": false
+            },
+            {
+              "id": "m09-intellectual-property-and-provenance",
+              "kind": "lesson",
+              "number": 43,
+              "title": "Intellectual property and provenance",
+              "topic": "Responsible use: a primer",
+              "published": false
+            },
+            {
+              "id": "m09-safety-and-misuse",
+              "kind": "lesson",
+              "number": 44,
+              "title": "Safety and misuse",
+              "topic": "Responsible use: a primer",
+              "published": false
+            },
+            {
+              "id": "m09-transparency-telling-users-when-ai-is-in",
+              "kind": "lesson",
+              "number": 45,
+              "title": "Transparency: telling users when AI is involved",
+              "topic": "Responsible use: a primer",
+              "published": false
+            },
+            {
+              "id": "m09-where-each-topic-goes-deeper-in-the-prog",
+              "kind": "lesson",
+              "number": 46,
+              "title": "Where each topic goes deeper in the program",
+              "topic": "Responsible use: a primer",
+              "published": false
+            },
+            {
+              "id": "m09-review",
+              "kind": "review",
+              "title": "Module 9 review",
+              "topic": "Check what you learned in Module 9",
+              "published": false
+            },
+            {
+              "id": "m09-interview",
+              "kind": "interview",
+              "title": "Module 9 interview questions",
+              "topic": "Interview questions on responsible use: a primer",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m10",
+          "number": 10,
+          "title": "Intermediate projects",
+          "summary": "Intermediate projects.",
+          "topicCount": 0,
+          "projectCount": 3,
+          "plannedLessons": 0,
+          "items": [
+            {
+              "id": "m10-overview",
+              "kind": "overview",
+              "title": "Module 10: Intermediate projects",
+              "topic": "Intermediate projects.",
+              "published": false
+            },
+            {
+              "id": "m10-project-4-a-use-case-assessment-for-one",
+              "kind": "project",
+              "number": 50,
+              "title": "Project 4: A use-case assessment for one real workflow (value, feasibility, risk, alternatives)",
+              "topic": "A use-case assessment for one real workflow (value, feasibility, risk, alternatives)",
+              "published": false
+            },
+            {
+              "id": "m10-project-5-test-a-model-on-your-own-task",
+              "kind": "project",
+              "number": 51,
+              "title": "Project 5: Test a model on your own task with ten cases and report where it fails",
+              "topic": "Test a model on your own task with ten cases and report where it fails",
+              "published": false
+            },
+            {
+              "id": "m10-project-6-capstone-a-one-page-ai-adoptio",
+              "kind": "project",
+              "number": 52,
+              "title": "Project 6: Capstone: a one-page AI adoption recommendation for a team, with evidence and risks",
+              "topic": "Capstone: a one-page AI adoption recommendation for a team, with evidence and risks",
+              "published": false
+            },
+            {
+              "id": "m10-review",
+              "kind": "review",
+              "title": "Module 10 review",
+              "topic": "Check what you learned in Module 10",
+              "published": false
+            },
+            {
+              "id": "m10-interview",
+              "kind": "interview",
+              "title": "Module 10 interview questions",
+              "topic": "Interview questions on intermediate projects",
+              "published": false
+            }
+          ],
+          "projects": [
+            "Project 4: A use-case assessment for one real workflow (value, feasibility, risk, alternatives)",
+            "Project 5: Test a model on your own task with ten cases and report where it fails",
+            "Project 6: Capstone: a one-page AI adoption recommendation for a team, with evidence and risks"
+          ]
+        }
+      ]
+    }
+  ],
+  "capstone": []
+}

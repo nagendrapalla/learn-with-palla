@@ -1,0 +1,1360 @@
+{
+  "start": {
+    "id": "start",
+    "title": "Start here",
+    "items": [
+      {
+        "id": "setup",
+        "kind": "setup",
+        "number": 0,
+        "title": "Before you start: prerequisites and tools",
+        "topic": "What you need, and how the course is organised",
+        "published": false
+      }
+    ]
+  },
+  "levels": [
+    {
+      "id": "track",
+      "name": "Role track: AI for Data Engineers",
+      "short": "Role track",
+      "objective": "Build and run the data platform and pipelines that feed and serve AI applications.",
+      "completion": [
+        "Design an AI-ready data platform",
+        "Ingest and process documents at scale with quality gates",
+        "Generate and refresh versioned embeddings",
+        "Run vector and hybrid search with tenancy and permissions",
+        "Implement lineage and verified erasure for AI data",
+        "Plan scale, cost and recovery"
+      ],
+      "modules": [
+        {
+          "id": "m01",
+          "number": 1,
+          "title": "AI-ready data platform architecture",
+          "summary": "Design a data platform that serves analytics and AI workloads together.",
+          "topicCount": 8,
+          "projectCount": 0,
+          "plannedLessons": 9,
+          "items": [
+            {
+              "id": "m01-overview",
+              "kind": "overview",
+              "title": "Module 1: AI-ready data platform architecture",
+              "topic": "Design a data platform that serves analytics and AI workloads together.",
+              "published": false
+            },
+            {
+              "id": "m01-what-ai-adds-to-a-data-platform-unstruct",
+              "kind": "lesson",
+              "number": 1,
+              "title": "What AI adds to a data platform (unstructured data, vectors, feedback, prompts and traces as data)",
+              "topic": "AI-ready data platform architecture",
+              "published": false
+            },
+            {
+              "id": "m01-layers-ingest-store-process-serve-govern",
+              "kind": "lesson",
+              "number": 2,
+              "title": "Layers: ingest, store, process, serve, govern",
+              "topic": "AI-ready data platform architecture",
+              "published": false
+            },
+            {
+              "id": "m01-lakehouse-patterns-for-mixed-data",
+              "kind": "lesson",
+              "number": 3,
+              "title": "Lakehouse patterns for mixed data",
+              "topic": "AI-ready data platform architecture",
+              "published": false
+            },
+            {
+              "id": "m01-the-serving-layer-for-retrieval-and-feat",
+              "kind": "lesson",
+              "number": 4,
+              "title": "The serving layer for retrieval and features",
+              "topic": "AI-ready data platform architecture",
+              "published": false
+            },
+            {
+              "id": "m01-separating-raw-curated-and-ai-ready-zone",
+              "kind": "lesson",
+              "number": 5,
+              "title": "Separating raw, curated and AI-ready zones",
+              "topic": "AI-ready data platform architecture",
+              "published": false
+            },
+            {
+              "id": "m01-data-products-and-ownership",
+              "kind": "lesson",
+              "number": 6,
+              "title": "Data products and ownership",
+              "topic": "AI-ready data platform architecture",
+              "published": false
+            },
+            {
+              "id": "m01-cost-and-capacity-planning",
+              "kind": "lesson",
+              "number": 7,
+              "title": "Cost and capacity planning",
+              "topic": "AI-ready data platform architecture",
+              "published": false
+            },
+            {
+              "id": "m01-build-buy-and-platform-teams",
+              "kind": "lesson",
+              "number": 8,
+              "title": "Build, buy and platform teams",
+              "topic": "AI-ready data platform architecture",
+              "published": false
+            },
+            {
+              "id": "m01-project-a-platform-architecture-with-zon",
+              "kind": "project",
+              "number": 106,
+              "title": "Project: A platform architecture with zones, data-flow diagram and three ADRs",
+              "topic": "A platform architecture with zones, data-flow diagram and three ADRs",
+              "published": false
+            },
+            {
+              "id": "m01-review",
+              "kind": "review",
+              "title": "Module 1 review",
+              "topic": "Check what you learned in Module 1",
+              "published": false
+            },
+            {
+              "id": "m01-interview",
+              "kind": "interview",
+              "title": "Module 1 interview questions",
+              "topic": "Interview questions on ai-ready data platform architecture",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m02",
+          "number": 2,
+          "title": "Data pipelines for AI applications",
+          "summary": "Build reliable pipelines that prepare, version and deliver data for AI workloads.",
+          "topicCount": 9,
+          "projectCount": 0,
+          "plannedLessons": 10,
+          "items": [
+            {
+              "id": "m02-overview",
+              "kind": "overview",
+              "title": "Module 2: Data pipelines for AI applications",
+              "topic": "Build reliable pipelines that prepare, version and deliver data for AI workloads.",
+              "published": false
+            },
+            {
+              "id": "m02-pipeline-design-for-ai-batch-incremental",
+              "kind": "lesson",
+              "number": 9,
+              "title": "Pipeline design for AI (batch, incremental, backfill)",
+              "topic": "Data pipelines for AI applications",
+              "published": false
+            },
+            {
+              "id": "m02-idempotent-and-restartable-stages",
+              "kind": "lesson",
+              "number": 10,
+              "title": "Idempotent and restartable stages",
+              "topic": "Data pipelines for AI applications",
+              "published": false
+            },
+            {
+              "id": "m02-schema-and-contract-management-between-p",
+              "kind": "lesson",
+              "number": 11,
+              "title": "Schema and contract management between producers and AI consumers",
+              "topic": "Data pipelines for AI applications",
+              "published": false
+            },
+            {
+              "id": "m02-handling-messy-and-changing-sources",
+              "kind": "lesson",
+              "number": 12,
+              "title": "Handling messy and changing sources",
+              "topic": "Data pipelines for AI applications",
+              "published": false
+            },
+            {
+              "id": "m02-dataset-versioning-for-training-evaluati",
+              "kind": "lesson",
+              "number": 13,
+              "title": "Dataset versioning for training, evaluation and retrieval",
+              "topic": "Data pipelines for AI applications",
+              "published": false
+            },
+            {
+              "id": "m02-testing-pipelines",
+              "kind": "lesson",
+              "number": 14,
+              "title": "Testing pipelines",
+              "topic": "Data pipelines for AI applications",
+              "published": false
+            },
+            {
+              "id": "m02-orchestration-and-dependencies",
+              "kind": "lesson",
+              "number": 15,
+              "title": "Orchestration and dependencies",
+              "topic": "Data pipelines for AI applications",
+              "published": false
+            },
+            {
+              "id": "m02-monitoring-freshness-and-volume",
+              "kind": "lesson",
+              "number": 16,
+              "title": "Monitoring freshness and volume",
+              "topic": "Data pipelines for AI applications",
+              "published": false
+            },
+            {
+              "id": "m02-cost-control",
+              "kind": "lesson",
+              "number": 17,
+              "title": "Cost control",
+              "topic": "Data pipelines for AI applications",
+              "published": false
+            },
+            {
+              "id": "m02-project-a-pipeline-with-contracts-tests",
+              "kind": "project",
+              "number": 107,
+              "title": "Project: A pipeline with contracts, tests, incremental loads and a safe backfill",
+              "topic": "A pipeline with contracts, tests, incremental loads and a safe backfill",
+              "published": false
+            },
+            {
+              "id": "m02-review",
+              "kind": "review",
+              "title": "Module 2 review",
+              "topic": "Check what you learned in Module 2",
+              "published": false
+            },
+            {
+              "id": "m02-interview",
+              "kind": "interview",
+              "title": "Module 2 interview questions",
+              "topic": "Interview questions on data pipelines for ai applications",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m03",
+          "number": 3,
+          "title": "Document ingestion and processing",
+          "summary": "Ingest and process large, varied document collections reliably.",
+          "topicCount": 10,
+          "projectCount": 0,
+          "plannedLessons": 11,
+          "items": [
+            {
+              "id": "m03-overview",
+              "kind": "overview",
+              "title": "Module 3: Document ingestion and processing",
+              "topic": "Ingest and process large, varied document collections reliably.",
+              "published": false
+            },
+            {
+              "id": "m03-connectors-and-change-detection",
+              "kind": "lesson",
+              "number": 18,
+              "title": "Connectors and change detection",
+              "topic": "Document ingestion and processing",
+              "published": false
+            },
+            {
+              "id": "m03-parsing-formats-office-files-pdfs-web-pa",
+              "kind": "lesson",
+              "number": 19,
+              "title": "Parsing formats (office files, PDFs, web pages, email)",
+              "topic": "Document ingestion and processing",
+              "published": false
+            },
+            {
+              "id": "m03-ocr-and-layout-extraction-at-scale",
+              "kind": "lesson",
+              "number": 20,
+              "title": "OCR and layout extraction at scale",
+              "topic": "Document ingestion and processing",
+              "published": false
+            },
+            {
+              "id": "m03-cleaning-deduplication-and-near-duplicat",
+              "kind": "lesson",
+              "number": 21,
+              "title": "Cleaning, deduplication and near-duplicate detection",
+              "topic": "Document ingestion and processing",
+              "published": false
+            },
+            {
+              "id": "m03-structure-preservation-headings-tables-l",
+              "kind": "lesson",
+              "number": 22,
+              "title": "Structure preservation (headings, tables, lists)",
+              "topic": "Document ingestion and processing",
+              "published": false
+            },
+            {
+              "id": "m03-metadata-extraction",
+              "kind": "lesson",
+              "number": 23,
+              "title": "Metadata extraction",
+              "topic": "Document ingestion and processing",
+              "published": false
+            },
+            {
+              "id": "m03-chunking-at-scale-and-chunk-identity",
+              "kind": "lesson",
+              "number": 24,
+              "title": "Chunking at scale and chunk identity",
+              "topic": "Document ingestion and processing",
+              "published": false
+            },
+            {
+              "id": "m03-handling-failures-and-poison-files",
+              "kind": "lesson",
+              "number": 25,
+              "title": "Handling failures and poison files",
+              "topic": "Document ingestion and processing",
+              "published": false
+            },
+            {
+              "id": "m03-pii-detection-during-ingestion",
+              "kind": "lesson",
+              "number": 26,
+              "title": "PII detection during ingestion",
+              "topic": "Document ingestion and processing",
+              "published": false
+            },
+            {
+              "id": "m03-throughput-and-cost",
+              "kind": "lesson",
+              "number": 27,
+              "title": "Throughput and cost",
+              "topic": "Document ingestion and processing",
+              "published": false
+            },
+            {
+              "id": "m03-project-an-ingestion-service-with-change",
+              "kind": "project",
+              "number": 108,
+              "title": "Project: An ingestion service with change detection, parsing, deduplication, PII flags, per-document status and a quality report",
+              "topic": "An ingestion service with change detection, parsing, deduplication, PII flags, per-document status and a quality report",
+              "published": false
+            },
+            {
+              "id": "m03-review",
+              "kind": "review",
+              "title": "Module 3 review",
+              "topic": "Check what you learned in Module 3",
+              "published": false
+            },
+            {
+              "id": "m03-interview",
+              "kind": "interview",
+              "title": "Module 3 interview questions",
+              "topic": "Interview questions on document ingestion and processing",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m04",
+          "number": 4,
+          "title": "Embedding generation pipelines",
+          "summary": "Generate, store and refresh embeddings at scale, and survive model changes.",
+          "topicCount": 10,
+          "projectCount": 0,
+          "plannedLessons": 11,
+          "items": [
+            {
+              "id": "m04-overview",
+              "kind": "overview",
+              "title": "Module 4: Embedding generation pipelines",
+              "topic": "Generate, store and refresh embeddings at scale, and survive model changes.",
+              "published": false
+            },
+            {
+              "id": "m04-batch-and-incremental-embedding",
+              "kind": "lesson",
+              "number": 28,
+              "title": "Batch and incremental embedding",
+              "topic": "Embedding generation pipelines",
+              "published": false
+            },
+            {
+              "id": "m04-throughput-batching-and-rate-limits",
+              "kind": "lesson",
+              "number": 29,
+              "title": "Throughput, batching and rate limits",
+              "topic": "Embedding generation pipelines",
+              "published": false
+            },
+            {
+              "id": "m04-cost-estimation",
+              "kind": "lesson",
+              "number": 30,
+              "title": "Cost estimation",
+              "topic": "Embedding generation pipelines",
+              "published": false
+            },
+            {
+              "id": "m04-retries-and-partial-failures",
+              "kind": "lesson",
+              "number": 31,
+              "title": "Retries and partial failures",
+              "topic": "Embedding generation pipelines",
+              "published": false
+            },
+            {
+              "id": "m04-storing-embeddings-with-model-and-versio",
+              "kind": "lesson",
+              "number": 32,
+              "title": "Storing embeddings with model and version metadata",
+              "topic": "Embedding generation pipelines",
+              "published": false
+            },
+            {
+              "id": "m04-re-embedding-strategies-full-shadow-dual",
+              "kind": "lesson",
+              "number": 33,
+              "title": "Re-embedding strategies (full, shadow, dual-write)",
+              "topic": "Embedding generation pipelines",
+              "published": false
+            },
+            {
+              "id": "m04-multilingual-and-multimodal-embeddings",
+              "kind": "lesson",
+              "number": 34,
+              "title": "Multilingual and multimodal embeddings",
+              "topic": "Embedding generation pipelines",
+              "published": false
+            },
+            {
+              "id": "m04-quality-checks-drift-coverage",
+              "kind": "lesson",
+              "number": 35,
+              "title": "Quality checks (drift, coverage)",
+              "topic": "Embedding generation pipelines",
+              "published": false
+            },
+            {
+              "id": "m04-evaluating-an-embedding-model-change-on",
+              "kind": "lesson",
+              "number": 36,
+              "title": "Evaluating an embedding model change on your own retrieval set",
+              "topic": "Embedding generation pipelines",
+              "published": false
+            },
+            {
+              "id": "m04-self-hosted-versus-hosted-embedding",
+              "kind": "lesson",
+              "number": 37,
+              "title": "Self-hosted versus hosted embedding",
+              "topic": "Embedding generation pipelines",
+              "published": false
+            },
+            {
+              "id": "m04-project-an-embedding-pipeline-with-versi",
+              "kind": "project",
+              "number": 109,
+              "title": "Project: An embedding pipeline with versioned storage, shadow re-embedding and an evaluation comparison report",
+              "topic": "An embedding pipeline with versioned storage, shadow re-embedding and an evaluation comparison report",
+              "published": false
+            },
+            {
+              "id": "m04-review",
+              "kind": "review",
+              "title": "Module 4 review",
+              "topic": "Check what you learned in Module 4",
+              "published": false
+            },
+            {
+              "id": "m04-interview",
+              "kind": "interview",
+              "title": "Module 4 interview questions",
+              "topic": "Interview questions on embedding generation pipelines",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m05",
+          "number": 5,
+          "title": "Vector data infrastructure",
+          "summary": "Select, size and operate vector storage for large collections and many tenants.",
+          "topicCount": 11,
+          "projectCount": 0,
+          "plannedLessons": 12,
+          "items": [
+            {
+              "id": "m05-overview",
+              "kind": "overview",
+              "title": "Module 5: Vector data infrastructure",
+              "topic": "Select, size and operate vector storage for large collections and many tenants.",
+              "published": false
+            },
+            {
+              "id": "m05-index-families-and-their-memory-and-upda",
+              "kind": "lesson",
+              "number": 38,
+              "title": "Index families and their memory and update costs",
+              "topic": "Vector data infrastructure",
+              "published": false
+            },
+            {
+              "id": "m05-sharding-and-replication",
+              "kind": "lesson",
+              "number": 39,
+              "title": "Sharding and replication",
+              "topic": "Vector data infrastructure",
+              "published": false
+            },
+            {
+              "id": "m05-multi-tenancy-strategies-shared-index-wi",
+              "kind": "lesson",
+              "number": 40,
+              "title": "Multi-tenancy strategies (shared index with filters, per-tenant index, hybrid)",
+              "topic": "Vector data infrastructure",
+              "published": false
+            },
+            {
+              "id": "m05-filtering-and-permission-metadata",
+              "kind": "lesson",
+              "number": 41,
+              "title": "Filtering and permission metadata",
+              "topic": "Vector data infrastructure",
+              "published": false
+            },
+            {
+              "id": "m05-capacity-planning",
+              "kind": "lesson",
+              "number": 42,
+              "title": "Capacity planning",
+              "topic": "Vector data infrastructure",
+              "published": false
+            },
+            {
+              "id": "m05-backup-restore-and-migration",
+              "kind": "lesson",
+              "number": 43,
+              "title": "Backup, restore and migration",
+              "topic": "Vector data infrastructure",
+              "published": false
+            },
+            {
+              "id": "m05-consistency-and-freshness-of-updates",
+              "kind": "lesson",
+              "number": 44,
+              "title": "Consistency and freshness of updates",
+              "topic": "Vector data infrastructure",
+              "published": false
+            },
+            {
+              "id": "m05-benchmarking-recall-and-latency",
+              "kind": "lesson",
+              "number": 45,
+              "title": "Benchmarking recall and latency",
+              "topic": "Vector data infrastructure",
+              "published": false
+            },
+            {
+              "id": "m05-monitoring",
+              "kind": "lesson",
+              "number": 46,
+              "title": "Monitoring",
+              "topic": "Vector data infrastructure",
+              "published": false
+            },
+            {
+              "id": "m05-cost-trade-offs",
+              "kind": "lesson",
+              "number": 47,
+              "title": "Cost trade-offs",
+              "topic": "Vector data infrastructure",
+              "published": false
+            },
+            {
+              "id": "m05-choosing-between-a-dedicated-store-and-a",
+              "kind": "lesson",
+              "number": 48,
+              "title": "Choosing between a dedicated store and an extension of a database",
+              "topic": "Vector data infrastructure",
+              "published": false
+            },
+            {
+              "id": "m05-project-a-capacity-and-tenancy-plan-with",
+              "kind": "project",
+              "number": 110,
+              "title": "Project: A capacity and tenancy plan with a benchmark on a sample dataset and a restore drill",
+              "topic": "A capacity and tenancy plan with a benchmark on a sample dataset and a restore drill",
+              "published": false
+            },
+            {
+              "id": "m05-review",
+              "kind": "review",
+              "title": "Module 5 review",
+              "topic": "Check what you learned in Module 5",
+              "published": false
+            },
+            {
+              "id": "m05-interview",
+              "kind": "interview",
+              "title": "Module 5 interview questions",
+              "topic": "Interview questions on vector data infrastructure",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m06",
+          "number": 6,
+          "title": "Hybrid search infrastructure",
+          "summary": "Build search infrastructure that combines keyword, vector and metadata retrieval with reranking.",
+          "topicCount": 10,
+          "projectCount": 0,
+          "plannedLessons": 11,
+          "items": [
+            {
+              "id": "m06-overview",
+              "kind": "overview",
+              "title": "Module 6: Hybrid search infrastructure",
+              "topic": "Build search infrastructure that combines keyword, vector and metadata retrieval with reranking.",
+              "published": false
+            },
+            {
+              "id": "m06-inverted-indexes-and-text-analysis",
+              "kind": "lesson",
+              "number": 49,
+              "title": "Inverted indexes and text analysis",
+              "topic": "Hybrid search infrastructure",
+              "published": false
+            },
+            {
+              "id": "m06-vector-search-alongside-them",
+              "kind": "lesson",
+              "number": 50,
+              "title": "Vector search alongside them",
+              "topic": "Hybrid search infrastructure",
+              "published": false
+            },
+            {
+              "id": "m06-score-fusion-methods",
+              "kind": "lesson",
+              "number": 51,
+              "title": "Score fusion methods",
+              "topic": "Hybrid search infrastructure",
+              "published": false
+            },
+            {
+              "id": "m06-filters-and-facets",
+              "kind": "lesson",
+              "number": 52,
+              "title": "Filters and facets",
+              "topic": "Hybrid search infrastructure",
+              "published": false
+            },
+            {
+              "id": "m06-rerankers-and-their-latency",
+              "kind": "lesson",
+              "number": 53,
+              "title": "Rerankers and their latency",
+              "topic": "Hybrid search infrastructure",
+              "published": false
+            },
+            {
+              "id": "m06-query-pipelines-rewrite-retrieve-fuse-re",
+              "kind": "lesson",
+              "number": 54,
+              "title": "Query pipelines (rewrite, retrieve, fuse, rerank)",
+              "topic": "Hybrid search infrastructure",
+              "published": false
+            },
+            {
+              "id": "m06-relevance-tuning-with-judgments",
+              "kind": "lesson",
+              "number": 55,
+              "title": "Relevance tuning with judgments",
+              "topic": "Hybrid search infrastructure",
+              "published": false
+            },
+            {
+              "id": "m06-synonyms-languages-and-stemming",
+              "kind": "lesson",
+              "number": 56,
+              "title": "Synonyms, languages and stemming",
+              "topic": "Hybrid search infrastructure",
+              "published": false
+            },
+            {
+              "id": "m06-serving-at-scale",
+              "kind": "lesson",
+              "number": 57,
+              "title": "Serving at scale",
+              "topic": "Hybrid search infrastructure",
+              "published": false
+            },
+            {
+              "id": "m06-search-analytics-and-feedback",
+              "kind": "lesson",
+              "number": 58,
+              "title": "Search analytics and feedback",
+              "topic": "Hybrid search infrastructure",
+              "published": false
+            },
+            {
+              "id": "m06-project-a-hybrid-search-service-with-a-j",
+              "kind": "project",
+              "number": 111,
+              "title": "Project: A hybrid search service with a judged evaluation set and a tuning report",
+              "topic": "A hybrid search service with a judged evaluation set and a tuning report",
+              "published": false
+            },
+            {
+              "id": "m06-review",
+              "kind": "review",
+              "title": "Module 6 review",
+              "topic": "Check what you learned in Module 6",
+              "published": false
+            },
+            {
+              "id": "m06-interview",
+              "kind": "interview",
+              "title": "Module 6 interview questions",
+              "topic": "Interview questions on hybrid search infrastructure",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m07",
+          "number": 7,
+          "title": "RAG data pipelines",
+          "summary": "Run the end-to-end data side of RAG as a managed product: ingestion to index to freshness to deletion.",
+          "topicCount": 9,
+          "projectCount": 0,
+          "plannedLessons": 10,
+          "items": [
+            {
+              "id": "m07-overview",
+              "kind": "overview",
+              "title": "Module 7: RAG data pipelines",
+              "topic": "Run the end-to-end data side of RAG as a managed product: ingestion to index to freshness to deletion.",
+              "published": false
+            },
+            {
+              "id": "m07-the-rag-data-lifecycle",
+              "kind": "lesson",
+              "number": 59,
+              "title": "The RAG data lifecycle",
+              "topic": "RAG data pipelines",
+              "published": false
+            },
+            {
+              "id": "m07-incremental-updates-and-tombstones",
+              "kind": "lesson",
+              "number": 60,
+              "title": "Incremental updates and tombstones",
+              "topic": "RAG data pipelines",
+              "published": false
+            },
+            {
+              "id": "m07-permission-propagation-from-source-syste",
+              "kind": "lesson",
+              "number": 61,
+              "title": "Permission propagation from source systems to the index",
+              "topic": "RAG data pipelines",
+              "published": false
+            },
+            {
+              "id": "m07-index-versioning-and-blue-green-swaps",
+              "kind": "lesson",
+              "number": 62,
+              "title": "Index versioning and blue-green swaps",
+              "topic": "RAG data pipelines",
+              "published": false
+            },
+            {
+              "id": "m07-freshness-targets-and-monitoring",
+              "kind": "lesson",
+              "number": 63,
+              "title": "Freshness targets and monitoring",
+              "topic": "RAG data pipelines",
+              "published": false
+            },
+            {
+              "id": "m07-reprocessing-after-chunking-or-model-cha",
+              "kind": "lesson",
+              "number": 64,
+              "title": "Reprocessing after chunking or model changes",
+              "topic": "RAG data pipelines",
+              "published": false
+            },
+            {
+              "id": "m07-evaluation-data-pipelines",
+              "kind": "lesson",
+              "number": 65,
+              "title": "Evaluation data pipelines",
+              "topic": "RAG data pipelines",
+              "published": false
+            },
+            {
+              "id": "m07-cost-and-capacity",
+              "kind": "lesson",
+              "number": 66,
+              "title": "Cost and capacity",
+              "topic": "RAG data pipelines",
+              "published": false
+            },
+            {
+              "id": "m07-operational-runbooks",
+              "kind": "lesson",
+              "number": 67,
+              "title": "Operational runbooks",
+              "topic": "RAG data pipelines",
+              "published": false
+            },
+            {
+              "id": "m07-project-a-rag-data-pipeline-with-increme",
+              "kind": "project",
+              "number": 112,
+              "title": "Project: A RAG data pipeline with incremental sync, permission propagation, deletion and freshness monitoring",
+              "topic": "A RAG data pipeline with incremental sync, permission propagation, deletion and freshness monitoring",
+              "published": false
+            },
+            {
+              "id": "m07-review",
+              "kind": "review",
+              "title": "Module 7 review",
+              "topic": "Check what you learned in Module 7",
+              "published": false
+            },
+            {
+              "id": "m07-interview",
+              "kind": "interview",
+              "title": "Module 7 interview questions",
+              "topic": "Interview questions on rag data pipelines",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m08",
+          "number": 8,
+          "title": "Data quality and metadata management",
+          "summary": "Measure and manage data quality and metadata so AI systems can rely on the data.",
+          "topicCount": 9,
+          "projectCount": 0,
+          "plannedLessons": 10,
+          "items": [
+            {
+              "id": "m08-overview",
+              "kind": "overview",
+              "title": "Module 8: Data quality and metadata management",
+              "topic": "Measure and manage data quality and metadata so AI systems can rely on the data.",
+              "published": false
+            },
+            {
+              "id": "m08-quality-dimensions-for-ai-accuracy-compl",
+              "kind": "lesson",
+              "number": 68,
+              "title": "Quality dimensions for AI (accuracy, completeness, freshness, uniqueness, consistency, validity)",
+              "topic": "Data quality and metadata management",
+              "published": false
+            },
+            {
+              "id": "m08-profiling-and-expectations",
+              "kind": "lesson",
+              "number": 69,
+              "title": "Profiling and expectations",
+              "topic": "Data quality and metadata management",
+              "published": false
+            },
+            {
+              "id": "m08-quality-in-unstructured-data-ocr-errors",
+              "kind": "lesson",
+              "number": 70,
+              "title": "Quality in unstructured data (OCR errors, duplicates, stale pages)",
+              "topic": "Data quality and metadata management",
+              "published": false
+            },
+            {
+              "id": "m08-metadata-design-and-enrichment-including",
+              "kind": "lesson",
+              "number": 71,
+              "title": "Metadata design and enrichment (including model-generated metadata and its checks)",
+              "topic": "Data quality and metadata management",
+              "published": false
+            },
+            {
+              "id": "m08-data-catalogues",
+              "kind": "lesson",
+              "number": 72,
+              "title": "Data catalogues",
+              "topic": "Data quality and metadata management",
+              "published": false
+            },
+            {
+              "id": "m08-labelling-and-annotation-pipelines",
+              "kind": "lesson",
+              "number": 73,
+              "title": "Labelling and annotation pipelines",
+              "topic": "Data quality and metadata management",
+              "published": false
+            },
+            {
+              "id": "m08-quality-gates-in-pipelines",
+              "kind": "lesson",
+              "number": 74,
+              "title": "Quality gates in pipelines",
+              "topic": "Data quality and metadata management",
+              "published": false
+            },
+            {
+              "id": "m08-incident-handling",
+              "kind": "lesson",
+              "number": 75,
+              "title": "Incident handling",
+              "topic": "Data quality and metadata management",
+              "published": false
+            },
+            {
+              "id": "m08-quality-score-reporting",
+              "kind": "lesson",
+              "number": 76,
+              "title": "Quality score reporting",
+              "topic": "Data quality and metadata management",
+              "published": false
+            },
+            {
+              "id": "m08-project-a-quality-framework-for-a-mixed",
+              "kind": "project",
+              "number": 113,
+              "title": "Project: A quality framework for a mixed corpus with gates, a catalogue and a quality report",
+              "topic": "A quality framework for a mixed corpus with gates, a catalogue and a quality report",
+              "published": false
+            },
+            {
+              "id": "m08-review",
+              "kind": "review",
+              "title": "Module 8 review",
+              "topic": "Check what you learned in Module 8",
+              "published": false
+            },
+            {
+              "id": "m08-interview",
+              "kind": "interview",
+              "title": "Module 8 interview questions",
+              "topic": "Interview questions on data quality and metadata management",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m09",
+          "number": 9,
+          "title": "Data governance and lineage for AI",
+          "summary": "Implement lineage, access control, retention and compliance for data used by AI.",
+          "topicCount": 9,
+          "projectCount": 0,
+          "plannedLessons": 10,
+          "items": [
+            {
+              "id": "m09-overview",
+              "kind": "overview",
+              "title": "Module 9: Data governance and lineage for AI",
+              "topic": "Implement lineage, access control, retention and compliance for data used by AI.",
+              "published": false
+            },
+            {
+              "id": "m09-lineage-from-source-to-answer-documents",
+              "kind": "lesson",
+              "number": 77,
+              "title": "Lineage from source to answer (documents, chunks, embeddings, prompts, outputs)",
+              "topic": "Data governance and lineage for AI",
+              "published": false
+            },
+            {
+              "id": "m09-access-control-models-and-propagation",
+              "kind": "lesson",
+              "number": 78,
+              "title": "Access control models and propagation",
+              "topic": "Data governance and lineage for AI",
+              "published": false
+            },
+            {
+              "id": "m09-classification-and-sensitive-data-handli",
+              "kind": "lesson",
+              "number": 79,
+              "title": "Classification and sensitive-data handling",
+              "topic": "Data governance and lineage for AI",
+              "published": false
+            },
+            {
+              "id": "m09-retention-deletion-and-the-right-to-eras",
+              "kind": "lesson",
+              "number": 80,
+              "title": "Retention, deletion and the right to erasure across derived data (chunks, vectors, caches, memory, logs, training sets)",
+              "topic": "Data governance and lineage for AI",
+              "published": false
+            },
+            {
+              "id": "m09-consent-and-purpose-limits",
+              "kind": "lesson",
+              "number": 81,
+              "title": "Consent and purpose limits",
+              "topic": "Data governance and lineage for AI",
+              "published": false
+            },
+            {
+              "id": "m09-audit-trails",
+              "kind": "lesson",
+              "number": 82,
+              "title": "Audit trails",
+              "topic": "Data governance and lineage for AI",
+              "published": false
+            },
+            {
+              "id": "m09-dataset-and-model-documentation",
+              "kind": "lesson",
+              "number": 83,
+              "title": "Dataset and model documentation",
+              "topic": "Data governance and lineage for AI",
+              "published": false
+            },
+            {
+              "id": "m09-cross-border-and-residency-constraints",
+              "kind": "lesson",
+              "number": 84,
+              "title": "Cross-border and residency constraints",
+              "topic": "Data governance and lineage for AI",
+              "published": false
+            },
+            {
+              "id": "m09-evidence-for-audits",
+              "kind": "lesson",
+              "number": 85,
+              "title": "Evidence for audits",
+              "topic": "Data governance and lineage for AI",
+              "published": false
+            },
+            {
+              "id": "m09-project-a-lineage-and-erasure-implementa",
+              "kind": "project",
+              "number": 114,
+              "title": "Project: A lineage and erasure implementation for an AI data pipeline, with an audit report",
+              "topic": "A lineage and erasure implementation for an AI data pipeline, with an audit report",
+              "published": false
+            },
+            {
+              "id": "m09-review",
+              "kind": "review",
+              "title": "Module 9 review",
+              "topic": "Check what you learned in Module 9",
+              "published": false
+            },
+            {
+              "id": "m09-interview",
+              "kind": "interview",
+              "title": "Module 9 interview questions",
+              "topic": "Interview questions on data governance and lineage for ai",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m10",
+          "number": 10,
+          "title": "Streaming and real-time AI data pipelines",
+          "summary": "Build streaming pipelines for real-time AI features: fresh retrieval, event-driven agents, live features and monitoring.",
+          "topicCount": 9,
+          "projectCount": 0,
+          "plannedLessons": 10,
+          "items": [
+            {
+              "id": "m10-overview",
+              "kind": "overview",
+              "title": "Module 10: Streaming and real-time AI data pipelines",
+              "topic": "Build streaming pipelines for real-time AI features: fresh retrieval, event-driven agents, live features and monitoring.",
+              "published": false
+            },
+            {
+              "id": "m10-streaming-fundamentals-events-ordering-t",
+              "kind": "lesson",
+              "number": 86,
+              "title": "Streaming fundamentals (events, ordering, time, state, exactly-once claims)",
+              "topic": "Streaming and real-time AI data pipelines",
+              "published": false
+            },
+            {
+              "id": "m10-change-data-capture-into-indexes",
+              "kind": "lesson",
+              "number": 87,
+              "title": "Change data capture into indexes",
+              "topic": "Streaming and real-time AI data pipelines",
+              "published": false
+            },
+            {
+              "id": "m10-real-time-embedding-and-index-updates",
+              "kind": "lesson",
+              "number": 88,
+              "title": "Real-time embedding and index updates",
+              "topic": "Streaming and real-time AI data pipelines",
+              "published": false
+            },
+            {
+              "id": "m10-streaming-enrichment-with-model-calls-co",
+              "kind": "lesson",
+              "number": 89,
+              "title": "Streaming enrichment with model calls (cost and back-pressure)",
+              "topic": "Streaming and real-time AI data pipelines",
+              "published": false
+            },
+            {
+              "id": "m10-event-driven-triggers-for-agents-and-wor",
+              "kind": "lesson",
+              "number": 90,
+              "title": "Event-driven triggers for agents and workflows",
+              "topic": "Streaming and real-time AI data pipelines",
+              "published": false
+            },
+            {
+              "id": "m10-windowing-and-aggregation-for-monitoring",
+              "kind": "lesson",
+              "number": 91,
+              "title": "Windowing and aggregation for monitoring signals",
+              "topic": "Streaming and real-time AI data pipelines",
+              "published": false
+            },
+            {
+              "id": "m10-late-and-out-of-order-data",
+              "kind": "lesson",
+              "number": 92,
+              "title": "Late and out-of-order data",
+              "topic": "Streaming and real-time AI data pipelines",
+              "published": false
+            },
+            {
+              "id": "m10-stream-table-joins",
+              "kind": "lesson",
+              "number": 93,
+              "title": "Stream-table joins",
+              "topic": "Streaming and real-time AI data pipelines",
+              "published": false
+            },
+            {
+              "id": "m10-testing-and-replay",
+              "kind": "lesson",
+              "number": 94,
+              "title": "Testing and replay",
+              "topic": "Streaming and real-time AI data pipelines",
+              "published": false
+            },
+            {
+              "id": "m10-project-a-streaming-pipeline-that-keeps",
+              "kind": "project",
+              "number": 115,
+              "title": "Project: A streaming pipeline that keeps a search index fresh and triggers an AI workflow, with a replay test",
+              "topic": "A streaming pipeline that keeps a search index fresh and triggers an AI workflow, with a replay test",
+              "published": false
+            },
+            {
+              "id": "m10-review",
+              "kind": "review",
+              "title": "Module 10 review",
+              "topic": "Check what you learned in Module 10",
+              "published": false
+            },
+            {
+              "id": "m10-interview",
+              "kind": "interview",
+              "title": "Module 10 interview questions",
+              "topic": "Interview questions on streaming and real-time ai data pipelines",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m11",
+          "number": 11,
+          "title": "Scalable AI data infrastructure",
+          "summary": "Scale the platform in volume, tenants and cost, and keep it reliable and affordable.",
+          "topicCount": 11,
+          "projectCount": 0,
+          "plannedLessons": 12,
+          "items": [
+            {
+              "id": "m11-overview",
+              "kind": "overview",
+              "title": "Module 11: Scalable AI data infrastructure",
+              "topic": "Scale the platform in volume, tenants and cost, and keep it reliable and affordable.",
+              "published": false
+            },
+            {
+              "id": "m11-scaling-storage-processing-and-serving",
+              "kind": "lesson",
+              "number": 95,
+              "title": "Scaling storage, processing and serving",
+              "topic": "Scalable AI data infrastructure",
+              "published": false
+            },
+            {
+              "id": "m11-partitioning-and-compaction",
+              "kind": "lesson",
+              "number": 96,
+              "title": "Partitioning and compaction",
+              "topic": "Scalable AI data infrastructure",
+              "published": false
+            },
+            {
+              "id": "m11-cost-models-for-storage-compute-embeddin",
+              "kind": "lesson",
+              "number": 97,
+              "title": "Cost models for storage, compute, embedding and search",
+              "topic": "Scalable AI data infrastructure",
+              "published": false
+            },
+            {
+              "id": "m11-tiering-and-archiving",
+              "kind": "lesson",
+              "number": 98,
+              "title": "Tiering and archiving",
+              "topic": "Scalable AI data infrastructure",
+              "published": false
+            },
+            {
+              "id": "m11-multi-region-and-residency",
+              "kind": "lesson",
+              "number": 99,
+              "title": "Multi-region and residency",
+              "topic": "Scalable AI data infrastructure",
+              "published": false
+            },
+            {
+              "id": "m11-reliability-backups-disaster-recovery-ru",
+              "kind": "lesson",
+              "number": 100,
+              "title": "Reliability (backups, disaster recovery, runbooks)",
+              "topic": "Scalable AI data infrastructure",
+              "published": false
+            },
+            {
+              "id": "m11-capacity-planning",
+              "kind": "lesson",
+              "number": 101,
+              "title": "Capacity planning",
+              "topic": "Scalable AI data infrastructure",
+              "published": false
+            },
+            {
+              "id": "m11-performance-testing",
+              "kind": "lesson",
+              "number": 102,
+              "title": "Performance testing",
+              "topic": "Scalable AI data infrastructure",
+              "published": false
+            },
+            {
+              "id": "m11-observability-of-the-data-platform",
+              "kind": "lesson",
+              "number": 103,
+              "title": "Observability of the data platform",
+              "topic": "Scalable AI data infrastructure",
+              "published": false
+            },
+            {
+              "id": "m11-finops-for-ai-data-workloads",
+              "kind": "lesson",
+              "number": 104,
+              "title": "FinOps for AI data workloads",
+              "topic": "Scalable AI data infrastructure",
+              "published": false
+            },
+            {
+              "id": "m11-platform-evolution-and-migration",
+              "kind": "lesson",
+              "number": 105,
+              "title": "Platform evolution and migration",
+              "topic": "Scalable AI data infrastructure",
+              "published": false
+            },
+            {
+              "id": "m11-project-a-scale-and-cost-plan-with-load",
+              "kind": "project",
+              "number": 116,
+              "title": "Project: A scale and cost plan with load tests, a DR drill and a cost dashboard",
+              "topic": "A scale and cost plan with load tests, a DR drill and a cost dashboard",
+              "published": false
+            },
+            {
+              "id": "m11-review",
+              "kind": "review",
+              "title": "Module 11 review",
+              "topic": "Check what you learned in Module 11",
+              "published": false
+            },
+            {
+              "id": "m11-interview",
+              "kind": "interview",
+              "title": "Module 11 interview questions",
+              "topic": "Interview questions on scalable ai data infrastructure",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m12",
+          "number": 12,
+          "title": "Track capstone",
+          "summary": "For a company with documents, tables and event streams: design the platform (D1); build ingestion with quality gates and metadata (D3, D8); generate and refresh versioned embeddings (D4); run vector and hybrid search with tenancy and permissions (D5, D6); operate the RAG data pipeline with freshness and deletion objectives (D7); implement lineage and verified erasure (D9); add a streaming path for fresh updates (D10); and deliver a scale, cost and recovery plan (D11).",
+          "topicCount": 0,
+          "projectCount": 1,
+          "plannedLessons": 0,
+          "items": [
+            {
+              "id": "m12-overview",
+              "kind": "overview",
+              "title": "Module 12: Track capstone",
+              "topic": "For a company with documents, tables and event streams: design the platform (D1); build ingestion with quality gates and metadata (D3, D8); generate and refresh versioned embeddings (D4); run vector and hybrid search with tenancy and permissions (D5, D6); operate the RAG data pipeline with freshness and deletion objectives (D7); implement lineage and verified erasure (D9); add a streaming path for fresh updates (D10); and deliver a scale, cost and recovery plan (D11).",
+              "published": false
+            },
+            {
+              "id": "m12-capstone-the-data-platform-behind-an-ai",
+              "kind": "project",
+              "number": 117,
+              "title": "Capstone: The data platform behind an AI product",
+              "topic": "The data platform behind an AI product",
+              "published": false
+            },
+            {
+              "id": "m12-review",
+              "kind": "review",
+              "title": "Module 12 review",
+              "topic": "Check what you learned in Module 12",
+              "published": false
+            },
+            {
+              "id": "m12-interview",
+              "kind": "interview",
+              "title": "Module 12 interview questions",
+              "topic": "Interview questions on track capstone",
+              "published": false
+            }
+          ],
+          "projects": [
+            "Capstone: The data platform behind an AI product"
+          ]
+        }
+      ]
+    }
+  ],
+  "capstone": [
+    "The data platform behind an AI product"
+  ]
+}

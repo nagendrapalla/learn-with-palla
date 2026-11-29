@@ -1,0 +1,987 @@
+{
+  "start": {
+    "id": "start",
+    "title": "Start here",
+    "items": [
+      {
+        "id": "setup",
+        "kind": "setup",
+        "number": 0,
+        "title": "Before you start: prerequisites and tools",
+        "topic": "What you need, and how the course is organised",
+        "published": false
+      }
+    ]
+  },
+  "levels": [
+    {
+      "id": "advanced",
+      "name": "Level 1: Advanced",
+      "short": "Advanced",
+      "objective": "Build a working harness and test it deterministically.",
+      "completion": [
+        "Explain what the harness does that the model cannot",
+        "Implement an execution loop with control points",
+        "Execute tools in a sandbox with limits",
+        "Enforce permissions and approvals in code",
+        "Checkpoint, resume and replay a run",
+        "Test the harness with a scripted model"
+      ],
+      "modules": [
+        {
+          "id": "m01",
+          "number": 1,
+          "title": "The model is not the product",
+          "summary": "The model is not the product.",
+          "topicCount": 4,
+          "projectCount": 0,
+          "plannedLessons": 4,
+          "items": [
+            {
+              "id": "m01-overview",
+              "kind": "overview",
+              "title": "Module 1: The model is not the product",
+              "topic": "The model is not the product.",
+              "published": false
+            },
+            {
+              "id": "m01-what-a-harness-is-and-what-it-owns",
+              "kind": "lesson",
+              "number": 1,
+              "title": "What a harness is and what it owns",
+              "topic": "The model is not the product",
+              "published": false
+            },
+            {
+              "id": "m01-why-safety-belongs-to-the-harness-and-no",
+              "kind": "lesson",
+              "number": 2,
+              "title": "Why safety belongs to the harness and not the prompt",
+              "topic": "The model is not the product",
+              "published": false
+            },
+            {
+              "id": "m01-a-tour-of-a-harness-loop-tools-permissio",
+              "kind": "lesson",
+              "number": 3,
+              "title": "A tour of a harness: loop, tools, permissions, state, limits, logs",
+              "topic": "The model is not the product",
+              "published": false
+            },
+            {
+              "id": "m01-build-adapt-or-adopt-a-harness",
+              "kind": "lesson",
+              "number": 4,
+              "title": "Build, adapt or adopt a harness",
+              "topic": "The model is not the product",
+              "published": false
+            },
+            {
+              "id": "m01-review",
+              "kind": "review",
+              "title": "Module 1 review",
+              "topic": "Check what you learned in Module 1",
+              "published": false
+            },
+            {
+              "id": "m01-interview",
+              "kind": "interview",
+              "title": "Module 1 interview questions",
+              "topic": "Interview questions on the model is not the product",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m02",
+          "number": 2,
+          "title": "The execution loop",
+          "summary": "The execution loop.",
+          "topicCount": 5,
+          "projectCount": 0,
+          "plannedLessons": 5,
+          "items": [
+            {
+              "id": "m02-overview",
+              "kind": "overview",
+              "title": "Module 2: The execution loop",
+              "topic": "The execution loop.",
+              "published": false
+            },
+            {
+              "id": "m02-the-loop-and-its-control-points",
+              "kind": "lesson",
+              "number": 5,
+              "title": "The loop and its control points",
+              "topic": "The execution loop",
+              "published": false
+            },
+            {
+              "id": "m02-turn-structure-model-call-tool-calls-res",
+              "kind": "lesson",
+              "number": 6,
+              "title": "Turn structure: model call, tool calls, results",
+              "topic": "The execution loop",
+              "published": false
+            },
+            {
+              "id": "m02-concurrency-inside-a-turn",
+              "kind": "lesson",
+              "number": 7,
+              "title": "Concurrency inside a turn",
+              "topic": "The execution loop",
+              "published": false
+            },
+            {
+              "id": "m02-cancellation-and-interruption",
+              "kind": "lesson",
+              "number": 8,
+              "title": "Cancellation and interruption",
+              "topic": "The execution loop",
+              "published": false
+            },
+            {
+              "id": "m02-streaming-to-a-user-interface",
+              "kind": "lesson",
+              "number": 9,
+              "title": "Streaming to a user interface",
+              "topic": "The execution loop",
+              "published": false
+            },
+            {
+              "id": "m02-review",
+              "kind": "review",
+              "title": "Module 2 review",
+              "topic": "Check what you learned in Module 2",
+              "published": false
+            },
+            {
+              "id": "m02-interview",
+              "kind": "interview",
+              "title": "Module 2 interview questions",
+              "topic": "Interview questions on the execution loop",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m03",
+          "number": 3,
+          "title": "Tool execution and sandboxing",
+          "summary": "Tool execution and sandboxing.",
+          "topicCount": 6,
+          "projectCount": 0,
+          "plannedLessons": 6,
+          "items": [
+            {
+              "id": "m03-overview",
+              "kind": "overview",
+              "title": "Module 3: Tool execution and sandboxing",
+              "topic": "Tool execution and sandboxing.",
+              "published": false
+            },
+            {
+              "id": "m03-validating-tool-requests-in-the-harness",
+              "kind": "lesson",
+              "number": 10,
+              "title": "Validating tool requests in the harness",
+              "topic": "Tool execution and sandboxing",
+              "published": false
+            },
+            {
+              "id": "m03-timeouts-output-limits-and-resource-limi",
+              "kind": "lesson",
+              "number": 11,
+              "title": "Timeouts, output limits and resource limits",
+              "topic": "Tool execution and sandboxing",
+              "published": false
+            },
+            {
+              "id": "m03-sandboxes-processes-containers-and-restr",
+              "kind": "lesson",
+              "number": 12,
+              "title": "Sandboxes: processes, containers and restricted environments",
+              "topic": "Tool execution and sandboxing",
+              "published": false
+            },
+            {
+              "id": "m03-network-file-and-credential-access",
+              "kind": "lesson",
+              "number": 13,
+              "title": "Network, file and credential access",
+              "topic": "Tool execution and sandboxing",
+              "published": false
+            },
+            {
+              "id": "m03-dangerous-tools-shells-browsers-code-exe",
+              "kind": "lesson",
+              "number": 14,
+              "title": "Dangerous tools: shells, browsers, code execution",
+              "topic": "Tool execution and sandboxing",
+              "published": false
+            },
+            {
+              "id": "m03-safe-defaults",
+              "kind": "lesson",
+              "number": 15,
+              "title": "Safe defaults",
+              "topic": "Tool execution and sandboxing",
+              "published": false
+            },
+            {
+              "id": "m03-review",
+              "kind": "review",
+              "title": "Module 3 review",
+              "topic": "Check what you learned in Module 3",
+              "published": false
+            },
+            {
+              "id": "m03-interview",
+              "kind": "interview",
+              "title": "Module 3 interview questions",
+              "topic": "Interview questions on tool execution and sandboxing",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m04",
+          "number": 4,
+          "title": "Permissions and approvals",
+          "summary": "Permissions and approvals.",
+          "topicCount": 6,
+          "projectCount": 0,
+          "plannedLessons": 6,
+          "items": [
+            {
+              "id": "m04-overview",
+              "kind": "overview",
+              "title": "Module 4: Permissions and approvals",
+              "topic": "Permissions and approvals.",
+              "published": false
+            },
+            {
+              "id": "m04-least-privilege-for-agents",
+              "kind": "lesson",
+              "number": 16,
+              "title": "Least privilege for agents",
+              "topic": "Permissions and approvals",
+              "published": false
+            },
+            {
+              "id": "m04-allow-ask-and-deny-policies",
+              "kind": "lesson",
+              "number": 17,
+              "title": "Allow, ask and deny policies",
+              "topic": "Permissions and approvals",
+              "published": false
+            },
+            {
+              "id": "m04-approval-flows-and-their-user-experience",
+              "kind": "lesson",
+              "number": 18,
+              "title": "Approval flows and their user experience",
+              "topic": "Permissions and approvals",
+              "published": false
+            },
+            {
+              "id": "m04-scoped-time-limited-grants",
+              "kind": "lesson",
+              "number": 19,
+              "title": "Scoped, time-limited grants",
+              "topic": "Permissions and approvals",
+              "published": false
+            },
+            {
+              "id": "m04-revocation",
+              "kind": "lesson",
+              "number": 20,
+              "title": "Revocation",
+              "topic": "Permissions and approvals",
+              "published": false
+            },
+            {
+              "id": "m04-policy-as-data",
+              "kind": "lesson",
+              "number": 21,
+              "title": "Policy as data",
+              "topic": "Permissions and approvals",
+              "published": false
+            },
+            {
+              "id": "m04-review",
+              "kind": "review",
+              "title": "Module 4 review",
+              "topic": "Check what you learned in Module 4",
+              "published": false
+            },
+            {
+              "id": "m04-interview",
+              "kind": "interview",
+              "title": "Module 4 interview questions",
+              "topic": "Interview questions on permissions and approvals",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m05",
+          "number": 5,
+          "title": "State, checkpoints and resume",
+          "summary": "State, checkpoints and resume.",
+          "topicCount": 5,
+          "projectCount": 0,
+          "plannedLessons": 5,
+          "items": [
+            {
+              "id": "m05-overview",
+              "kind": "overview",
+              "title": "Module 5: State, checkpoints and resume",
+              "topic": "State, checkpoints and resume.",
+              "published": false
+            },
+            {
+              "id": "m05-what-a-run-s-state-contains",
+              "kind": "lesson",
+              "number": 22,
+              "title": "What a run's state contains",
+              "topic": "State, checkpoints and resume",
+              "published": false
+            },
+            {
+              "id": "m05-checkpointing-at-safe-points",
+              "kind": "lesson",
+              "number": 23,
+              "title": "Checkpointing at safe points",
+              "topic": "State, checkpoints and resume",
+              "published": false
+            },
+            {
+              "id": "m05-resuming-after-a-crash",
+              "kind": "lesson",
+              "number": 24,
+              "title": "Resuming after a crash",
+              "topic": "State, checkpoints and resume",
+              "published": false
+            },
+            {
+              "id": "m05-idempotent-steps-and-duplicate-side-effe",
+              "kind": "lesson",
+              "number": 25,
+              "title": "Idempotent steps and duplicate side effects",
+              "topic": "State, checkpoints and resume",
+              "published": false
+            },
+            {
+              "id": "m05-long-running-and-interrupted-work",
+              "kind": "lesson",
+              "number": 26,
+              "title": "Long-running and interrupted work",
+              "topic": "State, checkpoints and resume",
+              "published": false
+            },
+            {
+              "id": "m05-review",
+              "kind": "review",
+              "title": "Module 5 review",
+              "topic": "Check what you learned in Module 5",
+              "published": false
+            },
+            {
+              "id": "m05-interview",
+              "kind": "interview",
+              "title": "Module 5 interview questions",
+              "topic": "Interview questions on state, checkpoints and resume",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m06",
+          "number": 6,
+          "title": "Context inside the harness",
+          "summary": "Context inside the harness.",
+          "topicCount": 5,
+          "projectCount": 0,
+          "plannedLessons": 5,
+          "items": [
+            {
+              "id": "m06-overview",
+              "kind": "overview",
+              "title": "Module 6: Context inside the harness",
+              "topic": "Context inside the harness.",
+              "published": false
+            },
+            {
+              "id": "m06-assembling-context-each-turn-f04",
+              "kind": "lesson",
+              "number": 27,
+              "title": "Assembling context each turn (F04)",
+              "topic": "Context inside the harness",
+              "published": false
+            },
+            {
+              "id": "m06-compaction-and-summarization-policy",
+              "kind": "lesson",
+              "number": 28,
+              "title": "Compaction and summarization policy",
+              "topic": "Context inside the harness",
+              "published": false
+            },
+            {
+              "id": "m06-tool-result-handling",
+              "kind": "lesson",
+              "number": 29,
+              "title": "Tool-result handling",
+              "topic": "Context inside the harness",
+              "published": false
+            },
+            {
+              "id": "m06-sub-agent-context",
+              "kind": "lesson",
+              "number": 30,
+              "title": "Sub-agent context",
+              "topic": "Context inside the harness",
+              "published": false
+            },
+            {
+              "id": "m06-context-budgets",
+              "kind": "lesson",
+              "number": 31,
+              "title": "Context budgets",
+              "topic": "Context inside the harness",
+              "published": false
+            },
+            {
+              "id": "m06-review",
+              "kind": "review",
+              "title": "Module 6 review",
+              "topic": "Check what you learned in Module 6",
+              "published": false
+            },
+            {
+              "id": "m06-interview",
+              "kind": "interview",
+              "title": "Module 6 interview questions",
+              "topic": "Interview questions on context inside the harness",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m07",
+          "number": 7,
+          "title": "Budgets and circuit breakers",
+          "summary": "Budgets and circuit breakers.",
+          "topicCount": 5,
+          "projectCount": 0,
+          "plannedLessons": 5,
+          "items": [
+            {
+              "id": "m07-overview",
+              "kind": "overview",
+              "title": "Module 7: Budgets and circuit breakers",
+              "topic": "Budgets and circuit breakers.",
+              "published": false
+            },
+            {
+              "id": "m07-steps-tokens-time-and-cost-limits",
+              "kind": "lesson",
+              "number": 32,
+              "title": "Steps, tokens, time and cost limits",
+              "topic": "Budgets and circuit breakers",
+              "published": false
+            },
+            {
+              "id": "m07-per-run-per-user-and-per-tenant-budgets",
+              "kind": "lesson",
+              "number": 33,
+              "title": "Per-run, per-user and per-tenant budgets",
+              "topic": "Budgets and circuit breakers",
+              "published": false
+            },
+            {
+              "id": "m07-circuit-breakers-for-failing-tools-and-p",
+              "kind": "lesson",
+              "number": 34,
+              "title": "Circuit breakers for failing tools and providers",
+              "topic": "Budgets and circuit breakers",
+              "published": false
+            },
+            {
+              "id": "m07-safe-aborts",
+              "kind": "lesson",
+              "number": 35,
+              "title": "Safe aborts",
+              "topic": "Budgets and circuit breakers",
+              "published": false
+            },
+            {
+              "id": "m07-reporting-budget-use",
+              "kind": "lesson",
+              "number": 36,
+              "title": "Reporting budget use",
+              "topic": "Budgets and circuit breakers",
+              "published": false
+            },
+            {
+              "id": "m07-review",
+              "kind": "review",
+              "title": "Module 7 review",
+              "topic": "Check what you learned in Module 7",
+              "published": false
+            },
+            {
+              "id": "m07-interview",
+              "kind": "interview",
+              "title": "Module 7 interview questions",
+              "topic": "Interview questions on budgets and circuit breakers",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m08",
+          "number": 8,
+          "title": "Logging, traces and replay",
+          "summary": "Logging, traces and replay.",
+          "topicCount": 6,
+          "projectCount": 0,
+          "plannedLessons": 6,
+          "items": [
+            {
+              "id": "m08-overview",
+              "kind": "overview",
+              "title": "Module 8: Logging, traces and replay",
+              "topic": "Logging, traces and replay.",
+              "published": false
+            },
+            {
+              "id": "m08-what-to-record-and-what-not-to",
+              "kind": "lesson",
+              "number": 37,
+              "title": "What to record and what not to",
+              "topic": "Logging, traces and replay",
+              "published": false
+            },
+            {
+              "id": "m08-structured-traces-of-a-run",
+              "kind": "lesson",
+              "number": 38,
+              "title": "Structured traces of a run",
+              "topic": "Logging, traces and replay",
+              "published": false
+            },
+            {
+              "id": "m08-redaction-and-retention",
+              "kind": "lesson",
+              "number": 39,
+              "title": "Redaction and retention",
+              "topic": "Logging, traces and replay",
+              "published": false
+            },
+            {
+              "id": "m08-replaying-a-run-from-its-log",
+              "kind": "lesson",
+              "number": 40,
+              "title": "Replaying a run from its log",
+              "topic": "Logging, traces and replay",
+              "published": false
+            },
+            {
+              "id": "m08-reproducibility-with-recorded-model-outp",
+              "kind": "lesson",
+              "number": 41,
+              "title": "Reproducibility with recorded model outputs",
+              "topic": "Logging, traces and replay",
+              "published": false
+            },
+            {
+              "id": "m08-debugging-with-traces",
+              "kind": "lesson",
+              "number": 42,
+              "title": "Debugging with traces",
+              "topic": "Logging, traces and replay",
+              "published": false
+            },
+            {
+              "id": "m08-review",
+              "kind": "review",
+              "title": "Module 8 review",
+              "topic": "Check what you learned in Module 8",
+              "published": false
+            },
+            {
+              "id": "m08-interview",
+              "kind": "interview",
+              "title": "Module 8 interview questions",
+              "topic": "Interview questions on logging, traces and replay",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m09",
+          "number": 9,
+          "title": "Failure handling",
+          "summary": "Failure handling.",
+          "topicCount": 5,
+          "projectCount": 0,
+          "plannedLessons": 5,
+          "items": [
+            {
+              "id": "m09-overview",
+              "kind": "overview",
+              "title": "Module 9: Failure handling",
+              "topic": "Failure handling.",
+              "published": false
+            },
+            {
+              "id": "m09-tool-failures-and-partial-failures",
+              "kind": "lesson",
+              "number": 43,
+              "title": "Tool failures and partial failures",
+              "topic": "Failure handling",
+              "published": false
+            },
+            {
+              "id": "m09-model-failures-and-fallbacks",
+              "kind": "lesson",
+              "number": 44,
+              "title": "Model failures and fallbacks",
+              "topic": "Failure handling",
+              "published": false
+            },
+            {
+              "id": "m09-retrying-safely",
+              "kind": "lesson",
+              "number": 45,
+              "title": "Retrying safely",
+              "topic": "Failure handling",
+              "published": false
+            },
+            {
+              "id": "m09-escalating-to-a-human",
+              "kind": "lesson",
+              "number": 46,
+              "title": "Escalating to a human",
+              "topic": "Failure handling",
+              "published": false
+            },
+            {
+              "id": "m09-post-failure-cleanup",
+              "kind": "lesson",
+              "number": 47,
+              "title": "Post-failure cleanup",
+              "topic": "Failure handling",
+              "published": false
+            },
+            {
+              "id": "m09-review",
+              "kind": "review",
+              "title": "Module 9 review",
+              "topic": "Check what you learned in Module 9",
+              "published": false
+            },
+            {
+              "id": "m09-interview",
+              "kind": "interview",
+              "title": "Module 9 interview questions",
+              "topic": "Interview questions on failure handling",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m10",
+          "number": 10,
+          "title": "Extensibility",
+          "summary": "Extensibility.",
+          "topicCount": 5,
+          "projectCount": 0,
+          "plannedLessons": 5,
+          "items": [
+            {
+              "id": "m10-overview",
+              "kind": "overview",
+              "title": "Module 10: Extensibility",
+              "topic": "Extensibility.",
+              "published": false
+            },
+            {
+              "id": "m10-hooks-around-tool-calls-and-turns",
+              "kind": "lesson",
+              "number": 48,
+              "title": "Hooks around tool calls and turns",
+              "topic": "Extensibility",
+              "published": false
+            },
+            {
+              "id": "m10-plugins-and-extension-points",
+              "kind": "lesson",
+              "number": 49,
+              "title": "Plugins and extension points",
+              "topic": "Extensibility",
+              "published": false
+            },
+            {
+              "id": "m10-policy-checks-as-hooks",
+              "kind": "lesson",
+              "number": 50,
+              "title": "Policy checks as hooks",
+              "topic": "Extensibility",
+              "published": false
+            },
+            {
+              "id": "m10-skills-and-reusable-instructions",
+              "kind": "lesson",
+              "number": 51,
+              "title": "Skills and reusable instructions",
+              "topic": "Extensibility",
+              "published": false
+            },
+            {
+              "id": "m10-configuration-layers-user-project-organi",
+              "kind": "lesson",
+              "number": 52,
+              "title": "Configuration layers: user, project, organization",
+              "topic": "Extensibility",
+              "published": false
+            },
+            {
+              "id": "m10-review",
+              "kind": "review",
+              "title": "Module 10 review",
+              "topic": "Check what you learned in Module 10",
+              "published": false
+            },
+            {
+              "id": "m10-interview",
+              "kind": "interview",
+              "title": "Module 10 interview questions",
+              "topic": "Interview questions on extensibility",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m11",
+          "number": 11,
+          "title": "Testing a harness",
+          "summary": "Testing a harness.",
+          "topicCount": 5,
+          "projectCount": 0,
+          "plannedLessons": 5,
+          "items": [
+            {
+              "id": "m11-overview",
+              "kind": "overview",
+              "title": "Module 11: Testing a harness",
+              "topic": "Testing a harness.",
+              "published": false
+            },
+            {
+              "id": "m11-scripted-and-stand-in-models",
+              "kind": "lesson",
+              "number": 53,
+              "title": "Scripted and stand-in models",
+              "topic": "Testing a harness",
+              "published": false
+            },
+            {
+              "id": "m11-testing-permissions-every-unsafe-action",
+              "kind": "lesson",
+              "number": 54,
+              "title": "Testing permissions: every unsafe action must be stopped",
+              "topic": "Testing a harness",
+              "published": false
+            },
+            {
+              "id": "m11-testing-resume-and-replay",
+              "kind": "lesson",
+              "number": 55,
+              "title": "Testing resume and replay",
+              "topic": "Testing a harness",
+              "published": false
+            },
+            {
+              "id": "m11-fault-injection",
+              "kind": "lesson",
+              "number": 56,
+              "title": "Fault injection",
+              "topic": "Testing a harness",
+              "published": false
+            },
+            {
+              "id": "m11-regression-suites-for-harness-behaviour",
+              "kind": "lesson",
+              "number": 57,
+              "title": "Regression suites for harness behaviour",
+              "topic": "Testing a harness",
+              "published": false
+            },
+            {
+              "id": "m11-review",
+              "kind": "review",
+              "title": "Module 11 review",
+              "topic": "Check what you learned in Module 11",
+              "published": false
+            },
+            {
+              "id": "m11-interview",
+              "kind": "interview",
+              "title": "Module 11 interview questions",
+              "topic": "Interview questions on testing a harness",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m12",
+          "number": 12,
+          "title": "Harness safety and security",
+          "summary": "Harness safety and security.",
+          "topicCount": 5,
+          "projectCount": 0,
+          "plannedLessons": 5,
+          "items": [
+            {
+              "id": "m12-overview",
+              "kind": "overview",
+              "title": "Module 12: Harness safety and security",
+              "topic": "Harness safety and security.",
+              "published": false
+            },
+            {
+              "id": "m12-prompt-injection-and-the-harness",
+              "kind": "lesson",
+              "number": 58,
+              "title": "Prompt injection and the harness",
+              "topic": "Harness safety and security",
+              "published": false
+            },
+            {
+              "id": "m12-secrets-and-credentials",
+              "kind": "lesson",
+              "number": 59,
+              "title": "Secrets and credentials",
+              "topic": "Harness safety and security",
+              "published": false
+            },
+            {
+              "id": "m12-supply-chain-tools-plugins-and-servers",
+              "kind": "lesson",
+              "number": 60,
+              "title": "Supply chain: tools, plugins and servers",
+              "topic": "Harness safety and security",
+              "published": false
+            },
+            {
+              "id": "m12-audit-trails",
+              "kind": "lesson",
+              "number": 61,
+              "title": "Audit trails",
+              "topic": "Harness safety and security",
+              "published": false
+            },
+            {
+              "id": "m12-reviewing-a-harness-against-a-threat-mod",
+              "kind": "lesson",
+              "number": 62,
+              "title": "Reviewing a harness against a threat model (F14)",
+              "topic": "Harness safety and security",
+              "published": false
+            },
+            {
+              "id": "m12-review",
+              "kind": "review",
+              "title": "Module 12 review",
+              "topic": "Check what you learned in Module 12",
+              "published": false
+            },
+            {
+              "id": "m12-interview",
+              "kind": "interview",
+              "title": "Module 12 interview questions",
+              "topic": "Interview questions on harness safety and security",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m13",
+          "number": 13,
+          "title": "Advanced projects and capstone",
+          "summary": "Advanced projects and capstone.",
+          "topicCount": 0,
+          "projectCount": 4,
+          "plannedLessons": 0,
+          "items": [
+            {
+              "id": "m13-overview",
+              "kind": "overview",
+              "title": "Module 13: Advanced projects and capstone",
+              "topic": "Advanced projects and capstone.",
+              "published": false
+            },
+            {
+              "id": "m13-project-1-a-permission-policy-engine-wit",
+              "kind": "project",
+              "number": 63,
+              "title": "Project 1: A permission policy engine with allow, ask and deny rules and tests",
+              "topic": "A permission policy engine with allow, ask and deny rules and tests",
+              "published": false
+            },
+            {
+              "id": "m13-project-2-a-checkpoint-and-resume-implem",
+              "kind": "project",
+              "number": 64,
+              "title": "Project 2: A checkpoint-and-resume implementation with a crash test",
+              "topic": "A checkpoint-and-resume implementation with a crash test",
+              "published": false
+            },
+            {
+              "id": "m13-project-3-a-replay-tool-that-reproduces",
+              "kind": "project",
+              "number": 65,
+              "title": "Project 3: A replay tool that reproduces a failed run from its log",
+              "topic": "A replay tool that reproduces a failed run from its log",
+              "published": false
+            },
+            {
+              "id": "m13-capstone-a-minimal-harness-around-a-stan",
+              "kind": "project",
+              "number": 66,
+              "title": "Capstone: A minimal harness around a stand-in model: loop, tool registry, sandboxed execution, permissions, budgets, checkpoints, tracing and a full test suite",
+              "topic": "A minimal harness around a stand-in model: loop, tool registry, sandboxed execution, permissions, budgets, checkpoints, tracing and a full test suite",
+              "published": false
+            },
+            {
+              "id": "m13-review",
+              "kind": "review",
+              "title": "Module 13 review",
+              "topic": "Check what you learned in Module 13",
+              "published": false
+            },
+            {
+              "id": "m13-interview",
+              "kind": "interview",
+              "title": "Module 13 interview questions",
+              "topic": "Interview questions on advanced projects and capstone",
+              "published": false
+            }
+          ],
+          "projects": [
+            "Project 1: A permission policy engine with allow, ask and deny rules and tests",
+            "Project 2: A checkpoint-and-resume implementation with a crash test",
+            "Project 3: A replay tool that reproduces a failed run from its log",
+            "Capstone: A minimal harness around a stand-in model: loop, tool registry, sandboxed execution, permissions, budgets, checkpoints, tracing and a full test suite"
+          ]
+        }
+      ]
+    }
+  ],
+  "capstone": [
+    "A minimal harness around a stand-in model: loop, tool registry, sandboxed execution, permissions, budgets, checkpoints, tracing and a full test suite"
+  ]
+}

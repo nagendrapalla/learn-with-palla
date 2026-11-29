@@ -10,6 +10,7 @@
     "seo:assets": "node scripts/seo-assets.mjs",
     "check": "node scripts/check-site.mjs",
     "smoke": "node scripts/smoke-test.mjs",
+    "render-check": "node scripts/render-check.mjs",
     "hosting:aws": "node scripts/hosting.mjs --aws",
     "catalogue": "node scripts/catalogue-index.mjs",
     "new-course": "node scripts/new-course.mjs",

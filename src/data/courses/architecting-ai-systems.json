@@ -1,0 +1,1467 @@
+{
+  "start": {
+    "id": "start",
+    "title": "Start here",
+    "items": [
+      {
+        "id": "setup",
+        "kind": "setup",
+        "number": 0,
+        "title": "Before you start: prerequisites and tools",
+        "topic": "What you need, and how the course is organised",
+        "published": false
+      }
+    ]
+  },
+  "levels": [
+    {
+      "id": "intermediate",
+      "name": "Level 1: Intermediate",
+      "short": "Intermediate",
+      "objective": "Describe, design and document an AI system's architecture.",
+      "completion": [
+        "Draw the component, sequence, data-flow and deployment views of an AI system",
+        "Apply the eight quality attributes and write quality attribute scenarios",
+        "Choose an application architecture and pattern for a product, with trade-offs",
+        "Design retrieval and knowledge architecture for an organization",
+        "Write ADRs that record options considered"
+      ],
+      "modules": [
+        {
+          "id": "m01",
+          "number": 1,
+          "title": "AI system architecture fundamentals",
+          "summary": "AI system architecture fundamentals.",
+          "topicCount": 7,
+          "projectCount": 0,
+          "plannedLessons": 7,
+          "items": [
+            {
+              "id": "m01-overview",
+              "kind": "overview",
+              "title": "Module 1: AI system architecture fundamentals",
+              "topic": "AI system architecture fundamentals.",
+              "published": false
+            },
+            {
+              "id": "m01-the-layers-and-components-of-an-ai-syste",
+              "kind": "lesson",
+              "number": 1,
+              "title": "The layers and components of an AI system, and where the model sits",
+              "topic": "AI system architecture fundamentals",
+              "published": false
+            },
+            {
+              "id": "m01-deterministic-and-probabilistic-componen",
+              "kind": "lesson",
+              "number": 2,
+              "title": "Deterministic and probabilistic components, and what that means for design",
+              "topic": "AI system architecture fundamentals",
+              "published": false
+            },
+            {
+              "id": "m01-the-eight-quality-attributes-with-measur",
+              "kind": "lesson",
+              "number": 3,
+              "title": "The eight quality attributes, with measures for AI",
+              "topic": "AI system architecture fundamentals",
+              "published": false
+            },
+            {
+              "id": "m01-architectural-styles-for-ai-systems",
+              "kind": "lesson",
+              "number": 4,
+              "title": "Architectural styles for AI systems",
+              "topic": "AI system architecture fundamentals",
+              "published": false
+            },
+            {
+              "id": "m01-documenting-an-architecture-views-and-di",
+              "kind": "lesson",
+              "number": 5,
+              "title": "Documenting an architecture: views and diagrams",
+              "topic": "AI system architecture fundamentals",
+              "published": false
+            },
+            {
+              "id": "m01-architecture-decision-records",
+              "kind": "lesson",
+              "number": 6,
+              "title": "Architecture decision records",
+              "topic": "AI system architecture fundamentals",
+              "published": false
+            },
+            {
+              "id": "m01-quality-attribute-scenarios",
+              "kind": "lesson",
+              "number": 7,
+              "title": "Quality attribute scenarios",
+              "topic": "AI system architecture fundamentals",
+              "published": false
+            },
+            {
+              "id": "m01-review",
+              "kind": "review",
+              "title": "Module 1 review",
+              "topic": "Check what you learned in Module 1",
+              "published": false
+            },
+            {
+              "id": "m01-interview",
+              "kind": "interview",
+              "title": "Module 1 interview questions",
+              "topic": "Interview questions on ai system architecture fundamentals",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m02",
+          "number": 2,
+          "title": "LLM application architecture and design patterns",
+          "summary": "LLM application architecture and design patterns.",
+          "topicCount": 8,
+          "projectCount": 0,
+          "plannedLessons": 8,
+          "items": [
+            {
+              "id": "m02-overview",
+              "kind": "overview",
+              "title": "Module 2: LLM application architecture and design patterns",
+              "topic": "LLM application architecture and design patterns.",
+              "published": false
+            },
+            {
+              "id": "m02-the-gateway-and-provider-abstraction",
+              "kind": "lesson",
+              "number": 8,
+              "title": "The gateway and provider abstraction",
+              "topic": "LLM application architecture and design patterns",
+              "published": false
+            },
+            {
+              "id": "m02-prompt-call-validate",
+              "kind": "lesson",
+              "number": 9,
+              "title": "Prompt, call, validate",
+              "topic": "LLM application architecture and design patterns",
+              "published": false
+            },
+            {
+              "id": "m02-chain-and-router",
+              "kind": "lesson",
+              "number": 10,
+              "title": "Chain and router",
+              "topic": "LLM application architecture and design patterns",
+              "published": false
+            },
+            {
+              "id": "m02-assistant-with-state",
+              "kind": "lesson",
+              "number": 11,
+              "title": "Assistant with state",
+              "topic": "LLM application architecture and design patterns",
+              "published": false
+            },
+            {
+              "id": "m02-batch-and-real-time-paths",
+              "kind": "lesson",
+              "number": 12,
+              "title": "Batch and real-time paths",
+              "topic": "LLM application architecture and design patterns",
+              "published": false
+            },
+            {
+              "id": "m02-fallback-and-graceful-degradation",
+              "kind": "lesson",
+              "number": 13,
+              "title": "Fallback and graceful degradation",
+              "topic": "LLM application architecture and design patterns",
+              "published": false
+            },
+            {
+              "id": "m02-guardrail-layers",
+              "kind": "lesson",
+              "number": 14,
+              "title": "Guardrail layers",
+              "topic": "LLM application architecture and design patterns",
+              "published": false
+            },
+            {
+              "id": "m02-a-pattern-selection-guide",
+              "kind": "lesson",
+              "number": 15,
+              "title": "A pattern-selection guide",
+              "topic": "LLM application architecture and design patterns",
+              "published": false
+            },
+            {
+              "id": "m02-review",
+              "kind": "review",
+              "title": "Module 2 review",
+              "topic": "Check what you learned in Module 2",
+              "published": false
+            },
+            {
+              "id": "m02-interview",
+              "kind": "interview",
+              "title": "Module 2 interview questions",
+              "topic": "Interview questions on llm application architecture and design patterns",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m03",
+          "number": 3,
+          "title": "RAG and enterprise knowledge architecture",
+          "summary": "RAG and enterprise knowledge architecture.",
+          "topicCount": 7,
+          "projectCount": 0,
+          "plannedLessons": 7,
+          "items": [
+            {
+              "id": "m03-overview",
+              "kind": "overview",
+              "title": "Module 3: RAG and enterprise knowledge architecture",
+              "topic": "RAG and enterprise knowledge architecture.",
+              "published": false
+            },
+            {
+              "id": "m03-knowledge-source-inventory",
+              "kind": "lesson",
+              "number": 16,
+              "title": "Knowledge-source inventory",
+              "topic": "RAG and enterprise knowledge architecture",
+              "published": false
+            },
+            {
+              "id": "m03-ingestion-topology",
+              "kind": "lesson",
+              "number": 17,
+              "title": "Ingestion topology",
+              "topic": "RAG and enterprise knowledge architecture",
+              "published": false
+            },
+            {
+              "id": "m03-index-design-and-multi-tenancy",
+              "kind": "lesson",
+              "number": 18,
+              "title": "Index design and multi-tenancy",
+              "topic": "RAG and enterprise knowledge architecture",
+              "published": false
+            },
+            {
+              "id": "m03-permission-aware-retrieval",
+              "kind": "lesson",
+              "number": 19,
+              "title": "Permission-aware retrieval",
+              "topic": "RAG and enterprise knowledge architecture",
+              "published": false
+            },
+            {
+              "id": "m03-freshness-and-re-indexing",
+              "kind": "lesson",
+              "number": 20,
+              "title": "Freshness and re-indexing",
+              "topic": "RAG and enterprise knowledge architecture",
+              "published": false
+            },
+            {
+              "id": "m03-federated-versus-centralized-knowledge",
+              "kind": "lesson",
+              "number": 21,
+              "title": "Federated versus centralized knowledge",
+              "topic": "RAG and enterprise knowledge architecture",
+              "published": false
+            },
+            {
+              "id": "m03-quality-attributes-of-a-rag-system",
+              "kind": "lesson",
+              "number": 22,
+              "title": "Quality attributes of a RAG system",
+              "topic": "RAG and enterprise knowledge architecture",
+              "published": false
+            },
+            {
+              "id": "m03-review",
+              "kind": "review",
+              "title": "Module 3 review",
+              "topic": "Check what you learned in Module 3",
+              "published": false
+            },
+            {
+              "id": "m03-interview",
+              "kind": "interview",
+              "title": "Module 3 interview questions",
+              "topic": "Interview questions on rag and enterprise knowledge architecture",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m04",
+          "number": 4,
+          "title": "Context and memory architecture",
+          "summary": "Context and memory architecture.",
+          "topicCount": 6,
+          "projectCount": 0,
+          "plannedLessons": 6,
+          "items": [
+            {
+              "id": "m04-overview",
+              "kind": "overview",
+              "title": "Module 4: Context and memory architecture",
+              "topic": "Context and memory architecture.",
+              "published": false
+            },
+            {
+              "id": "m04-a-context-service-and-budget-policy",
+              "kind": "lesson",
+              "number": 23,
+              "title": "A context service and budget policy",
+              "topic": "Context and memory architecture",
+              "published": false
+            },
+            {
+              "id": "m04-memory-stores-scopes-and-permissions",
+              "kind": "lesson",
+              "number": 24,
+              "title": "Memory stores, scopes and permissions",
+              "topic": "Context and memory architecture",
+              "published": false
+            },
+            {
+              "id": "m04-the-compaction-pipeline",
+              "kind": "lesson",
+              "number": 25,
+              "title": "The compaction pipeline",
+              "topic": "Context and memory architecture",
+              "published": false
+            },
+            {
+              "id": "m04-isolation-across-tenants-and-agents",
+              "kind": "lesson",
+              "number": 26,
+              "title": "Isolation across tenants and agents",
+              "topic": "Context and memory architecture",
+              "published": false
+            },
+            {
+              "id": "m04-consistency-and-expiry",
+              "kind": "lesson",
+              "number": 27,
+              "title": "Consistency and expiry",
+              "topic": "Context and memory architecture",
+              "published": false
+            },
+            {
+              "id": "m04-cost-and-latency-effects",
+              "kind": "lesson",
+              "number": 28,
+              "title": "Cost and latency effects",
+              "topic": "Context and memory architecture",
+              "published": false
+            },
+            {
+              "id": "m04-review",
+              "kind": "review",
+              "title": "Module 4 review",
+              "topic": "Check what you learned in Module 4",
+              "published": false
+            },
+            {
+              "id": "m04-interview",
+              "kind": "interview",
+              "title": "Module 4 interview questions",
+              "topic": "Interview questions on context and memory architecture",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m05",
+          "number": 5,
+          "title": "Tool integration and MCP architecture",
+          "summary": "Tool integration and MCP architecture.",
+          "topicCount": 6,
+          "projectCount": 0,
+          "plannedLessons": 6,
+          "items": [
+            {
+              "id": "m05-overview",
+              "kind": "overview",
+              "title": "Module 5: Tool integration and MCP architecture",
+              "topic": "Tool integration and MCP architecture.",
+              "published": false
+            },
+            {
+              "id": "m05-a-tool-gateway-and-registry",
+              "kind": "lesson",
+              "number": 29,
+              "title": "A tool gateway and registry",
+              "topic": "Tool integration and MCP architecture",
+              "published": false
+            },
+            {
+              "id": "m05-mcp-servers-as-integration-boundaries",
+              "kind": "lesson",
+              "number": 30,
+              "title": "MCP servers as integration boundaries",
+              "topic": "Tool integration and MCP architecture",
+              "published": false
+            },
+            {
+              "id": "m05-authorization-and-delegated-identity",
+              "kind": "lesson",
+              "number": 31,
+              "title": "Authorization and delegated identity",
+              "topic": "Tool integration and MCP architecture",
+              "published": false
+            },
+            {
+              "id": "m05-governing-a-tool-catalogue",
+              "kind": "lesson",
+              "number": 32,
+              "title": "Governing a tool catalogue",
+              "topic": "Tool integration and MCP architecture",
+              "published": false
+            },
+            {
+              "id": "m05-rate-limiting-and-quotas",
+              "kind": "lesson",
+              "number": 33,
+              "title": "Rate limiting and quotas",
+              "topic": "Tool integration and MCP architecture",
+              "published": false
+            },
+            {
+              "id": "m05-versioning-tools-and-specifications",
+              "kind": "lesson",
+              "number": 34,
+              "title": "Versioning tools and specifications",
+              "topic": "Tool integration and MCP architecture",
+              "published": false
+            },
+            {
+              "id": "m05-review",
+              "kind": "review",
+              "title": "Module 5 review",
+              "topic": "Check what you learned in Module 5",
+              "published": false
+            },
+            {
+              "id": "m05-interview",
+              "kind": "interview",
+              "title": "Module 5 interview questions",
+              "topic": "Interview questions on tool integration and mcp architecture",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m06",
+          "number": 6,
+          "title": "Intermediate projects",
+          "summary": "Intermediate projects.",
+          "topicCount": 0,
+          "projectCount": 4,
+          "plannedLessons": 0,
+          "items": [
+            {
+              "id": "m06-overview",
+              "kind": "overview",
+              "title": "Module 6: Intermediate projects",
+              "topic": "Intermediate projects.",
+              "published": false
+            },
+            {
+              "id": "m06-project-1-an-architecture-overview-and-t",
+              "kind": "project",
+              "number": 98,
+              "title": "Project 1: An architecture overview and three ADRs for an AI assistant",
+              "topic": "An architecture overview and three ADRs for an AI assistant",
+              "published": false
+            },
+            {
+              "id": "m06-project-2-a-pattern-selection-document-w",
+              "kind": "project",
+              "number": 99,
+              "title": "Project 2: A pattern-selection document with sequence diagrams for four product briefs",
+              "topic": "A pattern-selection document with sequence diagrams for four product briefs",
+              "published": false
+            },
+            {
+              "id": "m06-project-3-an-enterprise-knowledge-archit",
+              "kind": "project",
+              "number": 100,
+              "title": "Project 3: An enterprise knowledge architecture with a permission model",
+              "topic": "An enterprise knowledge architecture with a permission model",
+              "published": false
+            },
+            {
+              "id": "m06-project-4-a-context-and-memory-architect",
+              "kind": "project",
+              "number": 101,
+              "title": "Project 4: A context-and-memory architecture with a data-flow diagram",
+              "topic": "A context-and-memory architecture with a data-flow diagram",
+              "published": false
+            },
+            {
+              "id": "m06-review",
+              "kind": "review",
+              "title": "Module 6 review",
+              "topic": "Check what you learned in Module 6",
+              "published": false
+            },
+            {
+              "id": "m06-interview",
+              "kind": "interview",
+              "title": "Module 6 interview questions",
+              "topic": "Interview questions on intermediate projects",
+              "published": false
+            }
+          ],
+          "projects": [
+            "Project 1: An architecture overview and three ADRs for an AI assistant",
+            "Project 2: A pattern-selection document with sequence diagrams for four product briefs",
+            "Project 3: An enterprise knowledge architecture with a permission model",
+            "Project 4: A context-and-memory architecture with a data-flow diagram"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "advanced",
+      "name": "Level 2: Advanced",
+      "short": "Advanced",
+      "objective": "Design agentic, distributed, secure, reliable, operable and governed systems.",
+      "completion": [
+        "Design agent and multi-agent architectures with autonomy levels and containment",
+        "Apply distributed and event-driven design to AI components",
+        "Place security controls on trust boundaries",
+        "Design for failure, recovery and resilience",
+        "Build evaluation, observability and release into the architecture",
+        "Choose hosting and infrastructure and plan for scale and cost",
+        "Fit AI into an enterprise with governance"
+      ],
+      "modules": [
+        {
+          "id": "m07",
+          "number": 7,
+          "title": "Agentic and multi-agent architecture",
+          "summary": "Agentic and multi-agent architecture.",
+          "topicCount": 7,
+          "projectCount": 0,
+          "plannedLessons": 7,
+          "items": [
+            {
+              "id": "m07-overview",
+              "kind": "overview",
+              "title": "Module 7: Agentic and multi-agent architecture",
+              "topic": "Agentic and multi-agent architecture.",
+              "published": false
+            },
+            {
+              "id": "m07-autonomy-levels-and-where-to-stop",
+              "kind": "lesson",
+              "number": 35,
+              "title": "Autonomy levels and where to stop",
+              "topic": "Agentic and multi-agent architecture",
+              "published": false
+            },
+            {
+              "id": "m07-single-versus-multi-agent-topology",
+              "kind": "lesson",
+              "number": 36,
+              "title": "Single versus multi-agent topology",
+              "topic": "Agentic and multi-agent architecture",
+              "published": false
+            },
+            {
+              "id": "m07-orchestration-and-delegation",
+              "kind": "lesson",
+              "number": 37,
+              "title": "Orchestration and delegation",
+              "topic": "Agentic and multi-agent architecture",
+              "published": false
+            },
+            {
+              "id": "m07-shared-state-and-isolation",
+              "kind": "lesson",
+              "number": 38,
+              "title": "Shared state and isolation",
+              "topic": "Agentic and multi-agent architecture",
+              "published": false
+            },
+            {
+              "id": "m07-human-oversight-points",
+              "kind": "lesson",
+              "number": 39,
+              "title": "Human oversight points",
+              "topic": "Agentic and multi-agent architecture",
+              "published": false
+            },
+            {
+              "id": "m07-failure-containment",
+              "kind": "lesson",
+              "number": 40,
+              "title": "Failure containment",
+              "topic": "Agentic and multi-agent architecture",
+              "published": false
+            },
+            {
+              "id": "m07-cost-control",
+              "kind": "lesson",
+              "number": 41,
+              "title": "Cost control",
+              "topic": "Agentic and multi-agent architecture",
+              "published": false
+            },
+            {
+              "id": "m07-review",
+              "kind": "review",
+              "title": "Module 7 review",
+              "topic": "Check what you learned in Module 7",
+              "published": false
+            },
+            {
+              "id": "m07-interview",
+              "kind": "interview",
+              "title": "Module 7 interview questions",
+              "topic": "Interview questions on agentic and multi-agent architecture",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m08",
+          "number": 8,
+          "title": "AI data architecture and ingestion pipelines",
+          "summary": "AI data architecture and ingestion pipelines.",
+          "topicCount": 6,
+          "projectCount": 0,
+          "plannedLessons": 6,
+          "items": [
+            {
+              "id": "m08-overview",
+              "kind": "overview",
+              "title": "Module 8: AI data architecture and ingestion pipelines",
+              "topic": "AI data architecture and ingestion pipelines.",
+              "published": false
+            },
+            {
+              "id": "m08-data-products-for-ai",
+              "kind": "lesson",
+              "number": 42,
+              "title": "Data products for AI",
+              "topic": "AI data architecture and ingestion pipelines",
+              "published": false
+            },
+            {
+              "id": "m08-batch-versus-streaming-ingestion",
+              "kind": "lesson",
+              "number": 43,
+              "title": "Batch versus streaming ingestion",
+              "topic": "AI data architecture and ingestion pipelines",
+              "published": false
+            },
+            {
+              "id": "m08-document-and-structured-data-paths",
+              "kind": "lesson",
+              "number": 44,
+              "title": "Document and structured-data paths",
+              "topic": "AI data architecture and ingestion pipelines",
+              "published": false
+            },
+            {
+              "id": "m08-vector-and-keyword-stores-in-the-archite",
+              "kind": "lesson",
+              "number": 45,
+              "title": "Vector and keyword stores in the architecture",
+              "topic": "AI data architecture and ingestion pipelines",
+              "published": false
+            },
+            {
+              "id": "m08-lineage-and-provenance",
+              "kind": "lesson",
+              "number": 46,
+              "title": "Lineage and provenance",
+              "topic": "AI data architecture and ingestion pipelines",
+              "published": false
+            },
+            {
+              "id": "m08-feedback-data",
+              "kind": "lesson",
+              "number": 47,
+              "title": "Feedback data",
+              "topic": "AI data architecture and ingestion pipelines",
+              "published": false
+            },
+            {
+              "id": "m08-review",
+              "kind": "review",
+              "title": "Module 8 review",
+              "topic": "Check what you learned in Module 8",
+              "published": false
+            },
+            {
+              "id": "m08-interview",
+              "kind": "interview",
+              "title": "Module 8 interview questions",
+              "topic": "Interview questions on ai data architecture and ingestion pipelines",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m09",
+          "number": 9,
+          "title": "Distributed and event-driven AI systems",
+          "summary": "Distributed and event-driven AI systems.",
+          "topicCount": 6,
+          "projectCount": 0,
+          "plannedLessons": 6,
+          "items": [
+            {
+              "id": "m09-overview",
+              "kind": "overview",
+              "title": "Module 9: Distributed and event-driven AI systems",
+              "topic": "Distributed and event-driven AI systems.",
+              "published": false
+            },
+            {
+              "id": "m09-synchronous-versus-asynchronous-model-ca",
+              "kind": "lesson",
+              "number": 48,
+              "title": "Synchronous versus asynchronous model calls",
+              "topic": "Distributed and event-driven AI systems",
+              "published": false
+            },
+            {
+              "id": "m09-queues-events-and-back-pressure",
+              "kind": "lesson",
+              "number": 49,
+              "title": "Queues, events and back-pressure",
+              "topic": "Distributed and event-driven AI systems",
+              "published": false
+            },
+            {
+              "id": "m09-idempotency-and-the-limits-of-exactly-on",
+              "kind": "lesson",
+              "number": 50,
+              "title": "Idempotency and the limits of exactly-once",
+              "topic": "Distributed and event-driven AI systems",
+              "published": false
+            },
+            {
+              "id": "m09-consistency-of-memory-and-indexes",
+              "kind": "lesson",
+              "number": 51,
+              "title": "Consistency of memory and indexes",
+              "topic": "Distributed and event-driven AI systems",
+              "published": false
+            },
+            {
+              "id": "m09-timeouts-and-partial-failure",
+              "kind": "lesson",
+              "number": 52,
+              "title": "Timeouts and partial failure",
+              "topic": "Distributed and event-driven AI systems",
+              "published": false
+            },
+            {
+              "id": "m09-multi-region-and-data-location",
+              "kind": "lesson",
+              "number": 53,
+              "title": "Multi-region and data location",
+              "topic": "Distributed and event-driven AI systems",
+              "published": false
+            },
+            {
+              "id": "m09-review",
+              "kind": "review",
+              "title": "Module 9 review",
+              "topic": "Check what you learned in Module 9",
+              "published": false
+            },
+            {
+              "id": "m09-interview",
+              "kind": "interview",
+              "title": "Module 9 interview questions",
+              "topic": "Interview questions on distributed and event-driven ai systems",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m10",
+          "number": 10,
+          "title": "AI security and trust-boundary architecture",
+          "summary": "AI security and trust-boundary architecture.",
+          "topicCount": 7,
+          "projectCount": 0,
+          "plannedLessons": 7,
+          "items": [
+            {
+              "id": "m10-overview",
+              "kind": "overview",
+              "title": "Module 10: AI security and trust-boundary architecture",
+              "topic": "AI security and trust-boundary architecture.",
+              "published": false
+            },
+            {
+              "id": "m10-trust-boundaries-in-ai-systems",
+              "kind": "lesson",
+              "number": 54,
+              "title": "Trust boundaries in AI systems",
+              "topic": "AI security and trust-boundary architecture",
+              "published": false
+            },
+            {
+              "id": "m10-identity-for-users-services-and-agents",
+              "kind": "lesson",
+              "number": 55,
+              "title": "Identity for users, services and agents",
+              "topic": "AI security and trust-boundary architecture",
+              "published": false
+            },
+            {
+              "id": "m10-data-classification-and-flow-control",
+              "kind": "lesson",
+              "number": 56,
+              "title": "Data classification and flow control",
+              "topic": "AI security and trust-boundary architecture",
+              "published": false
+            },
+            {
+              "id": "m10-policy-enforcement-points",
+              "kind": "lesson",
+              "number": 57,
+              "title": "Policy enforcement points",
+              "topic": "AI security and trust-boundary architecture",
+              "published": false
+            },
+            {
+              "id": "m10-secrets-and-keys",
+              "kind": "lesson",
+              "number": 58,
+              "title": "Secrets and keys",
+              "topic": "AI security and trust-boundary architecture",
+              "published": false
+            },
+            {
+              "id": "m10-audit-and-non-repudiation",
+              "kind": "lesson",
+              "number": 59,
+              "title": "Audit and non-repudiation",
+              "topic": "AI security and trust-boundary architecture",
+              "published": false
+            },
+            {
+              "id": "m10-secure-defaults",
+              "kind": "lesson",
+              "number": 60,
+              "title": "Secure defaults",
+              "topic": "AI security and trust-boundary architecture",
+              "published": false
+            },
+            {
+              "id": "m10-review",
+              "kind": "review",
+              "title": "Module 10 review",
+              "topic": "Check what you learned in Module 10",
+              "published": false
+            },
+            {
+              "id": "m10-interview",
+              "kind": "interview",
+              "title": "Module 10 interview questions",
+              "topic": "Interview questions on ai security and trust-boundary architecture",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m11",
+          "number": 11,
+          "title": "Reliability, resilience and failure recovery",
+          "summary": "Reliability, resilience and failure recovery.",
+          "topicCount": 6,
+          "projectCount": 0,
+          "plannedLessons": 6,
+          "items": [
+            {
+              "id": "m11-overview",
+              "kind": "overview",
+              "title": "Module 11: Reliability, resilience and failure recovery",
+              "topic": "Reliability, resilience and failure recovery.",
+              "published": false
+            },
+            {
+              "id": "m11-failure-modes-of-models-retrieval-tools",
+              "kind": "lesson",
+              "number": 61,
+              "title": "Failure modes of models, retrieval, tools and agents",
+              "topic": "Reliability, resilience and failure recovery",
+              "published": false
+            },
+            {
+              "id": "m11-timeouts-retries-and-circuit-breakers",
+              "kind": "lesson",
+              "number": 62,
+              "title": "Timeouts, retries and circuit breakers",
+              "topic": "Reliability, resilience and failure recovery",
+              "published": false
+            },
+            {
+              "id": "m11-graceful-degradation",
+              "kind": "lesson",
+              "number": 63,
+              "title": "Graceful degradation",
+              "topic": "Reliability, resilience and failure recovery",
+              "published": false
+            },
+            {
+              "id": "m11-redundancy-across-providers",
+              "kind": "lesson",
+              "number": 64,
+              "title": "Redundancy across providers",
+              "topic": "Reliability, resilience and failure recovery",
+              "published": false
+            },
+            {
+              "id": "m11-recovery-objectives",
+              "kind": "lesson",
+              "number": 65,
+              "title": "Recovery objectives",
+              "topic": "Reliability, resilience and failure recovery",
+              "published": false
+            },
+            {
+              "id": "m11-fault-injection-and-chaos-testing",
+              "kind": "lesson",
+              "number": 66,
+              "title": "Fault-injection and chaos testing",
+              "topic": "Reliability, resilience and failure recovery",
+              "published": false
+            },
+            {
+              "id": "m11-review",
+              "kind": "review",
+              "title": "Module 11 review",
+              "topic": "Check what you learned in Module 11",
+              "published": false
+            },
+            {
+              "id": "m11-interview",
+              "kind": "interview",
+              "title": "Module 11 interview questions",
+              "topic": "Interview questions on reliability, resilience and failure recovery",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m12",
+          "number": 12,
+          "title": "AI evaluation and quality architecture",
+          "summary": "AI evaluation and quality architecture.",
+          "topicCount": 6,
+          "projectCount": 0,
+          "plannedLessons": 6,
+          "items": [
+            {
+              "id": "m12-overview",
+              "kind": "overview",
+              "title": "Module 12: AI evaluation and quality architecture",
+              "topic": "AI evaluation and quality architecture.",
+              "published": false
+            },
+            {
+              "id": "m12-evaluation-as-a-component",
+              "kind": "lesson",
+              "number": 67,
+              "title": "Evaluation as a component",
+              "topic": "AI evaluation and quality architecture",
+              "published": false
+            },
+            {
+              "id": "m12-test-set-pipelines",
+              "kind": "lesson",
+              "number": 68,
+              "title": "Test-set pipelines",
+              "topic": "AI evaluation and quality architecture",
+              "published": false
+            },
+            {
+              "id": "m12-release-gates",
+              "kind": "lesson",
+              "number": 69,
+              "title": "Release gates",
+              "topic": "AI evaluation and quality architecture",
+              "published": false
+            },
+            {
+              "id": "m12-online-experiment-infrastructure",
+              "kind": "lesson",
+              "number": 70,
+              "title": "Online experiment infrastructure",
+              "topic": "AI evaluation and quality architecture",
+              "published": false
+            },
+            {
+              "id": "m12-quality-attribute-scenarios-for-accuracy",
+              "kind": "lesson",
+              "number": 71,
+              "title": "Quality attribute scenarios for accuracy",
+              "topic": "AI evaluation and quality architecture",
+              "published": false
+            },
+            {
+              "id": "m12-human-review-workflows",
+              "kind": "lesson",
+              "number": 72,
+              "title": "Human review workflows",
+              "topic": "AI evaluation and quality architecture",
+              "published": false
+            },
+            {
+              "id": "m12-review",
+              "kind": "review",
+              "title": "Module 12 review",
+              "topic": "Check what you learned in Module 12",
+              "published": false
+            },
+            {
+              "id": "m12-interview",
+              "kind": "interview",
+              "title": "Module 12 interview questions",
+              "topic": "Interview questions on ai evaluation and quality architecture",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m13",
+          "number": 13,
+          "title": "Observability and LLMOps architecture",
+          "summary": "Observability and LLMOps architecture.",
+          "topicCount": 6,
+          "projectCount": 0,
+          "plannedLessons": 6,
+          "items": [
+            {
+              "id": "m13-overview",
+              "kind": "overview",
+              "title": "Module 13: Observability and LLMOps architecture",
+              "topic": "Observability and LLMOps architecture.",
+              "published": false
+            },
+            {
+              "id": "m13-the-telemetry-pipeline-and-storage",
+              "kind": "lesson",
+              "number": 73,
+              "title": "The telemetry pipeline and storage",
+              "topic": "Observability and LLMOps architecture",
+              "published": false
+            },
+            {
+              "id": "m13-versioning-and-release-architecture",
+              "kind": "lesson",
+              "number": 74,
+              "title": "Versioning and release architecture",
+              "topic": "Observability and LLMOps architecture",
+              "published": false
+            },
+            {
+              "id": "m13-configuration-and-rollout",
+              "kind": "lesson",
+              "number": 75,
+              "title": "Configuration and rollout",
+              "topic": "Observability and LLMOps architecture",
+              "published": false
+            },
+            {
+              "id": "m13-cost-attribution",
+              "kind": "lesson",
+              "number": 76,
+              "title": "Cost attribution",
+              "topic": "Observability and LLMOps architecture",
+              "published": false
+            },
+            {
+              "id": "m13-incident-tooling",
+              "kind": "lesson",
+              "number": 77,
+              "title": "Incident tooling",
+              "topic": "Observability and LLMOps architecture",
+              "published": false
+            },
+            {
+              "id": "m13-status-of-ai-telemetry-standards",
+              "kind": "lesson",
+              "number": 78,
+              "title": "Status of AI telemetry standards",
+              "topic": "Observability and LLMOps architecture",
+              "published": false
+            },
+            {
+              "id": "m13-review",
+              "kind": "review",
+              "title": "Module 13 review",
+              "topic": "Check what you learned in Module 13",
+              "published": false
+            },
+            {
+              "id": "m13-interview",
+              "kind": "interview",
+              "title": "Module 13 interview questions",
+              "topic": "Interview questions on observability and llmops architecture",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m14",
+          "number": 14,
+          "title": "Model hosting, deployment and infrastructure",
+          "summary": "Model hosting, deployment and infrastructure.",
+          "topicCount": 7,
+          "projectCount": 0,
+          "plannedLessons": 7,
+          "items": [
+            {
+              "id": "m14-overview",
+              "kind": "overview",
+              "title": "Module 14: Model hosting, deployment and infrastructure",
+              "topic": "Model hosting, deployment and infrastructure.",
+              "published": false
+            },
+            {
+              "id": "m14-build-buy-or-host",
+              "kind": "lesson",
+              "number": 79,
+              "title": "Build, buy or host",
+              "topic": "Model hosting, deployment and infrastructure",
+              "published": false
+            },
+            {
+              "id": "m14-serving-architectures-and-scaling",
+              "kind": "lesson",
+              "number": 80,
+              "title": "Serving architectures and scaling",
+              "topic": "Model hosting, deployment and infrastructure",
+              "published": false
+            },
+            {
+              "id": "m14-hardware-and-capacity-planning-as-concep",
+              "kind": "lesson",
+              "number": 81,
+              "title": "Hardware and capacity planning, as concepts",
+              "topic": "Model hosting, deployment and infrastructure",
+              "published": false
+            },
+            {
+              "id": "m14-latency-and-throughput-targets",
+              "kind": "lesson",
+              "number": 82,
+              "title": "Latency and throughput targets",
+              "topic": "Model hosting, deployment and infrastructure",
+              "published": false
+            },
+            {
+              "id": "m14-data-residency-and-privacy-constraints",
+              "kind": "lesson",
+              "number": 83,
+              "title": "Data residency and privacy constraints",
+              "topic": "Model hosting, deployment and infrastructure",
+              "published": false
+            },
+            {
+              "id": "m14-deployment-topologies",
+              "kind": "lesson",
+              "number": 84,
+              "title": "Deployment topologies",
+              "topic": "Model hosting, deployment and infrastructure",
+              "published": false
+            },
+            {
+              "id": "m14-release-engineering-for-models",
+              "kind": "lesson",
+              "number": 85,
+              "title": "Release engineering for models",
+              "topic": "Model hosting, deployment and infrastructure",
+              "published": false
+            },
+            {
+              "id": "m14-review",
+              "kind": "review",
+              "title": "Module 14 review",
+              "topic": "Check what you learned in Module 14",
+              "published": false
+            },
+            {
+              "id": "m14-interview",
+              "kind": "interview",
+              "title": "Module 14 interview questions",
+              "topic": "Interview questions on model hosting, deployment and infrastructure",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m15",
+          "number": 15,
+          "title": "AI scalability, performance and cost optimization",
+          "summary": "AI scalability, performance and cost optimization.",
+          "topicCount": 6,
+          "projectCount": 0,
+          "plannedLessons": 6,
+          "items": [
+            {
+              "id": "m15-overview",
+              "kind": "overview",
+              "title": "Module 15: AI scalability, performance and cost optimization",
+              "topic": "AI scalability, performance and cost optimization.",
+              "published": false
+            },
+            {
+              "id": "m15-capacity-and-load-models",
+              "kind": "lesson",
+              "number": 86,
+              "title": "Capacity and load models",
+              "topic": "AI scalability, performance and cost optimization",
+              "published": false
+            },
+            {
+              "id": "m15-caching-tiers",
+              "kind": "lesson",
+              "number": 87,
+              "title": "Caching tiers",
+              "topic": "AI scalability, performance and cost optimization",
+              "published": false
+            },
+            {
+              "id": "m15-batching-and-queueing",
+              "kind": "lesson",
+              "number": 88,
+              "title": "Batching and queueing",
+              "topic": "AI scalability, performance and cost optimization",
+              "published": false
+            },
+            {
+              "id": "m15-model-routing-at-scale",
+              "kind": "lesson",
+              "number": 89,
+              "title": "Model routing at scale",
+              "topic": "AI scalability, performance and cost optimization",
+              "published": false
+            },
+            {
+              "id": "m15-cost-per-request-budgets",
+              "kind": "lesson",
+              "number": 90,
+              "title": "Cost-per-request budgets",
+              "topic": "AI scalability, performance and cost optimization",
+              "published": false
+            },
+            {
+              "id": "m15-degradation-under-load",
+              "kind": "lesson",
+              "number": 91,
+              "title": "Degradation under load",
+              "topic": "AI scalability, performance and cost optimization",
+              "published": false
+            },
+            {
+              "id": "m15-review",
+              "kind": "review",
+              "title": "Module 15 review",
+              "topic": "Check what you learned in Module 15",
+              "published": false
+            },
+            {
+              "id": "m15-interview",
+              "kind": "interview",
+              "title": "Module 15 interview questions",
+              "topic": "Interview questions on ai scalability, performance and cost optimization",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m16",
+          "number": 16,
+          "title": "Enterprise AI integration and governance",
+          "summary": "Enterprise AI integration and governance.",
+          "topicCount": 6,
+          "projectCount": 0,
+          "plannedLessons": 6,
+          "items": [
+            {
+              "id": "m16-overview",
+              "kind": "overview",
+              "title": "Module 16: Enterprise AI integration and governance",
+              "topic": "Enterprise AI integration and governance.",
+              "published": false
+            },
+            {
+              "id": "m16-ai-platform-teams-versus-product-teams",
+              "kind": "lesson",
+              "number": 92,
+              "title": "AI platform teams versus product teams",
+              "topic": "Enterprise AI integration and governance",
+              "published": false
+            },
+            {
+              "id": "m16-integration-with-existing-systems-and-da",
+              "kind": "lesson",
+              "number": 93,
+              "title": "Integration with existing systems and data",
+              "topic": "Enterprise AI integration and governance",
+              "published": false
+            },
+            {
+              "id": "m16-operating-model-and-ownership",
+              "kind": "lesson",
+              "number": 94,
+              "title": "Operating model and ownership",
+              "topic": "Enterprise AI integration and governance",
+              "published": false
+            },
+            {
+              "id": "m16-governance-and-approval-flow",
+              "kind": "lesson",
+              "number": 95,
+              "title": "Governance and approval flow",
+              "topic": "Enterprise AI integration and governance",
+              "published": false
+            },
+            {
+              "id": "m16-vendor-and-portfolio-management",
+              "kind": "lesson",
+              "number": 96,
+              "title": "Vendor and portfolio management",
+              "topic": "Enterprise AI integration and governance",
+              "published": false
+            },
+            {
+              "id": "m16-adoption-and-change",
+              "kind": "lesson",
+              "number": 97,
+              "title": "Adoption and change",
+              "topic": "Enterprise AI integration and governance",
+              "published": false
+            },
+            {
+              "id": "m16-review",
+              "kind": "review",
+              "title": "Module 16 review",
+              "topic": "Check what you learned in Module 16",
+              "published": false
+            },
+            {
+              "id": "m16-interview",
+              "kind": "interview",
+              "title": "Module 16 interview questions",
+              "topic": "Interview questions on enterprise ai integration and governance",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m17",
+          "number": 17,
+          "title": "Advanced projects and capstone",
+          "summary": "Advanced projects and capstone.",
+          "topicCount": 0,
+          "projectCount": 6,
+          "plannedLessons": 0,
+          "items": [
+            {
+              "id": "m17-overview",
+              "kind": "overview",
+              "title": "Module 17: Advanced projects and capstone",
+              "topic": "Advanced projects and capstone.",
+              "published": false
+            },
+            {
+              "id": "m17-project-5-an-agent-system-architecture-w",
+              "kind": "project",
+              "number": 102,
+              "title": "Project 5: An agent-system architecture with sequence diagrams and a risk register",
+              "topic": "An agent-system architecture with sequence diagrams and a risk register",
+              "published": false
+            },
+            {
+              "id": "m17-project-6-a-security-architecture-with-a",
+              "kind": "project",
+              "number": 103,
+              "title": "Project 6: A security architecture with a threat-to-control table",
+              "topic": "A security architecture with a threat-to-control table",
+              "published": false
+            },
+            {
+              "id": "m17-project-7-a-resilience-design-with-fault",
+              "kind": "project",
+              "number": 104,
+              "title": "Project 7: A resilience design with fault-injection scenarios",
+              "topic": "A resilience design with fault-injection scenarios",
+              "published": false
+            },
+            {
+              "id": "m17-project-8-a-hosting-decision-record-with",
+              "kind": "project",
+              "number": 105,
+              "title": "Project 8: A hosting decision record with a deployment diagram",
+              "topic": "A hosting decision record with a deployment diagram",
+              "published": false
+            },
+            {
+              "id": "m17-project-9-an-enterprise-ai-integration-b",
+              "kind": "project",
+              "number": 106,
+              "title": "Project 9: An enterprise AI integration blueprint",
+              "topic": "An enterprise AI integration blueprint",
+              "published": false
+            },
+            {
+              "id": "m17-capstone-an-end-to-end-architecture-pack",
+              "kind": "project",
+              "number": 107,
+              "title": "Capstone: An end-to-end architecture package for a case brief: all five diagram kinds, at least five ADRs with alternatives, a trade-off analysis against the eight attributes, a risk register, a cost model, an evaluation and release plan, and a presentation to non-technical stakeholders",
+              "topic": "An end-to-end architecture package for a case brief: all five diagram kinds, at least five ADRs with alternatives, a trade-off analysis against the eight attributes, a risk register, a cost model, an evaluation and release plan, and a presentation to non-technical stakeholders",
+              "published": false
+            },
+            {
+              "id": "m17-review",
+              "kind": "review",
+              "title": "Module 17 review",
+              "topic": "Check what you learned in Module 17",
+              "published": false
+            },
+            {
+              "id": "m17-interview",
+              "kind": "interview",
+              "title": "Module 17 interview questions",
+              "topic": "Interview questions on advanced projects and capstone",
+              "published": false
+            }
+          ],
+          "projects": [
+            "Project 5: An agent-system architecture with sequence diagrams and a risk register",
+            "Project 6: A security architecture with a threat-to-control table",
+            "Project 7: A resilience design with fault-injection scenarios",
+            "Project 8: A hosting decision record with a deployment diagram",
+            "Project 9: An enterprise AI integration blueprint",
+            "Capstone: An end-to-end architecture package for a case brief: all five diagram kinds, at least five ADRs with alternatives, a trade-off analysis against the eight attributes, a risk register, a cost model, an evaluation and release plan, and a presentation to non-technical stakeholders"
+          ]
+        }
+      ]
+    }
+  ],
+  "capstone": [
+    "An end-to-end architecture package for a case brief: all five diagram kinds, at least five ADRs with alternatives, a trade-off analysis against the eight attributes, a risk register, a cost model, an evaluation and release plan, and a presentation to non-technical stakeholders"
+  ]
+}

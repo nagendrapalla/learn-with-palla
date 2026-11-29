@@ -80,7 +80,7 @@ const BLOCKS = {
     <section className="art-case" aria-label={block.label}>
       <span className="art-case-label">{block.label}</span>
       <h3>{block.title}</h3>
-      {block.text.map((text) => <p key={text}><Rich text={text} /></p>)}
+      {(Array.isArray(block.text) ? block.text : [block.text]).map((text) => <p key={text}><Rich text={text} /></p>)}
       <p className="art-case-take"><b>What to take from it.</b> {block.takeaway}</p>
     </section>
   ),

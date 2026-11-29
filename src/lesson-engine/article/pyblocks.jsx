@@ -60,10 +60,12 @@ export function CopyButton({ text, label = "Copy" }) {
   );
 }
 
-export function CodeBlock({ block }) {
+export function CodeBlock({ block: given }) {
   const ctx = useContext(LessonContext);
   const fmt = ctx?.lesson?.format;
   const defaultLang = fmt === "java" ? "java" : fmt === "javascript" ? "javascript" : "python";
+  // A block is { code, lang, ... }. A plain string is accepted as the code alone.
+  const block = typeof given === "string" ? { code: given } : given;
   const lang = block.lang || defaultLang;
   const runtime = lang === "java" || lang === "jshell" || fmt === "java" ? "Java" : lang === "javascript" || fmt === "javascript" ? "ES" : "Python";
   const label = block.filename || (lang === "bash" ? "Terminal" : lang === "repl" ? "Python prompt" : lang === "jshell" ? "JShell prompt" : lang === "text" ? "" : "");

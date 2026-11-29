@@ -1,0 +1,1408 @@
+{
+  "start": {
+    "id": "start",
+    "title": "Start here",
+    "items": [
+      {
+        "id": "setup",
+        "kind": "setup",
+        "number": 0,
+        "title": "Before you start: prerequisites and tools",
+        "topic": "What you need, and how the course is organised",
+        "published": false
+      }
+    ]
+  },
+  "levels": [
+    {
+      "id": "beginner",
+      "name": "Level 1: Beginner",
+      "short": "Beginner",
+      "objective": "Know where tokens go and what a task costs.",
+      "completion": [
+        "Count tokens for input, output and cached content",
+        "Explain how pricing works and apply the formula",
+        "Trim a prompt and measure the effect on cost and quality",
+        "Control output length",
+        "Estimate the cost of one task and one user"
+      ],
+      "modules": [
+        {
+          "id": "m01",
+          "number": 1,
+          "title": "Where the tokens go",
+          "summary": "Where the tokens go.",
+          "topicCount": 4,
+          "projectCount": 0,
+          "plannedLessons": 4,
+          "items": [
+            {
+              "id": "m01-overview",
+              "kind": "overview",
+              "title": "Module 1: Where the tokens go",
+              "topic": "Where the tokens go.",
+              "published": false
+            },
+            {
+              "id": "m01-instructions-examples-history-retrieved",
+              "kind": "lesson",
+              "number": 1,
+              "title": "Instructions, examples, history, retrieved text and answer",
+              "topic": "Where the tokens go",
+              "published": false
+            },
+            {
+              "id": "m01-why-output-tokens-often-cost-more-than-i",
+              "kind": "lesson",
+              "number": 2,
+              "title": "Why output tokens often cost more than input tokens",
+              "topic": "Where the tokens go",
+              "published": false
+            },
+            {
+              "id": "m01-token-counts-across-languages-and-format",
+              "kind": "lesson",
+              "number": 3,
+              "title": "Token counts across languages and formats",
+              "topic": "Where the tokens go",
+              "published": false
+            },
+            {
+              "id": "m01-a-token-budget-for-one-request",
+              "kind": "lesson",
+              "number": 4,
+              "title": "A token budget for one request",
+              "topic": "Where the tokens go",
+              "published": false
+            },
+            {
+              "id": "m01-review",
+              "kind": "review",
+              "title": "Module 1 review",
+              "topic": "Check what you learned in Module 1",
+              "published": false
+            },
+            {
+              "id": "m01-interview",
+              "kind": "interview",
+              "title": "Module 1 interview questions",
+              "topic": "Interview questions on where the tokens go",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m02",
+          "number": 2,
+          "title": "Counting and measuring tokens",
+          "summary": "Counting and measuring tokens.",
+          "topicCount": 5,
+          "projectCount": 0,
+          "plannedLessons": 5,
+          "items": [
+            {
+              "id": "m02-overview",
+              "kind": "overview",
+              "title": "Module 2: Counting and measuring tokens",
+              "topic": "Counting and measuring tokens.",
+              "published": false
+            },
+            {
+              "id": "m02-token-counters-and-why-they-differ-betwe",
+              "kind": "lesson",
+              "number": 5,
+              "title": "Token counters and why they differ between providers",
+              "topic": "Counting and measuring tokens",
+              "published": false
+            },
+            {
+              "id": "m02-reading-usage-fields-in-a-response",
+              "kind": "lesson",
+              "number": 6,
+              "title": "Reading usage fields in a response",
+              "topic": "Counting and measuring tokens",
+              "published": false
+            },
+            {
+              "id": "m02-input-output-cached-and-reasoning-tokens",
+              "kind": "lesson",
+              "number": 7,
+              "title": "Input, output, cached and reasoning tokens",
+              "topic": "Counting and measuring tokens",
+              "published": false
+            },
+            {
+              "id": "m02-a-measurement-helper-in-python",
+              "kind": "lesson",
+              "number": 8,
+              "title": "A measurement helper in Python",
+              "topic": "Counting and measuring tokens",
+              "published": false
+            },
+            {
+              "id": "m02-a-rough-counter-and-its-error",
+              "kind": "lesson",
+              "number": 9,
+              "title": "A rough counter and its error",
+              "topic": "Counting and measuring tokens",
+              "published": false
+            },
+            {
+              "id": "m02-review",
+              "kind": "review",
+              "title": "Module 2 review",
+              "topic": "Check what you learned in Module 2",
+              "published": false
+            },
+            {
+              "id": "m02-interview",
+              "kind": "interview",
+              "title": "Module 2 interview questions",
+              "topic": "Interview questions on counting and measuring tokens",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m03",
+          "number": 3,
+          "title": "How pricing works",
+          "summary": "How pricing works.",
+          "topicCount": 5,
+          "projectCount": 0,
+          "plannedLessons": 5,
+          "items": [
+            {
+              "id": "m03-overview",
+              "kind": "overview",
+              "title": "Module 3: How pricing works",
+              "topic": "How pricing works.",
+              "published": false
+            },
+            {
+              "id": "m03-per-token-pricing-input-output-cached-ba",
+              "kind": "lesson",
+              "number": 10,
+              "title": "Per-token pricing: input, output, cached, batch",
+              "topic": "How pricing works",
+              "published": false
+            },
+            {
+              "id": "m03-the-cost-formula-for-one-call",
+              "kind": "lesson",
+              "number": 11,
+              "title": "The cost formula for one call",
+              "topic": "How pricing works",
+              "published": false
+            },
+            {
+              "id": "m03-a-price-table-you-fill-in-yourself",
+              "kind": "lesson",
+              "number": 12,
+              "title": "A price table you fill in yourself",
+              "topic": "How pricing works",
+              "published": false
+            },
+            {
+              "id": "m03-hidden-multipliers-retries-long-context",
+              "kind": "lesson",
+              "number": 13,
+              "title": "Hidden multipliers: retries, long context, reasoning tokens",
+              "topic": "How pricing works",
+              "published": false
+            },
+            {
+              "id": "m03-fixed-and-variable-cost-in-an-ai-feature",
+              "kind": "lesson",
+              "number": 14,
+              "title": "Fixed and variable cost in an AI feature",
+              "topic": "How pricing works",
+              "published": false
+            },
+            {
+              "id": "m03-review",
+              "kind": "review",
+              "title": "Module 3 review",
+              "topic": "Check what you learned in Module 3",
+              "published": false
+            },
+            {
+              "id": "m03-interview",
+              "kind": "interview",
+              "title": "Module 3 interview questions",
+              "topic": "Interview questions on how pricing works",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m04",
+          "number": 4,
+          "title": "Trimming without losing quality",
+          "summary": "Trimming without losing quality.",
+          "topicCount": 5,
+          "projectCount": 0,
+          "plannedLessons": 5,
+          "items": [
+            {
+              "id": "m04-overview",
+              "kind": "overview",
+              "title": "Module 4: Trimming without losing quality",
+              "topic": "Trimming without losing quality.",
+              "published": false
+            },
+            {
+              "id": "m04-cutting-boilerplate-and-repeated-instruc",
+              "kind": "lesson",
+              "number": 15,
+              "title": "Cutting boilerplate and repeated instructions",
+              "topic": "Trimming without losing quality",
+              "published": false
+            },
+            {
+              "id": "m04-shorter-examples-and-fewer-examples",
+              "kind": "lesson",
+              "number": 16,
+              "title": "Shorter examples and fewer examples",
+              "topic": "Trimming without losing quality",
+              "published": false
+            },
+            {
+              "id": "m04-compact-formats",
+              "kind": "lesson",
+              "number": 17,
+              "title": "Compact formats",
+              "topic": "Trimming without losing quality",
+              "published": false
+            },
+            {
+              "id": "m04-compression-when-it-helps-and-when-it-hu",
+              "kind": "lesson",
+              "number": 18,
+              "title": "Compression: when it helps and when it hurts",
+              "topic": "Trimming without losing quality",
+              "published": false
+            },
+            {
+              "id": "m04-cut-then-test-measuring-the-quality-effe",
+              "kind": "lesson",
+              "number": 19,
+              "title": "Cut, then test: measuring the quality effect",
+              "topic": "Trimming without losing quality",
+              "published": false
+            },
+            {
+              "id": "m04-review",
+              "kind": "review",
+              "title": "Module 4 review",
+              "topic": "Check what you learned in Module 4",
+              "published": false
+            },
+            {
+              "id": "m04-interview",
+              "kind": "interview",
+              "title": "Module 4 interview questions",
+              "topic": "Interview questions on trimming without losing quality",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m05",
+          "number": 5,
+          "title": "Controlling output",
+          "summary": "Controlling output.",
+          "topicCount": 5,
+          "projectCount": 0,
+          "plannedLessons": 5,
+          "items": [
+            {
+              "id": "m05-overview",
+              "kind": "overview",
+              "title": "Module 5: Controlling output",
+              "topic": "Controlling output.",
+              "published": false
+            },
+            {
+              "id": "m05-length-limits-and-stop-rules",
+              "kind": "lesson",
+              "number": 20,
+              "title": "Length limits and stop rules",
+              "topic": "Controlling output",
+              "published": false
+            },
+            {
+              "id": "m05-asking-for-concise-formats",
+              "kind": "lesson",
+              "number": 21,
+              "title": "Asking for concise formats",
+              "topic": "Controlling output",
+              "published": false
+            },
+            {
+              "id": "m05-structured-output-size",
+              "kind": "lesson",
+              "number": 22,
+              "title": "Structured output size",
+              "topic": "Controlling output",
+              "published": false
+            },
+            {
+              "id": "m05-truncation-risks",
+              "kind": "lesson",
+              "number": 23,
+              "title": "Truncation risks",
+              "topic": "Controlling output",
+              "published": false
+            },
+            {
+              "id": "m05-the-cost-of-verbose-answers",
+              "kind": "lesson",
+              "number": 24,
+              "title": "The cost of verbose answers",
+              "topic": "Controlling output",
+              "published": false
+            },
+            {
+              "id": "m05-review",
+              "kind": "review",
+              "title": "Module 5 review",
+              "topic": "Check what you learned in Module 5",
+              "published": false
+            },
+            {
+              "id": "m05-interview",
+              "kind": "interview",
+              "title": "Module 5 interview questions",
+              "topic": "Interview questions on controlling output",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m06",
+          "number": 6,
+          "title": "Beginner projects",
+          "summary": "Beginner projects.",
+          "topicCount": 0,
+          "projectCount": 3,
+          "plannedLessons": 0,
+          "items": [
+            {
+              "id": "m06-overview",
+              "kind": "overview",
+              "title": "Module 6: Beginner projects",
+              "topic": "Beginner projects.",
+              "published": false
+            },
+            {
+              "id": "m06-project-1-a-token-and-cost-report-for-th",
+              "kind": "project",
+              "number": 82,
+              "title": "Project 1: A token and cost report for three real prompts",
+              "topic": "A token and cost report for three real prompts",
+              "published": false
+            },
+            {
+              "id": "m06-project-2-a-trimming-study-with-before-a",
+              "kind": "project",
+              "number": 83,
+              "title": "Project 2: A trimming study with before-and-after quality scores",
+              "topic": "A trimming study with before-and-after quality scores",
+              "published": false
+            },
+            {
+              "id": "m06-project-3-a-per-user-monthly-cost-estima",
+              "kind": "project",
+              "number": 84,
+              "title": "Project 3: A per-user monthly cost estimate with assumptions stated",
+              "topic": "A per-user monthly cost estimate with assumptions stated",
+              "published": false
+            },
+            {
+              "id": "m06-review",
+              "kind": "review",
+              "title": "Module 6 review",
+              "topic": "Check what you learned in Module 6",
+              "published": false
+            },
+            {
+              "id": "m06-interview",
+              "kind": "interview",
+              "title": "Module 6 interview questions",
+              "topic": "Interview questions on beginner projects",
+              "published": false
+            }
+          ],
+          "projects": [
+            "Project 1: A token and cost report for three real prompts",
+            "Project 2: A trimming study with before-and-after quality scores",
+            "Project 3: A per-user monthly cost estimate with assumptions stated"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "intermediate",
+      "name": "Level 2: Intermediate",
+      "short": "Intermediate",
+      "objective": "Choose models by evidence and reduce cost with the main levers.",
+      "completion": [
+        "Match model tiers to task types",
+        "Run a model-selection test and read its cost-quality results",
+        "Use caching and batching to cut cost",
+        "Manage history and context cost",
+        "Set budgets and limits in code"
+      ],
+      "modules": [
+        {
+          "id": "m07",
+          "number": 7,
+          "title": "Model tiers and what they are for",
+          "summary": "Model tiers and what they are for.",
+          "topicCount": 5,
+          "projectCount": 0,
+          "plannedLessons": 5,
+          "items": [
+            {
+              "id": "m07-overview",
+              "kind": "overview",
+              "title": "Module 7: Model tiers and what they are for",
+              "topic": "Model tiers and what they are for.",
+              "published": false
+            },
+            {
+              "id": "m07-small-mid-size-large-and-reasoning-model",
+              "kind": "lesson",
+              "number": 25,
+              "title": "Small, mid-size, large and reasoning models",
+              "topic": "Model tiers and what they are for",
+              "published": false
+            },
+            {
+              "id": "m07-specialized-and-fine-tuned-models",
+              "kind": "lesson",
+              "number": 26,
+              "title": "Specialized and fine-tuned models",
+              "topic": "Model tiers and what they are for",
+              "published": false
+            },
+            {
+              "id": "m07-open-weight-and-hosted-choices",
+              "kind": "lesson",
+              "number": 27,
+              "title": "Open-weight and hosted choices",
+              "topic": "Model tiers and what they are for",
+              "published": false
+            },
+            {
+              "id": "m07-latency-context-length-and-modality-as-s",
+              "kind": "lesson",
+              "number": 28,
+              "title": "Latency, context length and modality as selection factors",
+              "topic": "Model tiers and what they are for",
+              "published": false
+            },
+            {
+              "id": "m07-what-changes-when-models-are-updated",
+              "kind": "lesson",
+              "number": 29,
+              "title": "What changes when models are updated",
+              "topic": "Model tiers and what they are for",
+              "published": false
+            },
+            {
+              "id": "m07-review",
+              "kind": "review",
+              "title": "Module 7 review",
+              "topic": "Check what you learned in Module 7",
+              "published": false
+            },
+            {
+              "id": "m07-interview",
+              "kind": "interview",
+              "title": "Module 7 interview questions",
+              "topic": "Interview questions on model tiers and what they are for",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m08",
+          "number": 8,
+          "title": "Matching tasks to models",
+          "summary": "Matching tasks to models.",
+          "topicCount": 8,
+          "projectCount": 0,
+          "plannedLessons": 8,
+          "items": [
+            {
+              "id": "m08-overview",
+              "kind": "overview",
+              "title": "Module 8: Matching tasks to models",
+              "topic": "Matching tasks to models.",
+              "published": false
+            },
+            {
+              "id": "m08-classification-and-routing",
+              "kind": "lesson",
+              "number": 30,
+              "title": "Classification and routing",
+              "topic": "Matching tasks to models",
+              "published": false
+            },
+            {
+              "id": "m08-extraction-and-formatting",
+              "kind": "lesson",
+              "number": 31,
+              "title": "Extraction and formatting",
+              "topic": "Matching tasks to models",
+              "published": false
+            },
+            {
+              "id": "m08-summarization-and-rewriting",
+              "kind": "lesson",
+              "number": 32,
+              "title": "Summarization and rewriting",
+              "topic": "Matching tasks to models",
+              "published": false
+            },
+            {
+              "id": "m08-drafting-and-creative-work",
+              "kind": "lesson",
+              "number": 33,
+              "title": "Drafting and creative work",
+              "topic": "Matching tasks to models",
+              "published": false
+            },
+            {
+              "id": "m08-reasoning-and-planning",
+              "kind": "lesson",
+              "number": 34,
+              "title": "Reasoning and planning",
+              "topic": "Matching tasks to models",
+              "published": false
+            },
+            {
+              "id": "m08-code-and-data-tasks",
+              "kind": "lesson",
+              "number": 35,
+              "title": "Code and data tasks",
+              "topic": "Matching tasks to models",
+              "published": false
+            },
+            {
+              "id": "m08-vision-and-audio-tasks",
+              "kind": "lesson",
+              "number": 36,
+              "title": "Vision and audio tasks",
+              "topic": "Matching tasks to models",
+              "published": false
+            },
+            {
+              "id": "m08-a-starting-guess-then-a-test",
+              "kind": "lesson",
+              "number": 37,
+              "title": "A starting guess, then a test",
+              "topic": "Matching tasks to models",
+              "published": false
+            },
+            {
+              "id": "m08-review",
+              "kind": "review",
+              "title": "Module 8 review",
+              "topic": "Check what you learned in Module 8",
+              "published": false
+            },
+            {
+              "id": "m08-interview",
+              "kind": "interview",
+              "title": "Module 8 interview questions",
+              "topic": "Interview questions on matching tasks to models",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m09",
+          "number": 9,
+          "title": "The model-selection test",
+          "summary": "The model-selection test.",
+          "topicCount": 6,
+          "projectCount": 0,
+          "plannedLessons": 6,
+          "items": [
+            {
+              "id": "m09-overview",
+              "kind": "overview",
+              "title": "Module 9: The model-selection test",
+              "topic": "The model-selection test.",
+              "published": false
+            },
+            {
+              "id": "m09-defining-the-task-and-a-test-set-using-f",
+              "kind": "lesson",
+              "number": 38,
+              "title": "Defining the task and a test set (using F13)",
+              "topic": "The model-selection test",
+              "published": false
+            },
+            {
+              "id": "m09-running-the-same-set-on-several-models",
+              "kind": "lesson",
+              "number": 39,
+              "title": "Running the same set on several models",
+              "topic": "The model-selection test",
+              "published": false
+            },
+            {
+              "id": "m09-measuring-quality-cost-latency-and-failu",
+              "kind": "lesson",
+              "number": 40,
+              "title": "Measuring quality, cost, latency and failure rate",
+              "topic": "The model-selection test",
+              "published": false
+            },
+            {
+              "id": "m09-cost-quality-charts-and-the-efficient-fr",
+              "kind": "lesson",
+              "number": 41,
+              "title": "Cost-quality charts and the efficient frontier",
+              "topic": "The model-selection test",
+              "published": false
+            },
+            {
+              "id": "m09-deciding-with-a-threshold",
+              "kind": "lesson",
+              "number": 42,
+              "title": "Deciding with a threshold",
+              "topic": "The model-selection test",
+              "published": false
+            },
+            {
+              "id": "m09-recording-the-decision-and-its-assumptio",
+              "kind": "lesson",
+              "number": 43,
+              "title": "Recording the decision and its assumptions",
+              "topic": "The model-selection test",
+              "published": false
+            },
+            {
+              "id": "m09-review",
+              "kind": "review",
+              "title": "Module 9 review",
+              "topic": "Check what you learned in Module 9",
+              "published": false
+            },
+            {
+              "id": "m09-interview",
+              "kind": "interview",
+              "title": "Module 9 interview questions",
+              "topic": "Interview questions on the model-selection test",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m10",
+          "number": 10,
+          "title": "Caching and batching",
+          "summary": "Caching and batching.",
+          "topicCount": 5,
+          "projectCount": 0,
+          "plannedLessons": 5,
+          "items": [
+            {
+              "id": "m10-overview",
+              "kind": "overview",
+              "title": "Module 10: Caching and batching",
+              "topic": "Caching and batching.",
+              "published": false
+            },
+            {
+              "id": "m10-prompt-prefix-caching-what-it-needs-and",
+              "kind": "lesson",
+              "number": 44,
+              "title": "Prompt prefix caching: what it needs and saves",
+              "topic": "Caching and batching",
+              "published": false
+            },
+            {
+              "id": "m10-response-caching-and-its-risks",
+              "kind": "lesson",
+              "number": 45,
+              "title": "Response caching and its risks",
+              "topic": "Caching and batching",
+              "published": false
+            },
+            {
+              "id": "m10-batch-processing-for-non-urgent-work",
+              "kind": "lesson",
+              "number": 46,
+              "title": "Batch processing for non-urgent work",
+              "topic": "Caching and batching",
+              "published": false
+            },
+            {
+              "id": "m10-designing-prompts-for-cache-hits",
+              "kind": "lesson",
+              "number": 47,
+              "title": "Designing prompts for cache hits",
+              "topic": "Caching and batching",
+              "published": false
+            },
+            {
+              "id": "m10-measuring-savings",
+              "kind": "lesson",
+              "number": 48,
+              "title": "Measuring savings",
+              "topic": "Caching and batching",
+              "published": false
+            },
+            {
+              "id": "m10-review",
+              "kind": "review",
+              "title": "Module 10 review",
+              "topic": "Check what you learned in Module 10",
+              "published": false
+            },
+            {
+              "id": "m10-interview",
+              "kind": "interview",
+              "title": "Module 10 interview questions",
+              "topic": "Interview questions on caching and batching",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m11",
+          "number": 11,
+          "title": "Managing history and context cost",
+          "summary": "Managing history and context cost.",
+          "topicCount": 4,
+          "projectCount": 0,
+          "plannedLessons": 4,
+          "items": [
+            {
+              "id": "m11-overview",
+              "kind": "overview",
+              "title": "Module 11: Managing history and context cost",
+              "topic": "Managing history and context cost.",
+              "published": false
+            },
+            {
+              "id": "m11-history-strategies-window-summary-select",
+              "kind": "lesson",
+              "number": 49,
+              "title": "History strategies: window, summary, selective",
+              "topic": "Managing history and context cost",
+              "published": false
+            },
+            {
+              "id": "m11-retrieval-instead-of-long-context",
+              "kind": "lesson",
+              "number": 50,
+              "title": "Retrieval instead of long context",
+              "topic": "Managing history and context cost",
+              "published": false
+            },
+            {
+              "id": "m11-costing-long-conversations",
+              "kind": "lesson",
+              "number": 51,
+              "title": "Costing long conversations",
+              "topic": "Managing history and context cost",
+              "published": false
+            },
+            {
+              "id": "m11-limits-per-user-and-per-session",
+              "kind": "lesson",
+              "number": 52,
+              "title": "Limits per user and per session",
+              "topic": "Managing history and context cost",
+              "published": false
+            },
+            {
+              "id": "m11-review",
+              "kind": "review",
+              "title": "Module 11 review",
+              "topic": "Check what you learned in Module 11",
+              "published": false
+            },
+            {
+              "id": "m11-interview",
+              "kind": "interview",
+              "title": "Module 11 interview questions",
+              "topic": "Interview questions on managing history and context cost",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m12",
+          "number": 12,
+          "title": "Budgets and limits in code",
+          "summary": "Budgets and limits in code.",
+          "topicCount": 4,
+          "projectCount": 0,
+          "plannedLessons": 4,
+          "items": [
+            {
+              "id": "m12-overview",
+              "kind": "overview",
+              "title": "Module 12: Budgets and limits in code",
+              "topic": "Budgets and limits in code.",
+              "published": false
+            },
+            {
+              "id": "m12-a-token-budget-manager",
+              "kind": "lesson",
+              "number": 53,
+              "title": "A token budget manager",
+              "topic": "Budgets and limits in code",
+              "published": false
+            },
+            {
+              "id": "m12-per-request-per-user-and-per-feature-lim",
+              "kind": "lesson",
+              "number": 54,
+              "title": "Per-request, per-user and per-feature limits",
+              "topic": "Budgets and limits in code",
+              "published": false
+            },
+            {
+              "id": "m12-graceful-behaviour-at-a-limit",
+              "kind": "lesson",
+              "number": 55,
+              "title": "Graceful behaviour at a limit",
+              "topic": "Budgets and limits in code",
+              "published": false
+            },
+            {
+              "id": "m12-alerts-and-reports",
+              "kind": "lesson",
+              "number": 56,
+              "title": "Alerts and reports",
+              "topic": "Budgets and limits in code",
+              "published": false
+            },
+            {
+              "id": "m12-review",
+              "kind": "review",
+              "title": "Module 12 review",
+              "topic": "Check what you learned in Module 12",
+              "published": false
+            },
+            {
+              "id": "m12-interview",
+              "kind": "interview",
+              "title": "Module 12 interview questions",
+              "topic": "Interview questions on budgets and limits in code",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m13",
+          "number": 13,
+          "title": "Intermediate projects",
+          "summary": "Intermediate projects.",
+          "topicCount": 0,
+          "projectCount": 3,
+          "plannedLessons": 0,
+          "items": [
+            {
+              "id": "m13-overview",
+              "kind": "overview",
+              "title": "Module 13: Intermediate projects",
+              "topic": "Intermediate projects.",
+              "published": false
+            },
+            {
+              "id": "m13-project-4-a-model-selection-study-on-two",
+              "kind": "project",
+              "number": 85,
+              "title": "Project 4: A model-selection study on two tasks with a cost-quality chart",
+              "topic": "A model-selection study on two tasks with a cost-quality chart",
+              "published": false
+            },
+            {
+              "id": "m13-project-5-a-caching-and-batching-plan-wi",
+              "kind": "project",
+              "number": 86,
+              "title": "Project 5: A caching and batching plan with measured savings",
+              "topic": "A caching and batching plan with measured savings",
+              "published": false
+            },
+            {
+              "id": "m13-project-6-a-budget-manager-with-tests",
+              "kind": "project",
+              "number": 87,
+              "title": "Project 6: A budget manager with tests",
+              "topic": "A budget manager with tests",
+              "published": false
+            },
+            {
+              "id": "m13-review",
+              "kind": "review",
+              "title": "Module 13 review",
+              "topic": "Check what you learned in Module 13",
+              "published": false
+            },
+            {
+              "id": "m13-interview",
+              "kind": "interview",
+              "title": "Module 13 interview questions",
+              "topic": "Interview questions on intermediate projects",
+              "published": false
+            }
+          ],
+          "projects": [
+            "Project 4: A model-selection study on two tasks with a cost-quality chart",
+            "Project 5: A caching and batching plan with measured savings",
+            "Project 6: A budget manager with tests"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "advanced",
+      "name": "Level 3: Advanced",
+      "short": "Advanced",
+      "objective": "Optimize latency and cost at scale and keep choices current.",
+      "completion": [
+        "Design routing and cascades and measure their savings",
+        "Reduce latency with streaming, parallelism and smaller models",
+        "Cost a feature at scale and set budgets",
+        "Re-check model choices as models change"
+      ],
+      "modules": [
+        {
+          "id": "m14",
+          "number": 14,
+          "title": "Routing and cascades",
+          "summary": "Routing and cascades.",
+          "topicCount": 6,
+          "projectCount": 0,
+          "plannedLessons": 6,
+          "items": [
+            {
+              "id": "m14-overview",
+              "kind": "overview",
+              "title": "Module 14: Routing and cascades",
+              "topic": "Routing and cascades.",
+              "published": false
+            },
+            {
+              "id": "m14-why-one-model-is-rarely-right-for-every",
+              "kind": "lesson",
+              "number": 57,
+              "title": "Why one model is rarely right for every request",
+              "topic": "Routing and cascades",
+              "published": false
+            },
+            {
+              "id": "m14-rule-based-routing",
+              "kind": "lesson",
+              "number": 58,
+              "title": "Rule-based routing",
+              "topic": "Routing and cascades",
+              "published": false
+            },
+            {
+              "id": "m14-classifier-based-routing",
+              "kind": "lesson",
+              "number": 59,
+              "title": "Classifier-based routing",
+              "topic": "Routing and cascades",
+              "published": false
+            },
+            {
+              "id": "m14-cascades-cheap-first-escalate-on-low-con",
+              "kind": "lesson",
+              "number": 60,
+              "title": "Cascades: cheap first, escalate on low confidence",
+              "topic": "Routing and cascades",
+              "published": false
+            },
+            {
+              "id": "m14-measuring-a-router-s-savings-and-its-err",
+              "kind": "lesson",
+              "number": 61,
+              "title": "Measuring a router's savings and its error cost",
+              "topic": "Routing and cascades",
+              "published": false
+            },
+            {
+              "id": "m14-fallbacks-for-outages",
+              "kind": "lesson",
+              "number": 62,
+              "title": "Fallbacks for outages",
+              "topic": "Routing and cascades",
+              "published": false
+            },
+            {
+              "id": "m14-review",
+              "kind": "review",
+              "title": "Module 14 review",
+              "topic": "Check what you learned in Module 14",
+              "published": false
+            },
+            {
+              "id": "m14-interview",
+              "kind": "interview",
+              "title": "Module 14 interview questions",
+              "topic": "Interview questions on routing and cascades",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m15",
+          "number": 15,
+          "title": "Latency",
+          "summary": "Latency.",
+          "topicCount": 5,
+          "projectCount": 0,
+          "plannedLessons": 5,
+          "items": [
+            {
+              "id": "m15-overview",
+              "kind": "overview",
+              "title": "Module 15: Latency",
+              "topic": "Latency.",
+              "published": false
+            },
+            {
+              "id": "m15-latency-in-parts-queue-prefill-decode-ne",
+              "kind": "lesson",
+              "number": 63,
+              "title": "Latency in parts: queue, prefill, decode, network",
+              "topic": "Latency",
+              "published": false
+            },
+            {
+              "id": "m15-streaming-for-perceived-speed",
+              "kind": "lesson",
+              "number": 64,
+              "title": "Streaming for perceived speed",
+              "topic": "Latency",
+              "published": false
+            },
+            {
+              "id": "m15-parallel-calls-and-speculative-work",
+              "kind": "lesson",
+              "number": 65,
+              "title": "Parallel calls and speculative work",
+              "topic": "Latency",
+              "published": false
+            },
+            {
+              "id": "m15-smaller-models-and-shorter-outputs",
+              "kind": "lesson",
+              "number": 66,
+              "title": "Smaller models and shorter outputs",
+              "topic": "Latency",
+              "published": false
+            },
+            {
+              "id": "m15-latency-budgets-by-feature",
+              "kind": "lesson",
+              "number": 67,
+              "title": "Latency budgets by feature",
+              "topic": "Latency",
+              "published": false
+            },
+            {
+              "id": "m15-review",
+              "kind": "review",
+              "title": "Module 15 review",
+              "topic": "Check what you learned in Module 15",
+              "published": false
+            },
+            {
+              "id": "m15-interview",
+              "kind": "interview",
+              "title": "Module 15 interview questions",
+              "topic": "Interview questions on latency",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m16",
+          "number": 16,
+          "title": "Throughput, batching and serving concepts",
+          "summary": "Throughput, batching and serving concepts.",
+          "topicCount": 5,
+          "projectCount": 0,
+          "plannedLessons": 5,
+          "items": [
+            {
+              "id": "m16-overview",
+              "kind": "overview",
+              "title": "Module 16: Throughput, batching and serving concepts",
+              "topic": "Throughput, batching and serving concepts.",
+              "published": false
+            },
+            {
+              "id": "m16-throughput-versus-latency",
+              "kind": "lesson",
+              "number": 68,
+              "title": "Throughput versus latency",
+              "topic": "Throughput, batching and serving concepts",
+              "published": false
+            },
+            {
+              "id": "m16-batching-and-concurrency",
+              "kind": "lesson",
+              "number": 69,
+              "title": "Batching and concurrency",
+              "topic": "Throughput, batching and serving concepts",
+              "published": false
+            },
+            {
+              "id": "m16-quantization-and-smaller-models-as-optio",
+              "kind": "lesson",
+              "number": 70,
+              "title": "Quantization and smaller models, as options (not how-to)",
+              "topic": "Throughput, batching and serving concepts",
+              "published": false
+            },
+            {
+              "id": "m16-hosted-versus-self-hosted-a-cost-and-con",
+              "kind": "lesson",
+              "number": 71,
+              "title": "Hosted versus self-hosted: a cost and control view",
+              "topic": "Throughput, batching and serving concepts",
+              "published": false
+            },
+            {
+              "id": "m16-capacity-planning-basics",
+              "kind": "lesson",
+              "number": 72,
+              "title": "Capacity planning basics",
+              "topic": "Throughput, batching and serving concepts",
+              "published": false
+            },
+            {
+              "id": "m16-review",
+              "kind": "review",
+              "title": "Module 16 review",
+              "topic": "Check what you learned in Module 16",
+              "published": false
+            },
+            {
+              "id": "m16-interview",
+              "kind": "interview",
+              "title": "Module 16 interview questions",
+              "topic": "Interview questions on throughput, batching and serving concepts",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m17",
+          "number": 17,
+          "title": "Cost at scale",
+          "summary": "Cost at scale.",
+          "topicCount": 5,
+          "projectCount": 0,
+          "plannedLessons": 5,
+          "items": [
+            {
+              "id": "m17-overview",
+              "kind": "overview",
+              "title": "Module 17: Cost at scale",
+              "topic": "Cost at scale.",
+              "published": false
+            },
+            {
+              "id": "m17-cost-models-for-a-feature-at-ten-times-t",
+              "kind": "lesson",
+              "number": 73,
+              "title": "Cost models for a feature at ten times the traffic",
+              "topic": "Cost at scale",
+              "published": false
+            },
+            {
+              "id": "m17-unit-economics-cost-per-task-against-val",
+              "kind": "lesson",
+              "number": 74,
+              "title": "Unit economics: cost per task against value per task",
+              "topic": "Cost at scale",
+              "published": false
+            },
+            {
+              "id": "m17-budgets-forecasts-and-alerts",
+              "kind": "lesson",
+              "number": 75,
+              "title": "Budgets, forecasts and alerts",
+              "topic": "Cost at scale",
+              "published": false
+            },
+            {
+              "id": "m17-cost-attribution-with-f15",
+              "kind": "lesson",
+              "number": 76,
+              "title": "Cost attribution (with F15)",
+              "topic": "Cost at scale",
+              "published": false
+            },
+            {
+              "id": "m17-when-optimization-is-not-worth-the-effor",
+              "kind": "lesson",
+              "number": 77,
+              "title": "When optimization is not worth the effort",
+              "topic": "Cost at scale",
+              "published": false
+            },
+            {
+              "id": "m17-review",
+              "kind": "review",
+              "title": "Module 17 review",
+              "topic": "Check what you learned in Module 17",
+              "published": false
+            },
+            {
+              "id": "m17-interview",
+              "kind": "interview",
+              "title": "Module 17 interview questions",
+              "topic": "Interview questions on cost at scale",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m18",
+          "number": 18,
+          "title": "Keeping choices current",
+          "summary": "Keeping choices current.",
+          "topicCount": 4,
+          "projectCount": 0,
+          "plannedLessons": 4,
+          "items": [
+            {
+              "id": "m18-overview",
+              "kind": "overview",
+              "title": "Module 18: Keeping choices current",
+              "topic": "Keeping choices current.",
+              "published": false
+            },
+            {
+              "id": "m18-re-evaluating-when-models-and-prices-cha",
+              "kind": "lesson",
+              "number": 78,
+              "title": "Re-evaluating when models and prices change",
+              "topic": "Keeping choices current",
+              "published": false
+            },
+            {
+              "id": "m18-a-repeatable-review-process",
+              "kind": "lesson",
+              "number": 79,
+              "title": "A repeatable review process",
+              "topic": "Keeping choices current",
+              "published": false
+            },
+            {
+              "id": "m18-deprecations-and-migrations",
+              "kind": "lesson",
+              "number": 80,
+              "title": "Deprecations and migrations",
+              "topic": "Keeping choices current",
+              "published": false
+            },
+            {
+              "id": "m18-avoiding-lock-in-portability-costs-and-b",
+              "kind": "lesson",
+              "number": 81,
+              "title": "Avoiding lock-in: portability costs and benefits",
+              "topic": "Keeping choices current",
+              "published": false
+            },
+            {
+              "id": "m18-review",
+              "kind": "review",
+              "title": "Module 18 review",
+              "topic": "Check what you learned in Module 18",
+              "published": false
+            },
+            {
+              "id": "m18-interview",
+              "kind": "interview",
+              "title": "Module 18 interview questions",
+              "topic": "Interview questions on keeping choices current",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m19",
+          "number": 19,
+          "title": "Advanced projects and capstone",
+          "summary": "Advanced projects and capstone.",
+          "topicCount": 0,
+          "projectCount": 3,
+          "plannedLessons": 0,
+          "items": [
+            {
+              "id": "m19-overview",
+              "kind": "overview",
+              "title": "Module 19: Advanced projects and capstone",
+              "topic": "Advanced projects and capstone.",
+              "published": false
+            },
+            {
+              "id": "m19-project-7-a-model-router-with-a-fallback",
+              "kind": "project",
+              "number": 88,
+              "title": "Project 7: A model router with a fallback and a measured saving",
+              "topic": "A model router with a fallback and a measured saving",
+              "published": false
+            },
+            {
+              "id": "m19-project-8-a-latency-analysis-and-improve",
+              "kind": "project",
+              "number": 89,
+              "title": "Project 8: A latency analysis and improvement plan for a feature",
+              "topic": "A latency analysis and improvement plan for a feature",
+              "published": false
+            },
+            {
+              "id": "m19-capstone-a-cost-latency-and-model-plan-f",
+              "kind": "project",
+              "number": 90,
+              "title": "Capstone: A cost, latency and model plan for an AI feature: selection test results, routing design, caching, budgets, a scale model, and a review process",
+              "topic": "A cost, latency and model plan for an AI feature: selection test results, routing design, caching, budgets, a scale model, and a review process",
+              "published": false
+            },
+            {
+              "id": "m19-review",
+              "kind": "review",
+              "title": "Module 19 review",
+              "topic": "Check what you learned in Module 19",
+              "published": false
+            },
+            {
+              "id": "m19-interview",
+              "kind": "interview",
+              "title": "Module 19 interview questions",
+              "topic": "Interview questions on advanced projects and capstone",
+              "published": false
+            }
+          ],
+          "projects": [
+            "Project 7: A model router with a fallback and a measured saving",
+            "Project 8: A latency analysis and improvement plan for a feature",
+            "Capstone: A cost, latency and model plan for an AI feature: selection test results, routing design, caching, budgets, a scale model, and a review process"
+          ]
+        }
+      ]
+    }
+  ],
+  "capstone": [
+    "A cost, latency and model plan for an AI feature: selection test results, routing design, caching, budgets, a scale model, and a review process"
+  ]
+}

@@ -152,10 +152,22 @@ Track 8 courses have few prerequisites (mostly "can program"), so they can be pu
 phases if there is demand. Path D (frontend to full-stack) depends on the Track 7 courses here, so that path
 is only fully followable once they are Published.
 
+### Phase 9: AI role tracks
+
+| Course | ID | Status |
+| --- | --- | --- |
+| AI for Full Stack and Backend Engineers | T9-01 | In progress (roadmap) |
+| AI for Data Analysts | T9-02 | In progress (roadmap) |
+| AI for Data Engineers | T9-03 | In progress (roadmap) |
+| AI for Data Scientists | T9-04 | In progress (roadmap) |
+
+Phase gate: a learner who has finished the Foundation can finish one track's capstone for their role. The four
+tracks publish one at a time. The recommended first is T9-01.
+
 ## Check: every catalogue course has exactly one phase
 
-All 70 active catalogue courses appear in exactly one phase (T1-02 is retired and is in none): Phase 1 has 5, Phase 2 has 9, Phase 3 has 11,
-Phase 4 has 5, Phase 5 has 11, Phase 6 has 8, Phase 7 has 8 and Phase 8 has 13. Phase 4 lists five items and five courses.
+All 74 active catalogue courses appear in exactly one phase (T1-02 is retired and is in none): Phase 1 has 5, Phase 2 has 9, Phase 3 has 11,
+Phase 4 has 5, Phase 5 has 11, Phase 6 has 8, Phase 7 has 8, Phase 8 has 13 and Phase 9 has 4. Phase 4 lists five items and five courses.
 Update these counts when a course is added.
 
 ## Open decisions

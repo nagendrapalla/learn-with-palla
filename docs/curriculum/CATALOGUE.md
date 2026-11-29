@@ -1,6 +1,6 @@
 # Master course catalogue
 
-Eight tracks, 70 courses. The IDs go up to 71, because T1-02 is retired and its ID is kept (IDs are never reused). Each course has an ID, the levels it covers (B = Beginner, I = Intermediate,
+Nine tracks, 74 courses. The IDs go up to 75, because T1-02 is retired and its ID is kept (IDs are never reused). Each course has an ID, the levels it covers (B = Beginner, I = Intermediate,
 A = Advanced), its status (see the vocabulary in [README.md](README.md)), and a one-sentence scope.
 Prerequisites are in [PREREQUISITES.md](PREREQUISITES.md); the order of publishing is in
 [PUBLISHING_ROADMAP.md](PUBLISHING_ROADMAP.md).
@@ -68,28 +68,28 @@ projects. "B–A" means the course has modules at all three levels.
 
 | ID | Course | Levels | Status | Scope |
 | --- | --- | --- | --- | --- |
-| T5-01 | Generative AI and LLM Fundamentals | B–I | Planned | The map of AI, ML, deep learning, generative AI and LLMs; how models learn; using them well; the landscape; judging claims; AI in organizations. Foundation subject F01 of the Learn AI in 2027 program. Outline: `docs/learn-ai-2027/courses/F01-genai-llm-fundamentals.md` |
-| T5-02 | Large Language Models: Transformers, Tokens, Embeddings and Inference | B–A | Planned | How an LLM works from text to tokens to vectors to attention to output: training, inference, context, model families and hardware limits. Application building is T5-14. F02 |
+| T5-01 | Generative AI and LLM Fundamentals | B–I | In progress (roadmap) | The map of AI, ML, deep learning, generative AI and LLMs; how models learn; using them well; the landscape; judging claims; AI in organizations. Foundation subject F01 of the Learn AI in 2027 program. Outline: `docs/learn-ai-2027/courses/F01-genai-llm-fundamentals.md` |
+| T5-02 | Large Language Models: Transformers, Tokens, Embeddings and Inference | B–A | In progress (roadmap) | How an LLM works from text to tokens to vectors to attention to output: training, inference, context, model families and hardware limits. Application building is T5-14. F02 |
 | T5-03 | Prompt Engineering | B–A | In progress | Prompt design from the first prompt to engineered prompts: structured output, chains, testing and versioning, portability and safe prompts. 19 modules and 86 lessons, outline in `docs/prompt-engineering/OUTLINE.md`. Level 1 opens first. F03 |
-| T5-04 | RAG and Knowledge Engineering | B–A | Planned | Grounding model answers in external knowledge: chunking, embeddings, retrieval, ranking, grounding, knowledge modelling, access control and evaluation. F06 |
-| T5-05 | Tool Engineering, Function Calling and MCP | B–A | Planned | Designing tools a model uses reliably, the function-calling pattern, and the Model Context Protocol: clients, servers, primitives, authorization, evaluation and governance. F07 |
-| T5-06 | AI Agents and Multi-Agent Systems | I–A | Planned | Building agents: the loop, tool use, planning, state, stopping, failure handling and evaluation, then multi-agent patterns, delegation, isolation and failure. T6-04 stays as the architect-level follow-on. F10 |
-| T5-07 | Harness Engineering | A | Planned | The runtime around an agent: the execution loop, sandboxed tools, permissions, state and resume, budgets, tracing and replay, testing with scripted models. F11 |
-| T5-08 | Evaluation Engineering | B–A | Planned | Measuring AI systems: success criteria, test sets, graders, model-as-judge, component and agent evaluation, statistics, CI gates, evaluation data and red-team evaluation. Production monitoring is T5-15. F13 |
-| T5-09 | AI Security, Governance and Responsible AI | B–A | Planned | Threats to LLM and agent systems and their controls, privacy, fairness and transparency, governance frameworks, the structure of regulation and incident response. F14 |
-| T5-10 | Context Engineering | I–A | Planned | Designing what goes into the model's context window in an application: anatomy, budgets, selection, ordering, compaction, tool results, isolation, long-running tasks and testing. Memory across sessions is T5-13. F04 |
-| T5-11 | AI Workflow Orchestration | I–A | Planned | AI processes as workflows: shapes, state, durable execution, retries and idempotency, compensation, human steps, events, back-pressure and versioning. F12 |
-| T5-12 | Multimodal AI | B–A | Planned | Images, documents, audio and video with models: pipelines versus native models, multimodal retrieval, evaluation, risks and product design. F09 |
-| T5-13 | Memory Engineering | I–A | Planned | Memory as four policies (write, store, recall, forget): kinds of memory, storage designs, recall, contradiction and deletion, scopes and privacy, evaluation. F05 |
-| T5-14 | LLM Application Engineering | I–A | Planned | Building dependable applications around a model: calling APIs, streaming, errors and retries, validation, fallbacks, provider portability, patterns, state and testing. F08 |
-| T5-15 | LLMOps and AI Observability | I–A | Planned | Operating AI in production: tracing, metrics, responsible logging, online evaluation, versioning and staged release, drift, alerting, and turning failures into tests. F15 |
-| T5-16 | Model Selection, Cost and Performance Optimization | B–A | Planned | Token management, pricing formulas and cost per task, trimming and caching, matching models to tasks by measurement, routing and cascades, latency and cost at scale. F16 |
+| T5-04 | RAG and Knowledge Engineering | B–A | In progress (roadmap) | Grounding model answers in external knowledge: chunking, embeddings, retrieval, ranking, grounding, knowledge modelling, access control and evaluation. F06 |
+| T5-05 | Tool Engineering, Function Calling and MCP | B–A | In progress (roadmap) | Designing tools a model uses reliably, the function-calling pattern, and the Model Context Protocol: clients, servers, primitives, authorization, evaluation and governance. F07 |
+| T5-06 | AI Agents and Multi-Agent Systems | I–A | In progress (roadmap) | Building agents: the loop, tool use, planning, state, stopping, failure handling and evaluation, then multi-agent patterns, delegation, isolation and failure. T6-04 stays as the architect-level follow-on. F10 |
+| T5-07 | Harness Engineering | A | In progress (roadmap) | The runtime around an agent: the execution loop, sandboxed tools, permissions, state and resume, budgets, tracing and replay, testing with scripted models. F11 |
+| T5-08 | Evaluation Engineering | B–A | In progress (roadmap) | Measuring AI systems: success criteria, test sets, graders, model-as-judge, component and agent evaluation, statistics, CI gates, evaluation data and red-team evaluation. Production monitoring is T5-15. F13 |
+| T5-09 | AI Security, Governance and Responsible AI | B–A | In progress (roadmap) | Threats to LLM and agent systems and their controls, privacy, fairness and transparency, governance frameworks, the structure of regulation and incident response. F14 |
+| T5-10 | Context Engineering | I–A | In progress (roadmap) | Designing what goes into the model's context window in an application: anatomy, budgets, selection, ordering, compaction, tool results, isolation, long-running tasks and testing. Memory across sessions is T5-13. F04 |
+| T5-11 | AI Workflow Orchestration | I–A | In progress (roadmap) | AI processes as workflows: shapes, state, durable execution, retries and idempotency, compensation, human steps, events, back-pressure and versioning. F12 |
+| T5-12 | Multimodal AI | B–A | In progress (roadmap) | Images, documents, audio and video with models: pipelines versus native models, multimodal retrieval, evaluation, risks and product design. F09 |
+| T5-13 | Memory Engineering | I–A | In progress (roadmap) | Memory as four policies (write, store, recall, forget): kinds of memory, storage designs, recall, contradiction and deletion, scopes and privacy, evaluation. F05 |
+| T5-14 | LLM Application Engineering | I–A | In progress (roadmap) | Building dependable applications around a model: calling APIs, streaming, errors and retries, validation, fallbacks, provider portability, patterns, state and testing. F08 |
+| T5-15 | LLMOps and AI Observability | I–A | In progress (roadmap) | Operating AI in production: tracing, metrics, responsible logging, online evaluation, versioning and staged release, drift, alerting, and turning failures into tests. F15 |
+| T5-16 | Model Selection, Cost and Performance Optimization | B–A | In progress (roadmap) | Token management, pricing formulas and cost per task, trimming and caching, matching models to tasks by measurement, routing and cascades, latency and cost at scale. F16 |
 
 ## Track 6: AI Architecture and Engineering
 
 | ID | Course | Levels | Status | Scope |
 | --- | --- | --- | --- | --- |
-| T6-01 | Architecting AI Systems | I–A | Planned | The end-to-end architecture of an AI-powered application and where the model sits in it |
+| T6-01 | Architecting AI Systems | I–A | In progress (roadmap) | The end-to-end architecture of an AI-powered application and where the model sits in it |
 | T6-02 | Enterprise AI Architecture | A | Planned | AI in an organization: platforms, data, integration with existing systems, governance and cost |
 | T6-03 | Agentic AI Architecture | A | Planned | Architectures for systems of autonomous or semi-autonomous agents and the decisions that shape them |
 | T6-04 | Multi-Agent Systems | A | Planned | Several agents working together: coordination, communication, delegation and failure modes |
@@ -120,6 +120,19 @@ projects. "B–A" means the course has modules at all three levels.
 | T8-05 | Application Security | I–A | Planned | Finding and preventing vulnerabilities in application code and its deployment |
 | T8-06 | Performance Engineering | I–A | Planned | Measuring, profiling and improving performance of running systems |
 | T8-07 | Technical Leadership for Engineers | I–A | Planned | Leading technical work without necessarily managing people: influence, decisions, communication and mentoring |
+
+## Track 9: AI Role Tracks
+
+The Learn AI in 2027 program (`docs/learn-ai-2027/`): after the Foundation (Tracks 5 and T6-01), each learner takes
+one track for their profession. A role track teaches only the additional depth for that role and cites Foundation
+courses by ID. It never reproduces them.
+
+| ID | Course | Levels | Status | Scope |
+| --- | --- | --- | --- | --- |
+| T9-01 | AI for Full Stack and Backend Engineers | I–A | In progress (roadmap) | Model clients in Python, Spring Boot and Node.js, AI APIs and streaming, backend integration patterns, vector and hybrid search in PostgreSQL, conversation state, production RAG, agent execution, secure tools, testing and release, and coding agents. 11 modules and a capstone |
+| T9-02 | AI for Data Analysts | I–A | In progress (roadmap) | AI-assisted SQL, text-to-SQL systems, AI-powered BI, conversational analytics, AI-assisted statistics, automated reporting, semantic layers, data storytelling and validating AI-generated results. 9 modules and a capstone |
+| T9-03 | AI for Data Engineers | I–A | In progress (roadmap) | AI-ready data platforms, pipelines, document ingestion, embedding pipelines, vector and hybrid search infrastructure, RAG data pipelines, data quality, governance and lineage, streaming, and scale. 11 modules and a capstone |
+| T9-04 | AI for Data Scientists | I–A | In progress (roadmap) | Mathematics and statistics for AI, classical ML, features and model selection, deep learning, NLP and transformers, fine-tuning, parameter-efficient methods, evaluation, generative models, MLOps, explainability and fairness. 11 modules and a capstone |
 
 ## Keeping similar courses apart
 

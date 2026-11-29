@@ -134,6 +134,611 @@
         "versionAnswer": "None in particular. The lessons teach ideas that hold across models. Every recorded answer names the model and version that produced it, and anything specific to one provider is in its own short lesson.",
         "readyNote": "Level 1 opens first. Later levels open as they are finished."
       }
+    },
+    {
+      "slug": "generative-ai-fundamentals",
+      "path": "/generative-ai-fundamentals",
+      "number": "06",
+      "kind": "leveled",
+      "title": "Generative AI and LLM Fundamentals",
+      "shortTitle": "Generative AI",
+      "category": "AI",
+      "author": "Nagendra Palla",
+      "description": "Learn what AI, machine learning, generative AI and LLMs are, how they learn, and how to use them with good judgment, starting from zero.",
+      "seoDescription": "Learn generative AI and LLM fundamentals from zero: how models learn, what they can and cannot do, and how to use them well. A free course.",
+      "lede": "The map of modern AI, and how to use it with good judgment.",
+      "keywords": "generative ai and llm fundamentals, ai course, free",
+      "tags": [
+        "Beginner to Intermediate",
+        "Vendor-neutral",
+        "Free"
+      ],
+      "status": "soon",
+      "faqSet": "ai",
+      "setupCta": "See what you need first",
+      "runtimeCopy": {
+        "runDetail": "Nothing runs on this site. You practise with your own tools: any chat assistant, and Python on your own computer for the code lessons.",
+        "versionQuestion": "Which model or tool is it written for?",
+        "versionAnswer": "None in particular. The lessons teach ideas that hold across providers, and name the version they were checked against wherever a lesson depends on one.",
+        "readyNote": "This course is on the roadmap. It opens when its first level is ready."
+      }
+    },
+    {
+      "slug": "large-language-models",
+      "path": "/large-language-models",
+      "number": "07",
+      "kind": "leveled",
+      "title": "Large Language Models",
+      "shortTitle": "Large Language Models",
+      "category": "AI",
+      "author": "Nagendra Palla",
+      "description": "Understand how an LLM works from text to tokens to attention to output: training, inference, context, model families and hardware limits.",
+      "seoDescription": "Learn how large language models work: tokens, embeddings, attention, training and inference, explained from zero. A free, vendor-neutral course.",
+      "lede": "From text to tokens to attention to answers, and why models behave as they do.",
+      "keywords": "large language models, ai course, free",
+      "tags": [
+        "Beginner to Advanced",
+        "Vendor-neutral",
+        "Free"
+      ],
+      "status": "soon",
+      "faqSet": "ai",
+      "setupCta": "See what you need first",
+      "runtimeCopy": {
+        "runDetail": "Nothing runs on this site. You practise with your own tools: any chat assistant, and Python on your own computer for the code lessons.",
+        "versionQuestion": "Which model or tool is it written for?",
+        "versionAnswer": "None in particular. The lessons teach ideas that hold across providers, and name the version they were checked against wherever a lesson depends on one.",
+        "readyNote": "This course is on the roadmap. It opens when its first level is ready."
+      }
+    },
+    {
+      "slug": "context-engineering",
+      "path": "/context-engineering",
+      "number": "08",
+      "kind": "leveled",
+      "title": "Context Engineering",
+      "shortTitle": "Context Engineering",
+      "category": "AI",
+      "author": "Nagendra Palla",
+      "description": "Design everything that goes into a model's context window: what to include, in what order, with what budget, and kept apart from what must not mix.",
+      "seoDescription": "Learn context engineering: budget, select, order, compact and isolate what goes into an LLM's context window. A free, vendor-neutral course.",
+      "lede": "Design what the model sees: budgets, selection, compaction and isolation.",
+      "keywords": "context engineering, ai course, free",
+      "tags": [
+        "Intermediate to Advanced",
+        "Vendor-neutral",
+        "Free"
+      ],
+      "status": "soon",
+      "faqSet": "ai",
+      "setupCta": "See what you need first",
+      "runtimeCopy": {
+        "runDetail": "Nothing runs on this site. You practise with your own tools: any chat assistant, and Python on your own computer for the code lessons.",
+        "versionQuestion": "Which model or tool is it written for?",
+        "versionAnswer": "None in particular. The lessons teach ideas that hold across providers, and name the version they were checked against wherever a lesson depends on one.",
+        "readyNote": "This course is on the roadmap. It opens when its first level is ready."
+      }
+    },
+    {
+      "slug": "memory-engineering",
+      "path": "/memory-engineering",
+      "number": "09",
+      "kind": "leveled",
+      "title": "Memory Engineering",
+      "shortTitle": "Memory Engineering",
+      "category": "AI",
+      "author": "Nagendra Palla",
+      "description": "Give AI systems memory that is correct, private and affordable: what to write, store, recall and forget, for users, teams and agents.",
+      "seoDescription": "Learn memory engineering for AI: write, store, recall and forget policies, privacy and evaluation for assistants and agents. A free course.",
+      "lede": "Four policies for AI memory: write, store, recall and forget.",
+      "keywords": "memory engineering, ai course, free",
+      "tags": [
+        "Intermediate to Advanced",
+        "Vendor-neutral",
+        "Free"
+      ],
+      "status": "soon",
+      "faqSet": "ai",
+      "setupCta": "See what you need first",
+      "runtimeCopy": {
+        "runDetail": "Nothing runs on this site. You practise with your own tools: any chat assistant, and Python on your own computer for the code lessons.",
+        "versionQuestion": "Which model or tool is it written for?",
+        "versionAnswer": "None in particular. The lessons teach ideas that hold across providers, and name the version they were checked against wherever a lesson depends on one.",
+        "readyNote": "This course is on the roadmap. It opens when its first level is ready."
+      }
+    },
+    {
+      "slug": "rag-knowledge-engineering",
+      "path": "/rag-knowledge-engineering",
+      "number": "10",
+      "kind": "leveled",
+      "title": "RAG and Knowledge Engineering",
+      "shortTitle": "RAG",
+      "category": "AI",
+      "author": "Nagendra Palla",
+      "description": "Build and judge retrieval-augmented systems end to end: chunking, embeddings, search, ranking, grounded answers, knowledge modelling and evaluation.",
+      "seoDescription": "Learn RAG and knowledge engineering: chunking, hybrid search, ranking, grounded answers and evaluation, beginner to advanced. A free course.",
+      "lede": "Ground models in your own knowledge, and measure whether it works.",
+      "keywords": "rag and knowledge engineering, ai course, free",
+      "tags": [
+        "Beginner to Advanced",
+        "Vendor-neutral",
+        "Free"
+      ],
+      "status": "soon",
+      "faqSet": "ai",
+      "setupCta": "See what you need first",
+      "runtimeCopy": {
+        "runDetail": "Nothing runs on this site. You practise with your own tools: any chat assistant, and Python on your own computer for the code lessons.",
+        "versionQuestion": "Which model or tool is it written for?",
+        "versionAnswer": "None in particular. The lessons teach ideas that hold across providers, and name the version they were checked against wherever a lesson depends on one.",
+        "readyNote": "This course is on the roadmap. It opens when its first level is ready."
+      }
+    },
+    {
+      "slug": "tool-engineering-mcp",
+      "path": "/tool-engineering-mcp",
+      "number": "11",
+      "kind": "leveled",
+      "title": "Tool Engineering, Function Calling and MCP",
+      "shortTitle": "Tools and MCP",
+      "category": "AI",
+      "author": "Nagendra Palla",
+      "description": "Design tools a model uses reliably, implement function calling safely, and learn the Model Context Protocol: servers, clients, authorization and evaluation.",
+      "seoDescription": "Learn tool engineering, function calling and the Model Context Protocol (MCP): design, security and evaluation. A free, vendor-neutral course.",
+      "lede": "Give models tools they use correctly, and connect them with MCP.",
+      "keywords": "tool engineering, function calling and mcp, ai course, free",
+      "tags": [
+        "Beginner to Advanced",
+        "Vendor-neutral",
+        "Free"
+      ],
+      "status": "soon",
+      "faqSet": "ai",
+      "setupCta": "See what you need first",
+      "runtimeCopy": {
+        "runDetail": "Nothing runs on this site. You practise with your own tools: any chat assistant, and Python on your own computer for the code lessons.",
+        "versionQuestion": "Which model or tool is it written for?",
+        "versionAnswer": "None in particular. The lessons teach ideas that hold across providers, and name the version they were checked against wherever a lesson depends on one.",
+        "readyNote": "This course is on the roadmap. It opens when its first level is ready."
+      }
+    },
+    {
+      "slug": "llm-application-engineering",
+      "path": "/llm-application-engineering",
+      "number": "12",
+      "kind": "leveled",
+      "title": "LLM Application Engineering",
+      "shortTitle": "LLM Applications",
+      "category": "AI",
+      "author": "Nagendra Palla",
+      "description": "Build dependable applications around a model: API calls, streaming, errors and retries, validation, fallbacks, portability, patterns and testing.",
+      "seoDescription": "Learn LLM application engineering: streaming, retries, validation, fallbacks, provider portability and testing. A free, vendor-neutral course.",
+      "lede": "Build LLM applications that keep working when the model does not.",
+      "keywords": "llm application engineering, ai course, free",
+      "tags": [
+        "Intermediate to Advanced",
+        "Vendor-neutral",
+        "Free"
+      ],
+      "status": "soon",
+      "faqSet": "ai",
+      "setupCta": "See what you need first",
+      "runtimeCopy": {
+        "runDetail": "Nothing runs on this site. You practise with your own tools: any chat assistant, and Python on your own computer for the code lessons.",
+        "versionQuestion": "Which model or tool is it written for?",
+        "versionAnswer": "None in particular. The lessons teach ideas that hold across providers, and name the version they were checked against wherever a lesson depends on one.",
+        "readyNote": "This course is on the roadmap. It opens when its first level is ready."
+      }
+    },
+    {
+      "slug": "multimodal-ai",
+      "path": "/multimodal-ai",
+      "number": "13",
+      "kind": "leveled",
+      "title": "Multimodal AI",
+      "shortTitle": "Multimodal AI",
+      "category": "AI",
+      "author": "Nagendra Palla",
+      "description": "Work with images, documents, audio and video using AI: pipelines versus native models, multimodal retrieval, evaluation, risks and product design.",
+      "seoDescription": "Learn multimodal AI: vision, documents, audio and video with models, plus retrieval, evaluation and risk. A free, vendor-neutral course.",
+      "lede": "Images, documents, audio and video with AI, from first use to product design.",
+      "keywords": "multimodal ai, ai course, free",
+      "tags": [
+        "Beginner to Advanced",
+        "Vendor-neutral",
+        "Free"
+      ],
+      "status": "soon",
+      "faqSet": "ai",
+      "setupCta": "See what you need first",
+      "runtimeCopy": {
+        "runDetail": "Nothing runs on this site. You practise with your own tools: any chat assistant, and Python on your own computer for the code lessons.",
+        "versionQuestion": "Which model or tool is it written for?",
+        "versionAnswer": "None in particular. The lessons teach ideas that hold across providers, and name the version they were checked against wherever a lesson depends on one.",
+        "readyNote": "This course is on the roadmap. It opens when its first level is ready."
+      }
+    },
+    {
+      "slug": "ai-agents",
+      "path": "/ai-agents",
+      "number": "14",
+      "kind": "leveled",
+      "title": "AI Agents and Multi-Agent Systems",
+      "shortTitle": "AI Agents",
+      "category": "AI",
+      "author": "Nagendra Palla",
+      "description": "Design, build, evaluate and constrain AI agents and multi-agent systems, and choose the simplest structure that works.",
+      "seoDescription": "Learn to build AI agents and multi-agent systems: loops, tools, planning, failure modes, evaluation and when not to use agents. A free course.",
+      "lede": "Agents that work, and the judgment to know when a workflow is better.",
+      "keywords": "ai agents and multi-agent systems, ai course, free",
+      "tags": [
+        "Intermediate to Advanced",
+        "Vendor-neutral",
+        "Free"
+      ],
+      "status": "soon",
+      "faqSet": "ai",
+      "setupCta": "See what you need first",
+      "runtimeCopy": {
+        "runDetail": "Nothing runs on this site. You practise with your own tools: any chat assistant, and Python on your own computer for the code lessons.",
+        "versionQuestion": "Which model or tool is it written for?",
+        "versionAnswer": "None in particular. The lessons teach ideas that hold across providers, and name the version they were checked against wherever a lesson depends on one.",
+        "readyNote": "This course is on the roadmap. It opens when its first level is ready."
+      }
+    },
+    {
+      "slug": "harness-engineering",
+      "path": "/harness-engineering",
+      "number": "15",
+      "kind": "leveled",
+      "title": "Harness Engineering",
+      "shortTitle": "Harness Engineering",
+      "category": "AI",
+      "author": "Nagendra Palla",
+      "description": "Build the runtime around an agent: execution loop, sandboxed tools, permissions, state and resume, budgets, tracing and replay.",
+      "seoDescription": "Learn harness engineering for AI agents: execution loops, sandboxing, permissions, checkpoints, tracing and testing. A free course.",
+      "lede": "The runtime that lets an agent act safely, be observed and be resumed.",
+      "keywords": "harness engineering, ai course, free",
+      "tags": [
+        "Advanced",
+        "Vendor-neutral",
+        "Free"
+      ],
+      "status": "soon",
+      "faqSet": "ai",
+      "setupCta": "See what you need first",
+      "runtimeCopy": {
+        "runDetail": "Nothing runs on this site. You practise with your own tools: any chat assistant, and Python on your own computer for the code lessons.",
+        "versionQuestion": "Which model or tool is it written for?",
+        "versionAnswer": "None in particular. The lessons teach ideas that hold across providers, and name the version they were checked against wherever a lesson depends on one.",
+        "readyNote": "This course is on the roadmap. It opens when its first level is ready."
+      }
+    },
+    {
+      "slug": "ai-workflow-orchestration",
+      "path": "/ai-workflow-orchestration",
+      "number": "16",
+      "kind": "leveled",
+      "title": "AI Workflow Orchestration",
+      "shortTitle": "Workflow Orchestration",
+      "category": "AI",
+      "author": "Nagendra Palla",
+      "description": "Model AI processes as workflows that survive crashes and unreliable steps: durable execution, retries, human approval, events and versioning.",
+      "seoDescription": "Learn AI workflow orchestration: durable execution, retries, idempotency, compensation, human steps and observability. A free course.",
+      "lede": "Reliable multi-step AI processes, built to survive failure.",
+      "keywords": "ai workflow orchestration, ai course, free",
+      "tags": [
+        "Intermediate to Advanced",
+        "Vendor-neutral",
+        "Free"
+      ],
+      "status": "soon",
+      "faqSet": "ai",
+      "setupCta": "See what you need first",
+      "runtimeCopy": {
+        "runDetail": "Nothing runs on this site. You practise with your own tools: any chat assistant, and Python on your own computer for the code lessons.",
+        "versionQuestion": "Which model or tool is it written for?",
+        "versionAnswer": "None in particular. The lessons teach ideas that hold across providers, and name the version they were checked against wherever a lesson depends on one.",
+        "readyNote": "This course is on the roadmap. It opens when its first level is ready."
+      }
+    },
+    {
+      "slug": "evaluation-engineering",
+      "path": "/evaluation-engineering",
+      "number": "17",
+      "kind": "leveled",
+      "title": "Evaluation Engineering",
+      "shortTitle": "Evaluation",
+      "category": "AI",
+      "author": "Nagendra Palla",
+      "description": "Define success for AI tasks, build trustworthy test sets and graders, evaluate components and agents, and gate changes in CI.",
+      "seoDescription": "Learn AI evaluation engineering: test sets, graders, model-as-judge, agent evaluation, statistics and CI gates. A free course.",
+      "lede": "Measure AI systems properly, and catch regressions before users do.",
+      "keywords": "evaluation engineering, ai course, free",
+      "tags": [
+        "Beginner to Advanced",
+        "Vendor-neutral",
+        "Free"
+      ],
+      "status": "soon",
+      "faqSet": "ai",
+      "setupCta": "See what you need first",
+      "runtimeCopy": {
+        "runDetail": "Nothing runs on this site. You practise with your own tools: any chat assistant, and Python on your own computer for the code lessons.",
+        "versionQuestion": "Which model or tool is it written for?",
+        "versionAnswer": "None in particular. The lessons teach ideas that hold across providers, and name the version they were checked against wherever a lesson depends on one.",
+        "readyNote": "This course is on the roadmap. It opens when its first level is ready."
+      }
+    },
+    {
+      "slug": "ai-security-governance",
+      "path": "/ai-security-governance",
+      "number": "18",
+      "kind": "leveled",
+      "title": "AI Security, Governance and Responsible AI",
+      "shortTitle": "AI Security",
+      "category": "AI",
+      "author": "Nagendra Palla",
+      "description": "Threat-model AI systems, defend against prompt injection and data leaks, and set up governance, privacy, fairness and incident response.",
+      "seoDescription": "Learn AI security, governance and responsible AI: prompt injection, guardrails, red teaming, privacy, fairness and governance. A free course.",
+      "lede": "Secure AI systems and govern them responsibly.",
+      "keywords": "ai security, governance and responsible ai, ai course, free",
+      "tags": [
+        "Beginner to Advanced",
+        "Vendor-neutral",
+        "Free"
+      ],
+      "status": "soon",
+      "faqSet": "ai",
+      "setupCta": "See what you need first",
+      "runtimeCopy": {
+        "runDetail": "Nothing runs on this site. You practise with your own tools: any chat assistant, and Python on your own computer for the code lessons.",
+        "versionQuestion": "Which model or tool is it written for?",
+        "versionAnswer": "None in particular. The lessons teach ideas that hold across providers, and name the version they were checked against wherever a lesson depends on one.",
+        "readyNote": "This course is on the roadmap. It opens when its first level is ready."
+      }
+    },
+    {
+      "slug": "llmops-observability",
+      "path": "/llmops-observability",
+      "number": "19",
+      "kind": "leveled",
+      "title": "LLMOps and AI Observability",
+      "shortTitle": "LLMOps",
+      "category": "AI",
+      "author": "Nagendra Palla",
+      "description": "Operate AI in production: tracing, metrics, responsible logging, online evaluation, versioned releases, drift detection and failure-to-test loops.",
+      "seoDescription": "Learn LLMOps and AI observability: tracing, metrics, drift, staged releases and turning failures into tests. A free course.",
+      "lede": "See what your AI system is doing, and improve it safely.",
+      "keywords": "llmops and ai observability, ai course, free",
+      "tags": [
+        "Intermediate to Advanced",
+        "Vendor-neutral",
+        "Free"
+      ],
+      "status": "soon",
+      "faqSet": "ai",
+      "setupCta": "See what you need first",
+      "runtimeCopy": {
+        "runDetail": "Nothing runs on this site. You practise with your own tools: any chat assistant, and Python on your own computer for the code lessons.",
+        "versionQuestion": "Which model or tool is it written for?",
+        "versionAnswer": "None in particular. The lessons teach ideas that hold across providers, and name the version they were checked against wherever a lesson depends on one.",
+        "readyNote": "This course is on the roadmap. It opens when its first level is ready."
+      }
+    },
+    {
+      "slug": "model-selection-cost",
+      "path": "/model-selection-cost",
+      "number": "20",
+      "kind": "leveled",
+      "title": "Model Selection, Cost and Performance Optimization",
+      "shortTitle": "Model Selection and Cost",
+      "category": "AI",
+      "author": "Nagendra Palla",
+      "description": "Count and cut tokens, cost a task from a pricing formula, choose the right model for each job by measurement, and route and tune for latency and cost.",
+      "seoDescription": "Learn model selection, token management and LLM cost optimization: pricing formulas, caching, routing and latency. A free course.",
+      "lede": "The right model for each task, at a cost you can explain.",
+      "keywords": "model selection, cost and performance optimization, ai course, free",
+      "tags": [
+        "Beginner to Advanced",
+        "Vendor-neutral",
+        "Free"
+      ],
+      "status": "soon",
+      "faqSet": "ai",
+      "setupCta": "See what you need first",
+      "runtimeCopy": {
+        "runDetail": "Nothing runs on this site. You practise with your own tools: any chat assistant, and Python on your own computer for the code lessons.",
+        "versionQuestion": "Which model or tool is it written for?",
+        "versionAnswer": "None in particular. The lessons teach ideas that hold across providers, and name the version they were checked against wherever a lesson depends on one.",
+        "readyNote": "This course is on the roadmap. It opens when its first level is ready."
+      }
+    },
+    {
+      "slug": "architecting-ai-systems",
+      "path": "/architecting-ai-systems",
+      "number": "21",
+      "kind": "leveled",
+      "title": "Architecting AI Systems",
+      "shortTitle": "AI Architecture",
+      "category": "AI",
+      "author": "Nagendra Palla",
+      "description": "Design complete, production-ready AI systems: diagrams, ADRs, trade-offs and quality attributes across fifteen areas, ending in an architecture package.",
+      "seoDescription": "Learn to architect AI systems: component, sequence and data-flow diagrams, ADRs and trade-offs across 15 areas. A free course.",
+      "lede": "From a business problem to a defensible AI architecture.",
+      "keywords": "architecting ai systems, ai course, free",
+      "tags": [
+        "Intermediate to Advanced",
+        "Vendor-neutral",
+        "Free"
+      ],
+      "status": "soon",
+      "faqSet": "ai",
+      "setupCta": "See what you need first",
+      "runtimeCopy": {
+        "runDetail": "Nothing runs on this site. You practise with your own tools: any chat assistant, and Python on your own computer for the code lessons.",
+        "versionQuestion": "Which model or tool is it written for?",
+        "versionAnswer": "None in particular. The lessons teach ideas that hold across providers, and name the version they were checked against wherever a lesson depends on one.",
+        "readyNote": "This course is on the roadmap. It opens when its first level is ready."
+      }
+    },
+    {
+      "slug": "ai-for-backend-engineers",
+      "path": "/ai-for-backend-engineers",
+      "number": "22",
+      "kind": "leveled",
+      "title": "AI for Full Stack and Backend Engineers",
+      "shortTitle": "AI for Backend",
+      "category": "AI",
+      "author": "Nagendra Palla",
+      "description": "Add AI to real backend services: model clients in Python, Spring Boot and Node.js, streaming APIs, vector search, production RAG, secure tools, agents, testing and release.",
+      "seoDescription": "Learn AI for backend and full stack engineers: model clients, streaming APIs, vector search, production RAG, secure tools and release. A free course.",
+      "lede": "Ship AI features inside real services: secure, tested and affordable.",
+      "keywords": "ai for full stack and backend engineers, ai course, free",
+      "tags": [
+        "Role track",
+        "Vendor-neutral",
+        "Free"
+      ],
+      "status": "soon",
+      "faqSet": "ai",
+      "setupCta": "See what you need first",
+      "runtimeCopy": {
+        "runDetail": "Nothing runs on this site. You practise with your own tools: any chat assistant, and Python on your own computer for the code lessons.",
+        "versionQuestion": "Which model or tool is it written for?",
+        "versionAnswer": "None in particular. The lessons teach ideas that hold across providers, and name the version they were checked against wherever a lesson depends on one.",
+        "readyNote": "This course is on the roadmap. It opens when its first level is ready."
+      }
+    },
+    {
+      "slug": "ai-for-data-analysts",
+      "path": "/ai-for-data-analysts",
+      "number": "23",
+      "kind": "leveled",
+      "title": "AI for Data Analysts",
+      "shortTitle": "AI for Analysts",
+      "category": "AI",
+      "author": "Nagendra Palla",
+      "description": "Use AI for SQL, natural-language analytics, BI and reporting, and learn to validate every AI-generated number before anyone relies on it.",
+      "seoDescription": "Learn AI for data analysts: AI-assisted SQL, text-to-SQL, BI, reporting and validating AI-generated results. A free course.",
+      "lede": "Use AI for analytics you can trust.",
+      "keywords": "ai for data analysts, ai course, free",
+      "tags": [
+        "Role track",
+        "Vendor-neutral",
+        "Free"
+      ],
+      "status": "soon",
+      "faqSet": "ai",
+      "setupCta": "See what you need first",
+      "runtimeCopy": {
+        "runDetail": "Nothing runs on this site. You practise with your own tools: any chat assistant, and Python on your own computer for the code lessons.",
+        "versionQuestion": "Which model or tool is it written for?",
+        "versionAnswer": "None in particular. The lessons teach ideas that hold across providers, and name the version they were checked against wherever a lesson depends on one.",
+        "readyNote": "This course is on the roadmap. It opens when its first level is ready."
+      }
+    },
+    {
+      "slug": "ai-for-data-engineers",
+      "path": "/ai-for-data-engineers",
+      "number": "24",
+      "kind": "leveled",
+      "title": "AI for Data Engineers",
+      "shortTitle": "AI for Data Engineers",
+      "category": "AI",
+      "author": "Nagendra Palla",
+      "description": "Build the data side of AI: ingestion, embedding pipelines, vector and hybrid search, RAG data pipelines, quality, lineage, streaming and scale.",
+      "seoDescription": "Learn AI for data engineers: ingestion, embedding pipelines, vector and hybrid search, lineage and scale. A free course.",
+      "lede": "The data platform behind every AI product.",
+      "keywords": "ai for data engineers, ai course, free",
+      "tags": [
+        "Role track",
+        "Vendor-neutral",
+        "Free"
+      ],
+      "status": "soon",
+      "faqSet": "ai",
+      "setupCta": "See what you need first",
+      "runtimeCopy": {
+        "runDetail": "Nothing runs on this site. You practise with your own tools: any chat assistant, and Python on your own computer for the code lessons.",
+        "versionQuestion": "Which model or tool is it written for?",
+        "versionAnswer": "None in particular. The lessons teach ideas that hold across providers, and name the version they were checked against wherever a lesson depends on one.",
+        "readyNote": "This course is on the roadmap. It opens when its first level is ready."
+      }
+    },
+    {
+      "slug": "ai-for-data-scientists",
+      "path": "/ai-for-data-scientists",
+      "number": "25",
+      "kind": "leveled",
+      "title": "AI for Data Scientists",
+      "shortTitle": "AI for Data Scientists",
+      "category": "AI",
+      "author": "Nagendra Palla",
+      "description": "From the mathematics of learning to classical ML, deep learning, transformers, fine-tuning, evaluation, MLOps and fairness.",
+      "seoDescription": "Learn AI for data scientists: maths, classical ML, deep learning, fine-tuning, evaluation, MLOps and fairness. A free course.",
+      "lede": "Train, adapt, evaluate and deploy models rigorously.",
+      "keywords": "ai for data scientists, ai course, free",
+      "tags": [
+        "Role track",
+        "Vendor-neutral",
+        "Free"
+      ],
+      "status": "soon",
+      "faqSet": "ai",
+      "setupCta": "See what you need first",
+      "runtimeCopy": {
+        "runDetail": "Nothing runs on this site. You practise with your own tools: any chat assistant, and Python on your own computer for the code lessons.",
+        "versionQuestion": "Which model or tool is it written for?",
+        "versionAnswer": "None in particular. The lessons teach ideas that hold across providers, and name the version they were checked against wherever a lesson depends on one.",
+        "readyNote": "This course is on the roadmap. It opens when its first level is ready."
+      }
     }
-  ]
+  ],
+  "faqSets": {
+    "ai": {
+      "how": [
+        [
+          "book",
+          "Read a short lesson",
+          "Plain explanations, diagrams and worked examples."
+        ],
+        [
+          "device",
+          "Practise with your own tools",
+          "{runDetail}"
+        ],
+        [
+          "target",
+          "Work through exercises",
+          "Improve a design, fix a failure or build a small system, with a way to judge your own answer."
+        ],
+        [
+          "check",
+          "Check and build",
+          "Each module ends with a review, a project and interview questions."
+        ]
+      ],
+      "faq": [
+        {
+          "q": "Do I need to know programming already?",
+          "a": "It depends on the course. Each course lists what it assumes. Where lessons contain code it is Python, or the stack the course names, and every code lesson says what it expects you to know."
+        },
+        {
+          "q": "What do I need?",
+          "a": "A computer with a browser, and an AI chat assistant or model API of your choice for practice. Lessons do not depend on one provider, and the course says which lessons need code."
+        },
+        {
+          "q": "Why is this course marked coming soon?",
+          "a": "The roadmap is public so you can see where the course is going. Each lesson is written, its examples are checked, and then it opens, a level at a time."
+        },
+        {
+          "q": "Is it free? Do I need an account?",
+          "a": "It is free and there is no account. Your progress is saved in your own browser."
+        }
+      ],
+      "howTitle": "Learn by doing, with your own tools"
+    }
+  }
 }
