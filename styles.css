@@ -1150,3 +1150,7 @@ a.tile:hover .tile-status:not(.is-done) { color: var(--accent); }
 
 /* Sidebar: module titles in the brand amber, so they stand apart from the lesson names. */
 .sidebar .week-head .week-panel-title > span { color: var(--amber-soft); }
+
+/* Sidebar: the open lesson is a lighter, see-through version of the sidebar background. */
+.sidebar .lesson-row.is-current { background: rgba(255, 255, 255, 0.09); box-shadow: none; }
+.sidebar .lesson-row.is-current:hover { background: rgba(255, 255, 255, 0.12); }
