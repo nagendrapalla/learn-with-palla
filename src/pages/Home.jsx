@@ -110,6 +110,7 @@ export default function Home() {
             <p>Take them in order. Each one builds on the last, and nothing is taught twice. The Courses page has the details of every course.</p>
           </div>
           <ol className="lp-road">
+            <li className="lp-road-start" aria-hidden="true"><span className="lp-node">0</span><b>Start here <small>KM 00</small></b></li>
             {stages.map((stage, index) => {
               const start = stages.slice(0, index).reduce((sum, item) => sum + item.steps.length, 0);
               return (
@@ -117,12 +118,12 @@ export default function Home() {
                   <span className="lp-node" aria-hidden="true">{index + 1}</span>
                   <div className="lp-road-head">
                     <h3>{stage.title}</h3>
-                    <span>{stage.steps.length} {stage.steps.length === 1 ? "course" : "courses"}</span>
+                    <span>Stage {index + 1} of {stages.length} · {stage.steps.length} {stage.steps.length === 1 ? "milestone" : "milestones"}</span>
                   </div>
                   <div className="lp-road-cards">
                     {stage.steps.map((course, position) => (
                       <div className={`lp-road-card${course.status === "live" ? " is-open" : ""}`} key={course.slug}>
-                        <b>{String(start + position + 1).padStart(2, "0")}</b>
+                        <i className="lp-cap">KM {String(start + position + 1).padStart(2, "0")}</i>
                         <strong>{course.title}</strong>
                         <span>{course.status === "live" ? "Open now" : "Coming soon"}</span>
                       </div>
@@ -131,7 +132,7 @@ export default function Home() {
                 </li>
               );
             })}
-            <li className="lp-road-end" aria-hidden="true"><span className="lp-node">&#10003;</span><b>Job-ready data analyst</b></li>
+            <li className="lp-road-end" aria-hidden="true"><span className="lp-node">&#10003;</span><b>Job-ready data analyst <small>KM {String(route.length).padStart(2, "0")}</small></b></li>
           </ol>
           <p className="lp-more">
             <Link className="btn btn-primary btn-lg" to="/courses">See course details <Icon name="arrow" /></Link>
