@@ -1,6 +1,6 @@
 # Deploying to Cloudflare
 
-Learn With Palla is a static site: React 19 and Vite 6, built with npm, no backend. Cloudflare builds it from GitHub (**Workers Builds**) and serves the built files from its global network over HTTPS, as a Worker with static assets. There is no Worker code, no GitHub Actions workflow and no API token to manage.
+Learn With Palla is a static site: React 19 and Vite 6, built with npm, a small API for log-in and progress (see `docs/BACKEND.md`). Cloudflare builds it from GitHub (**Workers Builds**) and serves the built files from its global network over HTTPS, as a Worker with static assets. The Worker code is only the API under `/api`; there is no GitHub Actions workflow and no API token to manage.
 
 > Cloudflare also offers **Cloudflare Pages**, which works the same way for this site. The repository's `_headers` and `_redirects` files work on both. This guide covers Workers because that is what the project uses (`wrangler.jsonc`). A note at the end lists what differs on Pages.
 
@@ -109,6 +109,7 @@ The domain stays registered at Hostinger (renewals are paid there). Only its DNS
 | --- | --- | --- |
 | `VITE_SITE_URL` | Yes, for SEO | The public address with no trailing slash. Used for canonical links, social tags, structured data and `sitemap.xml`. Without it the build still passes and prints `VITE_SITE_URL is not set`. |
 | `VITE_GOOGLE_CLIENT_ID` | No, until you want log-in | A Google OAuth **Web application** client ID. When it is set, lessons need a learner who has logged in with Google, and the curriculum stays open. Without it nothing is locked. In Google Cloud (APIs and Services > Credentials) add the site address as an **Authorised JavaScript origin**. The ID is public by design. This is a gate on the page, not protection for the lesson files, because the site has no server. |
+| `VITE_BACKEND` | No | `1` makes the site use the API in `worker/index.js` for log-in and progress. Needs the Worker variable `GOOGLE_CLIENT_ID` and the D1 schema applied. See `docs/BACKEND.md`. |
 
 Anything starting with `VITE_` is copied into the public JavaScript, so it is visible to every visitor. **Never put a password, API key or token in a `VITE_` variable.** This site needs no secrets. A `.env` file is ignored by git, and only `.env.example` is committed.
 

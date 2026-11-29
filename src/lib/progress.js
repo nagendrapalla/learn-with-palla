@@ -63,6 +63,20 @@ function writeLocal(next) {
 
 let state = readLocal();
 
+// When someone is logged in (and the backend is on), auth.js registers a function here that sends each change to the server.
+let syncer = null;
+export const setProgressSyncer = (fn) => { syncer = fn; };
+export const exportProgress = () => state;
+// Add what the account holds to this browser. Finished lessons are only ever added here, never removed.
+export function mergeProgress(remote) {
+  const courses = { ...state.courses };
+  for (const [slug, slot] of Object.entries(remote?.courses || {})) {
+    const own = courses[slug] || blank();
+    courses[slug] = { completed: ids([...own.completed, ...(slot.completed || [])]), last: own.last ?? (slot.last == null ? null : String(slot.last)) };
+  }
+  write({ courses, lastCourse: state.lastCourse || remote?.lastCourse || null });
+}
+
 const emit = () => listeners.forEach((listener) => listener());
 
 function write(next) {
@@ -95,6 +109,7 @@ export function toggleComplete(courseSlug, id) {
   const key = String(id);
   const slot = slotOf(courseSlug);
   const has = slot.completed.includes(key);
+  syncer?.({ course: courseSlug, lesson: key, completed: !has });
   write(withSlot(courseSlug, { completed: has ? slot.completed.filter((item) => item !== key) : [...slot.completed, key] }));
 }
 
@@ -103,12 +118,14 @@ export function setComplete(courseSlug, id, value) {
   const slot = slotOf(courseSlug);
   const has = slot.completed.includes(key);
   if (value === has) return;
+  syncer?.({ course: courseSlug, lesson: key, completed: value });
   write(withSlot(courseSlug, { completed: value ? [...slot.completed, key] : slot.completed.filter((item) => item !== key) }));
 }
 
 export function markVisited(courseSlug, id) {
   const key = String(id);
   if (slotOf(courseSlug).last === key && state.lastCourse === courseSlug) return;
+  syncer?.({ course: courseSlug, lesson: key, visited: true });
   write({ ...withSlot(courseSlug, { last: key }), lastCourse: courseSlug });
 }
 

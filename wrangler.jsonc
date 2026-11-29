@@ -1,9 +1,14 @@
-// Cloudflare Workers configuration: the static site only. There is no Worker code and no API, login or database.
-// "name" must match the Worker's name in the Cloudflare dashboard. See docs/CLOUDFLARE_DEPLOYMENT.md.
+// Cloudflare Workers configuration: the static site, plus a small API (worker/index.js) under /api for Google log-in
+// and each learner's progress. "name" must match the Worker's name in the Cloudflare dashboard.
+// See docs/CLOUDFLARE_DEPLOYMENT.md and docs/BACKEND.md.
 {
   "name": "learn-with-palla",
   "compatibility_date": "2026-11-27",
+  "main": "./worker/index.js",
   "assets": {
+    // The Worker runs first only for /api/*; every other address is served straight from the assets.
+    "binding": "ASSETS",
+    "run_worker_first": ["/api/*"],
     // The folder `npm run build` writes.
     "directory": "./dist",
     // Unknown addresses get 404.html with a real 404 status. Do not use "single-page-application":
@@ -13,6 +18,10 @@
     // /about directly and redirect /about/ to /about.
     "html_handling": "drop-trailing-slash"
   },
+  // The accounts database. Leave database_id out: wrangler creates the database on the first deploy.
+  // Then apply the schema once: npx wrangler d1 migrations apply learn-with-palla --remote
+  "d1_databases": [{ "binding": "DB", "database_name": "learn-with-palla", "migrations_dir": "worker/migrations" }],
+  // Set GOOGLE_CLIENT_ID in the dashboard (Settings > Variables and secrets) or, for local work, in .dev.vars.
   // The *.workers.dev address and preview URLs. After the custom domain works you can set
   // "workers_dev" to false so the site has a single public address.
   "workers_dev": true,

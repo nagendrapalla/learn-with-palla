@@ -26,9 +26,11 @@ export default function Privacy() {
           <h2>If you log in with Google</h2>
           <p>
             Lessons need you to log in with your Google account. Google tells this site your name, email address and
-            profile photo, and we keep them in your browser's local storage for 30 days, to show who is logged in. They are not
-            sent to any server of ours, and we cannot see them. <b>Log out</b> removes them. Google handles the log-in itself,
-            under its own privacy policy.
+            profile photo. They are kept in your browser to show who is logged in. Where the site's server is switched on,
+            we also store them with your finished lessons and the last lesson you opened, so your progress follows you
+            to other devices. We use them only to show you your own progress. We do not sell them or share them. Logging in
+            sets a cookie, <code>lwp_session</code>, that keeps you logged in for 30 days. <b>Log out</b> ends it. Google
+            handles the log-in itself, under its own privacy policy.
           </p>
 
           <h2>Hosting and other services</h2>
