@@ -46,8 +46,11 @@ export const DEFAULT_COURSE = metaBySlug.get(DEFAULT_SLUG);
 // Lesson titles that two courses share. Their title tags get the course name added.
 export const sharedTitles = new Set(indexData.sharedTitles);
 
-// The name of the social card (/og/<key>.jpg) for a page. Software Architecture keeps its original names.
-export const cardKey = (item) => (item.courseSlug === "software-architecture" ? item.slug : `${item.courseSlug}--${item.slug}`);
+// The name of the social card (/og/<key>.jpg) for a page. Pages of a module share the module's card, which
+// keeps the number of files down as courses are added. A course whose catalogue entry says "cards": "page"
+// (Software Architecture, with its original names) has one card per page.
+export const cardKey = (item) =>
+  getCourseMeta(item.courseSlug).cards === "page" ? item.slug : `${item.courseSlug}--${item.groupId}`;
 
 export const lessonPath = (item) => (item ? `${getCourseMeta(item.courseSlug).path}/${item.slug}` : "/courses");
 

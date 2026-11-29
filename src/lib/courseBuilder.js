@@ -35,6 +35,7 @@ function makeItem(course, group, raw) {
     slug: raw.title ? slugify(raw.title) : "",
     courseSlug: course.slug,
     group: group.name,
+    groupId: group.id,
     groupTitle: group.title,
     level: group.level || null,
   };

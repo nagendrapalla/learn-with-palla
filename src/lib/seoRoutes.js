@@ -86,6 +86,18 @@ export function utilityRoutes() {
   ];
 }
 
+// One card for each module that has published pages, shared by all of the module's pages.
+function moduleCards(course) {
+  const name = course.shortTitle || course.title;
+  return course.groups
+    .filter((group) => group.published.length)
+    .map((group) => ({
+      key: cardKey(group.published[0]),
+      kicker: group.id === "start" ? `${name} · Set up` : `${name} · ${group.name}${group.level ? ` · ${group.level}` : ""}`,
+      title: group.id === "start" ? `Start learning ${name}` : group.title,
+    }));
+}
+
 // One social card (1200 x 630) for every indexable page, drawn by scripts/seo-assets.mjs.
 export function socialCards() {
   return [
@@ -93,7 +105,9 @@ export function socialCards() {
     { key: "courses", kicker: "Free courses", title: "Explore software engineering courses" },
     ...LIVE_COURSES.flatMap((course) => [
       { key: course.slug, kicker: `Free course · ${course.totalLessons} ${course.unit.toLowerCase()}s`, title: course.title },
-      ...course.pages.map((lesson) => ({ key: cardKey(lesson), kicker: `${course.unit} ${lesson.number} · ${lesson.groupTitle}`, title: lesson.title })),
+      ...(course.cards === "page"
+        ? course.pages.map((lesson) => ({ key: cardKey(lesson), kicker: `${course.unit} ${lesson.number} · ${lesson.groupTitle}`, title: lesson.title }))
+        : moduleCards(course)),
     ]),
     { key: "about", kicker: "About Learn With Palla", title: "Software engineering, made more human." },
   ];

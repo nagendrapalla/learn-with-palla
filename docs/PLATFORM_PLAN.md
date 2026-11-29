@@ -14,9 +14,9 @@ Measured from a production build of `main` once Java was added (three Published 
 | Fact | Today |
 | --- | --- |
 | Pages | 595: Python 288, Java 264, and the Architecture course and site pages |
-| Files in the deployed folder | 1,901: 637 HTML, 596 JavaScript chunks, 595 social-card images, 58 practice packs, and a few others |
-| Files per page | about 3.2 (it was 3.3 with two courses, so the ratio is stable) |
-| Size | 65 MB deployed, of which 47 MB is the social cards. The repository's history was 29 MB before the Java cards were committed |
+| Files in the deployed folder | 1,424: 637 HTML, 596 JavaScript chunks, 112 social-card images, 58 practice packs, and a few others. It was 1,901 before the cards moved to one per module |
+| Files per page | about 2.4 (it was 3.2 with a card for every page) |
+| Size | 26 MB deployed, of which 7.9 MB is the social cards (it was 65 MB with 47 MB of cards). The repository's history grew by 18 MB when the Java cards were committed, and that stays in the history |
 | Build time | about 3 seconds for the full build, prerender and SEO audit |
 | Main JavaScript bundle | 229 KB (60 KB compressed). It was 154 KB before Java. It was 229 KB while every course outline shipped inside it. Since W2 (first part) it is 83 KB (25 KB compressed) and each outline loads only on that course's pages |
 | Lesson content | Loaded on demand, one chunk per lesson. Python's lesson source is 3.5 MB |
@@ -37,7 +37,7 @@ courses are as big as stated.
 | Average course is about 150 pages | about 9,500 | about 30,200 | about 11,300 |
 
 At today's rate even the smaller scenario passes the 20,000-file free limit, at around 6,200 pages, which is
-about 21 courses of Python or Java size. With three courses published the site is at 1,901 files. The hosting decision is made: **stay on Cloudflare's free plan for as long
+about 21 courses of Python or Java size. With three courses published the site is at 1,424 files. The hosting decision is made: **stay on Cloudflare's free plan for as long
 as it supports the site, then move to AWS** (W10). So the plan reduces files per page to stay on the free plan
 as long as possible, and prepares the move so that it is not rushed when the limit gets close.
 
@@ -79,6 +79,15 @@ Goal: the deployed folder stays well under the file limit at 63 courses.
 
 Done: the build measures its own file count against the budget, and the estimate for the courses that are
 Published or in progress stays under it.
+
+**Status.**
+- Cards per module: built. Pages of a module share the module's card (`python--m07`, `java--start`), and
+  `npm run seo:assets` removes cards no page uses. Software Architecture keeps one card per lesson, set by
+  `"cards": "page"` in its catalogue entry. 595 cards became 112 and the deployed folder went from 1,901 to
+  1,424 files and from 65 MB to 26 MB. A lesson shared on a social network now shows its module's card.
+- The file budget check: built. `npm run check` prints the file count and the largest file, warns at 12,000
+  files and fails at 18,000 files or any file over 20 MiB.
+- JavaScript chunks per module: not built yet. It is the next W1 step (596 chunks are now the largest group).
 
 ### W2. A data-driven course registry
 
@@ -325,8 +334,8 @@ proposals, to be set when W1 is built.
 
 | Measure | Why | Proposed warning |
 | --- | --- | --- |
-| Files in the deployed folder | Cloudflare's free plan allows 20,000 | Warn at 12,000: start the move to AWS (W10). Fail at 18,000: the move must be finished or the build is blocked |
-| Largest file | Cloudflare's limit is 25 MiB per file | Fail at 20 MiB |
+| Files in the deployed folder | Cloudflare's free plan allows 20,000 | Warn at 12,000: start the move to AWS (W10). Fail at 18,000: the move must be finished or the build is blocked. **Built** (`npm run check`) |
+| Largest file | Cloudflare's limit is 25 MiB per file | Fail at 20 MiB. **Built** (`npm run check`) |
 | Main JavaScript bundle | Everyone downloads it on the first visit | Fail when it grows by more than a set amount in one change |
 | Page weight of a lesson page | Learners on slow connections | A budget per page type |
 | Build time | Contributors wait for it | Warn when it passes a minute |
