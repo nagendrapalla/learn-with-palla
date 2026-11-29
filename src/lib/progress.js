@@ -2,7 +2,7 @@ import { useMemo, useSyncExternalStore } from "react";
 import { DEFAULT_COURSE, getCourse, getCourseMeta, lessonPath } from "./curriculum.js";
 import { useCourse } from "./useCourse.js";
 
-// Progress is saved only in this browser (no accounts), separately for each course:
+// Progress is saved only in this browser for now, separately for each course:
 // the ids of the finished lessons, and the last lesson opened.
 //
 //   lwp-progress-v2  { courses: { "<course>": { completed: ["1", "2"], last: "2" } }, lastCourse: "<course>" }

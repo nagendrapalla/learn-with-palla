@@ -37,7 +37,7 @@ const skills = ["Excel", "SQL", "Python", "Pandas", "Power BI", "Statistics", "A
 
 const faqs = [
   { q: "Is everything really free?", a: "Yes. Every lesson, exercise and project is free. There is nothing to buy and nothing to unlock." },
-  { q: "Do I need an account?", a: "No. Your progress is saved in this browser on your own device, so clearing your browser data resets it." },
+  { q: "How is my progress saved?", a: "For now it is saved in this browser, on your own device, so clearing your browser data resets it." },
   { q: "Where should I start?", a: "Start with Analytics Foundations, then SQL and Python for AI, and follow the route in order. Already know some of it? Open the course for the part you need." },
   { q: "How much is practice and how much is theory?", a: "About 80% practice and 20% theory. A lesson never has more than a few minutes of explanation before a task." },
   { q: "What does Coming soon mean?", a: "The roadmap of the course is public, so you can see where it is going. Lessons open one level at a time, after they are written and checked." },
@@ -80,7 +80,7 @@ export default function Home() {
       <section className="lp-hero">
         <div className="container lp-hero-grid">
           <div className="lp-hero-copy">
-            <span className="lp-pill"><i aria-hidden="true" /> Free · Hands-on · No sign-up</span>
+            <span className="lp-pill"><i aria-hidden="true" /> Free for life · Hands-on</span>
             <h1>Become a data analyst, <em>by doing the work.</em></h1>
             <p>
               One route, in the right order: Excel, SQL, Python, Power BI, forecasting and AI-assisted analytics.

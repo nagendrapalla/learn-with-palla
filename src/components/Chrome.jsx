@@ -94,7 +94,7 @@ export function Footer() {
         <div className="footer-pitch">
           <Brand />
           <p>
-            <b>Free for life.</b> Every course stays free, with no fees and no sign-up, ever.
+            <b>Free for life.</b> Every course stays free, with no fees, ever.
             If it helped you, please consider supporting the site.
           </p>
         </div>

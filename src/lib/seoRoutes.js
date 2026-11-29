@@ -101,7 +101,7 @@ function moduleCards(course) {
 // One social card (1200 x 630) for every indexable page, drawn by scripts/seo-assets.mjs.
 export function socialCards() {
   return [
-    { key: "home", kicker: "Free · No sign-up", title: "Learn software and AI, from first principles to production." },
+    { key: "home", kicker: "Free for life", title: "Learn software and AI, from first principles to production." },
     { key: "courses", kicker: "Free courses", title: "Explore courses in software and AI" },
     ...LIVE_COURSES.flatMap((course) => [
       { key: course.slug, kicker: `Free course · ${course.totalLessons} ${course.unit.toLowerCase()}s`, title: course.title },

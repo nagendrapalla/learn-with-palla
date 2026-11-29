@@ -10,7 +10,7 @@ export const SITE = {
   name: "Learn With Palla",
   tagline: "Become a data analyst, free",
   description:
-    "Free, hands-on courses for the data analyst role: Excel, SQL, Python, Power BI and AI-assisted analytics. About 80% practice, 20% theory. No account, no cost.",
+    "Free, hands-on courses for the data analyst role: Excel, SQL, Python, Power BI and AI-assisted analytics. About 80% practice, 20% theory. Free for life.",
   logo: "/brand/learn-with-palla-icon.png",
   image: "/og/home.jpg",
   imageSize: [1200, 630],
@@ -170,7 +170,7 @@ export const homeSeo = () => ({
 
 export const coursesSeo = () => ({
   title: titled("Data analyst courses"),
-  description: "Free, hands-on courses for the data analyst role: Excel, SQL, Python, Power BI and AI-assisted analytics. About 80% practice. No account, no cost.",
+  description: "Free, hands-on courses for the data analyst role: Excel, SQL, Python, Power BI and AI-assisted analytics. About 80% practice. Free for life.",
   path: "/courses",
   image: ogImage("courses"),
   jsonLd: [
@@ -246,7 +246,7 @@ export const searchSeo = (query = "") => ({
 // The privacy page is public but not worth ranking: noindex, and left out of the sitemap.
 export const privacySeo = () => ({
   title: titled("Privacy and cookies"),
-  description: "What Learn With Palla stores in your browser. It has no accounts, no analytics and no tracking cookies.",
+  description: "What Learn With Palla stores in your browser. It has no analytics and sets no tracking cookies.",
   path: "/privacy",
   noindex: true,
 });

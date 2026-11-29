@@ -11,7 +11,7 @@ export default function Privacy() {
         <div className="container">
           <span className="kicker kicker-light">Privacy</span>
           <h1>Privacy</h1>
-          <p>Learn With Palla is free, and you can learn without an account. This page explains what the site stores and what it shares.</p>
+          <p>Learn With Palla is free. This page explains what the site stores and what it shares.</p>
         </div>
       </section>
       <section className="band">
