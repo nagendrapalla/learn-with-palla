@@ -1,0 +1,940 @@
+{
+  "start": {
+    "id": "start",
+    "title": "Start here",
+    "items": [
+      {
+        "id": "setup",
+        "kind": "setup",
+        "number": 0,
+        "title": "Before you start: prerequisites and tools",
+        "topic": "What you need, and how the course is organised",
+        "published": false
+      }
+    ]
+  },
+  "levels": [
+    {
+      "id": "intermediate",
+      "name": "Level 1: Intermediate",
+      "short": "Intermediate",
+      "objective": "Build a reliable multi-step AI workflow.",
+      "completion": [
+        "Choose between a workflow and an agent for a task",
+        "Model a process with sequence, branches, loops and parallel work",
+        "Pass state between steps cleanly",
+        "Make steps idempotent and add retries and timeouts",
+        "Add a human approval step"
+      ],
+      "modules": [
+        {
+          "id": "m01",
+          "number": 1,
+          "title": "Workflow or agent",
+          "summary": "Workflow or agent.",
+          "topicCount": 4,
+          "projectCount": 0,
+          "plannedLessons": 4,
+          "items": [
+            {
+              "id": "m01-overview",
+              "kind": "overview",
+              "title": "Module 1: Workflow or agent",
+              "topic": "Workflow or agent.",
+              "published": false
+            },
+            {
+              "id": "m01-predictable-structure-with-model-powered",
+              "kind": "lesson",
+              "number": 1,
+              "title": "Predictable structure with model-powered steps",
+              "topic": "Workflow or agent",
+              "published": false
+            },
+            {
+              "id": "m01-when-a-workflow-beats-an-agent-and-the-r",
+              "kind": "lesson",
+              "number": 2,
+              "title": "When a workflow beats an agent, and the reverse",
+              "topic": "Workflow or agent",
+              "published": false
+            },
+            {
+              "id": "m01-hybrid-designs",
+              "kind": "lesson",
+              "number": 3,
+              "title": "Hybrid designs",
+              "topic": "Workflow or agent",
+              "published": false
+            },
+            {
+              "id": "m01-a-decision-guide",
+              "kind": "lesson",
+              "number": 4,
+              "title": "A decision guide",
+              "topic": "Workflow or agent",
+              "published": false
+            },
+            {
+              "id": "m01-review",
+              "kind": "review",
+              "title": "Module 1 review",
+              "topic": "Check what you learned in Module 1",
+              "published": false
+            },
+            {
+              "id": "m01-interview",
+              "kind": "interview",
+              "title": "Module 1 interview questions",
+              "topic": "Interview questions on workflow or agent",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m02",
+          "number": 2,
+          "title": "Workflow shapes",
+          "summary": "Workflow shapes.",
+          "topicCount": 6,
+          "projectCount": 0,
+          "plannedLessons": 6,
+          "items": [
+            {
+              "id": "m02-overview",
+              "kind": "overview",
+              "title": "Module 2: Workflow shapes",
+              "topic": "Workflow shapes.",
+              "published": false
+            },
+            {
+              "id": "m02-sequence-and-chain",
+              "kind": "lesson",
+              "number": 5,
+              "title": "Sequence and chain",
+              "topic": "Workflow shapes",
+              "published": false
+            },
+            {
+              "id": "m02-branch-and-route",
+              "kind": "lesson",
+              "number": 6,
+              "title": "Branch and route",
+              "topic": "Workflow shapes",
+              "published": false
+            },
+            {
+              "id": "m02-fan-out-and-fan-in",
+              "kind": "lesson",
+              "number": 7,
+              "title": "Fan-out and fan-in",
+              "topic": "Workflow shapes",
+              "published": false
+            },
+            {
+              "id": "m02-loops-with-limits",
+              "kind": "lesson",
+              "number": 8,
+              "title": "Loops with limits",
+              "topic": "Workflow shapes",
+              "published": false
+            },
+            {
+              "id": "m02-waiting-and-joining",
+              "kind": "lesson",
+              "number": 9,
+              "title": "Waiting and joining",
+              "topic": "Workflow shapes",
+              "published": false
+            },
+            {
+              "id": "m02-drawing-a-workflow",
+              "kind": "lesson",
+              "number": 10,
+              "title": "Drawing a workflow",
+              "topic": "Workflow shapes",
+              "published": false
+            },
+            {
+              "id": "m02-review",
+              "kind": "review",
+              "title": "Module 2 review",
+              "topic": "Check what you learned in Module 2",
+              "published": false
+            },
+            {
+              "id": "m02-interview",
+              "kind": "interview",
+              "title": "Module 2 interview questions",
+              "topic": "Interview questions on workflow shapes",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m03",
+          "number": 3,
+          "title": "State and data passing",
+          "summary": "State and data passing.",
+          "topicCount": 4,
+          "projectCount": 0,
+          "plannedLessons": 4,
+          "items": [
+            {
+              "id": "m03-overview",
+              "kind": "overview",
+              "title": "Module 3: State and data passing",
+              "topic": "State and data passing.",
+              "published": false
+            },
+            {
+              "id": "m03-what-each-step-reads-and-writes",
+              "kind": "lesson",
+              "number": 11,
+              "title": "What each step reads and writes",
+              "topic": "State and data passing",
+              "published": false
+            },
+            {
+              "id": "m03-typed-handoffs-between-steps",
+              "kind": "lesson",
+              "number": 12,
+              "title": "Typed handoffs between steps",
+              "topic": "State and data passing",
+              "published": false
+            },
+            {
+              "id": "m03-large-payloads-references-instead-of-cop",
+              "kind": "lesson",
+              "number": 13,
+              "title": "Large payloads: references instead of copies",
+              "topic": "State and data passing",
+              "published": false
+            },
+            {
+              "id": "m03-keeping-state-small-and-inspectable",
+              "kind": "lesson",
+              "number": 14,
+              "title": "Keeping state small and inspectable",
+              "topic": "State and data passing",
+              "published": false
+            },
+            {
+              "id": "m03-review",
+              "kind": "review",
+              "title": "Module 3 review",
+              "topic": "Check what you learned in Module 3",
+              "published": false
+            },
+            {
+              "id": "m03-interview",
+              "kind": "interview",
+              "title": "Module 3 interview questions",
+              "topic": "Interview questions on state and data passing",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m04",
+          "number": 4,
+          "title": "Retries, timeouts and idempotency",
+          "summary": "Retries, timeouts and idempotency.",
+          "topicCount": 5,
+          "projectCount": 0,
+          "plannedLessons": 5,
+          "items": [
+            {
+              "id": "m04-overview",
+              "kind": "overview",
+              "title": "Module 4: Retries, timeouts and idempotency",
+              "topic": "Retries, timeouts and idempotency.",
+              "published": false
+            },
+            {
+              "id": "m04-why-every-step-needs-a-failure-plan",
+              "kind": "lesson",
+              "number": 15,
+              "title": "Why every step needs a failure plan",
+              "topic": "Retries, timeouts and idempotency",
+              "published": false
+            },
+            {
+              "id": "m04-retries-with-backoff",
+              "kind": "lesson",
+              "number": 16,
+              "title": "Retries with backoff",
+              "topic": "Retries, timeouts and idempotency",
+              "published": false
+            },
+            {
+              "id": "m04-timeouts-per-step",
+              "kind": "lesson",
+              "number": 17,
+              "title": "Timeouts per step",
+              "topic": "Retries, timeouts and idempotency",
+              "published": false
+            },
+            {
+              "id": "m04-idempotency-keys-and-safe-retries",
+              "kind": "lesson",
+              "number": 18,
+              "title": "Idempotency keys and safe retries",
+              "topic": "Retries, timeouts and idempotency",
+              "published": false
+            },
+            {
+              "id": "m04-poison-inputs-and-dead-letters",
+              "kind": "lesson",
+              "number": 19,
+              "title": "Poison inputs and dead letters",
+              "topic": "Retries, timeouts and idempotency",
+              "published": false
+            },
+            {
+              "id": "m04-review",
+              "kind": "review",
+              "title": "Module 4 review",
+              "topic": "Check what you learned in Module 4",
+              "published": false
+            },
+            {
+              "id": "m04-interview",
+              "kind": "interview",
+              "title": "Module 4 interview questions",
+              "topic": "Interview questions on retries, timeouts and idempotency",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m05",
+          "number": 5,
+          "title": "Human steps",
+          "summary": "Human steps.",
+          "topicCount": 4,
+          "projectCount": 0,
+          "plannedLessons": 4,
+          "items": [
+            {
+              "id": "m05-overview",
+              "kind": "overview",
+              "title": "Module 5: Human steps",
+              "topic": "Human steps.",
+              "published": false
+            },
+            {
+              "id": "m05-approvals-and-reviews-as-workflow-steps",
+              "kind": "lesson",
+              "number": 20,
+              "title": "Approvals and reviews as workflow steps",
+              "topic": "Human steps",
+              "published": false
+            },
+            {
+              "id": "m05-waiting-for-people-hours-and-days",
+              "kind": "lesson",
+              "number": 21,
+              "title": "Waiting for people: hours and days",
+              "topic": "Human steps",
+              "published": false
+            },
+            {
+              "id": "m05-escalation-and-timeouts-for-humans",
+              "kind": "lesson",
+              "number": 22,
+              "title": "Escalation and timeouts for humans",
+              "topic": "Human steps",
+              "published": false
+            },
+            {
+              "id": "m05-presenting-work-for-review",
+              "kind": "lesson",
+              "number": 23,
+              "title": "Presenting work for review",
+              "topic": "Human steps",
+              "published": false
+            },
+            {
+              "id": "m05-review",
+              "kind": "review",
+              "title": "Module 5 review",
+              "topic": "Check what you learned in Module 5",
+              "published": false
+            },
+            {
+              "id": "m05-interview",
+              "kind": "interview",
+              "title": "Module 5 interview questions",
+              "topic": "Interview questions on human steps",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m06",
+          "number": 6,
+          "title": "Intermediate projects",
+          "summary": "Intermediate projects.",
+          "topicCount": 0,
+          "projectCount": 3,
+          "plannedLessons": 0,
+          "items": [
+            {
+              "id": "m06-overview",
+              "kind": "overview",
+              "title": "Module 6: Intermediate projects",
+              "topic": "Intermediate projects.",
+              "published": false
+            },
+            {
+              "id": "m06-project-1-a-document-review-workflow-wit",
+              "kind": "project",
+              "number": 53,
+              "title": "Project 1: A document-review workflow with parallel extraction and a human approval",
+              "topic": "A document-review workflow with parallel extraction and a human approval",
+              "published": false
+            },
+            {
+              "id": "m06-project-2-a-fault-injection-suite-for-a",
+              "kind": "project",
+              "number": 54,
+              "title": "Project 2: A fault-injection suite for a workflow",
+              "topic": "A fault-injection suite for a workflow",
+              "published": false
+            },
+            {
+              "id": "m06-project-3-a-workflow-versus-agent-compar",
+              "kind": "project",
+              "number": 55,
+              "title": "Project 3: A workflow-versus-agent comparison on one task",
+              "topic": "A workflow-versus-agent comparison on one task",
+              "published": false
+            },
+            {
+              "id": "m06-review",
+              "kind": "review",
+              "title": "Module 6 review",
+              "topic": "Check what you learned in Module 6",
+              "published": false
+            },
+            {
+              "id": "m06-interview",
+              "kind": "interview",
+              "title": "Module 6 interview questions",
+              "topic": "Interview questions on intermediate projects",
+              "published": false
+            }
+          ],
+          "projects": [
+            "Project 1: A document-review workflow with parallel extraction and a human approval",
+            "Project 2: A fault-injection suite for a workflow",
+            "Project 3: A workflow-versus-agent comparison on one task"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "advanced",
+      "name": "Level 2: Advanced",
+      "short": "Advanced",
+      "objective": "Run workflows durably, at scale and over time.",
+      "completion": [
+        "Explain durable execution and choose an approach",
+        "Compensate for steps that cannot be undone",
+        "Handle concurrency, rate limits and back-pressure with model APIs",
+        "Observe, test, version and migrate workflows"
+      ],
+      "modules": [
+        {
+          "id": "m07",
+          "number": 7,
+          "title": "Durable execution",
+          "summary": "Durable execution.",
+          "topicCount": 5,
+          "projectCount": 0,
+          "plannedLessons": 5,
+          "items": [
+            {
+              "id": "m07-overview",
+              "kind": "overview",
+              "title": "Module 7: Durable execution",
+              "topic": "Durable execution.",
+              "published": false
+            },
+            {
+              "id": "m07-surviving-crashes-and-restarts",
+              "kind": "lesson",
+              "number": 24,
+              "title": "Surviving crashes and restarts",
+              "topic": "Durable execution",
+              "published": false
+            },
+            {
+              "id": "m07-event-sourced-and-checkpoint-based-desig",
+              "kind": "lesson",
+              "number": 25,
+              "title": "Event-sourced and checkpoint-based designs",
+              "topic": "Durable execution",
+              "published": false
+            },
+            {
+              "id": "m07-determinism-requirements-and-pitfalls",
+              "kind": "lesson",
+              "number": 26,
+              "title": "Determinism requirements and pitfalls",
+              "topic": "Durable execution",
+              "published": false
+            },
+            {
+              "id": "m07-long-running-workflows-days-and-weeks",
+              "kind": "lesson",
+              "number": 27,
+              "title": "Long-running workflows: days and weeks",
+              "topic": "Durable execution",
+              "published": false
+            },
+            {
+              "id": "m07-choosing-an-approach",
+              "kind": "lesson",
+              "number": 28,
+              "title": "Choosing an approach",
+              "topic": "Durable execution",
+              "published": false
+            },
+            {
+              "id": "m07-review",
+              "kind": "review",
+              "title": "Module 7 review",
+              "topic": "Check what you learned in Module 7",
+              "published": false
+            },
+            {
+              "id": "m07-interview",
+              "kind": "interview",
+              "title": "Module 7 interview questions",
+              "topic": "Interview questions on durable execution",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m08",
+          "number": 8,
+          "title": "Compensation and rollback",
+          "summary": "Compensation and rollback.",
+          "topicCount": 4,
+          "projectCount": 0,
+          "plannedLessons": 4,
+          "items": [
+            {
+              "id": "m08-overview",
+              "kind": "overview",
+              "title": "Module 8: Compensation and rollback",
+              "topic": "Compensation and rollback.",
+              "published": false
+            },
+            {
+              "id": "m08-steps-that-cannot-be-undone",
+              "kind": "lesson",
+              "number": 29,
+              "title": "Steps that cannot be undone",
+              "topic": "Compensation and rollback",
+              "published": false
+            },
+            {
+              "id": "m08-sagas-and-compensating-actions",
+              "kind": "lesson",
+              "number": 30,
+              "title": "Sagas and compensating actions",
+              "topic": "Compensation and rollback",
+              "published": false
+            },
+            {
+              "id": "m08-partial-failure-design",
+              "kind": "lesson",
+              "number": 31,
+              "title": "Partial failure design",
+              "topic": "Compensation and rollback",
+              "published": false
+            },
+            {
+              "id": "m08-testing-compensation",
+              "kind": "lesson",
+              "number": 32,
+              "title": "Testing compensation",
+              "topic": "Compensation and rollback",
+              "published": false
+            },
+            {
+              "id": "m08-review",
+              "kind": "review",
+              "title": "Module 8 review",
+              "topic": "Check what you learned in Module 8",
+              "published": false
+            },
+            {
+              "id": "m08-interview",
+              "kind": "interview",
+              "title": "Module 8 interview questions",
+              "topic": "Interview questions on compensation and rollback",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m09",
+          "number": 9,
+          "title": "Events, triggers and scheduling",
+          "summary": "Events, triggers and scheduling.",
+          "topicCount": 5,
+          "projectCount": 0,
+          "plannedLessons": 5,
+          "items": [
+            {
+              "id": "m09-overview",
+              "kind": "overview",
+              "title": "Module 9: Events, triggers and scheduling",
+              "topic": "Events, triggers and scheduling.",
+              "published": false
+            },
+            {
+              "id": "m09-event-driven-workflows",
+              "kind": "lesson",
+              "number": 33,
+              "title": "Event-driven workflows",
+              "topic": "Events, triggers and scheduling",
+              "published": false
+            },
+            {
+              "id": "m09-schedules-and-cron-like-triggers",
+              "kind": "lesson",
+              "number": 34,
+              "title": "Schedules and cron-like triggers",
+              "topic": "Events, triggers and scheduling",
+              "published": false
+            },
+            {
+              "id": "m09-webhooks-and-callbacks",
+              "kind": "lesson",
+              "number": 35,
+              "title": "Webhooks and callbacks",
+              "topic": "Events, triggers and scheduling",
+              "published": false
+            },
+            {
+              "id": "m09-deduplicating-triggers",
+              "kind": "lesson",
+              "number": 36,
+              "title": "Deduplicating triggers",
+              "topic": "Events, triggers and scheduling",
+              "published": false
+            },
+            {
+              "id": "m09-backfills-and-replays",
+              "kind": "lesson",
+              "number": 37,
+              "title": "Backfills and replays",
+              "topic": "Events, triggers and scheduling",
+              "published": false
+            },
+            {
+              "id": "m09-review",
+              "kind": "review",
+              "title": "Module 9 review",
+              "topic": "Check what you learned in Module 9",
+              "published": false
+            },
+            {
+              "id": "m09-interview",
+              "kind": "interview",
+              "title": "Module 9 interview questions",
+              "topic": "Interview questions on events, triggers and scheduling",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m10",
+          "number": 10,
+          "title": "Concurrency, rate limits and back-pressure",
+          "summary": "Concurrency, rate limits and back-pressure.",
+          "topicCount": 5,
+          "projectCount": 0,
+          "plannedLessons": 5,
+          "items": [
+            {
+              "id": "m10-overview",
+              "kind": "overview",
+              "title": "Module 10: Concurrency, rate limits and back-pressure",
+              "topic": "Concurrency, rate limits and back-pressure.",
+              "published": false
+            },
+            {
+              "id": "m10-model-api-rate-limits-and-quotas",
+              "kind": "lesson",
+              "number": 38,
+              "title": "Model-API rate limits and quotas",
+              "topic": "Concurrency, rate limits and back-pressure",
+              "published": false
+            },
+            {
+              "id": "m10-concurrency-control-and-fair-scheduling",
+              "kind": "lesson",
+              "number": 39,
+              "title": "Concurrency control and fair scheduling",
+              "topic": "Concurrency, rate limits and back-pressure",
+              "published": false
+            },
+            {
+              "id": "m10-queues-and-back-pressure",
+              "kind": "lesson",
+              "number": 40,
+              "title": "Queues and back-pressure",
+              "topic": "Concurrency, rate limits and back-pressure",
+              "published": false
+            },
+            {
+              "id": "m10-cost-control-in-fan-out-workflows",
+              "kind": "lesson",
+              "number": 41,
+              "title": "Cost control in fan-out workflows",
+              "topic": "Concurrency, rate limits and back-pressure",
+              "published": false
+            },
+            {
+              "id": "m10-priorities",
+              "kind": "lesson",
+              "number": 42,
+              "title": "Priorities",
+              "topic": "Concurrency, rate limits and back-pressure",
+              "published": false
+            },
+            {
+              "id": "m10-review",
+              "kind": "review",
+              "title": "Module 10 review",
+              "topic": "Check what you learned in Module 10",
+              "published": false
+            },
+            {
+              "id": "m10-interview",
+              "kind": "interview",
+              "title": "Module 10 interview questions",
+              "topic": "Interview questions on concurrency, rate limits and back-pressure",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m11",
+          "number": 11,
+          "title": "Observability, testing and versioning",
+          "summary": "Observability, testing and versioning.",
+          "topicCount": 5,
+          "projectCount": 0,
+          "plannedLessons": 5,
+          "items": [
+            {
+              "id": "m11-overview",
+              "kind": "overview",
+              "title": "Module 11: Observability, testing and versioning",
+              "topic": "Observability, testing and versioning.",
+              "published": false
+            },
+            {
+              "id": "m11-runs-steps-and-costs-in-a-trace",
+              "kind": "lesson",
+              "number": 43,
+              "title": "Runs, steps and costs in a trace",
+              "topic": "Observability, testing and versioning",
+              "published": false
+            },
+            {
+              "id": "m11-testing-workflows-with-stand-in-models",
+              "kind": "lesson",
+              "number": 44,
+              "title": "Testing workflows with stand-in models",
+              "topic": "Observability, testing and versioning",
+              "published": false
+            },
+            {
+              "id": "m11-versioning-a-workflow-while-runs-are-in",
+              "kind": "lesson",
+              "number": 45,
+              "title": "Versioning a workflow while runs are in flight",
+              "topic": "Observability, testing and versioning",
+              "published": false
+            },
+            {
+              "id": "m11-migrating-long-running-workflows",
+              "kind": "lesson",
+              "number": 46,
+              "title": "Migrating long-running workflows",
+              "topic": "Observability, testing and versioning",
+              "published": false
+            },
+            {
+              "id": "m11-debugging-a-stuck-run",
+              "kind": "lesson",
+              "number": 47,
+              "title": "Debugging a stuck run",
+              "topic": "Observability, testing and versioning",
+              "published": false
+            },
+            {
+              "id": "m11-review",
+              "kind": "review",
+              "title": "Module 11 review",
+              "topic": "Check what you learned in Module 11",
+              "published": false
+            },
+            {
+              "id": "m11-interview",
+              "kind": "interview",
+              "title": "Module 11 interview questions",
+              "topic": "Interview questions on observability, testing and versioning",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m12",
+          "number": 12,
+          "title": "Orchestration approaches compared",
+          "summary": "Orchestration approaches compared.",
+          "topicCount": 5,
+          "projectCount": 0,
+          "plannedLessons": 5,
+          "items": [
+            {
+              "id": "m12-overview",
+              "kind": "overview",
+              "title": "Module 12: Orchestration approaches compared",
+              "topic": "Orchestration approaches compared.",
+              "published": false
+            },
+            {
+              "id": "m12-code-defined-workflows",
+              "kind": "lesson",
+              "number": 48,
+              "title": "Code-defined workflows",
+              "topic": "Orchestration approaches compared",
+              "published": false
+            },
+            {
+              "id": "m12-graph-and-visual-workflows",
+              "kind": "lesson",
+              "number": 49,
+              "title": "Graph and visual workflows",
+              "topic": "Orchestration approaches compared",
+              "published": false
+            },
+            {
+              "id": "m12-durable-execution-engines",
+              "kind": "lesson",
+              "number": 50,
+              "title": "Durable-execution engines",
+              "topic": "Orchestration approaches compared",
+              "published": false
+            },
+            {
+              "id": "m12-queue-and-worker-designs",
+              "kind": "lesson",
+              "number": 51,
+              "title": "Queue-and-worker designs",
+              "topic": "Orchestration approaches compared",
+              "published": false
+            },
+            {
+              "id": "m12-choosing-by-requirements",
+              "kind": "lesson",
+              "number": 52,
+              "title": "Choosing by requirements",
+              "topic": "Orchestration approaches compared",
+              "published": false
+            },
+            {
+              "id": "m12-review",
+              "kind": "review",
+              "title": "Module 12 review",
+              "topic": "Check what you learned in Module 12",
+              "published": false
+            },
+            {
+              "id": "m12-interview",
+              "kind": "interview",
+              "title": "Module 12 interview questions",
+              "topic": "Interview questions on orchestration approaches compared",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m13",
+          "number": 13,
+          "title": "Advanced projects and capstone",
+          "summary": "Advanced projects and capstone.",
+          "topicCount": 0,
+          "projectCount": 3,
+          "plannedLessons": 0,
+          "items": [
+            {
+              "id": "m13-overview",
+              "kind": "overview",
+              "title": "Module 13: Advanced projects and capstone",
+              "topic": "Advanced projects and capstone.",
+              "published": false
+            },
+            {
+              "id": "m13-project-4-a-durable-workflow-with-a-cras",
+              "kind": "project",
+              "number": 56,
+              "title": "Project 4: A durable workflow with a crash-recovery test",
+              "topic": "A durable workflow with a crash-recovery test",
+              "published": false
+            },
+            {
+              "id": "m13-project-5-a-saga-with-compensation-for-a",
+              "kind": "project",
+              "number": 57,
+              "title": "Project 5: A saga with compensation for a multi-system operation",
+              "topic": "A saga with compensation for a multi-system operation",
+              "published": false
+            },
+            {
+              "id": "m13-capstone-an-ai-assisted-business-process",
+              "kind": "project",
+              "number": 58,
+              "title": "Capstone: An AI-assisted business process (intake, extraction, review, action) built as a durable workflow with human steps, observability and a fault-injection report",
+              "topic": "An AI-assisted business process (intake, extraction, review, action) built as a durable workflow with human steps, observability and a fault-injection report",
+              "published": false
+            },
+            {
+              "id": "m13-review",
+              "kind": "review",
+              "title": "Module 13 review",
+              "topic": "Check what you learned in Module 13",
+              "published": false
+            },
+            {
+              "id": "m13-interview",
+              "kind": "interview",
+              "title": "Module 13 interview questions",
+              "topic": "Interview questions on advanced projects and capstone",
+              "published": false
+            }
+          ],
+          "projects": [
+            "Project 4: A durable workflow with a crash-recovery test",
+            "Project 5: A saga with compensation for a multi-system operation",
+            "Capstone: An AI-assisted business process (intake, extraction, review, action) built as a durable workflow with human steps, observability and a fault-injection report"
+          ]
+        }
+      ]
+    }
+  ],
+  "capstone": [
+    "An AI-assisted business process (intake, extraction, review, action) built as a durable workflow with human steps, observability and a fault-injection report"
+  ]
+}

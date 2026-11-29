@@ -6,6 +6,9 @@ import { DEFAULT_COURSE, LIVE_COURSES, newsletterUrl, upcomingCourses } from "..
 import { useProgress } from "../lib/progress.js";
 import { toggleTheme, useTheme } from "../lib/theme.js";
 
+// The footer names only the first few upcoming courses. The Courses page lists them all.
+const FOOTER_SOON = 5;
+
 const navigation = [
   { to: "/", label: "Home" },
   { to: "/courses", label: "Courses" },
@@ -114,7 +117,7 @@ export function Footer() {
           {LIVE_COURSES.map((course) => (
             <Link to={course.path} key={course.slug}>{course.title}</Link>
           ))}
-          {upcomingCourses.map((course) =>
+          {upcomingCourses.slice(0, FOOTER_SOON).map((course) =>
             course.href ? (
               <Link className="footer-soon" to={course.href} key={course.slug}>
                 {course.title} <em>Soon</em>
@@ -125,6 +128,7 @@ export function Footer() {
               </span>
             ),
           )}
+          {upcomingCourses.length > FOOTER_SOON ? <Link className="footer-soon" to="/courses">{upcomingCourses.length - FOOTER_SOON} more coming soon</Link> : null}
           <Link to="/search">Search lessons</Link>
         </nav>
         <div>

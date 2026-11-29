@@ -1,0 +1,1320 @@
+{
+  "start": {
+    "id": "start",
+    "title": "Start here",
+    "items": [
+      {
+        "id": "setup",
+        "kind": "setup",
+        "number": 0,
+        "title": "Before you start: prerequisites and tools",
+        "topic": "What you need, and how the course is organised",
+        "published": false
+      }
+    ]
+  },
+  "levels": [
+    {
+      "id": "track",
+      "name": "Role track: AI for Full Stack and Backend Engineers",
+      "short": "Role track",
+      "objective": "Build, secure, test and ship AI features inside real services.",
+      "completion": [
+        "Design where AI components sit in a service architecture",
+        "Implement a provider-neutral model client in your stack",
+        "Build streaming and job-based AI APIs",
+        "Run production RAG with permissions and deletion",
+        "Run agents and tools safely as backend workloads",
+        "Test and release AI services with an evaluation gate and a rollback"
+      ],
+      "modules": [
+        {
+          "id": "m01",
+          "number": 1,
+          "title": "AI-powered application architecture",
+          "summary": "Place AI components in a service architecture; decide synchronous, streaming or asynchronous interaction; decide where the model gateway lives.",
+          "topicCount": 7,
+          "projectCount": 0,
+          "plannedLessons": 8,
+          "items": [
+            {
+              "id": "m01-overview",
+              "kind": "overview",
+              "title": "Module 1: AI-powered application architecture",
+              "topic": "Place AI components in a service architecture; decide synchronous, streaming or asynchronous interaction; decide where the model gateway lives.",
+              "published": false
+            },
+            {
+              "id": "m01-where-ai-capabilities-sit-in-a-product-f",
+              "kind": "lesson",
+              "number": 1,
+              "title": "Where AI capabilities sit in a product (feature, service, platform)",
+              "topic": "AI-powered application architecture",
+              "published": false
+            },
+            {
+              "id": "m01-the-ai-gateway-service-and-its-responsib",
+              "kind": "lesson",
+              "number": 2,
+              "title": "The AI gateway service and its responsibilities",
+              "topic": "AI-powered application architecture",
+              "published": false
+            },
+            {
+              "id": "m01-backend-for-frontend-for-ai-features",
+              "kind": "lesson",
+              "number": 3,
+              "title": "Backend-for-frontend for AI features",
+              "topic": "AI-powered application architecture",
+              "published": false
+            },
+            {
+              "id": "m01-sync-streaming-and-job-based-flows-compa",
+              "kind": "lesson",
+              "number": 4,
+              "title": "Sync, streaming and job-based flows compared",
+              "topic": "AI-powered application architecture",
+              "published": false
+            },
+            {
+              "id": "m01-modular-monolith-or-services-for-ai-feat",
+              "kind": "lesson",
+              "number": 5,
+              "title": "Modular monolith or services for AI features",
+              "topic": "AI-powered application architecture",
+              "published": false
+            },
+            {
+              "id": "m01-multi-tenant-ai-service-design",
+              "kind": "lesson",
+              "number": 6,
+              "title": "Multi-tenant AI service design",
+              "topic": "AI-powered application architecture",
+              "published": false
+            },
+            {
+              "id": "m01-failure-and-degradation-at-service-level",
+              "kind": "lesson",
+              "number": 7,
+              "title": "Failure and degradation at service level",
+              "topic": "AI-powered application architecture",
+              "published": false
+            },
+            {
+              "id": "m01-project-an-architecture-and-three-adrs-f",
+              "kind": "project",
+              "number": 101,
+              "title": "Project: An architecture and three ADRs for adding an AI feature to a given service",
+              "topic": "An architecture and three ADRs for adding an AI feature to a given service",
+              "published": false
+            },
+            {
+              "id": "m01-review",
+              "kind": "review",
+              "title": "Module 1 review",
+              "topic": "Check what you learned in Module 1",
+              "published": false
+            },
+            {
+              "id": "m01-interview",
+              "kind": "interview",
+              "title": "Module 1 interview questions",
+              "topic": "Interview questions on ai-powered application architecture",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m02",
+          "number": 2,
+          "title": "LLM integration with Java/Spring Boot, Node.js and Python",
+          "summary": "Implement a provider-neutral model client in each stack: configuration, HTTP and streaming, timeouts, retries, structured output, and testing with a stand-in model.",
+          "topicCount": 8,
+          "projectCount": 0,
+          "plannedLessons": 9,
+          "items": [
+            {
+              "id": "m02-overview",
+              "kind": "overview",
+              "title": "Module 2: LLM integration with Java/Spring Boot, Node.js and Python",
+              "topic": "Implement a provider-neutral model client in each stack: configuration, HTTP and streaming, timeouts, retries, structured output, and testing with a stand-in model.",
+              "published": false
+            },
+            {
+              "id": "m02-the-client-interface-one-design-three-st",
+              "kind": "lesson",
+              "number": 8,
+              "title": "The client interface (one design, three stacks)",
+              "topic": "LLM integration with Java/Spring Boot, Node.js and Python",
+              "published": false
+            },
+            {
+              "id": "m02-calling-over-http-with-typed-requests",
+              "kind": "lesson",
+              "number": 9,
+              "title": "Calling over HTTP with typed requests",
+              "topic": "LLM integration with Java/Spring Boot, Node.js and Python",
+              "published": false
+            },
+            {
+              "id": "m02-streaming-in-python-spring-boot-reactive",
+              "kind": "lesson",
+              "number": 10,
+              "title": "Streaming in Python, Spring Boot (reactive or servlet-based) and Node.js",
+              "topic": "LLM integration with Java/Spring Boot, Node.js and Python",
+              "published": false
+            },
+            {
+              "id": "m02-retries-and-timeouts-per-stack",
+              "kind": "lesson",
+              "number": 11,
+              "title": "Retries and timeouts per stack",
+              "topic": "LLM integration with Java/Spring Boot, Node.js and Python",
+              "published": false
+            },
+            {
+              "id": "m02-mapping-structured-output-to-typed-objec",
+              "kind": "lesson",
+              "number": 12,
+              "title": "Mapping structured output to typed objects (classes, records, schemas)",
+              "topic": "LLM integration with Java/Spring Boot, Node.js and Python",
+              "published": false
+            },
+            {
+              "id": "m02-dependency-injection-and-configuration-o",
+              "kind": "lesson",
+              "number": 13,
+              "title": "Dependency injection and configuration of providers",
+              "topic": "LLM integration with Java/Spring Boot, Node.js and Python",
+              "published": false
+            },
+            {
+              "id": "m02-stand-in-models-for-unit-tests",
+              "kind": "lesson",
+              "number": 14,
+              "title": "Stand-in models for unit tests",
+              "topic": "LLM integration with Java/Spring Boot, Node.js and Python",
+              "published": false
+            },
+            {
+              "id": "m02-secrets-and-configuration-in-each-ecosys",
+              "kind": "lesson",
+              "number": 15,
+              "title": "Secrets and configuration in each ecosystem",
+              "topic": "LLM integration with Java/Spring Boot, Node.js and Python",
+              "published": false
+            },
+            {
+              "id": "m02-project-a-provider-neutral-ai-client-lib",
+              "kind": "project",
+              "number": 102,
+              "title": "Project: A provider-neutral AI client library in one chosen stack with unit and failure-injection tests",
+              "topic": "A provider-neutral AI client library in one chosen stack with unit and failure-injection tests",
+              "published": false
+            },
+            {
+              "id": "m02-review",
+              "kind": "review",
+              "title": "Module 2 review",
+              "topic": "Check what you learned in Module 2",
+              "published": false
+            },
+            {
+              "id": "m02-interview",
+              "kind": "interview",
+              "title": "Module 2 interview questions",
+              "topic": "Interview questions on llm integration with java/spring boot, node.js and python",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m03",
+          "number": 3,
+          "title": "AI API design and streaming",
+          "summary": "Design public and internal APIs for AI features: contracts, streaming protocols, errors, idempotency, long-running operations and versioning.",
+          "topicCount": 10,
+          "projectCount": 0,
+          "plannedLessons": 11,
+          "items": [
+            {
+              "id": "m03-overview",
+              "kind": "overview",
+              "title": "Module 3: AI API design and streaming",
+              "topic": "Design public and internal APIs for AI features: contracts, streaming protocols, errors, idempotency, long-running operations and versioning.",
+              "published": false
+            },
+            {
+              "id": "m03-resources-and-operations-for-ai-features",
+              "kind": "lesson",
+              "number": 16,
+              "title": "Resources and operations for AI features",
+              "topic": "AI API design and streaming",
+              "published": false
+            },
+            {
+              "id": "m03-request-design-inputs-options-limits",
+              "kind": "lesson",
+              "number": 17,
+              "title": "Request design (inputs, options, limits)",
+              "topic": "AI API design and streaming",
+              "published": false
+            },
+            {
+              "id": "m03-server-sent-events-versus-websockets-ver",
+              "kind": "lesson",
+              "number": 18,
+              "title": "Server-sent events versus WebSockets versus polling",
+              "topic": "AI API design and streaming",
+              "published": false
+            },
+            {
+              "id": "m03-streaming-message-formats-and-partial-re",
+              "kind": "lesson",
+              "number": 19,
+              "title": "Streaming message formats and partial results",
+              "topic": "AI API design and streaming",
+              "published": false
+            },
+            {
+              "id": "m03-errors-that-clients-can-act-on-retryable",
+              "kind": "lesson",
+              "number": 20,
+              "title": "Errors that clients can act on (retryable or not)",
+              "topic": "AI API design and streaming",
+              "published": false
+            },
+            {
+              "id": "m03-idempotency-keys-and-replays",
+              "kind": "lesson",
+              "number": 21,
+              "title": "Idempotency keys and replays",
+              "topic": "AI API design and streaming",
+              "published": false
+            },
+            {
+              "id": "m03-long-running-operations-and-job-resource",
+              "kind": "lesson",
+              "number": 22,
+              "title": "Long-running operations and job resources",
+              "topic": "AI API design and streaming",
+              "published": false
+            },
+            {
+              "id": "m03-pagination-and-size-limits-for-ai-output",
+              "kind": "lesson",
+              "number": 23,
+              "title": "Pagination and size limits for AI output",
+              "topic": "AI API design and streaming",
+              "published": false
+            },
+            {
+              "id": "m03-versioning-an-api-whose-behaviour-is-pro",
+              "kind": "lesson",
+              "number": 24,
+              "title": "Versioning an API whose behaviour is probabilistic",
+              "topic": "AI API design and streaming",
+              "published": false
+            },
+            {
+              "id": "m03-documenting-and-testing-the-contract",
+              "kind": "lesson",
+              "number": 25,
+              "title": "Documenting and testing the contract",
+              "topic": "AI API design and streaming",
+              "published": false
+            },
+            {
+              "id": "m03-project-a-streaming-chat-api-and-a-job-b",
+              "kind": "project",
+              "number": 103,
+              "title": "Project: A streaming chat API and a job-based analysis API with an API description and contract tests",
+              "topic": "A streaming chat API and a job-based analysis API with an API description and contract tests",
+              "published": false
+            },
+            {
+              "id": "m03-review",
+              "kind": "review",
+              "title": "Module 3 review",
+              "topic": "Check what you learned in Module 3",
+              "published": false
+            },
+            {
+              "id": "m03-interview",
+              "kind": "interview",
+              "title": "Module 3 interview questions",
+              "topic": "Interview questions on ai api design and streaming",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m04",
+          "number": 4,
+          "title": "Backend integration patterns",
+          "summary": "Integrate AI calls with queues, caches, databases, webhooks and rate limits without hurting the rest of the system.",
+          "topicCount": 8,
+          "projectCount": 0,
+          "plannedLessons": 9,
+          "items": [
+            {
+              "id": "m04-overview",
+              "kind": "overview",
+              "title": "Module 4: Backend integration patterns",
+              "topic": "Integrate AI calls with queues, caches, databases, webhooks and rate limits without hurting the rest of the system.",
+              "published": false
+            },
+            {
+              "id": "m04-queues-and-workers-for-model-calls",
+              "kind": "lesson",
+              "number": 26,
+              "title": "Queues and workers for model calls",
+              "topic": "Backend integration patterns",
+              "published": false
+            },
+            {
+              "id": "m04-caching-responses-exact-semantic-and-its",
+              "kind": "lesson",
+              "number": 27,
+              "title": "Caching responses (exact, semantic) and its risks",
+              "topic": "Backend integration patterns",
+              "published": false
+            },
+            {
+              "id": "m04-rate-limiting-and-quotas-per-user-and-te",
+              "kind": "lesson",
+              "number": 28,
+              "title": "Rate limiting and quotas per user and tenant",
+              "topic": "Backend integration patterns",
+              "published": false
+            },
+            {
+              "id": "m04-outbox-and-event-publication",
+              "kind": "lesson",
+              "number": 29,
+              "title": "Outbox and event publication",
+              "topic": "Backend integration patterns",
+              "published": false
+            },
+            {
+              "id": "m04-webhooks-and-callbacks",
+              "kind": "lesson",
+              "number": 30,
+              "title": "Webhooks and callbacks",
+              "topic": "Backend integration patterns",
+              "published": false
+            },
+            {
+              "id": "m04-bulkheads-and-isolation-so-one-tenant-ca",
+              "kind": "lesson",
+              "number": 31,
+              "title": "Bulkheads and isolation so one tenant cannot starve others",
+              "topic": "Backend integration patterns",
+              "published": false
+            },
+            {
+              "id": "m04-cost-guards-in-the-request-path",
+              "kind": "lesson",
+              "number": 32,
+              "title": "Cost guards in the request path",
+              "topic": "Backend integration patterns",
+              "published": false
+            },
+            {
+              "id": "m04-transaction-boundaries-around-slow-unrel",
+              "kind": "lesson",
+              "number": 33,
+              "title": "Transaction boundaries around slow, unreliable calls",
+              "topic": "Backend integration patterns",
+              "published": false
+            },
+            {
+              "id": "m04-project-a-multi-tenant-ai-endpoint-with",
+              "kind": "project",
+              "number": 104,
+              "title": "Project: A multi-tenant AI endpoint with quotas, a job queue, caching rules and an isolation test",
+              "topic": "A multi-tenant AI endpoint with quotas, a job queue, caching rules and an isolation test",
+              "published": false
+            },
+            {
+              "id": "m04-review",
+              "kind": "review",
+              "title": "Module 4 review",
+              "topic": "Check what you learned in Module 4",
+              "published": false
+            },
+            {
+              "id": "m04-interview",
+              "kind": "interview",
+              "title": "Module 4 interview questions",
+              "topic": "Interview questions on backend integration patterns",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m05",
+          "number": 5,
+          "title": "Vector databases and PostgreSQL vector search",
+          "summary": "Choose and operate a vector store; implement vector and hybrid search in a relational database; tune indexes; model data so filters and permissions work.",
+          "topicCount": 8,
+          "projectCount": 0,
+          "plannedLessons": 9,
+          "items": [
+            {
+              "id": "m05-overview",
+              "kind": "overview",
+              "title": "Module 5: Vector databases and PostgreSQL vector search",
+              "topic": "Choose and operate a vector store; implement vector and hybrid search in a relational database; tune indexes; model data so filters and permissions work.",
+              "published": false
+            },
+            {
+              "id": "m05-dedicated-vector-stores-versus-vector-su",
+              "kind": "lesson",
+              "number": 34,
+              "title": "Dedicated vector stores versus vector support in a general database",
+              "topic": "Vector databases and PostgreSQL vector search",
+              "published": false
+            },
+            {
+              "id": "m05-storing-embeddings-beside-relational-dat",
+              "kind": "lesson",
+              "number": 35,
+              "title": "Storing embeddings beside relational data",
+              "topic": "Vector databases and PostgreSQL vector search",
+              "published": false
+            },
+            {
+              "id": "m05-approximate-nearest-neighbour-index-fami",
+              "kind": "lesson",
+              "number": 36,
+              "title": "Approximate nearest-neighbour index families and their trade-offs (recall, memory, build time, update cost)",
+              "topic": "Vector databases and PostgreSQL vector search",
+              "published": false
+            },
+            {
+              "id": "m05-filtering-with-metadata-and-permissions",
+              "kind": "lesson",
+              "number": 37,
+              "title": "Filtering with metadata and permissions",
+              "topic": "Vector databases and PostgreSQL vector search",
+              "published": false
+            },
+            {
+              "id": "m05-hybrid-queries-combining-full-text-and-v",
+              "kind": "lesson",
+              "number": 38,
+              "title": "Hybrid queries combining full-text and vector search",
+              "topic": "Vector databases and PostgreSQL vector search",
+              "published": false
+            },
+            {
+              "id": "m05-re-embedding-and-migration-when-a-model",
+              "kind": "lesson",
+              "number": 39,
+              "title": "Re-embedding and migration when a model changes",
+              "topic": "Vector databases and PostgreSQL vector search",
+              "published": false
+            },
+            {
+              "id": "m05-capacity-and-backup",
+              "kind": "lesson",
+              "number": 40,
+              "title": "Capacity and backup",
+              "topic": "Vector databases and PostgreSQL vector search",
+              "published": false
+            },
+            {
+              "id": "m05-testing-recall-against-a-known-good-base",
+              "kind": "lesson",
+              "number": 41,
+              "title": "Testing recall against a known-good baseline",
+              "topic": "Vector databases and PostgreSQL vector search",
+              "published": false
+            },
+            {
+              "id": "m05-project-a-hybrid-search-service-over-a-d",
+              "kind": "project",
+              "number": 105,
+              "title": "Project: A hybrid search service over a document set with permission filters and a recall benchmark",
+              "topic": "A hybrid search service over a document set with permission filters and a recall benchmark",
+              "published": false
+            },
+            {
+              "id": "m05-review",
+              "kind": "review",
+              "title": "Module 5 review",
+              "topic": "Check what you learned in Module 5",
+              "published": false
+            },
+            {
+              "id": "m05-interview",
+              "kind": "interview",
+              "title": "Module 5 interview questions",
+              "topic": "Interview questions on vector databases and postgresql vector search",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m06",
+          "number": 6,
+          "title": "AI application state and conversation management",
+          "summary": "Persist and manage conversations, user context and application state across requests, devices and failures.",
+          "topicCount": 9,
+          "projectCount": 0,
+          "plannedLessons": 10,
+          "items": [
+            {
+              "id": "m06-overview",
+              "kind": "overview",
+              "title": "Module 6: AI application state and conversation management",
+              "topic": "Persist and manage conversations, user context and application state across requests, devices and failures.",
+              "published": false
+            },
+            {
+              "id": "m06-the-state-an-ai-application-keeps",
+              "kind": "lesson",
+              "number": 42,
+              "title": "The state an AI application keeps",
+              "topic": "AI application state and conversation management",
+              "published": false
+            },
+            {
+              "id": "m06-conversation-records-and-threading",
+              "kind": "lesson",
+              "number": 43,
+              "title": "Conversation records and threading",
+              "topic": "AI application state and conversation management",
+              "published": false
+            },
+            {
+              "id": "m06-storing-messages-attachments-and-tool-re",
+              "kind": "lesson",
+              "number": 44,
+              "title": "Storing messages, attachments and tool results",
+              "topic": "AI application state and conversation management",
+              "published": false
+            },
+            {
+              "id": "m06-assembling-context-from-stored-state-cal",
+              "kind": "lesson",
+              "number": 45,
+              "title": "Assembling context from stored state (calling the F04 assembler)",
+              "topic": "AI application state and conversation management",
+              "published": false
+            },
+            {
+              "id": "m06-concurrency-and-ordering-in-multi-device",
+              "kind": "lesson",
+              "number": 46,
+              "title": "Concurrency and ordering in multi-device sessions",
+              "topic": "AI application state and conversation management",
+              "published": false
+            },
+            {
+              "id": "m06-retention-deletion-and-export",
+              "kind": "lesson",
+              "number": 47,
+              "title": "Retention, deletion and export",
+              "topic": "AI application state and conversation management",
+              "published": false
+            },
+            {
+              "id": "m06-branching-and-regeneration",
+              "kind": "lesson",
+              "number": 48,
+              "title": "Branching and regeneration",
+              "topic": "AI application state and conversation management",
+              "published": false
+            },
+            {
+              "id": "m06-privacy-and-per-tenant-isolation-in-stor",
+              "kind": "lesson",
+              "number": 49,
+              "title": "Privacy and per-tenant isolation in storage",
+              "topic": "AI application state and conversation management",
+              "published": false
+            },
+            {
+              "id": "m06-cost-of-stored-history",
+              "kind": "lesson",
+              "number": 50,
+              "title": "Cost of stored history",
+              "topic": "AI application state and conversation management",
+              "published": false
+            },
+            {
+              "id": "m06-project-a-conversation-service-with-thre",
+              "kind": "project",
+              "number": 106,
+              "title": "Project: A conversation service with threads, regeneration, retention rules and a verified deletion",
+              "topic": "A conversation service with threads, regeneration, retention rules and a verified deletion",
+              "published": false
+            },
+            {
+              "id": "m06-review",
+              "kind": "review",
+              "title": "Module 6 review",
+              "topic": "Check what you learned in Module 6",
+              "published": false
+            },
+            {
+              "id": "m06-interview",
+              "kind": "interview",
+              "title": "Module 6 interview questions",
+              "topic": "Interview questions on ai application state and conversation management",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m07",
+          "number": 7,
+          "title": "Production RAG implementation",
+          "summary": "Implement a RAG service with permission-aware retrieval, freshness handling, caching, observability and an evaluation gate.",
+          "topicCount": 10,
+          "projectCount": 0,
+          "plannedLessons": 11,
+          "items": [
+            {
+              "id": "m07-overview",
+              "kind": "overview",
+              "title": "Module 7: Production RAG implementation",
+              "topic": "Implement a RAG service with permission-aware retrieval, freshness handling, caching, observability and an evaluation gate.",
+              "published": false
+            },
+            {
+              "id": "m07-service-structure-for-rag-ingest-query-a",
+              "kind": "lesson",
+              "number": 51,
+              "title": "Service structure for RAG (ingest, query, admin)",
+              "topic": "Production RAG implementation",
+              "published": false
+            },
+            {
+              "id": "m07-synchronous-query-path-latency-budget",
+              "kind": "lesson",
+              "number": 52,
+              "title": "Synchronous query path latency budget",
+              "topic": "Production RAG implementation",
+              "published": false
+            },
+            {
+              "id": "m07-permission-filtering-at-query-time",
+              "kind": "lesson",
+              "number": 53,
+              "title": "Permission filtering at query time",
+              "topic": "Production RAG implementation",
+              "published": false
+            },
+            {
+              "id": "m07-incremental-ingestion-and-deletes",
+              "kind": "lesson",
+              "number": 54,
+              "title": "Incremental ingestion and deletes",
+              "topic": "Production RAG implementation",
+              "published": false
+            },
+            {
+              "id": "m07-index-versioning-and-blue-green-re-index",
+              "kind": "lesson",
+              "number": 55,
+              "title": "Index versioning and blue-green re-indexing",
+              "topic": "Production RAG implementation",
+              "published": false
+            },
+            {
+              "id": "m07-caching-and-answer-reuse",
+              "kind": "lesson",
+              "number": 56,
+              "title": "Caching and answer reuse",
+              "topic": "Production RAG implementation",
+              "published": false
+            },
+            {
+              "id": "m07-citations-in-the-api",
+              "kind": "lesson",
+              "number": 57,
+              "title": "Citations in the API",
+              "topic": "Production RAG implementation",
+              "published": false
+            },
+            {
+              "id": "m07-tracing-a-query-end-to-end",
+              "kind": "lesson",
+              "number": 58,
+              "title": "Tracing a query end to end",
+              "topic": "Production RAG implementation",
+              "published": false
+            },
+            {
+              "id": "m07-an-evaluation-gate-in-ci",
+              "kind": "lesson",
+              "number": 59,
+              "title": "An evaluation gate in CI",
+              "topic": "Production RAG implementation",
+              "published": false
+            },
+            {
+              "id": "m07-operating-cost",
+              "kind": "lesson",
+              "number": 60,
+              "title": "Operating cost",
+              "topic": "Production RAG implementation",
+              "published": false
+            },
+            {
+              "id": "m07-project-a-production-shaped-rag-service",
+              "kind": "project",
+              "number": 107,
+              "title": "Project: A production-shaped RAG service with ingest, query, deletion, permission tests and a CI quality gate",
+              "topic": "A production-shaped RAG service with ingest, query, deletion, permission tests and a CI quality gate",
+              "published": false
+            },
+            {
+              "id": "m07-review",
+              "kind": "review",
+              "title": "Module 7 review",
+              "topic": "Check what you learned in Module 7",
+              "published": false
+            },
+            {
+              "id": "m07-interview",
+              "kind": "interview",
+              "title": "Module 7 interview questions",
+              "topic": "Interview questions on production rag implementation",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m08",
+          "number": 8,
+          "title": "Agent execution and orchestration implementation",
+          "summary": "Run agents and workflows as reliable backend workloads: queues, checkpoints, concurrency, streaming of progress, cancellation and cost control.",
+          "topicCount": 9,
+          "projectCount": 0,
+          "plannedLessons": 10,
+          "items": [
+            {
+              "id": "m08-overview",
+              "kind": "overview",
+              "title": "Module 8: Agent execution and orchestration implementation",
+              "topic": "Run agents and workflows as reliable backend workloads: queues, checkpoints, concurrency, streaming of progress, cancellation and cost control.",
+              "published": false
+            },
+            {
+              "id": "m08-agent-runs-as-jobs",
+              "kind": "lesson",
+              "number": 61,
+              "title": "Agent runs as jobs",
+              "topic": "Agent execution and orchestration implementation",
+              "published": false
+            },
+            {
+              "id": "m08-checkpointing-and-resume-in-a-database",
+              "kind": "lesson",
+              "number": 62,
+              "title": "Checkpointing and resume in a database",
+              "topic": "Agent execution and orchestration implementation",
+              "published": false
+            },
+            {
+              "id": "m08-streaming-progress-to-clients",
+              "kind": "lesson",
+              "number": 63,
+              "title": "Streaming progress to clients",
+              "topic": "Agent execution and orchestration implementation",
+              "published": false
+            },
+            {
+              "id": "m08-cancellation-and-timeouts",
+              "kind": "lesson",
+              "number": 64,
+              "title": "Cancellation and timeouts",
+              "topic": "Agent execution and orchestration implementation",
+              "published": false
+            },
+            {
+              "id": "m08-concurrency-limits-and-fair-scheduling",
+              "kind": "lesson",
+              "number": 65,
+              "title": "Concurrency limits and fair scheduling",
+              "topic": "Agent execution and orchestration implementation",
+              "published": false
+            },
+            {
+              "id": "m08-budgets-per-run-and-per-tenant",
+              "kind": "lesson",
+              "number": 66,
+              "title": "Budgets per run and per tenant",
+              "topic": "Agent execution and orchestration implementation",
+              "published": false
+            },
+            {
+              "id": "m08-idempotent-tool-execution-under-retries",
+              "kind": "lesson",
+              "number": 67,
+              "title": "Idempotent tool execution under retries",
+              "topic": "Agent execution and orchestration implementation",
+              "published": false
+            },
+            {
+              "id": "m08-replay-from-logs",
+              "kind": "lesson",
+              "number": 68,
+              "title": "Replay from logs",
+              "topic": "Agent execution and orchestration implementation",
+              "published": false
+            },
+            {
+              "id": "m08-multi-tenant-isolation-of-runs",
+              "kind": "lesson",
+              "number": 69,
+              "title": "Multi-tenant isolation of runs",
+              "topic": "Agent execution and orchestration implementation",
+              "published": false
+            },
+            {
+              "id": "m08-project-an-agent-run-service-with-checkp",
+              "kind": "project",
+              "number": 108,
+              "title": "Project: An agent-run service with checkpoints, cancellation, progress streaming and crash-recovery tests",
+              "topic": "An agent-run service with checkpoints, cancellation, progress streaming and crash-recovery tests",
+              "published": false
+            },
+            {
+              "id": "m08-review",
+              "kind": "review",
+              "title": "Module 8 review",
+              "topic": "Check what you learned in Module 8",
+              "published": false
+            },
+            {
+              "id": "m08-interview",
+              "kind": "interview",
+              "title": "Module 8 interview questions",
+              "topic": "Interview questions on agent execution and orchestration implementation",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m09",
+          "number": 9,
+          "title": "Secure tool integration",
+          "summary": "Expose internal systems to agents safely: delegated identity, scoped authorization, input validation, sandboxing, audit and approval.",
+          "topicCount": 9,
+          "projectCount": 0,
+          "plannedLessons": 10,
+          "items": [
+            {
+              "id": "m09-overview",
+              "kind": "overview",
+              "title": "Module 9: Secure tool integration",
+              "topic": "Expose internal systems to agents safely: delegated identity, scoped authorization, input validation, sandboxing, audit and approval.",
+              "published": false
+            },
+            {
+              "id": "m09-mapping-a-user-s-rights-to-an-agent-s-to",
+              "kind": "lesson",
+              "number": 70,
+              "title": "Mapping a user's rights to an agent's tool authority",
+              "topic": "Secure tool integration",
+              "published": false
+            },
+            {
+              "id": "m09-token-exchange-and-short-lived-credentia",
+              "kind": "lesson",
+              "number": 71,
+              "title": "Token exchange and short-lived credentials",
+              "topic": "Secure tool integration",
+              "published": false
+            },
+            {
+              "id": "m09-scopes-per-tool-and-per-tenant",
+              "kind": "lesson",
+              "number": 72,
+              "title": "Scopes per tool and per tenant",
+              "topic": "Secure tool integration",
+              "published": false
+            },
+            {
+              "id": "m09-validating-tool-arguments-server-side",
+              "kind": "lesson",
+              "number": 73,
+              "title": "Validating tool arguments server-side",
+              "topic": "Secure tool integration",
+              "published": false
+            },
+            {
+              "id": "m09-sandboxed-execution",
+              "kind": "lesson",
+              "number": 74,
+              "title": "Sandboxed execution",
+              "topic": "Secure tool integration",
+              "published": false
+            },
+            {
+              "id": "m09-approval-flows-for-high-impact-actions",
+              "kind": "lesson",
+              "number": 75,
+              "title": "Approval flows for high-impact actions",
+              "topic": "Secure tool integration",
+              "published": false
+            },
+            {
+              "id": "m09-secrets-handling",
+              "kind": "lesson",
+              "number": 76,
+              "title": "Secrets handling",
+              "topic": "Secure tool integration",
+              "published": false
+            },
+            {
+              "id": "m09-audit-logs-and-tamper-evidence",
+              "kind": "lesson",
+              "number": 77,
+              "title": "Audit logs and tamper evidence",
+              "topic": "Secure tool integration",
+              "published": false
+            },
+            {
+              "id": "m09-securing-an-mcp-server-end-to-end",
+              "kind": "lesson",
+              "number": 78,
+              "title": "Securing an MCP server end to end",
+              "topic": "Secure tool integration",
+              "published": false
+            },
+            {
+              "id": "m09-project-a-secured-tool-server-with-deleg",
+              "kind": "project",
+              "number": 109,
+              "title": "Project: A secured tool server with delegated identity, scopes, validation, approval and audit, plus an injection test suite",
+              "topic": "A secured tool server with delegated identity, scopes, validation, approval and audit, plus an injection test suite",
+              "published": false
+            },
+            {
+              "id": "m09-review",
+              "kind": "review",
+              "title": "Module 9 review",
+              "topic": "Check what you learned in Module 9",
+              "published": false
+            },
+            {
+              "id": "m09-interview",
+              "kind": "interview",
+              "title": "Module 9 interview questions",
+              "topic": "Interview questions on secure tool integration",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m10",
+          "number": 10,
+          "title": "AI application testing and deployment",
+          "summary": "Test AI services at every level and deploy them with safe releases.",
+          "topicCount": 11,
+          "projectCount": 0,
+          "plannedLessons": 12,
+          "items": [
+            {
+              "id": "m10-overview",
+              "kind": "overview",
+              "title": "Module 10: AI application testing and deployment",
+              "topic": "Test AI services at every level and deploy them with safe releases.",
+              "published": false
+            },
+            {
+              "id": "m10-the-test-pyramid-for-ai-services",
+              "kind": "lesson",
+              "number": 79,
+              "title": "The test pyramid for AI services",
+              "topic": "AI application testing and deployment",
+              "published": false
+            },
+            {
+              "id": "m10-unit-tests-with-stand-in-models",
+              "kind": "lesson",
+              "number": 80,
+              "title": "Unit tests with stand-in models",
+              "topic": "AI application testing and deployment",
+              "published": false
+            },
+            {
+              "id": "m10-contract-tests",
+              "kind": "lesson",
+              "number": 81,
+              "title": "Contract tests",
+              "topic": "AI application testing and deployment",
+              "published": false
+            },
+            {
+              "id": "m10-recorded-response-tests-and-their-limits",
+              "kind": "lesson",
+              "number": 82,
+              "title": "Recorded-response tests and their limits",
+              "topic": "AI application testing and deployment",
+              "published": false
+            },
+            {
+              "id": "m10-evaluation-in-ci-with-thresholds",
+              "kind": "lesson",
+              "number": 83,
+              "title": "Evaluation in CI with thresholds",
+              "topic": "AI application testing and deployment",
+              "published": false
+            },
+            {
+              "id": "m10-load-and-soak-tests-including-cost",
+              "kind": "lesson",
+              "number": 84,
+              "title": "Load and soak tests including cost",
+              "topic": "AI application testing and deployment",
+              "published": false
+            },
+            {
+              "id": "m10-failure-injection-tests",
+              "kind": "lesson",
+              "number": 85,
+              "title": "Failure-injection tests",
+              "topic": "AI application testing and deployment",
+              "published": false
+            },
+            {
+              "id": "m10-configuration-and-prompt-versioning-in-d",
+              "kind": "lesson",
+              "number": 86,
+              "title": "Configuration and prompt versioning in deployment",
+              "topic": "AI application testing and deployment",
+              "published": false
+            },
+            {
+              "id": "m10-canary-releases-and-rollback-for-prompts",
+              "kind": "lesson",
+              "number": 87,
+              "title": "Canary releases and rollback for prompts and models",
+              "topic": "AI application testing and deployment",
+              "published": false
+            },
+            {
+              "id": "m10-secrets-and-environments",
+              "kind": "lesson",
+              "number": 88,
+              "title": "Secrets and environments",
+              "topic": "AI application testing and deployment",
+              "published": false
+            },
+            {
+              "id": "m10-deployment-of-long-running-agent-workers",
+              "kind": "lesson",
+              "number": 89,
+              "title": "Deployment of long-running agent workers",
+              "topic": "AI application testing and deployment",
+              "published": false
+            },
+            {
+              "id": "m10-project-a-ci-cd-pipeline-for-an-ai-servi",
+              "kind": "project",
+              "number": 110,
+              "title": "Project: A CI/CD pipeline for an AI service with tests, an evaluation gate, a canary and a rollback drill",
+              "topic": "A CI/CD pipeline for an AI service with tests, an evaluation gate, a canary and a rollback drill",
+              "published": false
+            },
+            {
+              "id": "m10-review",
+              "kind": "review",
+              "title": "Module 10 review",
+              "topic": "Check what you learned in Module 10",
+              "published": false
+            },
+            {
+              "id": "m10-interview",
+              "kind": "interview",
+              "title": "Module 10 interview questions",
+              "topic": "Interview questions on ai application testing and deployment",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m11",
+          "number": 11,
+          "title": "AI coding agents and software engineering workflows",
+          "summary": "Use and govern coding agents in a team: give them the right context, constrain what they can do, review their changes, and keep quality and security.",
+          "topicCount": 11,
+          "projectCount": 0,
+          "plannedLessons": 12,
+          "items": [
+            {
+              "id": "m11-overview",
+              "kind": "overview",
+              "title": "Module 11: AI coding agents and software engineering workflows",
+              "topic": "Use and govern coding agents in a team: give them the right context, constrain what they can do, review their changes, and keep quality and security.",
+              "published": false
+            },
+            {
+              "id": "m11-what-coding-agents-do-well-and-badly",
+              "kind": "lesson",
+              "number": 90,
+              "title": "What coding agents do well and badly",
+              "topic": "AI coding agents and software engineering workflows",
+              "published": false
+            },
+            {
+              "id": "m11-giving-an-agent-project-context-conventi",
+              "kind": "lesson",
+              "number": 91,
+              "title": "Giving an agent project context (conventions, commands, tests)",
+              "topic": "AI coding agents and software engineering workflows",
+              "published": false
+            },
+            {
+              "id": "m11-task-sizing-and-decomposition",
+              "kind": "lesson",
+              "number": 92,
+              "title": "Task sizing and decomposition",
+              "topic": "AI coding agents and software engineering workflows",
+              "published": false
+            },
+            {
+              "id": "m11-sandboxes-permissions-and-secrets",
+              "kind": "lesson",
+              "number": 93,
+              "title": "Sandboxes, permissions and secrets",
+              "topic": "AI coding agents and software engineering workflows",
+              "published": false
+            },
+            {
+              "id": "m11-reviewing-agent-written-changes",
+              "kind": "lesson",
+              "number": 94,
+              "title": "Reviewing agent-written changes",
+              "topic": "AI coding agents and software engineering workflows",
+              "published": false
+            },
+            {
+              "id": "m11-tests-as-the-contract",
+              "kind": "lesson",
+              "number": 95,
+              "title": "Tests as the contract",
+              "topic": "AI coding agents and software engineering workflows",
+              "published": false
+            },
+            {
+              "id": "m11-ci-guardrails-for-agent-changes",
+              "kind": "lesson",
+              "number": 96,
+              "title": "CI guardrails for agent changes",
+              "topic": "AI coding agents and software engineering workflows",
+              "published": false
+            },
+            {
+              "id": "m11-dependency-and-supply-chain-risks",
+              "kind": "lesson",
+              "number": 97,
+              "title": "Dependency and supply-chain risks",
+              "topic": "AI coding agents and software engineering workflows",
+              "published": false
+            },
+            {
+              "id": "m11-measuring-productivity-and-quality-hones",
+              "kind": "lesson",
+              "number": 98,
+              "title": "Measuring productivity and quality honestly",
+              "topic": "AI coding agents and software engineering workflows",
+              "published": false
+            },
+            {
+              "id": "m11-team-policy-and-attribution",
+              "kind": "lesson",
+              "number": 99,
+              "title": "Team policy and attribution",
+              "topic": "AI coding agents and software engineering workflows",
+              "published": false
+            },
+            {
+              "id": "m11-using-agents-for-migration-testing-and-d",
+              "kind": "lesson",
+              "number": 100,
+              "title": "Using agents for migration, testing and documentation",
+              "topic": "AI coding agents and software engineering workflows",
+              "published": false
+            },
+            {
+              "id": "m11-project-an-agent-assisted-change-workflo",
+              "kind": "project",
+              "number": 111,
+              "title": "Project: An agent-assisted change workflow on a real repository: guidance, sandbox, task decomposition, review checklist and CI guardrails, with a measured comparison against manual work",
+              "topic": "An agent-assisted change workflow on a real repository: guidance, sandbox, task decomposition, review checklist and CI guardrails, with a measured comparison against manual work",
+              "published": false
+            },
+            {
+              "id": "m11-review",
+              "kind": "review",
+              "title": "Module 11 review",
+              "topic": "Check what you learned in Module 11",
+              "published": false
+            },
+            {
+              "id": "m11-interview",
+              "kind": "interview",
+              "title": "Module 11 interview questions",
+              "topic": "Interview questions on ai coding agents and software engineering workflows",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m12",
+          "number": 12,
+          "title": "Track capstone",
+          "summary": "Build a multi-tenant assistant service with: streaming and job APIs (B3), a provider-neutral client (B2), permission-aware production RAG (B5, B7), conversation state with verified deletion (B6), an agent that uses secured tools (B8, B9), quotas and isolation (B4), a CI/CD pipeline with an evaluation gate and a rollback drill (B10), and an architecture package with ADRs (B1, F17).",
+          "topicCount": 0,
+          "projectCount": 1,
+          "plannedLessons": 0,
+          "items": [
+            {
+              "id": "m12-overview",
+              "kind": "overview",
+              "title": "Module 12: Track capstone",
+              "topic": "Build a multi-tenant assistant service with: streaming and job APIs (B3), a provider-neutral client (B2), permission-aware production RAG (B5, B7), conversation state with verified deletion (B6), an agent that uses secured tools (B8, B9), quotas and isolation (B4), a CI/CD pipeline with an evaluation gate and a rollback drill (B10), and an architecture package with ADRs (B1, F17).",
+              "published": false
+            },
+            {
+              "id": "m12-capstone-ship-an-ai-feature-into-a-real",
+              "kind": "project",
+              "number": 112,
+              "title": "Capstone: Ship an AI feature into a real service",
+              "topic": "Ship an AI feature into a real service",
+              "published": false
+            },
+            {
+              "id": "m12-review",
+              "kind": "review",
+              "title": "Module 12 review",
+              "topic": "Check what you learned in Module 12",
+              "published": false
+            },
+            {
+              "id": "m12-interview",
+              "kind": "interview",
+              "title": "Module 12 interview questions",
+              "topic": "Interview questions on track capstone",
+              "published": false
+            }
+          ],
+          "projects": [
+            "Capstone: Ship an AI feature into a real service"
+          ]
+        }
+      ]
+    }
+  ],
+  "capstone": [
+    "Ship an AI feature into a real service"
+  ]
+}

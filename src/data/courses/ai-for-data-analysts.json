@@ -1,0 +1,1111 @@
+{
+  "start": {
+    "id": "start",
+    "title": "Start here",
+    "items": [
+      {
+        "id": "setup",
+        "kind": "setup",
+        "number": 0,
+        "title": "Before you start: prerequisites and tools",
+        "topic": "What you need, and how the course is organised",
+        "published": false
+      }
+    ]
+  },
+  "levels": [
+    {
+      "id": "track",
+      "name": "Role track: AI for Data Analysts",
+      "short": "Role track",
+      "objective": "Use AI to analyse data, give people trustworthy natural-language access to it, and validate what AI produces.",
+      "completion": [
+        "Draft and verify AI-written SQL",
+        "Build and evaluate a safe text-to-SQL system",
+        "Define a semantic layer that people and AI use the same way",
+        "Automate reports whose numbers always come from queries",
+        "Validate any AI-generated analysis before it is used"
+      ],
+      "modules": [
+        {
+          "id": "m01",
+          "number": 1,
+          "title": "AI-assisted SQL and advanced analytics",
+          "summary": "Use a model to draft, explain, optimize and debug SQL, and verify every query before trusting it.",
+          "topicCount": 9,
+          "projectCount": 0,
+          "plannedLessons": 10,
+          "items": [
+            {
+              "id": "m01-overview",
+              "kind": "overview",
+              "title": "Module 1: AI-assisted SQL and advanced analytics",
+              "topic": "Use a model to draft, explain, optimize and debug SQL, and verify every query before trusting it.",
+              "published": false
+            },
+            {
+              "id": "m01-giving-a-model-the-schema-and-the-questi",
+              "kind": "lesson",
+              "number": 1,
+              "title": "Giving a model the schema and the question",
+              "topic": "AI-assisted SQL and advanced analytics",
+              "published": false
+            },
+            {
+              "id": "m01-drafting-queries-and-ctes",
+              "kind": "lesson",
+              "number": 2,
+              "title": "Drafting queries and CTEs",
+              "topic": "AI-assisted SQL and advanced analytics",
+              "published": false
+            },
+            {
+              "id": "m01-window-functions-and-cohort-analyses-wit",
+              "kind": "lesson",
+              "number": 3,
+              "title": "Window functions and cohort analyses with AI help",
+              "topic": "AI-assisted SQL and advanced analytics",
+              "published": false
+            },
+            {
+              "id": "m01-explaining-and-reviewing-unfamiliar-quer",
+              "kind": "lesson",
+              "number": 4,
+              "title": "Explaining and reviewing unfamiliar queries",
+              "topic": "AI-assisted SQL and advanced analytics",
+              "published": false
+            },
+            {
+              "id": "m01-optimizing-with-execution-plans",
+              "kind": "lesson",
+              "number": 5,
+              "title": "Optimizing with execution plans",
+              "topic": "AI-assisted SQL and advanced analytics",
+              "published": false
+            },
+            {
+              "id": "m01-debugging-wrong-results",
+              "kind": "lesson",
+              "number": 6,
+              "title": "Debugging wrong results",
+              "topic": "AI-assisted SQL and advanced analytics",
+              "published": false
+            },
+            {
+              "id": "m01-verifying-with-row-counts-reconciliation",
+              "kind": "lesson",
+              "number": 7,
+              "title": "Verifying with row counts, reconciliation and known totals",
+              "topic": "AI-assisted SQL and advanced analytics",
+              "published": false
+            },
+            {
+              "id": "m01-keeping-a-library-of-verified-queries",
+              "kind": "lesson",
+              "number": 8,
+              "title": "Keeping a library of verified queries",
+              "topic": "AI-assisted SQL and advanced analytics",
+              "published": false
+            },
+            {
+              "id": "m01-what-a-model-gets-wrong-in-sql-joins-tha",
+              "kind": "lesson",
+              "number": 9,
+              "title": "What a model gets wrong in SQL (joins that multiply rows, time-zone and null handling, ambiguous definitions)",
+              "topic": "AI-assisted SQL and advanced analytics",
+              "published": false
+            },
+            {
+              "id": "m01-project-a-verified-query-library-for-a-s",
+              "kind": "project",
+              "number": 85,
+              "title": "Project: A verified query library for a sample warehouse, each query with a stated check",
+              "topic": "A verified query library for a sample warehouse, each query with a stated check",
+              "published": false
+            },
+            {
+              "id": "m01-review",
+              "kind": "review",
+              "title": "Module 1 review",
+              "topic": "Check what you learned in Module 1",
+              "published": false
+            },
+            {
+              "id": "m01-interview",
+              "kind": "interview",
+              "title": "Module 1 interview questions",
+              "topic": "Interview questions on ai-assisted sql and advanced analytics",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m02",
+          "number": 2,
+          "title": "Natural-language-to-SQL systems",
+          "summary": "Design, build and evaluate a system that answers business questions by generating SQL, safely.",
+          "topicCount": 9,
+          "projectCount": 0,
+          "plannedLessons": 10,
+          "items": [
+            {
+              "id": "m02-overview",
+              "kind": "overview",
+              "title": "Module 2: Natural-language-to-SQL systems",
+              "topic": "Design, build and evaluate a system that answers business questions by generating SQL, safely.",
+              "published": false
+            },
+            {
+              "id": "m02-the-text-to-sql-pipeline-understand-retr",
+              "kind": "lesson",
+              "number": 10,
+              "title": "The text-to-SQL pipeline (understand, retrieve schema, generate, validate, execute, explain)",
+              "topic": "Natural-language-to-SQL systems",
+              "published": false
+            },
+            {
+              "id": "m02-giving-the-model-the-right-schema-and-ex",
+              "kind": "lesson",
+              "number": 11,
+              "title": "Giving the model the right schema and examples (retrieval over tables, columns, descriptions and sample queries)",
+              "topic": "Natural-language-to-SQL systems",
+              "published": false
+            },
+            {
+              "id": "m02-handling-ambiguity-by-asking-or-by-stati",
+              "kind": "lesson",
+              "number": 12,
+              "title": "Handling ambiguity by asking or by stating assumptions",
+              "topic": "Natural-language-to-SQL systems",
+              "published": false
+            },
+            {
+              "id": "m02-read-only-and-row-limited-execution",
+              "kind": "lesson",
+              "number": 13,
+              "title": "Read-only and row-limited execution",
+              "topic": "Natural-language-to-SQL systems",
+              "published": false
+            },
+            {
+              "id": "m02-validation-parsing-allow-lists-cost-esti",
+              "kind": "lesson",
+              "number": 14,
+              "title": "Validation (parsing, allow-lists, cost estimates)",
+              "topic": "Natural-language-to-SQL systems",
+              "published": false
+            },
+            {
+              "id": "m02-self-repair-from-errors",
+              "kind": "lesson",
+              "number": 15,
+              "title": "Self-repair from errors",
+              "topic": "Natural-language-to-SQL systems",
+              "published": false
+            },
+            {
+              "id": "m02-evaluating-accuracy-execution-match-vers",
+              "kind": "lesson",
+              "number": 16,
+              "title": "Evaluating accuracy (execution match versus semantic match)",
+              "topic": "Natural-language-to-SQL systems",
+              "published": false
+            },
+            {
+              "id": "m02-handling-many-tables",
+              "kind": "lesson",
+              "number": 17,
+              "title": "Handling many tables",
+              "topic": "Natural-language-to-SQL systems",
+              "published": false
+            },
+            {
+              "id": "m02-security-and-permissions-in-generated-qu",
+              "kind": "lesson",
+              "number": 18,
+              "title": "Security and permissions in generated queries",
+              "topic": "Natural-language-to-SQL systems",
+              "published": false
+            },
+            {
+              "id": "m02-project-a-text-to-sql-assistant-over-a-s",
+              "kind": "project",
+              "number": 86,
+              "title": "Project: A text-to-SQL assistant over a sample warehouse with a measured accuracy report and a safety test suite",
+              "topic": "A text-to-SQL assistant over a sample warehouse with a measured accuracy report and a safety test suite",
+              "published": false
+            },
+            {
+              "id": "m02-review",
+              "kind": "review",
+              "title": "Module 2 review",
+              "topic": "Check what you learned in Module 2",
+              "published": false
+            },
+            {
+              "id": "m02-interview",
+              "kind": "interview",
+              "title": "Module 2 interview questions",
+              "topic": "Interview questions on natural-language-to-sql systems",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m03",
+          "number": 3,
+          "title": "AI-powered business intelligence",
+          "summary": "Add AI to BI work: assisted dashboard creation, natural-language exploration, explanations of changes, anomaly highlights and governed self-service.",
+          "topicCount": 9,
+          "projectCount": 0,
+          "plannedLessons": 10,
+          "items": [
+            {
+              "id": "m03-overview",
+              "kind": "overview",
+              "title": "Module 3: AI-powered business intelligence",
+              "topic": "Add AI to BI work: assisted dashboard creation, natural-language exploration, explanations of changes, anomaly highlights and governed self-service.",
+              "published": false
+            },
+            {
+              "id": "m03-where-ai-fits-in-a-bi-stack",
+              "kind": "lesson",
+              "number": 19,
+              "title": "Where AI fits in a BI stack",
+              "topic": "AI-powered business intelligence",
+              "published": false
+            },
+            {
+              "id": "m03-assisted-dashboard-and-chart-creation",
+              "kind": "lesson",
+              "number": 20,
+              "title": "Assisted dashboard and chart creation",
+              "topic": "AI-powered business intelligence",
+              "published": false
+            },
+            {
+              "id": "m03-natural-language-exploration-over-govern",
+              "kind": "lesson",
+              "number": 21,
+              "title": "Natural-language exploration over governed datasets",
+              "topic": "AI-powered business intelligence",
+              "published": false
+            },
+            {
+              "id": "m03-explaining-metric-changes-why-did-this-m",
+              "kind": "lesson",
+              "number": 22,
+              "title": "Explaining metric changes (\"why did this move?\")",
+              "topic": "AI-powered business intelligence",
+              "published": false
+            },
+            {
+              "id": "m03-anomaly-detection-and-alerts",
+              "kind": "lesson",
+              "number": 23,
+              "title": "Anomaly detection and alerts",
+              "topic": "AI-powered business intelligence",
+              "published": false
+            },
+            {
+              "id": "m03-summaries-for-different-audiences",
+              "kind": "lesson",
+              "number": 24,
+              "title": "Summaries for different audiences",
+              "topic": "AI-powered business intelligence",
+              "published": false
+            },
+            {
+              "id": "m03-governance-of-ai-features-in-bi-certifie",
+              "kind": "lesson",
+              "number": 25,
+              "title": "Governance of AI features in BI (certified data, permissions, audit)",
+              "topic": "AI-powered business intelligence",
+              "published": false
+            },
+            {
+              "id": "m03-adoption-and-trust",
+              "kind": "lesson",
+              "number": 26,
+              "title": "Adoption and trust",
+              "topic": "AI-powered business intelligence",
+              "published": false
+            },
+            {
+              "id": "m03-cost-of-ai-features-in-bi",
+              "kind": "lesson",
+              "number": 27,
+              "title": "Cost of AI features in BI",
+              "topic": "AI-powered business intelligence",
+              "published": false
+            },
+            {
+              "id": "m03-project-an-ai-assisted-dashboard-for-a-b",
+              "kind": "project",
+              "number": 87,
+              "title": "Project: An AI-assisted dashboard for a business domain with governed metrics and an \"explain this change\" feature",
+              "topic": "An AI-assisted dashboard for a business domain with governed metrics and an \"explain this change\" feature",
+              "published": false
+            },
+            {
+              "id": "m03-review",
+              "kind": "review",
+              "title": "Module 3 review",
+              "topic": "Check what you learned in Module 3",
+              "published": false
+            },
+            {
+              "id": "m03-interview",
+              "kind": "interview",
+              "title": "Module 3 interview questions",
+              "topic": "Interview questions on ai-powered business intelligence",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m04",
+          "number": 4,
+          "title": "Conversational analytics",
+          "summary": "Build analytic conversations that keep context, clarify, chain analyses and show their working.",
+          "topicCount": 9,
+          "projectCount": 0,
+          "plannedLessons": 10,
+          "items": [
+            {
+              "id": "m04-overview",
+              "kind": "overview",
+              "title": "Module 4: Conversational analytics",
+              "topic": "Build analytic conversations that keep context, clarify, chain analyses and show their working.",
+              "published": false
+            },
+            {
+              "id": "m04-multi-turn-questions-and-references-same",
+              "kind": "lesson",
+              "number": 28,
+              "title": "Multi-turn questions and references (\"same but by region\")",
+              "topic": "Conversational analytics",
+              "published": false
+            },
+            {
+              "id": "m04-keeping-analytic-context-filters-time-ra",
+              "kind": "lesson",
+              "number": 29,
+              "title": "Keeping analytic context (filters, time range, metric)",
+              "topic": "Conversational analytics",
+              "published": false
+            },
+            {
+              "id": "m04-clarifying-questions",
+              "kind": "lesson",
+              "number": 30,
+              "title": "Clarifying questions",
+              "topic": "Conversational analytics",
+              "published": false
+            },
+            {
+              "id": "m04-chaining-queries-and-calculations",
+              "kind": "lesson",
+              "number": 31,
+              "title": "Chaining queries and calculations",
+              "topic": "Conversational analytics",
+              "published": false
+            },
+            {
+              "id": "m04-returning-tables-charts-and-narrative-to",
+              "kind": "lesson",
+              "number": 32,
+              "title": "Returning tables, charts and narrative together",
+              "topic": "Conversational analytics",
+              "published": false
+            },
+            {
+              "id": "m04-showing-the-query-and-assumptions",
+              "kind": "lesson",
+              "number": 33,
+              "title": "Showing the query and assumptions",
+              "topic": "Conversational analytics",
+              "published": false
+            },
+            {
+              "id": "m04-handling-follow-ups-that-change-the-defi",
+              "kind": "lesson",
+              "number": 34,
+              "title": "Handling follow-ups that change the definition",
+              "topic": "Conversational analytics",
+              "published": false
+            },
+            {
+              "id": "m04-personalization-and-permissions",
+              "kind": "lesson",
+              "number": 35,
+              "title": "Personalization and permissions",
+              "topic": "Conversational analytics",
+              "published": false
+            },
+            {
+              "id": "m04-evaluating-conversations-not-single-ques",
+              "kind": "lesson",
+              "number": 36,
+              "title": "Evaluating conversations, not single questions",
+              "topic": "Conversational analytics",
+              "published": false
+            },
+            {
+              "id": "m04-project-a-conversational-analytics-assis",
+              "kind": "project",
+              "number": 88,
+              "title": "Project: A conversational analytics assistant with explicit analytic state and a multi-turn evaluation set",
+              "topic": "A conversational analytics assistant with explicit analytic state and a multi-turn evaluation set",
+              "published": false
+            },
+            {
+              "id": "m04-review",
+              "kind": "review",
+              "title": "Module 4 review",
+              "topic": "Check what you learned in Module 4",
+              "published": false
+            },
+            {
+              "id": "m04-interview",
+              "kind": "interview",
+              "title": "Module 4 interview questions",
+              "topic": "Interview questions on conversational analytics",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m05",
+          "number": 5,
+          "title": "AI-assisted statistical analysis",
+          "summary": "Use AI to plan, run and interpret statistical analyses while keeping the analyst responsible for method and conclusions.",
+          "topicCount": 10,
+          "projectCount": 0,
+          "plannedLessons": 11,
+          "items": [
+            {
+              "id": "m05-overview",
+              "kind": "overview",
+              "title": "Module 5: AI-assisted statistical analysis",
+              "topic": "Use AI to plan, run and interpret statistical analyses while keeping the analyst responsible for method and conclusions.",
+              "published": false
+            },
+            {
+              "id": "m05-choosing-a-method-with-ai-help-and-check",
+              "kind": "lesson",
+              "number": 37,
+              "title": "Choosing a method with AI help and checking the choice",
+              "topic": "AI-assisted statistical analysis",
+              "published": false
+            },
+            {
+              "id": "m05-exploratory-analysis",
+              "kind": "lesson",
+              "number": 38,
+              "title": "Exploratory analysis",
+              "topic": "AI-assisted statistical analysis",
+              "published": false
+            },
+            {
+              "id": "m05-hypothesis-tests-and-their-assumptions",
+              "kind": "lesson",
+              "number": 39,
+              "title": "Hypothesis tests and their assumptions",
+              "topic": "AI-assisted statistical analysis",
+              "published": false
+            },
+            {
+              "id": "m05-effect-sizes-and-uncertainty",
+              "kind": "lesson",
+              "number": 40,
+              "title": "Effect sizes and uncertainty",
+              "topic": "AI-assisted statistical analysis",
+              "published": false
+            },
+            {
+              "id": "m05-experiments-and-a-b-tests",
+              "kind": "lesson",
+              "number": 41,
+              "title": "Experiments and A/B tests",
+              "topic": "AI-assisted statistical analysis",
+              "published": false
+            },
+            {
+              "id": "m05-regression-and-interpretation",
+              "kind": "lesson",
+              "number": 42,
+              "title": "Regression and interpretation",
+              "topic": "AI-assisted statistical analysis",
+              "published": false
+            },
+            {
+              "id": "m05-time-series-basics",
+              "kind": "lesson",
+              "number": 43,
+              "title": "Time-series basics",
+              "topic": "AI-assisted statistical analysis",
+              "published": false
+            },
+            {
+              "id": "m05-multiple-comparisons-and-p-hacking-by-pr",
+              "kind": "lesson",
+              "number": 44,
+              "title": "Multiple comparisons and p-hacking by prompt",
+              "topic": "AI-assisted statistical analysis",
+              "published": false
+            },
+            {
+              "id": "m05-reproducibility-of-ai-assisted-analysis",
+              "kind": "lesson",
+              "number": 45,
+              "title": "Reproducibility of AI-assisted analysis",
+              "topic": "AI-assisted statistical analysis",
+              "published": false
+            },
+            {
+              "id": "m05-documenting-method-and-assumptions",
+              "kind": "lesson",
+              "number": 46,
+              "title": "Documenting method and assumptions",
+              "topic": "AI-assisted statistical analysis",
+              "published": false
+            },
+            {
+              "id": "m05-project-a-reproducible-ai-assisted-analy",
+              "kind": "project",
+              "number": 89,
+              "title": "Project: A reproducible, AI-assisted analysis of an experiment with a method note and a list of checks performed",
+              "topic": "A reproducible, AI-assisted analysis of an experiment with a method note and a list of checks performed",
+              "published": false
+            },
+            {
+              "id": "m05-review",
+              "kind": "review",
+              "title": "Module 5 review",
+              "topic": "Check what you learned in Module 5",
+              "published": false
+            },
+            {
+              "id": "m05-interview",
+              "kind": "interview",
+              "title": "Module 5 interview questions",
+              "topic": "Interview questions on ai-assisted statistical analysis",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m06",
+          "number": 6,
+          "title": "Automated reporting and insight generation",
+          "summary": "Automate recurring reports and insight summaries with checks that keep them correct.",
+          "topicCount": 9,
+          "projectCount": 0,
+          "plannedLessons": 10,
+          "items": [
+            {
+              "id": "m06-overview",
+              "kind": "overview",
+              "title": "Module 6: Automated reporting and insight generation",
+              "topic": "Automate recurring reports and insight summaries with checks that keep them correct.",
+              "published": false
+            },
+            {
+              "id": "m06-the-reporting-pipeline-data-metrics-narr",
+              "kind": "lesson",
+              "number": 47,
+              "title": "The reporting pipeline (data, metrics, narrative, delivery)",
+              "topic": "Automated reporting and insight generation",
+              "published": false
+            },
+            {
+              "id": "m06-templated-narrative-with-generated-comme",
+              "kind": "lesson",
+              "number": 48,
+              "title": "Templated narrative with generated commentary",
+              "topic": "Automated reporting and insight generation",
+              "published": false
+            },
+            {
+              "id": "m06-numbers-from-queries-words-from-the-mode",
+              "kind": "lesson",
+              "number": 49,
+              "title": "Numbers from queries, words from the model (never numbers from the model)",
+              "topic": "Automated reporting and insight generation",
+              "published": false
+            },
+            {
+              "id": "m06-automated-checks-totals-ranges-compariso",
+              "kind": "lesson",
+              "number": 50,
+              "title": "Automated checks (totals, ranges, comparison to the last period)",
+              "topic": "Automated reporting and insight generation",
+              "published": false
+            },
+            {
+              "id": "m06-insight-ranking-and-noise-control",
+              "kind": "lesson",
+              "number": 51,
+              "title": "Insight ranking and noise control",
+              "topic": "Automated reporting and insight generation",
+              "published": false
+            },
+            {
+              "id": "m06-audiences-and-tone",
+              "kind": "lesson",
+              "number": 52,
+              "title": "Audiences and tone",
+              "topic": "Automated reporting and insight generation",
+              "published": false
+            },
+            {
+              "id": "m06-scheduling-and-delivery",
+              "kind": "lesson",
+              "number": 53,
+              "title": "Scheduling and delivery",
+              "topic": "Automated reporting and insight generation",
+              "published": false
+            },
+            {
+              "id": "m06-human-review-points",
+              "kind": "lesson",
+              "number": 54,
+              "title": "Human review points",
+              "topic": "Automated reporting and insight generation",
+              "published": false
+            },
+            {
+              "id": "m06-versioning-and-audit-of-reports",
+              "kind": "lesson",
+              "number": 55,
+              "title": "Versioning and audit of reports",
+              "topic": "Automated reporting and insight generation",
+              "published": false
+            },
+            {
+              "id": "m06-project-an-automated-weekly-report-with",
+              "kind": "project",
+              "number": 90,
+              "title": "Project: An automated weekly report with generated commentary, automated numeric checks and a review step",
+              "topic": "An automated weekly report with generated commentary, automated numeric checks and a review step",
+              "published": false
+            },
+            {
+              "id": "m06-review",
+              "kind": "review",
+              "title": "Module 6 review",
+              "topic": "Check what you learned in Module 6",
+              "published": false
+            },
+            {
+              "id": "m06-interview",
+              "kind": "interview",
+              "title": "Module 6 interview questions",
+              "topic": "Interview questions on automated reporting and insight generation",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m07",
+          "number": 7,
+          "title": "Business metric and semantic layer design",
+          "summary": "Define metrics and a semantic layer that humans and AI use identically.",
+          "topicCount": 9,
+          "projectCount": 0,
+          "plannedLessons": 10,
+          "items": [
+            {
+              "id": "m07-overview",
+              "kind": "overview",
+              "title": "Module 7: Business metric and semantic layer design",
+              "topic": "Define metrics and a semantic layer that humans and AI use identically.",
+              "published": false
+            },
+            {
+              "id": "m07-why-metric-definitions-matter-more-with",
+              "kind": "lesson",
+              "number": 56,
+              "title": "Why metric definitions matter more with AI",
+              "topic": "Business metric and semantic layer design",
+              "published": false
+            },
+            {
+              "id": "m07-defining-metrics-grain-filters-time-owne",
+              "kind": "lesson",
+              "number": 57,
+              "title": "Defining metrics (grain, filters, time, ownership)",
+              "topic": "Business metric and semantic layer design",
+              "published": false
+            },
+            {
+              "id": "m07-dimensions-hierarchies-and-relationships",
+              "kind": "lesson",
+              "number": 58,
+              "title": "Dimensions, hierarchies and relationships",
+              "topic": "Business metric and semantic layer design",
+              "published": false
+            },
+            {
+              "id": "m07-a-metric-catalogue-with-descriptions-wri",
+              "kind": "lesson",
+              "number": 59,
+              "title": "A metric catalogue with descriptions written for models",
+              "topic": "Business metric and semantic layer design",
+              "published": false
+            },
+            {
+              "id": "m07-certification-and-change-control",
+              "kind": "lesson",
+              "number": 60,
+              "title": "Certification and change control",
+              "topic": "Business metric and semantic layer design",
+              "published": false
+            },
+            {
+              "id": "m07-exposing-the-layer-to-text-to-sql-and-bi",
+              "kind": "lesson",
+              "number": 61,
+              "title": "Exposing the layer to text-to-SQL and BI",
+              "topic": "Business metric and semantic layer design",
+              "published": false
+            },
+            {
+              "id": "m07-handling-synonyms-and-business-vocabular",
+              "kind": "lesson",
+              "number": 62,
+              "title": "Handling synonyms and business vocabulary",
+              "topic": "Business metric and semantic layer design",
+              "published": false
+            },
+            {
+              "id": "m07-testing-metric-definitions",
+              "kind": "lesson",
+              "number": 63,
+              "title": "Testing metric definitions",
+              "topic": "Business metric and semantic layer design",
+              "published": false
+            },
+            {
+              "id": "m07-versioning-and-deprecation",
+              "kind": "lesson",
+              "number": 64,
+              "title": "Versioning and deprecation",
+              "topic": "Business metric and semantic layer design",
+              "published": false
+            },
+            {
+              "id": "m07-project-a-semantic-layer-for-a-business",
+              "kind": "project",
+              "number": 91,
+              "title": "Project: A semantic layer for a business domain with documented metrics, tests and a text-to-SQL accuracy comparison with and without it",
+              "topic": "A semantic layer for a business domain with documented metrics, tests and a text-to-SQL accuracy comparison with and without it",
+              "published": false
+            },
+            {
+              "id": "m07-review",
+              "kind": "review",
+              "title": "Module 7 review",
+              "topic": "Check what you learned in Module 7",
+              "published": false
+            },
+            {
+              "id": "m07-interview",
+              "kind": "interview",
+              "title": "Module 7 interview questions",
+              "topic": "Interview questions on business metric and semantic layer design",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m08",
+          "number": 8,
+          "title": "Data storytelling with AI",
+          "summary": "Turn analysis into a clear, honest story for a decision-maker, with AI as a drafting and critique aid.",
+          "topicCount": 9,
+          "projectCount": 0,
+          "plannedLessons": 10,
+          "items": [
+            {
+              "id": "m08-overview",
+              "kind": "overview",
+              "title": "Module 8: Data storytelling with AI",
+              "topic": "Turn analysis into a clear, honest story for a decision-maker, with AI as a drafting and critique aid.",
+              "published": false
+            },
+            {
+              "id": "m08-audience-and-decision-first",
+              "kind": "lesson",
+              "number": 65,
+              "title": "Audience and decision first",
+              "topic": "Data storytelling with AI",
+              "published": false
+            },
+            {
+              "id": "m08-structure-of-a-data-story",
+              "kind": "lesson",
+              "number": 66,
+              "title": "Structure of a data story",
+              "topic": "Data storytelling with AI",
+              "published": false
+            },
+            {
+              "id": "m08-choosing-charts",
+              "kind": "lesson",
+              "number": 67,
+              "title": "Choosing charts",
+              "topic": "Data storytelling with AI",
+              "published": false
+            },
+            {
+              "id": "m08-drafting-narrative-with-a-model-and-edit",
+              "kind": "lesson",
+              "number": 68,
+              "title": "Drafting narrative with a model and editing it",
+              "topic": "Data storytelling with AI",
+              "published": false
+            },
+            {
+              "id": "m08-critique-prompts-find-the-weakest-claim",
+              "kind": "lesson",
+              "number": 69,
+              "title": "Critique prompts (find the weakest claim)",
+              "topic": "Data storytelling with AI",
+              "published": false
+            },
+            {
+              "id": "m08-honest-framing-of-uncertainty-and-limits",
+              "kind": "lesson",
+              "number": 70,
+              "title": "Honest framing of uncertainty and limits",
+              "topic": "Data storytelling with AI",
+              "published": false
+            },
+            {
+              "id": "m08-avoiding-misleading-visuals",
+              "kind": "lesson",
+              "number": 71,
+              "title": "Avoiding misleading visuals",
+              "topic": "Data storytelling with AI",
+              "published": false
+            },
+            {
+              "id": "m08-tailoring-one-analysis-for-several-audie",
+              "kind": "lesson",
+              "number": 72,
+              "title": "Tailoring one analysis for several audiences",
+              "topic": "Data storytelling with AI",
+              "published": false
+            },
+            {
+              "id": "m08-presenting-and-handling-questions",
+              "kind": "lesson",
+              "number": 73,
+              "title": "Presenting and handling questions",
+              "topic": "Data storytelling with AI",
+              "published": false
+            },
+            {
+              "id": "m08-project-a-decision-memo-with-charts-for",
+              "kind": "project",
+              "number": 92,
+              "title": "Project: A decision memo with charts for a business question, with a \"claims and evidence\" table",
+              "topic": "A decision memo with charts for a business question, with a \"claims and evidence\" table",
+              "published": false
+            },
+            {
+              "id": "m08-review",
+              "kind": "review",
+              "title": "Module 8 review",
+              "topic": "Check what you learned in Module 8",
+              "published": false
+            },
+            {
+              "id": "m08-interview",
+              "kind": "interview",
+              "title": "Module 8 interview questions",
+              "topic": "Interview questions on data storytelling with ai",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m09",
+          "number": 9,
+          "title": "Validation of AI-generated analytical results",
+          "summary": "Systematically validate AI-generated queries, analyses and narratives before they are used.",
+          "topicCount": 11,
+          "projectCount": 0,
+          "plannedLessons": 12,
+          "items": [
+            {
+              "id": "m09-overview",
+              "kind": "overview",
+              "title": "Module 9: Validation of AI-generated analytical results",
+              "topic": "Systematically validate AI-generated queries, analyses and narratives before they are used.",
+              "published": false
+            },
+            {
+              "id": "m09-a-validation-framework-definition-data-m",
+              "kind": "lesson",
+              "number": 74,
+              "title": "A validation framework (definition, data, method, arithmetic, narrative)",
+              "topic": "Validation of AI-generated analytical results",
+              "published": false
+            },
+            {
+              "id": "m09-reconciliation-to-trusted-totals",
+              "kind": "lesson",
+              "number": 75,
+              "title": "Reconciliation to trusted totals",
+              "topic": "Validation of AI-generated analytical results",
+              "published": false
+            },
+            {
+              "id": "m09-sanity-ranges-and-invariants",
+              "kind": "lesson",
+              "number": 76,
+              "title": "Sanity ranges and invariants",
+              "topic": "Validation of AI-generated analytical results",
+              "published": false
+            },
+            {
+              "id": "m09-independent-recomputation",
+              "kind": "lesson",
+              "number": 77,
+              "title": "Independent recomputation",
+              "topic": "Validation of AI-generated analytical results",
+              "published": false
+            },
+            {
+              "id": "m09-comparing-two-methods",
+              "kind": "lesson",
+              "number": 78,
+              "title": "Comparing two methods",
+              "topic": "Validation of AI-generated analytical results",
+              "published": false
+            },
+            {
+              "id": "m09-sampling-and-spot-checks",
+              "kind": "lesson",
+              "number": 79,
+              "title": "Sampling and spot checks",
+              "topic": "Validation of AI-generated analytical results",
+              "published": false
+            },
+            {
+              "id": "m09-detecting-plausible-but-wrong-output",
+              "kind": "lesson",
+              "number": 80,
+              "title": "Detecting plausible-but-wrong output",
+              "topic": "Validation of AI-generated analytical results",
+              "published": false
+            },
+            {
+              "id": "m09-validation-test-sets-for-recurring-quest",
+              "kind": "lesson",
+              "number": 81,
+              "title": "Validation test sets for recurring questions",
+              "topic": "Validation of AI-generated analytical results",
+              "published": false
+            },
+            {
+              "id": "m09-documenting-validation",
+              "kind": "lesson",
+              "number": 82,
+              "title": "Documenting validation",
+              "topic": "Validation of AI-generated analytical results",
+              "published": false
+            },
+            {
+              "id": "m09-escalation-and-sign-off",
+              "kind": "lesson",
+              "number": 83,
+              "title": "Escalation and sign-off",
+              "topic": "Validation of AI-generated analytical results",
+              "published": false
+            },
+            {
+              "id": "m09-building-validation-into-pipelines-c2-c6",
+              "kind": "lesson",
+              "number": 84,
+              "title": "Building validation into pipelines (C2, C6)",
+              "topic": "Validation of AI-generated analytical results",
+              "published": false
+            },
+            {
+              "id": "m09-project-a-validation-suite-and-sign-off",
+              "kind": "project",
+              "number": 93,
+              "title": "Project: A validation suite and sign-off template for an AI analytics workflow, with measured detection of seeded errors",
+              "topic": "A validation suite and sign-off template for an AI analytics workflow, with measured detection of seeded errors",
+              "published": false
+            },
+            {
+              "id": "m09-review",
+              "kind": "review",
+              "title": "Module 9 review",
+              "topic": "Check what you learned in Module 9",
+              "published": false
+            },
+            {
+              "id": "m09-interview",
+              "kind": "interview",
+              "title": "Module 9 interview questions",
+              "topic": "Interview questions on validation of ai-generated analytical results",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m10",
+          "number": 10,
+          "title": "Track capstone",
+          "summary": "For one business domain: define the metrics and semantic layer (C7); build a text-to-SQL assistant with conversational state (C2, C4) and safe execution; add an AI-assisted dashboard and an automated weekly report with numeric checks (C3, C6); produce a decision memo from an analysis (C5, C8); and deliver a validation suite with sign-off (C9).",
+          "topicCount": 0,
+          "projectCount": 1,
+          "plannedLessons": 0,
+          "items": [
+            {
+              "id": "m10-overview",
+              "kind": "overview",
+              "title": "Module 10: Track capstone",
+              "topic": "For one business domain: define the metrics and semantic layer (C7); build a text-to-SQL assistant with conversational state (C2, C4) and safe execution; add an AI-assisted dashboard and an automated weekly report with numeric checks (C3, C6); produce a decision memo from an analysis (C5, C8); and deliver a validation suite with sign-off (C9).",
+              "published": false
+            },
+            {
+              "id": "m10-capstone-a-governed-validated-ai-analyti",
+              "kind": "project",
+              "number": 94,
+              "title": "Capstone: A governed, validated AI analytics product",
+              "topic": "A governed, validated AI analytics product",
+              "published": false
+            },
+            {
+              "id": "m10-review",
+              "kind": "review",
+              "title": "Module 10 review",
+              "topic": "Check what you learned in Module 10",
+              "published": false
+            },
+            {
+              "id": "m10-interview",
+              "kind": "interview",
+              "title": "Module 10 interview questions",
+              "topic": "Interview questions on track capstone",
+              "published": false
+            }
+          ],
+          "projects": [
+            "Capstone: A governed, validated AI analytics product"
+          ]
+        }
+      ]
+    }
+  ],
+  "capstone": [
+    "A governed, validated AI analytics product"
+  ]
+}

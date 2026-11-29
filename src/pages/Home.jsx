@@ -7,6 +7,9 @@ import { useProgress } from "../lib/progress.js";
 import { homeSeo } from "../lib/seo.js";
 import { useSeo } from "../lib/useSeo.js";
 
+// The home page shows the first few upcoming courses. The Courses page lists them all.
+const HOME_SOON = 6;
+
 const steps = [
   {
     icon: "book",
@@ -160,10 +163,17 @@ export default function Home() {
             </div>
           </div>
           <div className="upcoming-grid">
-            {upcomingCourses.map((course) => (
+            {upcomingCourses.slice(0, HOME_SOON).map((course) => (
               <UpcomingCard course={course} key={course.slug} />
             ))}
           </div>
+          {upcomingCourses.length > HOME_SOON ? (
+            <p className="section-more">
+              <Link className="section-link" to="/courses">
+                See all {upcomingCourses.length} courses coming soon <Icon name="arrow" />
+              </Link>
+            </p>
+          ) : null}
         </div>
       </section>
 

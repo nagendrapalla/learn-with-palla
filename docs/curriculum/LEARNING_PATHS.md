@@ -119,6 +119,38 @@ Notes:
 - "Performance Engineering" is T8-06. Because this path is frontend-led, T7-06 (frontend performance) is the
   first performance course taken, and T8-06 follows.
 
+## Path E: Learn AI in 2027
+
+Goal: from zero to building AI systems professionally, in your own role. Full detail: `docs/learn-ai-2027/`.
+
+| Step | Course | ID | Status |
+| --- | --- | --- | --- |
+| 1 | Generative AI and LLM Fundamentals | T5-01 | In progress (roadmap) |
+| 2 | Large Language Models | T5-02 | In progress (roadmap) |
+| 3 | Prompt Engineering | T5-03 | In progress |
+| 4 | Context Engineering | T5-10 | In progress (roadmap) |
+| 5 | Memory Engineering | T5-13 | In progress (roadmap) |
+| 6 | RAG and Knowledge Engineering | T5-04 | In progress (roadmap) |
+| 7 | Tool Engineering, Function Calling and MCP | T5-05 | In progress (roadmap) |
+| 8 | LLM Application Engineering | T5-14 | In progress (roadmap) |
+| 9 | Multimodal AI | T5-12 | In progress (roadmap) |
+| 10 | AI Agents and Multi-Agent Systems | T5-06 | In progress (roadmap) |
+| 11 | Harness Engineering | T5-07 | In progress (roadmap) |
+| 12 | AI Workflow Orchestration | T5-11 | In progress (roadmap) |
+| 13 | Evaluation Engineering | T5-08 | In progress (roadmap) |
+| 14 | AI Security, Governance and Responsible AI | T5-09 | In progress (roadmap) |
+| 15 | LLMOps and AI Observability | T5-15 | In progress (roadmap) |
+| 16 | Model Selection, Cost and Performance Optimization | T5-16 | In progress (roadmap) |
+| 17 | Architecting AI Systems | T6-01 | In progress (roadmap) |
+| 18 | One role track: backend, analyst, data engineer or data scientist | T9-01 to T9-04 | In progress (roadmap) |
+
+Notes:
+
+- **Fast path** for a learner in a hurry: steps 1, 2, 3, 4, 6, 7, 13 and 14, then the role track. Step 17 is strongly
+  recommended before any capstone.
+- Steps 1 to 17 are the Common AI Foundation, taken once. Step 18 is the only step that differs by role, and a
+  learner who finishes one track can take another and skips the modules whose skills they already have.
+
 ## Cross-path courses
 
 Some courses serve several paths. They are not on a path of their own:

@@ -1,0 +1,1075 @@
+{
+  "start": {
+    "id": "start",
+    "title": "Start here",
+    "items": [
+      {
+        "id": "setup",
+        "kind": "setup",
+        "number": 0,
+        "title": "Before you start: prerequisites and tools",
+        "topic": "What you need, and how the course is organised",
+        "published": false
+      }
+    ]
+  },
+  "levels": [
+    {
+      "id": "beginner",
+      "name": "Level 1: Beginner",
+      "short": "Beginner",
+      "objective": "Use vision, document and audio capabilities correctly.",
+      "completion": [
+        "Explain how images, audio and video are turned into tokens or embeddings",
+        "Prompt a vision-language model and judge its answers",
+        "Extract structured data from documents and scans",
+        "Use speech-to-text and text-to-speech in a small application"
+      ],
+      "modules": [
+        {
+          "id": "m01",
+          "number": 1,
+          "title": "Modalities as tokens",
+          "summary": "Modalities as tokens.",
+          "topicCount": 5,
+          "projectCount": 0,
+          "plannedLessons": 5,
+          "items": [
+            {
+              "id": "m01-overview",
+              "kind": "overview",
+              "title": "Module 1: Modalities as tokens",
+              "topic": "Modalities as tokens.",
+              "published": false
+            },
+            {
+              "id": "m01-pixels-samples-and-frames-the-raw-forms",
+              "kind": "lesson",
+              "number": 1,
+              "title": "Pixels, samples and frames: the raw forms",
+              "topic": "Modalities as tokens",
+              "published": false
+            },
+            {
+              "id": "m01-turning-an-image-into-tokens",
+              "kind": "lesson",
+              "number": 2,
+              "title": "Turning an image into tokens",
+              "topic": "Modalities as tokens",
+              "published": false
+            },
+            {
+              "id": "m01-turning-audio-into-tokens",
+              "kind": "lesson",
+              "number": 3,
+              "title": "Turning audio into tokens",
+              "topic": "Modalities as tokens",
+              "published": false
+            },
+            {
+              "id": "m01-resolution-length-and-cost",
+              "kind": "lesson",
+              "number": 4,
+              "title": "Resolution, length and cost",
+              "topic": "Modalities as tokens",
+              "published": false
+            },
+            {
+              "id": "m01-multimodal-embeddings-one-space-for-text",
+              "kind": "lesson",
+              "number": 5,
+              "title": "Multimodal embeddings: one space for text and images",
+              "topic": "Modalities as tokens",
+              "published": false
+            },
+            {
+              "id": "m01-review",
+              "kind": "review",
+              "title": "Module 1 review",
+              "topic": "Check what you learned in Module 1",
+              "published": false
+            },
+            {
+              "id": "m01-interview",
+              "kind": "interview",
+              "title": "Module 1 interview questions",
+              "topic": "Interview questions on modalities as tokens",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m02",
+          "number": 2,
+          "title": "Vision-language models",
+          "summary": "Vision-language models.",
+          "topicCount": 6,
+          "projectCount": 0,
+          "plannedLessons": 6,
+          "items": [
+            {
+              "id": "m02-overview",
+              "kind": "overview",
+              "title": "Module 2: Vision-language models",
+              "topic": "Vision-language models.",
+              "published": false
+            },
+            {
+              "id": "m02-what-they-can-do-describe-read-locate-co",
+              "kind": "lesson",
+              "number": 6,
+              "title": "What they can do: describe, read, locate, compare, reason",
+              "topic": "Vision-language models",
+              "published": false
+            },
+            {
+              "id": "m02-prompting-with-images",
+              "kind": "lesson",
+              "number": 7,
+              "title": "Prompting with images",
+              "topic": "Vision-language models",
+              "published": false
+            },
+            {
+              "id": "m02-common-failures-counting-small-text-spat",
+              "kind": "lesson",
+              "number": 8,
+              "title": "Common failures: counting, small text, spatial relations",
+              "topic": "Vision-language models",
+              "published": false
+            },
+            {
+              "id": "m02-image-resolution-and-detail",
+              "kind": "lesson",
+              "number": 9,
+              "title": "Image resolution and detail",
+              "topic": "Vision-language models",
+              "published": false
+            },
+            {
+              "id": "m02-several-images-in-one-request",
+              "kind": "lesson",
+              "number": 10,
+              "title": "Several images in one request",
+              "topic": "Vision-language models",
+              "published": false
+            },
+            {
+              "id": "m02-evaluating-image-answers",
+              "kind": "lesson",
+              "number": 11,
+              "title": "Evaluating image answers",
+              "topic": "Vision-language models",
+              "published": false
+            },
+            {
+              "id": "m02-review",
+              "kind": "review",
+              "title": "Module 2 review",
+              "topic": "Check what you learned in Module 2",
+              "published": false
+            },
+            {
+              "id": "m02-interview",
+              "kind": "interview",
+              "title": "Module 2 interview questions",
+              "topic": "Interview questions on vision-language models",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m03",
+          "number": 3,
+          "title": "Documents",
+          "summary": "Documents.",
+          "topicCount": 6,
+          "projectCount": 0,
+          "plannedLessons": 6,
+          "items": [
+            {
+              "id": "m03-overview",
+              "kind": "overview",
+              "title": "Module 3: Documents",
+              "topic": "Documents.",
+              "published": false
+            },
+            {
+              "id": "m03-documents-are-layout-not-just-text",
+              "kind": "lesson",
+              "number": 12,
+              "title": "Documents are layout, not just text",
+              "topic": "Documents",
+              "published": false
+            },
+            {
+              "id": "m03-ocr-versus-reading-a-page-directly",
+              "kind": "lesson",
+              "number": 13,
+              "title": "OCR versus reading a page directly",
+              "topic": "Documents",
+              "published": false
+            },
+            {
+              "id": "m03-tables-forms-charts-and-handwriting",
+              "kind": "lesson",
+              "number": 14,
+              "title": "Tables, forms, charts and handwriting",
+              "topic": "Documents",
+              "published": false
+            },
+            {
+              "id": "m03-structured-extraction-with-a-schema",
+              "kind": "lesson",
+              "number": 15,
+              "title": "Structured extraction with a schema",
+              "topic": "Documents",
+              "published": false
+            },
+            {
+              "id": "m03-scans-and-photos-quality-problems",
+              "kind": "lesson",
+              "number": 16,
+              "title": "Scans and photos: quality problems",
+              "topic": "Documents",
+              "published": false
+            },
+            {
+              "id": "m03-choosing-an-approach-for-a-document-type",
+              "kind": "lesson",
+              "number": 17,
+              "title": "Choosing an approach for a document type",
+              "topic": "Documents",
+              "published": false
+            },
+            {
+              "id": "m03-review",
+              "kind": "review",
+              "title": "Module 3 review",
+              "topic": "Check what you learned in Module 3",
+              "published": false
+            },
+            {
+              "id": "m03-interview",
+              "kind": "interview",
+              "title": "Module 3 interview questions",
+              "topic": "Interview questions on documents",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m04",
+          "number": 4,
+          "title": "Audio",
+          "summary": "Audio.",
+          "topicCount": 5,
+          "projectCount": 0,
+          "plannedLessons": 5,
+          "items": [
+            {
+              "id": "m04-overview",
+              "kind": "overview",
+              "title": "Module 4: Audio",
+              "topic": "Audio.",
+              "published": false
+            },
+            {
+              "id": "m04-speech-to-text-accuracy-languages-and-sp",
+              "kind": "lesson",
+              "number": 18,
+              "title": "Speech-to-text: accuracy, languages and speakers",
+              "topic": "Audio",
+              "published": false
+            },
+            {
+              "id": "m04-text-to-speech-voices-control-and-limits",
+              "kind": "lesson",
+              "number": 19,
+              "title": "Text-to-speech: voices, control and limits",
+              "topic": "Audio",
+              "published": false
+            },
+            {
+              "id": "m04-speech-understanding-beyond-transcripts",
+              "kind": "lesson",
+              "number": 20,
+              "title": "Speech understanding beyond transcripts",
+              "topic": "Audio",
+              "published": false
+            },
+            {
+              "id": "m04-real-time-versus-batch-audio",
+              "kind": "lesson",
+              "number": 21,
+              "title": "Real-time versus batch audio",
+              "topic": "Audio",
+              "published": false
+            },
+            {
+              "id": "m04-privacy-and-consent-in-audio",
+              "kind": "lesson",
+              "number": 22,
+              "title": "Privacy and consent in audio",
+              "topic": "Audio",
+              "published": false
+            },
+            {
+              "id": "m04-review",
+              "kind": "review",
+              "title": "Module 4 review",
+              "topic": "Check what you learned in Module 4",
+              "published": false
+            },
+            {
+              "id": "m04-interview",
+              "kind": "interview",
+              "title": "Module 4 interview questions",
+              "topic": "Interview questions on audio",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m05",
+          "number": 5,
+          "title": "Beginner projects",
+          "summary": "Beginner projects.",
+          "topicCount": 0,
+          "projectCount": 3,
+          "plannedLessons": 0,
+          "items": [
+            {
+              "id": "m05-overview",
+              "kind": "overview",
+              "title": "Module 5: Beginner projects",
+              "topic": "Beginner projects.",
+              "published": false
+            },
+            {
+              "id": "m05-project-1-a-receipt-reader-that-returns",
+              "kind": "project",
+              "number": 62,
+              "title": "Project 1: A receipt reader that returns validated structured data",
+              "topic": "A receipt reader that returns validated structured data",
+              "published": false
+            },
+            {
+              "id": "m05-project-2-a-voice-note-summarizer-with-s",
+              "kind": "project",
+              "number": 63,
+              "title": "Project 2: A voice note summarizer with speaker labels",
+              "topic": "A voice note summarizer with speaker labels",
+              "published": false
+            },
+            {
+              "id": "m05-project-3-a-photo-question-answering-too",
+              "kind": "project",
+              "number": 64,
+              "title": "Project 3: A photo question-answering tool with an evaluation set",
+              "topic": "A photo question-answering tool with an evaluation set",
+              "published": false
+            },
+            {
+              "id": "m05-review",
+              "kind": "review",
+              "title": "Module 5 review",
+              "topic": "Check what you learned in Module 5",
+              "published": false
+            },
+            {
+              "id": "m05-interview",
+              "kind": "interview",
+              "title": "Module 5 interview questions",
+              "topic": "Interview questions on beginner projects",
+              "published": false
+            }
+          ],
+          "projects": [
+            "Project 1: A receipt reader that returns validated structured data",
+            "Project 2: A voice note summarizer with speaker labels",
+            "Project 3: A photo question-answering tool with an evaluation set"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "intermediate",
+      "name": "Level 2: Intermediate",
+      "short": "Intermediate",
+      "objective": "Combine modalities into reliable pipelines and judge them.",
+      "completion": [
+        "Process video within a cost budget",
+        "Choose between a native multimodal model and a pipeline of specialist models",
+        "Build multimodal retrieval",
+        "Evaluate multimodal systems without a single right answer"
+      ],
+      "modules": [
+        {
+          "id": "m06",
+          "number": 6,
+          "title": "Video",
+          "summary": "Video.",
+          "topicCount": 5,
+          "projectCount": 0,
+          "plannedLessons": 5,
+          "items": [
+            {
+              "id": "m06-overview",
+              "kind": "overview",
+              "title": "Module 6: Video",
+              "topic": "Video.",
+              "published": false
+            },
+            {
+              "id": "m06-frames-time-and-audio-together",
+              "kind": "lesson",
+              "number": 23,
+              "title": "Frames, time and audio together",
+              "topic": "Video",
+              "published": false
+            },
+            {
+              "id": "m06-sampling-frames-the-cost-and-accuracy-tr",
+              "kind": "lesson",
+              "number": 24,
+              "title": "Sampling frames: the cost and accuracy trade-off",
+              "topic": "Video",
+              "published": false
+            },
+            {
+              "id": "m06-summarizing-searching-and-answering-over",
+              "kind": "lesson",
+              "number": 25,
+              "title": "Summarizing, searching and answering over video",
+              "topic": "Video",
+              "published": false
+            },
+            {
+              "id": "m06-long-videos-chunking-and-indexing",
+              "kind": "lesson",
+              "number": 26,
+              "title": "Long videos: chunking and indexing",
+              "topic": "Video",
+              "published": false
+            },
+            {
+              "id": "m06-cost-estimation-for-video-features",
+              "kind": "lesson",
+              "number": 27,
+              "title": "Cost estimation for video features",
+              "topic": "Video",
+              "published": false
+            },
+            {
+              "id": "m06-review",
+              "kind": "review",
+              "title": "Module 6 review",
+              "topic": "Check what you learned in Module 6",
+              "published": false
+            },
+            {
+              "id": "m06-interview",
+              "kind": "interview",
+              "title": "Module 6 interview questions",
+              "topic": "Interview questions on video",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m07",
+          "number": 7,
+          "title": "Generating media",
+          "summary": "Generating media.",
+          "topicCount": 6,
+          "projectCount": 0,
+          "plannedLessons": 6,
+          "items": [
+            {
+              "id": "m07-overview",
+              "kind": "overview",
+              "title": "Module 7: Generating media",
+              "topic": "Generating media.",
+              "published": false
+            },
+            {
+              "id": "m07-image-generation-what-is-controllable",
+              "kind": "lesson",
+              "number": 28,
+              "title": "Image generation: what is controllable",
+              "topic": "Generating media",
+              "published": false
+            },
+            {
+              "id": "m07-editing-and-variation",
+              "kind": "lesson",
+              "number": 29,
+              "title": "Editing and variation",
+              "topic": "Generating media",
+              "published": false
+            },
+            {
+              "id": "m07-audio-and-music-generation-capabilities",
+              "kind": "lesson",
+              "number": 30,
+              "title": "Audio and music generation: capabilities and limits",
+              "topic": "Generating media",
+              "published": false
+            },
+            {
+              "id": "m07-video-generation-where-it-stands",
+              "kind": "lesson",
+              "number": 31,
+              "title": "Video generation: where it stands",
+              "topic": "Generating media",
+              "published": false
+            },
+            {
+              "id": "m07-prompting-generative-media-models",
+              "kind": "lesson",
+              "number": 32,
+              "title": "Prompting generative media models",
+              "topic": "Generating media",
+              "published": false
+            },
+            {
+              "id": "m07-provenance-and-disclosure",
+              "kind": "lesson",
+              "number": 33,
+              "title": "Provenance and disclosure",
+              "topic": "Generating media",
+              "published": false
+            },
+            {
+              "id": "m07-review",
+              "kind": "review",
+              "title": "Module 7 review",
+              "topic": "Check what you learned in Module 7",
+              "published": false
+            },
+            {
+              "id": "m07-interview",
+              "kind": "interview",
+              "title": "Module 7 interview questions",
+              "topic": "Interview questions on generating media",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m08",
+          "number": 8,
+          "title": "Pipelines versus native models",
+          "summary": "Pipelines versus native models.",
+          "topicCount": 6,
+          "projectCount": 0,
+          "plannedLessons": 6,
+          "items": [
+            {
+              "id": "m08-overview",
+              "kind": "overview",
+              "title": "Module 8: Pipelines versus native models",
+              "topic": "Pipelines versus native models.",
+              "published": false
+            },
+            {
+              "id": "m08-a-pipeline-of-specialists-ocr-vision-spe",
+              "kind": "lesson",
+              "number": 34,
+              "title": "A pipeline of specialists: OCR, vision, speech, text",
+              "topic": "Pipelines versus native models",
+              "published": false
+            },
+            {
+              "id": "m08-a-native-multimodal-model-one-call",
+              "kind": "lesson",
+              "number": 35,
+              "title": "A native multimodal model: one call",
+              "topic": "Pipelines versus native models",
+              "published": false
+            },
+            {
+              "id": "m08-accuracy-latency-cost-and-control-compar",
+              "kind": "lesson",
+              "number": 36,
+              "title": "Accuracy, latency, cost and control compared",
+              "topic": "Pipelines versus native models",
+              "published": false
+            },
+            {
+              "id": "m08-error-propagation-in-pipelines",
+              "kind": "lesson",
+              "number": 37,
+              "title": "Error propagation in pipelines",
+              "topic": "Pipelines versus native models",
+              "published": false
+            },
+            {
+              "id": "m08-choosing-with-a-measurement",
+              "kind": "lesson",
+              "number": 38,
+              "title": "Choosing with a measurement",
+              "topic": "Pipelines versus native models",
+              "published": false
+            },
+            {
+              "id": "m08-hybrid-designs",
+              "kind": "lesson",
+              "number": 39,
+              "title": "Hybrid designs",
+              "topic": "Pipelines versus native models",
+              "published": false
+            },
+            {
+              "id": "m08-review",
+              "kind": "review",
+              "title": "Module 8 review",
+              "topic": "Check what you learned in Module 8",
+              "published": false
+            },
+            {
+              "id": "m08-interview",
+              "kind": "interview",
+              "title": "Module 8 interview questions",
+              "topic": "Interview questions on pipelines versus native models",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m09",
+          "number": 9,
+          "title": "Multimodal retrieval",
+          "summary": "Multimodal retrieval.",
+          "topicCount": 5,
+          "projectCount": 0,
+          "plannedLessons": 5,
+          "items": [
+            {
+              "id": "m09-overview",
+              "kind": "overview",
+              "title": "Module 9: Multimodal retrieval",
+              "topic": "Multimodal retrieval.",
+              "published": false
+            },
+            {
+              "id": "m09-embedding-images-audio-and-text-into-one",
+              "kind": "lesson",
+              "number": 40,
+              "title": "Embedding images, audio and text into one space",
+              "topic": "Multimodal retrieval",
+              "published": false
+            },
+            {
+              "id": "m09-retrieving-images-from-text-and-the-reve",
+              "kind": "lesson",
+              "number": 41,
+              "title": "Retrieving images from text and the reverse",
+              "topic": "Multimodal retrieval",
+              "published": false
+            },
+            {
+              "id": "m09-document-page-retrieval",
+              "kind": "lesson",
+              "number": 42,
+              "title": "Document-page retrieval",
+              "topic": "Multimodal retrieval",
+              "published": false
+            },
+            {
+              "id": "m09-combining-modalities-in-ranking",
+              "kind": "lesson",
+              "number": 43,
+              "title": "Combining modalities in ranking",
+              "topic": "Multimodal retrieval",
+              "published": false
+            },
+            {
+              "id": "m09-evaluating-multimodal-retrieval",
+              "kind": "lesson",
+              "number": 44,
+              "title": "Evaluating multimodal retrieval",
+              "topic": "Multimodal retrieval",
+              "published": false
+            },
+            {
+              "id": "m09-review",
+              "kind": "review",
+              "title": "Module 9 review",
+              "topic": "Check what you learned in Module 9",
+              "published": false
+            },
+            {
+              "id": "m09-interview",
+              "kind": "interview",
+              "title": "Module 9 interview questions",
+              "topic": "Interview questions on multimodal retrieval",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m10",
+          "number": 10,
+          "title": "Evaluating multimodal systems",
+          "summary": "Evaluating multimodal systems.",
+          "topicCount": 6,
+          "projectCount": 0,
+          "plannedLessons": 6,
+          "items": [
+            {
+              "id": "m10-overview",
+              "kind": "overview",
+              "title": "Module 10: Evaluating multimodal systems",
+              "topic": "Evaluating multimodal systems.",
+              "published": false
+            },
+            {
+              "id": "m10-why-single-right-answers-are-rare",
+              "kind": "lesson",
+              "number": 45,
+              "title": "Why single right answers are rare",
+              "topic": "Evaluating multimodal systems",
+              "published": false
+            },
+            {
+              "id": "m10-task-based-rubric-based-and-human-evalua",
+              "kind": "lesson",
+              "number": 46,
+              "title": "Task-based, rubric-based and human evaluation",
+              "topic": "Evaluating multimodal systems",
+              "published": false
+            },
+            {
+              "id": "m10-building-a-multimodal-test-set",
+              "kind": "lesson",
+              "number": 47,
+              "title": "Building a multimodal test set",
+              "topic": "Evaluating multimodal systems",
+              "published": false
+            },
+            {
+              "id": "m10-judge-models-for-images-and-audio-and-th",
+              "kind": "lesson",
+              "number": 48,
+              "title": "Judge models for images and audio, and their limits",
+              "topic": "Evaluating multimodal systems",
+              "published": false
+            },
+            {
+              "id": "m10-slices-lighting-accents-layouts-language",
+              "kind": "lesson",
+              "number": 49,
+              "title": "Slices: lighting, accents, layouts, languages",
+              "topic": "Evaluating multimodal systems",
+              "published": false
+            },
+            {
+              "id": "m10-regression-testing",
+              "kind": "lesson",
+              "number": 50,
+              "title": "Regression testing",
+              "topic": "Evaluating multimodal systems",
+              "published": false
+            },
+            {
+              "id": "m10-review",
+              "kind": "review",
+              "title": "Module 10 review",
+              "topic": "Check what you learned in Module 10",
+              "published": false
+            },
+            {
+              "id": "m10-interview",
+              "kind": "interview",
+              "title": "Module 10 interview questions",
+              "topic": "Interview questions on evaluating multimodal systems",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m11",
+          "number": 11,
+          "title": "Intermediate projects",
+          "summary": "Intermediate projects.",
+          "topicCount": 0,
+          "projectCount": 3,
+          "plannedLessons": 0,
+          "items": [
+            {
+              "id": "m11-overview",
+              "kind": "overview",
+              "title": "Module 11: Intermediate projects",
+              "topic": "Intermediate projects.",
+              "published": false
+            },
+            {
+              "id": "m11-project-4-a-mixed-format-document-intake",
+              "kind": "project",
+              "number": 65,
+              "title": "Project 4: A mixed-format document intake pipeline with a measured error rate",
+              "topic": "A mixed-format document intake pipeline with a measured error rate",
+              "published": false
+            },
+            {
+              "id": "m11-project-5-a-pipeline-versus-native-compa",
+              "kind": "project",
+              "number": 66,
+              "title": "Project 5: A pipeline-versus-native comparison on one task, with cost and accuracy results",
+              "topic": "A pipeline-versus-native comparison on one task, with cost and accuracy results",
+              "published": false
+            },
+            {
+              "id": "m11-project-6-a-multimodal-search-over-image",
+              "kind": "project",
+              "number": 67,
+              "title": "Project 6: A multimodal search over images and captions",
+              "topic": "A multimodal search over images and captions",
+              "published": false
+            },
+            {
+              "id": "m11-review",
+              "kind": "review",
+              "title": "Module 11 review",
+              "topic": "Check what you learned in Module 11",
+              "published": false
+            },
+            {
+              "id": "m11-interview",
+              "kind": "interview",
+              "title": "Module 11 interview questions",
+              "topic": "Interview questions on intermediate projects",
+              "published": false
+            }
+          ],
+          "projects": [
+            "Project 4: A mixed-format document intake pipeline with a measured error rate",
+            "Project 5: A pipeline-versus-native comparison on one task, with cost and accuracy results",
+            "Project 6: A multimodal search over images and captions"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "advanced",
+      "name": "Level 3: Advanced",
+      "short": "Advanced",
+      "objective": "Deploy multimodal features responsibly.",
+      "completion": [
+        "Assess the risks of generated and analysed media",
+        "Design a multimodal feature with budgets and safeguards"
+      ],
+      "modules": [
+        {
+          "id": "m12",
+          "number": 12,
+          "title": "Risks and responsibility",
+          "summary": "Risks and responsibility.",
+          "topicCount": 6,
+          "projectCount": 0,
+          "plannedLessons": 6,
+          "items": [
+            {
+              "id": "m12-overview",
+              "kind": "overview",
+              "title": "Module 12: Risks and responsibility",
+              "topic": "Risks and responsibility.",
+              "published": false
+            },
+            {
+              "id": "m12-deepfakes-and-synthetic-media",
+              "kind": "lesson",
+              "number": 51,
+              "title": "Deepfakes and synthetic media",
+              "topic": "Risks and responsibility",
+              "published": false
+            },
+            {
+              "id": "m12-consent-privacy-and-biometric-data",
+              "kind": "lesson",
+              "number": 52,
+              "title": "Consent, privacy and biometric data",
+              "topic": "Risks and responsibility",
+              "published": false
+            },
+            {
+              "id": "m12-bias-across-skin-tones-accents-and-langu",
+              "kind": "lesson",
+              "number": 53,
+              "title": "Bias across skin tones, accents and languages",
+              "topic": "Risks and responsibility",
+              "published": false
+            },
+            {
+              "id": "m12-provenance-and-watermarking-as-ideas-and",
+              "kind": "lesson",
+              "number": 54,
+              "title": "Provenance and watermarking, as ideas and their limits",
+              "topic": "Risks and responsibility",
+              "published": false
+            },
+            {
+              "id": "m12-accessibility-multimodal-features-that-h",
+              "kind": "lesson",
+              "number": 55,
+              "title": "Accessibility: multimodal features that help",
+              "topic": "Risks and responsibility",
+              "published": false
+            },
+            {
+              "id": "m12-policy-and-disclosure",
+              "kind": "lesson",
+              "number": 56,
+              "title": "Policy and disclosure",
+              "topic": "Risks and responsibility",
+              "published": false
+            },
+            {
+              "id": "m12-review",
+              "kind": "review",
+              "title": "Module 12 review",
+              "topic": "Check what you learned in Module 12",
+              "published": false
+            },
+            {
+              "id": "m12-interview",
+              "kind": "interview",
+              "title": "Module 12 interview questions",
+              "topic": "Interview questions on risks and responsibility",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m13",
+          "number": 13,
+          "title": "Designing multimodal products",
+          "summary": "Designing multimodal products.",
+          "topicCount": 5,
+          "projectCount": 0,
+          "plannedLessons": 5,
+          "items": [
+            {
+              "id": "m13-overview",
+              "kind": "overview",
+              "title": "Module 13: Designing multimodal products",
+              "topic": "Designing multimodal products.",
+              "published": false
+            },
+            {
+              "id": "m13-latency-budgets-for-multimodal-interacti",
+              "kind": "lesson",
+              "number": 57,
+              "title": "Latency budgets for multimodal interaction",
+              "topic": "Designing multimodal products",
+              "published": false
+            },
+            {
+              "id": "m13-real-time-voice-and-vision-interaction",
+              "kind": "lesson",
+              "number": 58,
+              "title": "Real-time voice and vision interaction",
+              "topic": "Designing multimodal products",
+              "published": false
+            },
+            {
+              "id": "m13-cost-control-for-media-heavy-features",
+              "kind": "lesson",
+              "number": 59,
+              "title": "Cost control for media-heavy features",
+              "topic": "Designing multimodal products",
+              "published": false
+            },
+            {
+              "id": "m13-failure-handling-and-fallbacks",
+              "kind": "lesson",
+              "number": 60,
+              "title": "Failure handling and fallbacks",
+              "topic": "Designing multimodal products",
+              "published": false
+            },
+            {
+              "id": "m13-privacy-by-design-for-media",
+              "kind": "lesson",
+              "number": 61,
+              "title": "Privacy by design for media",
+              "topic": "Designing multimodal products",
+              "published": false
+            },
+            {
+              "id": "m13-review",
+              "kind": "review",
+              "title": "Module 13 review",
+              "topic": "Check what you learned in Module 13",
+              "published": false
+            },
+            {
+              "id": "m13-interview",
+              "kind": "interview",
+              "title": "Module 13 interview questions",
+              "topic": "Interview questions on designing multimodal products",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m14",
+          "number": 14,
+          "title": "Advanced projects and capstone",
+          "summary": "Advanced projects and capstone.",
+          "topicCount": 0,
+          "projectCount": 2,
+          "plannedLessons": 0,
+          "items": [
+            {
+              "id": "m14-overview",
+              "kind": "overview",
+              "title": "Module 14: Advanced projects and capstone",
+              "topic": "Advanced projects and capstone.",
+              "published": false
+            },
+            {
+              "id": "m14-project-7-a-risk-assessment-for-a-multim",
+              "kind": "project",
+              "number": 68,
+              "title": "Project 7: A risk assessment for a multimodal feature with mitigations",
+              "topic": "A risk assessment for a multimodal feature with mitigations",
+              "published": false
+            },
+            {
+              "id": "m14-capstone-a-multimodal-assistant-that-rea",
+              "kind": "project",
+              "number": 69,
+              "title": "Capstone: A multimodal assistant that reads documents and images, answers by voice, with an evaluation set, a cost model and a safeguards review",
+              "topic": "A multimodal assistant that reads documents and images, answers by voice, with an evaluation set, a cost model and a safeguards review",
+              "published": false
+            },
+            {
+              "id": "m14-review",
+              "kind": "review",
+              "title": "Module 14 review",
+              "topic": "Check what you learned in Module 14",
+              "published": false
+            },
+            {
+              "id": "m14-interview",
+              "kind": "interview",
+              "title": "Module 14 interview questions",
+              "topic": "Interview questions on advanced projects and capstone",
+              "published": false
+            }
+          ],
+          "projects": [
+            "Project 7: A risk assessment for a multimodal feature with mitigations",
+            "Capstone: A multimodal assistant that reads documents and images, answers by voice, with an evaluation set, a cost model and a safeguards review"
+          ]
+        }
+      ]
+    }
+  ],
+  "capstone": [
+    "A multimodal assistant that reads documents and images, answers by voice, with an evaluation set, a cost model and a safeguards review"
+  ]
+}

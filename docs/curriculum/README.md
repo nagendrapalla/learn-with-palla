@@ -7,9 +7,9 @@ should grow into.
 
 | File | What it holds |
 | --- | --- |
-| [CATALOGUE.md](CATALOGUE.md) | The eight tracks, every course with its level range, status and scope, and the boundaries between similar courses |
+| [CATALOGUE.md](CATALOGUE.md) | The nine tracks, every course with its level range, status and scope, and the boundaries between similar courses |
 | [PREREQUISITES.md](PREREQUISITES.md) | Mandatory and recommended prerequisites for every course, and where "background knowledge" that is not a course gets taught |
-| [LEARNING_PATHS.md](LEARNING_PATHS.md) | The four recommended paths, mapped onto catalogue courses |
+| [LEARNING_PATHS.md](LEARNING_PATHS.md) | The five recommended paths, mapped onto catalogue courses |
 | [COURSE_STANDARDS.md](COURSE_STANDARDS.md) | The standard course and lesson structure, the instructional needs of each kind of course, and completion criteria |
 | [PUBLISHING_ROADMAP.md](PUBLISHING_ROADMAP.md) | The seven publishing phases, where the courses the phases do not name are placed, and the open decisions |
 
@@ -26,7 +26,7 @@ Course-level documents stay with their course: `docs/python/OUTLINE.md` (the Pyt
 | Status | Meaning | In code |
 | --- | --- | --- |
 | **Published** | Open to learners at its address | `"status": "live"` in `src/data/catalogue.json` |
-| **In progress** | Being written or verified, not open yet | `"status": "soon"` (has pages, kept out of search and the sitemap), or `"announced"` (named only) |
+| **In progress** | Being written or verified, or published as a roadmap ("Coming soon") with no lessons open yet | `"status": "soon"` (a roadmap page, kept out of search and the sitemap), or `"announced"` (named only). The catalogue marks a roadmap-only course "In progress (roadmap)" |
 | **Planned** | In this plan only. No content exists | Not in the code |
 
 A course can be Published while still growing: "Published (38 of 60 lessons)" is a course that is open with

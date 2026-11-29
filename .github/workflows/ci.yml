@@ -31,6 +31,8 @@ jobs:
         env:
           VITE_SITE_URL: https://learnwithpalla.in
       - run: npm run check
+      # Opens a sample of every kind of page in headless Chrome and fails if one crashes or draws nothing.
+      - run: npm run render-check
 
   python:
     name: Python lessons

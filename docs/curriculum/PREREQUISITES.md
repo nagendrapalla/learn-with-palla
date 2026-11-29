@@ -125,6 +125,18 @@ Level 1 means Modules 1 to 10 of T1-03.
 | T8-06 | Performance Engineering | Programming fundamentals | T1-06 or T7-06 as the target system needs |
 | T8-07 | Technical Leadership for Engineers | Working experience as an engineer | T3-01 |
 
+## Track 9: AI Role Tracks
+
+Every Track 9 course requires the Foundation courses named here, in full. The Foundation is T5-01 to T5-16 (T5-03
+Levels 1 and 2 are enough for the roles that do not need its Level 3) and T6-01.
+
+| ID | Course | Mandatory | Recommended |
+| --- | --- | --- | --- |
+| T9-01 | AI for Full Stack and Backend Engineers | The whole Foundation (T5-01 to T5-16 and T6-01), one backend stack (Python, Java with Spring Boot, or JavaScript with Node.js), HTTP APIs and a relational database | T2-02, T7-03 |
+| T9-02 | AI for Data Analysts | T5-01, T5-02, T5-03, T5-04, T5-05, T5-08, T5-09, T5-10, T5-13, T5-14, T5-16, T1-06 SQL Fundamentals, basic statistics | The rest of the Foundation |
+| T9-03 | AI for Data Engineers | T5-01, T5-02, T5-04, T5-08, T5-09, T5-15, T6-01 (Modules 1, 3 and 8), SQL, Python, working knowledge of batch data pipelines | The rest of the Foundation |
+| T9-04 | AI for Data Scientists | T5-01, T5-02, T5-03, T5-08, T5-09, T5-16, T1-03 Levels 1 and 2, school mathematics | T4-01, T4-02; the rest of the Foundation |
+
 ## Foundations: knowledge that is not a course
 
 A foundation is taught inside the first course that needs it, as a short primer module, or is listed as outside

@@ -1,0 +1,1169 @@
+{
+  "start": {
+    "id": "start",
+    "title": "Start here",
+    "items": [
+      {
+        "id": "setup",
+        "kind": "setup",
+        "number": 0,
+        "title": "Before you start: prerequisites and tools",
+        "topic": "What you need, and how the course is organised",
+        "published": false
+      }
+    ]
+  },
+  "levels": [
+    {
+      "id": "beginner",
+      "name": "Level 1: Beginner",
+      "short": "Beginner",
+      "objective": "Give a model one tool, correctly.",
+      "completion": [
+        "Explain why models need tools and what function calling is",
+        "Describe the request-execute-return cycle and who does what",
+        "Write a tool definition a model uses correctly",
+        "Return results and errors a model can act on"
+      ],
+      "modules": [
+        {
+          "id": "m01",
+          "number": 1,
+          "title": "Why models need tools",
+          "summary": "Why models need tools.",
+          "topicCount": 4,
+          "projectCount": 0,
+          "plannedLessons": 4,
+          "items": [
+            {
+              "id": "m01-overview",
+              "kind": "overview",
+              "title": "Module 1: Why models need tools",
+              "topic": "Why models need tools.",
+              "published": false
+            },
+            {
+              "id": "m01-what-a-model-cannot-do-alone-current-dat",
+              "kind": "lesson",
+              "number": 1,
+              "title": "What a model cannot do alone: current data, actions, exact computation",
+              "topic": "Why models need tools",
+              "published": false
+            },
+            {
+              "id": "m01-reading-acting-and-computing-tools",
+              "kind": "lesson",
+              "number": 2,
+              "title": "Reading, acting and computing tools",
+              "topic": "Why models need tools",
+              "published": false
+            },
+            {
+              "id": "m01-tools-versus-retrieval-versus-code-execu",
+              "kind": "lesson",
+              "number": 3,
+              "title": "Tools versus retrieval versus code execution",
+              "topic": "Why models need tools",
+              "published": false
+            },
+            {
+              "id": "m01-the-shape-of-a-tool-using-exchange",
+              "kind": "lesson",
+              "number": 4,
+              "title": "The shape of a tool-using exchange",
+              "topic": "Why models need tools",
+              "published": false
+            },
+            {
+              "id": "m01-review",
+              "kind": "review",
+              "title": "Module 1 review",
+              "topic": "Check what you learned in Module 1",
+              "published": false
+            },
+            {
+              "id": "m01-interview",
+              "kind": "interview",
+              "title": "Module 1 interview questions",
+              "topic": "Interview questions on why models need tools",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m02",
+          "number": 2,
+          "title": "The function-calling pattern",
+          "summary": "The function-calling pattern.",
+          "topicCount": 6,
+          "projectCount": 0,
+          "plannedLessons": 6,
+          "items": [
+            {
+              "id": "m02-overview",
+              "kind": "overview",
+              "title": "Module 2: The function-calling pattern",
+              "topic": "The function-calling pattern.",
+              "published": false
+            },
+            {
+              "id": "m02-the-model-requests-the-application-execu",
+              "kind": "lesson",
+              "number": 5,
+              "title": "The model requests; the application executes",
+              "topic": "The function-calling pattern",
+              "published": false
+            },
+            {
+              "id": "m02-declaring-tools-to-a-model",
+              "kind": "lesson",
+              "number": 6,
+              "title": "Declaring tools to a model",
+              "topic": "The function-calling pattern",
+              "published": false
+            },
+            {
+              "id": "m02-parsing-a-tool-request-and-validating-it",
+              "kind": "lesson",
+              "number": 7,
+              "title": "Parsing a tool request and validating it",
+              "topic": "The function-calling pattern",
+              "published": false
+            },
+            {
+              "id": "m02-returning-the-result-and-continuing",
+              "kind": "lesson",
+              "number": 8,
+              "title": "Returning the result and continuing",
+              "topic": "The function-calling pattern",
+              "published": false
+            },
+            {
+              "id": "m02-parallel-and-sequential-tool-calls",
+              "kind": "lesson",
+              "number": 9,
+              "title": "Parallel and sequential tool calls",
+              "topic": "The function-calling pattern",
+              "published": false
+            },
+            {
+              "id": "m02-a-complete-loop-in-python-with-a-stand-i",
+              "kind": "lesson",
+              "number": 10,
+              "title": "A complete loop in Python with a stand-in model",
+              "topic": "The function-calling pattern",
+              "published": false
+            },
+            {
+              "id": "m02-review",
+              "kind": "review",
+              "title": "Module 2 review",
+              "topic": "Check what you learned in Module 2",
+              "published": false
+            },
+            {
+              "id": "m02-interview",
+              "kind": "interview",
+              "title": "Module 2 interview questions",
+              "topic": "Interview questions on the function-calling pattern",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m03",
+          "number": 3,
+          "title": "Designing a tool",
+          "summary": "Designing a tool.",
+          "topicCount": 6,
+          "projectCount": 0,
+          "plannedLessons": 6,
+          "items": [
+            {
+              "id": "m03-overview",
+              "kind": "overview",
+              "title": "Module 3: Designing a tool",
+              "topic": "Designing a tool.",
+              "published": false
+            },
+            {
+              "id": "m03-one-purpose-per-tool",
+              "kind": "lesson",
+              "number": 11,
+              "title": "One purpose per tool",
+              "topic": "Designing a tool",
+              "published": false
+            },
+            {
+              "id": "m03-names-and-descriptions-a-model-understan",
+              "kind": "lesson",
+              "number": 12,
+              "title": "Names and descriptions a model understands",
+              "topic": "Designing a tool",
+              "published": false
+            },
+            {
+              "id": "m03-parameters-types-enums-defaults-and-limi",
+              "kind": "lesson",
+              "number": 13,
+              "title": "Parameters: types, enums, defaults and limits",
+              "topic": "Designing a tool",
+              "published": false
+            },
+            {
+              "id": "m03-examples-in-descriptions",
+              "kind": "lesson",
+              "number": 14,
+              "title": "Examples in descriptions",
+              "topic": "Designing a tool",
+              "published": false
+            },
+            {
+              "id": "m03-common-design-mistakes",
+              "kind": "lesson",
+              "number": 15,
+              "title": "Common design mistakes",
+              "topic": "Designing a tool",
+              "published": false
+            },
+            {
+              "id": "m03-testing-a-tool-description-by-what-the-m",
+              "kind": "lesson",
+              "number": 16,
+              "title": "Testing a tool description by what the model does with it",
+              "topic": "Designing a tool",
+              "published": false
+            },
+            {
+              "id": "m03-review",
+              "kind": "review",
+              "title": "Module 3 review",
+              "topic": "Check what you learned in Module 3",
+              "published": false
+            },
+            {
+              "id": "m03-interview",
+              "kind": "interview",
+              "title": "Module 3 interview questions",
+              "topic": "Interview questions on designing a tool",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m04",
+          "number": 4,
+          "title": "Results and errors",
+          "summary": "Results and errors.",
+          "topicCount": 5,
+          "projectCount": 0,
+          "plannedLessons": 5,
+          "items": [
+            {
+              "id": "m04-overview",
+              "kind": "overview",
+              "title": "Module 4: Results and errors",
+              "topic": "Results and errors.",
+              "published": false
+            },
+            {
+              "id": "m04-result-shape-what-to-return-and-how-much",
+              "kind": "lesson",
+              "number": 17,
+              "title": "Result shape: what to return and how much",
+              "topic": "Results and errors",
+              "published": false
+            },
+            {
+              "id": "m04-errors-a-model-can-recover-from",
+              "kind": "lesson",
+              "number": 18,
+              "title": "Errors a model can recover from",
+              "topic": "Results and errors",
+              "published": false
+            },
+            {
+              "id": "m04-partial-results-and-pagination",
+              "kind": "lesson",
+              "number": 19,
+              "title": "Partial results and pagination",
+              "topic": "Results and errors",
+              "published": false
+            },
+            {
+              "id": "m04-sensitive-data-in-results",
+              "kind": "lesson",
+              "number": 20,
+              "title": "Sensitive data in results",
+              "topic": "Results and errors",
+              "published": false
+            },
+            {
+              "id": "m04-idempotency-and-retries",
+              "kind": "lesson",
+              "number": 21,
+              "title": "Idempotency and retries",
+              "topic": "Results and errors",
+              "published": false
+            },
+            {
+              "id": "m04-review",
+              "kind": "review",
+              "title": "Module 4 review",
+              "topic": "Check what you learned in Module 4",
+              "published": false
+            },
+            {
+              "id": "m04-interview",
+              "kind": "interview",
+              "title": "Module 4 interview questions",
+              "topic": "Interview questions on results and errors",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m05",
+          "number": 5,
+          "title": "Beginner projects",
+          "summary": "Beginner projects.",
+          "topicCount": 0,
+          "projectCount": 3,
+          "plannedLessons": 0,
+          "items": [
+            {
+              "id": "m05-overview",
+              "kind": "overview",
+              "title": "Module 5: Beginner projects",
+              "topic": "Beginner projects.",
+              "published": false
+            },
+            {
+              "id": "m05-project-1-a-weather-and-calendar-assista",
+              "kind": "project",
+              "number": 72,
+              "title": "Project 1: A weather-and-calendar assistant with two tools",
+              "topic": "A weather-and-calendar assistant with two tools",
+              "published": false
+            },
+            {
+              "id": "m05-project-2-rewrite-five-poor-tool-descrip",
+              "kind": "project",
+              "number": 73,
+              "title": "Project 2: Rewrite five poor tool descriptions and measure the difference",
+              "topic": "Rewrite five poor tool descriptions and measure the difference",
+              "published": false
+            },
+            {
+              "id": "m05-project-3-a-calculator-tool-with-strict",
+              "kind": "project",
+              "number": 74,
+              "title": "Project 3: A calculator tool with strict validation and clear errors",
+              "topic": "A calculator tool with strict validation and clear errors",
+              "published": false
+            },
+            {
+              "id": "m05-review",
+              "kind": "review",
+              "title": "Module 5 review",
+              "topic": "Check what you learned in Module 5",
+              "published": false
+            },
+            {
+              "id": "m05-interview",
+              "kind": "interview",
+              "title": "Module 5 interview questions",
+              "topic": "Interview questions on beginner projects",
+              "published": false
+            }
+          ],
+          "projects": [
+            "Project 1: A weather-and-calendar assistant with two tools",
+            "Project 2: Rewrite five poor tool descriptions and measure the difference",
+            "Project 3: A calculator tool with strict validation and clear errors"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "intermediate",
+      "name": "Level 2: Intermediate",
+      "short": "Intermediate",
+      "objective": "Run many tools safely, and use MCP.",
+      "completion": [
+        "Select among many tools and keep tool sets small and clear",
+        "Execute tools with validation, limits and timeouts",
+        "Explain MCP's architecture and primitives",
+        "Build and test a simple MCP server and client",
+        "Explain MCP authorization and trust"
+      ],
+      "modules": [
+        {
+          "id": "m06",
+          "number": 6,
+          "title": "Many tools",
+          "summary": "Many tools.",
+          "topicCount": 5,
+          "projectCount": 0,
+          "plannedLessons": 5,
+          "items": [
+            {
+              "id": "m06-overview",
+              "kind": "overview",
+              "title": "Module 6: Many tools",
+              "topic": "Many tools.",
+              "published": false
+            },
+            {
+              "id": "m06-tool-set-size-and-its-effect-on-accuracy",
+              "kind": "lesson",
+              "number": 22,
+              "title": "Tool-set size and its effect on accuracy",
+              "topic": "Many tools",
+              "published": false
+            },
+            {
+              "id": "m06-grouping-namespacing-and-loading-tools-o",
+              "kind": "lesson",
+              "number": 23,
+              "title": "Grouping, namespacing and loading tools on demand",
+              "topic": "Many tools",
+              "published": false
+            },
+            {
+              "id": "m06-routing-to-a-tool-subset",
+              "kind": "lesson",
+              "number": 24,
+              "title": "Routing to a tool subset",
+              "topic": "Many tools",
+              "published": false
+            },
+            {
+              "id": "m06-tool-choice-instructions",
+              "kind": "lesson",
+              "number": 25,
+              "title": "Tool choice instructions",
+              "topic": "Many tools",
+              "published": false
+            },
+            {
+              "id": "m06-detecting-wrong-tool-calls",
+              "kind": "lesson",
+              "number": 26,
+              "title": "Detecting wrong-tool calls",
+              "topic": "Many tools",
+              "published": false
+            },
+            {
+              "id": "m06-review",
+              "kind": "review",
+              "title": "Module 6 review",
+              "topic": "Check what you learned in Module 6",
+              "published": false
+            },
+            {
+              "id": "m06-interview",
+              "kind": "interview",
+              "title": "Module 6 interview questions",
+              "topic": "Interview questions on many tools",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m07",
+          "number": 7,
+          "title": "Safe execution",
+          "summary": "Safe execution.",
+          "topicCount": 6,
+          "projectCount": 0,
+          "plannedLessons": 6,
+          "items": [
+            {
+              "id": "m07-overview",
+              "kind": "overview",
+              "title": "Module 7: Safe execution",
+              "topic": "Safe execution.",
+              "published": false
+            },
+            {
+              "id": "m07-validating-arguments-in-code-not-in-the",
+              "kind": "lesson",
+              "number": 27,
+              "title": "Validating arguments in code, not in the prompt",
+              "topic": "Safe execution",
+              "published": false
+            },
+            {
+              "id": "m07-limits-time-size-rate-and-cost",
+              "kind": "lesson",
+              "number": 28,
+              "title": "Limits: time, size, rate and cost",
+              "topic": "Safe execution",
+              "published": false
+            },
+            {
+              "id": "m07-idempotency-retries-and-side-effects",
+              "kind": "lesson",
+              "number": 29,
+              "title": "Idempotency, retries and side effects",
+              "topic": "Safe execution",
+              "published": false
+            },
+            {
+              "id": "m07-sandboxes-for-risky-tools",
+              "kind": "lesson",
+              "number": 30,
+              "title": "Sandboxes for risky tools",
+              "topic": "Safe execution",
+              "published": false
+            },
+            {
+              "id": "m07-approval-for-high-impact-actions",
+              "kind": "lesson",
+              "number": 31,
+              "title": "Approval for high-impact actions",
+              "topic": "Safe execution",
+              "published": false
+            },
+            {
+              "id": "m07-logging-tool-calls",
+              "kind": "lesson",
+              "number": 32,
+              "title": "Logging tool calls",
+              "topic": "Safe execution",
+              "published": false
+            },
+            {
+              "id": "m07-review",
+              "kind": "review",
+              "title": "Module 7 review",
+              "topic": "Check what you learned in Module 7",
+              "published": false
+            },
+            {
+              "id": "m07-interview",
+              "kind": "interview",
+              "title": "Module 7 interview questions",
+              "topic": "Interview questions on safe execution",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m08",
+          "number": 8,
+          "title": "MCP concepts and architecture",
+          "summary": "MCP concepts and architecture.",
+          "topicCount": 6,
+          "projectCount": 0,
+          "plannedLessons": 6,
+          "items": [
+            {
+              "id": "m08-overview",
+              "kind": "overview",
+              "title": "Module 8: MCP concepts and architecture",
+              "topic": "MCP concepts and architecture.",
+              "published": false
+            },
+            {
+              "id": "m08-the-problem-mcp-solves-many-models-many",
+              "kind": "lesson",
+              "number": 33,
+              "title": "The problem MCP solves: many models, many tools",
+              "topic": "MCP concepts and architecture",
+              "published": false
+            },
+            {
+              "id": "m08-hosts-clients-and-servers",
+              "kind": "lesson",
+              "number": 34,
+              "title": "Hosts, clients and servers",
+              "topic": "MCP concepts and architecture",
+              "published": false
+            },
+            {
+              "id": "m08-transports-and-the-connection-lifecycle",
+              "kind": "lesson",
+              "number": 35,
+              "title": "Transports and the connection lifecycle",
+              "topic": "MCP concepts and architecture",
+              "published": false
+            },
+            {
+              "id": "m08-capabilities-and-negotiation",
+              "kind": "lesson",
+              "number": 36,
+              "title": "Capabilities and negotiation",
+              "topic": "MCP concepts and architecture",
+              "published": false
+            },
+            {
+              "id": "m08-specification-versions-and-what-changes",
+              "kind": "lesson",
+              "number": 37,
+              "title": "Specification versions and what changes between them",
+              "topic": "MCP concepts and architecture",
+              "published": false
+            },
+            {
+              "id": "m08-how-mcp-relates-to-plain-function-callin",
+              "kind": "lesson",
+              "number": 38,
+              "title": "How MCP relates to plain function calling",
+              "topic": "MCP concepts and architecture",
+              "published": false
+            },
+            {
+              "id": "m08-review",
+              "kind": "review",
+              "title": "Module 8 review",
+              "topic": "Check what you learned in Module 8",
+              "published": false
+            },
+            {
+              "id": "m08-interview",
+              "kind": "interview",
+              "title": "Module 8 interview questions",
+              "topic": "Interview questions on mcp concepts and architecture",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m09",
+          "number": 9,
+          "title": "MCP primitives",
+          "summary": "MCP primitives.",
+          "topicCount": 6,
+          "projectCount": 0,
+          "plannedLessons": 6,
+          "items": [
+            {
+              "id": "m09-overview",
+              "kind": "overview",
+              "title": "Module 9: MCP primitives",
+              "topic": "MCP primitives.",
+              "published": false
+            },
+            {
+              "id": "m09-tools-exposing-actions",
+              "kind": "lesson",
+              "number": 39,
+              "title": "Tools: exposing actions",
+              "topic": "MCP primitives",
+              "published": false
+            },
+            {
+              "id": "m09-resources-exposing-data",
+              "kind": "lesson",
+              "number": 40,
+              "title": "Resources: exposing data",
+              "topic": "MCP primitives",
+              "published": false
+            },
+            {
+              "id": "m09-prompts-exposing-reusable-instructions",
+              "kind": "lesson",
+              "number": 41,
+              "title": "Prompts: exposing reusable instructions",
+              "topic": "MCP primitives",
+              "published": false
+            },
+            {
+              "id": "m09-client-features-sampling-roots-and-elici",
+              "kind": "lesson",
+              "number": 42,
+              "title": "Client features: sampling, roots and elicitation, as concepts",
+              "topic": "MCP primitives",
+              "published": false
+            },
+            {
+              "id": "m09-choosing-which-primitive-to-use",
+              "kind": "lesson",
+              "number": 43,
+              "title": "Choosing which primitive to use",
+              "topic": "MCP primitives",
+              "published": false
+            },
+            {
+              "id": "m09-extensions-and-what-is-still-experimenta",
+              "kind": "lesson",
+              "number": 44,
+              "title": "Extensions and what is still experimental",
+              "topic": "MCP primitives",
+              "published": false
+            },
+            {
+              "id": "m09-review",
+              "kind": "review",
+              "title": "Module 9 review",
+              "topic": "Check what you learned in Module 9",
+              "published": false
+            },
+            {
+              "id": "m09-interview",
+              "kind": "interview",
+              "title": "Module 9 interview questions",
+              "topic": "Interview questions on mcp primitives",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m10",
+          "number": 10,
+          "title": "Building MCP servers and clients",
+          "summary": "Building MCP servers and clients.",
+          "topicCount": 6,
+          "projectCount": 0,
+          "plannedLessons": 6,
+          "items": [
+            {
+              "id": "m10-overview",
+              "kind": "overview",
+              "title": "Module 10: Building MCP servers and clients",
+              "topic": "Building MCP servers and clients.",
+              "published": false
+            },
+            {
+              "id": "m10-a-minimal-server-in-python",
+              "kind": "lesson",
+              "number": 45,
+              "title": "A minimal server in Python",
+              "topic": "Building MCP servers and clients",
+              "published": false
+            },
+            {
+              "id": "m10-designing-a-server-s-tools-and-resources",
+              "kind": "lesson",
+              "number": 46,
+              "title": "Designing a server's tools and resources",
+              "topic": "Building MCP servers and clients",
+              "published": false
+            },
+            {
+              "id": "m10-testing-a-server-without-a-model",
+              "kind": "lesson",
+              "number": 47,
+              "title": "Testing a server without a model",
+              "topic": "Building MCP servers and clients",
+              "published": false
+            },
+            {
+              "id": "m10-a-client-that-connects-lists-and-calls",
+              "kind": "lesson",
+              "number": 48,
+              "title": "A client that connects, lists and calls",
+              "topic": "Building MCP servers and clients",
+              "published": false
+            },
+            {
+              "id": "m10-packaging-versioning-and-documenting-a-s",
+              "kind": "lesson",
+              "number": 49,
+              "title": "Packaging, versioning and documenting a server",
+              "topic": "Building MCP servers and clients",
+              "published": false
+            },
+            {
+              "id": "m10-debugging-a-session",
+              "kind": "lesson",
+              "number": 50,
+              "title": "Debugging a session",
+              "topic": "Building MCP servers and clients",
+              "published": false
+            },
+            {
+              "id": "m10-review",
+              "kind": "review",
+              "title": "Module 10 review",
+              "topic": "Check what you learned in Module 10",
+              "published": false
+            },
+            {
+              "id": "m10-interview",
+              "kind": "interview",
+              "title": "Module 10 interview questions",
+              "topic": "Interview questions on building mcp servers and clients",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m11",
+          "number": 11,
+          "title": "MCP authorization and trust",
+          "summary": "MCP authorization and trust.",
+          "topicCount": 6,
+          "projectCount": 0,
+          "plannedLessons": 6,
+          "items": [
+            {
+              "id": "m11-overview",
+              "kind": "overview",
+              "title": "Module 11: MCP authorization and trust",
+              "topic": "MCP authorization and trust.",
+              "published": false
+            },
+            {
+              "id": "m11-who-is-calling-and-with-what-rights",
+              "kind": "lesson",
+              "number": 51,
+              "title": "Who is calling, and with what rights",
+              "topic": "MCP authorization and trust",
+              "published": false
+            },
+            {
+              "id": "m11-authorization-flows-in-the-specification",
+              "kind": "lesson",
+              "number": 52,
+              "title": "Authorization flows in the specification, as concepts",
+              "topic": "MCP authorization and trust",
+              "published": false
+            },
+            {
+              "id": "m11-scopes-and-least-privilege",
+              "kind": "lesson",
+              "number": 53,
+              "title": "Scopes and least privilege",
+              "topic": "MCP authorization and trust",
+              "published": false
+            },
+            {
+              "id": "m11-trusting-third-party-servers",
+              "kind": "lesson",
+              "number": 54,
+              "title": "Trusting third-party servers",
+              "topic": "MCP authorization and trust",
+              "published": false
+            },
+            {
+              "id": "m11-tool-poisoning-and-malicious-description",
+              "kind": "lesson",
+              "number": 55,
+              "title": "Tool poisoning and malicious descriptions",
+              "topic": "MCP authorization and trust",
+              "published": false
+            },
+            {
+              "id": "m11-reviewing-a-server-before-using-it",
+              "kind": "lesson",
+              "number": 56,
+              "title": "Reviewing a server before using it",
+              "topic": "MCP authorization and trust",
+              "published": false
+            },
+            {
+              "id": "m11-review",
+              "kind": "review",
+              "title": "Module 11 review",
+              "topic": "Check what you learned in Module 11",
+              "published": false
+            },
+            {
+              "id": "m11-interview",
+              "kind": "interview",
+              "title": "Module 11 interview questions",
+              "topic": "Interview questions on mcp authorization and trust",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m12",
+          "number": 12,
+          "title": "Other protocols",
+          "summary": "Other protocols.",
+          "topicCount": 4,
+          "projectCount": 0,
+          "plannedLessons": 4,
+          "items": [
+            {
+              "id": "m12-overview",
+              "kind": "overview",
+              "title": "Module 12: Other protocols",
+              "topic": "Other protocols.",
+              "published": false
+            },
+            {
+              "id": "m12-agent-to-agent-protocols-and-how-they-di",
+              "kind": "lesson",
+              "number": 57,
+              "title": "Agent-to-agent protocols and how they differ from tool protocols",
+              "topic": "Other protocols",
+              "published": false
+            },
+            {
+              "id": "m12-when-you-need-each",
+              "kind": "lesson",
+              "number": 58,
+              "title": "When you need each",
+              "topic": "Other protocols",
+              "published": false
+            },
+            {
+              "id": "m12-interoperability-and-its-limits",
+              "kind": "lesson",
+              "number": 59,
+              "title": "Interoperability and its limits",
+              "topic": "Other protocols",
+              "published": false
+            },
+            {
+              "id": "m12-a-short-guide-to-reading-a-specification",
+              "kind": "lesson",
+              "number": 60,
+              "title": "A short guide to reading a specification",
+              "topic": "Other protocols",
+              "published": false
+            },
+            {
+              "id": "m12-review",
+              "kind": "review",
+              "title": "Module 12 review",
+              "topic": "Check what you learned in Module 12",
+              "published": false
+            },
+            {
+              "id": "m12-interview",
+              "kind": "interview",
+              "title": "Module 12 interview questions",
+              "topic": "Interview questions on other protocols",
+              "published": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "advanced",
+      "name": "Level 3: Advanced",
+      "short": "Advanced",
+      "objective": "Evaluate, govern and scale a tool ecosystem.",
+      "completion": [
+        "Measure tool-selection and tool-use accuracy",
+        "Govern a catalogue of tools across a team",
+        "Design tool layers for an organization"
+      ],
+      "modules": [
+        {
+          "id": "m13",
+          "number": 13,
+          "title": "Evaluating tool use",
+          "summary": "Evaluating tool use.",
+          "topicCount": 5,
+          "projectCount": 0,
+          "plannedLessons": 5,
+          "items": [
+            {
+              "id": "m13-overview",
+              "kind": "overview",
+              "title": "Module 13: Evaluating tool use",
+              "topic": "Evaluating tool use.",
+              "published": false
+            },
+            {
+              "id": "m13-what-to-measure-selection-arguments-outc",
+              "kind": "lesson",
+              "number": 61,
+              "title": "What to measure: selection, arguments, outcome",
+              "topic": "Evaluating tool use",
+              "published": false
+            },
+            {
+              "id": "m13-building-a-tool-use-test-set",
+              "kind": "lesson",
+              "number": 62,
+              "title": "Building a tool-use test set",
+              "topic": "Evaluating tool use",
+              "published": false
+            },
+            {
+              "id": "m13-grading-tool-trajectories",
+              "kind": "lesson",
+              "number": 63,
+              "title": "Grading tool trajectories",
+              "topic": "Evaluating tool use",
+              "published": false
+            },
+            {
+              "id": "m13-regression-tests-when-tools-or-models-ch",
+              "kind": "lesson",
+              "number": 64,
+              "title": "Regression tests when tools or models change",
+              "topic": "Evaluating tool use",
+              "published": false
+            },
+            {
+              "id": "m13-cost-and-latency-of-tool-use",
+              "kind": "lesson",
+              "number": 65,
+              "title": "Cost and latency of tool use",
+              "topic": "Evaluating tool use",
+              "published": false
+            },
+            {
+              "id": "m13-review",
+              "kind": "review",
+              "title": "Module 13 review",
+              "topic": "Check what you learned in Module 13",
+              "published": false
+            },
+            {
+              "id": "m13-interview",
+              "kind": "interview",
+              "title": "Module 13 interview questions",
+              "topic": "Interview questions on evaluating tool use",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m14",
+          "number": 14,
+          "title": "Tool ecosystems and governance",
+          "summary": "Tool ecosystems and governance.",
+          "topicCount": 6,
+          "projectCount": 0,
+          "plannedLessons": 6,
+          "items": [
+            {
+              "id": "m14-overview",
+              "kind": "overview",
+              "title": "Module 14: Tool ecosystems and governance",
+              "topic": "Tool ecosystems and governance.",
+              "published": false
+            },
+            {
+              "id": "m14-a-tool-registry-and-gateway",
+              "kind": "lesson",
+              "number": 66,
+              "title": "A tool registry and gateway",
+              "topic": "Tool ecosystems and governance",
+              "published": false
+            },
+            {
+              "id": "m14-ownership-review-and-deprecation",
+              "kind": "lesson",
+              "number": 67,
+              "title": "Ownership, review and deprecation",
+              "topic": "Tool ecosystems and governance",
+              "published": false
+            },
+            {
+              "id": "m14-versioning-tools-without-breaking-users",
+              "kind": "lesson",
+              "number": 68,
+              "title": "Versioning tools without breaking users",
+              "topic": "Tool ecosystems and governance",
+              "published": false
+            },
+            {
+              "id": "m14-quotas-audit-and-chargeback",
+              "kind": "lesson",
+              "number": 69,
+              "title": "Quotas, audit and chargeback",
+              "topic": "Tool ecosystems and governance",
+              "published": false
+            },
+            {
+              "id": "m14-security-review-checklist-for-a-tool",
+              "kind": "lesson",
+              "number": 70,
+              "title": "Security review checklist for a tool",
+              "topic": "Tool ecosystems and governance",
+              "published": false
+            },
+            {
+              "id": "m14-internal-and-third-party-servers",
+              "kind": "lesson",
+              "number": 71,
+              "title": "Internal and third-party servers",
+              "topic": "Tool ecosystems and governance",
+              "published": false
+            },
+            {
+              "id": "m14-review",
+              "kind": "review",
+              "title": "Module 14 review",
+              "topic": "Check what you learned in Module 14",
+              "published": false
+            },
+            {
+              "id": "m14-interview",
+              "kind": "interview",
+              "title": "Module 14 interview questions",
+              "topic": "Interview questions on tool ecosystems and governance",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m15",
+          "number": 15,
+          "title": "Advanced projects and capstone",
+          "summary": "Advanced projects and capstone.",
+          "topicCount": 0,
+          "projectCount": 3,
+          "plannedLessons": 0,
+          "items": [
+            {
+              "id": "m15-overview",
+              "kind": "overview",
+              "title": "Module 15: Advanced projects and capstone",
+              "topic": "Advanced projects and capstone.",
+              "published": false
+            },
+            {
+              "id": "m15-project-4-an-mcp-server-with-three-tools",
+              "kind": "project",
+              "number": 75,
+              "title": "Project 4: An MCP server with three tools and a resource, with a tool-selection test set",
+              "topic": "An MCP server with three tools and a resource, with a tool-selection test set",
+              "published": false
+            },
+            {
+              "id": "m15-project-5-a-tool-registry-design-with-ve",
+              "kind": "project",
+              "number": 76,
+              "title": "Project 5: A tool registry design with versioning and review rules",
+              "topic": "A tool registry design with versioning and review rules",
+              "published": false
+            },
+            {
+              "id": "m15-capstone-a-tool-layer-for-an-assistant-d",
+              "kind": "project",
+              "number": 77,
+              "title": "Capstone: A tool layer for an assistant: designed tools, a server, validation, authorization, an evaluation set and a governance note",
+              "topic": "A tool layer for an assistant: designed tools, a server, validation, authorization, an evaluation set and a governance note",
+              "published": false
+            },
+            {
+              "id": "m15-review",
+              "kind": "review",
+              "title": "Module 15 review",
+              "topic": "Check what you learned in Module 15",
+              "published": false
+            },
+            {
+              "id": "m15-interview",
+              "kind": "interview",
+              "title": "Module 15 interview questions",
+              "topic": "Interview questions on advanced projects and capstone",
+              "published": false
+            }
+          ],
+          "projects": [
+            "Project 4: An MCP server with three tools and a resource, with a tool-selection test set",
+            "Project 5: A tool registry design with versioning and review rules",
+            "Capstone: A tool layer for an assistant: designed tools, a server, validation, authorization, an evaluation set and a governance note"
+          ]
+        }
+      ]
+    }
+  ],
+  "capstone": [
+    "A tool layer for an assistant: designed tools, a server, validation, authorization, an evaluation set and a governance note"
+  ]
+}

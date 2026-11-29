@@ -106,18 +106,12 @@ technical metadata.
 
 ## 5. Catalogue changes
 
-**Applied** (to `docs/curriculum/` on this branch): T5-01 to T5-10 rescoped and renamed to match the subjects,
-T5-11 to T5-16 added as Planned, prerequisites and roadmap phases updated (Phase 4 has 5 courses, Phase 5 has 11),
-the count raised from 64 to **70** active courses.
-
-**Not applied, waiting for the author:**
-1. **Track 9 "AI role tracks":** T9-01 AI for Full Stack and Backend Engineers, T9-02 AI for Data Analysts,
-   T9-03 AI for Data Engineers, T9-04 AI for Data Scientists (prerequisites in each track file). That would raise
-   the count to 74.
-2. **A program entry** in `LEARNING_PATHS.md`: "Learn AI in 2027" as a path with the Foundation followed by one
-   role track, and the fast path from the README.
-3. **A rule** that Track 9 courses cite Foundation courses by ID and never reproduce them.
-4. **Phase placement** of Track 9 in a new Phase 9 after the Foundation.
+**Applied:** T5-01 to T5-10 rescoped and renamed to match the subjects, T5-11 to T5-16 added, Track 9 (T9-01 to
+T9-04) added, the program added as Path E, prerequisites and roadmap phases updated (Phase 4 has 5 courses, Phase 5
+has 11, Phase 9 has 4), the count raised from 64 to **74** active courses. Every course in this program is on the
+site as "Coming soon" with its full roadmap (`src/data/catalogue.json` and `src/data/courses/`). The outline data
+was generated from the outline documents in this folder, so when a course's plan changes, change its data and its
+document together.
 
 ## 6. Open questions this proposal does not settle
 

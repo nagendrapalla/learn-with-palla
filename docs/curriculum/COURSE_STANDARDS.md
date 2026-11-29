@@ -145,4 +145,5 @@ A course is ready to publish when all of these are true:
 - [ ] No lesson re-teaches a topic another course owns.
 - [ ] Automated checks pass: the build, the site check and, for the Python course, the lesson verifier. A new
       course adds its own verification if its examples can be executed (see `scripts/verify-python.mjs`).
+- [ ] `npm run render-check` passes: every kind of page of the course opens in a browser without an error. (`--all` opens every page.)
 - [ ] The course's social cards exist (`npm run seo:assets`), and the build's SEO audit has no problems.

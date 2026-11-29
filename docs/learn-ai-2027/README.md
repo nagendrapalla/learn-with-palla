@@ -100,8 +100,9 @@ MAPPING.md and built out in `courses/`). Seventeen subjects, seventeen courses.
   narrower than first planned because token management, cost and model choice are F16.
 - **Role tracks** become four new courses in a new Track 9, "AI role tracks", each at the Standard tier. Where a
   role needs classical machine learning or SQL, it links to the existing Track 4 and Track 1 courses.
-- The existing catalogue documents were updated for the Foundation courses (T5-01 to T5-16). Track 9 and the
-  program as a learning path are **not yet in the catalogue** and wait for the author's decision.
+- The catalogue documents include the Foundation courses (T5-01 to T5-16, T6-01), Track 9 (T9-01 to T9-04) and the
+  program as Path E in `LEARNING_PATHS.md`. All twenty-one courses are on the site as "Coming soon" with their full
+  roadmap (`status: "soon"`), and the outline data is in `src/data/courses/`.
 
 **Size, honestly.** The sixteen new outlines plus Prompt Engineering add up to about 1,150 lessons and 250
 modules. That is roughly seven times the Python course, and no learner takes all of it in one sitting. The

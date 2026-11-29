@@ -1,0 +1,1267 @@
+{
+  "start": {
+    "id": "start",
+    "title": "Start here",
+    "items": [
+      {
+        "id": "setup",
+        "kind": "setup",
+        "number": 0,
+        "title": "Before you start: prerequisites and tools",
+        "topic": "What you need, and how the course is organised",
+        "published": false
+      }
+    ]
+  },
+  "levels": [
+    {
+      "id": "beginner",
+      "name": "Level 1: Beginner",
+      "short": "Beginner",
+      "objective": "Build a working RAG pipeline on a small corpus.",
+      "completion": [
+        "Explain why and when to ground a model in documents",
+        "Trace the pipeline from document to cited answer",
+        "Chunk documents sensibly and say why",
+        "Embed, index and retrieve, and compare keyword, vector and hybrid search",
+        "Build a small assistant that answers with citations"
+      ],
+      "modules": [
+        {
+          "id": "m01",
+          "number": 1,
+          "title": "Why ground a model",
+          "summary": "Why ground a model.",
+          "topicCount": 4,
+          "projectCount": 0,
+          "plannedLessons": 4,
+          "items": [
+            {
+              "id": "m01-overview",
+              "kind": "overview",
+              "title": "Module 1: Why ground a model",
+              "topic": "Why ground a model.",
+              "published": false
+            },
+            {
+              "id": "m01-what-a-model-knows-and-does-not-know",
+              "kind": "lesson",
+              "number": 1,
+              "title": "What a model knows and does not know",
+              "topic": "Why ground a model",
+              "published": false
+            },
+            {
+              "id": "m01-freshness-private-data-and-citations-the",
+              "kind": "lesson",
+              "number": 2,
+              "title": "Freshness, private data and citations: the reasons for RAG",
+              "topic": "Why ground a model",
+              "published": false
+            },
+            {
+              "id": "m01-rag-fine-tuning-and-long-context-compare",
+              "kind": "lesson",
+              "number": 3,
+              "title": "RAG, fine-tuning and long context compared",
+              "topic": "Why ground a model",
+              "published": false
+            },
+            {
+              "id": "m01-when-rag-is-the-wrong-answer",
+              "kind": "lesson",
+              "number": 4,
+              "title": "When RAG is the wrong answer",
+              "topic": "Why ground a model",
+              "published": false
+            },
+            {
+              "id": "m01-review",
+              "kind": "review",
+              "title": "Module 1 review",
+              "topic": "Check what you learned in Module 1",
+              "published": false
+            },
+            {
+              "id": "m01-interview",
+              "kind": "interview",
+              "title": "Module 1 interview questions",
+              "topic": "Interview questions on why ground a model",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m02",
+          "number": 2,
+          "title": "The pipeline from document to answer",
+          "summary": "The pipeline from document to answer.",
+          "topicCount": 5,
+          "projectCount": 0,
+          "plannedLessons": 5,
+          "items": [
+            {
+              "id": "m02-overview",
+              "kind": "overview",
+              "title": "Module 2: The pipeline from document to answer",
+              "topic": "The pipeline from document to answer.",
+              "published": false
+            },
+            {
+              "id": "m02-ingest-chunk-embed-index-retrieve-genera",
+              "kind": "lesson",
+              "number": 5,
+              "title": "Ingest, chunk, embed, index, retrieve, generate",
+              "topic": "The pipeline from document to answer",
+              "published": false
+            },
+            {
+              "id": "m02-each-stage-and-what-can-go-wrong-there",
+              "kind": "lesson",
+              "number": 6,
+              "title": "Each stage and what can go wrong there",
+              "topic": "The pipeline from document to answer",
+              "published": false
+            },
+            {
+              "id": "m02-a-minimal-pipeline-in-python-with-a-stan",
+              "kind": "lesson",
+              "number": 7,
+              "title": "A minimal pipeline in Python with a stand-in model",
+              "topic": "The pipeline from document to answer",
+              "published": false
+            },
+            {
+              "id": "m02-latency-and-cost-of-each-stage",
+              "kind": "lesson",
+              "number": 8,
+              "title": "Latency and cost of each stage",
+              "topic": "The pipeline from document to answer",
+              "published": false
+            },
+            {
+              "id": "m02-reading-a-trace-of-one-query",
+              "kind": "lesson",
+              "number": 9,
+              "title": "Reading a trace of one query",
+              "topic": "The pipeline from document to answer",
+              "published": false
+            },
+            {
+              "id": "m02-review",
+              "kind": "review",
+              "title": "Module 2 review",
+              "topic": "Check what you learned in Module 2",
+              "published": false
+            },
+            {
+              "id": "m02-interview",
+              "kind": "interview",
+              "title": "Module 2 interview questions",
+              "topic": "Interview questions on the pipeline from document to answer",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m03",
+          "number": 3,
+          "title": "Chunking",
+          "summary": "Chunking.",
+          "topicCount": 6,
+          "projectCount": 0,
+          "plannedLessons": 6,
+          "items": [
+            {
+              "id": "m03-overview",
+              "kind": "overview",
+              "title": "Module 3: Chunking",
+              "topic": "Chunking.",
+              "published": false
+            },
+            {
+              "id": "m03-why-chunks-exist",
+              "kind": "lesson",
+              "number": 10,
+              "title": "Why chunks exist",
+              "topic": "Chunking",
+              "published": false
+            },
+            {
+              "id": "m03-fixed-size-chunks-and-overlap",
+              "kind": "lesson",
+              "number": 11,
+              "title": "Fixed-size chunks and overlap",
+              "topic": "Chunking",
+              "published": false
+            },
+            {
+              "id": "m03-structure-aware-chunking-headings-sectio",
+              "kind": "lesson",
+              "number": 12,
+              "title": "Structure-aware chunking: headings, sections, tables",
+              "topic": "Chunking",
+              "published": false
+            },
+            {
+              "id": "m03-semantic-and-adaptive-chunking",
+              "kind": "lesson",
+              "number": 13,
+              "title": "Semantic and adaptive chunking",
+              "topic": "Chunking",
+              "published": false
+            },
+            {
+              "id": "m03-chunk-metadata-and-identity",
+              "kind": "lesson",
+              "number": 14,
+              "title": "Chunk metadata and identity",
+              "topic": "Chunking",
+              "published": false
+            },
+            {
+              "id": "m03-testing-chunking-by-its-effect-on-retrie",
+              "kind": "lesson",
+              "number": 15,
+              "title": "Testing chunking by its effect on retrieval",
+              "topic": "Chunking",
+              "published": false
+            },
+            {
+              "id": "m03-review",
+              "kind": "review",
+              "title": "Module 3 review",
+              "topic": "Check what you learned in Module 3",
+              "published": false
+            },
+            {
+              "id": "m03-interview",
+              "kind": "interview",
+              "title": "Module 3 interview questions",
+              "topic": "Interview questions on chunking",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m04",
+          "number": 4,
+          "title": "Embeddings for retrieval and indexes",
+          "summary": "Embeddings for retrieval and indexes.",
+          "topicCount": 6,
+          "projectCount": 0,
+          "plannedLessons": 6,
+          "items": [
+            {
+              "id": "m04-overview",
+              "kind": "overview",
+              "title": "Module 4: Embeddings for retrieval and indexes",
+              "topic": "Embeddings for retrieval and indexes.",
+              "published": false
+            },
+            {
+              "id": "m04-choosing-an-embedding-model-for-retrieva",
+              "kind": "lesson",
+              "number": 16,
+              "title": "Choosing an embedding model for retrieval",
+              "topic": "Embeddings for retrieval and indexes",
+              "published": false
+            },
+            {
+              "id": "m04-query-and-document-embeddings",
+              "kind": "lesson",
+              "number": 17,
+              "title": "Query and document embeddings",
+              "topic": "Embeddings for retrieval and indexes",
+              "published": false
+            },
+            {
+              "id": "m04-approximate-nearest-neighbour-indexes-th",
+              "kind": "lesson",
+              "number": 18,
+              "title": "Approximate nearest-neighbour indexes: the trade-offs",
+              "topic": "Embeddings for retrieval and indexes",
+              "published": false
+            },
+            {
+              "id": "m04-versioning-embeddings-and-why-it-matters",
+              "kind": "lesson",
+              "number": 19,
+              "title": "Versioning embeddings and why it matters",
+              "topic": "Embeddings for retrieval and indexes",
+              "published": false
+            },
+            {
+              "id": "m04-cost-and-speed-of-embedding",
+              "kind": "lesson",
+              "number": 20,
+              "title": "Cost and speed of embedding",
+              "topic": "Embeddings for retrieval and indexes",
+              "published": false
+            },
+            {
+              "id": "m04-re-embedding-when-something-changes",
+              "kind": "lesson",
+              "number": 21,
+              "title": "Re-embedding when something changes",
+              "topic": "Embeddings for retrieval and indexes",
+              "published": false
+            },
+            {
+              "id": "m04-review",
+              "kind": "review",
+              "title": "Module 4 review",
+              "topic": "Check what you learned in Module 4",
+              "published": false
+            },
+            {
+              "id": "m04-interview",
+              "kind": "interview",
+              "title": "Module 4 interview questions",
+              "topic": "Interview questions on embeddings for retrieval and indexes",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m05",
+          "number": 5,
+          "title": "Search: keyword, vector and hybrid",
+          "summary": "Search: keyword, vector and hybrid.",
+          "topicCount": 6,
+          "projectCount": 0,
+          "plannedLessons": 6,
+          "items": [
+            {
+              "id": "m05-overview",
+              "kind": "overview",
+              "title": "Module 5: Search: keyword, vector and hybrid",
+              "topic": "Search: keyword, vector and hybrid.",
+              "published": false
+            },
+            {
+              "id": "m05-keyword-search-and-why-it-stays",
+              "kind": "lesson",
+              "number": 22,
+              "title": "Keyword search and why it stays",
+              "topic": "Search: keyword, vector and hybrid",
+              "published": false
+            },
+            {
+              "id": "m05-vector-search-and-what-it-finds",
+              "kind": "lesson",
+              "number": 23,
+              "title": "Vector search and what it finds",
+              "topic": "Search: keyword, vector and hybrid",
+              "published": false
+            },
+            {
+              "id": "m05-hybrid-search-and-combining-scores",
+              "kind": "lesson",
+              "number": 24,
+              "title": "Hybrid search and combining scores",
+              "topic": "Search: keyword, vector and hybrid",
+              "published": false
+            },
+            {
+              "id": "m05-metadata-filters",
+              "kind": "lesson",
+              "number": 25,
+              "title": "Metadata filters",
+              "topic": "Search: keyword, vector and hybrid",
+              "published": false
+            },
+            {
+              "id": "m05-choosing-for-a-corpus",
+              "kind": "lesson",
+              "number": 26,
+              "title": "Choosing for a corpus",
+              "topic": "Search: keyword, vector and hybrid",
+              "published": false
+            },
+            {
+              "id": "m05-search-failure-examples",
+              "kind": "lesson",
+              "number": 27,
+              "title": "Search failure examples",
+              "topic": "Search: keyword, vector and hybrid",
+              "published": false
+            },
+            {
+              "id": "m05-review",
+              "kind": "review",
+              "title": "Module 5 review",
+              "topic": "Check what you learned in Module 5",
+              "published": false
+            },
+            {
+              "id": "m05-interview",
+              "kind": "interview",
+              "title": "Module 5 interview questions",
+              "topic": "Interview questions on search: keyword, vector and hybrid",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m06",
+          "number": 6,
+          "title": "Beginner projects",
+          "summary": "Beginner projects.",
+          "topicCount": 0,
+          "projectCount": 3,
+          "plannedLessons": 0,
+          "items": [
+            {
+              "id": "m06-overview",
+              "kind": "overview",
+              "title": "Module 6: Beginner projects",
+              "topic": "Beginner projects.",
+              "published": false
+            },
+            {
+              "id": "m06-project-1-a-question-answering-assistant",
+              "kind": "project",
+              "number": 80,
+              "title": "Project 1: A question-answering assistant over a small document set, with citations",
+              "topic": "A question-answering assistant over a small document set, with citations",
+              "published": false
+            },
+            {
+              "id": "m06-project-2-chunking-comparison-on-one-cor",
+              "kind": "project",
+              "number": 81,
+              "title": "Project 2: Chunking comparison on one corpus with a retrieval test set",
+              "topic": "Chunking comparison on one corpus with a retrieval test set",
+              "published": false
+            },
+            {
+              "id": "m06-project-3-keyword-versus-vector-versus-h",
+              "kind": "project",
+              "number": 82,
+              "title": "Project 3: Keyword versus vector versus hybrid on twenty real queries",
+              "topic": "Keyword versus vector versus hybrid on twenty real queries",
+              "published": false
+            },
+            {
+              "id": "m06-review",
+              "kind": "review",
+              "title": "Module 6 review",
+              "topic": "Check what you learned in Module 6",
+              "published": false
+            },
+            {
+              "id": "m06-interview",
+              "kind": "interview",
+              "title": "Module 6 interview questions",
+              "topic": "Interview questions on beginner projects",
+              "published": false
+            }
+          ],
+          "projects": [
+            "Project 1: A question-answering assistant over a small document set, with citations",
+            "Project 2: Chunking comparison on one corpus with a retrieval test set",
+            "Project 3: Keyword versus vector versus hybrid on twenty real queries"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "intermediate",
+      "name": "Level 2: Intermediate",
+      "short": "Intermediate",
+      "objective": "Make retrieval accurate, grounded and measurable.",
+      "completion": [
+        "Rewrite and route queries to improve retrieval",
+        "Rerank results and weigh the cost",
+        "Produce grounded answers with citations and a safe \"I don't know\"",
+        "Model knowledge with metadata, taxonomies and relationships",
+        "Apply per-user access control in retrieval",
+        "Evaluate retrieval and answers separately"
+      ],
+      "modules": [
+        {
+          "id": "m07",
+          "number": 7,
+          "title": "Ranking and reranking",
+          "summary": "Ranking and reranking.",
+          "topicCount": 5,
+          "projectCount": 0,
+          "plannedLessons": 5,
+          "items": [
+            {
+              "id": "m07-overview",
+              "kind": "overview",
+              "title": "Module 7: Ranking and reranking",
+              "topic": "Ranking and reranking.",
+              "published": false
+            },
+            {
+              "id": "m07-first-stage-retrieval-versus-reranking",
+              "kind": "lesson",
+              "number": 28,
+              "title": "First-stage retrieval versus reranking",
+              "topic": "Ranking and reranking",
+              "published": false
+            },
+            {
+              "id": "m07-cross-encoder-and-learned-rankers-as-ide",
+              "kind": "lesson",
+              "number": 29,
+              "title": "Cross-encoder and learned rankers, as ideas",
+              "topic": "Ranking and reranking",
+              "published": false
+            },
+            {
+              "id": "m07-reciprocal-rank-and-score-fusion",
+              "kind": "lesson",
+              "number": 30,
+              "title": "Reciprocal-rank and score fusion",
+              "topic": "Ranking and reranking",
+              "published": false
+            },
+            {
+              "id": "m07-diversity-and-deduplication-in-results",
+              "kind": "lesson",
+              "number": 31,
+              "title": "Diversity and deduplication in results",
+              "topic": "Ranking and reranking",
+              "published": false
+            },
+            {
+              "id": "m07-latency-and-cost-of-reranking",
+              "kind": "lesson",
+              "number": 32,
+              "title": "Latency and cost of reranking",
+              "topic": "Ranking and reranking",
+              "published": false
+            },
+            {
+              "id": "m07-review",
+              "kind": "review",
+              "title": "Module 7 review",
+              "topic": "Check what you learned in Module 7",
+              "published": false
+            },
+            {
+              "id": "m07-interview",
+              "kind": "interview",
+              "title": "Module 7 interview questions",
+              "topic": "Interview questions on ranking and reranking",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m08",
+          "number": 8,
+          "title": "Query understanding",
+          "summary": "Query understanding.",
+          "topicCount": 6,
+          "projectCount": 0,
+          "plannedLessons": 6,
+          "items": [
+            {
+              "id": "m08-overview",
+              "kind": "overview",
+              "title": "Module 8: Query understanding",
+              "topic": "Query understanding.",
+              "published": false
+            },
+            {
+              "id": "m08-rewriting-vague-and-conversational-queri",
+              "kind": "lesson",
+              "number": 33,
+              "title": "Rewriting vague and conversational queries",
+              "topic": "Query understanding",
+              "published": false
+            },
+            {
+              "id": "m08-query-expansion-and-decomposition",
+              "kind": "lesson",
+              "number": 34,
+              "title": "Query expansion and decomposition",
+              "topic": "Query understanding",
+              "published": false
+            },
+            {
+              "id": "m08-routing-a-query-to-the-right-source",
+              "kind": "lesson",
+              "number": 35,
+              "title": "Routing a query to the right source",
+              "topic": "Query understanding",
+              "published": false
+            },
+            {
+              "id": "m08-handling-multi-turn-context-in-retrieval",
+              "kind": "lesson",
+              "number": 36,
+              "title": "Handling multi-turn context in retrieval",
+              "topic": "Query understanding",
+              "published": false
+            },
+            {
+              "id": "m08-hypothetical-answer-and-other-generation",
+              "kind": "lesson",
+              "number": 37,
+              "title": "Hypothetical-answer and other generation-assisted retrieval ideas",
+              "topic": "Query understanding",
+              "published": false
+            },
+            {
+              "id": "m08-detecting-questions-the-corpus-cannot-an",
+              "kind": "lesson",
+              "number": 38,
+              "title": "Detecting questions the corpus cannot answer",
+              "topic": "Query understanding",
+              "published": false
+            },
+            {
+              "id": "m08-review",
+              "kind": "review",
+              "title": "Module 8 review",
+              "topic": "Check what you learned in Module 8",
+              "published": false
+            },
+            {
+              "id": "m08-interview",
+              "kind": "interview",
+              "title": "Module 8 interview questions",
+              "topic": "Interview questions on query understanding",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m09",
+          "number": 9,
+          "title": "Building the answer",
+          "summary": "Building the answer.",
+          "topicCount": 6,
+          "projectCount": 0,
+          "plannedLessons": 6,
+          "items": [
+            {
+              "id": "m09-overview",
+              "kind": "overview",
+              "title": "Module 9: Building the answer",
+              "topic": "Building the answer.",
+              "published": false
+            },
+            {
+              "id": "m09-putting-evidence-in-the-prompt-ordering",
+              "kind": "lesson",
+              "number": 39,
+              "title": "Putting evidence in the prompt: ordering and formatting",
+              "topic": "Building the answer",
+              "published": false
+            },
+            {
+              "id": "m09-grounding-staying-within-the-sources",
+              "kind": "lesson",
+              "number": 40,
+              "title": "Grounding: staying within the sources",
+              "topic": "Building the answer",
+              "published": false
+            },
+            {
+              "id": "m09-citations-quoting-linking-and-checking-t",
+              "kind": "lesson",
+              "number": 41,
+              "title": "Citations: quoting, linking and checking them",
+              "topic": "Building the answer",
+              "published": false
+            },
+            {
+              "id": "m09-conflicting-and-incomplete-evidence",
+              "kind": "lesson",
+              "number": 42,
+              "title": "Conflicting and incomplete evidence",
+              "topic": "Building the answer",
+              "published": false
+            },
+            {
+              "id": "m09-i-don-t-know-and-escalation",
+              "kind": "lesson",
+              "number": 43,
+              "title": "\"I don't know\" and escalation",
+              "topic": "Building the answer",
+              "published": false
+            },
+            {
+              "id": "m09-answer-styles-for-different-users",
+              "kind": "lesson",
+              "number": 44,
+              "title": "Answer styles for different users",
+              "topic": "Building the answer",
+              "published": false
+            },
+            {
+              "id": "m09-review",
+              "kind": "review",
+              "title": "Module 9 review",
+              "topic": "Check what you learned in Module 9",
+              "published": false
+            },
+            {
+              "id": "m09-interview",
+              "kind": "interview",
+              "title": "Module 9 interview questions",
+              "topic": "Interview questions on building the answer",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m10",
+          "number": 10,
+          "title": "Knowledge engineering",
+          "summary": "Knowledge engineering.",
+          "topicCount": 7,
+          "projectCount": 0,
+          "plannedLessons": 7,
+          "items": [
+            {
+              "id": "m10-overview",
+              "kind": "overview",
+              "title": "Module 10: Knowledge engineering",
+              "topic": "Knowledge engineering.",
+              "published": false
+            },
+            {
+              "id": "m10-why-structure-improves-retrieval",
+              "kind": "lesson",
+              "number": 45,
+              "title": "Why structure improves retrieval",
+              "topic": "Knowledge engineering",
+              "published": false
+            },
+            {
+              "id": "m10-metadata-design-and-enrichment",
+              "kind": "lesson",
+              "number": 46,
+              "title": "Metadata design and enrichment",
+              "topic": "Knowledge engineering",
+              "published": false
+            },
+            {
+              "id": "m10-taxonomies-ontologies-and-controlled-voc",
+              "kind": "lesson",
+              "number": 47,
+              "title": "Taxonomies, ontologies and controlled vocabularies",
+              "topic": "Knowledge engineering",
+              "published": false
+            },
+            {
+              "id": "m10-entity-extraction-and-linking",
+              "kind": "lesson",
+              "number": 48,
+              "title": "Entity extraction and linking",
+              "topic": "Knowledge engineering",
+              "published": false
+            },
+            {
+              "id": "m10-knowledge-graphs-when-they-help",
+              "kind": "lesson",
+              "number": 49,
+              "title": "Knowledge graphs: when they help",
+              "topic": "Knowledge engineering",
+              "published": false
+            },
+            {
+              "id": "m10-combining-graphs-and-text-retrieval",
+              "kind": "lesson",
+              "number": 50,
+              "title": "Combining graphs and text retrieval",
+              "topic": "Knowledge engineering",
+              "published": false
+            },
+            {
+              "id": "m10-keeping-knowledge-current-ownership-and",
+              "kind": "lesson",
+              "number": 51,
+              "title": "Keeping knowledge current: ownership and review",
+              "topic": "Knowledge engineering",
+              "published": false
+            },
+            {
+              "id": "m10-review",
+              "kind": "review",
+              "title": "Module 10 review",
+              "topic": "Check what you learned in Module 10",
+              "published": false
+            },
+            {
+              "id": "m10-interview",
+              "kind": "interview",
+              "title": "Module 10 interview questions",
+              "topic": "Interview questions on knowledge engineering",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m11",
+          "number": 11,
+          "title": "Access control in retrieval",
+          "summary": "Access control in retrieval.",
+          "topicCount": 4,
+          "projectCount": 0,
+          "plannedLessons": 4,
+          "items": [
+            {
+              "id": "m11-overview",
+              "kind": "overview",
+              "title": "Module 11: Access control in retrieval",
+              "topic": "Access control in retrieval.",
+              "published": false
+            },
+            {
+              "id": "m11-permissions-as-part-of-retrieval-not-an",
+              "kind": "lesson",
+              "number": 52,
+              "title": "Permissions as part of retrieval, not an afterthought",
+              "topic": "Access control in retrieval",
+              "published": false
+            },
+            {
+              "id": "m11-filtering-by-user-group-and-document",
+              "kind": "lesson",
+              "number": 53,
+              "title": "Filtering by user, group and document",
+              "topic": "Access control in retrieval",
+              "published": false
+            },
+            {
+              "id": "m11-propagating-permission-changes",
+              "kind": "lesson",
+              "number": 54,
+              "title": "Propagating permission changes",
+              "topic": "Access control in retrieval",
+              "published": false
+            },
+            {
+              "id": "m11-leakage-paths-caches-citations-summaries",
+              "kind": "lesson",
+              "number": 55,
+              "title": "Leakage paths: caches, citations, summaries",
+              "topic": "Access control in retrieval",
+              "published": false
+            },
+            {
+              "id": "m11-review",
+              "kind": "review",
+              "title": "Module 11 review",
+              "topic": "Check what you learned in Module 11",
+              "published": false
+            },
+            {
+              "id": "m11-interview",
+              "kind": "interview",
+              "title": "Module 11 interview questions",
+              "topic": "Interview questions on access control in retrieval",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m12",
+          "number": 12,
+          "title": "Evaluating RAG",
+          "summary": "Evaluating RAG.",
+          "topicCount": 7,
+          "projectCount": 0,
+          "plannedLessons": 7,
+          "items": [
+            {
+              "id": "m12-overview",
+              "kind": "overview",
+              "title": "Module 12: Evaluating RAG",
+              "topic": "Evaluating RAG.",
+              "published": false
+            },
+            {
+              "id": "m12-retrieval-metrics-recall-precision-rank",
+              "kind": "lesson",
+              "number": 56,
+              "title": "Retrieval metrics: recall, precision, rank-aware measures",
+              "topic": "Evaluating RAG",
+              "published": false
+            },
+            {
+              "id": "m12-answer-metrics-faithfulness-relevance-co",
+              "kind": "lesson",
+              "number": 57,
+              "title": "Answer metrics: faithfulness, relevance, completeness",
+              "topic": "Evaluating RAG",
+              "published": false
+            },
+            {
+              "id": "m12-building-a-labelled-test-set",
+              "kind": "lesson",
+              "number": 58,
+              "title": "Building a labelled test set",
+              "topic": "Evaluating RAG",
+              "published": false
+            },
+            {
+              "id": "m12-judges-and-their-limits-using-f13",
+              "kind": "lesson",
+              "number": 59,
+              "title": "Judges and their limits (using F13)",
+              "topic": "Evaluating RAG",
+              "published": false
+            },
+            {
+              "id": "m12-end-to-end-versus-component-evaluation",
+              "kind": "lesson",
+              "number": 60,
+              "title": "End-to-end versus component evaluation",
+              "topic": "Evaluating RAG",
+              "published": false
+            },
+            {
+              "id": "m12-regression-testing-a-rag-system",
+              "kind": "lesson",
+              "number": 61,
+              "title": "Regression testing a RAG system",
+              "topic": "Evaluating RAG",
+              "published": false
+            },
+            {
+              "id": "m12-reading-results-and-choosing-the-next-ch",
+              "kind": "lesson",
+              "number": 62,
+              "title": "Reading results and choosing the next change",
+              "topic": "Evaluating RAG",
+              "published": false
+            },
+            {
+              "id": "m12-review",
+              "kind": "review",
+              "title": "Module 12 review",
+              "topic": "Check what you learned in Module 12",
+              "published": false
+            },
+            {
+              "id": "m12-interview",
+              "kind": "interview",
+              "title": "Module 12 interview questions",
+              "topic": "Interview questions on evaluating rag",
+              "published": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "advanced",
+      "name": "Level 3: Advanced",
+      "short": "Advanced",
+      "objective": "Handle hard retrieval problems, failures and scale.",
+      "completion": [
+        "Apply multi-hop, agentic and structured-plus-unstructured retrieval",
+        "Diagnose why the right passage was missed and fix it",
+        "Operate a RAG system: freshness, cost, monitoring"
+      ],
+      "modules": [
+        {
+          "id": "m13",
+          "number": 13,
+          "title": "Advanced retrieval",
+          "summary": "Advanced retrieval.",
+          "topicCount": 6,
+          "projectCount": 0,
+          "plannedLessons": 6,
+          "items": [
+            {
+              "id": "m13-overview",
+              "kind": "overview",
+              "title": "Module 13: Advanced retrieval",
+              "topic": "Advanced retrieval.",
+              "published": false
+            },
+            {
+              "id": "m13-multi-hop-questions-and-iterative-retrie",
+              "kind": "lesson",
+              "number": 63,
+              "title": "Multi-hop questions and iterative retrieval",
+              "topic": "Advanced retrieval",
+              "published": false
+            },
+            {
+              "id": "m13-agentic-retrieval-the-model-decides-what",
+              "kind": "lesson",
+              "number": 64,
+              "title": "Agentic retrieval: the model decides what to fetch",
+              "topic": "Advanced retrieval",
+              "published": false
+            },
+            {
+              "id": "m13-structured-and-unstructured-data-togethe",
+              "kind": "lesson",
+              "number": 65,
+              "title": "Structured and unstructured data together",
+              "topic": "Advanced retrieval",
+              "published": false
+            },
+            {
+              "id": "m13-long-context-models-versus-retrieval",
+              "kind": "lesson",
+              "number": 66,
+              "title": "Long-context models versus retrieval",
+              "topic": "Advanced retrieval",
+              "published": false
+            },
+            {
+              "id": "m13-retrieval-for-code-tables-and-technical",
+              "kind": "lesson",
+              "number": 67,
+              "title": "Retrieval for code, tables and technical content",
+              "topic": "Advanced retrieval",
+              "published": false
+            },
+            {
+              "id": "m13-multilingual-retrieval",
+              "kind": "lesson",
+              "number": 68,
+              "title": "Multilingual retrieval",
+              "topic": "Advanced retrieval",
+              "published": false
+            },
+            {
+              "id": "m13-review",
+              "kind": "review",
+              "title": "Module 13 review",
+              "topic": "Check what you learned in Module 13",
+              "published": false
+            },
+            {
+              "id": "m13-interview",
+              "kind": "interview",
+              "title": "Module 13 interview questions",
+              "topic": "Interview questions on advanced retrieval",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m14",
+          "number": 14,
+          "title": "Failure analysis and improvement",
+          "summary": "Failure analysis and improvement.",
+          "topicCount": 5,
+          "projectCount": 0,
+          "plannedLessons": 5,
+          "items": [
+            {
+              "id": "m14-overview",
+              "kind": "overview",
+              "title": "Module 14: Failure analysis and improvement",
+              "topic": "Failure analysis and improvement.",
+              "published": false
+            },
+            {
+              "id": "m14-a-taxonomy-of-rag-failures",
+              "kind": "lesson",
+              "number": 69,
+              "title": "A taxonomy of RAG failures",
+              "topic": "Failure analysis and improvement",
+              "published": false
+            },
+            {
+              "id": "m14-tracing-a-bad-answer-to-its-stage",
+              "kind": "lesson",
+              "number": 70,
+              "title": "Tracing a bad answer to its stage",
+              "topic": "Failure analysis and improvement",
+              "published": false
+            },
+            {
+              "id": "m14-fixing-chunking-embeddings-ranking-and-p",
+              "kind": "lesson",
+              "number": 71,
+              "title": "Fixing chunking, embeddings, ranking and prompts",
+              "topic": "Failure analysis and improvement",
+              "published": false
+            },
+            {
+              "id": "m14-improvement-loops-with-evidence",
+              "kind": "lesson",
+              "number": 72,
+              "title": "Improvement loops with evidence",
+              "topic": "Failure analysis and improvement",
+              "published": false
+            },
+            {
+              "id": "m14-when-to-change-the-data-instead-of-the-s",
+              "kind": "lesson",
+              "number": 73,
+              "title": "When to change the data instead of the system",
+              "topic": "Failure analysis and improvement",
+              "published": false
+            },
+            {
+              "id": "m14-review",
+              "kind": "review",
+              "title": "Module 14 review",
+              "topic": "Check what you learned in Module 14",
+              "published": false
+            },
+            {
+              "id": "m14-interview",
+              "kind": "interview",
+              "title": "Module 14 interview questions",
+              "topic": "Interview questions on failure analysis and improvement",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m15",
+          "number": 15,
+          "title": "RAG in operation",
+          "summary": "RAG in operation.",
+          "topicCount": 6,
+          "projectCount": 0,
+          "plannedLessons": 6,
+          "items": [
+            {
+              "id": "m15-overview",
+              "kind": "overview",
+              "title": "Module 15: RAG in operation",
+              "topic": "RAG in operation.",
+              "published": false
+            },
+            {
+              "id": "m15-freshness-and-update-strategies",
+              "kind": "lesson",
+              "number": 74,
+              "title": "Freshness and update strategies",
+              "topic": "RAG in operation",
+              "published": false
+            },
+            {
+              "id": "m15-cost-per-query-and-ways-to-reduce-it",
+              "kind": "lesson",
+              "number": 75,
+              "title": "Cost per query and ways to reduce it",
+              "topic": "RAG in operation",
+              "published": false
+            },
+            {
+              "id": "m15-monitoring-quality-in-production",
+              "kind": "lesson",
+              "number": 76,
+              "title": "Monitoring quality in production",
+              "topic": "RAG in operation",
+              "published": false
+            },
+            {
+              "id": "m15-caching-and-answer-reuse",
+              "kind": "lesson",
+              "number": 77,
+              "title": "Caching and answer reuse",
+              "topic": "RAG in operation",
+              "published": false
+            },
+            {
+              "id": "m15-versioning-the-corpus-index-and-prompts",
+              "kind": "lesson",
+              "number": 78,
+              "title": "Versioning the corpus, index and prompts together",
+              "topic": "RAG in operation",
+              "published": false
+            },
+            {
+              "id": "m15-incident-handling-for-rag",
+              "kind": "lesson",
+              "number": 79,
+              "title": "Incident handling for RAG",
+              "topic": "RAG in operation",
+              "published": false
+            },
+            {
+              "id": "m15-review",
+              "kind": "review",
+              "title": "Module 15 review",
+              "topic": "Check what you learned in Module 15",
+              "published": false
+            },
+            {
+              "id": "m15-interview",
+              "kind": "interview",
+              "title": "Module 15 interview questions",
+              "topic": "Interview questions on rag in operation",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m16",
+          "number": 16,
+          "title": "Advanced projects and capstone",
+          "summary": "Advanced projects and capstone.",
+          "topicCount": 0,
+          "projectCount": 3,
+          "plannedLessons": 0,
+          "items": [
+            {
+              "id": "m16-overview",
+              "kind": "overview",
+              "title": "Module 16: Advanced projects and capstone",
+              "topic": "Advanced projects and capstone.",
+              "published": false
+            },
+            {
+              "id": "m16-project-4-a-failure-analysis-report-on-t",
+              "kind": "project",
+              "number": 83,
+              "title": "Project 4: A failure-analysis report on twenty failed queries, with fixes and measured gains",
+              "topic": "A failure-analysis report on twenty failed queries, with fixes and measured gains",
+              "published": false
+            },
+            {
+              "id": "m16-project-5-a-knowledge-model-metadata-tax",
+              "kind": "project",
+              "number": 84,
+              "title": "Project 5: A knowledge model (metadata, taxonomy, entities) for a domain, with a retrieval comparison",
+              "topic": "A knowledge model (metadata, taxonomy, entities) for a domain, with a retrieval comparison",
+              "published": false
+            },
+            {
+              "id": "m16-capstone-a-rag-system-with-permissions-e",
+              "kind": "project",
+              "number": 85,
+              "title": "Capstone: A RAG system with permissions, evaluation, a regression gate and an operations plan",
+              "topic": "A RAG system with permissions, evaluation, a regression gate and an operations plan",
+              "published": false
+            },
+            {
+              "id": "m16-review",
+              "kind": "review",
+              "title": "Module 16 review",
+              "topic": "Check what you learned in Module 16",
+              "published": false
+            },
+            {
+              "id": "m16-interview",
+              "kind": "interview",
+              "title": "Module 16 interview questions",
+              "topic": "Interview questions on advanced projects and capstone",
+              "published": false
+            }
+          ],
+          "projects": [
+            "Project 4: A failure-analysis report on twenty failed queries, with fixes and measured gains",
+            "Project 5: A knowledge model (metadata, taxonomy, entities) for a domain, with a retrieval comparison",
+            "Capstone: A RAG system with permissions, evaluation, a regression gate and an operations plan"
+          ]
+        }
+      ]
+    }
+  ],
+  "capstone": [
+    "A RAG system with permissions, evaluation, a regression gate and an operations plan"
+  ]
+}

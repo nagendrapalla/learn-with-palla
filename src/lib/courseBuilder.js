@@ -88,7 +88,7 @@ function buildLeveled(meta, data) {
       id: module.id,
       name: `Module ${module.number}`,
       range: module.projectCount
-        ? `${module.projectCount} projects`
+        ? `${module.projectCount} ${module.projectCount === 1 ? "project" : "projects"}`
         : `${module.plannedLessons} ${module.plannedLessons === 1 ? "lesson" : "lessons"}${(module.items || []).some((item) => item.published) ? "" : " planned"}`,
       title: module.title,
       level: level.short,

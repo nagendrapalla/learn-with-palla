@@ -1,0 +1,1271 @@
+{
+  "start": {
+    "id": "start",
+    "title": "Start here",
+    "items": [
+      {
+        "id": "setup",
+        "kind": "setup",
+        "number": 0,
+        "title": "Before you start: prerequisites and tools",
+        "topic": "What you need, and how the course is organised",
+        "published": false
+      }
+    ]
+  },
+  "levels": [
+    {
+      "id": "beginner",
+      "name": "Level 1: Beginner",
+      "short": "Beginner",
+      "objective": "Evaluate a prompt or small application with a real test set.",
+      "completion": [
+        "Explain why benchmarks are not enough",
+        "Write success criteria and choose metrics for a task",
+        "Build a small, honest test set",
+        "Grade with exact, rule-based and rubric checks"
+      ],
+      "modules": [
+        {
+          "id": "m01",
+          "number": 1,
+          "title": "Why evaluate",
+          "summary": "Why evaluate.",
+          "topicCount": 4,
+          "projectCount": 0,
+          "plannedLessons": 4,
+          "items": [
+            {
+              "id": "m01-overview",
+              "kind": "overview",
+              "title": "Module 1: Why evaluate",
+              "topic": "Why evaluate.",
+              "published": false
+            },
+            {
+              "id": "m01-why-ai-systems-need-their-own-kind-of-te",
+              "kind": "lesson",
+              "number": 1,
+              "title": "Why AI systems need their own kind of testing",
+              "topic": "Why evaluate",
+              "published": false
+            },
+            {
+              "id": "m01-benchmarks-versus-your-task",
+              "kind": "lesson",
+              "number": 2,
+              "title": "Benchmarks versus your task",
+              "topic": "Why evaluate",
+              "published": false
+            },
+            {
+              "id": "m01-evaluation-as-a-product-activity",
+              "kind": "lesson",
+              "number": 3,
+              "title": "Evaluation as a product activity",
+              "topic": "Why evaluate",
+              "published": false
+            },
+            {
+              "id": "m01-failure-stories-what-happens-without-it",
+              "kind": "lesson",
+              "number": 4,
+              "title": "Failure stories: what happens without it",
+              "topic": "Why evaluate",
+              "published": false
+            },
+            {
+              "id": "m01-review",
+              "kind": "review",
+              "title": "Module 1 review",
+              "topic": "Check what you learned in Module 1",
+              "published": false
+            },
+            {
+              "id": "m01-interview",
+              "kind": "interview",
+              "title": "Module 1 interview questions",
+              "topic": "Interview questions on why evaluate",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m02",
+          "number": 2,
+          "title": "Success criteria and metrics",
+          "summary": "Success criteria and metrics.",
+          "topicCount": 5,
+          "projectCount": 0,
+          "plannedLessons": 5,
+          "items": [
+            {
+              "id": "m02-overview",
+              "kind": "overview",
+              "title": "Module 2: Success criteria and metrics",
+              "topic": "Success criteria and metrics.",
+              "published": false
+            },
+            {
+              "id": "m02-what-good-means-for-a-task",
+              "kind": "lesson",
+              "number": 5,
+              "title": "What \"good\" means for a task",
+              "topic": "Success criteria and metrics",
+              "published": false
+            },
+            {
+              "id": "m02-metrics-by-task-type-classification-extr",
+              "kind": "lesson",
+              "number": 6,
+              "title": "Metrics by task type: classification, extraction, generation, retrieval",
+              "topic": "Success criteria and metrics",
+              "published": false
+            },
+            {
+              "id": "m02-quality-safety-cost-and-speed-together",
+              "kind": "lesson",
+              "number": 7,
+              "title": "Quality, safety, cost and speed together",
+              "topic": "Success criteria and metrics",
+              "published": false
+            },
+            {
+              "id": "m02-thresholds-and-trade-offs",
+              "kind": "lesson",
+              "number": 8,
+              "title": "Thresholds and trade-offs",
+              "topic": "Success criteria and metrics",
+              "published": false
+            },
+            {
+              "id": "m02-writing-a-metric-down-so-others-can-appl",
+              "kind": "lesson",
+              "number": 9,
+              "title": "Writing a metric down so others can apply it",
+              "topic": "Success criteria and metrics",
+              "published": false
+            },
+            {
+              "id": "m02-review",
+              "kind": "review",
+              "title": "Module 2 review",
+              "topic": "Check what you learned in Module 2",
+              "published": false
+            },
+            {
+              "id": "m02-interview",
+              "kind": "interview",
+              "title": "Module 2 interview questions",
+              "topic": "Interview questions on success criteria and metrics",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m03",
+          "number": 3,
+          "title": "Building a test set",
+          "summary": "Building a test set.",
+          "topicCount": 6,
+          "projectCount": 0,
+          "plannedLessons": 6,
+          "items": [
+            {
+              "id": "m03-overview",
+              "kind": "overview",
+              "title": "Module 3: Building a test set",
+              "topic": "Building a test set.",
+              "published": false
+            },
+            {
+              "id": "m03-where-cases-come-from-real-traffic-exper",
+              "kind": "lesson",
+              "number": 10,
+              "title": "Where cases come from: real traffic, experts, synthetic data",
+              "topic": "Building a test set",
+              "published": false
+            },
+            {
+              "id": "m03-coverage-topics-difficulty-edge-cases",
+              "kind": "lesson",
+              "number": 11,
+              "title": "Coverage: topics, difficulty, edge cases",
+              "topic": "Building a test set",
+              "published": false
+            },
+            {
+              "id": "m03-size-how-many-is-enough-by-intuition",
+              "kind": "lesson",
+              "number": 12,
+              "title": "Size: how many is enough, by intuition",
+              "topic": "Building a test set",
+              "published": false
+            },
+            {
+              "id": "m03-labels-and-reference-answers",
+              "kind": "lesson",
+              "number": 13,
+              "title": "Labels and reference answers",
+              "topic": "Building a test set",
+              "published": false
+            },
+            {
+              "id": "m03-keeping-a-held-out-set-honest",
+              "kind": "lesson",
+              "number": 14,
+              "title": "Keeping a held-out set honest",
+              "topic": "Building a test set",
+              "published": false
+            },
+            {
+              "id": "m03-versioning-a-test-set",
+              "kind": "lesson",
+              "number": 15,
+              "title": "Versioning a test set",
+              "topic": "Building a test set",
+              "published": false
+            },
+            {
+              "id": "m03-review",
+              "kind": "review",
+              "title": "Module 3 review",
+              "topic": "Check what you learned in Module 3",
+              "published": false
+            },
+            {
+              "id": "m03-interview",
+              "kind": "interview",
+              "title": "Module 3 interview questions",
+              "topic": "Interview questions on building a test set",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m04",
+          "number": 4,
+          "title": "Graders",
+          "summary": "Graders.",
+          "topicCount": 5,
+          "projectCount": 0,
+          "plannedLessons": 5,
+          "items": [
+            {
+              "id": "m04-overview",
+              "kind": "overview",
+              "title": "Module 4: Graders",
+              "topic": "Graders.",
+              "published": false
+            },
+            {
+              "id": "m04-exact-match-and-normalization",
+              "kind": "lesson",
+              "number": 16,
+              "title": "Exact match and normalization",
+              "topic": "Graders",
+              "published": false
+            },
+            {
+              "id": "m04-rule-based-and-programmatic-checks",
+              "kind": "lesson",
+              "number": 17,
+              "title": "Rule-based and programmatic checks",
+              "topic": "Graders",
+              "published": false
+            },
+            {
+              "id": "m04-rubric-grading-by-people",
+              "kind": "lesson",
+              "number": 18,
+              "title": "Rubric grading by people",
+              "topic": "Graders",
+              "published": false
+            },
+            {
+              "id": "m04-choosing-a-grader-for-a-task",
+              "kind": "lesson",
+              "number": 19,
+              "title": "Choosing a grader for a task",
+              "topic": "Graders",
+              "published": false
+            },
+            {
+              "id": "m04-grader-agreement-and-disagreement",
+              "kind": "lesson",
+              "number": 20,
+              "title": "Grader agreement and disagreement",
+              "topic": "Graders",
+              "published": false
+            },
+            {
+              "id": "m04-review",
+              "kind": "review",
+              "title": "Module 4 review",
+              "topic": "Check what you learned in Module 4",
+              "published": false
+            },
+            {
+              "id": "m04-interview",
+              "kind": "interview",
+              "title": "Module 4 interview questions",
+              "topic": "Interview questions on graders",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m05",
+          "number": 5,
+          "title": "Beginner projects",
+          "summary": "Beginner projects.",
+          "topicCount": 0,
+          "projectCount": 3,
+          "plannedLessons": 0,
+          "items": [
+            {
+              "id": "m05-overview",
+              "kind": "overview",
+              "title": "Module 5: Beginner projects",
+              "topic": "Beginner projects.",
+              "published": false
+            },
+            {
+              "id": "m05-project-1-a-50-case-test-set-and-success",
+              "kind": "project",
+              "number": 73,
+              "title": "Project 1: A 50-case test set and success criteria for one task",
+              "topic": "A 50-case test set and success criteria for one task",
+              "published": false
+            },
+            {
+              "id": "m05-project-2-three-graders-on-the-same-outp",
+              "kind": "project",
+              "number": 74,
+              "title": "Project 2: Three graders on the same outputs, compared on agreement",
+              "topic": "Three graders on the same outputs, compared on agreement",
+              "published": false
+            },
+            {
+              "id": "m05-project-3-an-evaluation-report-with-resu",
+              "kind": "project",
+              "number": 75,
+              "title": "Project 3: An evaluation report with results and next steps",
+              "topic": "An evaluation report with results and next steps",
+              "published": false
+            },
+            {
+              "id": "m05-review",
+              "kind": "review",
+              "title": "Module 5 review",
+              "topic": "Check what you learned in Module 5",
+              "published": false
+            },
+            {
+              "id": "m05-interview",
+              "kind": "interview",
+              "title": "Module 5 interview questions",
+              "topic": "Interview questions on beginner projects",
+              "published": false
+            }
+          ],
+          "projects": [
+            "Project 1: A 50-case test set and success criteria for one task",
+            "Project 2: Three graders on the same outputs, compared on agreement",
+            "Project 3: An evaluation report with results and next steps"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "intermediate",
+      "name": "Level 2: Intermediate",
+      "short": "Intermediate",
+      "objective": "Evaluate systems with models as judges, and run evaluation continuously.",
+      "completion": [
+        "Use model-as-judge with calibration and known biases in mind",
+        "Evaluate retrieval, tool use, structured output and agents",
+        "Apply statistical thinking to evaluation results",
+        "Run offline evaluation, shadow runs and online experiments",
+        "Gate changes in CI on evaluation"
+      ],
+      "modules": [
+        {
+          "id": "m06",
+          "number": 6,
+          "title": "Model-as-judge",
+          "summary": "Model-as-judge.",
+          "topicCount": 6,
+          "projectCount": 0,
+          "plannedLessons": 6,
+          "items": [
+            {
+              "id": "m06-overview",
+              "kind": "overview",
+              "title": "Module 6: Model-as-judge",
+              "topic": "Model-as-judge.",
+              "published": false
+            },
+            {
+              "id": "m06-what-a-judge-model-can-and-cannot-do",
+              "kind": "lesson",
+              "number": 21,
+              "title": "What a judge model can and cannot do",
+              "topic": "Model-as-judge",
+              "published": false
+            },
+            {
+              "id": "m06-writing-judge-prompts-and-rubrics",
+              "kind": "lesson",
+              "number": 22,
+              "title": "Writing judge prompts and rubrics",
+              "topic": "Model-as-judge",
+              "published": false
+            },
+            {
+              "id": "m06-known-biases-position-length-self-prefer",
+              "kind": "lesson",
+              "number": 23,
+              "title": "Known biases: position, length, self-preference",
+              "topic": "Model-as-judge",
+              "published": false
+            },
+            {
+              "id": "m06-calibrating-a-judge-against-human-labels",
+              "kind": "lesson",
+              "number": 24,
+              "title": "Calibrating a judge against human labels",
+              "topic": "Model-as-judge",
+              "published": false
+            },
+            {
+              "id": "m06-judge-cost-and-consistency",
+              "kind": "lesson",
+              "number": 25,
+              "title": "Judge cost and consistency",
+              "topic": "Model-as-judge",
+              "published": false
+            },
+            {
+              "id": "m06-when-not-to-use-a-judge",
+              "kind": "lesson",
+              "number": 26,
+              "title": "When not to use a judge",
+              "topic": "Model-as-judge",
+              "published": false
+            },
+            {
+              "id": "m06-review",
+              "kind": "review",
+              "title": "Module 6 review",
+              "topic": "Check what you learned in Module 6",
+              "published": false
+            },
+            {
+              "id": "m06-interview",
+              "kind": "interview",
+              "title": "Module 6 interview questions",
+              "topic": "Interview questions on model-as-judge",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m07",
+          "number": 7,
+          "title": "Evaluating components",
+          "summary": "Evaluating components.",
+          "topicCount": 5,
+          "projectCount": 0,
+          "plannedLessons": 5,
+          "items": [
+            {
+              "id": "m07-overview",
+              "kind": "overview",
+              "title": "Module 7: Evaluating components",
+              "topic": "Evaluating components.",
+              "published": false
+            },
+            {
+              "id": "m07-retrieval-metrics-f06",
+              "kind": "lesson",
+              "number": 27,
+              "title": "Retrieval metrics (F06)",
+              "topic": "Evaluating components",
+              "published": false
+            },
+            {
+              "id": "m07-tool-selection-and-argument-accuracy-f07",
+              "kind": "lesson",
+              "number": 28,
+              "title": "Tool selection and argument accuracy (F07)",
+              "topic": "Evaluating components",
+              "published": false
+            },
+            {
+              "id": "m07-structured-output-validity-f03",
+              "kind": "lesson",
+              "number": 29,
+              "title": "Structured output validity (F03)",
+              "topic": "Evaluating components",
+              "published": false
+            },
+            {
+              "id": "m07-prompt-and-model-comparisons",
+              "kind": "lesson",
+              "number": 30,
+              "title": "Prompt and model comparisons",
+              "topic": "Evaluating components",
+              "published": false
+            },
+            {
+              "id": "m07-isolating-the-failing-component",
+              "kind": "lesson",
+              "number": 31,
+              "title": "Isolating the failing component",
+              "topic": "Evaluating components",
+              "published": false
+            },
+            {
+              "id": "m07-review",
+              "kind": "review",
+              "title": "Module 7 review",
+              "topic": "Check what you learned in Module 7",
+              "published": false
+            },
+            {
+              "id": "m07-interview",
+              "kind": "interview",
+              "title": "Module 7 interview questions",
+              "topic": "Interview questions on evaluating components",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m08",
+          "number": 8,
+          "title": "Evaluating agents",
+          "summary": "Evaluating agents.",
+          "topicCount": 6,
+          "projectCount": 0,
+          "plannedLessons": 6,
+          "items": [
+            {
+              "id": "m08-overview",
+              "kind": "overview",
+              "title": "Module 8: Evaluating agents",
+              "topic": "Evaluating agents.",
+              "published": false
+            },
+            {
+              "id": "m08-task-success-and-partial-credit",
+              "kind": "lesson",
+              "number": 32,
+              "title": "Task success and partial credit",
+              "topic": "Evaluating agents",
+              "published": false
+            },
+            {
+              "id": "m08-trajectory-evaluation",
+              "kind": "lesson",
+              "number": 33,
+              "title": "Trajectory evaluation",
+              "topic": "Evaluating agents",
+              "published": false
+            },
+            {
+              "id": "m08-cost-and-time-per-task",
+              "kind": "lesson",
+              "number": 34,
+              "title": "Cost and time per task",
+              "topic": "Evaluating agents",
+              "published": false
+            },
+            {
+              "id": "m08-handling-variance-across-runs",
+              "kind": "lesson",
+              "number": 35,
+              "title": "Handling variance across runs",
+              "topic": "Evaluating agents",
+              "published": false
+            },
+            {
+              "id": "m08-environment-based-and-sandboxed-evaluati",
+              "kind": "lesson",
+              "number": 36,
+              "title": "Environment-based and sandboxed evaluation",
+              "topic": "Evaluating agents",
+              "published": false
+            },
+            {
+              "id": "m08-multi-agent-evaluation-f10",
+              "kind": "lesson",
+              "number": 37,
+              "title": "Multi-agent evaluation (F10)",
+              "topic": "Evaluating agents",
+              "published": false
+            },
+            {
+              "id": "m08-review",
+              "kind": "review",
+              "title": "Module 8 review",
+              "topic": "Check what you learned in Module 8",
+              "published": false
+            },
+            {
+              "id": "m08-interview",
+              "kind": "interview",
+              "title": "Module 8 interview questions",
+              "topic": "Interview questions on evaluating agents",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m09",
+          "number": 9,
+          "title": "Statistical thinking",
+          "summary": "Statistical thinking.",
+          "topicCount": 6,
+          "projectCount": 0,
+          "plannedLessons": 6,
+          "items": [
+            {
+              "id": "m09-overview",
+              "kind": "overview",
+              "title": "Module 9: Statistical thinking",
+              "topic": "Statistical thinking.",
+              "published": false
+            },
+            {
+              "id": "m09-variance-in-non-deterministic-systems",
+              "kind": "lesson",
+              "number": 38,
+              "title": "Variance in non-deterministic systems",
+              "topic": "Statistical thinking",
+              "published": false
+            },
+            {
+              "id": "m09-repeated-runs-and-confidence",
+              "kind": "lesson",
+              "number": 39,
+              "title": "Repeated runs and confidence",
+              "topic": "Statistical thinking",
+              "published": false
+            },
+            {
+              "id": "m09-comparing-two-versions-when-a-difference",
+              "kind": "lesson",
+              "number": 40,
+              "title": "Comparing two versions: when a difference is real",
+              "topic": "Statistical thinking",
+              "published": false
+            },
+            {
+              "id": "m09-sample-size-and-cost",
+              "kind": "lesson",
+              "number": 41,
+              "title": "Sample size and cost",
+              "topic": "Statistical thinking",
+              "published": false
+            },
+            {
+              "id": "m09-slices-and-subgroup-analysis",
+              "kind": "lesson",
+              "number": 42,
+              "title": "Slices and subgroup analysis",
+              "topic": "Statistical thinking",
+              "published": false
+            },
+            {
+              "id": "m09-common-mistakes-in-reading-results",
+              "kind": "lesson",
+              "number": 43,
+              "title": "Common mistakes in reading results",
+              "topic": "Statistical thinking",
+              "published": false
+            },
+            {
+              "id": "m09-review",
+              "kind": "review",
+              "title": "Module 9 review",
+              "topic": "Check what you learned in Module 9",
+              "published": false
+            },
+            {
+              "id": "m09-interview",
+              "kind": "interview",
+              "title": "Module 9 interview questions",
+              "topic": "Interview questions on statistical thinking",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m10",
+          "number": 10,
+          "title": "Offline, shadow and online evaluation",
+          "summary": "Offline, shadow and online evaluation.",
+          "topicCount": 5,
+          "projectCount": 0,
+          "plannedLessons": 5,
+          "items": [
+            {
+              "id": "m10-overview",
+              "kind": "overview",
+              "title": "Module 10: Offline, shadow and online evaluation",
+              "topic": "Offline, shadow and online evaluation.",
+              "published": false
+            },
+            {
+              "id": "m10-offline-evaluation-and-its-limits",
+              "kind": "lesson",
+              "number": 44,
+              "title": "Offline evaluation and its limits",
+              "topic": "Offline, shadow and online evaluation",
+              "published": false
+            },
+            {
+              "id": "m10-shadow-runs-on-live-traffic",
+              "kind": "lesson",
+              "number": 45,
+              "title": "Shadow runs on live traffic",
+              "topic": "Offline, shadow and online evaluation",
+              "published": false
+            },
+            {
+              "id": "m10-a-b-tests-and-interleaving-for-ai-featur",
+              "kind": "lesson",
+              "number": 46,
+              "title": "A/B tests and interleaving for AI features",
+              "topic": "Offline, shadow and online evaluation",
+              "published": false
+            },
+            {
+              "id": "m10-user-feedback-as-a-signal",
+              "kind": "lesson",
+              "number": 47,
+              "title": "User feedback as a signal",
+              "topic": "Offline, shadow and online evaluation",
+              "published": false
+            },
+            {
+              "id": "m10-linking-offline-scores-to-online-outcome",
+              "kind": "lesson",
+              "number": 48,
+              "title": "Linking offline scores to online outcomes",
+              "topic": "Offline, shadow and online evaluation",
+              "published": false
+            },
+            {
+              "id": "m10-review",
+              "kind": "review",
+              "title": "Module 10 review",
+              "topic": "Check what you learned in Module 10",
+              "published": false
+            },
+            {
+              "id": "m10-interview",
+              "kind": "interview",
+              "title": "Module 10 interview questions",
+              "topic": "Interview questions on offline, shadow and online evaluation",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m11",
+          "number": 11,
+          "title": "Evaluation in CI",
+          "summary": "Evaluation in CI.",
+          "topicCount": 5,
+          "projectCount": 0,
+          "plannedLessons": 5,
+          "items": [
+            {
+              "id": "m11-overview",
+              "kind": "overview",
+              "title": "Module 11: Evaluation in CI",
+              "topic": "Evaluation in CI.",
+              "published": false
+            },
+            {
+              "id": "m11-fast-and-slow-suites",
+              "kind": "lesson",
+              "number": 49,
+              "title": "Fast and slow suites",
+              "topic": "Evaluation in CI",
+              "published": false
+            },
+            {
+              "id": "m11-thresholds-and-gates",
+              "kind": "lesson",
+              "number": 50,
+              "title": "Thresholds and gates",
+              "topic": "Evaluation in CI",
+              "published": false
+            },
+            {
+              "id": "m11-flaky-evaluations-and-how-to-stabilize-t",
+              "kind": "lesson",
+              "number": 51,
+              "title": "Flaky evaluations and how to stabilize them",
+              "topic": "Evaluation in CI",
+              "published": false
+            },
+            {
+              "id": "m11-cost-control-for-evaluation-runs",
+              "kind": "lesson",
+              "number": 52,
+              "title": "Cost control for evaluation runs",
+              "topic": "Evaluation in CI",
+              "published": false
+            },
+            {
+              "id": "m11-reports-a-reviewer-can-read",
+              "kind": "lesson",
+              "number": 53,
+              "title": "Reports a reviewer can read",
+              "topic": "Evaluation in CI",
+              "published": false
+            },
+            {
+              "id": "m11-review",
+              "kind": "review",
+              "title": "Module 11 review",
+              "topic": "Check what you learned in Module 11",
+              "published": false
+            },
+            {
+              "id": "m11-interview",
+              "kind": "interview",
+              "title": "Module 11 interview questions",
+              "topic": "Interview questions on evaluation in ci",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m12",
+          "number": 12,
+          "title": "Intermediate projects",
+          "summary": "Intermediate projects.",
+          "topicCount": 0,
+          "projectCount": 3,
+          "plannedLessons": 0,
+          "items": [
+            {
+              "id": "m12-overview",
+              "kind": "overview",
+              "title": "Module 12: Intermediate projects",
+              "topic": "Intermediate projects.",
+              "published": false
+            },
+            {
+              "id": "m12-project-4-a-model-as-judge-calibrated-ag",
+              "kind": "project",
+              "number": 76,
+              "title": "Project 4: A model-as-judge calibrated against human labels, with a bias report",
+              "topic": "A model-as-judge calibrated against human labels, with a bias report",
+              "published": false
+            },
+            {
+              "id": "m12-project-5-an-evaluation-suite-for-a-rag",
+              "kind": "project",
+              "number": 77,
+              "title": "Project 5: An evaluation suite for a RAG assistant with a CI gate",
+              "topic": "An evaluation suite for a RAG assistant with a CI gate",
+              "published": false
+            },
+            {
+              "id": "m12-project-6-an-agent-evaluation-with-traje",
+              "kind": "project",
+              "number": 78,
+              "title": "Project 6: An agent evaluation with trajectory grading",
+              "topic": "An agent evaluation with trajectory grading",
+              "published": false
+            },
+            {
+              "id": "m12-review",
+              "kind": "review",
+              "title": "Module 12 review",
+              "topic": "Check what you learned in Module 12",
+              "published": false
+            },
+            {
+              "id": "m12-interview",
+              "kind": "interview",
+              "title": "Module 12 interview questions",
+              "topic": "Interview questions on intermediate projects",
+              "published": false
+            }
+          ],
+          "projects": [
+            "Project 4: A model-as-judge calibrated against human labels, with a bias report",
+            "Project 5: An evaluation suite for a RAG assistant with a CI gate",
+            "Project 6: An agent evaluation with trajectory grading"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "advanced",
+      "name": "Level 3: Advanced",
+      "short": "Advanced",
+      "objective": "Run evaluation as a discipline: data, people, safety and claims.",
+      "completion": [
+        "Manage evaluation data without leakage",
+        "Run human evaluation and labelling operations",
+        "Design safety and red-team evaluations",
+        "Read benchmark and leaderboard claims critically"
+      ],
+      "modules": [
+        {
+          "id": "m13",
+          "number": 13,
+          "title": "Evaluation data management",
+          "summary": "Evaluation data management.",
+          "topicCount": 5,
+          "projectCount": 0,
+          "plannedLessons": 5,
+          "items": [
+            {
+              "id": "m13-overview",
+              "kind": "overview",
+              "title": "Module 13: Evaluation data management",
+              "topic": "Evaluation data management.",
+              "published": false
+            },
+            {
+              "id": "m13-leakage-and-contamination",
+              "kind": "lesson",
+              "number": 54,
+              "title": "Leakage and contamination",
+              "topic": "Evaluation data management",
+              "published": false
+            },
+            {
+              "id": "m13-test-set-aging-and-refresh",
+              "kind": "lesson",
+              "number": 55,
+              "title": "Test-set aging and refresh",
+              "topic": "Evaluation data management",
+              "published": false
+            },
+            {
+              "id": "m13-synthetic-data-for-evaluation-and-its-ri",
+              "kind": "lesson",
+              "number": 56,
+              "title": "Synthetic data for evaluation, and its risks",
+              "topic": "Evaluation data management",
+              "published": false
+            },
+            {
+              "id": "m13-versioning-access-and-provenance",
+              "kind": "lesson",
+              "number": 57,
+              "title": "Versioning, access and provenance",
+              "topic": "Evaluation data management",
+              "published": false
+            },
+            {
+              "id": "m13-evaluating-on-user-data-responsibly",
+              "kind": "lesson",
+              "number": 58,
+              "title": "Evaluating on user data responsibly",
+              "topic": "Evaluation data management",
+              "published": false
+            },
+            {
+              "id": "m13-review",
+              "kind": "review",
+              "title": "Module 13 review",
+              "topic": "Check what you learned in Module 13",
+              "published": false
+            },
+            {
+              "id": "m13-interview",
+              "kind": "interview",
+              "title": "Module 13 interview questions",
+              "topic": "Interview questions on evaluation data management",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m14",
+          "number": 14,
+          "title": "Human evaluation and labelling operations",
+          "summary": "Human evaluation and labelling operations.",
+          "topicCount": 5,
+          "projectCount": 0,
+          "plannedLessons": 5,
+          "items": [
+            {
+              "id": "m14-overview",
+              "kind": "overview",
+              "title": "Module 14: Human evaluation and labelling operations",
+              "topic": "Human evaluation and labelling operations.",
+              "published": false
+            },
+            {
+              "id": "m14-designing-annotation-guidelines",
+              "kind": "lesson",
+              "number": 59,
+              "title": "Designing annotation guidelines",
+              "topic": "Human evaluation and labelling operations",
+              "published": false
+            },
+            {
+              "id": "m14-annotator-agreement-and-quality-control",
+              "kind": "lesson",
+              "number": 60,
+              "title": "Annotator agreement and quality control",
+              "topic": "Human evaluation and labelling operations",
+              "published": false
+            },
+            {
+              "id": "m14-expert-versus-crowd-labelling",
+              "kind": "lesson",
+              "number": 61,
+              "title": "Expert versus crowd labelling",
+              "topic": "Human evaluation and labelling operations",
+              "published": false
+            },
+            {
+              "id": "m14-cost-and-throughput",
+              "kind": "lesson",
+              "number": 62,
+              "title": "Cost and throughput",
+              "topic": "Human evaluation and labelling operations",
+              "published": false
+            },
+            {
+              "id": "m14-disagreement-as-information",
+              "kind": "lesson",
+              "number": 63,
+              "title": "Disagreement as information",
+              "topic": "Human evaluation and labelling operations",
+              "published": false
+            },
+            {
+              "id": "m14-review",
+              "kind": "review",
+              "title": "Module 14 review",
+              "topic": "Check what you learned in Module 14",
+              "published": false
+            },
+            {
+              "id": "m14-interview",
+              "kind": "interview",
+              "title": "Module 14 interview questions",
+              "topic": "Interview questions on human evaluation and labelling operations",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m15",
+          "number": 15,
+          "title": "Safety and red-team evaluation",
+          "summary": "Safety and red-team evaluation.",
+          "topicCount": 5,
+          "projectCount": 0,
+          "plannedLessons": 5,
+          "items": [
+            {
+              "id": "m15-overview",
+              "kind": "overview",
+              "title": "Module 15: Safety and red-team evaluation",
+              "topic": "Safety and red-team evaluation.",
+              "published": false
+            },
+            {
+              "id": "m15-safety-test-sets-and-metrics",
+              "kind": "lesson",
+              "number": 64,
+              "title": "Safety test sets and metrics",
+              "topic": "Safety and red-team evaluation",
+              "published": false
+            },
+            {
+              "id": "m15-adversarial-testing-plans",
+              "kind": "lesson",
+              "number": 65,
+              "title": "Adversarial testing plans",
+              "topic": "Safety and red-team evaluation",
+              "published": false
+            },
+            {
+              "id": "m15-measuring-refusal-and-over-refusal",
+              "kind": "lesson",
+              "number": 66,
+              "title": "Measuring refusal and over-refusal",
+              "topic": "Safety and red-team evaluation",
+              "published": false
+            },
+            {
+              "id": "m15-bias-and-fairness-evaluation-briefly-f14",
+              "kind": "lesson",
+              "number": 67,
+              "title": "Bias and fairness evaluation, briefly (F14)",
+              "topic": "Safety and red-team evaluation",
+              "published": false
+            },
+            {
+              "id": "m15-reporting-safety-results",
+              "kind": "lesson",
+              "number": 68,
+              "title": "Reporting safety results",
+              "topic": "Safety and red-team evaluation",
+              "published": false
+            },
+            {
+              "id": "m15-review",
+              "kind": "review",
+              "title": "Module 15 review",
+              "topic": "Check what you learned in Module 15",
+              "published": false
+            },
+            {
+              "id": "m15-interview",
+              "kind": "interview",
+              "title": "Module 15 interview questions",
+              "topic": "Interview questions on safety and red-team evaluation",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m16",
+          "number": 16,
+          "title": "Benchmark literacy",
+          "summary": "Benchmark literacy.",
+          "topicCount": 4,
+          "projectCount": 0,
+          "plannedLessons": 4,
+          "items": [
+            {
+              "id": "m16-overview",
+              "kind": "overview",
+              "title": "Module 16: Benchmark literacy",
+              "topic": "Benchmark literacy.",
+              "published": false
+            },
+            {
+              "id": "m16-how-benchmarks-are-built-and-saturate",
+              "kind": "lesson",
+              "number": 69,
+              "title": "How benchmarks are built and saturate",
+              "topic": "Benchmark literacy",
+              "published": false
+            },
+            {
+              "id": "m16-contamination-and-gaming",
+              "kind": "lesson",
+              "number": 70,
+              "title": "Contamination and gaming",
+              "topic": "Benchmark literacy",
+              "published": false
+            },
+            {
+              "id": "m16-reading-a-leaderboard",
+              "kind": "lesson",
+              "number": 71,
+              "title": "Reading a leaderboard",
+              "topic": "Benchmark literacy",
+              "published": false
+            },
+            {
+              "id": "m16-building-an-internal-benchmark",
+              "kind": "lesson",
+              "number": 72,
+              "title": "Building an internal benchmark",
+              "topic": "Benchmark literacy",
+              "published": false
+            },
+            {
+              "id": "m16-review",
+              "kind": "review",
+              "title": "Module 16 review",
+              "topic": "Check what you learned in Module 16",
+              "published": false
+            },
+            {
+              "id": "m16-interview",
+              "kind": "interview",
+              "title": "Module 16 interview questions",
+              "topic": "Interview questions on benchmark literacy",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m17",
+          "number": 17,
+          "title": "Advanced projects and capstone",
+          "summary": "Advanced projects and capstone.",
+          "topicCount": 0,
+          "projectCount": 3,
+          "plannedLessons": 0,
+          "items": [
+            {
+              "id": "m17-overview",
+              "kind": "overview",
+              "title": "Module 17: Advanced projects and capstone",
+              "topic": "Advanced projects and capstone.",
+              "published": false
+            },
+            {
+              "id": "m17-project-7-a-contamination-audit-for-a-te",
+              "kind": "project",
+              "number": 79,
+              "title": "Project 7: A contamination audit for a test set",
+              "topic": "A contamination audit for a test set",
+              "published": false
+            },
+            {
+              "id": "m17-project-8-a-red-team-evaluation-plan-and",
+              "kind": "project",
+              "number": 80,
+              "title": "Project 8: A red-team evaluation plan and report",
+              "topic": "A red-team evaluation plan and report",
+              "published": false
+            },
+            {
+              "id": "m17-capstone-a-complete-evaluation-program-f",
+              "kind": "project",
+              "number": 81,
+              "title": "Capstone: A complete evaluation program for one AI product: criteria, test sets, graders, a CI gate, shadow evaluation, human review and a regression drill",
+              "topic": "A complete evaluation program for one AI product: criteria, test sets, graders, a CI gate, shadow evaluation, human review and a regression drill",
+              "published": false
+            },
+            {
+              "id": "m17-review",
+              "kind": "review",
+              "title": "Module 17 review",
+              "topic": "Check what you learned in Module 17",
+              "published": false
+            },
+            {
+              "id": "m17-interview",
+              "kind": "interview",
+              "title": "Module 17 interview questions",
+              "topic": "Interview questions on advanced projects and capstone",
+              "published": false
+            }
+          ],
+          "projects": [
+            "Project 7: A contamination audit for a test set",
+            "Project 8: A red-team evaluation plan and report",
+            "Capstone: A complete evaluation program for one AI product: criteria, test sets, graders, a CI gate, shadow evaluation, human review and a regression drill"
+          ]
+        }
+      ]
+    }
+  ],
+  "capstone": [
+    "A complete evaluation program for one AI product: criteria, test sets, graders, a CI gate, shadow evaluation, human review and a regression drill"
+  ]
+}

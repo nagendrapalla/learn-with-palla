@@ -1,0 +1,1496 @@
+{
+  "start": {
+    "id": "start",
+    "title": "Start here",
+    "items": [
+      {
+        "id": "setup",
+        "kind": "setup",
+        "number": 0,
+        "title": "Before you start: prerequisites and tools",
+        "topic": "What you need, and how the course is organised",
+        "published": false
+      }
+    ]
+  },
+  "levels": [
+    {
+      "id": "track",
+      "name": "Role track: AI for Data Scientists",
+      "short": "Role track",
+      "objective": "Train, adapt, evaluate and deploy models, with the mathematics and rigour that requires.",
+      "completion": [
+        "Use the mathematics and statistics that models rest on",
+        "Train classical and neural models without leakage",
+        "Fine-tune and adapt models, including parameter-efficient methods",
+        "Evaluate models with uncertainty, slices and error analysis",
+        "Audit models for bias and explain their behaviour",
+        "Deploy a model with monitoring, a canary and retraining triggers"
+      ],
+      "modules": [
+        {
+          "id": "m01",
+          "number": 1,
+          "title": "Mathematics and statistics for AI",
+          "summary": "Use the linear algebra, calculus, probability and statistics that learning algorithms rest on.",
+          "topicCount": 12,
+          "projectCount": 0,
+          "plannedLessons": 13,
+          "items": [
+            {
+              "id": "m01-overview",
+              "kind": "overview",
+              "title": "Module 1: Mathematics and statistics for AI",
+              "topic": "Use the linear algebra, calculus, probability and statistics that learning algorithms rest on.",
+              "published": false
+            },
+            {
+              "id": "m01-vectors-matrices-and-what-matrix-multipl",
+              "kind": "lesson",
+              "number": 1,
+              "title": "Vectors, matrices and what matrix multiplication does",
+              "topic": "Mathematics and statistics for AI",
+              "published": false
+            },
+            {
+              "id": "m01-norms-distances-and-projections",
+              "kind": "lesson",
+              "number": 2,
+              "title": "Norms, distances and projections",
+              "topic": "Mathematics and statistics for AI",
+              "published": false
+            },
+            {
+              "id": "m01-eigen-ideas-and-decompositions-what-they",
+              "kind": "lesson",
+              "number": 3,
+              "title": "Eigen-ideas and decompositions (what they are used for)",
+              "topic": "Mathematics and statistics for AI",
+              "published": false
+            },
+            {
+              "id": "m01-derivatives-gradients-and-the-chain-rule",
+              "kind": "lesson",
+              "number": 4,
+              "title": "Derivatives, gradients and the chain rule",
+              "topic": "Mathematics and statistics for AI",
+              "published": false
+            },
+            {
+              "id": "m01-optimization-gradient-descent-and-its-va",
+              "kind": "lesson",
+              "number": 5,
+              "title": "Optimization (gradient descent and its variants, convexity intuition)",
+              "topic": "Mathematics and statistics for AI",
+              "published": false
+            },
+            {
+              "id": "m01-probability-random-variables-and-common",
+              "kind": "lesson",
+              "number": 6,
+              "title": "Probability, random variables and common distributions",
+              "topic": "Mathematics and statistics for AI",
+              "published": false
+            },
+            {
+              "id": "m01-expectation-variance-and-covariance",
+              "kind": "lesson",
+              "number": 7,
+              "title": "Expectation, variance and covariance",
+              "topic": "Mathematics and statistics for AI",
+              "published": false
+            },
+            {
+              "id": "m01-bayes-rule",
+              "kind": "lesson",
+              "number": 8,
+              "title": "Bayes' rule",
+              "topic": "Mathematics and statistics for AI",
+              "published": false
+            },
+            {
+              "id": "m01-maximum-likelihood",
+              "kind": "lesson",
+              "number": 9,
+              "title": "Maximum likelihood",
+              "topic": "Mathematics and statistics for AI",
+              "published": false
+            },
+            {
+              "id": "m01-information-measures-entropy-cross-entro",
+              "kind": "lesson",
+              "number": 10,
+              "title": "Information measures (entropy, cross-entropy, KL divergence)",
+              "topic": "Mathematics and statistics for AI",
+              "published": false
+            },
+            {
+              "id": "m01-estimation-confidence-and-hypothesis-tes",
+              "kind": "lesson",
+              "number": 11,
+              "title": "Estimation, confidence and hypothesis testing",
+              "topic": "Mathematics and statistics for AI",
+              "published": false
+            },
+            {
+              "id": "m01-the-bias-variance-trade-off",
+              "kind": "lesson",
+              "number": 12,
+              "title": "The bias-variance trade-off",
+              "topic": "Mathematics and statistics for AI",
+              "published": false
+            },
+            {
+              "id": "m01-project-implement-gradient-descent-for-l",
+              "kind": "project",
+              "number": 123,
+              "title": "Project: Implement gradient descent for linear and logistic regression from scratch and compare with a library",
+              "topic": "Implement gradient descent for linear and logistic regression from scratch and compare with a library",
+              "published": false
+            },
+            {
+              "id": "m01-review",
+              "kind": "review",
+              "title": "Module 1 review",
+              "topic": "Check what you learned in Module 1",
+              "published": false
+            },
+            {
+              "id": "m01-interview",
+              "kind": "interview",
+              "title": "Module 1 interview questions",
+              "topic": "Interview questions on mathematics and statistics for ai",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m02",
+          "number": 2,
+          "title": "Classical machine learning",
+          "summary": "Select, train and evaluate classical models on tabular data and know when they beat deep learning.",
+          "topicCount": 13,
+          "projectCount": 0,
+          "plannedLessons": 14,
+          "items": [
+            {
+              "id": "m02-overview",
+              "kind": "overview",
+              "title": "Module 2: Classical machine learning",
+              "topic": "Select, train and evaluate classical models on tabular data and know when they beat deep learning.",
+              "published": false
+            },
+            {
+              "id": "m02-linear-and-logistic-regression",
+              "kind": "lesson",
+              "number": 13,
+              "title": "Linear and logistic regression",
+              "topic": "Classical machine learning",
+              "published": false
+            },
+            {
+              "id": "m02-regularization",
+              "kind": "lesson",
+              "number": 14,
+              "title": "Regularization",
+              "topic": "Classical machine learning",
+              "published": false
+            },
+            {
+              "id": "m02-decision-trees",
+              "kind": "lesson",
+              "number": 15,
+              "title": "Decision trees",
+              "topic": "Classical machine learning",
+              "published": false
+            },
+            {
+              "id": "m02-random-forests-and-gradient-boosting",
+              "kind": "lesson",
+              "number": 16,
+              "title": "Random forests and gradient boosting",
+              "topic": "Classical machine learning",
+              "published": false
+            },
+            {
+              "id": "m02-support-vector-machines",
+              "kind": "lesson",
+              "number": 17,
+              "title": "Support vector machines",
+              "topic": "Classical machine learning",
+              "published": false
+            },
+            {
+              "id": "m02-nearest-neighbours",
+              "kind": "lesson",
+              "number": 18,
+              "title": "Nearest neighbours",
+              "topic": "Classical machine learning",
+              "published": false
+            },
+            {
+              "id": "m02-clustering",
+              "kind": "lesson",
+              "number": 19,
+              "title": "Clustering",
+              "topic": "Classical machine learning",
+              "published": false
+            },
+            {
+              "id": "m02-dimensionality-reduction",
+              "kind": "lesson",
+              "number": 20,
+              "title": "Dimensionality reduction",
+              "topic": "Classical machine learning",
+              "published": false
+            },
+            {
+              "id": "m02-probabilistic-models",
+              "kind": "lesson",
+              "number": 21,
+              "title": "Probabilistic models",
+              "topic": "Classical machine learning",
+              "published": false
+            },
+            {
+              "id": "m02-time-series-models",
+              "kind": "lesson",
+              "number": 22,
+              "title": "Time-series models",
+              "topic": "Classical machine learning",
+              "published": false
+            },
+            {
+              "id": "m02-handling-imbalance",
+              "kind": "lesson",
+              "number": 23,
+              "title": "Handling imbalance",
+              "topic": "Classical machine learning",
+              "published": false
+            },
+            {
+              "id": "m02-strong-baselines",
+              "kind": "lesson",
+              "number": 24,
+              "title": "Strong baselines",
+              "topic": "Classical machine learning",
+              "published": false
+            },
+            {
+              "id": "m02-when-classical-ml-beats-a-large-model",
+              "kind": "lesson",
+              "number": 25,
+              "title": "When classical ML beats a large model",
+              "topic": "Classical machine learning",
+              "published": false
+            },
+            {
+              "id": "m02-project-an-end-to-end-tabular-modelling",
+              "kind": "project",
+              "number": 124,
+              "title": "Project: An end-to-end tabular modelling project with baselines, tuning and a written evaluation",
+              "topic": "An end-to-end tabular modelling project with baselines, tuning and a written evaluation",
+              "published": false
+            },
+            {
+              "id": "m02-review",
+              "kind": "review",
+              "title": "Module 2 review",
+              "topic": "Check what you learned in Module 2",
+              "published": false
+            },
+            {
+              "id": "m02-interview",
+              "kind": "interview",
+              "title": "Module 2 interview questions",
+              "topic": "Interview questions on classical machine learning",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m03",
+          "number": 3,
+          "title": "Feature engineering and model selection",
+          "summary": "Build features that carry signal, select models and hyperparameters without leaking, and decide when features beat scale.",
+          "topicCount": 11,
+          "projectCount": 0,
+          "plannedLessons": 12,
+          "items": [
+            {
+              "id": "m03-overview",
+              "kind": "overview",
+              "title": "Module 3: Feature engineering and model selection",
+              "topic": "Build features that carry signal, select models and hyperparameters without leaking, and decide when features beat scale.",
+              "published": false
+            },
+            {
+              "id": "m03-feature-types-and-transformations",
+              "kind": "lesson",
+              "number": 26,
+              "title": "Feature types and transformations",
+              "topic": "Feature engineering and model selection",
+              "published": false
+            },
+            {
+              "id": "m03-encoding-categoricals",
+              "kind": "lesson",
+              "number": 27,
+              "title": "Encoding categoricals",
+              "topic": "Feature engineering and model selection",
+              "published": false
+            },
+            {
+              "id": "m03-scaling-and-missing-data",
+              "kind": "lesson",
+              "number": 28,
+              "title": "Scaling and missing data",
+              "topic": "Feature engineering and model selection",
+              "published": false
+            },
+            {
+              "id": "m03-text-time-and-geographic-features",
+              "kind": "lesson",
+              "number": 29,
+              "title": "Text, time and geographic features",
+              "topic": "Feature engineering and model selection",
+              "published": false
+            },
+            {
+              "id": "m03-interaction-and-aggregate-features",
+              "kind": "lesson",
+              "number": 30,
+              "title": "Interaction and aggregate features",
+              "topic": "Feature engineering and model selection",
+              "published": false
+            },
+            {
+              "id": "m03-feature-stores-and-consistency-between-t",
+              "kind": "lesson",
+              "number": 31,
+              "title": "Feature stores and consistency between training and serving",
+              "topic": "Feature engineering and model selection",
+              "published": false
+            },
+            {
+              "id": "m03-leakage-in-all-its-forms",
+              "kind": "lesson",
+              "number": 32,
+              "title": "Leakage in all its forms",
+              "topic": "Feature engineering and model selection",
+              "published": false
+            },
+            {
+              "id": "m03-cross-validation-designs-grouped-time-ba",
+              "kind": "lesson",
+              "number": 33,
+              "title": "Cross-validation designs (grouped, time-based)",
+              "topic": "Feature engineering and model selection",
+              "published": false
+            },
+            {
+              "id": "m03-hyperparameter-search",
+              "kind": "lesson",
+              "number": 34,
+              "title": "Hyperparameter search",
+              "topic": "Feature engineering and model selection",
+              "published": false
+            },
+            {
+              "id": "m03-model-comparison-and-statistical-care",
+              "kind": "lesson",
+              "number": 35,
+              "title": "Model comparison and statistical care",
+              "topic": "Feature engineering and model selection",
+              "published": false
+            },
+            {
+              "id": "m03-learned-features-and-embeddings-as-featu",
+              "kind": "lesson",
+              "number": 36,
+              "title": "Learned features and embeddings as features",
+              "topic": "Feature engineering and model selection",
+              "published": false
+            },
+            {
+              "id": "m03-project-a-feature-pipeline-and-model-sel",
+              "kind": "project",
+              "number": 125,
+              "title": "Project: A feature pipeline and model-selection study with a leakage audit",
+              "topic": "A feature pipeline and model-selection study with a leakage audit",
+              "published": false
+            },
+            {
+              "id": "m03-review",
+              "kind": "review",
+              "title": "Module 3 review",
+              "topic": "Check what you learned in Module 3",
+              "published": false
+            },
+            {
+              "id": "m03-interview",
+              "kind": "interview",
+              "title": "Module 3 interview questions",
+              "topic": "Interview questions on feature engineering and model selection",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m04",
+          "number": 4,
+          "title": "Deep learning and neural networks",
+          "summary": "Build and train neural networks, and debug training.",
+          "topicCount": 12,
+          "projectCount": 0,
+          "plannedLessons": 13,
+          "items": [
+            {
+              "id": "m04-overview",
+              "kind": "overview",
+              "title": "Module 4: Deep learning and neural networks",
+              "topic": "Build and train neural networks, and debug training.",
+              "published": false
+            },
+            {
+              "id": "m04-neurons-layers-and-activations",
+              "kind": "lesson",
+              "number": 37,
+              "title": "Neurons, layers and activations",
+              "topic": "Deep learning and neural networks",
+              "published": false
+            },
+            {
+              "id": "m04-backpropagation-worked-through",
+              "kind": "lesson",
+              "number": 38,
+              "title": "Backpropagation worked through",
+              "topic": "Deep learning and neural networks",
+              "published": false
+            },
+            {
+              "id": "m04-loss-functions",
+              "kind": "lesson",
+              "number": 39,
+              "title": "Loss functions",
+              "topic": "Deep learning and neural networks",
+              "published": false
+            },
+            {
+              "id": "m04-optimizers-and-schedules",
+              "kind": "lesson",
+              "number": 40,
+              "title": "Optimizers and schedules",
+              "topic": "Deep learning and neural networks",
+              "published": false
+            },
+            {
+              "id": "m04-initialization-and-normalization",
+              "kind": "lesson",
+              "number": 41,
+              "title": "Initialization and normalization",
+              "topic": "Deep learning and neural networks",
+              "published": false
+            },
+            {
+              "id": "m04-regularization-dropout-weight-decay-augm",
+              "kind": "lesson",
+              "number": 42,
+              "title": "Regularization (dropout, weight decay, augmentation)",
+              "topic": "Deep learning and neural networks",
+              "published": false
+            },
+            {
+              "id": "m04-convolutional-networks",
+              "kind": "lesson",
+              "number": 43,
+              "title": "Convolutional networks",
+              "topic": "Deep learning and neural networks",
+              "published": false
+            },
+            {
+              "id": "m04-recurrent-and-sequence-models-as-history",
+              "kind": "lesson",
+              "number": 44,
+              "title": "Recurrent and sequence models as history",
+              "topic": "Deep learning and neural networks",
+              "published": false
+            },
+            {
+              "id": "m04-training-loops-in-a-framework",
+              "kind": "lesson",
+              "number": 45,
+              "title": "Training loops in a framework",
+              "topic": "Deep learning and neural networks",
+              "published": false
+            },
+            {
+              "id": "m04-debugging-training-loss-curves-gradients",
+              "kind": "lesson",
+              "number": 46,
+              "title": "Debugging training (loss curves, gradients, overfitting a small batch)",
+              "topic": "Deep learning and neural networks",
+              "published": false
+            },
+            {
+              "id": "m04-mixed-precision-and-hardware-basics",
+              "kind": "lesson",
+              "number": 47,
+              "title": "Mixed precision and hardware basics",
+              "topic": "Deep learning and neural networks",
+              "published": false
+            },
+            {
+              "id": "m04-reproducibility",
+              "kind": "lesson",
+              "number": 48,
+              "title": "Reproducibility",
+              "topic": "Deep learning and neural networks",
+              "published": false
+            },
+            {
+              "id": "m04-project-train-an-image-or-tabular-networ",
+              "kind": "project",
+              "number": 126,
+              "title": "Project: Train an image or tabular network from scratch with a documented debugging log and ablations",
+              "topic": "Train an image or tabular network from scratch with a documented debugging log and ablations",
+              "published": false
+            },
+            {
+              "id": "m04-review",
+              "kind": "review",
+              "title": "Module 4 review",
+              "topic": "Check what you learned in Module 4",
+              "published": false
+            },
+            {
+              "id": "m04-interview",
+              "kind": "interview",
+              "title": "Module 4 interview questions",
+              "topic": "Interview questions on deep learning and neural networks",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m05",
+          "number": 5,
+          "title": "NLP and transformer architectures",
+          "summary": "Implement and train transformer models and understand their variants beyond the Foundation's intuition.",
+          "topicCount": 11,
+          "projectCount": 0,
+          "plannedLessons": 12,
+          "items": [
+            {
+              "id": "m05-overview",
+              "kind": "overview",
+              "title": "Module 5: NLP and transformer architectures",
+              "topic": "Implement and train transformer models and understand their variants beyond the Foundation's intuition.",
+              "published": false
+            },
+            {
+              "id": "m05-tokenizer-training-subword-algorithms",
+              "kind": "lesson",
+              "number": 49,
+              "title": "Tokenizer training (subword algorithms)",
+              "topic": "NLP and transformer architectures",
+              "published": false
+            },
+            {
+              "id": "m05-embeddings-and-positional-encodings-vari",
+              "kind": "lesson",
+              "number": 50,
+              "title": "Embeddings and positional encodings (variants)",
+              "topic": "NLP and transformer architectures",
+              "published": false
+            },
+            {
+              "id": "m05-implementing-multi-head-attention-and-a",
+              "kind": "lesson",
+              "number": 51,
+              "title": "Implementing multi-head attention and a transformer block",
+              "topic": "NLP and transformer architectures",
+              "published": false
+            },
+            {
+              "id": "m05-masking-and-causal-language-modelling",
+              "kind": "lesson",
+              "number": 52,
+              "title": "Masking and causal language modelling",
+              "topic": "NLP and transformer architectures",
+              "published": false
+            },
+            {
+              "id": "m05-encoder-and-decoder-training-objectives",
+              "kind": "lesson",
+              "number": 53,
+              "title": "Encoder and decoder training objectives",
+              "topic": "NLP and transformer architectures",
+              "published": false
+            },
+            {
+              "id": "m05-efficient-attention-variants-and-long-co",
+              "kind": "lesson",
+              "number": 54,
+              "title": "Efficient attention variants and long context (what and why)",
+              "topic": "NLP and transformer architectures",
+              "published": false
+            },
+            {
+              "id": "m05-mixture-of-experts-idea",
+              "kind": "lesson",
+              "number": 55,
+              "title": "Mixture-of-experts (idea)",
+              "topic": "NLP and transformer architectures",
+              "published": false
+            },
+            {
+              "id": "m05-scaling-behaviour-and-compute-optimal-tr",
+              "kind": "lesson",
+              "number": 56,
+              "title": "Scaling behaviour and compute-optimal training (what the evidence says and its limits)",
+              "topic": "NLP and transformer architectures",
+              "published": false
+            },
+            {
+              "id": "m05-classical-nlp-tasks-and-evaluation-class",
+              "kind": "lesson",
+              "number": 57,
+              "title": "Classical NLP tasks and evaluation (classification, tagging, translation, summarization)",
+              "topic": "NLP and transformer architectures",
+              "published": false
+            },
+            {
+              "id": "m05-multilingual-issues",
+              "kind": "lesson",
+              "number": 58,
+              "title": "Multilingual issues",
+              "topic": "NLP and transformer architectures",
+              "published": false
+            },
+            {
+              "id": "m05-evaluating-language-models-perplexity-ta",
+              "kind": "lesson",
+              "number": 59,
+              "title": "Evaluating language models (perplexity, task suites, their pitfalls)",
+              "topic": "NLP and transformer architectures",
+              "published": false
+            },
+            {
+              "id": "m05-project-train-a-small-transformer-langua",
+              "kind": "project",
+              "number": 127,
+              "title": "Project: Train a small transformer language model and report training dynamics and evaluation",
+              "topic": "Train a small transformer language model and report training dynamics and evaluation",
+              "published": false
+            },
+            {
+              "id": "m05-review",
+              "kind": "review",
+              "title": "Module 5 review",
+              "topic": "Check what you learned in Module 5",
+              "published": false
+            },
+            {
+              "id": "m05-interview",
+              "kind": "interview",
+              "title": "Module 5 interview questions",
+              "topic": "Interview questions on nlp and transformer architectures",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m06",
+          "number": 6,
+          "title": "Model training and fine-tuning",
+          "summary": "Adapt pretrained models to a task by fine-tuning, and decide when to do it at all.",
+          "topicCount": 10,
+          "projectCount": 0,
+          "plannedLessons": 11,
+          "items": [
+            {
+              "id": "m06-overview",
+              "kind": "overview",
+              "title": "Module 6: Model training and fine-tuning",
+              "topic": "Adapt pretrained models to a task by fine-tuning, and decide when to do it at all.",
+              "published": false
+            },
+            {
+              "id": "m06-decide-prompting-retrieval-fine-tuning-o",
+              "kind": "lesson",
+              "number": 60,
+              "title": "Decide: prompting, retrieval, fine-tuning or training (F03, F06 as the alternatives)",
+              "topic": "Model training and fine-tuning",
+              "published": false
+            },
+            {
+              "id": "m06-dataset-design-for-adaptation-quality-ov",
+              "kind": "lesson",
+              "number": 61,
+              "title": "Dataset design for adaptation (quality over quantity, formats, deduplication, contamination)",
+              "topic": "Model training and fine-tuning",
+              "published": false
+            },
+            {
+              "id": "m06-supervised-fine-tuning",
+              "kind": "lesson",
+              "number": 62,
+              "title": "Supervised fine-tuning",
+              "topic": "Model training and fine-tuning",
+              "published": false
+            },
+            {
+              "id": "m06-preference-based-tuning-the-idea-and-the",
+              "kind": "lesson",
+              "number": 63,
+              "title": "Preference-based tuning (the idea and the data it needs)",
+              "topic": "Model training and fine-tuning",
+              "published": false
+            },
+            {
+              "id": "m06-distillation",
+              "kind": "lesson",
+              "number": 64,
+              "title": "Distillation",
+              "topic": "Model training and fine-tuning",
+              "published": false
+            },
+            {
+              "id": "m06-training-infrastructure-basics-memory-ba",
+              "kind": "lesson",
+              "number": 65,
+              "title": "Training infrastructure basics (memory, batching, checkpointing, distributed training concepts)",
+              "topic": "Model training and fine-tuning",
+              "published": false
+            },
+            {
+              "id": "m06-hyperparameters-and-stability",
+              "kind": "lesson",
+              "number": 66,
+              "title": "Hyperparameters and stability",
+              "topic": "Model training and fine-tuning",
+              "published": false
+            },
+            {
+              "id": "m06-evaluating-before-and-after-against-the",
+              "kind": "lesson",
+              "number": 67,
+              "title": "Evaluating before and after against the non-tuned baseline",
+              "topic": "Model training and fine-tuning",
+              "published": false
+            },
+            {
+              "id": "m06-catastrophic-forgetting",
+              "kind": "lesson",
+              "number": 68,
+              "title": "Catastrophic forgetting",
+              "topic": "Model training and fine-tuning",
+              "published": false
+            },
+            {
+              "id": "m06-licensing-and-data-rights",
+              "kind": "lesson",
+              "number": 69,
+              "title": "Licensing and data rights",
+              "topic": "Model training and fine-tuning",
+              "published": false
+            },
+            {
+              "id": "m06-project-fine-tune-a-small-pretrained-mod",
+              "kind": "project",
+              "number": 128,
+              "title": "Project: Fine-tune a small pretrained model for a task, with a dataset report, a before/after evaluation and a regression check",
+              "topic": "Fine-tune a small pretrained model for a task, with a dataset report, a before/after evaluation and a regression check",
+              "published": false
+            },
+            {
+              "id": "m06-review",
+              "kind": "review",
+              "title": "Module 6 review",
+              "topic": "Check what you learned in Module 6",
+              "published": false
+            },
+            {
+              "id": "m06-interview",
+              "kind": "interview",
+              "title": "Module 6 interview questions",
+              "topic": "Interview questions on model training and fine-tuning",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m07",
+          "number": 7,
+          "title": "Parameter-efficient fine-tuning",
+          "summary": "Adapt large models cheaply and manage many adapters in practice.",
+          "topicCount": 9,
+          "projectCount": 0,
+          "plannedLessons": 10,
+          "items": [
+            {
+              "id": "m07-overview",
+              "kind": "overview",
+              "title": "Module 7: Parameter-efficient fine-tuning",
+              "topic": "Adapt large models cheaply and manage many adapters in practice.",
+              "published": false
+            },
+            {
+              "id": "m07-why-full-fine-tuning-is-costly",
+              "kind": "lesson",
+              "number": 70,
+              "title": "Why full fine-tuning is costly",
+              "topic": "Parameter-efficient fine-tuning",
+              "published": false
+            },
+            {
+              "id": "m07-adapter-style-methods-low-rank-updates-p",
+              "kind": "lesson",
+              "number": 71,
+              "title": "Adapter-style methods (low-rank updates, prompt and prefix tuning, others) and how they differ",
+              "topic": "Parameter-efficient fine-tuning",
+              "published": false
+            },
+            {
+              "id": "m07-quantization-aware-adaptation-idea-and-t",
+              "kind": "lesson",
+              "number": 72,
+              "title": "Quantization-aware adaptation (idea and trade-offs)",
+              "topic": "Parameter-efficient fine-tuning",
+              "published": false
+            },
+            {
+              "id": "m07-choosing-rank-and-target-layers",
+              "kind": "lesson",
+              "number": 73,
+              "title": "Choosing rank and target layers",
+              "topic": "Parameter-efficient fine-tuning",
+              "published": false
+            },
+            {
+              "id": "m07-merging-and-serving-adapters",
+              "kind": "lesson",
+              "number": 74,
+              "title": "Merging and serving adapters",
+              "topic": "Parameter-efficient fine-tuning",
+              "published": false
+            },
+            {
+              "id": "m07-many-adapter-serving-one-base-many-tasks",
+              "kind": "lesson",
+              "number": 75,
+              "title": "Many-adapter serving (one base, many tasks)",
+              "topic": "Parameter-efficient fine-tuning",
+              "published": false
+            },
+            {
+              "id": "m07-evaluating-adapters-against-full-tuning",
+              "kind": "lesson",
+              "number": 76,
+              "title": "Evaluating adapters against full tuning",
+              "topic": "Parameter-efficient fine-tuning",
+              "published": false
+            },
+            {
+              "id": "m07-failure-modes",
+              "kind": "lesson",
+              "number": 77,
+              "title": "Failure modes",
+              "topic": "Parameter-efficient fine-tuning",
+              "published": false
+            },
+            {
+              "id": "m07-maintenance-as-base-models-change",
+              "kind": "lesson",
+              "number": 78,
+              "title": "Maintenance as base models change",
+              "topic": "Parameter-efficient fine-tuning",
+              "published": false
+            },
+            {
+              "id": "m07-project-train-and-evaluate-two-adapters",
+              "kind": "project",
+              "number": 129,
+              "title": "Project: Train and evaluate two adapters on one base model, and document a serving and versioning plan",
+              "topic": "Train and evaluate two adapters on one base model, and document a serving and versioning plan",
+              "published": false
+            },
+            {
+              "id": "m07-review",
+              "kind": "review",
+              "title": "Module 7 review",
+              "topic": "Check what you learned in Module 7",
+              "published": false
+            },
+            {
+              "id": "m07-interview",
+              "kind": "interview",
+              "title": "Module 7 interview questions",
+              "topic": "Interview questions on parameter-efficient fine-tuning",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m08",
+          "number": 8,
+          "title": "Model evaluation and experimentation",
+          "summary": "Design rigorous experiments for model development, and communicate results with proper uncertainty.",
+          "topicCount": 12,
+          "projectCount": 0,
+          "plannedLessons": 13,
+          "items": [
+            {
+              "id": "m08-overview",
+              "kind": "overview",
+              "title": "Module 8: Model evaluation and experimentation",
+              "topic": "Design rigorous experiments for model development, and communicate results with proper uncertainty.",
+              "published": false
+            },
+            {
+              "id": "m08-metrics-by-problem-type-and-their-failur",
+              "kind": "lesson",
+              "number": 79,
+              "title": "Metrics by problem type and their failure modes",
+              "topic": "Model evaluation and experimentation",
+              "published": false
+            },
+            {
+              "id": "m08-calibration",
+              "kind": "lesson",
+              "number": 80,
+              "title": "Calibration",
+              "topic": "Model evaluation and experimentation",
+              "published": false
+            },
+            {
+              "id": "m08-slice-and-subgroup-analysis",
+              "kind": "lesson",
+              "number": 81,
+              "title": "Slice and subgroup analysis",
+              "topic": "Model evaluation and experimentation",
+              "published": false
+            },
+            {
+              "id": "m08-error-analysis-workflows",
+              "kind": "lesson",
+              "number": 82,
+              "title": "Error analysis workflows",
+              "topic": "Model evaluation and experimentation",
+              "published": false
+            },
+            {
+              "id": "m08-statistical-comparison-of-models-resampl",
+              "kind": "lesson",
+              "number": 83,
+              "title": "Statistical comparison of models (resampling, paired tests, effect sizes)",
+              "topic": "Model evaluation and experimentation",
+              "published": false
+            },
+            {
+              "id": "m08-ablations",
+              "kind": "lesson",
+              "number": 84,
+              "title": "Ablations",
+              "topic": "Model evaluation and experimentation",
+              "published": false
+            },
+            {
+              "id": "m08-experiment-tracking-and-reproducibility",
+              "kind": "lesson",
+              "number": 85,
+              "title": "Experiment tracking and reproducibility",
+              "topic": "Model evaluation and experimentation",
+              "published": false
+            },
+            {
+              "id": "m08-offline-to-online-gaps",
+              "kind": "lesson",
+              "number": 86,
+              "title": "Offline-to-online gaps",
+              "topic": "Model evaluation and experimentation",
+              "published": false
+            },
+            {
+              "id": "m08-a-b-and-interleaved-experiments",
+              "kind": "lesson",
+              "number": 87,
+              "title": "A/B and interleaved experiments",
+              "topic": "Model evaluation and experimentation",
+              "published": false
+            },
+            {
+              "id": "m08-benchmark-contamination-and-leaderboard",
+              "kind": "lesson",
+              "number": 88,
+              "title": "Benchmark contamination and leaderboard pitfalls",
+              "topic": "Model evaluation and experimentation",
+              "published": false
+            },
+            {
+              "id": "m08-evaluating-generative-models-human-model",
+              "kind": "lesson",
+              "number": 89,
+              "title": "Evaluating generative models (human, model-based and task-based) with their limits",
+              "topic": "Model evaluation and experimentation",
+              "published": false
+            },
+            {
+              "id": "m08-reporting",
+              "kind": "lesson",
+              "number": 90,
+              "title": "Reporting",
+              "topic": "Model evaluation and experimentation",
+              "published": false
+            },
+            {
+              "id": "m08-project-an-evaluation-report-comparing-m",
+              "kind": "project",
+              "number": 130,
+              "title": "Project: An evaluation report comparing models with uncertainty, slices and error analysis",
+              "topic": "An evaluation report comparing models with uncertainty, slices and error analysis",
+              "published": false
+            },
+            {
+              "id": "m08-review",
+              "kind": "review",
+              "title": "Module 8 review",
+              "topic": "Check what you learned in Module 8",
+              "published": false
+            },
+            {
+              "id": "m08-interview",
+              "kind": "interview",
+              "title": "Module 8 interview questions",
+              "topic": "Interview questions on model evaluation and experimentation",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m09",
+          "number": 9,
+          "title": "Generative model development",
+          "summary": "Understand and build the main families of generative models beyond the language-model case in E5.",
+          "topicCount": 10,
+          "projectCount": 0,
+          "plannedLessons": 11,
+          "items": [
+            {
+              "id": "m09-overview",
+              "kind": "overview",
+              "title": "Module 9: Generative model development",
+              "topic": "Understand and build the main families of generative models beyond the language-model case in E5.",
+              "published": false
+            },
+            {
+              "id": "m09-autoencoders-and-variational-autoencoder",
+              "kind": "lesson",
+              "number": 91,
+              "title": "Autoencoders and variational autoencoders",
+              "topic": "Generative model development",
+              "published": false
+            },
+            {
+              "id": "m09-generative-adversarial-networks-idea-and",
+              "kind": "lesson",
+              "number": 92,
+              "title": "Generative adversarial networks (idea and training difficulty)",
+              "topic": "Generative model development",
+              "published": false
+            },
+            {
+              "id": "m09-diffusion-models-for-images-and-other-me",
+              "kind": "lesson",
+              "number": 93,
+              "title": "Diffusion models for images and other media (the process and the training objective)",
+              "topic": "Generative model development",
+              "published": false
+            },
+            {
+              "id": "m09-latent-spaces-and-conditioning",
+              "kind": "lesson",
+              "number": 94,
+              "title": "Latent spaces and conditioning",
+              "topic": "Generative model development",
+              "published": false
+            },
+            {
+              "id": "m09-autoregressive-models-beyond-text",
+              "kind": "lesson",
+              "number": 95,
+              "title": "Autoregressive models beyond text",
+              "topic": "Generative model development",
+              "published": false
+            },
+            {
+              "id": "m09-reinforcement-style-post-training-the-id",
+              "kind": "lesson",
+              "number": 96,
+              "title": "Reinforcement-style post-training (the idea, where it fits)",
+              "topic": "Generative model development",
+              "published": false
+            },
+            {
+              "id": "m09-controllable-generation",
+              "kind": "lesson",
+              "number": 97,
+              "title": "Controllable generation",
+              "topic": "Generative model development",
+              "published": false
+            },
+            {
+              "id": "m09-evaluating-generated-media-distribution",
+              "kind": "lesson",
+              "number": 98,
+              "title": "Evaluating generated media (distribution metrics and human studies and their limits)",
+              "topic": "Generative model development",
+              "published": false
+            },
+            {
+              "id": "m09-data-copyright-and-provenance",
+              "kind": "lesson",
+              "number": 99,
+              "title": "Data, copyright and provenance",
+              "topic": "Generative model development",
+              "published": false
+            },
+            {
+              "id": "m09-compute-and-cost",
+              "kind": "lesson",
+              "number": 100,
+              "title": "Compute and cost",
+              "topic": "Generative model development",
+              "published": false
+            },
+            {
+              "id": "m09-project-build-a-small-generative-model-o",
+              "kind": "project",
+              "number": 131,
+              "title": "Project: Build a small generative model of one family, with a study of controllability and an evaluation that states its limits",
+              "topic": "Build a small generative model of one family, with a study of controllability and an evaluation that states its limits",
+              "published": false
+            },
+            {
+              "id": "m09-review",
+              "kind": "review",
+              "title": "Module 9 review",
+              "topic": "Check what you learned in Module 9",
+              "published": false
+            },
+            {
+              "id": "m09-interview",
+              "kind": "interview",
+              "title": "Module 9 interview questions",
+              "topic": "Interview questions on generative model development",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m10",
+          "number": 10,
+          "title": "Model deployment and MLOps",
+          "summary": "Move a trained model into production and keep it healthy: packaging, serving, monitoring and retraining.",
+          "topicCount": 11,
+          "projectCount": 0,
+          "plannedLessons": 12,
+          "items": [
+            {
+              "id": "m10-overview",
+              "kind": "overview",
+              "title": "Module 10: Model deployment and MLOps",
+              "topic": "Move a trained model into production and keep it healthy: packaging, serving, monitoring and retraining.",
+              "published": false
+            },
+            {
+              "id": "m10-model-packaging-and-registries",
+              "kind": "lesson",
+              "number": 101,
+              "title": "Model packaging and registries",
+              "topic": "Model deployment and MLOps",
+              "published": false
+            },
+            {
+              "id": "m10-reproducible-training-pipelines",
+              "kind": "lesson",
+              "number": 102,
+              "title": "Reproducible training pipelines",
+              "topic": "Model deployment and MLOps",
+              "published": false
+            },
+            {
+              "id": "m10-batch-versus-online-serving",
+              "kind": "lesson",
+              "number": 103,
+              "title": "Batch versus online serving",
+              "topic": "Model deployment and MLOps",
+              "published": false
+            },
+            {
+              "id": "m10-inference-optimization-batching-quantiza",
+              "kind": "lesson",
+              "number": 104,
+              "title": "Inference optimization (batching, quantization, compilation, distillation as options)",
+              "topic": "Model deployment and MLOps",
+              "published": false
+            },
+            {
+              "id": "m10-feature-serving-and-skew",
+              "kind": "lesson",
+              "number": 105,
+              "title": "Feature serving and skew",
+              "topic": "Model deployment and MLOps",
+              "published": false
+            },
+            {
+              "id": "m10-shadow-canary-and-a-b-release-of-models",
+              "kind": "lesson",
+              "number": 106,
+              "title": "Shadow, canary and A/B release of models",
+              "topic": "Model deployment and MLOps",
+              "published": false
+            },
+            {
+              "id": "m10-monitoring-data-and-prediction-drift-and",
+              "kind": "lesson",
+              "number": 107,
+              "title": "Monitoring data and prediction drift and performance",
+              "topic": "Model deployment and MLOps",
+              "published": false
+            },
+            {
+              "id": "m10-triggers-and-pipelines-for-retraining",
+              "kind": "lesson",
+              "number": 108,
+              "title": "Triggers and pipelines for retraining",
+              "topic": "Model deployment and MLOps",
+              "published": false
+            },
+            {
+              "id": "m10-governance-records-model-cards-and-linea",
+              "kind": "lesson",
+              "number": 109,
+              "title": "Governance records (model cards and lineage)",
+              "topic": "Model deployment and MLOps",
+              "published": false
+            },
+            {
+              "id": "m10-cost-per-prediction",
+              "kind": "lesson",
+              "number": 110,
+              "title": "Cost per prediction",
+              "topic": "Model deployment and MLOps",
+              "published": false
+            },
+            {
+              "id": "m10-rollback-and-incident-handling",
+              "kind": "lesson",
+              "number": 111,
+              "title": "Rollback and incident handling",
+              "topic": "Model deployment and MLOps",
+              "published": false
+            },
+            {
+              "id": "m10-project-a-train-to-serve-pipeline-with-a",
+              "kind": "project",
+              "number": 132,
+              "title": "Project: A train-to-serve pipeline with a registry, a canary, drift monitoring and a retraining trigger",
+              "topic": "A train-to-serve pipeline with a registry, a canary, drift monitoring and a retraining trigger",
+              "published": false
+            },
+            {
+              "id": "m10-review",
+              "kind": "review",
+              "title": "Module 10 review",
+              "topic": "Check what you learned in Module 10",
+              "published": false
+            },
+            {
+              "id": "m10-interview",
+              "kind": "interview",
+              "title": "Module 10 interview questions",
+              "topic": "Interview questions on model deployment and mlops",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m11",
+          "number": 11,
+          "title": "Explainability, bias and fairness",
+          "summary": "Explain model behaviour, measure bias and apply mitigations, and document limits.",
+          "topicCount": 11,
+          "projectCount": 0,
+          "plannedLessons": 12,
+          "items": [
+            {
+              "id": "m11-overview",
+              "kind": "overview",
+              "title": "Module 11: Explainability, bias and fairness",
+              "topic": "Explain model behaviour, measure bias and apply mitigations, and document limits.",
+              "published": false
+            },
+            {
+              "id": "m11-global-and-local-explanation-methods-and",
+              "kind": "lesson",
+              "number": 112,
+              "title": "Global and local explanation methods and what each can and cannot show",
+              "topic": "Explainability, bias and fairness",
+              "published": false
+            },
+            {
+              "id": "m11-feature-attribution-and-its-instability",
+              "kind": "lesson",
+              "number": 113,
+              "title": "Feature attribution and its instability",
+              "topic": "Explainability, bias and fairness",
+              "published": false
+            },
+            {
+              "id": "m11-explaining-deep-and-generative-models-li",
+              "kind": "lesson",
+              "number": 114,
+              "title": "Explaining deep and generative models (limits)",
+              "topic": "Explainability, bias and fairness",
+              "published": false
+            },
+            {
+              "id": "m11-fairness-definitions-and-the-conflicts-b",
+              "kind": "lesson",
+              "number": 115,
+              "title": "Fairness definitions and the conflicts between them",
+              "topic": "Explainability, bias and fairness",
+              "published": false
+            },
+            {
+              "id": "m11-measuring-disparity-across-groups-and-in",
+              "kind": "lesson",
+              "number": 116,
+              "title": "Measuring disparity across groups and intersections",
+              "topic": "Explainability, bias and fairness",
+              "published": false
+            },
+            {
+              "id": "m11-sources-of-bias-data-labels-features-dep",
+              "kind": "lesson",
+              "number": 117,
+              "title": "Sources of bias (data, labels, features, deployment)",
+              "topic": "Explainability, bias and fairness",
+              "published": false
+            },
+            {
+              "id": "m11-mitigation-pre-processing-in-training-po",
+              "kind": "lesson",
+              "number": 118,
+              "title": "Mitigation (pre-processing, in-training, post-processing) and its costs",
+              "topic": "Explainability, bias and fairness",
+              "published": false
+            },
+            {
+              "id": "m11-privacy-aware-techniques-concepts",
+              "kind": "lesson",
+              "number": 119,
+              "title": "Privacy-aware techniques (concepts)",
+              "topic": "Explainability, bias and fairness",
+              "published": false
+            },
+            {
+              "id": "m11-model-cards-and-impact-assessments",
+              "kind": "lesson",
+              "number": 120,
+              "title": "Model cards and impact assessments",
+              "topic": "Explainability, bias and fairness",
+              "published": false
+            },
+            {
+              "id": "m11-communicating-limits-to-stakeholders",
+              "kind": "lesson",
+              "number": 121,
+              "title": "Communicating limits to stakeholders",
+              "topic": "Explainability, bias and fairness",
+              "published": false
+            },
+            {
+              "id": "m11-regulation-as-it-affects-model-documenta",
+              "kind": "lesson",
+              "number": 122,
+              "title": "Regulation as it affects model documentation (see the accuracy register in the README)",
+              "topic": "Explainability, bias and fairness",
+              "published": false
+            },
+            {
+              "id": "m11-project-an-audit-of-a-model-for-bias-wit",
+              "kind": "project",
+              "number": 133,
+              "title": "Project: An audit of a model for bias with explanations, mitigation experiments and a model card",
+              "topic": "An audit of a model for bias with explanations, mitigation experiments and a model card",
+              "published": false
+            },
+            {
+              "id": "m11-review",
+              "kind": "review",
+              "title": "Module 11 review",
+              "topic": "Check what you learned in Module 11",
+              "published": false
+            },
+            {
+              "id": "m11-interview",
+              "kind": "interview",
+              "title": "Module 11 interview questions",
+              "topic": "Interview questions on explainability, bias and fairness",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m12",
+          "number": 12,
+          "title": "Track capstone",
+          "summary": "Choose a problem and decide, with an evidence-based memo, between prompting, retrieval, classical ML and fine-tuning (E2, E6; F03, F06).",
+          "topicCount": 0,
+          "projectCount": 1,
+          "plannedLessons": 0,
+          "items": [
+            {
+              "id": "m12-overview",
+              "kind": "overview",
+              "title": "Module 12: Track capstone",
+              "topic": "Choose a problem and decide, with an evidence-based memo, between prompting, retrieval, classical ML and fine-tuning (E2, E6; F03, F06).",
+              "published": false
+            },
+            {
+              "id": "m12-capstone-develop-adapt-evaluate-and-depl",
+              "kind": "project",
+              "number": 134,
+              "title": "Capstone: Develop, adapt, evaluate and deploy a model for a real problem",
+              "topic": "Develop, adapt, evaluate and deploy a model for a real problem",
+              "published": false
+            },
+            {
+              "id": "m12-review",
+              "kind": "review",
+              "title": "Module 12 review",
+              "topic": "Check what you learned in Module 12",
+              "published": false
+            },
+            {
+              "id": "m12-interview",
+              "kind": "interview",
+              "title": "Module 12 interview questions",
+              "topic": "Interview questions on track capstone",
+              "published": false
+            }
+          ],
+          "projects": [
+            "Capstone: Develop, adapt, evaluate and deploy a model for a real problem"
+          ]
+        }
+      ]
+    }
+  ],
+  "capstone": [
+    "Develop, adapt, evaluate and deploy a model for a real problem"
+  ]
+}

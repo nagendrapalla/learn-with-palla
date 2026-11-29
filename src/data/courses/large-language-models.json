@@ -1,0 +1,1007 @@
+{
+  "start": {
+    "id": "start",
+    "title": "Start here",
+    "items": [
+      {
+        "id": "setup",
+        "kind": "setup",
+        "number": 0,
+        "title": "Before you start: prerequisites and tools",
+        "topic": "What you need, and how the course is organised",
+        "published": false
+      }
+    ]
+  },
+  "levels": [
+    {
+      "id": "beginner",
+      "name": "Level 1: Beginner",
+      "short": "Beginner",
+      "objective": "Follow a request through an LLM at the level of ideas.",
+      "completion": [
+        "Explain tokenization and why token counts differ by language and content",
+        "Describe an embedding as a point in a space where distance carries meaning",
+        "Explain attention in one paragraph without equations",
+        "Say what pretraining and post-training do, and why chat models differ from base models",
+        "Explain why the same prompt can give different answers"
+      ],
+      "modules": [
+        {
+          "id": "m01",
+          "number": 1,
+          "title": "From text to tokens",
+          "summary": "From text to tokens.",
+          "topicCount": 5,
+          "projectCount": 0,
+          "plannedLessons": 5,
+          "items": [
+            {
+              "id": "m01-overview",
+              "kind": "overview",
+              "title": "Module 1: From text to tokens",
+              "topic": "From text to tokens.",
+              "published": false
+            },
+            {
+              "id": "m01-why-models-do-not-read-letters-or-words",
+              "kind": "lesson",
+              "number": 1,
+              "title": "Why models do not read letters or words: the case for subword units",
+              "topic": "From text to tokens",
+              "published": false
+            },
+            {
+              "id": "m01-how-a-tokenizer-is-built-the-idea-of-mer",
+              "kind": "lesson",
+              "number": 2,
+              "title": "How a tokenizer is built: the idea of merging frequent pieces",
+              "topic": "From text to tokens",
+              "published": false
+            },
+            {
+              "id": "m01-vocabulary-special-tokens-and-chat-templ",
+              "kind": "lesson",
+              "number": 3,
+              "title": "Vocabulary, special tokens and chat templates",
+              "topic": "From text to tokens",
+              "published": false
+            },
+            {
+              "id": "m01-counting-tokens-across-languages-code-an",
+              "kind": "lesson",
+              "number": 4,
+              "title": "Counting tokens across languages, code and numbers: why it surprises people",
+              "topic": "From text to tokens",
+              "published": false
+            },
+            {
+              "id": "m01-tokens-cost-and-limits-the-first-link-to",
+              "kind": "lesson",
+              "number": 5,
+              "title": "Tokens, cost and limits: the first link to money and context length",
+              "topic": "From text to tokens",
+              "published": false
+            },
+            {
+              "id": "m01-review",
+              "kind": "review",
+              "title": "Module 1 review",
+              "topic": "Check what you learned in Module 1",
+              "published": false
+            },
+            {
+              "id": "m01-interview",
+              "kind": "interview",
+              "title": "Module 1 interview questions",
+              "topic": "Interview questions on from text to tokens",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m02",
+          "number": 2,
+          "title": "Embeddings",
+          "summary": "Embeddings.",
+          "topicCount": 5,
+          "projectCount": 0,
+          "plannedLessons": 5,
+          "items": [
+            {
+              "id": "m02-overview",
+              "kind": "overview",
+              "title": "Module 2: Embeddings",
+              "topic": "Embeddings.",
+              "published": false
+            },
+            {
+              "id": "m02-meaning-as-position-vectors-and-distance",
+              "kind": "lesson",
+              "number": 6,
+              "title": "Meaning as position: vectors and distance",
+              "topic": "Embeddings",
+              "published": false
+            },
+            {
+              "id": "m02-similarity-measures-and-when-to-use-whic",
+              "kind": "lesson",
+              "number": 7,
+              "title": "Similarity measures and when to use which",
+              "topic": "Embeddings",
+              "published": false
+            },
+            {
+              "id": "m02-where-embeddings-come-from-learned-repre",
+              "kind": "lesson",
+              "number": 8,
+              "title": "Where embeddings come from: learned representations",
+              "topic": "Embeddings",
+              "published": false
+            },
+            {
+              "id": "m02-embedding-models-and-generation-models-t",
+              "kind": "lesson",
+              "number": 9,
+              "title": "Embedding models and generation models: two different tools",
+              "topic": "Embeddings",
+              "published": false
+            },
+            {
+              "id": "m02-what-embeddings-capture-and-what-they-mi",
+              "kind": "lesson",
+              "number": 10,
+              "title": "What embeddings capture and what they miss",
+              "topic": "Embeddings",
+              "published": false
+            },
+            {
+              "id": "m02-review",
+              "kind": "review",
+              "title": "Module 2 review",
+              "topic": "Check what you learned in Module 2",
+              "published": false
+            },
+            {
+              "id": "m02-interview",
+              "kind": "interview",
+              "title": "Module 2 interview questions",
+              "topic": "Interview questions on embeddings",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m03",
+          "number": 3,
+          "title": "Neural network essentials for LLMs",
+          "summary": "Neural network essentials for LLMs.",
+          "topicCount": 5,
+          "projectCount": 0,
+          "plannedLessons": 5,
+          "items": [
+            {
+              "id": "m03-overview",
+              "kind": "overview",
+              "title": "Module 3: Neural network essentials for LLMs",
+              "topic": "Neural network essentials for LLMs.",
+              "published": false
+            },
+            {
+              "id": "m03-neurons-layers-and-weights-in-one-pictur",
+              "kind": "lesson",
+              "number": 11,
+              "title": "Neurons, layers and weights in one picture",
+              "topic": "Neural network essentials for LLMs",
+              "published": false
+            },
+            {
+              "id": "m03-turning-scores-into-probabilities-softma",
+              "kind": "lesson",
+              "number": 12,
+              "title": "Turning scores into probabilities: softmax",
+              "topic": "Neural network essentials for LLMs",
+              "published": false
+            },
+            {
+              "id": "m03-loss-and-learning-how-a-model-is-nudged",
+              "kind": "lesson",
+              "number": 13,
+              "title": "Loss and learning: how a model is nudged toward better answers",
+              "topic": "Neural network essentials for LLMs",
+              "published": false
+            },
+            {
+              "id": "m03-backpropagation-in-plain-words",
+              "kind": "lesson",
+              "number": 14,
+              "title": "Backpropagation in plain words",
+              "topic": "Neural network essentials for LLMs",
+              "published": false
+            },
+            {
+              "id": "m03-parameters-what-7-billion-means-and-does",
+              "kind": "lesson",
+              "number": 15,
+              "title": "Parameters: what \"7 billion\" means and does not mean",
+              "topic": "Neural network essentials for LLMs",
+              "published": false
+            },
+            {
+              "id": "m03-review",
+              "kind": "review",
+              "title": "Module 3 review",
+              "topic": "Check what you learned in Module 3",
+              "published": false
+            },
+            {
+              "id": "m03-interview",
+              "kind": "interview",
+              "title": "Module 3 interview questions",
+              "topic": "Interview questions on neural network essentials for llms",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m04",
+          "number": 4,
+          "title": "Attention and the transformer",
+          "summary": "Attention and the transformer.",
+          "topicCount": 7,
+          "projectCount": 0,
+          "plannedLessons": 7,
+          "items": [
+            {
+              "id": "m04-overview",
+              "kind": "overview",
+              "title": "Module 4: Attention and the transformer",
+              "topic": "Attention and the transformer.",
+              "published": false
+            },
+            {
+              "id": "m04-the-problem-attention-solves-which-earli",
+              "kind": "lesson",
+              "number": 16,
+              "title": "The problem attention solves: which earlier words matter now",
+              "topic": "Attention and the transformer",
+              "published": false
+            },
+            {
+              "id": "m04-self-attention-worked-by-hand-on-three-t",
+              "kind": "lesson",
+              "number": 17,
+              "title": "Self-attention worked by hand on three tokens",
+              "topic": "Attention and the transformer",
+              "published": false
+            },
+            {
+              "id": "m04-queries-keys-and-values-the-idea",
+              "kind": "lesson",
+              "number": 18,
+              "title": "Queries, keys and values: the idea",
+              "topic": "Attention and the transformer",
+              "published": false
+            },
+            {
+              "id": "m04-multi-head-attention-several-views-at-on",
+              "kind": "lesson",
+              "number": 19,
+              "title": "Multi-head attention: several views at once",
+              "topic": "Attention and the transformer",
+              "published": false
+            },
+            {
+              "id": "m04-position-how-the-model-knows-order",
+              "kind": "lesson",
+              "number": 20,
+              "title": "Position: how the model knows order",
+              "topic": "Attention and the transformer",
+              "published": false
+            },
+            {
+              "id": "m04-the-transformer-block-attention-feed-for",
+              "kind": "lesson",
+              "number": 21,
+              "title": "The transformer block: attention, feed-forward layers and residual paths",
+              "topic": "Attention and the transformer",
+              "published": false
+            },
+            {
+              "id": "m04-stacking-blocks-what-depth-buys",
+              "kind": "lesson",
+              "number": 22,
+              "title": "Stacking blocks: what depth buys",
+              "topic": "Attention and the transformer",
+              "published": false
+            },
+            {
+              "id": "m04-review",
+              "kind": "review",
+              "title": "Module 4 review",
+              "topic": "Check what you learned in Module 4",
+              "published": false
+            },
+            {
+              "id": "m04-interview",
+              "kind": "interview",
+              "title": "Module 4 interview questions",
+              "topic": "Interview questions on attention and the transformer",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m05",
+          "number": 5,
+          "title": "How a language model is trained",
+          "summary": "How a language model is trained.",
+          "topicCount": 6,
+          "projectCount": 0,
+          "plannedLessons": 6,
+          "items": [
+            {
+              "id": "m05-overview",
+              "kind": "overview",
+              "title": "Module 5: How a language model is trained",
+              "topic": "How a language model is trained.",
+              "published": false
+            },
+            {
+              "id": "m05-the-pretraining-objective-predict-the-ne",
+              "kind": "lesson",
+              "number": 23,
+              "title": "The pretraining objective: predict the next token",
+              "topic": "How a language model is trained",
+              "published": false
+            },
+            {
+              "id": "m05-training-data-what-goes-in-and-why-it-ma",
+              "kind": "lesson",
+              "number": 24,
+              "title": "Training data: what goes in and why it matters",
+              "topic": "How a language model is trained",
+              "published": false
+            },
+            {
+              "id": "m05-scale-more-data-parameters-and-compute-a",
+              "kind": "lesson",
+              "number": 25,
+              "title": "Scale: more data, parameters and compute, and what the evidence says",
+              "topic": "How a language model is trained",
+              "published": false
+            },
+            {
+              "id": "m05-post-training-instruction-tuning-and-pre",
+              "kind": "lesson",
+              "number": 26,
+              "title": "Post-training: instruction tuning and preference tuning, as ideas",
+              "topic": "How a language model is trained",
+              "published": false
+            },
+            {
+              "id": "m05-base-models-and-chat-models-how-and-why",
+              "kind": "lesson",
+              "number": 27,
+              "title": "Base models and chat models: how and why they differ",
+              "topic": "How a language model is trained",
+              "published": false
+            },
+            {
+              "id": "m05-why-models-know-what-they-know-and-what",
+              "kind": "lesson",
+              "number": 28,
+              "title": "Why models know what they know, and what they cannot know",
+              "topic": "How a language model is trained",
+              "published": false
+            },
+            {
+              "id": "m05-review",
+              "kind": "review",
+              "title": "Module 5 review",
+              "topic": "Check what you learned in Module 5",
+              "published": false
+            },
+            {
+              "id": "m05-interview",
+              "kind": "interview",
+              "title": "Module 5 interview questions",
+              "topic": "Interview questions on how a language model is trained",
+              "published": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "intermediate",
+      "name": "Level 2: Intermediate",
+      "short": "Intermediate",
+      "objective": "Reason about inference, context and model families in practice.",
+      "completion": [
+        "Trace prefill and decoding and say where time and memory go",
+        "Explain sampling settings and predict their effects",
+        "Explain what a context window limits and why long inputs behave differently",
+        "Choose between model families and sizes for a described need",
+        "Explain the main causes of hallucination and unreliable behaviour"
+      ],
+      "modules": [
+        {
+          "id": "m06",
+          "number": 6,
+          "title": "Inference",
+          "summary": "Inference.",
+          "topicCount": 7,
+          "projectCount": 0,
+          "plannedLessons": 7,
+          "items": [
+            {
+              "id": "m06-overview",
+              "kind": "overview",
+              "title": "Module 6: Inference",
+              "topic": "Inference.",
+              "published": false
+            },
+            {
+              "id": "m06-prefill-and-decode-the-two-phases-of-a-r",
+              "kind": "lesson",
+              "number": 29,
+              "title": "Prefill and decode: the two phases of a response",
+              "topic": "Inference",
+              "published": false
+            },
+            {
+              "id": "m06-the-key-value-cache-what-it-stores-and-w",
+              "kind": "lesson",
+              "number": 30,
+              "title": "The key-value cache: what it stores and why it grows",
+              "topic": "Inference",
+              "published": false
+            },
+            {
+              "id": "m06-sampling-greedy-temperature-top-k-and-to",
+              "kind": "lesson",
+              "number": 31,
+              "title": "Sampling: greedy, temperature, top-k and top-p",
+              "topic": "Inference",
+              "published": false
+            },
+            {
+              "id": "m06-why-temperature-zero-is-not-always-deter",
+              "kind": "lesson",
+              "number": 32,
+              "title": "Why temperature zero is not always deterministic",
+              "topic": "Inference",
+              "published": false
+            },
+            {
+              "id": "m06-stopping-length-limits-and-streaming-out",
+              "kind": "lesson",
+              "number": 33,
+              "title": "Stopping, length limits and streaming output",
+              "topic": "Inference",
+              "published": false
+            },
+            {
+              "id": "m06-batching-why-serving-many-users-is-a-dif",
+              "kind": "lesson",
+              "number": 34,
+              "title": "Batching: why serving many users is a different problem",
+              "topic": "Inference",
+              "published": false
+            },
+            {
+              "id": "m06-latency-in-parts-time-to-first-token-and",
+              "kind": "lesson",
+              "number": 35,
+              "title": "Latency, in parts: time to first token and time per token",
+              "topic": "Inference",
+              "published": false
+            },
+            {
+              "id": "m06-review",
+              "kind": "review",
+              "title": "Module 6 review",
+              "topic": "Check what you learned in Module 6",
+              "published": false
+            },
+            {
+              "id": "m06-interview",
+              "kind": "interview",
+              "title": "Module 6 interview questions",
+              "topic": "Interview questions on inference",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m07",
+          "number": 7,
+          "title": "Context and long inputs",
+          "summary": "Context and long inputs.",
+          "topicCount": 6,
+          "projectCount": 0,
+          "plannedLessons": 6,
+          "items": [
+            {
+              "id": "m07-overview",
+              "kind": "overview",
+              "title": "Module 7: Context and long inputs",
+              "topic": "Context and long inputs.",
+              "published": false
+            },
+            {
+              "id": "m07-what-a-context-window-really-limits",
+              "kind": "lesson",
+              "number": 36,
+              "title": "What a context window really limits",
+              "topic": "Context and long inputs",
+              "published": false
+            },
+            {
+              "id": "m07-position-effects-what-is-observed-and-ho",
+              "kind": "lesson",
+              "number": 37,
+              "title": "Position effects: what is observed and how to test for it",
+              "topic": "Context and long inputs",
+              "published": false
+            },
+            {
+              "id": "m07-cost-of-long-context-time-memory-and-mon",
+              "kind": "lesson",
+              "number": 38,
+              "title": "Cost of long context: time, memory and money",
+              "topic": "Context and long inputs",
+              "published": false
+            },
+            {
+              "id": "m07-long-context-versus-retrieval-a-first-co",
+              "kind": "lesson",
+              "number": 39,
+              "title": "Long context versus retrieval: a first comparison",
+              "topic": "Context and long inputs",
+              "published": false
+            },
+            {
+              "id": "m07-compressing-and-chunking-input",
+              "kind": "lesson",
+              "number": 40,
+              "title": "Compressing and chunking input",
+              "topic": "Context and long inputs",
+              "published": false
+            },
+            {
+              "id": "m07-why-very-long-conversations-degrade",
+              "kind": "lesson",
+              "number": 41,
+              "title": "Why very long conversations degrade",
+              "topic": "Context and long inputs",
+              "published": false
+            },
+            {
+              "id": "m07-review",
+              "kind": "review",
+              "title": "Module 7 review",
+              "topic": "Check what you learned in Module 7",
+              "published": false
+            },
+            {
+              "id": "m07-interview",
+              "kind": "interview",
+              "title": "Module 7 interview questions",
+              "topic": "Interview questions on context and long inputs",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m08",
+          "number": 8,
+          "title": "Model families and sizes",
+          "summary": "Model families and sizes.",
+          "topicCount": 6,
+          "projectCount": 0,
+          "plannedLessons": 6,
+          "items": [
+            {
+              "id": "m08-overview",
+              "kind": "overview",
+              "title": "Module 8: Model families and sizes",
+              "topic": "Model families and sizes.",
+              "published": false
+            },
+            {
+              "id": "m08-decoder-only-encoder-only-and-encoder-de",
+              "kind": "lesson",
+              "number": 42,
+              "title": "Decoder-only, encoder-only and encoder-decoder models",
+              "topic": "Model families and sizes",
+              "published": false
+            },
+            {
+              "id": "m08-reasoning-models-what-changes-and-what-i",
+              "kind": "lesson",
+              "number": 43,
+              "title": "Reasoning models: what changes, and what it costs",
+              "topic": "Model families and sizes",
+              "published": false
+            },
+            {
+              "id": "m08-mixture-of-experts-the-idea",
+              "kind": "lesson",
+              "number": 44,
+              "title": "Mixture-of-experts: the idea",
+              "topic": "Model families and sizes",
+              "published": false
+            },
+            {
+              "id": "m08-small-models-where-they-win",
+              "kind": "lesson",
+              "number": 45,
+              "title": "Small models: where they win",
+              "topic": "Model families and sizes",
+              "published": false
+            },
+            {
+              "id": "m08-quantization-fewer-bits-what-is-lost",
+              "kind": "lesson",
+              "number": 46,
+              "title": "Quantization: fewer bits, what is lost",
+              "topic": "Model families and sizes",
+              "published": false
+            },
+            {
+              "id": "m08-open-weight-and-hosted-models-how-they-d",
+              "kind": "lesson",
+              "number": 47,
+              "title": "Open-weight and hosted models: how they differ in practice",
+              "topic": "Model families and sizes",
+              "published": false
+            },
+            {
+              "id": "m08-review",
+              "kind": "review",
+              "title": "Module 8 review",
+              "topic": "Check what you learned in Module 8",
+              "published": false
+            },
+            {
+              "id": "m08-interview",
+              "kind": "interview",
+              "title": "Module 8 interview questions",
+              "topic": "Interview questions on model families and sizes",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m09",
+          "number": 9,
+          "title": "Behaviour and failure",
+          "summary": "Behaviour and failure.",
+          "topicCount": 6,
+          "projectCount": 0,
+          "plannedLessons": 6,
+          "items": [
+            {
+              "id": "m09-overview",
+              "kind": "overview",
+              "title": "Module 9: Behaviour and failure",
+              "topic": "Behaviour and failure.",
+              "published": false
+            },
+            {
+              "id": "m09-hallucination-mechanisms-not-just-exampl",
+              "kind": "lesson",
+              "number": 48,
+              "title": "Hallucination: mechanisms, not just examples",
+              "topic": "Behaviour and failure",
+              "published": false
+            },
+            {
+              "id": "m09-calibration-when-confidence-means-someth",
+              "kind": "lesson",
+              "number": 49,
+              "title": "Calibration: when confidence means something",
+              "topic": "Behaviour and failure",
+              "published": false
+            },
+            {
+              "id": "m09-prompt-sensitivity-small-changes-big-eff",
+              "kind": "lesson",
+              "number": 50,
+              "title": "Prompt sensitivity: small changes, big effects",
+              "topic": "Behaviour and failure",
+              "published": false
+            },
+            {
+              "id": "m09-arithmetic-counting-and-character-level",
+              "kind": "lesson",
+              "number": 51,
+              "title": "Arithmetic, counting and character-level tasks",
+              "topic": "Behaviour and failure",
+              "published": false
+            },
+            {
+              "id": "m09-memorization-and-generalization",
+              "kind": "lesson",
+              "number": 52,
+              "title": "Memorization and generalization",
+              "topic": "Behaviour and failure",
+              "published": false
+            },
+            {
+              "id": "m09-sycophancy-and-instruction-following-lim",
+              "kind": "lesson",
+              "number": 53,
+              "title": "Sycophancy and instruction-following limits",
+              "topic": "Behaviour and failure",
+              "published": false
+            },
+            {
+              "id": "m09-review",
+              "kind": "review",
+              "title": "Module 9 review",
+              "topic": "Check what you learned in Module 9",
+              "published": false
+            },
+            {
+              "id": "m09-interview",
+              "kind": "interview",
+              "title": "Module 9 interview questions",
+              "topic": "Interview questions on behaviour and failure",
+              "published": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "advanced",
+      "name": "Level 3: Advanced",
+      "short": "Advanced",
+      "objective": "Read model reports, reason about serving hardware, and run small experiments.",
+      "completion": [
+        "Read a model report or paper and separate evidence from claims",
+        "Explain the main hardware limits on serving and what they imply for cost",
+        "Reproduce a small attention computation and a tokenizer experiment in Python"
+      ],
+      "modules": [
+        {
+          "id": "m10",
+          "number": 10,
+          "title": "Reading model reports and research",
+          "summary": "Reading model reports and research.",
+          "topicCount": 5,
+          "projectCount": 0,
+          "plannedLessons": 5,
+          "items": [
+            {
+              "id": "m10-overview",
+              "kind": "overview",
+              "title": "Module 10: Reading model reports and research",
+              "topic": "Reading model reports and research.",
+              "published": false
+            },
+            {
+              "id": "m10-how-to-read-a-technical-report-what-to-l",
+              "kind": "lesson",
+              "number": 54,
+              "title": "How to read a technical report: what to look for first",
+              "topic": "Reading model reports and research",
+              "published": false
+            },
+            {
+              "id": "m10-scaling-claims-what-the-evidence-support",
+              "kind": "lesson",
+              "number": 55,
+              "title": "Scaling claims: what the evidence supports",
+              "topic": "Reading model reports and research",
+              "published": false
+            },
+            {
+              "id": "m10-evaluation-sections-spotting-weak-compar",
+              "kind": "lesson",
+              "number": 56,
+              "title": "Evaluation sections: spotting weak comparisons",
+              "topic": "Reading model reports and research",
+              "published": false
+            },
+            {
+              "id": "m10-release-notes-and-system-cards-what-chan",
+              "kind": "lesson",
+              "number": 57,
+              "title": "Release notes and system cards: what changed and what did not",
+              "topic": "Reading model reports and research",
+              "published": false
+            },
+            {
+              "id": "m10-keeping-up-without-chasing-every-announc",
+              "kind": "lesson",
+              "number": 58,
+              "title": "Keeping up without chasing every announcement",
+              "topic": "Reading model reports and research",
+              "published": false
+            },
+            {
+              "id": "m10-review",
+              "kind": "review",
+              "title": "Module 10 review",
+              "topic": "Check what you learned in Module 10",
+              "published": false
+            },
+            {
+              "id": "m10-interview",
+              "kind": "interview",
+              "title": "Module 10 interview questions",
+              "topic": "Interview questions on reading model reports and research",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m11",
+          "number": 11,
+          "title": "Serving and hardware concepts",
+          "summary": "Serving and hardware concepts.",
+          "topicCount": 6,
+          "projectCount": 0,
+          "plannedLessons": 6,
+          "items": [
+            {
+              "id": "m11-overview",
+              "kind": "overview",
+              "title": "Module 11: Serving and hardware concepts",
+              "topic": "Serving and hardware concepts.",
+              "published": false
+            },
+            {
+              "id": "m11-accelerators-compute-memory-and-bandwidt",
+              "kind": "lesson",
+              "number": 59,
+              "title": "Accelerators: compute, memory and bandwidth",
+              "topic": "Serving and hardware concepts",
+              "published": false
+            },
+            {
+              "id": "m11-why-decoding-is-memory-bound",
+              "kind": "lesson",
+              "number": 60,
+              "title": "Why decoding is memory-bound",
+              "topic": "Serving and hardware concepts",
+              "published": false
+            },
+            {
+              "id": "m11-model-and-data-parallelism-the-ideas",
+              "kind": "lesson",
+              "number": 61,
+              "title": "Model and data parallelism: the ideas",
+              "topic": "Serving and hardware concepts",
+              "published": false
+            },
+            {
+              "id": "m11-throughput-versus-latency-the-central-tr",
+              "kind": "lesson",
+              "number": 62,
+              "title": "Throughput versus latency: the central trade-off",
+              "topic": "Serving and hardware concepts",
+              "published": false
+            },
+            {
+              "id": "m11-efficiency-techniques-as-ideas-batching",
+              "kind": "lesson",
+              "number": 63,
+              "title": "Efficiency techniques as ideas: batching, caching, speculative decoding, quantization",
+              "topic": "Serving and hardware concepts",
+              "published": false
+            },
+            {
+              "id": "m11-what-this-means-for-the-price-you-pay",
+              "kind": "lesson",
+              "number": 64,
+              "title": "What this means for the price you pay",
+              "topic": "Serving and hardware concepts",
+              "published": false
+            },
+            {
+              "id": "m11-review",
+              "kind": "review",
+              "title": "Module 11 review",
+              "topic": "Check what you learned in Module 11",
+              "published": false
+            },
+            {
+              "id": "m11-interview",
+              "kind": "interview",
+              "title": "Module 11 interview questions",
+              "topic": "Interview questions on serving and hardware concepts",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m12",
+          "number": 12,
+          "title": "Advanced projects and capstone",
+          "summary": "Advanced projects and capstone.",
+          "topicCount": 0,
+          "projectCount": 5,
+          "plannedLessons": 0,
+          "items": [
+            {
+              "id": "m12-overview",
+              "kind": "overview",
+              "title": "Module 12: Advanced projects and capstone",
+              "topic": "Advanced projects and capstone.",
+              "published": false
+            },
+            {
+              "id": "m12-project-1-tokenizer-lab-compare-token-co",
+              "kind": "project",
+              "number": 65,
+              "title": "Project 1: Tokenizer lab: compare token counts across languages and explain the cost effect",
+              "topic": "Tokenizer lab: compare token counts across languages and explain the cost effect",
+              "published": false
+            },
+            {
+              "id": "m12-project-2-attention-by-hand-and-in-code",
+              "kind": "project",
+              "number": 66,
+              "title": "Project 2: Attention by hand and in code: three tokens, then a verified small implementation",
+              "topic": "Attention by hand and in code: three tokens, then a verified small implementation",
+              "published": false
+            },
+            {
+              "id": "m12-project-3-inside-a-call-instrument-a-req",
+              "kind": "project",
+              "number": 67,
+              "title": "Project 3: \"Inside a call\": instrument a request and explain every number",
+              "topic": "\"Inside a call\": instrument a request and explain every number",
+              "published": false
+            },
+            {
+              "id": "m12-project-4-sampling-study-the-effect-of-s",
+              "kind": "project",
+              "number": 68,
+              "title": "Project 4: Sampling study: the effect of settings on output, with measurements",
+              "topic": "Sampling study: the effect of settings on output, with measurements",
+              "published": false
+            },
+            {
+              "id": "m12-capstone-a-written-explanation-with-expe",
+              "kind": "project",
+              "number": 69,
+              "title": "Capstone: A written explanation, with experiments, of why one LLM feature is slow, costly or unreliable, and a plan to improve it",
+              "topic": "A written explanation, with experiments, of why one LLM feature is slow, costly or unreliable, and a plan to improve it",
+              "published": false
+            },
+            {
+              "id": "m12-review",
+              "kind": "review",
+              "title": "Module 12 review",
+              "topic": "Check what you learned in Module 12",
+              "published": false
+            },
+            {
+              "id": "m12-interview",
+              "kind": "interview",
+              "title": "Module 12 interview questions",
+              "topic": "Interview questions on advanced projects and capstone",
+              "published": false
+            }
+          ],
+          "projects": [
+            "Project 1: Tokenizer lab: compare token counts across languages and explain the cost effect",
+            "Project 2: Attention by hand and in code: three tokens, then a verified small implementation",
+            "Project 3: \"Inside a call\": instrument a request and explain every number",
+            "Project 4: Sampling study: the effect of settings on output, with measurements",
+            "Capstone: A written explanation, with experiments, of why one LLM feature is slow, costly or unreliable, and a plan to improve it"
+          ]
+        }
+      ]
+    }
+  ],
+  "capstone": [
+    "A written explanation, with experiments, of why one LLM feature is slow, costly or unreliable, and a plan to improve it"
+  ]
+}

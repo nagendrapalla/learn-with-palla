@@ -1,0 +1,941 @@
+{
+  "start": {
+    "id": "start",
+    "title": "Start here",
+    "items": [
+      {
+        "id": "setup",
+        "kind": "setup",
+        "number": 0,
+        "title": "Before you start: prerequisites and tools",
+        "topic": "What you need, and how the course is organised",
+        "published": false
+      }
+    ]
+  },
+  "levels": [
+    {
+      "id": "intermediate",
+      "name": "Level 1: Intermediate",
+      "short": "Intermediate",
+      "objective": "Treat context as a designed artefact, and build and budget it.",
+      "completion": [
+        "Break any context into parts and say what each part is for",
+        "Allocate a token budget across the parts and justify it",
+        "Select and order content using relevance, recency, authority and cost",
+        "Compact a long history or a large tool output without losing what matters",
+        "Test a context design against a measured result"
+      ],
+      "modules": [
+        {
+          "id": "m01",
+          "number": 1,
+          "title": "Context as a designed artefact",
+          "summary": "Context as a designed artefact.",
+          "topicCount": 5,
+          "projectCount": 0,
+          "plannedLessons": 5,
+          "items": [
+            {
+              "id": "m01-overview",
+              "kind": "overview",
+              "title": "Module 1: Context as a designed artefact",
+              "topic": "Context as a designed artefact.",
+              "published": false
+            },
+            {
+              "id": "m01-from-prompts-to-context-what-changes-whe",
+              "kind": "lesson",
+              "number": 1,
+              "title": "From prompts to context: what changes when an application builds the input",
+              "topic": "Context as a designed artefact",
+              "published": false
+            },
+            {
+              "id": "m01-why-the-context-is-the-only-thing-a-mode",
+              "kind": "lesson",
+              "number": 2,
+              "title": "Why the context is the only thing a model sees",
+              "topic": "Context as a designed artefact",
+              "published": false
+            },
+            {
+              "id": "m01-context-as-a-limited-costly-resource",
+              "kind": "lesson",
+              "number": 3,
+              "title": "Context as a limited, costly resource",
+              "topic": "Context as a designed artefact",
+              "published": false
+            },
+            {
+              "id": "m01-the-context-failure-catalogue-too-much-t",
+              "kind": "lesson",
+              "number": 4,
+              "title": "The context failure catalogue: too much, too little, stale, conflicting, poisoned",
+              "topic": "Context as a designed artefact",
+              "published": false
+            },
+            {
+              "id": "m01-a-first-design-one-task-one-context",
+              "kind": "lesson",
+              "number": 5,
+              "title": "A first design: one task, one context",
+              "topic": "Context as a designed artefact",
+              "published": false
+            },
+            {
+              "id": "m01-review",
+              "kind": "review",
+              "title": "Module 1 review",
+              "topic": "Check what you learned in Module 1",
+              "published": false
+            },
+            {
+              "id": "m01-interview",
+              "kind": "interview",
+              "title": "Module 1 interview questions",
+              "topic": "Interview questions on context as a designed artefact",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m02",
+          "number": 2,
+          "title": "The anatomy of a context",
+          "summary": "The anatomy of a context.",
+          "topicCount": 6,
+          "projectCount": 0,
+          "plannedLessons": 6,
+          "items": [
+            {
+              "id": "m02-overview",
+              "kind": "overview",
+              "title": "Module 2: The anatomy of a context",
+              "topic": "The anatomy of a context.",
+              "published": false
+            },
+            {
+              "id": "m02-the-system-layer-role-rules-policies",
+              "kind": "lesson",
+              "number": 6,
+              "title": "The system layer: role, rules, policies",
+              "topic": "The anatomy of a context",
+              "published": false
+            },
+            {
+              "id": "m02-the-task-layer-the-request-and-its-param",
+              "kind": "lesson",
+              "number": 7,
+              "title": "The task layer: the request and its parameters",
+              "topic": "The anatomy of a context",
+              "published": false
+            },
+            {
+              "id": "m02-the-evidence-layer-retrieved-documents-d",
+              "kind": "lesson",
+              "number": 8,
+              "title": "The evidence layer: retrieved documents, data, tool results",
+              "topic": "The anatomy of a context",
+              "published": false
+            },
+            {
+              "id": "m02-the-history-layer-earlier-turns-and-deci",
+              "kind": "lesson",
+              "number": 9,
+              "title": "The history layer: earlier turns and decisions",
+              "topic": "The anatomy of a context",
+              "published": false
+            },
+            {
+              "id": "m02-the-scratch-layer-working-notes-and-plan",
+              "kind": "lesson",
+              "number": 10,
+              "title": "The scratch layer: working notes and plans",
+              "topic": "The anatomy of a context",
+              "published": false
+            },
+            {
+              "id": "m02-drawing-a-context-map-for-a-real-task",
+              "kind": "lesson",
+              "number": 11,
+              "title": "Drawing a context map for a real task",
+              "topic": "The anatomy of a context",
+              "published": false
+            },
+            {
+              "id": "m02-review",
+              "kind": "review",
+              "title": "Module 2 review",
+              "topic": "Check what you learned in Module 2",
+              "published": false
+            },
+            {
+              "id": "m02-interview",
+              "kind": "interview",
+              "title": "Module 2 interview questions",
+              "topic": "Interview questions on the anatomy of a context",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m03",
+          "number": 3,
+          "title": "Budgets",
+          "summary": "Budgets.",
+          "topicCount": 6,
+          "projectCount": 0,
+          "plannedLessons": 6,
+          "items": [
+            {
+              "id": "m03-overview",
+              "kind": "overview",
+              "title": "Module 3: Budgets",
+              "topic": "Budgets.",
+              "published": false
+            },
+            {
+              "id": "m03-counting-what-you-send-tokens-by-part",
+              "kind": "lesson",
+              "number": 12,
+              "title": "Counting what you send: tokens by part",
+              "topic": "Budgets",
+              "published": false
+            },
+            {
+              "id": "m03-setting-a-budget-how-much-for-each-part",
+              "kind": "lesson",
+              "number": 13,
+              "title": "Setting a budget: how much for each part",
+              "topic": "Budgets",
+              "published": false
+            },
+            {
+              "id": "m03-what-to-cut-first-second-and-never",
+              "kind": "lesson",
+              "number": 14,
+              "title": "What to cut first, second and never",
+              "topic": "Budgets",
+              "published": false
+            },
+            {
+              "id": "m03-variable-budgets-tasks-that-need-more-ev",
+              "kind": "lesson",
+              "number": 15,
+              "title": "Variable budgets: tasks that need more evidence than history",
+              "topic": "Budgets",
+              "published": false
+            },
+            {
+              "id": "m03-budgets-and-cost-the-money-link",
+              "kind": "lesson",
+              "number": 16,
+              "title": "Budgets and cost: the money link",
+              "topic": "Budgets",
+              "published": false
+            },
+            {
+              "id": "m03-enforcing-a-budget-in-code",
+              "kind": "lesson",
+              "number": 17,
+              "title": "Enforcing a budget in code",
+              "topic": "Budgets",
+              "published": false
+            },
+            {
+              "id": "m03-review",
+              "kind": "review",
+              "title": "Module 3 review",
+              "topic": "Check what you learned in Module 3",
+              "published": false
+            },
+            {
+              "id": "m03-interview",
+              "kind": "interview",
+              "title": "Module 3 interview questions",
+              "topic": "Interview questions on budgets",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m04",
+          "number": 4,
+          "title": "Selecting content",
+          "summary": "Selecting content.",
+          "topicCount": 6,
+          "projectCount": 0,
+          "plannedLessons": 6,
+          "items": [
+            {
+              "id": "m04-overview",
+              "kind": "overview",
+              "title": "Module 4: Selecting content",
+              "topic": "Selecting content.",
+              "published": false
+            },
+            {
+              "id": "m04-relevance-how-to-decide-what-belongs",
+              "kind": "lesson",
+              "number": 18,
+              "title": "Relevance: how to decide what belongs",
+              "topic": "Selecting content",
+              "published": false
+            },
+            {
+              "id": "m04-recency-and-authority-when-newer-or-offi",
+              "kind": "lesson",
+              "number": 19,
+              "title": "Recency and authority: when newer or official content wins",
+              "topic": "Selecting content",
+              "published": false
+            },
+            {
+              "id": "m04-diversity-avoiding-five-copies-of-one-fa",
+              "kind": "lesson",
+              "number": 20,
+              "title": "Diversity: avoiding five copies of one fact",
+              "topic": "Selecting content",
+              "published": false
+            },
+            {
+              "id": "m04-cost-aware-selection-value-per-token",
+              "kind": "lesson",
+              "number": 21,
+              "title": "Cost-aware selection: value per token",
+              "topic": "Selecting content",
+              "published": false
+            },
+            {
+              "id": "m04-conflicting-sources-what-the-model-shoul",
+              "kind": "lesson",
+              "number": 22,
+              "title": "Conflicting sources: what the model should be told",
+              "topic": "Selecting content",
+              "published": false
+            },
+            {
+              "id": "m04-selection-rules-you-can-test",
+              "kind": "lesson",
+              "number": 23,
+              "title": "Selection rules you can test",
+              "topic": "Selecting content",
+              "published": false
+            },
+            {
+              "id": "m04-review",
+              "kind": "review",
+              "title": "Module 4 review",
+              "topic": "Check what you learned in Module 4",
+              "published": false
+            },
+            {
+              "id": "m04-interview",
+              "kind": "interview",
+              "title": "Module 4 interview questions",
+              "topic": "Interview questions on selecting content",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m05",
+          "number": 5,
+          "title": "Ordering and formatting",
+          "summary": "Ordering and formatting.",
+          "topicCount": 5,
+          "projectCount": 0,
+          "plannedLessons": 5,
+          "items": [
+            {
+              "id": "m05-overview",
+              "kind": "overview",
+              "title": "Module 5: Ordering and formatting",
+              "topic": "Ordering and formatting.",
+              "published": false
+            },
+            {
+              "id": "m05-position-effects-what-is-observed-and-ho",
+              "kind": "lesson",
+              "number": 24,
+              "title": "Position effects: what is observed and how to test for them",
+              "topic": "Ordering and formatting",
+              "published": false
+            },
+            {
+              "id": "m05-labelled-sections-and-delimiters",
+              "kind": "lesson",
+              "number": 25,
+              "title": "Labelled sections and delimiters",
+              "topic": "Ordering and formatting",
+              "published": false
+            },
+            {
+              "id": "m05-formatting-evidence-quotes-tables-identi",
+              "kind": "lesson",
+              "number": 26,
+              "title": "Formatting evidence: quotes, tables, identifiers",
+              "topic": "Ordering and formatting",
+              "published": false
+            },
+            {
+              "id": "m05-putting-instructions-where-they-are-foll",
+              "kind": "lesson",
+              "number": 27,
+              "title": "Putting instructions where they are followed",
+              "topic": "Ordering and formatting",
+              "published": false
+            },
+            {
+              "id": "m05-format-cost-when-structure-helps-and-whe",
+              "kind": "lesson",
+              "number": 28,
+              "title": "Format cost: when structure helps and when it wastes tokens",
+              "topic": "Ordering and formatting",
+              "published": false
+            },
+            {
+              "id": "m05-review",
+              "kind": "review",
+              "title": "Module 5 review",
+              "topic": "Check what you learned in Module 5",
+              "published": false
+            },
+            {
+              "id": "m05-interview",
+              "kind": "interview",
+              "title": "Module 5 interview questions",
+              "topic": "Interview questions on ordering and formatting",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m06",
+          "number": 6,
+          "title": "Intermediate projects",
+          "summary": "Intermediate projects.",
+          "topicCount": 0,
+          "projectCount": 3,
+          "plannedLessons": 0,
+          "items": [
+            {
+              "id": "m06-overview",
+              "kind": "overview",
+              "title": "Module 6: Intermediate projects",
+              "topic": "Intermediate projects.",
+              "published": false
+            },
+            {
+              "id": "m06-project-1-a-context-map-and-budget-table",
+              "kind": "project",
+              "number": 57,
+              "title": "Project 1: A context map and budget table for a question-answering assistant",
+              "topic": "A context map and budget table for a question-answering assistant",
+              "published": false
+            },
+            {
+              "id": "m06-project-2-a-context-assembler-that-selec",
+              "kind": "project",
+              "number": 58,
+              "title": "Project 2: A context assembler that selects, orders and budgets, with before-and-after measurements",
+              "topic": "A context assembler that selects, orders and budgets, with before-and-after measurements",
+              "published": false
+            },
+            {
+              "id": "m06-project-3-an-ablation-study-remove-each",
+              "kind": "project",
+              "number": 59,
+              "title": "Project 3: An ablation study: remove each part and measure the effect",
+              "topic": "An ablation study: remove each part and measure the effect",
+              "published": false
+            },
+            {
+              "id": "m06-review",
+              "kind": "review",
+              "title": "Module 6 review",
+              "topic": "Check what you learned in Module 6",
+              "published": false
+            },
+            {
+              "id": "m06-interview",
+              "kind": "interview",
+              "title": "Module 6 interview questions",
+              "topic": "Interview questions on intermediate projects",
+              "published": false
+            }
+          ],
+          "projects": [
+            "Project 1: A context map and budget table for a question-answering assistant",
+            "Project 2: A context assembler that selects, orders and budgets, with before-and-after measurements",
+            "Project 3: An ablation study: remove each part and measure the effect"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "advanced",
+      "name": "Level 2: Advanced",
+      "short": "Advanced",
+      "objective": "Engineer context for long-running, tool-using and multi-user systems.",
+      "completion": [
+        "Compact histories and tool outputs with known failure modes understood",
+        "Isolate context across users, tenants and sub-agents",
+        "Detect and handle stale, poisoned and conflicting context",
+        "Cost and speed up context with caching and structure",
+        "Debug a failing context from a trace"
+      ],
+      "modules": [
+        {
+          "id": "m07",
+          "number": 7,
+          "title": "Compaction and summarization",
+          "summary": "Compaction and summarization.",
+          "topicCount": 6,
+          "projectCount": 0,
+          "plannedLessons": 6,
+          "items": [
+            {
+              "id": "m07-overview",
+              "kind": "overview",
+              "title": "Module 7: Compaction and summarization",
+              "topic": "Compaction and summarization.",
+              "published": false
+            },
+            {
+              "id": "m07-why-compaction-is-lossy-and-what-is-lost",
+              "kind": "lesson",
+              "number": 29,
+              "title": "Why compaction is lossy, and what is lost",
+              "topic": "Compaction and summarization",
+              "published": false
+            },
+            {
+              "id": "m07-truncation-rolling-windows-and-summaries",
+              "kind": "lesson",
+              "number": 30,
+              "title": "Truncation, rolling windows and summaries compared",
+              "topic": "Compaction and summarization",
+              "published": false
+            },
+            {
+              "id": "m07-hierarchical-summaries",
+              "kind": "lesson",
+              "number": 31,
+              "title": "Hierarchical summaries",
+              "topic": "Compaction and summarization",
+              "published": false
+            },
+            {
+              "id": "m07-what-to-keep-verbatim-decisions-constrai",
+              "kind": "lesson",
+              "number": 32,
+              "title": "What to keep verbatim: decisions, constraints, identifiers",
+              "topic": "Compaction and summarization",
+              "published": false
+            },
+            {
+              "id": "m07-checking-a-summary-against-the-original",
+              "kind": "lesson",
+              "number": 33,
+              "title": "Checking a summary against the original",
+              "topic": "Compaction and summarization",
+              "published": false
+            },
+            {
+              "id": "m07-compaction-triggers-and-cost",
+              "kind": "lesson",
+              "number": 34,
+              "title": "Compaction triggers and cost",
+              "topic": "Compaction and summarization",
+              "published": false
+            },
+            {
+              "id": "m07-review",
+              "kind": "review",
+              "title": "Module 7 review",
+              "topic": "Check what you learned in Module 7",
+              "published": false
+            },
+            {
+              "id": "m07-interview",
+              "kind": "interview",
+              "title": "Module 7 interview questions",
+              "topic": "Interview questions on compaction and summarization",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m08",
+          "number": 8,
+          "title": "Tool results as context",
+          "summary": "Tool results as context.",
+          "topicCount": 5,
+          "projectCount": 0,
+          "plannedLessons": 5,
+          "items": [
+            {
+              "id": "m08-overview",
+              "kind": "overview",
+              "title": "Module 8: Tool results as context",
+              "topic": "Tool results as context.",
+              "published": false
+            },
+            {
+              "id": "m08-large-outputs-trimming-paging-and-return",
+              "kind": "lesson",
+              "number": 35,
+              "title": "Large outputs: trimming, paging and returning handles",
+              "topic": "Tool results as context",
+              "published": false
+            },
+            {
+              "id": "m08-structured-results-a-model-can-use",
+              "kind": "lesson",
+              "number": 36,
+              "title": "Structured results a model can use",
+              "topic": "Tool results as context",
+              "published": false
+            },
+            {
+              "id": "m08-errors-as-context",
+              "kind": "lesson",
+              "number": 37,
+              "title": "Errors as context",
+              "topic": "Tool results as context",
+              "published": false
+            },
+            {
+              "id": "m08-result-caching-and-reuse",
+              "kind": "lesson",
+              "number": 38,
+              "title": "Result caching and reuse",
+              "topic": "Tool results as context",
+              "published": false
+            },
+            {
+              "id": "m08-deciding-what-a-tool-result-should-look",
+              "kind": "lesson",
+              "number": 39,
+              "title": "Deciding what a tool result should look like",
+              "topic": "Tool results as context",
+              "published": false
+            },
+            {
+              "id": "m08-review",
+              "kind": "review",
+              "title": "Module 8 review",
+              "topic": "Check what you learned in Module 8",
+              "published": false
+            },
+            {
+              "id": "m08-interview",
+              "kind": "interview",
+              "title": "Module 8 interview questions",
+              "topic": "Interview questions on tool results as context",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m09",
+          "number": 9,
+          "title": "Isolation and trust in context",
+          "summary": "Isolation and trust in context.",
+          "topicCount": 5,
+          "projectCount": 0,
+          "plannedLessons": 5,
+          "items": [
+            {
+              "id": "m09-overview",
+              "kind": "overview",
+              "title": "Module 9: Isolation and trust in context",
+              "topic": "Isolation and trust in context.",
+              "published": false
+            },
+            {
+              "id": "m09-separating-users-tenants-and-tasks",
+              "kind": "lesson",
+              "number": 40,
+              "title": "Separating users, tenants and tasks",
+              "topic": "Isolation and trust in context",
+              "published": false
+            },
+            {
+              "id": "m09-instructions-versus-data-keeping-untrust",
+              "kind": "lesson",
+              "number": 41,
+              "title": "Instructions versus data: keeping untrusted text from acting as instructions",
+              "topic": "Isolation and trust in context",
+              "published": false
+            },
+            {
+              "id": "m09-context-for-sub-agents-what-to-share-and",
+              "kind": "lesson",
+              "number": 42,
+              "title": "Context for sub-agents: what to share and what to withhold",
+              "topic": "Isolation and trust in context",
+              "published": false
+            },
+            {
+              "id": "m09-leakage-paths-logs-caches-memory-summari",
+              "kind": "lesson",
+              "number": 43,
+              "title": "Leakage paths: logs, caches, memory, summaries",
+              "topic": "Isolation and trust in context",
+              "published": false
+            },
+            {
+              "id": "m09-a-context-isolation-policy",
+              "kind": "lesson",
+              "number": 44,
+              "title": "A context isolation policy",
+              "topic": "Isolation and trust in context",
+              "published": false
+            },
+            {
+              "id": "m09-review",
+              "kind": "review",
+              "title": "Module 9 review",
+              "topic": "Check what you learned in Module 9",
+              "published": false
+            },
+            {
+              "id": "m09-interview",
+              "kind": "interview",
+              "title": "Module 9 interview questions",
+              "topic": "Interview questions on isolation and trust in context",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m10",
+          "number": 10,
+          "title": "Long-running tasks and agents",
+          "summary": "Long-running tasks and agents.",
+          "topicCount": 6,
+          "projectCount": 0,
+          "plannedLessons": 6,
+          "items": [
+            {
+              "id": "m10-overview",
+              "kind": "overview",
+              "title": "Module 10: Long-running tasks and agents",
+              "topic": "Long-running tasks and agents.",
+              "published": false
+            },
+            {
+              "id": "m10-context-across-many-steps",
+              "kind": "lesson",
+              "number": 45,
+              "title": "Context across many steps",
+              "topic": "Long-running tasks and agents",
+              "published": false
+            },
+            {
+              "id": "m10-working-notes-and-plans-that-survive-com",
+              "kind": "lesson",
+              "number": 46,
+              "title": "Working notes and plans that survive compaction",
+              "topic": "Long-running tasks and agents",
+              "published": false
+            },
+            {
+              "id": "m10-handoffs-between-agents-and-sessions",
+              "kind": "lesson",
+              "number": 47,
+              "title": "Handoffs between agents and sessions",
+              "topic": "Long-running tasks and agents",
+              "published": false
+            },
+            {
+              "id": "m10-context-checkpoints-and-resume",
+              "kind": "lesson",
+              "number": 48,
+              "title": "Context checkpoints and resume",
+              "topic": "Long-running tasks and agents",
+              "published": false
+            },
+            {
+              "id": "m10-drift-when-the-context-stops-matching-th",
+              "kind": "lesson",
+              "number": 49,
+              "title": "Drift: when the context stops matching the task",
+              "topic": "Long-running tasks and agents",
+              "published": false
+            },
+            {
+              "id": "m10-cost-and-latency-over-a-long-run",
+              "kind": "lesson",
+              "number": 50,
+              "title": "Cost and latency over a long run",
+              "topic": "Long-running tasks and agents",
+              "published": false
+            },
+            {
+              "id": "m10-review",
+              "kind": "review",
+              "title": "Module 10 review",
+              "topic": "Check what you learned in Module 10",
+              "published": false
+            },
+            {
+              "id": "m10-interview",
+              "kind": "interview",
+              "title": "Module 10 interview questions",
+              "topic": "Interview questions on long-running tasks and agents",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m11",
+          "number": 11,
+          "title": "Testing, debugging and operating contexts",
+          "summary": "Testing, debugging and operating contexts.",
+          "topicCount": 6,
+          "projectCount": 0,
+          "plannedLessons": 6,
+          "items": [
+            {
+              "id": "m11-overview",
+              "kind": "overview",
+              "title": "Module 11: Testing, debugging and operating contexts",
+              "topic": "Testing, debugging and operating contexts.",
+              "published": false
+            },
+            {
+              "id": "m11-measuring-a-context-design-metrics-and-t",
+              "kind": "lesson",
+              "number": 51,
+              "title": "Measuring a context design: metrics and test sets",
+              "topic": "Testing, debugging and operating contexts",
+              "published": false
+            },
+            {
+              "id": "m11-reading-a-trace-to-find-the-context-bug",
+              "kind": "lesson",
+              "number": 52,
+              "title": "Reading a trace to find the context bug",
+              "topic": "Testing, debugging and operating contexts",
+              "published": false
+            },
+            {
+              "id": "m11-stale-and-poisoned-context-detection-and",
+              "kind": "lesson",
+              "number": 53,
+              "title": "Stale and poisoned context: detection and recovery",
+              "topic": "Testing, debugging and operating contexts",
+              "published": false
+            },
+            {
+              "id": "m11-context-regression-tests",
+              "kind": "lesson",
+              "number": 54,
+              "title": "Context regression tests",
+              "topic": "Testing, debugging and operating contexts",
+              "published": false
+            },
+            {
+              "id": "m11-caching-and-prefix-reuse-designing-for-i",
+              "kind": "lesson",
+              "number": 55,
+              "title": "Caching and prefix reuse: designing for it",
+              "topic": "Testing, debugging and operating contexts",
+              "published": false
+            },
+            {
+              "id": "m11-context-at-scale-cost-latency-and-monito",
+              "kind": "lesson",
+              "number": 56,
+              "title": "Context at scale: cost, latency and monitoring",
+              "topic": "Testing, debugging and operating contexts",
+              "published": false
+            },
+            {
+              "id": "m11-review",
+              "kind": "review",
+              "title": "Module 11 review",
+              "topic": "Check what you learned in Module 11",
+              "published": false
+            },
+            {
+              "id": "m11-interview",
+              "kind": "interview",
+              "title": "Module 11 interview questions",
+              "topic": "Interview questions on testing, debugging and operating contexts",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m12",
+          "number": 12,
+          "title": "Advanced projects and capstone",
+          "summary": "Advanced projects and capstone.",
+          "topicCount": 0,
+          "projectCount": 3,
+          "plannedLessons": 0,
+          "items": [
+            {
+              "id": "m12-overview",
+              "kind": "overview",
+              "title": "Module 12: Advanced projects and capstone",
+              "topic": "Advanced projects and capstone.",
+              "published": false
+            },
+            {
+              "id": "m12-project-4-a-compaction-pipeline-with-mea",
+              "kind": "project",
+              "number": 60,
+              "title": "Project 4: A compaction pipeline with measured loss and a keep-verbatim rule set",
+              "topic": "A compaction pipeline with measured loss and a keep-verbatim rule set",
+              "published": false
+            },
+            {
+              "id": "m12-project-5-a-context-isolation-policy-for",
+              "kind": "project",
+              "number": 61,
+              "title": "Project 5: A context isolation policy for a multi-tenant assistant, with leakage tests",
+              "topic": "A context isolation policy for a multi-tenant assistant, with leakage tests",
+              "published": false
+            },
+            {
+              "id": "m12-capstone-a-context-service-for-a-long-ru",
+              "kind": "project",
+              "number": 62,
+              "title": "Capstone: A context service for a long-running assistant (assemble, budget, compact, isolate, test) with a measured improvement report",
+              "topic": "A context service for a long-running assistant (assemble, budget, compact, isolate, test) with a measured improvement report",
+              "published": false
+            },
+            {
+              "id": "m12-review",
+              "kind": "review",
+              "title": "Module 12 review",
+              "topic": "Check what you learned in Module 12",
+              "published": false
+            },
+            {
+              "id": "m12-interview",
+              "kind": "interview",
+              "title": "Module 12 interview questions",
+              "topic": "Interview questions on advanced projects and capstone",
+              "published": false
+            }
+          ],
+          "projects": [
+            "Project 4: A compaction pipeline with measured loss and a keep-verbatim rule set",
+            "Project 5: A context isolation policy for a multi-tenant assistant, with leakage tests",
+            "Capstone: A context service for a long-running assistant (assemble, budget, compact, isolate, test) with a measured improvement report"
+          ]
+        }
+      ]
+    }
+  ],
+  "capstone": [
+    "A context service for a long-running assistant (assemble, budget, compact, isolate, test) with a measured improvement report"
+  ]
+}
