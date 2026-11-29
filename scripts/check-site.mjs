@@ -23,6 +23,10 @@ for (const page of manifest.pages) {
   if (sitemap && !listed.has(page)) problems.push(`${page}: not in sitemap.xml`);
 }
 
+// The host rules reach the build output: dist/_headers is written from hosting/rules.mjs.
+const headersFile = fs.existsSync(path.join(dist, "_headers")) ? fs.readFileSync(path.join(dist, "_headers"), "utf8") : "";
+if (!headersFile.includes("Content-Security-Policy:")) problems.push("dist/_headers is missing or has no Content-Security-Policy (it is written by scripts/hosting.mjs at the end of the build)");
+
 const redirects = fs.existsSync(path.join(dist, "_redirects")) ? fs.readFileSync(path.join(dist, "_redirects"), "utf8") : "";
 for (const from of manifest.redirects) {
   if (!redirects.split("\n").some((line) => line.split(" ")[0] === from)) problems.push(`${from}: redirect is missing from _redirects`);
