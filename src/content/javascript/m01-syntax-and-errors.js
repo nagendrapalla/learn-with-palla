@@ -1,0 +1,145 @@
+// JavaScript course, Module 1, Lesson 4: JavaScript syntax, comments and common errors.
+import { lesson, p, ul, t, note, table, code, ex } from "./_kit.js";
+
+export default lesson({
+  id: "m01-syntax-and-errors",
+  n: 4,
+  module: 1,
+  title: "JavaScript syntax, comments and common errors",
+  subtitle: "Statements, blocks, comments, semicolons, identifiers and naming conventions",
+  intro:
+    "Before you write larger programs, it pays to know the grammar rules of JavaScript: how statements and blocks are structured, what constitutes a valid identifier, how to write clear comments, and how to read your first SyntaxError.",
+  objectives: [
+    "Distinguish statements, expressions and `{ ... }` code blocks",
+    "Write single-line (`//`), multi-line (`/* ... */`) and JSDoc (`/** ... */`) comments",
+    "Apply JavaScript's identifier rules and naming conventions (camelCase, PascalCase, UPPER_SNAKE_CASE)",
+    "Recognize and fix common beginner `SyntaxError` messages",
+  ],
+  parts: [
+    {
+      id: "statements-blocks",
+      short: "Statements & blocks",
+      title: "Statements, blocks and whitespace",
+      minutes: 2,
+      blocks: [
+        p("A JavaScript program is a sequence of **statements** executed in order. Curly braces `{ ... }` group zero or more statements into a **block** (used by `if`, `for`, functions and classes)."),
+        p("Unlike Python, JavaScript ignores indentation when parsing—indentation is purely for human readability. Consistent 2-space indentation is the most common JavaScript convention."),
+        code('// Single-line comment\n{\n  const x = 10;\n  console.log(x * 2);\n}', "20", { filename: "blocks.mjs" }),
+      ],
+    },
+    {
+      id: "comments",
+      short: "Comments",
+      title: "Comments and JSDoc",
+      minutes: 2,
+      blocks: [
+        p("JavaScript supports two comment syntaxes, plus a convention called **JSDoc** for documenting functions and parameters:"),
+        ul(
+          t("`// ...`", "Single-line comment: ignored to the end of the line."),
+          t("`/* ... */`", "Multi-line (block) comment: ignored across lines; cannot be nested."),
+          t("`/** ... */`", "JSDoc comment: editors like VS Code read `@param` and `@returns` tags to show inline help."),
+        ),
+        code('/**\n * Adds two numbers.\n * @param {number} a\n * @param {number} b\n */\nfunction add(a, b) {\n  return a + b;\n}\nconsole.log(add(4, 6));', "10", { filename: "jsdoc.mjs" }),
+      ],
+    },
+    {
+      id: "identifiers",
+      short: "Identifiers",
+      title: "Identifiers, reserved words and naming conventions",
+      minutes: 3,
+      blocks: [
+        p("An **identifier** names a variable, function or class. It may start with a letter, `_`, or `$`, followed by letters, digits, `_`, or `$`. Reserved keywords like `let`, `class`, `return`, `await` and `if` cannot be used as variable names."),
+        table(
+          ["Style", "Used for", "Example"],
+          ["`camelCase`", "Variables, functions, methods", "`userName`, `getTotal()`"],
+          ["`PascalCase`", "Classes and constructor functions", "`BankAccount`, `EventBus`"],
+          ["`UPPER_SNAKE_CASE`", "Module-level constants", "`MAX_RETRIES`, `API_URL`"],
+        ),
+        note("Case sensitivity", "`userCount` and `usercount` are two completely different identifiers in JavaScript."),
+      ],
+    },
+  ],
+  mistakes: [
+    t("Starting an identifier with a digit", "`1stPlace` is a `SyntaxError`; use `firstPlace`."),
+    t("Using a reserved word as a name", "`const class = \"A\";` throws `SyntaxError: Unexpected token 'class'`."),
+    t("Nesting `/* ... */` comments", "The first `*/` closes the entire comment block and leaves the rest as invalid syntax."),
+  ],
+  exercises: [
+    ex(
+      "predict-block", "predict", "Block execution",
+      "Decide what this script prints before running it.",
+      '{\n  const a = 3;\n  const b = 4;\n  console.log(a + b);\n}\nconsole.log("done");',
+      "7\ndone",
+      ["Statements inside `{ ... }` run in order, then execution continues after the block."],
+      '{\n  const a = 3;\n  const b = 4;\n  console.log(a + b);\n}\nconsole.log("done");',
+      "A standalone block groups statements and scopes `const` inside it, then prints `7` followed by `done`.",
+    ),
+    ex(
+      "fix-identifier", "fix", "Invalid variable name",
+      "Fix the invalid identifier so the script prints `100`.",
+      'const 1stScore = 100;\nconsole.log(1stScore);',
+      "100",
+      ["Identifiers cannot start with a digit (`1`). Rename it to `firstScore`."],
+      'const firstScore = 100;\nconsole.log(firstScore);',
+      "Variable names must start with a letter, `_`, or `$`.",
+      { verify: false, reason: "Starter code has a deliberate SyntaxError." },
+    ),
+    ex(
+      "fix-reserved", "fix", "Reserved keyword",
+      "Fix the reserved keyword name so the script prints `JavaScript`.",
+      'const default = "JavaScript";\nconsole.log(default);',
+      "JavaScript",
+      ["`default` is a reserved keyword. Rename the variable to `defaultLang`."],
+      'const defaultLang = "JavaScript";\nconsole.log(defaultLang);',
+      "`default` is reserved for `switch` and `export default`.",
+      { verify: false, reason: "Starter code has a deliberate SyntaxError." },
+    ),
+    ex(
+      "complete-jsdoc", "complete", "Complete the JSDoc function",
+      "Replace `___` so `square(n)` returns `n * n` and prints `49`.",
+      '/** @param {number} n */\nfunction square(n) {\n  return ___;\n}\nconsole.log(square(7));',
+      "49",
+      ["Multiply `n` by itself: `n * n`."],
+      '/** @param {number} n */\nfunction square(n) {\n  return n * n;\n}\nconsole.log(square(7));',
+      "`n * n` computes the square of `n`.",
+      { verify: false, reason: "Placeholder ___ is not defined on purpose." },
+    ),
+    ex(
+      "build-is-valid-const", "build", "Format a constant name",
+      "Write `toConstantName(words)` that takes an array of words (e.g. `[\"max\", \"retries\"]`) and returns `\"MAX_RETRIES\"`.",
+      'function toConstantName(words) {\n  return "";\n}\n\nconsole.log(toConstantName(["max", "retries"]));',
+      "MAX_RETRIES",
+      ["Join the words with `\"_\"` and call `.toUpperCase()`."],
+      'function toConstantName(words) {\n  return words.join("_").toUpperCase();\n}\n\nconsole.log(toConstantName(["max", "retries"]));',
+      "`words.join(\"_\").toUpperCase()` converts any list of words into `UPPER_SNAKE_CASE`.",
+      {
+        starter: 'export function toConstantName(words) {\n  return "";\n}',
+        packCode: 'export function toConstantName(words) {\n  return words.join("_").toUpperCase();\n}',
+        tests: 'assert.equal(ex.toConstantName(["max", "retries"]), "MAX_RETRIES");\nassert.equal(ex.toConstantName(["api", "base", "url"]), "API_BASE_URL");',
+      },
+    ),
+    ex(
+      "challenge-camel", "challenge", "Build a camelCase converter",
+      "Write `toCamelCase(words)` that turns `[\"user\", \"first\", \"name\"]` into `\"userFirstName\"`.",
+      'function toCamelCase(words) {\n  return "";\n}\n\nconsole.log(toCamelCase(["user", "first", "name"]));',
+      "userFirstName",
+      ["Keep `words[0].toLowerCase()`, and for every later word capitalize its first letter (`w[0].toUpperCase() + w.slice(1).toLowerCase()`)."],
+      'function toCamelCase(words) {\n  if (words.length === 0) return "";\n  return words\n    .map((w, i) => (i === 0 ? w.toLowerCase() : w[0].toUpperCase() + w.slice(1).toLowerCase()))\n    .join("");\n}\n\nconsole.log(toCamelCase(["user", "first", "name"]));',
+      "`map` transforms each word based on its index and `join(\"\")` merges them into camelCase.",
+      {
+        starter: 'export function toCamelCase(words) {\n  return "";\n}',
+        packCode: 'export function toCamelCase(words) {\n  if (words.length === 0) return "";\n  return words\n    .map((w, i) => (i === 0 ? w.toLowerCase() : w[0].toUpperCase() + w.slice(1).toLowerCase()))\n    .join("");\n}',
+        tests: 'assert.equal(ex.toCamelCase(["user", "first", "name"]), "userFirstName");\nassert.equal(ex.toCamelCase(["hello"]), "hello");\nassert.equal(ex.toCamelCase([]), "");',
+      },
+    ),
+  ],
+  takeaways: [
+    "Statements end with `;` and blocks `{ ... }` group statements; indentation is for readability.",
+    "Use `//` for single-line comments, `/* ... */` for multi-line comments, and `/** ... */` for JSDoc.",
+    "Follow `camelCase` for variables/functions, `PascalCase` for classes, and `UPPER_SNAKE_CASE` for constants.",
+  ],
+  next: { id: "m01-tooling", connection: "Next, see how ESLint, Prettier and VS Code catch bugs and keep plain JavaScript projects tidy." },
+  references: [
+    { title: "MDN: Grammar and types", author: "MDN Web Docs", url: "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Grammar_and_types", note: "Comments, declarations and identifier rules." },
+  ],
+});

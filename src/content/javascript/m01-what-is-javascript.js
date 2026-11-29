@@ -1,0 +1,158 @@
+// JavaScript course, Module 1, Lesson 1: What JavaScript is and how it runs.
+import { lesson, p, h3, ul, t, note, under, pack, code, ex, SETUP } from "./_kit.js";
+
+export default lesson({
+  id: "m01-what-is-javascript",
+  n: 1,
+  module: 1,
+  packTitle: "Module 1: Introduction to JavaScript",
+  title: "What JavaScript is and how it runs",
+  subtitle: "History, ECMAScript, TC39, the engine and where JavaScript lives today",
+  intro:
+    "JavaScript is a high-level, dynamically typed, multi-paradigm programming language that powers interactive web pages and runs on servers, desktops, and command-line tools. This lesson introduces its history, how the ECMAScript standard works, and what a JavaScript engine actually does with your code.",
+  objectives: [
+    "Explain what JavaScript is and why it was created for the web",
+    "Distinguish JavaScript, ECMAScript and the TC39 standards committee",
+    "Name the major JavaScript engines (V8, SpiderMonkey, JavaScriptCore) and what they do",
+    "Describe how browsers parse and execute scripts vs how Node.js runs them",
+    "Run small JavaScript scripts with Node.js and predict their output",
+  ],
+  introExtra: [
+    p(`If you have not installed Node.js yet, finish ${SETUP} first so you can run every example below.`),
+    pack("m01", "Module 1 practice pack", "Starter functions and Node tests for Module 1."),
+  ],
+  parts: [
+    {
+      id: "what",
+      short: "What it is",
+      title: "What JavaScript is",
+      minutes: 2,
+      blocks: [
+        p("JavaScript started in 1995 as a small scripting language for adding interactivity to web pages. Today it is the only programming language built natively into every web browser, and via runtimes like Node.js and Deno it also runs on servers and developer machines."),
+        ul(
+          t("High-level and garbage-collected", "You create strings, arrays and objects without manually allocating or freeing memory."),
+          t("Dynamically typed", "Values have types (number, string, boolean), while variables can hold any value unless you enforce discipline."),
+          t("Multi-paradigm", "Supports imperative, object-oriented (prototypes and classes) and functional (first-class functions) styles."),
+          t("Event-driven and single-threaded", "Executes one call stack at a time while handling I/O, timers and clicks asynchronously."),
+        ),
+        code('console.log("JavaScript runs everywhere");\nconsole.log(2 + 3);\nconsole.log("ha".repeat(3));', "JavaScript runs everywhere\n5\nhahaha", { filename: "first-look.mjs" }),
+      ],
+    },
+    {
+      id: "history",
+      short: "ECMAScript & TC39",
+      title: "History, ECMAScript and TC39",
+      minutes: 3,
+      blocks: [
+        p("Brendan Eich created the first version of JavaScript in ten days at Netscape in 1995 (initially named Mocha, then LiveScript, then JavaScript to ride Java's popularity—despite having almost nothing in common with Java)."),
+        p("To prevent browser vendors from fracturing the language, Netscape submitted it to **Ecma International** in 1996. The standardized specification is called **ECMAScript** (document **ECMA-262**), maintained by the **TC39** committee."),
+        ul(
+          t("1999 — ES3", "Added regular expressions, try/catch and better string handling; powered the early web."),
+          t("2009 — ES5", "Added strict mode, JSON support and array methods like `map` and `filter`."),
+          t("2015 — ES6 (ES2015)", "The landmark release: `let`/`const`, arrow functions, classes, modules, Promises, `Map`/`Set`."),
+          t("2016 onward — Annual cadence", "A new ECMAScript edition is finalized every June (ES2023, ES2024, ES2025) through TC39's 4-stage proposal process."),
+        ),
+        note("JavaScript vs ECMAScript", "ECMAScript is the language specification (syntax, types, `Promise`, `Array`). JavaScript environments add host APIs on top: browsers add `document` and `fetch`; Node.js adds `node:fs` and `process`."),
+      ],
+    },
+    {
+      id: "engines",
+      short: "Engines",
+      title: "How a JavaScript engine runs your code",
+      minutes: 2,
+      blocks: [
+        p("A JavaScript engine is a program that reads JavaScript source text and executes it on your CPU. Each major browser family maintains its own engine:"),
+        ul(
+          t("V8 (Google)", "Powers Chrome, Edge, Node.js and Deno."),
+          t("SpiderMonkey (Mozilla)", "Powers Firefox (the very first JS engine, originally written by Brendan Eich)."),
+          t("JavaScriptCore (Apple)", "Powers Safari and Bun."),
+        ),
+        under("From source text to machine code",
+          p("Modern engines do not just interpret source line by line. First, a parser checks syntax and builds an Abstract Syntax Tree (AST). An interpreter (such as V8's Ignition) turns the AST into compact bytecode and starts running immediately. When the engine sees a function running many times (“hot” code), a Just-In-Time (JIT) compiler (such as V8's Maglev or TurboFan) compiles it into fast native CPU instructions."),
+        ),
+      ],
+    },
+  ],
+  mistakes: [
+    t("Confusing JavaScript with Java", "They have different type systems, execution models and standard libraries. The name similarity was a 1995 marketing decision."),
+    t("Assuming `document` exists everywhere", "`document` and `window` belong to browsers, not to ECMAScript itself. Running `document.querySelector` in Node.js throws a `ReferenceError`."),
+  ],
+  exercises: [
+    ex(
+      "predict-output", "predict", "Predict the output",
+      "Decide what this script prints before running it with `node`.",
+      'console.log("First");\nconsole.log(10 + 5);\nconsole.log("JS".toLowerCase());',
+      "First\n15\njs",
+      ["Each `console.log` prints on its own line in order."],
+      'console.log("First");\nconsole.log(10 + 5);\nconsole.log("JS".toLowerCase());',
+      "Statements execute top to bottom: `\"First\"`, `15`, and `\"js\"`.",
+    ),
+    ex(
+      "predict-repeat", "predict", "String repetition",
+      "What does `repeat(0)` print?",
+      'console.log("[" + "x".repeat(0) + "]");\nconsole.log("[" + "x".repeat(3) + "]");',
+      "[]\n[xxx]",
+      ["Repeating a string 0 times produces the empty string `\"\"`."],
+      'console.log("[" + "x".repeat(0) + "]");\nconsole.log("[" + "x".repeat(3) + "]");',
+      "`\"x\".repeat(0)` returns `\"\"`, so `\"[\" + \"\" + \"]\"` is `\"[]\"`.",
+    ),
+    ex(
+      "fix-log-case", "fix", "Case-sensitive identifier",
+      "Fix the casing error so this script runs and prints `Ready`.",
+      'Console.log("Ready");',
+      "Ready",
+      ["JavaScript identifiers are case-sensitive. The global object is lowercase `console`."],
+      'console.log("Ready");',
+      "`Console` with a capital C is not defined (`ReferenceError`); the built-in is `console`.",
+      { verify: false, reason: "Starter code throws ReferenceError on purpose." },
+    ),
+    ex(
+      "complete-ecma", "complete", "Complete the template",
+      "Replace `___` so the script prints `ECMAScript 2025`.",
+      'const year = 2025;\nconsole.log(`ECMAScript ${___}`);',
+      "ECMAScript 2025",
+      ["Insert the variable `year` inside `${...}`."],
+      'const year = 2025;\nconsole.log(`ECMAScript ${year}`);',
+      "Template literals evaluate the expression inside `${...}` and convert it to a string.",
+      { verify: false, reason: "Placeholder ___ is not defined on purpose." },
+    ),
+    ex(
+      "build-banner", "build", "Build a banner helper",
+      "Write a function `banner(label)` that returns `\"=== <label> ===\"` (for example, `banner(\"V8\")` returns `\"=== V8 ===\"`).",
+      'function banner(label) {\n  return "";\n}\n\nconsole.log(banner("V8"));',
+      "=== V8 ===",
+      ["Use a template literal: `` `=== ${label} ===` ``."],
+      'function banner(label) {\n  return `=== ${label} ===`;\n}\n\nconsole.log(banner("V8"));',
+      "Template literals make string assembly concise and readable.",
+      {
+        starter: 'export function banner(label) {\n  return "";\n}',
+        packCode: 'export function banner(label) {\n  return `=== ${label} ===`;\n}',
+        tests: 'assert.equal(ex.banner("V8"), "=== V8 ===");\nassert.equal(ex.banner("TC39"), "=== TC39 ===");',
+      },
+    ),
+    ex(
+      "challenge-steps", "challenge", "Count lines of output",
+      "Write a function `describeEngine(name, browser)` that returns `\"<name> powers <browser>\"` and print it for V8/Chrome and SpiderMonkey/Firefox.",
+      'function describeEngine(name, browser) {\n  return "";\n}\n\nconsole.log(describeEngine("V8", "Chrome"));\nconsole.log(describeEngine("SpiderMonkey", "Firefox"));',
+      "V8 powers Chrome\nSpiderMonkey powers Firefox",
+      ["Return `` `${name} powers ${browser}` ``."],
+      'function describeEngine(name, browser) {\n  return `${name} powers ${browser}`;\n}\n\nconsole.log(describeEngine("V8", "Chrome"));\nconsole.log(describeEngine("SpiderMonkey", "Firefox"));',
+      "Combining parameters in a template literal produces one formatted line per call.",
+      {
+        starter: 'export function describeEngine(name, browser) {\n  return "";\n}',
+        packCode: 'export function describeEngine(name, browser) {\n  return `${name} powers ${browser}`;\n}',
+        tests: 'assert.equal(ex.describeEngine("V8", "Chrome"), "V8 powers Chrome");\nassert.equal(ex.describeEngine("JavaScriptCore", "Safari"), "JavaScriptCore powers Safari");',
+      },
+    ),
+  ],
+  takeaways: [
+    "JavaScript was created in 1995 and is standardized as ECMAScript (ECMA-262) by TC39.",
+    "Engines like V8, SpiderMonkey and JavaScriptCore parse JS into an AST, interpret bytecode, and JIT-compile hot code.",
+    "ECMAScript defines the core language; browsers and Node.js add host APIs like `document` or `node:fs`.",
+  ],
+  next: { id: "m01-node-and-browser", connection: "Next, compare running JavaScript in Node.js vs inside a browser page." },
+  references: [
+    { title: "ECMAScript Language Specification (ECMA-262)", author: "Ecma International / TC39", url: "https://tc39.es/ecma262/", note: "The official JavaScript specification." },
+    { title: "MDN: What is JavaScript?", author: "MDN Web Docs", url: "https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Scripting/What_is_JavaScript", note: "Overview of JavaScript and how browsers run it." },
+  ],
+});

@@ -8,6 +8,7 @@ import path from "node:path";
 import zlib from "node:zlib";
 import { collectPacks, loadPages, packFiles } from "./lib/python-content.mjs";
 import { collectPacks as collectJavaPacks, loadPages as loadJavaPages, packFiles as javaPackFiles } from "./lib/java-content.mjs";
+import { collectPacks as collectJsPacks, loadPages as loadJsPages, packFiles as jsPackFiles } from "./lib/js-content.mjs";
 
 // A small zip writer (deflate, no extras), so the project needs no archive library.
 function crc32(buffer) {
@@ -95,11 +96,24 @@ const javaReadme = (pack) =>
     "",
   ].join("\n");
 
+const jsReadme = (pack) =>
+  [
+    `Practice pack: ${pack.title}`,
+    "",
+    "1. Open exercises.mjs in your editor and fill in the functions.",
+    "2. In a terminal opened in this folder, run:   node --test test.mjs",
+    "3. Tests that fail tell you what is still missing. Run it again after each change.",
+    "",
+    "From the Learn With Palla JavaScript course, learnwithpalla.in",
+    "",
+  ].join("\n");
+
 const out = path.resolve("public/practice");
 fs.rmSync(out, { recursive: true, force: true });
 const packs = collectPacks(await loadPages());
 const javaPacks = collectJavaPacks(await loadJavaPages());
-if (packs.length || javaPacks.length) fs.mkdirSync(out, { recursive: true });
+const jsPacks = collectJsPacks(await loadJsPages());
+if (packs.length || javaPacks.length || jsPacks.length) fs.mkdirSync(out, { recursive: true });
 for (const pack of packs) {
   const files = { "README.txt": readme(pack), ...packFiles(pack) };
   const folder = `practice-${pack.slug}`;
@@ -113,6 +127,13 @@ for (const pack of javaPacks) {
   const named = Object.fromEntries(Object.entries(files).map(([name, text]) => [`${folder}/${name}`, text]));
   fs.writeFileSync(path.join(out, "java", `${pack.slug}.zip`), zip(named));
 }
+if (jsPacks.length) fs.mkdirSync(path.join(out, "javascript"), { recursive: true });
+for (const pack of jsPacks) {
+  const files = { "README.txt": jsReadme(pack), ...jsPackFiles(pack) };
+  const folder = `practice-javascript-${pack.slug}`;
+  const named = Object.fromEntries(Object.entries(files).map(([name, text]) => [`${folder}/${name}`, text]));
+  fs.writeFileSync(path.join(out, "javascript", `${pack.slug}.zip`), zip(named));
+}
 console.log(
-  `Practice packs: ${packs.length} Python written${packs.length ? ` (${packs.map((p) => p.slug).join(", ")})` : ""}, ${javaPacks.length} Java written${javaPacks.length ? ` (${javaPacks.map((p) => p.slug).join(", ")})` : ""}.`,
+  `Practice packs: ${packs.length} Python written${packs.length ? ` (${packs.map((p) => p.slug).join(", ")})` : ""}, ${javaPacks.length} Java written${javaPacks.length ? ` (${javaPacks.map((p) => p.slug).join(", ")})` : ""}, ${jsPacks.length} JavaScript written${jsPacks.length ? ` (${jsPacks.map((p) => p.slug).join(", ")})` : ""}.`,
 );

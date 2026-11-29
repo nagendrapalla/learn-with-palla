@@ -62,9 +62,10 @@ export function CopyButton({ text, label = "Copy" }) {
 
 export function CodeBlock({ block }) {
   const ctx = useContext(LessonContext);
-  const defaultLang = ctx?.lesson?.format === "java" ? "java" : "python";
+  const fmt = ctx?.lesson?.format;
+  const defaultLang = fmt === "java" ? "java" : fmt === "javascript" ? "javascript" : "python";
   const lang = block.lang || defaultLang;
-  const runtime = lang === "java" || lang === "jshell" || ctx?.lesson?.format === "java" ? "Java" : "Python";
+  const runtime = lang === "java" || lang === "jshell" || fmt === "java" ? "Java" : lang === "javascript" || fmt === "javascript" ? "ES" : "Python";
   const label = block.filename || (lang === "bash" ? "Terminal" : lang === "repl" ? "Python prompt" : lang === "jshell" ? "JShell prompt" : lang === "text" ? "" : "");
   return (
     <figure className="py-code">
@@ -101,7 +102,7 @@ const KINDS = {
 
 export function ExerciseBlock({ block }) {
   const { day, lesson } = useContext(LessonContext);
-  const defaultLang = lesson?.format === "java" ? "java" : "python";
+  const defaultLang = lesson?.format === "java" ? "java" : lesson?.format === "javascript" ? "javascript" : "python";
   const state = useLessonState(day);
   const saved = state.exercises[block.id] || {};
   const solved = Boolean(saved.solved);
@@ -352,7 +353,7 @@ export function PackBlock({ block }) {
 
 export function TraceBlock({ block }) {
   const ctx = useContext(LessonContext);
-  const lang = block.lang || (ctx?.lesson?.format === "java" ? "java" : "python");
+  const lang = block.lang || (ctx?.lesson?.format === "java" ? "java" : ctx?.lesson?.format === "javascript" ? "javascript" : "python");
   const { steps } = block;
   const [index, setIndex] = useState(0);
   const [playing, setPlaying] = useState(false);

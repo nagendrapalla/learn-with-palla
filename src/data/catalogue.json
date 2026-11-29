@@ -13,7 +13,11 @@
       "seoDescription": "Learn to make better decisions about the systems you build, from architecture fundamentals to distributed systems. A free 60-day course.",
       "lede": "A practical path from the foundations to the decisions behind resilient, distributed systems.",
       "keywords": "software architecture, system design, domain-driven design, microservices, distributed systems",
-      "tags": ["Beginner friendly", "Story-led lessons", "Free"],
+      "tags": [
+        "Beginner friendly",
+        "Story-led lessons",
+        "Free"
+      ],
       "status": "live",
       "unit": "Day",
       "groupWord": "week",
@@ -36,7 +40,11 @@
       "seoDescription": "Learn Python from your first program to internals, concurrency and performance. A free course with short lessons and practice on your own computer.",
       "lede": "From your first program to internals, concurrency and performance, with a lot of practice on your own computer.",
       "keywords": "python, python programming, learn python, python course, python tutorial, python for beginners",
-      "tags": ["Beginner to advanced", "Learn by doing", "Free"],
+      "tags": [
+        "Beginner to advanced",
+        "Learn by doing",
+        "Free"
+      ],
       "status": "live",
       "setupCta": "Set up Python first",
       "runtimeCopy": {
@@ -59,7 +67,11 @@
       "seoDescription": "Learn Java from your first program to JVM internals, concurrency and version evolution. A free course with short lessons and practice on your own computer.",
       "lede": "From your first program to JVM internals, concurrency and Java 8 to 27 evolution, with a lot of practice on your own computer.",
       "keywords": "java, core java, learn java, java course, java tutorial, jvm internals, java concurrency",
-      "tags": ["Beginner to advanced", "Pure Core Java", "Free"],
+      "tags": [
+        "Beginner to advanced",
+        "Pure Core Java",
+        "Free"
+      ],
       "status": "live",
       "setupCta": "Set up Java first",
       "runtimeCopy": {
@@ -71,12 +83,30 @@
     },
     {
       "slug": "javascript",
+      "path": "/javascript",
       "number": "04",
       "kind": "leveled",
-      "title": "JavaScript",
+      "title": "Complete Modern JavaScript",
+      "shortTitle": "JavaScript",
       "category": "Programming",
-      "status": "announced",
-      "description": "A new free course is on the way. Follow the newsletter to hear when it launches."
+      "author": "Nagendra Palla",
+      "description": "Learn Modern JavaScript from your first script to V8 internals, async concurrency, Web Workers, metaprogramming and ES2025 evolution. Short lessons, then practice on your own computer.",
+      "seoDescription": "Learn Modern JavaScript from your first script to V8 internals, async concurrency, metaprogramming and ES2025. Short lessons with hands-on practice.",
+      "lede": "From your first script to V8 internals, async concurrency, metaprogramming and ECMAScript evolution, with hands-on practice.",
+      "keywords": "javascript, modern javascript, learn javascript, javascript course, ecmascript, es2025, v8 internals, async javascript",
+      "tags": [
+        "Beginner to advanced",
+        "Modern ES2025",
+        "Free"
+      ],
+      "status": "live",
+      "setupCta": "Set up JavaScript first",
+      "runtimeCopy": {
+        "runDetail": "Nothing runs on this site. You use your own Node.js or browser console, as you will at work.",
+        "versionQuestion": "Which version of Node.js / ECMAScript is it written for?",
+        "versionAnswer": "Node.js 22+ / 24+ and modern evergreen browsers, covering pre-ES6 through ES2025. Browser-only DOM and Web API lessons run in DevTools.",
+        "readyNote": "All 52 modules across Beginner, Intermediate, Advanced and ECMAScript Evolution are open—start from setup or pick any module below."
+      }
     }
   ]
 }
