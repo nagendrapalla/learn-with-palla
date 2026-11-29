@@ -3,7 +3,7 @@ import { validateLesson } from "./schema.js";
 // Lesson content lives in src/content/<course folder>/ and is loaded on demand: day-NN.js for Software
 // Architecture, and one file per page (named by its id) for Python. Files whose names start with "_" are
 // helpers, not lessons.
-const loaders = import.meta.glob(["../content/architecture/day-*.js", "../content/python/*.js", "../content/java/*.js"]);
+const loaders = import.meta.glob("../content/*/*.js");
 const keyFor = (course, item) => `../content/${course.contentDir}/${course.contentFile(item)}.js`;
 
 // Authors list the right answer wherever it reads best. To keep the right answer from sitting in the

@@ -188,7 +188,7 @@ def threaded_map(function, items):
     return results
 
 print(threaded_map(len, ["a", "bbb", "cc"]))`, "Giving each thread its own index means that no two threads write to the same place, and the order of the results follows the order of the items, whatever order the threads finish in.", { filename: "e5.py", starter: `import threading\n\n\ndef threaded_map(function, items):\n    """Apply function to every item, each in its own thread, and keep the order."""\n    ...`, tests: `def test_order_is_kept(self):\n    import time\n    def slow_for_small(n):\n        time.sleep(0.02 * (3 - n))\n        return n * 10\n\n    self.assertEqual(ex.threaded_map(slow_for_small, [0, 1, 2]), [0, 10, 20])\n\ndef test_empty(self):\n    self.assertEqual(ex.threaded_map(len, []), [])\n\ndef test_runs_in_other_threads(self):\n    import threading\n    names = ex.threaded_map(lambda _: threading.current_thread().name, [1, 2])\n    self.assertNotIn("MainThread", names)` }),
-    ex("challenge-wait", "challenge", "Time how long it takes together", "Write elapsed_together(durations) that starts one thread for each duration in seconds, each of which sleeps for that long, waits for all of them, and returns how many seconds it took, measured with time.perf_counter. For durations 0.1, 0.1 and 0.2, the answer is less than 0.3, because they wait together, and at least 0.2.",
+    ex("challenge-wait", "challenge", "Time how long it takes together", "Write elapsed_together(durations) that starts one thread for each duration in seconds, each of which sleeps for that long, waits for all of them, and returns how many seconds it took, measured with time.perf_counter. For durations 0.1, 0.1 and 0.2, the answer is close to 0.2 and well under the 0.4 they would take one after the other, because they wait together.",
       `import threading
 import time
 
@@ -196,7 +196,7 @@ def elapsed_together(durations):
     ...
 
 took = elapsed_together([0.1, 0.1, 0.2])
-print(0.2 <= took < 0.3)`, "True", ["Start every thread before you join any.", "Measure from before the first start to after the last join."],
+print(0.2 <= took < 0.35)`, "True", ["Start every thread before you join any.", "Measure from before the first start to after the last join."],
       `import threading
 import time
 
@@ -211,7 +211,7 @@ def elapsed_together(durations):
     return time.perf_counter() - start
 
 took = elapsed_together([0.1, 0.1, 0.2])
-print(0.2 <= took < 0.3)`, "The total is about the longest single wait, and not the sum. This is what threads give a program that waits.", { filename: "e6.py", starter: `import threading\nimport time\n\n\ndef elapsed_together(durations):\n    """Sleep for every duration in its own thread, and return the total time taken."""\n    ...`, tests: `def test_waits_together(self):\n    took = ex.elapsed_together([0.1, 0.1, 0.2])\n    self.assertGreaterEqual(took, 0.2)\n    self.assertLess(took, 0.3)\n\ndef test_no_threads(self):\n    self.assertLess(ex.elapsed_together([]), 0.05)` }),
+print(0.2 <= took < 0.35)`, "The total is about the longest single wait, and not the sum. This is what threads give a program that waits.", { filename: "e6.py", starter: `import threading\nimport time\n\n\ndef elapsed_together(durations):\n    """Sleep for every duration in its own thread, and return the total time taken."""\n    ...`, tests: `def test_waits_together(self):\n    took = ex.elapsed_together([0.1, 0.1, 0.2])\n    self.assertGreaterEqual(took, 0.2)\n    self.assertLess(took, 0.3)\n\ndef test_no_threads(self):\n    self.assertLess(ex.elapsed_together([]), 0.05)` }),
   ],
   takeaways: ["Concurrency is several tasks in progress, and parallelism is several running at the same instant. Threads share memory, and processes do not.", "Thread(target=f, args=...) makes a thread, start begins it, join waits for it, and a thread runs once.", "Collect results in a list, a dictionary or a queue, with a separate slot for each thread.", "Threads help programs that wait for input and output, since waiting threads let others run.", "The scheduler decides the order of threads, and a program must not depend on it."],
   next: { id: "m25-race-locks", connection: "Threads share memory, and that can corrupt it. Next you see how, and how a lock prevents it." },

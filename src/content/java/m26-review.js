@@ -47,6 +47,7 @@ export default review({
         "Add JFR timing or count completed tasks cleanly with `LongAdder`.",
       ],
       solution: {
+        since: "25",
         filename: "ScopedVtServiceApp.java",
         output: "Scoped tenant: acme\nNested tenant: sub\nRestored tenant: acme\nOutside bound: false",
         code: `public class ScopedVtServiceApp {\n    private static final ScopedValue<String> TENANT = ScopedValue.newInstance();\n\n    public static void main(String[] args) {\n        ScopedValue.where(TENANT, "acme").run(() -> {\n            System.out.println("Scoped tenant: " + TENANT.get());\n            ScopedValue.where(TENANT, "sub").run(() -> System.out.println("Nested tenant: " + TENANT.get()));\n            System.out.println("Restored tenant: " + TENANT.get());\n        });\n        System.out.println("Outside bound: " + TENANT.isBound());\n    }\n}`,

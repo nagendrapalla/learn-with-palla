@@ -1,0 +1,59 @@
+{
+  "courses": {
+    "software-architecture": {
+      "publishedCount": 38,
+      "totalLessons": 60,
+      "totalProjects": 0,
+      "firstPath": "/software-architecture/think-like-a-software-architect"
+    },
+    "python": {
+      "publishedCount": 188,
+      "totalLessons": 162,
+      "totalProjects": 26,
+      "firstPath": "/python/what-python-is-and-why-so-many-people-use-it"
+    },
+    "java": {
+      "publishedCount": 169,
+      "totalLessons": 143,
+      "totalProjects": 26,
+      "firstPath": "/java/what-java-is-and-why-so-many-systems-run-on-it"
+    },
+    "javascript": {
+      "publishedCount": 202,
+      "totalLessons": 202,
+      "totalProjects": 26,
+      "firstPath": "/javascript/what-javascript-is-and-how-it-runs"
+    }
+  },
+  "sharedTitles": [
+    "Module 1 interview questions",
+    "Module 1 review",
+    "Module 11 interview questions",
+    "Module 12 interview questions",
+    "Module 14 interview questions",
+    "Module 15 interview questions",
+    "Module 16 interview questions",
+    "Module 17 interview questions",
+    "Module 18 interview questions",
+    "Module 19 interview questions",
+    "Module 2 interview questions",
+    "Module 20 interview questions",
+    "Module 22 interview questions",
+    "Module 23 interview questions",
+    "Module 24 interview questions",
+    "Module 25 interview questions",
+    "Module 26 interview questions",
+    "Module 27 interview questions",
+    "Module 28 interview questions",
+    "Module 29 interview questions",
+    "Module 3 interview questions",
+    "Module 3: Operators and Expressions",
+    "Module 4 interview questions",
+    "Module 4: Conditional Statements and Loops",
+    "Module 5 interview questions",
+    "Module 6 interview questions",
+    "Module 7 interview questions",
+    "Module 8 interview questions",
+    "Module 9 interview questions"
+  ]
+}

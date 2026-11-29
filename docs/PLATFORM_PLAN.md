@@ -14,17 +14,17 @@ Measured from a production build of `main` once Java was added (three Published 
 | Fact | Today |
 | --- | --- |
 | Pages | 595: Python 288, Java 264, and the Architecture course and site pages |
-| Files in the deployed folder | 1,901: 637 HTML, 596 JavaScript chunks, 595 social-card images, 58 practice packs, and a few others |
-| Files per page | about 3.2 (it was 3.3 with two courses, so the ratio is stable) |
-| Size | 65 MB deployed, of which 47 MB is the social cards. The repository's history was 29 MB before the Java cards were committed |
+| Files in the deployed folder | 939: 637 HTML, 118 JavaScript files, 112 social-card images, 58 practice packs, and a few others. It was 1,901 before cards moved to one per module and lesson code to one file per module |
+| Files per page | about 1.6 (it was 3.2) |
+| Size | 26 MB deployed, of which 7.9 MB is the social cards (it was 65 MB with 47 MB of cards). The repository's history grew by 18 MB when the Java cards were committed, and that stays in the history |
 | Build time | about 3 seconds for the full build, prerender and SEO audit |
-| Main JavaScript bundle | 229 KB (60 KB compressed). It was 154 KB before Java. Each course outline is imported directly into it (Python 109 KB, Java 85 KB of data), so every course added makes the first visit heavier. This is W2 |
-| Lesson content | Loaded on demand, one chunk per lesson. Python's lesson source is 3.5 MB |
+| Main JavaScript bundle | 229 KB (60 KB compressed). It was 154 KB before Java. It was 229 KB while every course outline shipped inside it. Since W2 (first part) it is 83 KB (25 KB compressed) and each outline loads only on that course's pages |
+| Lesson content | Loaded on demand, one file per module (Python and Java: 66 files, about 23 KB compressed each on average, the largest 66 KB). Python's lesson source is 3.5 MB |
 | Learner progress | Saved in the browser only. No accounts, no server |
-| Verification | The Python verifier runs 6,514 checks on three Python versions, and the Java verifier 1,407 checks. CI runs the build, the site check and the Python verifier (on one version) on every pull request. It does not run the Java verifier |
+| Verification | The Python verifier runs 6,514 checks on three Python versions, and the Java verifier 1,407 checks. CI runs the build, the site check and the Python verifier (on one version) on every pull request, and the Java verifier on JDK 21 and 25 when Java content changes |
 | Hosting | Cloudflare Workers static assets. The limits are 20,000 files per version on the free plan and 100,000 on the paid plan, and 25 MiB per file ([Cloudflare limits](https://developers.cloudflare.com/workers/platform/limits)) |
 
-What the plan has to deal with is the gap between two courses and the 64 in the catalogue.
+What the plan has to deal with is the gap between three courses and the 63 in the catalogue.
 
 ### The file-count limit is the first wall
 
@@ -33,11 +33,11 @@ courses are as big as stated.
 
 | Scenario | Pages | Files at today's 3.2 per page | Files at about 1.2 per page (see W1) |
 | --- | --- | --- | --- |
-| Every course is as large as Python or Java (about 290 pages) | about 18,500 | about 59,400 | about 22,300 |
-| Average course is about 150 pages | about 9,600 | about 30,700 | about 11,500 |
+| Every course is as large as Python or Java (about 290 pages) | about 18,300 | about 58,500 | about 21,900 |
+| Average course is about 150 pages | about 9,500 | about 30,200 | about 11,300 |
 
 At today's rate even the smaller scenario passes the 20,000-file free limit, at around 6,200 pages, which is
-about 21 courses of Python or Java size. With three courses published the site is at 1,901 files. The hosting decision is made: **stay on Cloudflare's free plan for as long
+about 21 courses of Python or Java size. With three courses published the site is at 1,424 files. The hosting decision is made: **stay on Cloudflare's free plan for as long
 as it supports the site, then move to AWS** (W10). So the plan reduces files per page to stay on the free plan
 as long as possible, and prepares the move so that it is not rushed when the limit gets close.
 
@@ -64,7 +64,7 @@ sequencing in section 4 says when each is needed.
 
 ### W1. Build output that scales
 
-Goal: the deployed folder stays well under the file limit at 64 courses.
+Goal: the deployed folder stays well under the file limit at 63 courses.
 
 - **Social cards per page are a third of all files and most of the size.** 595 cards are 47 MB. At 10,000 pages
   they would be about 800 MB and would make the repository unmanageable. Move to cards per course and per
@@ -80,13 +80,22 @@ Goal: the deployed folder stays well under the file limit at 64 courses.
 Done: the build measures its own file count against the budget, and the estimate for the courses that are
 Published or in progress stays under it.
 
+**Status.**
+- Cards per module: built. Pages of a module share the module's card (`python--m07`, `java--start`), and
+  `npm run seo:assets` removes cards no page uses. Software Architecture keeps one card per lesson, set by
+  `"cards": "page"` in its catalogue entry. 595 cards became 112 and the deployed folder went from 1,901 to
+  1,424 files and from 65 MB to 26 MB. A lesson shared on a social network now shows its module's card.
+- The file budget check: built. `npm run check` prints the file count and the largest file, warns at 12,000
+  files and fails at 18,000 files or any file over 20 MiB.
+- JavaScript chunks per module: built. `vite.config.js` puts the pages of a module (`src/content/<course>/mNN-*.js`) in one file, so a new course that follows the naming needs no setup. The JavaScript files went from 603 to 118 and the deployed folder from 1,424 to 939 files. Opening a lesson loads its whole module (23 KB compressed on average), and the other lessons of that module then open with no download. The largest is Java module 31 at 66 KB compressed. Software Architecture lessons (`day-NN.js`) stay one file each.
+
 ### W2. A data-driven course registry
 
 Goal: adding a course means adding data, not editing application code.
 
 Today `src/lib/curriculum.js` builds each course by hand and also keeps a separate hand-written list of
 announced courses. Course outlines are imported directly, so all of them ship in the main bundle: Python's
-outline alone is 109 KB uncompressed, and 64 of them would be several megabytes loaded on the first visit.
+outline alone is 109 KB uncompressed, and 63 of them would be several megabytes loaded on the first visit.
 
 - **Split the catalogue from the outline.** A small index (slug, title, track, level range, status, summary,
   lesson count) loads everywhere. A course's full outline loads only on that course's pages.
@@ -100,6 +109,25 @@ outline alone is 109 KB uncompressed, and 64 of them would be several megabytes 
 
 Done: a new course can be added and made live by adding data and content only, and the main bundle does not
 grow with the number of courses.
+
+**Status.** The first part is built: the catalogue and outlines are split, the "announced" list is gone, status
+lives in one file, and `npm run new-course` scaffolds a course.
+
+- `src/data/catalogue.json` lists every course with its status (`live`, `soon` or `announced`). It is the one
+  place the site, the sitemap, the roadmap pages and the "Coming soon" list read.
+- `src/data/catalogue-index.json` holds the counts the site shows before an outline has loaded, and the lesson
+  titles two courses share. `npm run catalogue` writes it, `npm run build` rewrites it, and CI runs
+  `npm run catalogue -- --check`, so a stale copy fails the build.
+- `src/lib/courseBuilder.js` builds a course from its entry and outline. `src/lib/curriculum.js` is the
+  catalogue plus on-demand loading (`loadCourse`, and the `useCourse` hook in `src/lib/useCourse.js`).
+  `src/lib/allCourses.js` loads every outline at build time for prerender and the social cards.
+- The home page loads only the Software Architecture outline, the courses page none, a course page its own, and
+  search all of them (when someone searches). A learner with progress in a course loads that course's outline to
+  find where they stopped.
+- Content globs are generic (`src/content/*/*.js`), so a new course needs no code change.
+
+Not built yet: tracks, prerequisites, paths and phases as data (this part of W2 waits for W3), and the check that
+the docs and the data agree on course IDs and status.
 
 ### W3. Discovery and navigation for 60+ courses
 
@@ -141,10 +169,10 @@ Done: a learner can move their progress to another browser without an account.
 
 ### W5. Verification that scales to every kind of course
 
-Goal: "real output only" holds for 64 courses, not just Python.
+Goal: "real output only" holds for 63 courses, not just Python.
 
 Python's verifier runs every code block on three interpreters. That cannot be copied unchanged, and it cannot
-be run in full on every pull request at 64 courses. The plan:
+be run in full on every pull request at 63 courses. The plan:
 
 - **A shared verifier framework** with one runner per kind of course, all reporting the same way: a Java runner
   (compile and run on the supported JDKs), a JavaScript and Node runner, a SQL runner (against the real
@@ -232,7 +260,7 @@ zip packs), which any host can serve. Only these pieces are host-specific:
 
 | Piece | Where | What it controls |
 | --- | --- | --- |
-| Response headers | `public/_headers` | The security headers, the content security policy, the cache lifetimes |
+| Response headers | `hosting/rules.mjs`, written into `dist/_headers` by the build | The security headers, the content security policy, the cache lifetimes |
 | Redirects | `_redirects`, written by `scripts/prerender.mjs` and checked by `scripts/check-site.mjs` | The old addresses that redirect to the current ones |
 | Clean URLs and 404 | `wrangler.jsonc` | `/about/` redirecting to `/about`, and a real 404 status for unknown addresses |
 | Deployment | Cloudflare's GitHub build, `docs/CLOUDFLARE_DEPLOYMENT.md` | Build and deploy on push to `main`, previews, rollback |
@@ -242,10 +270,29 @@ zip packs), which any host can serve. Only these pieces are host-specific:
 1. **Make the rules host-neutral.** Describe headers, redirects, the trailing-slash rule and the 404 rule once,
    in a host-independent file. The build turns it into `_headers` and `_redirects` for Cloudflare today, and
    into the equivalent for AWS later. Nothing changes for Cloudflare.
+   **Built:** `hosting/rules.mjs` holds the security headers (including the content security policy, one
+   directive per line), the cache lifetimes and the trailing-slash and 404 rules. `scripts/hosting.mjs` writes
+   `dist/_headers` from it at the end of every build, replacing the hand-written `public/_headers`. The result
+   is identical to the old file, and the smoke test passes against it in a local Cloudflare runtime (2,563
+   checks). The smoke test and `npm run check` read or check the same rules. `npm run hosting:aws` writes the
+   CloudFront side to `hosting-out/aws/`: a viewer-request function (old-address redirects from a
+   KeyValueStore, trailing slash, `/about` to `/about/index.html`), the redirect data, and response headers
+   policies. The function's logic was run against sample requests in Node. The AWS files have **not** been run
+   on AWS: the smoke test against a staging distribution is what proves them. Redirects stay in
+   `dist/_redirects`, written by the prerender step, and are the one input the AWS side reads from the build.
+   Still true: Cloudflare redirects `/about/` with a 307, not a 301 (its trailing-slash handling), which the
+   AWS function does as a 301.
 2. **Test the live site, not only the build folder.** A smoke test takes a base URL and checks status codes,
    headers, redirects, trailing-slash behaviour and the 404 for a list of addresses (including every
    Architecture address in `scripts/architecture-urls.json`). It runs against the current site now and against
    AWS during the move, so the same test proves both hosts behave the same.
+   **Built:** `npm run smoke -- <url>` (`scripts/smoke-test.mjs`). It checks the Architecture addresses and a
+   spread of course and lesson pages (every sitemap address with `--all`), that old addresses redirect with a 301
+   to a real page, that `/about/` redirects to `/about`, that unknown addresses return a real 404, that the
+   security headers equal `public/_headers`, the cache rules for hashed files and images, and `sitemap.xml`,
+   `robots.txt` and the favicon. Against the live site it makes 407 checks in about six seconds (2,563 with
+   `--all`) and passes. It also passes against a local copy served by `npx wrangler dev`, which applies `wrangler.jsonc`, `_headers` and `_redirects` the way Cloudflare does, so it can be run before a deploy. It also fails as it should: against a host with no rules it reported 146 problems. The
+   `Live site smoke test` workflow runs it every day and by hand, with a chosen address, for the move to AWS.
 3. **Keep addresses identical.** The domain, every URL and the canonical links stay the same after the move, so
    search rankings and the Search Console property are unaffected.
 
@@ -306,8 +353,8 @@ proposals, to be set when W1 is built.
 
 | Measure | Why | Proposed warning |
 | --- | --- | --- |
-| Files in the deployed folder | Cloudflare's free plan allows 20,000 | Warn at 12,000: start the move to AWS (W10). Fail at 18,000: the move must be finished or the build is blocked |
-| Largest file | Cloudflare's limit is 25 MiB per file | Fail at 20 MiB |
+| Files in the deployed folder | Cloudflare's free plan allows 20,000 | Warn at 12,000: start the move to AWS (W10). Fail at 18,000: the move must be finished or the build is blocked. **Built** (`npm run check`) |
+| Largest file | Cloudflare's limit is 25 MiB per file | Fail at 20 MiB. **Built** (`npm run check`) |
 | Main JavaScript bundle | Everyone downloads it on the first visit | Fail when it grows by more than a set amount in one change |
 | Page weight of a lesson page | Learners on slow connections | A budget per page type |
 | Build time | Contributors wait for it | Warn when it passes a minute |
@@ -316,7 +363,7 @@ proposals, to be set when W1 is built.
 
 ## 6. Course tiers
 
-Writing 64 courses at the depth of the Python course (34 modules, 162 lessons, 26 projects, a full verifier)
+Writing 63 courses at the depth of the Python course (34 modules, 162 lessons, 26 projects, a full verifier)
 is a very large amount of work, and not every course needs it. Tiers make that choice on purpose, and they feed
 the file and verification budgets. These are proposals for the author to confirm.
 
@@ -332,7 +379,7 @@ mix is an assumption, and the arithmetic shows why tiers matter for planning.
 
 ## 7. What a one-stop portal still lacks: gaps in the catalogue
 
-The 64 courses cover languages, backend, architecture, AI and engineering practice. For a portal meant to cover
+The 63 courses cover languages, backend, architecture, AI and engineering practice. For a portal meant to cover
 "all software development and AI", these areas are not in the catalogue yet. Each is a candidate for a new
 course or track, recorded here so the catalogue can grow by decision. None has been added. The recommendation
 column says how soon it matters. The catalogue rules (one entry per course, no renumbering) apply when any is

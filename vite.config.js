@@ -10,6 +10,10 @@ export default defineConfig({
         // cached copy when only the site's own code changes.
         manualChunks(id) {
           if (/node_modules[\\/](react|react-dom|react-router|react-router-dom|scheduler)[\\/]/.test(id)) return "vendor";
+          // The pages of one module (src/content/<course>/m07-*.js) share a file, so opening a module is one
+          // request instead of one per page. This keeps the number of deployed files low as courses are added.
+          const module = id.match(/[\\/]src[\\/]content[\\/]([^\\/]+)[\\/](m\d+)-[^\\/]+\.js$/);
+          if (module) return `${module[1]}-${module[2]}`;
           return undefined;
         },
       },

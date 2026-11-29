@@ -4,7 +4,7 @@
 // the same tags into static HTML for every URL (scripts/prerender.mjs), so crawlers and link
 // previews get correct metadata without running JavaScript.
 
-import { COURSES, DEFAULT_COURSE, LIVE_COURSES, cardKey, courseOf, lessonPath } from "./curriculum.js";
+import { DEFAULT_COURSE, LIVE_COURSES, cardKey, getCourseMeta, lessonPath, sharedTitles } from "./curriculum.js";
 
 export const SITE = {
   name: "Learn With Palla",
@@ -56,9 +56,8 @@ function shortTitle(title) {
 }
 
 // The same lesson title in two courses (for example "Module 3: Operators and Expressions" in Python and
-// in Java) would give two pages one title tag, so those get the course name added.
-const titleCount = new Map();
-COURSES.forEach((course) => (course.pages || course.lessons).forEach((lesson) => titleCount.set(lesson.title, (titleCount.get(lesson.title) || 0) + 1)));
+// in Java) would give two pages one title tag, so those get the course name added. The list of shared
+// titles is written into catalogue-index.json by scripts/catalogue-index.mjs.
 
 // Lesson titles that are too long for a search result get a shorter title tag (the page heading is unchanged).
 const SEO_TITLES = { 16: "One word, different meanings: bounded contexts" };
@@ -189,7 +188,7 @@ export const coursesSeo = () => ({
 
 // A course that is not open yet (status "soon") has real pages, but they stay out of search results and
 // out of the sitemap until the course goes live.
-export const courseSeo = (course = DEFAULT_COURSE) => ({
+export const courseSeo = (course) => ({
   title: titled(course.title),
   description: course.seoDescription,
   path: course.path,
@@ -256,12 +255,12 @@ export const notFoundSeo = () => ({
 // topic stands in for the description.
 export function lessonSeo(lesson, { introduction = "", minutes = 13, objectives = [] } = {}) {
   if (!lesson) return notFoundSeo();
-  const course = courseOf(lesson);
+  const course = getCourseMeta(lesson.courseSlug);
   const path = lessonPath(lesson);
   const description = lessonDescription(introduction, lesson.topic, lesson.kind, course.shortTitle);
   const heading = (course.slug === "software-architecture" && SEO_TITLES[lesson.number]) || lesson.title;
   return {
-    title: titled(titleCount.get(lesson.title) > 1 ? `${heading} (${course.shortTitle})` : heading),
+    title: titled(sharedTitles.has(lesson.title) ? `${heading} (${course.shortTitle})` : heading),
     description,
     path,
     type: "article",
@@ -363,4 +362,4 @@ export function applySeo(seo) {
 }
 
 // Keep the lesson count honest in one place for pages that mention it.
-export const publishedLessons = () => DEFAULT_COURSE.lessons.length;
+export const publishedLessons = () => DEFAULT_COURSE.publishedCount;

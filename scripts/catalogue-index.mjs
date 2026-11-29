@@ -1,0 +1,71 @@
+// Writes src/data/catalogue-index.json: the numbers the site shows before a course's outline has loaded
+// (how many lessons are published, how many are planned, where a new learner starts), and the lesson titles that two courses share.
+// Nobody edits that file by hand. `npm run build` rewrites it, and `--check` fails if it is out of date,
+// so CI catches a lesson added without it.
+//
+// It also checks the catalogue itself: every course has a unique slug, number and address, every course that
+// is not only "announced" has an outline file, and every outline file has a catalogue entry.
+//
+//   node scripts/catalogue-index.mjs           write the index
+//   node scripts/catalogue-index.mjs --check   fail if the index on disk is out of date
+
+import fs from "node:fs";
+import path from "node:path";
+import { buildCourse } from "../src/lib/courseBuilder.js";
+
+const dataDir = path.resolve("src/data");
+const outlineDir = path.join(dataDir, "courses");
+const target = path.join(dataDir, "catalogue-index.json");
+const STATUSES = new Set(["live", "soon", "announced"]);
+
+const catalogue = JSON.parse(fs.readFileSync(path.join(dataDir, "catalogue.json"), "utf8")).courses;
+const problems = [];
+
+const seen = { slug: new Set(), number: new Set(), path: new Set() };
+for (const entry of catalogue) {
+  if (!STATUSES.has(entry.status)) problems.push(`${entry.slug}: status "${entry.status}" is not one of live, soon, announced`);
+  for (const [field, value] of [["slug", entry.slug], ["number", entry.number], ["path", entry.path]]) {
+    if (!value) continue;
+    if (seen[field].has(value)) problems.push(`${entry.slug}: two courses share the ${field} "${value}"`);
+    seen[field].add(value);
+  }
+  if (entry.status !== "announced") {
+    if (entry.path !== `/${entry.slug}`) problems.push(`${entry.slug}: path must be "/${entry.slug}"`);
+    if (!fs.existsSync(path.join(outlineDir, `${entry.slug}.json`))) problems.push(`${entry.slug}: status is ${entry.status} but src/data/courses/${entry.slug}.json does not exist`);
+  }
+}
+for (const file of fs.readdirSync(outlineDir).filter((name) => name.endsWith(".json"))) {
+  const slug = file.replace(/\.json$/, "");
+  if (!catalogue.some((entry) => entry.slug === slug && entry.status !== "announced")) problems.push(`${file}: no catalogue entry for this outline (add one to src/data/catalogue.json)`);
+}
+
+const courses = {};
+const counts = new Map();
+for (const entry of catalogue) {
+  const file = path.join(outlineDir, `${entry.slug}.json`);
+  if (entry.status === "announced" || !fs.existsSync(file)) continue;
+  const course = buildCourse(entry, JSON.parse(fs.readFileSync(file, "utf8")));
+  const first = course.lessons[0];
+  courses[entry.slug] = { publishedCount: course.publishedCount, totalLessons: course.totalLessons, totalProjects: course.totalProjects ?? 0, firstPath: first ? `${entry.path}/${first.slug}` : entry.path };
+  course.pages.forEach((page) => counts.set(page.title, (counts.get(page.title) || 0) + 1));
+}
+// A title that appears in two courses (or twice in one) gets the course name added to its title tag.
+const sharedTitles = [...counts].filter(([, n]) => n > 1).map(([title]) => title).sort();
+
+if (problems.length) {
+  console.error(`Catalogue problems:\n${problems.map((p) => `  ${p}`).join("\n")}`);
+  process.exit(1);
+}
+
+const text = `${JSON.stringify({ courses, sharedTitles }, null, 2)}\n`;
+const current = fs.existsSync(target) ? fs.readFileSync(target, "utf8") : "";
+if (process.argv.includes("--check")) {
+  if (current !== text) {
+    console.error("src/data/catalogue-index.json is out of date. Run `npm run catalogue` and commit the result.");
+    process.exit(1);
+  }
+  console.log(`Catalogue index is current (${Object.keys(courses).length} courses).`);
+} else {
+  fs.writeFileSync(target, text);
+  console.log(`Wrote ${path.relative(".", target)} (${Object.keys(courses).length} courses, ${sharedTitles.length} shared titles).`);
+}

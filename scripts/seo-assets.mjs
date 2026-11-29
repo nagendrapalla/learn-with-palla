@@ -1,5 +1,5 @@
 // Makes the image assets that search engines and social networks use:
-//   public/og/<page>.jpg       a 1200 x 630 social card for every indexable page (home, courses, the course, about, each lesson)
+//   public/og/<page>.jpg       a 1200 x 630 social card for every indexable page (home, courses, each course, about, each module; Software Architecture has one per lesson)
 //   public/brand/learn-with-palla-wordmark-480.png   the header logo at the size it is shown (the original is 2000 px wide)
 //   public/favicon.ico, favicon-48x48.png, apple-touch-icon.png, icon-192.png, icon-512.png, site.webmanifest
 // They are drawn with headless Chrome, and committed, so a normal build does not need Chrome.
@@ -122,6 +122,11 @@ try {
       { src: "/icon-512.png", sizes: "512x512", type: "image/png" },
     ],
   }, null, 2)}\n`);
+  // Cards that no page uses any more (a course changed from one card per page to one per module).
+  const wanted = new Set(cards.map(({ key }) => `${key}.jpg`));
+  const stale = fs.readdirSync(path.join(publicDir, "og")).filter((name) => name.endsWith(".jpg") && !wanted.has(name));
+  stale.forEach((name) => fs.rmSync(path.join(publicDir, "og", name)));
+  if (stale.length) console.log(`Removed ${stale.length} cards no page uses.`);
   console.log(`Wrote ${cards.length} social cards, favicons and site.webmanifest to public/.`);
 } finally {
   ws.close();

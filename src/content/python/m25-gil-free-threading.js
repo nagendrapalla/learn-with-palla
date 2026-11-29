@@ -43,7 +43,9 @@ for t in threads:
 threaded = time.perf_counter() - start
 
 gil = getattr(sys, "_is_gil_enabled", lambda: True)()
-print("two threads were not twice as fast:", threaded > sequential * 0.7 if gil else "skipped, no GIL")`, "two threads were not twice as fast: True", { filename: "cpu_demo.py", note: "On a machine with the GIL, the threaded run took about as long as the sequential one, and sometimes longer. On a free-threaded build the example prints that it was skipped, because the result would differ." }),
+print("GIL enabled:", gil)`, "GIL enabled: True", { filename: "cpu_demo.py", note: "The two times are measured but not printed here, because they change from machine to machine and from run to run. On a free-threaded build this prints False, and the threaded run is then faster." }),
+      p("Add print(f\"sequential {sequential:.2f} s, two threads {threaded:.2f} s\") at the end and run it. One run on Python 3.14, with the GIL, on a machine with several processors that was not busy, printed:"),
+      code(`sequential 0.10 s, two threads 0.11 s`, undefined, { lang: "text", filename: "A sample run", verify: false, reason: "Timings differ on every machine and every run, so this is a sample from a real run and not a promised output.", note: "Two threads took about as long as the same work done one after the other, and a little longer, because with the GIL only one thread runs Python code at a time." }),
       table(["Threads help?"], ["Waiting for a network, a disk or a database", "Yes. The GIL is released while waiting"], ["Calling extensions that release the GIL, such as large array operations, compression and hashing of big data", "Often yes"], ["Pure Python calculation", "No, with the GIL. Use processes"], ["Many short tasks", "Yes if they wait, and a pool avoids the cost of starting threads"]),
     ),
     part("free", "Free-threaded Python", 3,

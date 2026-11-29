@@ -49,6 +49,7 @@ export default review({
         "Generate a tiny valid `HelloGenerated.class` in memory using `ClassFile.of().build(...)` cleanly.",
       ],
       solution: {
+        since: "24",
         filename: "ClassModelInspectorApp.java",
         output: "Class: java/util/Optional\nSuper: java/lang/Object\nHas orElse: true",
         code: `import java.io.InputStream;\nimport java.lang.classfile.*;\n\npublic class ClassModelInspectorApp {\n    public static void main(String[] args) throws Exception {\n        try (InputStream in = ClassLoader.getSystemResourceAsStream("java/util/Optional.class")) {\n            ClassModel cm = ClassFile.of().parse(in.readAllBytes());\n            System.out.println("Class: " + cm.thisClass().asInternalName());\n            System.out.println("Super: " + cm.superclass().map(s -> s.asInternalName()).orElse("none"));\n            boolean hasOrElse = cm.methods().stream().anyMatch(m -> m.methodName().equalsString("orElse"));\n            System.out.println("Has orElse: " + hasOrElse);\n        }\n    }\n}`,

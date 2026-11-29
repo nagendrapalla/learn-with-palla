@@ -1,0 +1,112 @@
+{
+  "_about": "The one list of courses on the site. Adding a course means adding an entry here and its outline in src/data/courses/<slug>.json. Status is one of: live (open), soon (has pages and a roadmap, not open yet), announced (named on the site, no pages yet). Counts live in catalogue-index.json, which `npm run catalogue` writes. The cards setting is \"page\" for a course whose every page has its own social card, and left out for the usual one card per module.",
+  "courses": [
+    {
+      "slug": "software-architecture",
+      "path": "/software-architecture",
+      "number": "01",
+      "kind": "weekly",
+      "title": "60 Days of Software Architecture",
+      "category": "Architecture",
+      "author": "Nagendra Palla",
+      "description": "Learn to make better decisions about the systems you build, from architecture fundamentals to distributed systems, one short story at a time.",
+      "seoDescription": "Learn to make better decisions about the systems you build, from architecture fundamentals to distributed systems. A free 60-day course.",
+      "lede": "A practical path from the foundations to the decisions behind resilient, distributed systems.",
+      "keywords": "software architecture, system design, domain-driven design, microservices, distributed systems",
+      "tags": [
+        "Beginner friendly",
+        "Story-led lessons",
+        "Free"
+      ],
+      "status": "live",
+      "unit": "Day",
+      "groupWord": "week",
+      "groupLabel": "Chapter",
+      "totalLessons": 60,
+      "workload": "PT13M per lesson",
+      "contentDir": "architecture",
+      "cards": "page"
+    },
+    {
+      "slug": "python",
+      "path": "/python",
+      "number": "02",
+      "kind": "leveled",
+      "title": "Complete Python Programming",
+      "shortTitle": "Python",
+      "category": "Programming",
+      "author": "Nagendra Palla",
+      "description": "Learn Python from your first program to internals, concurrency and performance. Short lessons, then practice on your own computer.",
+      "seoDescription": "Learn Python from your first program to internals, concurrency and performance. A free course with short lessons and practice on your own computer.",
+      "lede": "From your first program to internals, concurrency and performance, with a lot of practice on your own computer.",
+      "keywords": "python, python programming, learn python, python course, python tutorial, python for beginners",
+      "tags": [
+        "Beginner to advanced",
+        "Learn by doing",
+        "Free"
+      ],
+      "status": "live",
+      "setupCta": "Set up Python first",
+      "runtimeCopy": {
+        "runDetail": "Nothing runs on this site. You use your own Python, as you will at work.",
+        "versionQuestion": "Which version of Python is it written for?",
+        "versionAnswer": "Python 3.12 or newer, and most lessons also run on 3.11. When a lesson needs a newer version, its code carries a badge such as “Python 3.10+”.",
+        "readyNote": "Ready? Every level is open, and Module 1 takes about an afternoon."
+      }
+    },
+    {
+      "slug": "java",
+      "path": "/java",
+      "number": "03",
+      "kind": "leveled",
+      "title": "Complete Core Java",
+      "shortTitle": "Java",
+      "category": "Programming",
+      "author": "Nagendra Palla",
+      "description": "Learn Pure Core Java from your first program to JVM internals, concurrency, Virtual Threads and Java 8-27 evolution. Short lessons, then practice on your own computer.",
+      "seoDescription": "Learn Java from your first program to JVM internals, concurrency and version evolution. A free course with short lessons and practice on your own computer.",
+      "lede": "From your first program to JVM internals, concurrency and Java 8 to 27 evolution, with a lot of practice on your own computer.",
+      "keywords": "java, core java, learn java, java course, java tutorial, jvm internals, java concurrency",
+      "tags": [
+        "Beginner to advanced",
+        "Pure Core Java",
+        "Free"
+      ],
+      "status": "live",
+      "setupCta": "Set up Java first",
+      "runtimeCopy": {
+        "runDetail": "Nothing runs on this site. You use your own JDK, as you will at work.",
+        "versionQuestion": "Which version of Java is it written for?",
+        "versionAnswer": "Java 21 LTS or newer, covering Java 8 through Java 27. When an example uses a feature added after Java 21, its code carries a badge such as “Java 25+”.",
+        "readyNote": "All 32 modules across Beginner, Intermediate and Advanced Pure Core Java are open—start from setup or pick any module below."
+      }
+    },
+    {
+      "slug": "javascript",
+      "path": "/javascript",
+      "number": "04",
+      "kind": "leveled",
+      "title": "Complete Modern JavaScript",
+      "shortTitle": "JavaScript",
+      "category": "Programming",
+      "author": "Nagendra Palla",
+      "description": "Learn Modern JavaScript from your first script to V8 internals, async concurrency, Web Workers, metaprogramming and ES2025 evolution. Short lessons, then practice on your own computer.",
+      "seoDescription": "Learn Modern JavaScript from your first script to V8 internals, async concurrency, metaprogramming and ES2025. Short lessons with hands-on practice.",
+      "lede": "From your first script to V8 internals, async concurrency, metaprogramming and ECMAScript evolution, with hands-on practice.",
+      "keywords": "javascript, modern javascript, learn javascript, javascript course, ecmascript, es2025, v8 internals, async javascript",
+      "tags": [
+        "Beginner to advanced",
+        "Modern ES2025",
+        "Free"
+      ],
+      "status": "live",
+      "setupCta": "Set up JavaScript first",
+      "runtimeCopy": {
+        "runDetail": "Nothing runs on this site. You use your own Node.js or browser console, as you will at work.",
+        "versionQuestion": "Which version of Node.js / ECMAScript is it written for?",
+        "versionAnswer": "Node.js 22+ / 24+ and modern evergreen browsers, covering pre-ES6 through ES2025. Browser-only DOM and Web API lessons run in DevTools.",
+        "readyNote": "All 52 modules across Beginner, Intermediate, Advanced and ECMAScript Evolution are open—start from setup or pick any module below."
+      }
+    }
+  ]
+}
