@@ -1,7 +1,7 @@
 import { useEffect, useState } from "react";
 import { Link, useLocation } from "react-router-dom";
 import { Brand, ThemeToggle } from "./Chrome.jsx";
-import { signOut, useAuth } from "../lib/auth.js";
+import { CookieSettingsLink } from "./Consent.jsx";
 import { CourseOutline, ProgressBar } from "./Course.jsx";
 import { Icon } from "./Icons.jsx";
 import { getCourse } from "../lib/curriculum.js";
@@ -39,7 +39,6 @@ function LessonSidebar({ lesson }) {
 export function AppShell({ lesson: lessonMatch, children }) {
   const { pathname } = useLocation();
   const [open, setOpen] = useState(false);
-  const auth = useAuth();
 
   useEffect(() => {
     setOpen(false);
@@ -71,7 +70,7 @@ export function AppShell({ lesson: lessonMatch, children }) {
         </div>
         <div className="sidebar-legal">
           <Link to="/privacy">Privacy</Link>
-          {auth.user ? <button className="link-button" type="button" onClick={signOut}>Log out</button> : null}
+          <CookieSettingsLink className="link-button" />
         </div>
       </aside>
       {open ? <div className="sidebar-backdrop" onClick={() => setOpen(false)} aria-hidden="true" /> : null}

@@ -11,8 +11,8 @@ const BlocksPreview = import.meta.env.DEV ? lazy(() => import("./pages/BlocksPre
 import { CoursePage, Courses, NotFound, SearchPage } from "./pages/Browse.jsx";
 import About from "./pages/About.jsx";
 import Roles from "./pages/Roles.jsx";
-import Login from "./pages/Login.jsx";
-import { useAuth } from "./lib/auth.js";
+import { startAnalyticsIfAllowed, trackPageView } from "./lib/analytics.js";
+import { ConsentBanner } from "./components/Consent.jsx";
 import LevelCoursePage from "./pages/LevelCoursePage.jsx";
 import Privacy from "./pages/Privacy.jsx";
 import { COURSE_ENTRIES, legacyTarget, lessonAddress } from "./lib/curriculum.js";
@@ -55,6 +55,14 @@ function App() {
   const location = useLocation();
 
   useEffect(() => {
+    startAnalyticsIfAllowed();
+  }, []);
+
+  useEffect(() => {
+    trackPageView(location.pathname);
+  }, [location.pathname]);
+
+  useEffect(() => {
     if (location.hash) {
       requestAnimationFrame(() => {
         document
@@ -71,7 +79,6 @@ function App() {
   const addressCourse = useCourse(address?.courseSlug ?? null);
   const lesson = address && addressCourse ? addressCourse.bySlug.get(address.slug) || null : null;
   const isLesson = Boolean(address) && (!addressCourse || Boolean(lesson));
-  const { user, required } = useAuth();
   const routes = (
     <Routes>
       <Route path="/" element={<Home />} />
@@ -83,18 +90,14 @@ function App() {
       <Route path="/:course/:slug" element={<LessonRoute />} />
       <Route path="/search" element={<SearchPage />} />
       <Route path="/roles" element={<Roles />} />
-      <Route path="/login" element={<Login />} />
       <Route path="/about" element={<About />} />
       <Route path="/privacy" element={<Privacy />} />
       <Route path="*" element={<Fallback />} />
     </Routes>
   );
 
-  // Lessons need a signed-in learner (when Google sign-in is switched on). Curricula stay open.
-  if (isLesson && required && !user) return <Navigate to={`/login?next=${encodeURIComponent(location.pathname)}`} replace />;
-
   // Lesson pages use the sidebar + content window layout.
-  if (isLesson) return <AppShell lesson={lesson}>{routes}</AppShell>;
+  if (isLesson) return <><AppShell lesson={lesson}>{routes}</AppShell><ConsentBanner /></>;
 
   return (
     <div className="app-shell">
@@ -102,6 +105,7 @@ function App() {
       <Header />
       <div id="main-content" className="app-content">{routes}</div>
       <Footer />
+      <ConsentBanner />
     </div>
   );
 }

@@ -1,7 +1,7 @@
 import { useEffect, useState } from "react";
 import { Link, NavLink, useLocation } from "react-router-dom";
 import { Icon } from "./Icons.jsx";
-import { signOut, useAuth } from "../lib/auth.js";
+import { CookieSettingsLink } from "./Consent.jsx";
 import { toggleTheme, useTheme } from "../lib/theme.js";
 
 const navigation = [
@@ -37,7 +37,6 @@ export function ThemeToggle() {
 export function Header() {
   const [menuOpen, setMenuOpen] = useState(false);
   const location = useLocation();
-  const { user } = useAuth();
 
   useEffect(() => {
     setMenuOpen(false);
@@ -78,15 +77,7 @@ export function Header() {
               </NavLink>
             ))}
           </nav>
-          {user ? (
-            <div className="user-chip header-cta">
-              {user.picture ? <img src={user.picture} alt="" width="32" height="32" referrerPolicy="no-referrer" /> : <span className="user-initial" aria-hidden="true">{user.name.slice(0, 1)}</span>}
-              <span>{user.name.split(" ")[0]}</span>
-              <button type="button" onClick={signOut}>Log out</button>
-            </div>
-          ) : (
-            <Link className="btn btn-primary header-cta" to="/login">Log in</Link>
-          )}
+          <Link className="btn btn-primary header-cta" to="/courses">Start learning</Link>
         </div>
       </div>
     </header>
@@ -113,6 +104,7 @@ export function Footer() {
           <Link to="/about">About</Link>
           <Link to="/about#contact">Contact</Link>
           <Link to="/privacy">Privacy</Link>
+          <CookieSettingsLink className="link-button footer-cookie" />
         </nav>
         <p>Made by Nagendra Palla</p>
       </div>

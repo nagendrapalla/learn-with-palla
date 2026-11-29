@@ -1,6 +1,6 @@
 # Deploying to Cloudflare
 
-Learn With Palla is a static site: React 19 and Vite 6, built with npm, a small API for log-in and progress (see `docs/BACKEND.md`). Cloudflare builds it from GitHub (**Workers Builds**) and serves the built files from its global network over HTTPS, as a Worker with static assets. The Worker code is only the API under `/api`; there is no GitHub Actions workflow and no API token to manage.
+Learn With Palla is a static site: React 19 and Vite 6, built with npm, no backend. Cloudflare builds it from GitHub (**Workers Builds**) and serves the built files from its global network over HTTPS, as a Worker with static assets. There is no Worker code, no GitHub Actions workflow and no API token to manage. Login and a backend with a database are planned for later.
 
 > Cloudflare also offers **Cloudflare Pages**, which works the same way for this site. The repository's `_headers` and `_redirects` files work on both. This guide covers Workers because that is what the project uses (`wrangler.jsonc`). A note at the end lists what differs on Pages.
 
@@ -97,9 +97,10 @@ The domain stays registered at Hostinger (renewals are paid there). Only its DNS
    curl -sI https://learnwithpalla.in/day-01.html | grep -i -E "^HTTP|^location"
    ```
    The first should return 200, the second a 301 to `https://learnwithpalla.in/`, and the third a 301 to `/software-architecture/think-like-a-software-architect`.
-9. **Search.**
+9. **Analytics and search.**
    - In Google Search Console, add `learnwithpalla.in` as a **Domain** property. It verifies with a TXT record that you add in Cloudflare DNS.
    - Submit `https://learnwithpalla.in/sitemap.xml`.
+   - Click **Accept** on the cookie banner, then in Google Analytics open **Reports > Realtime**, visit a few pages, and check that hits arrive.
 
 ## 6. Environment variables
 
@@ -108,10 +109,10 @@ The domain stays registered at Hostinger (renewals are paid there). Only its DNS
 | Name | Required | Purpose |
 | --- | --- | --- |
 | `VITE_SITE_URL` | Yes, for SEO | The public address with no trailing slash. Used for canonical links, social tags, structured data and `sitemap.xml`. Without it the build still passes and prints `VITE_SITE_URL is not set`. |
-| `VITE_GOOGLE_CLIENT_ID` | No, until you want log-in | A Google OAuth **Web application** client ID. When it is set, lessons need a learner who has logged in with Google, and the curriculum stays open. Without it nothing is locked. In Google Cloud (APIs and Services > Credentials) add the site address as an **Authorised JavaScript origin**. The ID is public by design. This is a gate on the page, not protection for the lesson files, because the site has no server. |
-| `VITE_BACKEND` | No | `1` makes the site use the API in `worker/index.js` for log-in and progress. Needs the Worker variable `GOOGLE_CLIENT_ID` and the D1 schema applied. See `docs/BACKEND.md`. |
+| `VITE_GA_MEASUREMENT_ID` | No | Google Analytics 4 ID. Defaults to the ID built into `src/lib/analytics.js`. |
+| `VITE_GTM_ID` | No | Load Google Tag Manager instead of Google Analytics directly. This needs a looser Content Security Policy (see below). |
 
-Anything starting with `VITE_` is copied into the public JavaScript, so it is visible to every visitor. **Never put a password, API key or token in a `VITE_` variable.** This site needs no secrets. A `.env` file is ignored by git, and only `.env.example` is committed.
+Anything starting with `VITE_` is copied into the public JavaScript, so it is visible to every visitor. **Never put a password, API key or token in a `VITE_` variable.** This site needs no secrets. Analytics IDs are public by design. A `.env` file is ignored by git, and only `.env.example` is committed.
 
 After adding or changing a variable, run a new build (**Deployments > Retry build**, or push a commit), because the values are read at build time.
 
@@ -142,14 +143,13 @@ The policy was written for how this site actually works. It has no workers, WebA
 
 | Directive | Allows | Reason |
 | --- | --- | --- |
-| `script-src` | `'self'`, `accounts.google.com/gsi/client` | Our own scripts and Google's log-in script. The theme script is a separate file (`public/theme-init.js`), so no inline script is needed. |
+| `script-src` | `'self'`, `www.googletagmanager.com` | Our own scripts and Google's Analytics script. The theme script is a separate file (`public/theme-init.js`), so no inline script is needed. |
 | `style-src` | `'self'`, `fonts.googleapis.com` | Our stylesheet and Google Fonts. |
 | `style-src-attr` | `'unsafe-inline'` | React sets a few `style="..."` attributes (diagram sizes). Inline `<style>` blocks stay forbidden. |
 | `font-src` | `'self'`, `fonts.gstatic.com` | Google Fonts files. |
-| `img-src` | `'self'`, `data:`, `*.googleusercontent.com` | Images, and the learner's Google profile photo. |
-| `connect-src` | `'self'`, `accounts.google.com/gsi/` | Google's log-in requests. |
-| `frame-src` | `accounts.google.com/gsi/` | Google draws its log-in button in a frame. |
-| `worker-src`, `object-src` | `'none'` | Not used. |
+| `img-src` | `'self'`, `data:`, Google Analytics hosts | Images and the analytics beacon. |
+| `connect-src` | `'self'`, Google Analytics and Tag Manager hosts | Where analytics sends its data. |
+| `worker-src`, `frame-src`, `object-src` | `'none'` | Not used. |
 | `base-uri`, `form-action` | `'self'` | Blocks injected base tags and form hijacking. |
 | `upgrade-insecure-requests` | n/a | Upgrades any `http://` request to `https://`. |
 

@@ -1,3 +1,4 @@
+import { trackEvent } from "../lib/analytics.js";
 import { useEffect, useRef, useState } from "react";
 import { useLocation } from "react-router-dom";
 import { Icon } from "./Icons.jsx";
@@ -71,14 +72,14 @@ export function ShareLinks({ title, path, onPick }) {
     <ul className="share-links">
       {shareTargets(url, title).map((target) => (
         <li key={target.id}>
-          <a href={target.href} target="_blank" rel="noopener noreferrer" onClick={() => onPick?.()} aria-label={`Share on ${target.label}`}>
+          <a href={target.href} target="_blank" rel="noopener noreferrer" onClick={() => { trackEvent("share", { method: target.id, content_type: "page", item_id: path || pathname }); onPick?.(); }} aria-label={`Share on ${target.label}`}>
             <Brand name={target.id} />
             <span>{target.label}</span>
           </a>
         </li>
       ))}
       <li>
-        <button type="button" onClick={async () => { const ok = await copyText(url); setCopied(ok); }}>
+        <button type="button" onClick={async () => { const ok = await copyText(url); setCopied(ok); if (ok) trackEvent("share", { method: "copy_link", content_type: "page", item_id: path || pathname }); }}>
           <Icon name={copied ? "check" : "link"} />
           <span aria-live="polite">{copied ? "Link copied" : "Copy link"}</span>
         </button>

@@ -216,13 +216,6 @@ export const rolesSeo = () => ({
   jsonLd: [],
 });
 
-export const loginSeo = () => ({
-  title: titled("Log in"),
-  description: "Log in with Google to open the lessons and start practising.",
-  path: "/login",
-  noindex: true,
-});
-
 export const aboutSeo = () => ({
   title: titled("About me"),
   description: "Meet Nagendra Palla, the author of Learn With Palla: free courses for the data analyst role, how they are made, and how to chat on WhatsApp.",
@@ -253,7 +246,7 @@ export const searchSeo = (query = "") => ({
 // The privacy page is public but not worth ranking: noindex, and left out of the sitemap.
 export const privacySeo = () => ({
   title: titled("Privacy and cookies"),
-  description: "What Learn With Palla stores in your browser. It has no analytics and sets no tracking cookies.",
+  description: "What Learn With Palla stores in your browser, and the cookies it sets only if you accept analytics.",
   path: "/privacy",
   noindex: true,
 });

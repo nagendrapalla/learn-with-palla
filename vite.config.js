@@ -3,8 +3,6 @@ import react from "@vitejs/plugin-react";
 
 export default defineConfig({
   plugins: [react()],
-  // With VITE_BACKEND=1 the API runs in a local Worker: `npm run db:local`, then `npm run api` (port 8787).
-  server: { proxy: { "/api": "http://127.0.0.1:8787" } },
   build: {
     rollupOptions: {
       output: {
