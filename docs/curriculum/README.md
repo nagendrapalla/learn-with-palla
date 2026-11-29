@@ -2,7 +2,7 @@
 
 This folder is the plan for the whole learning platform: what courses exist, how they relate, what each one
 requires, how they are written and in what order they are published. It is documentation only. What is
-actually live on the site is decided by code (`src/lib/curriculum.js`), and this folder says what the code
+actually live on the site is decided by data (`src/data/catalogue.json`), and this folder says what the code
 should grow into.
 
 | File | What it holds |
@@ -25,8 +25,8 @@ Course-level documents stay with their course: `docs/python/OUTLINE.md` (the Pyt
 
 | Status | Meaning | In code |
 | --- | --- | --- |
-| **Published** | Open to learners at its address | `status: "live"` in `src/lib/curriculum.js` |
-| **In progress** | Being written or verified, not open yet | `status: "soon"`, or not in the code yet |
+| **Published** | Open to learners at its address | `"status": "live"` in `src/data/catalogue.json` |
+| **In progress** | Being written or verified, not open yet | `"status": "soon"` (has pages, kept out of search and the sitemap), or `"announced"` (named only) |
 | **Planned** | In this plan only. No content exists | Not in the code |
 
 A course can be Published while still growing: "Published (38 of 60 lessons)" is a course that is open with
@@ -61,7 +61,7 @@ Three courses are already Published and are kept exactly as they are:
 2. **Add, do not renumber.** New courses take the next free number in their track. A new track takes the next
    track number. Nothing here depends on a track having exactly eight courses.
 3. **Update status in the same change that changes the code.** When a course goes live, change its status here,
-   in `CATALOGUE.md`, and set it live in `src/lib/curriculum.js` in one pull request.
+   in `CATALOGUE.md`, and set it live in `src/data/catalogue.json` in one pull request. A new course starts with `npm run new-course`.
 4. **Prerequisites are facts about the content.** If a course's lessons start using something, the prerequisite
    list says so. Do not add a prerequisite only because the topic sounds advanced.
 5. **No dates in this plan.** Phases are an order, not a calendar.

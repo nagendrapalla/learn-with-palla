@@ -13,7 +13,7 @@
 // route change is reported as a page view (see trackPageView).
 
 import { useSyncExternalStore } from "react";
-import { courseFromPath, lessonFromPath } from "./curriculum.js";
+import { courseFromPath, lessonAddress, loadCourse } from "./curriculum.js";
 
 const GTM_ID = (import.meta.env.VITE_GTM_ID || "").trim();
 const GA_ID = (import.meta.env.VITE_GA_MEASUREMENT_ID ?? "G-W8CP0900PZ").trim();
@@ -124,8 +124,9 @@ function stopAnalytics() {
 const tracking = () => consent === "granted" && mode !== null;
 
 // What kind of page this is, so reports can be grouped and every lesson can be told apart.
-function pageInfo(path) {
-  const lesson = lessonFromPath(path);
+async function pageInfo(path) {
+  const address = lessonAddress(path);
+  const lesson = address ? (await loadCourse(address.courseSlug).catch(() => null))?.bySlug.get(address.slug) : null;
   if (lesson) {
     return { content_group: "Lesson", course: lesson.courseSlug, lesson_day: lesson.number, lesson_id: lesson.id, lesson_kind: lesson.kind, lesson_title: lesson.title };
   }
@@ -136,9 +137,11 @@ function pageInfo(path) {
 }
 
 // Only the path is sent, never the query string, so what people type into search stays private.
-export function trackPageView(path) {
+export async function trackPageView(path) {
   if (!tracking()) return;
-  const details = { page_path: path, page_location: `${window.location.origin}${path}`, page_title: document.title, ...pageInfo(path) };
+  const info = await pageInfo(path); // a lesson page waits for its course outline
+  if (!tracking()) return;
+  const details = { page_path: path, page_location: `${window.location.origin}${path}`, page_title: document.title, ...info };
   if (mode === "gtm") window.dataLayer.push({ event: "virtual_page_view", ...details });
   else window.gtag("event", "page_view", details);
 }

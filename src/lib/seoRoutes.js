@@ -2,10 +2,11 @@
 // Loaded by scripts/prerender.mjs through Vite, so it can read the lesson content directly.
 // It is never imported by the app itself.
 
-import { COURSES, DEFAULT_COURSE, LIVE_COURSES, cardKey, lessonPath, newsletterUrl, upcomingCourses } from "./curriculum.js";
+import { cardKey, lessonPath, newsletterUrl, upcomingCourses } from "./curriculum.js";
+import { ARCHITECTURE as DEFAULT_COURSE, COURSES, LIVE_FULL as LIVE_COURSES } from "./allCourses.js";
 import { aboutSeo, courseSeo, coursesSeo, homeSeo, lessonSeo, privacySeo, searchSeo } from "./seo.js";
 
-const content = import.meta.glob(["../content/architecture/day-*.js", "../content/python/*.js", "../content/java/*.js"], { eager: true });
+const content = import.meta.glob("../content/*/*.js", { eager: true });
 const contentFor = (course, item) => content[`../content/${course.contentDir}/${course.contentFile(item)}.js`]?.default;
 
 const esc = (text = "") => String(text).replace(/\[([^\]]+)\]\((?:https?:\/\/|\/)[^\s)]*\)/g, "$1").replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");

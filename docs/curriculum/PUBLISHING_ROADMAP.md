@@ -175,7 +175,7 @@ These need an answer from the author. Each has a recommendation so work is not b
 1. Status goes from Planned to In progress when the first lesson is written. Add the course's entry to the
    course data, not to the live list.
 2. Status goes to Published when the checklist in [COURSE_STANDARDS.md](COURSE_STANDARDS.md) is complete. In one
-   pull request: set the course live in `src/lib/curriculum.js`, update this folder, generate the social
+   pull request: set the course live in `src/data/catalogue.json`, update this folder, generate the social
    cards, and let the build and site checks pass.
 3. The Python course followed this path: it was built level by level, kept out of the live list until the whole
    course was finished and verified, then switched on in a single change.

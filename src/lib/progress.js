@@ -1,6 +1,7 @@
 import { trackEvent } from "./analytics.js";
 import { useMemo, useSyncExternalStore } from "react";
-import { DEFAULT_COURSE, getCourse, lessonPath } from "./curriculum.js";
+import { DEFAULT_COURSE, getCourse, getCourseMeta, lessonPath } from "./curriculum.js";
+import { useCourse } from "./useCourse.js";
 
 // Progress is saved only in this browser (no accounts), separately for each course:
 // the ids of the finished lessons, and the last lesson opened.
@@ -123,13 +124,33 @@ export function markVisited(courseSlug, id) {
 // Software Architecture course, which is what "Continue learning" in the header follows.
 export function useProgress(courseSlug) {
   const snapshot = useSyncExternalStore(subscribe, () => state);
+  // The course's outline is loaded on demand. A learner with no progress in the course does not need it
+  // (the catalogue says where to start), so it loads only for someone who has started, to find where
+  // they stopped. Until it arrives the counts come from the catalogue.
+  const remembered = getCourseMeta(snapshot.lastCourse);
+  const meta = (courseSlug ? getCourseMeta(courseSlug) : null) || (remembered?.publishedCount ? remembered : DEFAULT_COURSE);
+  const own = snapshot.courses[meta.slug];
+  const hasProgress = Boolean(own && (own.completed.length > 0 || own.last !== null));
+  const outline = useCourse(hasProgress ? meta.slug : null) || getCourse(meta.slug);
   return useMemo(() => {
-    const requested = courseSlug ? getCourse(courseSlug) : null;
-    const remembered = getCourse(snapshot.lastCourse);
-    const course = requested || (remembered?.lessons.length ? remembered : DEFAULT_COURSE);
+    const course = outline || meta;
     const slot = snapshot.courses[course.slug] || blank();
     const completed = new Set(slot.completed);
-    const lessons = course.lessons;
+    const lessons = outline ? outline.lessons : [];
+    if (!outline) {
+      const done = slot.completed.length;
+      return {
+        course,
+        completed,
+        done,
+        total: meta.publishedCount,
+        percent: meta.publishedCount ? Math.min(100, Math.round((done / meta.publishedCount) * 100)) : 0,
+        started: done > 0 || slot.last !== null,
+        resume: null,
+        resumePath: meta.firstPath,
+        last: slot.last,
+      };
+    }
     const done = lessons.filter((lesson) => completed.has(lesson.id)).length;
     const started = done > 0 || slot.last !== null;
 
@@ -151,5 +172,5 @@ export function useProgress(courseSlug) {
       resumePath: resume ? lessonPath(resume) : course.path,
       last: slot.last,
     };
-  }, [snapshot, courseSlug]);
+  }, [snapshot, outline, meta]);
 }

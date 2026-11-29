@@ -13,6 +13,7 @@ import {
   searchUpcoming,
 } from "../lib/curriculum.js";
 import { useProgress } from "../lib/progress.js";
+import { useAllCourses, useCourse } from "../lib/useCourse.js";
 import { aboutSeo, courseSeo, coursesSeo, notFoundSeo, searchSeo } from "../lib/seo.js";
 import { useSeo } from "../lib/useSeo.js";
 
@@ -120,7 +121,7 @@ export function CoursePage({ course }) {
               <li><b>Free</b></li>
               <li>Beginner friendly</li>
               <li>Self-paced</li>
-              <li>{course.lessons.length} of {course.totalLessons} lessons published</li>
+              <li>{course.publishedCount} of {course.totalLessons} lessons published</li>
             </ul>
             <p className="byline">Created by <b>{course.author}</b></p>
             <div className="hero-share"><ShareMenu title={course.title} className="btn btn-outline-light" align="start" /></div>
@@ -178,7 +179,9 @@ export function SearchPage() {
   const [params, setParams] = useSearchParams();
   const query = (params.get("q") || "").trim();
   useSeo(searchSeo(query));
-  const results = searchLessons(query);
+  // Searching lessons needs every course's outline, which loads when someone first searches.
+  const allCourses = useAllCourses(Boolean(query));
+  const results = allCourses ? searchLessons(query, allCourses) : [];
   const courseMatches = query ? matchingCourses(query) : [];
   const courseMatch = courseMatches.length > 0;
   const soonMatches = query ? searchUpcoming(query) : [];
@@ -206,7 +209,7 @@ export function SearchPage() {
           {query ? (
             <>
               <p className="result-count" aria-live="polite">
-                {results.length + courseCount === 1 ? "1 result" : `${results.length + courseCount} results`}
+                {!allCourses ? "Searching…" : results.length + courseCount === 1 ? "1 result" : `${results.length + courseCount} results`}
               </p>
               {courseMatch ? (
                 <>
@@ -236,7 +239,7 @@ export function SearchPage() {
                   </div>
                 </>
               ) : null}
-              {!results.length && !courseCount ? (
+              {allCourses && !results.length && !courseCount ? (
                 <div className="empty-state">
                   <h2>Nothing matched “{query}”</h2>
                   <p>Try a broader word such as “testing”, “events” or “database”.</p>
@@ -259,6 +262,7 @@ export function SearchPage() {
 
 export function About() {
   useSeo(aboutSeo());
+  const firstLesson = useCourse(DEFAULT_COURSE.slug)?.byNumber.get(1);
   return (
     <main>
       <PageHero kicker="About Learn With Palla" title="Software engineering, made more human.">
@@ -281,7 +285,7 @@ export function About() {
               It is free, it needs no account, and you can learn at whatever pace suits you.
             </p>
             <div className="card-actions">
-              <Link className="btn btn-primary" to={lessonPath(DEFAULT_COURSE.byNumber.get(1))}>
+              <Link className="btn btn-primary" to={firstLesson ? lessonPath(firstLesson) : DEFAULT_COURSE.path}>
                 Start learning free <Icon name="arrow" />
               </Link>
               <a className="btn btn-outline" href={newsletterUrl} target="_blank" rel="noopener noreferrer">

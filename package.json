@@ -5,10 +5,12 @@
   "type": "module",
   "scripts": {
     "dev": "vite",
-    "build": "node scripts/practice-packs.mjs && vite build && node scripts/prerender.mjs",
+    "build": "node scripts/catalogue-index.mjs && node scripts/practice-packs.mjs && vite build && node scripts/prerender.mjs",
     "preview": "vite preview",
     "seo:assets": "node scripts/seo-assets.mjs",
     "check": "node scripts/check-site.mjs",
+    "catalogue": "node scripts/catalogue-index.mjs",
+    "new-course": "node scripts/new-course.mjs",
     "packs": "node scripts/practice-packs.mjs",
     "verify:python": "node scripts/verify-python.mjs",
     "verify:java": "node scripts/verify-java.mjs"

@@ -6,9 +6,9 @@ Learn With Palla is a React learning portal built with Vite. Lessons use short s
 - **60 Days of Software Architecture** (`/software-architecture`): available now, with 38 of 60 lessons published.
 - **Complete Python Programming** (`/python`): available now. 34 modules in three levels, with 162 lessons and 26 projects.
 - **Complete Core Java** (`/java`): available now. 32 modules in three levels, with 143 lessons and 26 projects.
-- **JavaScript** has no content yet and is listed as "Coming soon" (see `upcomingCourses` in `src/lib/curriculum.js`).
+- **JavaScript** has no content yet and is listed as "Coming soon" (it is `announced` in `src/data/catalogue.json`).
 
-The full plan, with every course, its prerequisites, the learning paths, the course standards and the order of publishing, is in [`docs/curriculum/`](docs/curriculum/README.md). What the platform itself must become to hold them all (build size, catalogue, search, verification) is in [`docs/PLATFORM_PLAN.md`](docs/PLATFORM_PLAN.md). It is the source of truth for what the platform will teach; `src/lib/curriculum.js` is what is live.
+The full plan, with every course, its prerequisites, the learning paths, the course standards and the order of publishing, is in [`docs/curriculum/`](docs/curriculum/README.md). What the platform itself must become to hold them all (build size, catalogue, search, verification) is in [`docs/PLATFORM_PLAN.md`](docs/PLATFORM_PLAN.md). It is the source of truth for what the platform will teach; `src/data/catalogue.json` is what is live.
 
 The portal is free and needs no account. It has a home page (`/`), a course catalog with search (`/courses`), a course page with the full curriculum (`/learning-path`), site-wide lesson search (`/search`), and an about page (`/about`). Lesson pages use a sidebar + content-window layout: the course outline and progress sit in the sidebar, the lesson in the content window, with a "Mark as complete" button and previous/next navigation.
 
@@ -33,7 +33,7 @@ URLs follow `/<course-name>/<page-title>`:
 | A course | `/software-architecture` |
 | A lesson | `/software-architecture/think-like-a-software-architect` |
 
-The lesson part is made from the lesson title (`slugify` in `src/lib/curriculum.js`), so a new lesson gets its URL as soon as it is added to `src/data/curriculum.json`. Old addresses (`/day-01.html`, `/learning-path`) redirect to the new ones.
+The lesson part is made from the lesson title (`slugify` in `src/lib/courseBuilder.js`), so a new lesson gets its URL as soon as it is added to `src/data/curriculum.json`. Old addresses (`/day-01.html`, `/learning-path`) redirect to the new ones.
 
 - **`src/lib/seo.js`** builds, for each kind of page, the title (about 60 characters), a description made of whole sentences (about 160 characters), the canonical URL, `hreflang`, robots directives (`max-image-preview`, `max-snippet`), Open Graph and Twitter tags (large image card), and JSON-LD structured data: `WebSite` with a search action, `Organization`, `CollectionPage`, `Course` (free offer, course instance and the list of lessons), `ItemList`, `AboutPage`, `Article` (with the topic, keywords and what the lesson teaches, as a `LearningResource`) and `BreadcrumbList`. Pages call `useSeo(...)`. Search results and the 404 page are `noindex`, and `/search` is not blocked in `robots.txt` so crawlers can see that.
 - **`npm run seo:assets`** (`scripts/seo-assets.mjs`) draws a 1200 x 630 social card for every page into `public/og/`, plus the favicons and `site.webmanifest`, using headless Chrome. The files are committed, so a normal build does not need Chrome. Run it again after adding a lesson or changing a title.

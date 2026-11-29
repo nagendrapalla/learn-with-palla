@@ -1,7 +1,8 @@
 import { Link } from "react-router-dom";
 import { Icon } from "../components/Icons.jsx";
 import { CourseCard, ProgressBar, UpcomingCard } from "../components/Course.jsx";
-import { LIVE_COURSES, getCourse, lessonPath, newsletterUrl, upcomingCourses } from "../lib/curriculum.js";
+import { DEFAULT_COURSE, LIVE_COURSES, lessonPath, newsletterUrl, upcomingCourses } from "../lib/curriculum.js";
+import { useCourse } from "../lib/useCourse.js";
 import { useProgress } from "../lib/progress.js";
 import { homeSeo } from "../lib/seo.js";
 import { useSeo } from "../lib/useSeo.js";
@@ -49,11 +50,13 @@ const faqs = [
 
 export default function Home() {
   useSeo(homeSeo());
-  const COURSE = getCourse("software-architecture");
-  const { lessons, groups: weeks, totalLessons: TOTAL_DAYS } = COURSE;
-  const publishedCount = lessons.length;
+  // The headline numbers come from the catalogue. The lesson list loads with the course outline.
+  const COURSE = DEFAULT_COURSE;
+  const outline = useCourse(COURSE.slug);
+  const { publishedCount, totalLessons: TOTAL_DAYS } = COURSE;
+  const weeks = outline?.groups || [];
   const progress = useProgress(COURSE.slug);
-  const latest = lessons[lessons.length - 1];
+  const latest = outline?.lessons[outline.lessons.length - 1];
   const resumeLesson = progress.resume;
 
   return (
@@ -90,12 +93,16 @@ export default function Home() {
               <span className="packet" />
             </div>
             <div className="hero-card-body">
-              <span className="card-kicker">Latest lesson · Day {latest.number}</span>
-              <h2>{latest.title}</h2>
-              <p>{latest.topic}</p>
-              <Link className="text-link-light" to={lessonPath(latest)}>
-                Open this lesson <Icon name="arrow" />
-              </Link>
+              {latest ? (
+                <>
+                  <span className="card-kicker">Latest lesson · Day {latest.number}</span>
+                  <h2>{latest.title}</h2>
+                  <p>{latest.topic}</p>
+                  <Link className="text-link-light" to={lessonPath(latest)}>
+                    Open this lesson <Icon name="arrow" />
+                  </Link>
+                </>
+              ) : null}
             </div>
           </aside>
         </div>
