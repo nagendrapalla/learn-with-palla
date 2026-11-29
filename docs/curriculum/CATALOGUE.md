@@ -1,6 +1,6 @@
 # Master course catalogue
 
-Eight tracks, 63 courses. The IDs go up to 64, because T1-02 is retired and its ID is kept (IDs are never reused). Each course has an ID, the levels it covers (B = Beginner, I = Intermediate,
+Eight tracks, 70 courses. The IDs go up to 71, because T1-02 is retired and its ID is kept (IDs are never reused). Each course has an ID, the levels it covers (B = Beginner, I = Intermediate,
 A = Advanced), its status (see the vocabulary in [README.md](README.md)), and a one-sentence scope.
 Prerequisites are in [PREREQUISITES.md](PREREQUISITES.md); the order of publishing is in
 [PUBLISHING_ROADMAP.md](PUBLISHING_ROADMAP.md).
@@ -68,15 +68,22 @@ projects. "B–A" means the course has modules at all three levels.
 
 | ID | Course | Levels | Status | Scope |
 | --- | --- | --- | --- | --- |
-| T5-01 | Generative AI Fundamentals | B | Planned | What generative models are, what they can and cannot do, and the vocabulary a practitioner needs |
-| T5-02 | Large Language Models (LLMs) | B–A | Planned | Foundation models, tokens, context, inference and application integration. See the note on LLM fundamentals and AI application development below |
-| T5-03 | Prompt Engineering | B–I | Planned | Writing and testing prompts, structured output, and prompting as an engineering practice |
-| T5-04 | Retrieval-Augmented Generation (RAG) | I–A | Planned | Grounding model answers in external knowledge: chunking, embeddings, retrieval, ranking and evaluation |
-| T5-05 | Model Context Protocol (MCP) | I–A | Planned | The protocol that standardizes how models get context and tools: clients, servers, tools, resources, lifecycle and security |
-| T5-06 | AI Agent Development | I–A | Planned | Building agents: tool use, planning, memory, state, failure handling and evaluation |
-| T5-07 | Agentic Harness Development | A | Planned | The runtime around an agent: the execution loop, orchestration, state, permissions, safety, observability and reliability |
-| T5-08 | AI Evaluation and Observability | I–A | Planned | Measuring AI systems before and after release: test sets, graders, traces, monitoring and regressions |
-| T5-09 | LLM Security and Guardrails | I–A | Planned | Threats to LLM applications and the controls against them: injection, leakage, abuse, filtering and policy |
+| T5-01 | Generative AI and LLM Fundamentals | B–I | Planned | The map of AI, ML, deep learning, generative AI and LLMs; how models learn; using them well; the landscape; judging claims; AI in organizations. Foundation subject F01 of the Learn AI in 2027 program. Outline: `docs/learn-ai-2027/courses/F01-genai-llm-fundamentals.md` |
+| T5-02 | Large Language Models: Transformers, Tokens, Embeddings and Inference | B–A | Planned | How an LLM works from text to tokens to vectors to attention to output: training, inference, context, model families and hardware limits. Application building is T5-14. F02 |
+| T5-03 | Prompt Engineering | B–A | In progress | Prompt design from the first prompt to engineered prompts: structured output, chains, testing and versioning, portability and safe prompts. 19 modules and 86 lessons, outline in `docs/prompt-engineering/OUTLINE.md`. Level 1 opens first. F03 |
+| T5-04 | RAG and Knowledge Engineering | B–A | Planned | Grounding model answers in external knowledge: chunking, embeddings, retrieval, ranking, grounding, knowledge modelling, access control and evaluation. F06 |
+| T5-05 | Tool Engineering, Function Calling and MCP | B–A | Planned | Designing tools a model uses reliably, the function-calling pattern, and the Model Context Protocol: clients, servers, primitives, authorization, evaluation and governance. F07 |
+| T5-06 | AI Agents and Multi-Agent Systems | I–A | Planned | Building agents: the loop, tool use, planning, state, stopping, failure handling and evaluation, then multi-agent patterns, delegation, isolation and failure. T6-04 stays as the architect-level follow-on. F10 |
+| T5-07 | Harness Engineering | A | Planned | The runtime around an agent: the execution loop, sandboxed tools, permissions, state and resume, budgets, tracing and replay, testing with scripted models. F11 |
+| T5-08 | Evaluation Engineering | B–A | Planned | Measuring AI systems: success criteria, test sets, graders, model-as-judge, component and agent evaluation, statistics, CI gates, evaluation data and red-team evaluation. Production monitoring is T5-15. F13 |
+| T5-09 | AI Security, Governance and Responsible AI | B–A | Planned | Threats to LLM and agent systems and their controls, privacy, fairness and transparency, governance frameworks, the structure of regulation and incident response. F14 |
+| T5-10 | Context Engineering | I–A | Planned | Designing what goes into the model's context window in an application: anatomy, budgets, selection, ordering, compaction, tool results, isolation, long-running tasks and testing. Memory across sessions is T5-13. F04 |
+| T5-11 | AI Workflow Orchestration | I–A | Planned | AI processes as workflows: shapes, state, durable execution, retries and idempotency, compensation, human steps, events, back-pressure and versioning. F12 |
+| T5-12 | Multimodal AI | B–A | Planned | Images, documents, audio and video with models: pipelines versus native models, multimodal retrieval, evaluation, risks and product design. F09 |
+| T5-13 | Memory Engineering | I–A | Planned | Memory as four policies (write, store, recall, forget): kinds of memory, storage designs, recall, contradiction and deletion, scopes and privacy, evaluation. F05 |
+| T5-14 | LLM Application Engineering | I–A | Planned | Building dependable applications around a model: calling APIs, streaming, errors and retries, validation, fallbacks, provider portability, patterns, state and testing. F08 |
+| T5-15 | LLMOps and AI Observability | I–A | Planned | Operating AI in production: tracing, metrics, responsible logging, online evaluation, versioning and staged release, drift, alerting, and turning failures into tests. F15 |
+| T5-16 | Model Selection, Cost and Performance Optimization | B–A | Planned | Token management, pricing formulas and cost per task, trimming and caching, matching models to tasks by measurement, routing and cascades, latency and cost at scale. F16 |
 
 ## Track 6: AI Architecture and Engineering
 
@@ -129,7 +136,10 @@ to that course (or replaced with a link to it).
 | Machine Learning (T4-02) | Classical algorithms and model development | Neural architectures |
 | Deep Neural Networks (T4-04) | Neural architectures, training, optimization, evaluation | Classical algorithms |
 | NLP (T4-05) | Language processing techniques and applications | Using foundation models in applications (LLMs) |
-| LLM course (T5-02) | Foundation models, inference, prompting basics, application integration | Retrieval (RAG), tool protocols (MCP), agents |
+| LLM course (T5-02) | How LLMs work: tokens, embeddings, attention, training, inference, context, model families | Building applications (T5-14), prompting in depth (T5-03), retrieval (T5-04), tool protocols (T5-05), agents (T5-06) |
+| LLM Application Engineering (T5-14) | Calling models, streaming, errors, validation, fallbacks, provider portability, application patterns, testing | How models work (T5-02), prompt design (T5-03), backend service patterns (Track 9, B) |
+| Prompt Engineering (T5-03) | Designing, testing and versioning prompts; structured output and fixed prompt chains; portability across models; system prompts | Model internals and API mechanics (T5-02), retrieval (T5-04), agent loops (T5-06), assembling context for a whole application (T5-10), token counting, cost and model choice (T5-16), evaluation methods in depth (T5-08), LLM security in depth (T5-09) |
+| Context Engineering (T5-10) | What an application puts in the context window and how it is assembled, ranked, remembered, compacted and kept apart across agents | Writing and testing a single prompt (T5-03), the retrieval machinery (T5-04), the agent loop (T5-06) and the runtime (T5-07) |
 | RAG (T5-04) | Grounding responses in external knowledge | Model internals, agent loops |
 | MCP (T5-05) | Standardized context and tool integration | Agent planning and orchestration |
 | AI Agent Development (T5-06) | Autonomous or semi-autonomous workflows with tools and decisions | The runtime that executes them (harness) |
@@ -161,15 +171,13 @@ re-teaching it, and the survey keeps its lessons. Examples that exist today:
 | Names | One course |
 | --- | --- |
 | LLM Fundamentals, LLM Engineering, Large Language Models | T5-02 |
+| Context Engineering, Context Management | T5-10 (the prompt-side parts, such as the context budget, are in T5-03 Module 10) |
+| Token Management, Token Economics, Model Selection, LLM Cost | T5-16 |
 | Python Programming, Complete Python Programming | T1-03 |
 | Software Architecture, Software Architecture Fundamentals, 60 Days of Software Architecture | T3-01 |
 | Distributed Systems (in a learning path) | T3-08 when it means design, T2-08 when it means building. Each path says which |
 
-**AI Application Development.** The publishing sequence lists it next to LLM Fundamentals. The catalogue has
-no separate course for it, because "application integration" is part of what the LLM course owns. T5-02 is
-therefore written in two parts: part one is the fundamentals (models, tokens, context, inference), part two is
-building applications on them (API use, structured output, streaming, errors, cost). Whether the two parts
-publish as one course or two is an open decision in [PUBLISHING_ROADMAP.md](PUBLISHING_ROADMAP.md).
+**AI Application Development.** The publishing sequence lists it next to LLM Fundamentals. It is its own course, T5-14 LLM Application Engineering, so that T5-02 stays about how models work and T5-14 about building applications on them.
 
 ## Adding a course or a track
 

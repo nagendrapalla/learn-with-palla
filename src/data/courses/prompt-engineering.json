@@ -1,0 +1,1478 @@
+{
+  "start": {
+    "id": "start",
+    "title": "Start here",
+    "items": [
+      {
+        "id": "setup",
+        "kind": "setup",
+        "number": 0,
+        "title": "Set up to practise prompting",
+        "topic": "What you need: a chat assistant, and Python for the code modules",
+        "published": false
+      }
+    ]
+  },
+  "levels": [
+    {
+      "id": "beginner",
+      "name": "Level 1: Beginner Prompt Engineering",
+      "short": "Beginner",
+      "objective": "Get useful, checked results from a model on day one, and understand why wording changes the answer.",
+      "completion": [
+        "Explain in plain words how a model reads a prompt and why answers vary",
+        "Write a clear prompt with a task, context and a format",
+        "Use examples to fix the shape of an answer",
+        "Recognise tokens as both a limit and a cost",
+        "Check an answer for mistakes before trusting it",
+        "Keep a small library of prompts that work"
+      ],
+      "modules": [
+        {
+          "id": "m01",
+          "number": 1,
+          "title": "How a model reads and answers",
+          "summary": "What a prompt is, tokens and the context window, why answers vary, and what models do well and badly.",
+          "topicCount": 6,
+          "projectCount": 0,
+          "plannedLessons": 6,
+          "items": [
+            {
+              "id": "m01-overview",
+              "kind": "overview",
+              "title": "Module 1: How a model reads and answers",
+              "topic": "What a prompt is, tokens and the context window, why answers vary, and what models do well and badly.",
+              "published": false
+            },
+            {
+              "id": "m01-what-a-prompt-is-and-what-a-model-does-w",
+              "kind": "lesson",
+              "number": 1,
+              "title": "What a prompt is and what a model does with it",
+              "topic": "Text in, text out, and the idea of a next-token guess",
+              "published": false
+            },
+            {
+              "id": "m01-tokens-and-the-context-window",
+              "kind": "lesson",
+              "number": 2,
+              "title": "Tokens and the context window",
+              "topic": "Why length is counted in tokens, and what the window holds",
+              "published": false
+            },
+            {
+              "id": "m01-tokens-are-also-the-bill",
+              "kind": "lesson",
+              "number": 3,
+              "title": "Tokens are also the bill",
+              "topic": "A first look at why input and output tokens cost money and time",
+              "published": false
+            },
+            {
+              "id": "m01-why-the-same-prompt-gives-different-answ",
+              "kind": "lesson",
+              "number": 4,
+              "title": "Why the same prompt gives different answers",
+              "topic": "Sampling and temperature in plain words",
+              "published": false
+            },
+            {
+              "id": "m01-what-models-do-well-and-where-they-fail",
+              "kind": "lesson",
+              "number": 5,
+              "title": "What models do well, and where they fail",
+              "topic": "Strengths, weak spots and confident mistakes",
+              "published": false
+            },
+            {
+              "id": "m01-the-prompt-answer-improve-loop",
+              "kind": "lesson",
+              "number": 6,
+              "title": "The prompt-answer-improve loop",
+              "topic": "How you will work through the whole course",
+              "published": false
+            },
+            {
+              "id": "m01-review",
+              "kind": "review",
+              "title": "Module 1 review",
+              "topic": "Check what you learned in Module 1",
+              "published": false
+            },
+            {
+              "id": "m01-interview",
+              "kind": "interview",
+              "title": "Module 1 interview questions",
+              "topic": "Interview questions on how a model reads and answers",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m02",
+          "number": 2,
+          "title": "Your first good prompts",
+          "summary": "Say what you want, give the context the model cannot guess, name the audience and ask for a format.",
+          "topicCount": 5,
+          "projectCount": 0,
+          "plannedLessons": 5,
+          "items": [
+            {
+              "id": "m02-overview",
+              "kind": "overview",
+              "title": "Module 2: Your first good prompts",
+              "topic": "Say what you want, give the context the model cannot guess, name the audience and ask for a format.",
+              "published": false
+            },
+            {
+              "id": "m02-say-what-you-want-the-task",
+              "kind": "lesson",
+              "number": 7,
+              "title": "Say what you want: the task",
+              "topic": "One clear task instead of a hope",
+              "published": false
+            },
+            {
+              "id": "m02-give-the-context-the-model-cannot-guess",
+              "kind": "lesson",
+              "number": 8,
+              "title": "Give the context the model cannot guess",
+              "topic": "Background, facts and purpose",
+              "published": false
+            },
+            {
+              "id": "m02-say-who-the-answer-is-for",
+              "kind": "lesson",
+              "number": 9,
+              "title": "Say who the answer is for",
+              "topic": "Audience, level and tone",
+              "published": false
+            },
+            {
+              "id": "m02-ask-for-the-format-you-need",
+              "kind": "lesson",
+              "number": 10,
+              "title": "Ask for the format you need",
+              "topic": "Lists, tables, length and structure",
+              "published": false
+            },
+            {
+              "id": "m02-improve-and-retry-a-worked-example",
+              "kind": "lesson",
+              "number": 11,
+              "title": "Improve and retry: a worked example",
+              "topic": "Three rounds from a weak prompt to a good one",
+              "published": false
+            },
+            {
+              "id": "m02-review",
+              "kind": "review",
+              "title": "Module 2 review",
+              "topic": "Check what you learned in Module 2",
+              "published": false
+            },
+            {
+              "id": "m02-interview",
+              "kind": "interview",
+              "title": "Module 2 interview questions",
+              "topic": "Interview questions on your first good prompts",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m03",
+          "number": 3,
+          "title": "Instructions that work",
+          "summary": "Be specific, set constraints, say what to do, separate instructions from material, and avoid common mistakes.",
+          "topicCount": 5,
+          "projectCount": 0,
+          "plannedLessons": 5,
+          "items": [
+            {
+              "id": "m03-overview",
+              "kind": "overview",
+              "title": "Module 3: Instructions that work",
+              "topic": "Be specific, set constraints, say what to do, separate instructions from material, and avoid common mistakes.",
+              "published": false
+            },
+            {
+              "id": "m03-specific-beats-vague",
+              "kind": "lesson",
+              "number": 12,
+              "title": "Specific beats vague",
+              "topic": "Replacing wishes with checkable requests",
+              "published": false
+            },
+            {
+              "id": "m03-constraints-length-tone-and-scope",
+              "kind": "lesson",
+              "number": 13,
+              "title": "Constraints: length, tone and scope",
+              "topic": "Limits that shape an answer",
+              "published": false
+            },
+            {
+              "id": "m03-say-what-to-do-not-only-what-to-avoid",
+              "kind": "lesson",
+              "number": 14,
+              "title": "Say what to do, not only what to avoid",
+              "topic": "Positive instructions and why they work better",
+              "published": false
+            },
+            {
+              "id": "m03-separate-instructions-from-material",
+              "kind": "lesson",
+              "number": 15,
+              "title": "Separate instructions from material",
+              "topic": "Delimiters and labelled sections",
+              "published": false
+            },
+            {
+              "id": "m03-common-instruction-mistakes",
+              "kind": "lesson",
+              "number": 16,
+              "title": "Common instruction mistakes",
+              "topic": "Conflicts, overload and hidden assumptions",
+              "published": false
+            },
+            {
+              "id": "m03-review",
+              "kind": "review",
+              "title": "Module 3 review",
+              "topic": "Check what you learned in Module 3",
+              "published": false
+            },
+            {
+              "id": "m03-interview",
+              "kind": "interview",
+              "title": "Module 3 interview questions",
+              "topic": "Interview questions on instructions that work",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m04",
+          "number": 4,
+          "title": "Teaching by example",
+          "summary": "Zero, one and few examples, choosing them well, fixing a format with them, and when they hurt.",
+          "topicCount": 4,
+          "projectCount": 0,
+          "plannedLessons": 4,
+          "items": [
+            {
+              "id": "m04-overview",
+              "kind": "overview",
+              "title": "Module 4: Teaching by example",
+              "topic": "Zero, one and few examples, choosing them well, fixing a format with them, and when they hurt.",
+              "published": false
+            },
+            {
+              "id": "m04-zero-one-and-few-examples",
+              "kind": "lesson",
+              "number": 17,
+              "title": "Zero, one and few examples",
+              "topic": "What each gives you",
+              "published": false
+            },
+            {
+              "id": "m04-choosing-good-examples",
+              "kind": "lesson",
+              "number": 18,
+              "title": "Choosing good examples",
+              "topic": "Variety, correctness and coverage",
+              "published": false
+            },
+            {
+              "id": "m04-examples-that-fix-a-format",
+              "kind": "lesson",
+              "number": 19,
+              "title": "Examples that fix a format",
+              "topic": "Showing the exact shape of an answer",
+              "published": false
+            },
+            {
+              "id": "m04-when-examples-hurt",
+              "kind": "lesson",
+              "number": 20,
+              "title": "When examples hurt",
+              "topic": "Copying, bias and wasted tokens",
+              "published": false
+            },
+            {
+              "id": "m04-review",
+              "kind": "review",
+              "title": "Module 4 review",
+              "topic": "Check what you learned in Module 4",
+              "published": false
+            },
+            {
+              "id": "m04-interview",
+              "kind": "interview",
+              "title": "Module 4 interview questions",
+              "topic": "Interview questions on teaching by example",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m05",
+          "number": 5,
+          "title": "Everyday work with prompts",
+          "summary": "Writing, summarizing, extracting, comparing, learning and translating, and checking every answer.",
+          "topicCount": 7,
+          "projectCount": 0,
+          "plannedLessons": 7,
+          "items": [
+            {
+              "id": "m05-overview",
+              "kind": "overview",
+              "title": "Module 5: Everyday work with prompts",
+              "topic": "Writing, summarizing, extracting, comparing, learning and translating, and checking every answer.",
+              "published": false
+            },
+            {
+              "id": "m05-writing-and-rewriting",
+              "kind": "lesson",
+              "number": 21,
+              "title": "Writing and rewriting",
+              "topic": "Drafts, edits and keeping your own voice",
+              "published": false
+            },
+            {
+              "id": "m05-summarizing-without-losing-the-point",
+              "kind": "lesson",
+              "number": 22,
+              "title": "Summarizing without losing the point",
+              "topic": "Length, audience and what to keep",
+              "published": false
+            },
+            {
+              "id": "m05-extracting-facts-and-tables",
+              "kind": "lesson",
+              "number": 23,
+              "title": "Extracting facts and tables",
+              "topic": "Turning text into rows",
+              "published": false
+            },
+            {
+              "id": "m05-brainstorming-and-comparing-options",
+              "kind": "lesson",
+              "number": 24,
+              "title": "Brainstorming and comparing options",
+              "topic": "Using a model to widen and weigh choices",
+              "published": false
+            },
+            {
+              "id": "m05-learning-and-tutoring-prompts",
+              "kind": "lesson",
+              "number": 25,
+              "title": "Learning and tutoring prompts",
+              "topic": "Explain, quiz and check understanding",
+              "published": false
+            },
+            {
+              "id": "m05-translating-and-explaining",
+              "kind": "lesson",
+              "number": 26,
+              "title": "Translating and explaining",
+              "topic": "Language, level and context",
+              "published": false
+            },
+            {
+              "id": "m05-checking-answers-hallucinations-and-veri",
+              "kind": "lesson",
+              "number": 27,
+              "title": "Checking answers: hallucinations and verification",
+              "topic": "When to distrust an answer and how to confirm it",
+              "published": false
+            },
+            {
+              "id": "m05-review",
+              "kind": "review",
+              "title": "Module 5 review",
+              "topic": "Check what you learned in Module 5",
+              "published": false
+            },
+            {
+              "id": "m05-interview",
+              "kind": "interview",
+              "title": "Module 5 interview questions",
+              "topic": "Interview questions on everyday work with prompts",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m06",
+          "number": 6,
+          "title": "Beginner projects",
+          "summary": "Three small projects: a prompt library, a meeting-notes prompt and a study helper.",
+          "topicCount": 0,
+          "projectCount": 3,
+          "plannedLessons": 0,
+          "items": [
+            {
+              "id": "m06-overview",
+              "kind": "overview",
+              "title": "Module 6: Beginner projects",
+              "topic": "Three small projects: a prompt library, a meeting-notes prompt and a study helper.",
+              "published": false
+            },
+            {
+              "id": "m06-personal-prompt-library",
+              "kind": "project",
+              "number": 87,
+              "title": "Project 1: Personal prompt library",
+              "topic": "Personal prompt library",
+              "published": false
+            },
+            {
+              "id": "m06-meeting-notes-to-action-items",
+              "kind": "project",
+              "number": 88,
+              "title": "Project 2: Meeting notes to action items",
+              "topic": "Meeting notes to action items",
+              "published": false
+            },
+            {
+              "id": "m06-study-helper",
+              "kind": "project",
+              "number": 89,
+              "title": "Project 3: Study helper",
+              "topic": "Study helper",
+              "published": false
+            },
+            {
+              "id": "m06-review",
+              "kind": "review",
+              "title": "Module 6 review",
+              "topic": "Check what you learned in Module 6",
+              "published": false
+            },
+            {
+              "id": "m06-interview",
+              "kind": "interview",
+              "title": "Module 6 interview questions",
+              "topic": "Interview questions on beginner projects",
+              "published": false
+            }
+          ],
+          "projects": [
+            "Personal prompt library",
+            "Meeting notes to action items",
+            "Study helper"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "intermediate",
+      "name": "Level 2: Intermediate Prompt Engineering",
+      "short": "Intermediate",
+      "objective": "Make answers reliable: reasoning, structure, patterns, long inputs, chains, tools and multimodal input.",
+      "completion": [
+        "Get the same shape of answer every time",
+        "Choose between reasoning, examples and structure for a task",
+        "Get output that a program can parse and validate",
+        "Split a task into steps with a prompt chain",
+        "Give a model long input within a token budget",
+        "Describe tools so a model uses them well"
+      ],
+      "modules": [
+        {
+          "id": "m07",
+          "number": 7,
+          "title": "Reasoning and decomposition",
+          "summary": "Break a task into parts, ask for steps and for a check, and know when reasoning helps.",
+          "topicCount": 5,
+          "projectCount": 0,
+          "plannedLessons": 5,
+          "items": [
+            {
+              "id": "m07-overview",
+              "kind": "overview",
+              "title": "Module 7: Reasoning and decomposition",
+              "topic": "Break a task into parts, ask for steps and for a check, and know when reasoning helps.",
+              "published": false
+            },
+            {
+              "id": "m07-break-a-task-into-parts",
+              "kind": "lesson",
+              "number": 28,
+              "title": "Break a task into parts",
+              "topic": "Decomposition before prompting",
+              "published": false
+            },
+            {
+              "id": "m07-asking-for-steps-and-for-a-check",
+              "kind": "lesson",
+              "number": 29,
+              "title": "Asking for steps and for a check",
+              "topic": "Making the working visible",
+              "published": false
+            },
+            {
+              "id": "m07-when-step-by-step-helps-and-when-it-does",
+              "kind": "lesson",
+              "number": 30,
+              "title": "When step-by-step helps and when it does not",
+              "topic": "Cost and benefit of reasoning",
+              "published": false
+            },
+            {
+              "id": "m07-reasoning-models-and-standard-models",
+              "kind": "lesson",
+              "number": 31,
+              "title": "Reasoning models and standard models",
+              "topic": "What changes in how you prompt",
+              "published": false
+            },
+            {
+              "id": "m07-self-checking-and-second-pass-review",
+              "kind": "lesson",
+              "number": 32,
+              "title": "Self-checking and second-pass review",
+              "topic": "Having the model look again",
+              "published": false
+            },
+            {
+              "id": "m07-review",
+              "kind": "review",
+              "title": "Module 7 review",
+              "topic": "Check what you learned in Module 7",
+              "published": false
+            },
+            {
+              "id": "m07-interview",
+              "kind": "interview",
+              "title": "Module 7 interview questions",
+              "topic": "Interview questions on reasoning and decomposition",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m08",
+          "number": 8,
+          "title": "Structured output",
+          "summary": "JSON that parses, schemas, tags, built-in structured output, and validate-and-retry in Python.",
+          "topicCount": 6,
+          "projectCount": 0,
+          "plannedLessons": 6,
+          "items": [
+            {
+              "id": "m08-overview",
+              "kind": "overview",
+              "title": "Module 8: Structured output",
+              "topic": "JSON that parses, schemas, tags, built-in structured output, and validate-and-retry in Python.",
+              "published": false
+            },
+            {
+              "id": "m08-why-structure-matters",
+              "kind": "lesson",
+              "number": 33,
+              "title": "Why structure matters",
+              "topic": "From prose to something a program can use",
+              "published": false
+            },
+            {
+              "id": "m08-json-that-parses",
+              "kind": "lesson",
+              "number": 34,
+              "title": "JSON that parses",
+              "topic": "Asking for it and what goes wrong",
+              "published": false
+            },
+            {
+              "id": "m08-schemas-and-field-descriptions",
+              "kind": "lesson",
+              "number": 35,
+              "title": "Schemas and field descriptions",
+              "topic": "Telling the model what each field means",
+              "published": false
+            },
+            {
+              "id": "m08-tags-and-markdown-as-structure",
+              "kind": "lesson",
+              "number": 36,
+              "title": "Tags and markdown as structure",
+              "topic": "Lighter ways to mark parts",
+              "published": false
+            },
+            {
+              "id": "m08-built-in-structured-output-features",
+              "kind": "lesson",
+              "number": 37,
+              "title": "Built-in structured-output features",
+              "topic": "What providers offer and how to stay portable",
+              "published": false
+            },
+            {
+              "id": "m08-validate-and-retry-in-code",
+              "kind": "lesson",
+              "number": 38,
+              "title": "Validate and retry in code",
+              "topic": "A Python loop with a stand-in model",
+              "published": false
+            },
+            {
+              "id": "m08-review",
+              "kind": "review",
+              "title": "Module 8 review",
+              "topic": "Check what you learned in Module 8",
+              "published": false
+            },
+            {
+              "id": "m08-interview",
+              "kind": "interview",
+              "title": "Module 8 interview questions",
+              "topic": "Interview questions on structured output",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m09",
+          "number": 9,
+          "title": "Prompt patterns",
+          "summary": "Reusable shapes: templates, roles, rubrics, critique and revise, step-back, and how to choose.",
+          "topicCount": 6,
+          "projectCount": 0,
+          "plannedLessons": 6,
+          "items": [
+            {
+              "id": "m09-overview",
+              "kind": "overview",
+              "title": "Module 9: Prompt patterns",
+              "topic": "Reusable shapes: templates, roles, rubrics, critique and revise, step-back, and how to choose.",
+              "published": false
+            },
+            {
+              "id": "m09-the-template-with-slots",
+              "kind": "lesson",
+              "number": 39,
+              "title": "The template with slots",
+              "topic": "Fixed wording with variable parts",
+              "published": false
+            },
+            {
+              "id": "m09-role-and-audience",
+              "kind": "lesson",
+              "number": 40,
+              "title": "Role and audience",
+              "topic": "When a role helps and when it is decoration",
+              "published": false
+            },
+            {
+              "id": "m09-classify-with-a-rubric",
+              "kind": "lesson",
+              "number": 41,
+              "title": "Classify with a rubric",
+              "topic": "Labels, definitions and edge cases",
+              "published": false
+            },
+            {
+              "id": "m09-critique-then-revise",
+              "kind": "lesson",
+              "number": 42,
+              "title": "Critique, then revise",
+              "topic": "Two passes for better drafts",
+              "published": false
+            },
+            {
+              "id": "m09-step-back-and-ask-first",
+              "kind": "lesson",
+              "number": 43,
+              "title": "Step back and ask first",
+              "topic": "Clarifying questions before answering",
+              "published": false
+            },
+            {
+              "id": "m09-choosing-a-pattern",
+              "kind": "lesson",
+              "number": 44,
+              "title": "Choosing a pattern",
+              "topic": "A decision guide",
+              "published": false
+            },
+            {
+              "id": "m09-review",
+              "kind": "review",
+              "title": "Module 9 review",
+              "topic": "Check what you learned in Module 9",
+              "published": false
+            },
+            {
+              "id": "m09-interview",
+              "kind": "interview",
+              "title": "Module 9 interview questions",
+              "topic": "Interview questions on prompt patterns",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m10",
+          "number": 10,
+          "title": "Working with long and many inputs",
+          "summary": "Where to put what, quoting sources, summarizing in stages, conversation history and the context budget.",
+          "topicCount": 6,
+          "projectCount": 0,
+          "plannedLessons": 6,
+          "items": [
+            {
+              "id": "m10-overview",
+              "kind": "overview",
+              "title": "Module 10: Working with long and many inputs",
+              "topic": "Where to put what, quoting sources, summarizing in stages, conversation history and the context budget.",
+              "published": false
+            },
+            {
+              "id": "m10-long-documents-where-to-put-what",
+              "kind": "lesson",
+              "number": 45,
+              "title": "Long documents: where to put what",
+              "topic": "Order, position and labels",
+              "published": false
+            },
+            {
+              "id": "m10-quoting-and-citing-sources",
+              "kind": "lesson",
+              "number": 46,
+              "title": "Quoting and citing sources",
+              "topic": "Answers you can check",
+              "published": false
+            },
+            {
+              "id": "m10-summarizing-in-stages",
+              "kind": "lesson",
+              "number": 47,
+              "title": "Summarizing in stages",
+              "topic": "Map, then combine",
+              "published": false
+            },
+            {
+              "id": "m10-conversation-history-what-to-keep",
+              "kind": "lesson",
+              "number": 48,
+              "title": "Conversation history: what to keep",
+              "topic": "Trimming and summarizing a chat",
+              "published": false
+            },
+            {
+              "id": "m10-the-context-budget",
+              "kind": "lesson",
+              "number": 49,
+              "title": "The context budget",
+              "topic": "Planning tokens for input, history and answer",
+              "published": false
+            },
+            {
+              "id": "m10-from-prompts-to-context-engineering",
+              "kind": "lesson",
+              "number": 50,
+              "title": "From prompts to context engineering",
+              "topic": "What changes when an application assembles the whole context, and where the Context Engineering course picks up",
+              "published": false
+            },
+            {
+              "id": "m10-review",
+              "kind": "review",
+              "title": "Module 10 review",
+              "topic": "Check what you learned in Module 10",
+              "published": false
+            },
+            {
+              "id": "m10-interview",
+              "kind": "interview",
+              "title": "Module 10 interview questions",
+              "topic": "Interview questions on working with long and many inputs",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m11",
+          "number": 11,
+          "title": "Prompt chains",
+          "summary": "One step per prompt, passing results, routing, checks between steps, and failure handling.",
+          "topicCount": 5,
+          "projectCount": 0,
+          "plannedLessons": 5,
+          "items": [
+            {
+              "id": "m11-overview",
+              "kind": "overview",
+              "title": "Module 11: Prompt chains",
+              "topic": "One step per prompt, passing results, routing, checks between steps, and failure handling.",
+              "published": false
+            },
+            {
+              "id": "m11-one-step-per-prompt",
+              "kind": "lesson",
+              "number": 51,
+              "title": "One step per prompt",
+              "topic": "Why chains beat one huge prompt",
+              "published": false
+            },
+            {
+              "id": "m11-passing-results-between-steps",
+              "kind": "lesson",
+              "number": 52,
+              "title": "Passing results between steps",
+              "topic": "Clean hand-offs in Python",
+              "published": false
+            },
+            {
+              "id": "m11-routing-to-different-prompts",
+              "kind": "lesson",
+              "number": 53,
+              "title": "Routing to different prompts",
+              "topic": "A first step that decides the next",
+              "published": false
+            },
+            {
+              "id": "m11-checking-between-steps",
+              "kind": "lesson",
+              "number": 54,
+              "title": "Checking between steps",
+              "topic": "Catching errors early",
+              "published": false
+            },
+            {
+              "id": "m11-failure-handling-in-a-fixed-workflow",
+              "kind": "lesson",
+              "number": 55,
+              "title": "Failure handling in a fixed workflow",
+              "topic": "Retries, fallbacks and the line with agents",
+              "published": false
+            },
+            {
+              "id": "m11-review",
+              "kind": "review",
+              "title": "Module 11 review",
+              "topic": "Check what you learned in Module 11",
+              "published": false
+            },
+            {
+              "id": "m11-interview",
+              "kind": "interview",
+              "title": "Module 11 interview questions",
+              "topic": "Interview questions on prompt chains",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m12",
+          "number": 12,
+          "title": "Tools and multimodal inputs",
+          "summary": "Writing tool descriptions, when a model should call one, and prompting with images, documents and audio.",
+          "topicCount": 5,
+          "projectCount": 0,
+          "plannedLessons": 5,
+          "items": [
+            {
+              "id": "m12-overview",
+              "kind": "overview",
+              "title": "Module 12: Tools and multimodal inputs",
+              "topic": "Writing tool descriptions, when a model should call one, and prompting with images, documents and audio.",
+              "published": false
+            },
+            {
+              "id": "m12-writing-a-tool-description-a-model-uses",
+              "kind": "lesson",
+              "number": 56,
+              "title": "Writing a tool description a model uses well",
+              "topic": "Names, purpose and parameters",
+              "published": false
+            },
+            {
+              "id": "m12-when-a-model-should-and-should-not-call",
+              "kind": "lesson",
+              "number": 57,
+              "title": "When a model should and should not call a tool",
+              "topic": "Instructions about tool use",
+              "published": false
+            },
+            {
+              "id": "m12-prompting-with-images",
+              "kind": "lesson",
+              "number": 58,
+              "title": "Prompting with images",
+              "topic": "What to ask and what to expect",
+              "published": false
+            },
+            {
+              "id": "m12-prompting-with-documents-and-files",
+              "kind": "lesson",
+              "number": 59,
+              "title": "Prompting with documents and files",
+              "topic": "Layout, tables and scans",
+              "published": false
+            },
+            {
+              "id": "m12-prompting-with-audio-and-the-limits-of-e",
+              "kind": "lesson",
+              "number": 60,
+              "title": "Prompting with audio and the limits of each input",
+              "topic": "Transcripts, tone and what is lost",
+              "published": false
+            },
+            {
+              "id": "m12-review",
+              "kind": "review",
+              "title": "Module 12 review",
+              "topic": "Check what you learned in Module 12",
+              "published": false
+            },
+            {
+              "id": "m12-interview",
+              "kind": "interview",
+              "title": "Module 12 interview questions",
+              "topic": "Interview questions on tools and multimodal inputs",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m13",
+          "number": 13,
+          "title": "Intermediate projects",
+          "summary": "Four projects: a structured extractor, a cited document Q&A prompt, a three-step chain and a tool-using assistant prompt.",
+          "topicCount": 0,
+          "projectCount": 4,
+          "plannedLessons": 0,
+          "items": [
+            {
+              "id": "m13-overview",
+              "kind": "overview",
+              "title": "Module 13: Intermediate projects",
+              "topic": "Four projects: a structured extractor, a cited document Q&A prompt, a three-step chain and a tool-using assistant prompt.",
+              "published": false
+            },
+            {
+              "id": "m13-structured-extractor-with-validation",
+              "kind": "project",
+              "number": 90,
+              "title": "Project 1: Structured extractor with validation",
+              "topic": "Structured extractor with validation",
+              "published": false
+            },
+            {
+              "id": "m13-document-question-and-answer-with-citati",
+              "kind": "project",
+              "number": 91,
+              "title": "Project 2: Document question and answer with citations",
+              "topic": "Document question and answer with citations",
+              "published": false
+            },
+            {
+              "id": "m13-three-step-prompt-chain",
+              "kind": "project",
+              "number": 92,
+              "title": "Project 3: Three-step prompt chain",
+              "topic": "Three-step prompt chain",
+              "published": false
+            },
+            {
+              "id": "m13-tool-using-assistant-prompt",
+              "kind": "project",
+              "number": 93,
+              "title": "Project 4: Tool-using assistant prompt",
+              "topic": "Tool-using assistant prompt",
+              "published": false
+            },
+            {
+              "id": "m13-review",
+              "kind": "review",
+              "title": "Module 13 review",
+              "topic": "Check what you learned in Module 13",
+              "published": false
+            },
+            {
+              "id": "m13-interview",
+              "kind": "interview",
+              "title": "Module 13 interview questions",
+              "topic": "Interview questions on intermediate projects",
+              "published": false
+            }
+          ],
+          "projects": [
+            "Structured extractor with validation",
+            "Document question and answer with citations",
+            "Three-step prompt chain",
+            "Tool-using assistant prompt"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "advanced",
+      "name": "Level 3: Advanced Prompt Engineering",
+      "short": "Advanced",
+      "objective": "Engineer prompts as software: versioned, tested, portable across models and safe against hostile input.",
+      "completion": [
+        "Keep prompts in version control with tests",
+        "Build a test set and compare two prompt versions with evidence",
+        "Move a prompt to another model",
+        "Write prompts that survive hostile input",
+        "Write and debug a system prompt for a product"
+      ],
+      "modules": [
+        {
+          "id": "m14",
+          "number": 14,
+          "title": "Prompts as software",
+          "summary": "Templates, repositories, versioning, review, environments and a small prompt library in Python.",
+          "topicCount": 5,
+          "projectCount": 0,
+          "plannedLessons": 5,
+          "items": [
+            {
+              "id": "m14-overview",
+              "kind": "overview",
+              "title": "Module 14: Prompts as software",
+              "topic": "Templates, repositories, versioning, review, environments and a small prompt library in Python.",
+              "published": false
+            },
+            {
+              "id": "m14-templates-and-variables",
+              "kind": "lesson",
+              "number": 61,
+              "title": "Templates and variables",
+              "topic": "Prompts built from parts",
+              "published": false
+            },
+            {
+              "id": "m14-prompts-in-a-repository",
+              "kind": "lesson",
+              "number": 62,
+              "title": "Prompts in a repository",
+              "topic": "Files, not strings buried in code",
+              "published": false
+            },
+            {
+              "id": "m14-versioning-and-review",
+              "kind": "lesson",
+              "number": 63,
+              "title": "Versioning and review",
+              "topic": "Changes you can read and roll back",
+              "published": false
+            },
+            {
+              "id": "m14-environments-and-change-control",
+              "kind": "lesson",
+              "number": 64,
+              "title": "Environments and change control",
+              "topic": "Testing before users see it",
+              "published": false
+            },
+            {
+              "id": "m14-a-small-prompt-library-in-python",
+              "kind": "lesson",
+              "number": 65,
+              "title": "A small prompt library in Python",
+              "topic": "Loading, filling and versioning prompts",
+              "published": false
+            },
+            {
+              "id": "m14-review",
+              "kind": "review",
+              "title": "Module 14 review",
+              "topic": "Check what you learned in Module 14",
+              "published": false
+            },
+            {
+              "id": "m14-interview",
+              "kind": "interview",
+              "title": "Module 14 interview questions",
+              "topic": "Interview questions on prompts as software",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m15",
+          "number": 15,
+          "title": "Testing and improving prompts",
+          "summary": "Success criteria, a test set, checks and graders, comparing versions and the improvement loop.",
+          "topicCount": 6,
+          "projectCount": 0,
+          "plannedLessons": 6,
+          "items": [
+            {
+              "id": "m15-overview",
+              "kind": "overview",
+              "title": "Module 15: Testing and improving prompts",
+              "topic": "Success criteria, a test set, checks and graders, comparing versions and the improvement loop.",
+              "published": false
+            },
+            {
+              "id": "m15-success-criteria-first",
+              "kind": "lesson",
+              "number": 66,
+              "title": "Success criteria first",
+              "topic": "Deciding what good means",
+              "published": false
+            },
+            {
+              "id": "m15-building-a-test-set",
+              "kind": "lesson",
+              "number": 67,
+              "title": "Building a test set",
+              "topic": "Cases that cover the real work",
+              "published": false
+            },
+            {
+              "id": "m15-exact-rule-based-and-rubric-checks",
+              "kind": "lesson",
+              "number": 68,
+              "title": "Exact, rule-based and rubric checks",
+              "topic": "Grading without a human",
+              "published": false
+            },
+            {
+              "id": "m15-model-as-judge-and-its-limits",
+              "kind": "lesson",
+              "number": 69,
+              "title": "Model-as-judge and its limits",
+              "topic": "Using a model to grade, carefully",
+              "published": false
+            },
+            {
+              "id": "m15-comparing-versions-and-catching-regressi",
+              "kind": "lesson",
+              "number": 70,
+              "title": "Comparing versions and catching regressions",
+              "topic": "Evidence instead of opinion",
+              "published": false
+            },
+            {
+              "id": "m15-the-improvement-loop",
+              "kind": "lesson",
+              "number": 71,
+              "title": "The improvement loop",
+              "topic": "Change one thing, measure, keep or revert",
+              "published": false
+            },
+            {
+              "id": "m15-review",
+              "kind": "review",
+              "title": "Module 15 review",
+              "topic": "Check what you learned in Module 15",
+              "published": false
+            },
+            {
+              "id": "m15-interview",
+              "kind": "interview",
+              "title": "Module 15 interview questions",
+              "topic": "Interview questions on testing and improving prompts",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m16",
+          "number": 16,
+          "title": "Models, parameters and portability",
+          "summary": "Parameters in practice, differences between models and versions, migration, drift and vendor-neutral design.",
+          "topicCount": 5,
+          "projectCount": 0,
+          "plannedLessons": 5,
+          "items": [
+            {
+              "id": "m16-overview",
+              "kind": "overview",
+              "title": "Module 16: Models, parameters and portability",
+              "topic": "Parameters in practice, differences between models and versions, migration, drift and vendor-neutral design.",
+              "published": false
+            },
+            {
+              "id": "m16-temperature-and-other-parameters-in-prac",
+              "kind": "lesson",
+              "number": 72,
+              "title": "Temperature and other parameters in practice",
+              "topic": "What each knob does to results and cost",
+              "published": false
+            },
+            {
+              "id": "m16-differences-between-models-and-versions",
+              "kind": "lesson",
+              "number": 73,
+              "title": "Differences between models and versions",
+              "topic": "What changes when you switch",
+              "published": false
+            },
+            {
+              "id": "m16-moving-a-prompt-to-another-model",
+              "kind": "lesson",
+              "number": 74,
+              "title": "Moving a prompt to another model",
+              "topic": "A migration checklist",
+              "published": false
+            },
+            {
+              "id": "m16-prompt-drift-when-a-model-is-updated",
+              "kind": "lesson",
+              "number": 75,
+              "title": "Prompt drift when a model is updated",
+              "topic": "Detecting change you did not make",
+              "published": false
+            },
+            {
+              "id": "m16-vendor-neutral-prompt-design",
+              "kind": "lesson",
+              "number": 76,
+              "title": "Vendor-neutral prompt design",
+              "topic": "Keeping the provider behind one thin layer",
+              "published": false
+            },
+            {
+              "id": "m16-review",
+              "kind": "review",
+              "title": "Module 16 review",
+              "topic": "Check what you learned in Module 16",
+              "published": false
+            },
+            {
+              "id": "m16-interview",
+              "kind": "interview",
+              "title": "Module 16 interview questions",
+              "topic": "Interview questions on models, parameters and portability",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m17",
+          "number": 17,
+          "title": "Safe prompts",
+          "summary": "Untrusted input, injection, separating instructions from data, leaks, refusals and the limits of a prompt.",
+          "topicCount": 5,
+          "projectCount": 0,
+          "plannedLessons": 5,
+          "items": [
+            {
+              "id": "m17-overview",
+              "kind": "overview",
+              "title": "Module 17: Safe prompts",
+              "topic": "Untrusted input, injection, separating instructions from data, leaks, refusals and the limits of a prompt.",
+              "published": false
+            },
+            {
+              "id": "m17-untrusted-input-and-prompt-injection",
+              "kind": "lesson",
+              "number": 77,
+              "title": "Untrusted input and prompt injection",
+              "topic": "How hostile text reaches a prompt",
+              "published": false
+            },
+            {
+              "id": "m17-separating-instructions-from-data",
+              "kind": "lesson",
+              "number": 78,
+              "title": "Separating instructions from data",
+              "topic": "Structure that reduces the risk",
+              "published": false
+            },
+            {
+              "id": "m17-leaking-a-system-prompt",
+              "kind": "lesson",
+              "number": 79,
+              "title": "Leaking a system prompt",
+              "topic": "What can be extracted and what that means",
+              "published": false
+            },
+            {
+              "id": "m17-refusals-and-sensitive-topics",
+              "kind": "lesson",
+              "number": 80,
+              "title": "Refusals and sensitive topics",
+              "topic": "Designing for what the model should not do",
+              "published": false
+            },
+            {
+              "id": "m17-what-a-prompt-cannot-defend",
+              "kind": "lesson",
+              "number": 81,
+              "title": "What a prompt cannot defend",
+              "topic": "The limits, and who owns the rest",
+              "published": false
+            },
+            {
+              "id": "m17-review",
+              "kind": "review",
+              "title": "Module 17 review",
+              "topic": "Check what you learned in Module 17",
+              "published": false
+            },
+            {
+              "id": "m17-interview",
+              "kind": "interview",
+              "title": "Module 17 interview questions",
+              "topic": "Interview questions on safe prompts",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m18",
+          "number": 18,
+          "title": "System prompts and product prompting",
+          "summary": "What a system prompt is for, how to write one, tone, consistency, off-script users and debugging.",
+          "topicCount": 5,
+          "projectCount": 0,
+          "plannedLessons": 5,
+          "items": [
+            {
+              "id": "m18-overview",
+              "kind": "overview",
+              "title": "Module 18: System prompts and product prompting",
+              "topic": "What a system prompt is for, how to write one, tone, consistency, off-script users and debugging.",
+              "published": false
+            },
+            {
+              "id": "m18-what-a-system-prompt-is-for",
+              "kind": "lesson",
+              "number": 82,
+              "title": "What a system prompt is for",
+              "topic": "Role, rules and the product around it",
+              "published": false
+            },
+            {
+              "id": "m18-writing-one-role-rules-and-edge-cases",
+              "kind": "lesson",
+              "number": 83,
+              "title": "Writing one: role, rules and edge cases",
+              "topic": "A structure that scales",
+              "published": false
+            },
+            {
+              "id": "m18-tone-and-consistency-across-turns",
+              "kind": "lesson",
+              "number": 84,
+              "title": "Tone and consistency across turns",
+              "topic": "Keeping the voice steady",
+              "published": false
+            },
+            {
+              "id": "m18-the-user-who-goes-off-script",
+              "kind": "lesson",
+              "number": 85,
+              "title": "The user who goes off-script",
+              "topic": "Handling the unexpected",
+              "published": false
+            },
+            {
+              "id": "m18-reading-and-debugging-a-long-system-prom",
+              "kind": "lesson",
+              "number": 86,
+              "title": "Reading and debugging a long system prompt",
+              "topic": "Finding the instruction that causes the problem",
+              "published": false
+            },
+            {
+              "id": "m18-review",
+              "kind": "review",
+              "title": "Module 18 review",
+              "topic": "Check what you learned in Module 18",
+              "published": false
+            },
+            {
+              "id": "m18-interview",
+              "kind": "interview",
+              "title": "Module 18 interview questions",
+              "topic": "Interview questions on system prompts and product prompting",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m19",
+          "number": 19,
+          "title": "Advanced projects and capstone",
+          "summary": "Five projects, ending with a prompt suite for one product.",
+          "topicCount": 0,
+          "projectCount": 5,
+          "plannedLessons": 0,
+          "items": [
+            {
+              "id": "m19-overview",
+              "kind": "overview",
+              "title": "Module 19: Advanced projects and capstone",
+              "topic": "Five projects, ending with a prompt suite for one product.",
+              "published": false
+            },
+            {
+              "id": "m19-prompt-test-harness",
+              "kind": "project",
+              "number": 94,
+              "title": "Project 1: Prompt test harness",
+              "topic": "Prompt test harness",
+              "published": false
+            },
+            {
+              "id": "m19-a-b-prompt-comparison-report",
+              "kind": "project",
+              "number": 95,
+              "title": "Project 2: A/B prompt comparison report",
+              "topic": "A/B prompt comparison report",
+              "published": false
+            },
+            {
+              "id": "m19-injection-resistant-summarizer",
+              "kind": "project",
+              "number": 96,
+              "title": "Project 3: Injection-resistant summarizer",
+              "topic": "Injection-resistant summarizer",
+              "published": false
+            },
+            {
+              "id": "m19-system-prompt-for-a-support-assistant",
+              "kind": "project",
+              "number": 97,
+              "title": "Project 4: System prompt for a support assistant",
+              "topic": "System prompt for a support assistant",
+              "published": false
+            },
+            {
+              "id": "m19-capstone-a-prompt-suite-for-one-product",
+              "kind": "project",
+              "number": 98,
+              "title": "Project 5: Capstone: a prompt suite for one product",
+              "topic": "Capstone: a prompt suite for one product",
+              "published": false
+            },
+            {
+              "id": "m19-review",
+              "kind": "review",
+              "title": "Module 19 review",
+              "topic": "Check what you learned in Module 19",
+              "published": false
+            },
+            {
+              "id": "m19-interview",
+              "kind": "interview",
+              "title": "Module 19 interview questions",
+              "topic": "Interview questions on advanced projects and capstone",
+              "published": false
+            }
+          ],
+          "projects": [
+            "Prompt test harness",
+            "A/B prompt comparison report",
+            "Injection-resistant summarizer",
+            "System prompt for a support assistant",
+            "Capstone: a prompt suite for one product"
+          ]
+        }
+      ]
+    }
+  ],
+  "capstone": [
+    "A prompt suite for one product: several prompts, a test set, a regression report and a short design note"
+  ]
+}

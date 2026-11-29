@@ -72,15 +72,22 @@ Level 1 means Modules 1 to 10 of T1-03.
 
 | ID | Course | Mandatory | Recommended |
 | --- | --- | --- | --- |
-| T5-01 | Generative AI Fundamentals | none | Programming exposure |
-| T5-02 | LLMs | Programming in Python or another language | T5-01; T4-05 |
-| T5-03 | Prompt Engineering | none for part one; programming for the part on automated testing | T5-01 |
-| T5-04 | RAG | Programming in Python or another language, T5-02, foundation F-EMBED | T5-03 |
-| T5-05 | MCP | Programming fundamentals, LLM and tool-integration knowledge (T5-02) | T5-04 |
-| T5-06 | AI Agent Development | T5-02 (including tool use), programming | T5-03, T5-05 |
-| T5-07 | Agentic Harness Development | T5-06 (LLM fundamentals, tool execution, agent workflows), state management and evaluation basics | T5-08, T5-05, T3-01 |
-| T5-08 | AI Evaluation and Observability | T5-02 | T5-04 or T5-06 to have something to evaluate |
-| T5-09 | LLM Security and Guardrails | T5-02 | F-SEC; T5-06 |
+| T5-01 | Generative AI and LLM Fundamentals | none | Programming exposure |
+| T5-02 | Large Language Models | none for Levels 1 and 2 (school algebra); basic Python for Level 3 | T5-01; T4-05 |
+| T5-03 | Prompt Engineering | none for Levels 1 and 2 (except the Python in Modules 8 and 11); T1-03 Level 1 (Python basics) for Level 3 | T5-01 |
+| T5-04 | RAG and Knowledge Engineering | T5-02, T5-03 Levels 1 and 2, Python | T5-10 |
+| T5-05 | Tool Engineering, Function Calling and MCP | T5-03 Levels 1 and 2, Python and JSON | T5-10 |
+| T5-06 | AI Agents and Multi-Agent Systems | T5-03, T5-10, T5-05, T5-14, Python | T5-13, T5-04 |
+| T5-07 | Harness Engineering | T5-05, T5-06, T5-14, Python | T5-10, T5-08 |
+| T5-08 | Evaluation Engineering | T5-03 Levels 1 and 2, Python | T5-04 or T5-06 to have something to evaluate |
+| T5-09 | AI Security, Governance and Responsible AI | T5-03 Levels 1 and 2, T5-05 | F-SEC; T5-06, T5-07 |
+| T5-10 | Context Engineering | T5-02, T5-03 Levels 1 and 2, Python | T5-04 |
+| T5-11 | AI Workflow Orchestration | T5-03 (chains), T5-14, Python | T5-06 |
+| T5-12 | Multimodal AI | T5-01, T5-02, T5-03 Levels 1 and 2, Python | none |
+| T5-13 | Memory Engineering | T5-10, Python | T5-04 |
+| T5-14 | LLM Application Engineering | T5-02, T5-03 Levels 1 and 2, Python | T5-05 |
+| T5-15 | LLMOps and AI Observability | T5-14, T5-08, Python | T5-06, T5-09 |
+| T5-16 | Model Selection, Cost and Performance Optimization | T5-02, T5-03 Levels 1 and 2, Python | T5-08 |
 
 ## Track 6: AI Architecture and Engineering
 

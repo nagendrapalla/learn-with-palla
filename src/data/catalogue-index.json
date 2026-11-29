@@ -17,6 +17,12 @@
       "totalLessons": 143,
       "totalProjects": 26,
       "firstPath": "/java/what-java-is-and-why-so-many-systems-run-on-it"
+    },
+    "prompt-engineering": {
+      "publishedCount": 0,
+      "totalLessons": 86,
+      "totalProjects": 12,
+      "firstPath": "/prompt-engineering"
     }
   },
   "sharedTitles": [

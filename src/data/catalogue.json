@@ -13,7 +13,11 @@
       "seoDescription": "Learn to make better decisions about the systems you build, from architecture fundamentals to distributed systems. A free 60-day course.",
       "lede": "A practical path from the foundations to the decisions behind resilient, distributed systems.",
       "keywords": "software architecture, system design, domain-driven design, microservices, distributed systems",
-      "tags": ["Beginner friendly", "Story-led lessons", "Free"],
+      "tags": [
+        "Beginner friendly",
+        "Story-led lessons",
+        "Free"
+      ],
       "status": "live",
       "unit": "Day",
       "groupWord": "week",
@@ -36,7 +40,11 @@
       "seoDescription": "Learn Python from your first program to internals, concurrency and performance. A free course with short lessons and practice on your own computer.",
       "lede": "From your first program to internals, concurrency and performance, with a lot of practice on your own computer.",
       "keywords": "python, python programming, learn python, python course, python tutorial, python for beginners",
-      "tags": ["Beginner to advanced", "Learn by doing", "Free"],
+      "tags": [
+        "Beginner to advanced",
+        "Learn by doing",
+        "Free"
+      ],
       "status": "live",
       "setupCta": "Set up Python first",
       "runtimeCopy": {
@@ -59,7 +67,11 @@
       "seoDescription": "Learn Java from your first program to JVM internals, concurrency and version evolution. A free course with short lessons and practice on your own computer.",
       "lede": "From your first program to JVM internals, concurrency and Java 8 to 27 evolution, with a lot of practice on your own computer.",
       "keywords": "java, core java, learn java, java course, java tutorial, jvm internals, java concurrency",
-      "tags": ["Beginner to advanced", "Pure Core Java", "Free"],
+      "tags": [
+        "Beginner to advanced",
+        "Pure Core Java",
+        "Free"
+      ],
       "status": "live",
       "setupCta": "Set up Java first",
       "runtimeCopy": {
@@ -77,6 +89,33 @@
       "category": "Programming",
       "status": "announced",
       "description": "A new free course is on the way. Follow the newsletter to hear when it launches."
+    },
+    {
+      "slug": "prompt-engineering",
+      "path": "/prompt-engineering",
+      "number": "05",
+      "kind": "leveled",
+      "title": "Complete Prompt Engineering",
+      "shortTitle": "Prompt Engineering",
+      "category": "AI",
+      "author": "Nagendra Palla",
+      "description": "Learn prompt engineering from your first prompt to tested, versioned, portable and safe prompts for real products. Free, with short lessons and Python practice.",
+      "seoDescription": "Learn prompt engineering from zero to advanced: reliable prompts, structured output, chains, testing and safe prompts. A free, vendor-neutral course.",
+      "lede": "From your first prompt to tested, versioned and safe prompts for real products.",
+      "keywords": "prompt engineering, prompt engineering course, llm prompts, structured output, prompt testing, system prompts",
+      "tags": [
+        "Beginner to advanced",
+        "Vendor-neutral",
+        "Free"
+      ],
+      "status": "soon",
+      "setupCta": "Set up to practise first",
+      "runtimeCopy": {
+        "runDetail": "Nothing runs on this site. You practise in any chat assistant, and run the Python examples on your own computer.",
+        "versionQuestion": "Which model is it written for?",
+        "versionAnswer": "None in particular. The lessons teach ideas that hold across models. Every recorded answer names the model and version that produced it, and anything specific to one provider is in its own short lesson.",
+        "readyNote": "Level 1 opens first. Later levels open as they are finished."
+      }
     }
   ]
 }
