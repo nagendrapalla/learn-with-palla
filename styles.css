@@ -840,7 +840,8 @@ a.tile:hover .tile-status:not(.is-done) { color: var(--accent); }
 .lp-route-card li a:hover b { color: var(--amber-soft); }
 .lp-route-card em { margin-left: auto; padding: 2px 9px; border-radius: 99px; background: rgba(61, 214, 140, 0.18); color: #3DD68C; font: 600 0.68rem var(--font-mono); font-style: normal; letter-spacing: 0.06em; text-transform: uppercase; }
 
-.lp-stats-wrap { position: relative; z-index: 2; margin-top: -44px; }
+/* The stats card overlaps the hero; the part of the strip below the hero takes the colour of the section that follows, so no white band shows. */
+.lp-stats-wrap { position: relative; z-index: 2; margin-top: -44px; padding-bottom: 44px; background: linear-gradient(to bottom, transparent 44px, var(--bg-soft) 44px); }
 .lp-stats { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); margin: 0; padding: 0; list-style: none; border: 1px solid var(--line); border-radius: 16px; background: var(--surface); box-shadow: var(--shadow-md); }
 .lp-stats li { display: grid; gap: 2px; padding: 22px 24px; border-left: 1px solid var(--line); }
 .lp-stats li:first-child { border-left: 0; }
@@ -956,3 +957,4 @@ a.tile:hover .tile-status:not(.is-done) { color: var(--accent); }
   .lp-learn-grid { grid-template-columns: minmax(0, 1fr); }
 }
 :root[data-theme="dark"] .lp-projects li:nth-child(even) { border-top-color: #6B7C93; }
+.courses-note { margin-top: 32px; }

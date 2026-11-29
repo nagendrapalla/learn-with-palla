@@ -2,7 +2,6 @@ import { Link } from "react-router-dom";
 import { useEffect, useState } from "react";
 import { useLocation } from "react-router-dom";
 import { Icon } from "../components/Icons.jsx";
-import { newsletterUrl } from "../lib/curriculum.js";
 import { aboutSeo } from "../lib/seo.js";
 import { useSeo } from "../lib/useSeo.js";
 
@@ -56,7 +55,7 @@ export default function About() {
             <span className="kicker kicker-light">About me</span>
             <h1>Hi, I'm Nagendra Palla.</h1>
             <p>
-              I write the courses on Learn With Palla, from a first program to production AI systems.
+              I write every course on Learn With Palla.
               My aim is simple: get you job-ready as a data analyst, in plain words, with practice you can run yourself.
             </p>
             <div className="hero-actions">
@@ -106,7 +105,6 @@ export default function About() {
             </p>
             <ul className="contact-list">
               <li><Icon name="mail" /><span>WhatsApp: <b>{WHATSAPP_NUMBER}</b></span></li>
-              <li><Icon name="book" /><span>Weekly software architecture notes: <a href={newsletterUrl} target="_blank" rel="noopener noreferrer">Architect's Notebook</a></span></li>
             </ul>
             <a className="btn btn-primary" href={WHATSAPP_LINK} target="_blank" rel="noopener noreferrer">
               Open WhatsApp <Icon name="external" />

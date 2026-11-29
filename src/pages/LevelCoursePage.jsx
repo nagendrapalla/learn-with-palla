@@ -2,7 +2,7 @@ import { Link } from "react-router-dom";
 import { Icon } from "../components/Icons.jsx";
 import { ProgressBar } from "../components/Course.jsx";
 import { ShareMenu } from "../components/Share.jsx";
-import { faqSets, lessonPath, newsletterUrl } from "../lib/curriculum.js";
+import { faqSets, lessonPath } from "../lib/curriculum.js";
 import { useProgress } from "../lib/progress.js";
 import { courseSeo } from "../lib/seo.js";
 import { useSeo } from "../lib/useSeo.js";
@@ -236,9 +236,7 @@ export default function LevelCoursePage({ course }) {
               </div>
             ) : null}
             <p className="lvl-note">{allOpen ? "Every module is open—start from setup or pick any module below." : hasOpenContent ? "More modules open one at a time, in order." : "Modules open one at a time, starting with setup and Module 1."}</p>
-            <a className="text-link" href={newsletterUrl} target="_blank" rel="noopener noreferrer">
-              {allOpen ? "Follow for new courses" : "Hear when the next one opens"} <Icon name="external" />
-            </a>
+            <Link className="text-link" to="/about#contact">Ask a question on WhatsApp</Link>
           </aside>
         </div>
       </section>
@@ -269,7 +267,7 @@ export default function LevelCoursePage({ course }) {
           <div className="band-head">
             <div>
               <span className="kicker">Your path</span>
-              <h2 id="path-heading">{({ 2: "Two", 3: "Three", 4: "Four", 5: "Five" }[levels.length] || levels.length)} {levels.length === 1 ? "level" : "levels"}, {faqSets[course.faqSet]?.levelsTail || "from first program to internals"}</h2>
+              <h2 id="path-heading">{({ 2: "Two", 3: "Three", 4: "Four", 5: "Five" }[levels.length] || levels.length)} {levels.length === 1 ? "level" : "levels"}, {course.levelsTail || faqSets[course.faqSet]?.levelsTail || "from first program to internals"}</h2>
             </div>
           </div>
           <ol className="lvl-path">

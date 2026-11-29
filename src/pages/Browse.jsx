@@ -60,7 +60,7 @@ export function Courses() {
           <div className="role-cards">
             {path.steps.map((course, index) => <StepCard course={course} step={index + 1} key={course.slug} />)}
           </div>
-          <p className="band-lede">Other roles are only plans for now. <Link to="/roles">See the roles</Link>.</p>
+          <p className="band-lede courses-note">Other roles are only plans for now. <Link to="/roles">See the roles</Link>.</p>
         </div>
       </section>
     </main>

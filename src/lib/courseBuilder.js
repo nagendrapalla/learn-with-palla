@@ -92,7 +92,9 @@ function buildLeveled(meta, data) {
     const items = (module.items || []).filter((item) => !item.hidden);
     if (items.length === (module.items || []).length) return module;
     const count = (kind) => items.filter((item) => item.kind === kind).length;
-    return { ...module, items, plannedLessons: count("lesson"), projectCount: count("project") };
+    // The projects named on the course page follow what is left too.
+    const projects = items.filter((item) => item.kind === "project").map((item) => item.topic || item.title);
+    return { ...module, items, plannedLessons: count("lesson"), projectCount: count("project"), projects };
   };
   const modules = shown.flatMap((level) =>
     level.modules.map(visible).map((module) => ({

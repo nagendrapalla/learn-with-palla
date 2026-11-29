@@ -39,7 +39,7 @@
       "kind": "leveled",
       "title": "Python for AI",
       "shortTitle": "Python for AI",
-      "category": "Programming",
+      "category": "Data Analytics",
       "author": "Nagendra Palla",
       "description": "Learn the Python a data analyst uses every day: variables, data structures, functions, files, and the libraries for cleaning and analysing data. About 80% hands-on practice on your own computer.",
       "seoDescription": "Learn Python for data analysis and AI: data structures, functions, files and the habits of an analyst. A free, hands-on course, about 80% practice.",
@@ -57,7 +57,8 @@
         "versionQuestion": "Which version of Python is it written for?",
         "versionAnswer": "Python 3.12 or newer, and most lessons also run on 3.11. When a lesson needs a newer version, its code carries a badge such as “Python 3.10+”.",
         "readyNote": "Ready? Every level is open, and Module 1 takes about an afternoon."
-      }
+      },
+      "levelsTail": "from your first script to analyst-ready code"
     },
     {
       "slug": "java",

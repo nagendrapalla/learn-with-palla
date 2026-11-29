@@ -1,6 +1,5 @@
 import { CookieSettingsLink } from "../components/Consent.jsx";
 import { Link } from "react-router-dom";
-import { newsletterUrl } from "../lib/curriculum.js";
 import { privacySeo } from "../lib/seo.js";
 import { useSeo } from "../lib/useSeo.js";
 
@@ -66,8 +65,7 @@ export default function Privacy() {
 
           <h2>Questions</h2>
           <p>
-            Ask the author, Nagendra Palla, through the{" "}
-            <a href={newsletterUrl} target="_blank" rel="noopener noreferrer">Architect's Notebook newsletter on LinkedIn</a>.
+            Ask the author, Nagendra Palla, on WhatsApp: see <Link to="/about#contact">the contact section of the About page</Link>.
             Back to <Link to="/">the home page</Link>.
           </p>
         </div>
