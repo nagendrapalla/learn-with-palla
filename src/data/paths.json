@@ -276,7 +276,45 @@
         "analyst-portfolio-and-job-prep"
       ],
       "role": "Data analyst",
-      "cover": "analytics-foundations"
+      "cover": "analytics-foundations",
+      "stages": [
+        {
+          "title": "Foundations",
+          "steps": [
+            "analytics-foundations",
+            "sql-for-data-analysts",
+            "python"
+          ]
+        },
+        {
+          "title": "Core tools",
+          "steps": [
+            "data-analysis-with-pandas",
+            "power-bi-and-storytelling"
+          ]
+        },
+        {
+          "title": "Specialise",
+          "steps": [
+            "advanced-analytics",
+            "domain-analytics"
+          ]
+        },
+        {
+          "title": "With AI",
+          "steps": [
+            "generative-ai-for-analysts",
+            "ai-powered-analytics",
+            "ai-agents-for-analysts"
+          ]
+        },
+        {
+          "title": "Get hired",
+          "steps": [
+            "analyst-portfolio-and-job-prep"
+          ]
+        }
+      ]
     },
     {
       "id": "data-scientist",

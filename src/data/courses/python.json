@@ -16,26 +16,24 @@
   "levels": [
     {
       "id": "beginner",
-      "name": "Level 1: Beginner Python",
+      "name": "Level 1: Python for data work",
       "short": "Beginner",
-      "objective": "Build strong Python fundamentals and enable learners to write Python programs independently.",
+      "objective": "Learn the Python an analyst uses to read, clean and summarise data: values, collections, functions, errors and files.",
       "completion": [
-        "Write Python programs independently",
-        "Understand Python syntax and data types",
-        "Use conditional statements and loops",
-        "Work with lists, tuples, sets and dictionaries",
-        "Create reusable functions",
-        "Handle exceptions",
-        "Organize code into modules",
-        "Read and write files",
-        "Build small standalone applications"
+        "Store and combine data in lists, tuples, sets and dictionaries",
+        "Use conditions and loops to process rows of data",
+        "Package repeated steps into functions",
+        "Handle bad input without crashing a script",
+        "Read and write CSV and JSON files",
+        "Organise code in modules and install libraries with pip",
+        "Build a small tool that reads a spreadsheet export and reports on it"
       ],
       "modules": [
         {
           "id": "m01",
           "number": 1,
           "title": "Introduction to Python",
-          "summary": "What Python is, how to install it and how a Python program runs, ending with your first program.",
+          "summary": "Why analysts use Python, how to install it, and how a script runs, ending with your first program.",
           "topicCount": 18,
           "projectCount": 0,
           "plannedLessons": 6,
@@ -44,7 +42,7 @@
               "id": "m01-overview",
               "kind": "overview",
               "title": "Module 1: Introduction to Python",
-              "topic": "What you will learn, in what order, and how to practise",
+              "topic": "Why analysts use Python, how to install it, and how a script runs, ending with your first program.",
               "published": true
             },
             {
@@ -115,7 +113,7 @@
           "id": "m02",
           "number": 2,
           "title": "Variables and Data Types",
-          "summary": "Variables, the built-in types, type conversion and what it means for an object to be mutable.",
+          "summary": "Numbers, text and booleans, converting between them, and which values can change: the building blocks of every dataset you will load.",
           "topicCount": 20,
           "projectCount": 0,
           "plannedLessons": 5,
@@ -124,7 +122,7 @@
               "id": "m02-overview",
               "kind": "overview",
               "title": "Module 2: Variables and Data Types",
-              "topic": "Names, the built-in types, conversion and mutability",
+              "topic": "Numbers, text and booleans, converting between them, and which values can change: the building blocks of every dataset you will load.",
               "published": true
             },
             {
@@ -187,7 +185,7 @@
           "id": "m03",
           "number": 3,
           "title": "Operators and Expressions",
-          "summary": "Every operator Python has, how expressions are evaluated and why order and short-circuiting matter.",
+          "summary": "Arithmetic, comparisons and logic for calculating metrics and flagging rows, and why evaluation order matters.",
           "topicCount": 13,
           "projectCount": 0,
           "plannedLessons": 4,
@@ -196,7 +194,7 @@
               "id": "m03-overview",
               "kind": "overview",
               "title": "Module 3: Operators and Expressions",
-              "topic": "Arithmetic, comparison, logic, bits and precedence",
+              "topic": "Arithmetic, comparisons and logic for calculating metrics and flagging rows, and why evaluation order matters.",
               "published": true
             },
             {
@@ -251,7 +249,7 @@
           "id": "m04",
           "number": 4,
           "title": "Conditional Statements and Loops",
-          "summary": "Making decisions and repeating work with if, match, for and while.",
+          "summary": "Choosing and repeating work with if, match, for and while: the way a script walks through rows of data.",
           "topicCount": 18,
           "projectCount": 0,
           "plannedLessons": 5,
@@ -260,7 +258,7 @@
               "id": "m04-overview",
               "kind": "overview",
               "title": "Module 4: Conditional Statements and Loops",
-              "topic": "Making decisions and repeating work",
+              "topic": "Choosing and repeating work with if, match, for and while: the way a script walks through rows of data.",
               "published": true
             },
             {
@@ -323,7 +321,7 @@
           "id": "m05",
           "number": 5,
           "title": "Python Data Structures",
-          "summary": "Strings, lists, tuples, sets and dictionaries, and how to choose between them.",
+          "summary": "Text, lists, tuples, sets and dictionaries: how to hold records, count things and look values up fast.",
           "topicCount": 41,
           "projectCount": 0,
           "plannedLessons": 11,
@@ -332,7 +330,7 @@
               "id": "m05-overview",
               "kind": "overview",
               "title": "Module 5: Python Data Structures",
-              "topic": "Strings, lists, tuples, sets and dictionaries",
+              "topic": "Text, lists, tuples, sets and dictionaries: how to hold records, count things and look values up fast.",
               "published": true
             },
             {
@@ -443,7 +441,7 @@
           "id": "m06",
           "number": 6,
           "title": "Functions Fundamentals",
-          "summary": "Defining and calling functions, arguments, return values and scope.",
+          "summary": "Turn a repeated step into a function with clear inputs and outputs, so analyses are easy to rerun.",
           "topicCount": 17,
           "projectCount": 0,
           "plannedLessons": 5,
@@ -452,7 +450,7 @@
               "id": "m06-overview",
               "kind": "overview",
               "title": "Module 6: Functions Fundamentals",
-              "topic": "Defining, calling and documenting your own functions",
+              "topic": "Turn a repeated step into a function with clear inputs and outputs, so analyses are easy to rerun.",
               "published": true
             },
             {
@@ -516,7 +514,7 @@
           "id": "m07",
           "number": 7,
           "title": "Exception Handling Basics",
-          "summary": "Reading errors and handling them with try, except, finally and your own exceptions.",
+          "summary": "Read an error, then handle bad or missing values without losing the whole run.",
           "topicCount": 14,
           "projectCount": 0,
           "plannedLessons": 4,
@@ -525,7 +523,7 @@
               "id": "m07-overview",
               "kind": "overview",
               "title": "Module 7: Exception Handling Basics",
-              "topic": "Reading errors, catching them and raising your own",
+              "topic": "Read an error, then handle bad or missing values without losing the whole run.",
               "published": true
             },
             {
@@ -580,7 +578,7 @@
           "id": "m08",
           "number": 8,
           "title": "Modules and Packages",
-          "summary": "Splitting code into modules and packages, installing libraries with pip and isolating projects with venv.",
+          "summary": "Split analysis code into modules and install libraries such as Pandas with pip, in an isolated environment.",
           "topicCount": 21,
           "projectCount": 0,
           "plannedLessons": 5,
@@ -589,7 +587,7 @@
               "id": "m08-overview",
               "kind": "overview",
               "title": "Module 8: Modules and Packages",
-              "topic": "Organising code across files, and using other people’s",
+              "topic": "Split analysis code into modules and install libraries such as Pandas with pip, in an isolated environment.",
               "published": true
             },
             {
@@ -652,7 +650,7 @@
           "id": "m09",
           "number": 9,
           "title": "File Handling",
-          "summary": "Reading and writing text, binary, CSV and JSON files, and working with folders.",
+          "summary": "Read and write text, CSV and JSON files and work with folders: where every analysis starts and ends.",
           "topicCount": 16,
           "projectCount": 0,
           "plannedLessons": 4,
@@ -661,7 +659,7 @@
               "id": "m09-overview",
               "kind": "overview",
               "title": "Module 9: File Handling",
-              "topic": "Reading, writing and organising files",
+              "topic": "Read and write text, CSV and JSON files and work with folders: where every analysis starts and ends.",
               "published": true
             },
             {
@@ -716,16 +714,16 @@
           "id": "m10",
           "number": 10,
           "title": "Beginner Python Projects",
-          "summary": "Eight small programs that combine everything in Level 1.",
+          "summary": "Small programs that read, clean and summarise data, using everything in Level 1.",
           "topicCount": 0,
-          "projectCount": 8,
+          "projectCount": 6,
           "plannedLessons": 0,
           "items": [
             {
               "id": "m10-overview",
               "kind": "overview",
               "title": "Module 10: Beginner Python Projects",
-              "topic": "Eight small programs that use everything in Level 1",
+              "topic": "Small programs that read, clean and summarise data, using everything in Level 1.",
               "published": true
             },
             {
@@ -761,7 +759,8 @@
               "number": 53,
               "title": "Project 4: a contact book that remembers",
               "topic": "Contact book application",
-              "published": true
+              "published": true,
+              "hidden": true
             },
             {
               "id": "m10-todo-list",
@@ -769,7 +768,8 @@
               "number": 54,
               "title": "Project 5: a to-do list that saves itself",
               "topic": "To-do list application",
-              "published": true
+              "published": true,
+              "hidden": true
             },
             {
               "id": "m10-expense-tracker",
@@ -797,6 +797,38 @@
               "hidden": true
             },
             {
+              "id": "m10-clean-sales-csv",
+              "kind": "project",
+              "number": 182,
+              "title": "Project 9: clean a messy sales CSV with the standard library",
+              "topic": "Clean a messy sales CSV",
+              "published": false
+            },
+            {
+              "id": "m10-survey-summary",
+              "kind": "project",
+              "number": 183,
+              "title": "Project 10: summarise survey results with the statistics module",
+              "topic": "Summarise survey results",
+              "published": false
+            },
+            {
+              "id": "m10-daily-kpi-report",
+              "kind": "project",
+              "number": 184,
+              "title": "Project 11: a daily KPI report built from a log file",
+              "topic": "A daily KPI report from a log file",
+              "published": false
+            },
+            {
+              "id": "m10-reconcile-exports",
+              "kind": "project",
+              "number": 185,
+              "title": "Project 12: reconcile two exports and list the mismatches",
+              "topic": "Reconcile two exports",
+              "published": false
+            },
+            {
               "id": "m10-interview",
               "kind": "interview",
               "title": "Module 10 interview questions: Beginner Python Projects",
@@ -819,26 +851,22 @@
     },
     {
       "id": "intermediate",
-      "name": "Level 2: Intermediate Python",
+      "name": "Level 2: The standard library and clean code",
       "short": "Intermediate",
-      "objective": "Develop professional Python programming skills, understand advanced language features and build maintainable applications.",
+      "objective": "Write shorter, safer analysis scripts and use the standard library for dates, numbers, statistics and text patterns, before you reach for Pandas.",
       "completion": [
-        "Build modular applications",
-        "Apply object-oriented programming",
-        "Implement decorators and generators",
-        "Understand iterators and lazy evaluation",
-        "Use Python's standard library effectively",
-        "Apply type hints",
-        "Write unit tests",
-        "Debug application issues",
-        "Develop maintainable Python applications"
+        "Write comprehensions and use Counter, defaultdict and namedtuple to summarise data",
+        "Copy data safely and avoid shared-data bugs",
+        "Work with dates, numbers, statistics, text patterns and files from the standard library",
+        "Debug a script and write tests that protect your results",
+        "Reuse small functions across analyses"
       ],
       "modules": [
         {
           "id": "m11",
           "number": 11,
           "title": "Advanced Functions",
-          "summary": "*args and **kwargs, scope rules, closures, higher-order functions and type hints.",
+          "summary": "Flexible arguments, scope, closures and higher-order functions, for reusable analysis helpers.",
           "topicCount": 23,
           "projectCount": 0,
           "plannedLessons": 6,
@@ -847,7 +875,7 @@
               "id": "m11-overview",
               "kind": "overview",
               "title": "Module 11: Advanced Functions",
-              "topic": "Flexible parameters, scope, closures and functions as values",
+              "topic": "Flexible arguments, scope, closures and higher-order functions, for reusable analysis helpers.",
               "published": true
             },
             {
@@ -1015,7 +1043,7 @@
           "id": "m13",
           "number": 13,
           "title": "Advanced Collections and Comprehensions",
-          "summary": "Comprehensions, copying and references, hashable objects and the collections module.",
+          "summary": "Comprehensions, safe copies and the collections module (Counter, defaultdict, namedtuple) for grouping and counting data.",
           "topicCount": 20,
           "projectCount": 0,
           "plannedLessons": 6,
@@ -1024,7 +1052,7 @@
               "id": "m13-overview",
               "kind": "overview",
               "title": "Module 13: Advanced Collections and Comprehensions",
-              "topic": "Comprehensions, unpacking, copying, hashing and the collections module",
+              "topic": "Comprehensions, safe copies and the collections module (Counter, defaultdict, namedtuple) for grouping and counting data.",
               "published": true
             },
             {
@@ -1371,7 +1399,7 @@
           "id": "m18",
           "number": 18,
           "title": "Python Standard Library",
-          "summary": "A guided tour of the standard library modules you will use every week.",
+          "summary": "Dates, numbers, statistics, text patterns and files: the standard-library modules an analyst uses before Pandas.",
           "topicCount": 25,
           "projectCount": 0,
           "plannedLessons": 6,
@@ -1380,7 +1408,7 @@
               "id": "m18-overview",
               "kind": "overview",
               "title": "Module 18: The Python Standard Library",
-              "topic": "A guided tour of the modules that you will use every week",
+              "topic": "Dates, numbers, statistics, text patterns and files: the standard-library modules an analyst uses before Pandas.",
               "published": true
             },
             {
@@ -1534,7 +1562,7 @@
           "id": "m20",
           "number": 20,
           "title": "Testing and Debugging",
-          "summary": "Debugging with pdb and logging, and testing with unittest, mocks and doctest.",
+          "summary": "Find why a script gives the wrong number, and write tests that keep your results trustworthy.",
           "topicCount": 19,
           "projectCount": 0,
           "plannedLessons": 5,
@@ -1543,7 +1571,7 @@
               "id": "m20-overview",
               "kind": "overview",
               "title": "Module 20: Testing and Debugging",
-              "topic": "Finding bugs, logging, unit tests, mocks, doctest and coverage",
+              "topic": "Find why a script gives the wrong number, and write tests that keep your results trustworthy.",
               "published": true
             },
             {

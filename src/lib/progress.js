@@ -103,15 +103,12 @@ export function setComplete(courseSlug, id, value) {
   const slot = slotOf(courseSlug);
   const has = slot.completed.includes(key);
   if (value === has) return;
-  if (value) announce(courseSlug, key);
-  syncer?.({ course: courseSlug, lesson: key, completed: value });
   write(withSlot(courseSlug, { completed: value ? [...slot.completed, key] : slot.completed.filter((item) => item !== key) }));
 }
 
 export function markVisited(courseSlug, id) {
   const key = String(id);
   if (slotOf(courseSlug).last === key && state.lastCourse === courseSlug) return;
-  syncer?.({ course: courseSlug, lesson: key, visited: true });
   write({ ...withSlot(courseSlug, { last: key }), lastCourse: courseSlug });
 }
 

@@ -21,6 +21,9 @@ Courses 1, 2 and 4 to 11 are roadmaps with no lessons written yet. Courses 1, 2,
 
 **No duplicate lessons.** `npm run catalogue` (and so `npm run build`) fails if two lessons or projects in the visible courses share a title or are near copies. Teach a concept once, where it is first needed; a later course applies it and links back instead of teaching it again.
 
+## Design
+Minimal: a white page, one ink colour, hairlines instead of boxes, and amber only as a small accent. There are no images or gradients. The home page, the Courses page, About and the course pages share a few pieces: the course list (`src/components/CourseList.jsx`), `page-head`, `section` and `split` blocks. The styles are in `styles.css`; its unused rules can be removed with a class-usage check, so do not leave dead styles behind.
+
 ## Hidden, not deleted
 Everything else (AI for Data Analysts as one course, SQL Fundamentals, Software Architecture, Java, JavaScript, and the other roadmap courses) is **hidden**: it stays in the repository with its outline and lessons, but is not shown anywhere on the site and its address returns "not found".
 - A course is hidden with `"hidden": true` on its entry in `src/data/catalogue.json`. Remove the flag to bring it back.
@@ -28,7 +31,7 @@ Everything else (AI for Data Analysts as one course, SQL Fundamentals, Software 
 - A learning path is hidden with `"hidden": true` in `src/data/paths.json`.
 
 ## Plans
-There is **one** place for future plans, and it lists roles, not courses: the Roles page (`/roles`, data in `src/data/roles.json`). The earlier course plans are kept for reference in [`docs/archive/`](docs/archive/). The data analyst curriculum is in [`docs/data-analyst-2027/`](docs/data-analyst-2027/README.md). The standard for every course (including the 80/20 rule) is [`docs/curriculum/COURSE_STANDARDS.md`](docs/curriculum/COURSE_STANDARDS.md).
+The site has no plans page: it shows only the data analyst route. The earlier course and role plans are kept for reference in [`docs/archive/`](docs/archive/). The data analyst curriculum is in [`docs/data-analyst-2027/`](docs/data-analyst-2027/README.md). The standard for every course (including the 80/20 rule) is [`docs/curriculum/COURSE_STANDARDS.md`](docs/curriculum/COURSE_STANDARDS.md).
 
 The portal is free and needs no account. It has a home page (`/`), a course catalog with search (`/courses`), a course page with the full curriculum (`/learning-path`), site-wide lesson search (`/search`), and an about page (`/about`). Lesson pages use a sidebar + content-window layout: the course outline and progress sit in the sidebar, the lesson in the content window, with a "Mark as complete" button and previous/next navigation.
 

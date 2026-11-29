@@ -63,6 +63,8 @@ export const PATHS = pathData.paths.filter((path) => !path.hidden).map((path) =>
   steps: path.steps
     .map((step) => (typeof step === "string" ? metaBySlug.get(step) : { choose: step.choose.map((slug) => metaBySlug.get(slug)).filter(Boolean) }))
     .filter(Boolean),
+  // A path may group its steps into named stages (the Courses page shows them as headings).
+  stages: (path.stages || []).map((stage) => ({ title: stage.title, steps: stage.steps.map((slug) => metaBySlug.get(slug)).filter(Boolean) })),
 }));
 
 // The learning paths a course belongs to.
