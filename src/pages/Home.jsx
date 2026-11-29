@@ -217,15 +217,15 @@ export default function Home() {
             <h2 id="build-heading">Eight projects. <em>One portfolio that speaks for you.</em></h2>
             <p>Every module ends in a project on realistic data. Seven stand on their own, and the capstone ties them together.</p>
           </div>
-          <ul className="lp-proj-grid">
-            {[...projects, ["An end-to-end analytics capstone", "Portfolio and Job Prep", "Capstone"]].map(([name, course, kind]) => (
-              <li className={`lp-proj${kind === "Capstone" ? " is-capstone" : ""}`} key={name}>
-                <span className="lp-proj-kind">{kind}</span>
-                <b>{name}</b>
-                <small>{course}</small>
+          <ol className="lp-index">
+            {[...projects, ["An end-to-end analytics capstone", "Portfolio and Job Prep", "Capstone"]].map(([name, course, kind], index) => (
+              <li className={kind === "Capstone" ? "is-capstone" : undefined} key={name}>
+                <span className="lp-index-no">{String(index + 1).padStart(2, "0")}</span>
+                <span className="lp-index-text"><b>{name}</b><small>{course}</small></span>
+                <span className="lp-index-kind">{kind}</span>
               </li>
             ))}
-          </ul>
+          </ol>
         </div>
       </section>
 
