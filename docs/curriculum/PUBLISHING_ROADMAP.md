@@ -69,11 +69,11 @@ Phase gate: a learner can take a problem to a design at every level, and explain
 
 | Course | ID | Status |
 | --- | --- | --- |
-| Generative AI Fundamentals | T5-01 | Planned |
-| LLM Fundamentals | T5-02 (part one) | Planned |
-| Prompt Engineering | T5-03 | Planned |
-| AI Application Development | T5-02 (part two) | Planned |
-| RAG | T5-04 | Planned |
+| Generative AI and LLM Fundamentals | T5-01 | Planned |
+| Large Language Models | T5-02 | Planned |
+| Prompt Engineering | T5-03 | In progress (Level 1 first) |
+| LLM Application Engineering | T5-14 | Planned |
+| RAG and Knowledge Engineering | T5-04 | Planned |
 
 Phase gate: a learner can build an LLM application that answers from their own data.
 
@@ -81,11 +81,17 @@ Phase gate: a learner can build an LLM application that answers from their own d
 
 | Course | ID | Status |
 | --- | --- | --- |
-| MCP | T5-05 | Planned |
-| AI Agent Development | T5-06 | Planned |
-| Agentic Harness Development | T5-07 | Planned |
-| AI Evaluation and Observability | T5-08 | Planned |
-| LLM Security and Guardrails | T5-09 | Planned |
+| Tool Engineering, Function Calling and MCP | T5-05 | Planned |
+| AI Agents and Multi-Agent Systems | T5-06 | Planned |
+| Harness Engineering | T5-07 | Planned |
+| Evaluation Engineering | T5-08 | Planned |
+| AI Security, Governance and Responsible AI | T5-09 | Planned |
+| Context Engineering | T5-10 | Planned |
+| AI Workflow Orchestration | T5-11 | Planned |
+| Memory Engineering | T5-13 | Planned |
+| Multimodal AI | T5-12 | Planned |
+| LLMOps and AI Observability | T5-15 | Planned |
+| Model Selection, Cost and Performance Optimization | T5-16 | Planned |
 
 Phase gate: a learner can build, evaluate and secure an agent that uses tools.
 
@@ -148,9 +154,8 @@ is only fully followable once they are Published.
 
 ## Check: every catalogue course has exactly one phase
 
-All 63 active catalogue courses appear in exactly one phase (T1-02 is retired and is in none): Phase 1 has 5, Phase 2 has 9, Phase 3 has 11,
-Phase 4 has 4, Phase 5 has 5, Phase 6 has 8, Phase 7 has 8 and Phase 8 has 13. Phase 4 lists five items but
-four courses, because "LLM Fundamentals" and "AI Application Development" are the two parts of T5-02.
+All 70 active catalogue courses appear in exactly one phase (T1-02 is retired and is in none): Phase 1 has 5, Phase 2 has 9, Phase 3 has 11,
+Phase 4 has 5, Phase 5 has 11, Phase 6 has 8, Phase 7 has 8 and Phase 8 has 13. Phase 4 lists five items and five courses.
 Update these counts when a course is added.
 
 ## Open decisions

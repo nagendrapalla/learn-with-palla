@@ -23,6 +23,12 @@
       "totalLessons": 202,
       "totalProjects": 26,
       "firstPath": "/javascript/what-javascript-is-and-how-it-runs"
+    },
+    "prompt-engineering": {
+      "publishedCount": 0,
+      "totalLessons": 86,
+      "totalProjects": 12,
+      "firstPath": "/prompt-engineering"
     }
   },
   "sharedTitles": [

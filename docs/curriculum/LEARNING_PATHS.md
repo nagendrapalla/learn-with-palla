@@ -52,7 +52,7 @@ the models.
 | 4 | Machine Learning | T4-02 | Planned |
 | 5 | Deep Neural Networks | T4-04 | Planned |
 | 6 | NLP | T4-05 | Planned |
-| 7 | LLM Fundamentals | T5-02 (part one) | Planned |
+| 7 | Large Language Models | T5-02 | Planned |
 | 8 | Prompt Engineering | T5-03 | Planned |
 | 9 | RAG | T5-04 | Planned |
 | 10 | MCP | T5-05 | Planned |
@@ -64,6 +64,8 @@ Notes:
 - Steps 3 to 6 are the machine-learning foundation. A learner whose goal is only to build on LLM APIs can
   enter at step 7 after step 1, because the LLM course (T5-02) requires programming, not machine learning.
   This is the shortcut, and it is stated so the long path does not look mandatory.
+- Context Engineering (T5-10) is an optional step after step 11. It teaches how an application assembles and manages
+  what goes into the model's context, which agents and harnesses depend on.
 - Python Level 3 (T1-03 Modules 25 to 27, concurrency and asynchronous code) is useful before steps 9 to 12,
   since agent runtimes are concurrent and I/O-bound.
 
