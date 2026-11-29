@@ -141,7 +141,7 @@ The policy was written for how this site actually works. It has no workers, WebA
 
 | Directive | Allows | Reason |
 | --- | --- | --- |
-| `script-src` | `'self'` | Our own scripts. The theme script is a separate file (`public/theme-init.js`), so no inline script is needed. |
+| `script-src` | `'self'`, `accounts.google.com/gsi/client` | Our own scripts and Google's log-in script. The theme script is a separate file (`public/theme-init.js`), so no inline script is needed. |
 | `style-src` | `'self'`, `fonts.googleapis.com` | Our stylesheet and Google Fonts. |
 | `style-src-attr` | `'unsafe-inline'` | React sets a few `style="..."` attributes (diagram sizes). Inline `<style>` blocks stay forbidden. |
 | `font-src` | `'self'`, `fonts.gstatic.com` | Google Fonts files. |
