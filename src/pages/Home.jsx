@@ -217,15 +217,16 @@ export default function Home() {
             <h2 id="build-heading">Eight projects. <em>One portfolio that speaks for you.</em></h2>
             <p>Every module ends in a project on realistic data. Seven stand on their own, and the capstone ties them together.</p>
           </div>
-          <ol className="lp-path">
-            {projects.map(([name, course, kind], index) => (
-              <li data-side={index % 2 === 0 ? "left" : "right"} key={name}>
-                <span className="lp-path-dot" aria-hidden="true">{index + 1}</span>
-                <div className="lp-path-text">
-                  <span className="lp-path-kind">{kind}</span>
+          <ol className="lp-htl">
+            {[...projects, ["An end-to-end analytics capstone", "Portfolio and Job Prep", "Capstone"]].map(([name, course, kind], index) => (
+              <li className={`${index % 2 === 0 ? "is-top" : "is-bottom"}${kind === "Capstone" ? " is-capstone" : ""}`} key={name}>
+                <div className="lp-htl-label">
+                  <span className="lp-htl-kind">{kind}</span>
                   <b>{name}</b>
                   <small>{course}</small>
                 </div>
+                <span className="lp-htl-stem" aria-hidden="true" />
+                <span className="lp-htl-node" aria-hidden="true">{index + 1}</span>
               </li>
             ))}
           </ol>
