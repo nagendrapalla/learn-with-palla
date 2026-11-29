@@ -206,7 +206,7 @@ export default function Home() {
         <div className="container">
           <div className="lp-head">
             <span className="kicker">What you will build</span>
-            <h2 id="build-heading">Work you can show an employer.</h2>
+            <h2 id="build-heading">Work you can <em>show an employer.</em></h2>
           </div>
           <ul className="lp-projects">
             {projects.map(([name, course], index) => (
@@ -224,7 +224,7 @@ export default function Home() {
         <div className="container lp-split">
           <div className="lp-head">
             <span className="kicker">Questions</span>
-            <h2 id="faq-heading">Good to know before you start.</h2>
+            <h2 id="faq-heading">Good to know <em>before you start.</em></h2>
             <p className="lp-by">Written by <Link to="/about">Nagendra Palla</Link>.</p>
           </div>
           <div className="faq-list">
