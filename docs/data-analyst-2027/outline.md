@@ -1,6 +1,6 @@
 # AI for Data Analysts: course outline
 
-The course page on the site (`/ai-for-data-analysts`) is generated from `src/data/courses/ai-for-data-analysts.json`; this file is the same outline in readable form.
+This is the full outline in one piece. On the site it is split into courses by module, with duplicates removed and two courses added (Advanced Analytics, Domain Analytics); see the README at the repository root for the current route (`src/data/courses/analytics-foundations.json`, `sql-for-data-analysts.json` and so on; Module 4, Python, is the Python for AI course). The single `ai-for-data-analysts` course is hidden.
 It merges the six-month job-ready program in this folder with the earlier AI for Data Analysts role-track outline. Duplicate topics were merged into one place:
 
 | Earlier role-track topic | Now taught in |

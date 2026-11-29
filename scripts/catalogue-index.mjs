@@ -65,6 +65,25 @@ for (const entry of catalogue) {
 // A title that appears in two courses (or twice in one) gets the course name added to its title tag.
 const sharedTitles = [...counts].filter(([, n]) => n > 1).map(([title]) => title).sort();
 
+// No duplicate lessons: across every course that is shown (not hidden), no two lessons or projects may share a title,
+// and no two may be near copies (almost the same words). Teach a concept once, where it is first needed.
+const STOP = new Set(["a", "an", "and", "the", "of", "in", "to", "for", "with", "on", "your", "is", "are", "or", "from", "how", "why", "what", "using", "use"]);
+const words = (title) => new Set(title.toLowerCase().replace(/[^a-z0-9 ]/g, " ").split(/\s+/).filter((w) => w && !STOP.has(w)));
+const seenPages = [];
+for (const entry of catalogue) {
+  if (entry.hidden || entry.status === "announced") continue;
+  const course = buildCourse(entry, JSON.parse(fs.readFileSync(path.join(outlineDir, `${entry.slug}.json`), "utf8")));
+  for (const page of course.items.filter((item) => item.kind === "lesson" || item.kind === "project")) {
+    const here = { course: entry.slug, title: page.title, words: words(page.title.replace(/^Project \d*:?\s*/i, "")) };
+    for (const other of seenPages) {
+      const shared = [...here.words].filter((w) => other.words.has(w)).length;
+      const similarity = shared / (new Set([...here.words, ...other.words]).size || 1);
+      if (similarity >= 0.75) problems.push(`duplicate lesson: "${here.title}" (${here.course}) and "${other.title}" (${other.course}) are the same lesson. Teach it once`);
+    }
+    seenPages.push(here);
+  }
+}
+
 if (problems.length) {
   console.error(`Catalogue problems:\n${problems.map((p) => `  ${p}`).join("\n")}`);
   process.exit(1);

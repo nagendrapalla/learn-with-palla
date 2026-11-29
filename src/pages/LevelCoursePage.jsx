@@ -35,7 +35,7 @@ const defaultFaq = (course, allOpen) => [
   { q: "What do I need?", a: `A computer running Windows, macOS or Linux, an internet connection for the install, and a text editor. ${course.shortTitle || course.title} and every tool the course uses are free.` },
   ...(course.runtimeCopy?.versionQuestion ? [{ q: course.runtimeCopy.versionQuestion, a: course.runtimeCopy.versionAnswer }] : []),
   ...(!allOpen ? [{ q: "Why are some modules not open yet?", a: "Each lesson is written, and every example in it is run and verified, before it is published. So modules open in order, a level at a time." }] : []),
-  { q: "Is it free? Do I need an account?", a: "It is free, and you do not need an account. Your progress is saved in your own browser. An optional free account syncs it across your devices." },
+  { q: "Is it free? Do I need an account?", a: "It is free, and you do not need an account. Your progress is saved in your own browser." },
 ];
 
 const sum = (list, pick) => list.reduce((total, item) => total + pick(item), 0);
@@ -283,9 +283,11 @@ export default function LevelCoursePage({ course }) {
               )),
             )}
           </div>
-          <p className="lvl-capstone">
-            <b>Course completion projects.</b> {course.capstone.join(", ")}.
-          </p>
+          {course.capstone?.length ? (
+            <p className="lvl-capstone">
+              <b>Course completion projects.</b> {course.capstone.join(", ")}.
+            </p>
+          ) : null}
         </div>
       </section>
 

@@ -1,5 +1,7 @@
 # Course and lesson standards
 
+> **The 80/20 rule.** The main goal of every course is about **80% hands-on practice and 20% theory**. A lesson has a few minutes of explanation at most, and the rest is the learner writing queries, running code, cleaning data or building something. A module that is mostly reading is rewritten, not published. Only concepts that help in the data analyst role belong in a course for now.
+
 Every course follows one structure and one lesson format, so a learner who has finished one course knows how
 to use the next, and so authoring effort goes into content instead of inventing layout. Course types differ in
 *what* the lessons contain (section 3), not in the format that holds it.

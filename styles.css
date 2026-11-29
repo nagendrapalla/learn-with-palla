@@ -621,7 +621,7 @@ a.tile:hover .tile-status:not(.is-done) { color: var(--accent); }
 
 /* ---------- Footer ---------- */
 .site-footer { margin-top: auto; background: var(--navy); color: #C5D0E0; }
-.footer-grid { display: grid; grid-template-columns: minmax(0, 1.4fr) repeat(3, minmax(0, 1fr)); gap: 32px 48px; padding-block: 36px 24px; }
+.footer-grid { display: grid; grid-template-columns: minmax(0, 1.4fr) repeat(2, minmax(0, 1fr)); gap: 32px 48px; padding-block: 36px 24px; }
 .footer-about p { max-width: 36ch; margin-top: 14px; font-size: 0.92rem; }
 .site-footer h2 { margin-bottom: 14px; color: #FFFFFF; font-family: var(--font-mono); font-size: 0.74rem; font-weight: 500; letter-spacing: 0.12em; text-transform: uppercase; }
 .site-footer nav { display: grid; align-content: start; gap: 9px; }

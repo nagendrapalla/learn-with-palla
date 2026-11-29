@@ -1,5 +1,5 @@
 {
-  "_about": "Learning paths shown on the Courses page: an ordered route through courses that are on the site. A step is a course slug from catalogue.json, or { \"choose\": [slugs] } when the learner picks one. `npm run catalogue -- --check` fails if a slug is not in the catalogue. The wider plan, with courses that do not exist yet, is docs/curriculum/LEARNING_PATHS.md. A path with a \"role\" label is offered on the Courses page as a role to choose; the others are still reachable by address.",
+  "_about": "Learning paths shown on the Courses page: an ordered route through courses that are on the site. A step is a course slug from catalogue.json, or { \"choose\": [slugs] } when the learner picks one. `npm run catalogue -- --check` fails if a slug is not in the catalogue. The older wider plan is kept in docs/archive/LEARNING_PATHS.md. Only the data analyst path is shown. A path with \"hidden\": true is kept here but not shown. Roles still to come are described on the Roles page (src/data/roles.json), not as course lists.",
   "paths": [
     {
       "id": "software-architect",
@@ -22,7 +22,8 @@
         "solution-architect"
       ],
       "role": "Software architect",
-      "cover": "system-design"
+      "cover": "system-design",
+      "hidden": true
     },
     {
       "id": "sde-interview",
@@ -37,7 +38,8 @@
         "system-design"
       ],
       "role": "Software engineer",
-      "cover": "coding-interview-sde"
+      "cover": "coding-interview-sde",
+      "hidden": true
     },
     {
       "id": "java-backend",
@@ -56,7 +58,8 @@
         "cloud-fundamentals"
       ],
       "role": "Java backend developer",
-      "cover": "java"
+      "cover": "java",
+      "hidden": true
     },
     {
       "id": "python-backend",
@@ -79,7 +82,8 @@
         "cloud-fundamentals"
       ],
       "role": "Python backend developer",
-      "cover": "fastapi"
+      "cover": "fastapi",
+      "hidden": true
     },
     {
       "id": "fullstack-js",
@@ -96,7 +100,8 @@
         "cicd-devops-fundamentals"
       ],
       "role": "Full-stack developer",
-      "cover": "react"
+      "cover": "react",
+      "hidden": true
     },
     {
       "id": "ml-engineer",
@@ -119,7 +124,8 @@
         "production-ai-systems"
       ],
       "role": "Machine learning engineer",
-      "cover": "deep-neural-networks"
+      "cover": "deep-neural-networks",
+      "hidden": true
     },
     {
       "id": "engineering-practices",
@@ -135,7 +141,8 @@
         "application-security",
         "performance-engineering",
         "technical-leadership"
-      ]
+      ],
+      "hidden": true
     },
     {
       "id": "ai-engineer",
@@ -169,7 +176,8 @@
         }
       ],
       "role": "AI engineer",
-      "cover": "ai-agents"
+      "cover": "ai-agents",
+      "hidden": true
     },
     {
       "id": "ai-fast",
@@ -192,7 +200,8 @@
             "ai-for-data-scientists"
           ]
         }
-      ]
+      ],
+      "hidden": true
     },
     {
       "id": "python-to-ai",
@@ -213,7 +222,8 @@
             "ai-for-data-scientists"
           ]
         }
-      ]
+      ],
+      "hidden": true
     },
     {
       "id": "backend-to-ai-architect",
@@ -230,7 +240,8 @@
         "ai-agents",
         "architecting-ai-systems",
         "ai-for-backend-engineers"
-      ]
+      ],
+      "hidden": true
     },
     {
       "id": "web-to-ai",
@@ -244,28 +255,28 @@
         "tool-engineering-mcp",
         "ai-agents",
         "ai-for-backend-engineers"
-      ]
+      ],
+      "hidden": true
     },
     {
-      "id": "data-professional",
-      "title": "Data professional with AI",
-      "goal": "Add AI to your data work, then choose the track for your role.",
+      "id": "data-analyst",
+      "title": "Data analyst",
+      "goal": "Excel, SQL, Python, Power BI, forecasting and causal analysis, domain skills and AI-assisted analytics, learned about 80% by doing, finishing with a portfolio that stands out.",
       "steps": [
+        "analytics-foundations",
+        "sql-for-data-analysts",
         "python",
-        "generative-ai-fundamentals",
-        "prompt-engineering",
-        "rag-knowledge-engineering",
-        "evaluation-engineering",
-        {
-          "choose": [
-            "ai-for-data-analysts",
-            "ai-for-data-engineers",
-            "ai-for-data-scientists"
-          ]
-        }
+        "data-analysis-with-pandas",
+        "power-bi-and-storytelling",
+        "advanced-analytics",
+        "domain-analytics",
+        "generative-ai-for-analysts",
+        "ai-powered-analytics",
+        "ai-agents-for-analysts",
+        "analyst-portfolio-and-job-prep"
       ],
       "role": "Data analyst",
-      "cover": "ai-for-data-analysts"
+      "cover": "analytics-foundations"
     },
     {
       "id": "data-scientist",
@@ -282,7 +293,8 @@
         "prompt-engineering",
         "ai-for-data-scientists",
         "applied-ai-projects"
-      ]
+      ],
+      "hidden": true
     },
     {
       "id": "data-engineer",
@@ -299,7 +311,8 @@
         "cloud-fundamentals",
         "prompt-engineering",
         "ai-for-data-engineers"
-      ]
+      ],
+      "hidden": true
     }
   ]
 }

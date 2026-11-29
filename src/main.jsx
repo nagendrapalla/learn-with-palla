@@ -10,13 +10,10 @@ const LessonPage = lazy(() => import("./pages/Lesson.jsx"));
 const BlocksPreview = import.meta.env.DEV ? lazy(() => import("./pages/BlocksPreview.jsx")) : null;
 import { CoursePage, Courses, NotFound, SearchPage } from "./pages/Browse.jsx";
 import About from "./pages/About.jsx";
+import Roles from "./pages/Roles.jsx";
 import LevelCoursePage from "./pages/LevelCoursePage.jsx";
-import { startAnalyticsIfAllowed, trackPageView } from "./lib/analytics.js";
-import { ConsentBanner } from "./components/Consent.jsx";
 import Privacy from "./pages/Privacy.jsx";
-import { Admin, Certificate, MyLearning, SignIn } from "./pages/Account.jsx";
-import { loadAccount } from "./lib/account.js";
-import { COURSE_ENTRIES, DEFAULT_SLUG, legacyDay, legacyTarget, lessonAddress } from "./lib/curriculum.js";
+import { COURSE_ENTRIES, legacyTarget, lessonAddress } from "./lib/curriculum.js";
 import { useCourse } from "./lib/useCourse.js";
 import "../styles.css";
 
@@ -48,23 +45,12 @@ function CourseRoute({ slug }) {
 // Old links (/day-01.html, /learning-path) go to the new address; anything else is a 404.
 function Fallback() {
   const { pathname, search, hash } = useLocation();
-  const architecture = useCourse(legacyDay(pathname) === null ? null : DEFAULT_SLUG);
-  if (legacyDay(pathname) !== null && !architecture) return null;
-  const target = legacyTarget(pathname, architecture);
+  const target = legacyTarget(pathname);
   return target ? <Navigate to={`${target}${search}${hash}`} replace /> : <NotFound />;
 }
 
 function App() {
   const location = useLocation();
-
-  useEffect(() => {
-    startAnalyticsIfAllowed();
-    loadAccount();
-  }, []);
-
-  useEffect(() => {
-    trackPageView(location.pathname);
-  }, [location.pathname]);
 
   useEffect(() => {
     if (location.hash) {
@@ -93,18 +79,15 @@ function App() {
       {BlocksPreview ? <Route path="/__blocks" element={<Suspense fallback={null}><BlocksPreview /></Suspense>} /> : null}
       <Route path="/:course/:slug" element={<LessonRoute />} />
       <Route path="/search" element={<SearchPage />} />
+      <Route path="/roles" element={<Roles />} />
       <Route path="/about" element={<About />} />
       <Route path="/privacy" element={<Privacy />} />
-      <Route path="/sign-in" element={<SignIn />} />
-      <Route path="/me" element={<MyLearning />} />
-      <Route path="/admin" element={<Admin />} />
-      <Route path="/certificate" element={<Certificate />} />
       <Route path="*" element={<Fallback />} />
     </Routes>
   );
 
   // Lesson pages use the sidebar + content window layout.
-  if (isLesson) return <><AppShell lesson={lesson}>{routes}</AppShell><ConsentBanner /></>;
+  if (isLesson) return <AppShell lesson={lesson}>{routes}</AppShell>;
 
   return (
     <div className="app-shell">
@@ -112,7 +95,6 @@ function App() {
       <Header />
       <div id="main-content" className="app-content">{routes}</div>
       <Footer />
-      <ConsentBanner />
     </div>
   );
 }

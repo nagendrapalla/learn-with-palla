@@ -83,8 +83,19 @@ function buildWeekly(meta, weeks) {
 
 // A course of levels and modules (Python, Java, and the courses to come).
 function buildLeveled(meta, data) {
-  const modules = data.levels.flatMap((level) =>
-    level.modules.map((module) => ({
+  // A module marked "hidden" stays in the outline file with its lessons but is not part of the course.
+  const shown = data.levels
+    .map((level) => ({ ...level, modules: level.modules.filter((module) => !module.hidden) }))
+    .filter((level) => level.modules.length);
+  // An item marked "hidden" (a lesson or project) is left out the same way. The module's counts follow what is left.
+  const visible = (module) => {
+    const items = (module.items || []).filter((item) => !item.hidden);
+    if (items.length === (module.items || []).length) return module;
+    const count = (kind) => items.filter((item) => item.kind === kind).length;
+    return { ...module, items, plannedLessons: count("lesson"), projectCount: count("project") };
+  };
+  const modules = shown.flatMap((level) =>
+    level.modules.map(visible).map((module) => ({
       id: module.id,
       name: `Module ${module.number}`,
       range: module.projectCount
@@ -108,7 +119,7 @@ function buildLeveled(meta, data) {
       totalProjects: modules.reduce((sum, module) => sum + module.projectCount, 0),
       totalTopics: modules.reduce((sum, module) => sum + module.topicCount, 0),
       capstone: data.capstone,
-      levels: data.levels.map(({ id, name, short, objective, completion, modules: levelModules }) => ({
+      levels: shown.map(({ id, name, short, objective, completion, modules: levelModules }) => ({
         id,
         name,
         short,

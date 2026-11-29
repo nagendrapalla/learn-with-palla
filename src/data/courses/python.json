@@ -493,7 +493,8 @@
               "number": 36,
               "title": "Functions that call themselves",
               "topic": "Basic recursive functions",
-              "published": true
+              "published": true,
+              "hidden": true
             },
             {
               "id": "m06-review",
@@ -733,7 +734,8 @@
               "number": 50,
               "title": "Project 1: a calculator that never crashes",
               "topic": "Calculator application",
-              "published": true
+              "published": true,
+              "hidden": true
             },
             {
               "id": "m10-guessing-game",
@@ -741,7 +743,8 @@
               "number": 51,
               "title": "Project 2: a number guessing game",
               "topic": "Number guessing game",
-              "published": true
+              "published": true,
+              "hidden": true
             },
             {
               "id": "m10-student-manager",
@@ -749,7 +752,8 @@
               "number": 52,
               "title": "Project 3: a student management system",
               "topic": "Student management system",
-              "published": true
+              "published": true,
+              "hidden": true
             },
             {
               "id": "m10-contact-book",
@@ -789,7 +793,8 @@
               "number": 57,
               "title": "Project 8: a quiz that marks itself",
               "topic": "Basic quiz application",
-              "published": true
+              "published": true,
+              "hidden": true
             },
             {
               "id": "m10-interview",
@@ -1003,7 +1008,8 @@
               "topic": "Questions asked about object-oriented programming, with answers",
               "published": true
             }
-          ]
+          ],
+          "hidden": true
         },
         {
           "id": "m13",
@@ -1155,7 +1161,8 @@
               "topic": "Questions asked about iterators and generators, with answers",
               "published": true
             }
-          ]
+          ],
+          "hidden": true
         },
         {
           "id": "m15",
@@ -1227,7 +1234,8 @@
               "topic": "Questions asked about decorators and context managers, with answers",
               "published": true
             }
-          ]
+          ],
+          "hidden": true
         },
         {
           "id": "m16",
@@ -1299,7 +1307,8 @@
               "topic": "Questions asked about functional programming, with answers",
               "published": true
             }
-          ]
+          ],
+          "hidden": true
         },
         {
           "id": "m17",
@@ -1355,7 +1364,8 @@
               "topic": "Questions asked about exception handling, with answers",
               "published": true
             }
-          ]
+          ],
+          "hidden": true
         },
         {
           "id": "m18",
@@ -1403,7 +1413,8 @@
               "number": 99,
               "title": "Describing and exchanging data: enum, dataclasses, json and csv",
               "topic": "The enum, dataclasses, json and csv modules",
-              "published": true
+              "published": true,
+              "hidden": true
             },
             {
               "id": "m18-regex",
@@ -1419,7 +1430,8 @@
               "number": 101,
               "title": "Programs that run on their own: logging, argparse and subprocess",
               "topic": "The logging, argparse and subprocess modules",
-              "published": true
+              "published": true,
+              "hidden": true
             },
             {
               "id": "m18-review",
@@ -1515,7 +1527,8 @@
               "topic": "Questions asked about type hints and modern Python, with answers",
               "published": true
             }
-          ]
+          ],
+          "hidden": true
         },
         {
           "id": "m20",
@@ -1686,7 +1699,8 @@
             "Multi-file data processing application",
             "CLI task management tool",
             "File synchronization utility"
-          ]
+          ],
+          "hidden": true
         }
       ]
     },
@@ -1778,7 +1792,8 @@
               "topic": "Questions asked about Python internals, with answers",
               "published": true
             }
-          ]
+          ],
+          "hidden": true
         },
         {
           "id": "m23",
@@ -1850,7 +1865,8 @@
               "topic": "Questions asked about memory management, with answers",
               "published": true
             }
-          ]
+          ],
+          "hidden": true
         },
         {
           "id": "m24",
@@ -1930,7 +1946,8 @@
               "topic": "Questions asked about advanced object-oriented Python, with answers",
               "published": true
             }
-          ]
+          ],
+          "hidden": true
         },
         {
           "id": "m25",
@@ -2010,7 +2027,8 @@
               "topic": "Questions asked about threads and concurrency, with answers",
               "published": true
             }
-          ]
+          ],
+          "hidden": true
         },
         {
           "id": "m26",
@@ -2074,7 +2092,8 @@
               "topic": "Questions asked about multiprocessing and parallelism, with answers",
               "published": true
             }
-          ]
+          ],
+          "hidden": true
         },
         {
           "id": "m27",
@@ -2154,7 +2173,8 @@
               "topic": "Questions asked about asyncio and asynchronous programming, with answers",
               "published": true
             }
-          ]
+          ],
+          "hidden": true
         },
         {
           "id": "m28",
@@ -2218,7 +2238,8 @@
               "topic": "Questions asked about file handling and serialization, with answers",
               "published": true
             }
-          ]
+          ],
+          "hidden": true
         },
         {
           "id": "m29",
@@ -2282,7 +2303,8 @@
               "topic": "Questions asked about networking and system programming, with answers",
               "published": true
             }
-          ]
+          ],
+          "hidden": true
         },
         {
           "id": "m30",
@@ -2346,7 +2368,8 @@
               "topic": "Questions asked about security in Python, with answers",
               "published": true
             }
-          ]
+          ],
+          "hidden": true
         },
         {
           "id": "m31",
@@ -2418,7 +2441,8 @@
               "topic": "Questions asked about performance optimization, with answers",
               "published": true
             }
-          ]
+          ],
+          "hidden": true
         },
         {
           "id": "m32",
@@ -2482,7 +2506,8 @@
               "topic": "Questions asked about advanced language features, with answers",
               "published": true
             }
-          ]
+          ],
+          "hidden": true
         },
         {
           "id": "m33",
@@ -2554,7 +2579,8 @@
               "topic": "Questions asked about Python versions and their history, with answers",
               "published": true
             }
-          ]
+          ],
+          "hidden": true
         },
         {
           "id": "m34",
@@ -2671,12 +2697,13 @@
             "Custom iterator and generator library",
             "Event-driven application",
             "High-performance data processing tool"
-          ]
+          ],
+          "hidden": true
         }
       ]
     }
   ],
-  "capstone": [
+  "capstoneHidden": [
     "Student management system",
     "Banking application",
     "Inventory management system",
@@ -2685,5 +2712,6 @@
     "Asynchronous processing engine",
     "Custom caching system",
     "High-performance data processing application"
-  ]
+  ],
+  "capstone": []
 }

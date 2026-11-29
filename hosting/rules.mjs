@@ -8,23 +8,21 @@
 // scripts/hosting.mjs turns this file into what each host reads:
 //   Cloudflare (today)  dist/_headers, written on every `npm run build`. wrangler.jsonc carries the two address
 //                       rules, and dist/_redirects the redirects.
-//   AWS (for the move)  `npm run hosting:aws` writes the CloudFront pieces. See docs/PLATFORM_PLAN.md, W10.
+//   AWS (for the move)  `npm run hosting:aws` writes the CloudFront pieces. See docs/archive/PLATFORM_PLAN.md, W10.
 // scripts/smoke-test.mjs checks a running host against this file, so any host can be proved to match.
 //
-// The site is static: no workers, WebAssembly, iframes or eval. The only third parties are Google Fonts and
-// Google Analytics (Tag Manager). See docs/CLOUDFLARE_DEPLOYMENT.md before changing the policy.
-
-const GOOGLE_ANALYTICS = ["https://www.google-analytics.com", "https://*.google-analytics.com", "https://www.googletagmanager.com", "https://*.g.doubleclick.net"];
+// The site is static: no workers, WebAssembly, iframes or eval. The only third party is Google Fonts.
+// See docs/CLOUDFLARE_DEPLOYMENT.md before changing the policy.
 
 // Content-Security-Policy, one directive per line. A directive with no sources is written by name only.
 const contentSecurityPolicy = {
   "default-src": ["'self'"],
-  "script-src": ["'self'", "https://www.googletagmanager.com"],
+  "script-src": ["'self'"],
   "style-src": ["'self'", "https://fonts.googleapis.com"],
   "style-src-attr": ["'unsafe-inline'"],
   "font-src": ["'self'", "https://fonts.gstatic.com"],
-  "img-src": ["'self'", "data:", ...GOOGLE_ANALYTICS],
-  "connect-src": ["'self'", "https://www.google-analytics.com", "https://*.google-analytics.com", "https://analytics.google.com", "https://*.analytics.google.com", "https://www.googletagmanager.com", "https://*.g.doubleclick.net"],
+  "img-src": ["'self'", "data:"],
+  "connect-src": ["'self'"],
   "manifest-src": ["'self'"],
   "worker-src": ["'none'"],
   "frame-src": ["'none'"],

@@ -1,7 +1,7 @@
 {
   "name": "Learn With Palla",
   "short_name": "Learn With Palla",
-  "description": "Free courses in programming, software architecture and AI engineering.",
+  "description": "Free, hands-on courses for the data analyst role.",
   "start_url": "/",
   "display": "browser",
   "background_color": "#011229",

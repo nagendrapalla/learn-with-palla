@@ -1,0 +1,231 @@
+{
+  "start": {
+    "id": "start",
+    "title": "Start here",
+    "items": [
+      {
+        "id": "setup",
+        "kind": "setup",
+        "number": 0,
+        "title": "Before you start: tools, datasets and how the course works",
+        "topic": "What you install, the practice datasets and the weekly rhythm",
+        "published": false
+      }
+    ]
+  },
+  "levels": [
+    {
+      "id": "intermediate",
+      "name": "Level 1: Analysis with Pandas",
+      "short": "Intermediate",
+      "objective": "Clean, explore and visualise real data with Pandas, then make the analysis fast and reproducible.",
+      "completion": [
+        "Load, clean and validate a messy dataset",
+        "Group, merge and reshape data",
+        "Chart findings with Matplotlib and Seaborn",
+        "Pull data from databases and APIs and make the run reproducible"
+      ],
+      "modules": [
+        {
+          "id": "m06",
+          "number": 1,
+          "title": "Data Analysis with Pandas",
+          "summary": "Load, clean, transform, explore and visualise data with Pandas, Matplotlib and Seaborn.",
+          "topicCount": 8,
+          "projectCount": 1,
+          "plannedLessons": 8,
+          "projects": [
+            "Cleaning and EDA of a messy HR dataset"
+          ],
+          "items": [
+            {
+              "id": "m06-overview",
+              "kind": "overview",
+              "title": "Module 1: Data Analysis with Pandas",
+              "topic": "Load, clean, transform, explore and visualise data with Pandas, Matplotlib and Seaborn.",
+              "published": false
+            },
+            {
+              "id": "m06-loading-and-inspecting-data",
+              "kind": "lesson",
+              "number": 1,
+              "title": "Loading and inspecting data",
+              "topic": "Data Analysis with Pandas",
+              "published": false
+            },
+            {
+              "id": "m06-selecting-filtering-and-sorting",
+              "kind": "lesson",
+              "number": 2,
+              "title": "Selecting, filtering and sorting",
+              "topic": "Data Analysis with Pandas",
+              "published": false
+            },
+            {
+              "id": "m06-cleaning-nulls-duplicates-types-strings",
+              "kind": "lesson",
+              "number": 3,
+              "title": "Cleaning: nulls, duplicates, types, strings and dates",
+              "topic": "Data Analysis with Pandas",
+              "published": false
+            },
+            {
+              "id": "m06-outliers-and-validation-checks",
+              "kind": "lesson",
+              "number": 4,
+              "title": "Outliers and validation checks",
+              "topic": "Data Analysis with Pandas",
+              "published": false
+            },
+            {
+              "id": "m06-groupby-aggregation-and-pivots",
+              "kind": "lesson",
+              "number": 5,
+              "title": "GroupBy, aggregation and pivots",
+              "topic": "Data Analysis with Pandas",
+              "published": false
+            },
+            {
+              "id": "m06-merging-concatenating-and-reshaping",
+              "kind": "lesson",
+              "number": 6,
+              "title": "Merging, concatenating and reshaping",
+              "topic": "Data Analysis with Pandas",
+              "published": false
+            },
+            {
+              "id": "m06-exploratory-data-analysis",
+              "kind": "lesson",
+              "number": 7,
+              "title": "Exploratory data analysis",
+              "topic": "Data Analysis with Pandas",
+              "published": false
+            },
+            {
+              "id": "m06-visualization-with-matplotlib-and-seabor",
+              "kind": "lesson",
+              "number": 8,
+              "title": "Visualization with Matplotlib and Seaborn",
+              "topic": "Data Analysis with Pandas",
+              "published": false
+            },
+            {
+              "id": "m06-project-cleaning-and-eda-of-a-messy-hr-d",
+              "kind": "project",
+              "number": 9,
+              "title": "Project: Cleaning and EDA of a messy HR dataset",
+              "topic": "Cleaning and EDA of a messy HR dataset",
+              "published": false
+            },
+            {
+              "id": "m06-review",
+              "kind": "review",
+              "title": "Module 1 review",
+              "topic": "Check what you learned in Module 1",
+              "published": false
+            },
+            {
+              "id": "m06-interview",
+              "kind": "interview",
+              "title": "Module 1 interview questions",
+              "topic": "Interview questions on data analysis with pandas",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "pd02",
+          "number": 2,
+          "title": "Beyond Pandas: Fast, Reproducible Analysis",
+          "summary": "NumPy, time series, databases and APIs, fast local engines and reproducible workflows.",
+          "topicCount": 6,
+          "projectCount": 1,
+          "plannedLessons": 6,
+          "projects": [
+            "A reproducible pipeline from an API and a database to a report"
+          ],
+          "items": [
+            {
+              "id": "pd02-overview",
+              "kind": "overview",
+              "title": "Module 2: Beyond Pandas: Fast, Reproducible Analysis",
+              "topic": "NumPy, time series, databases and APIs, fast local engines and reproducible workflows.",
+              "published": false
+            },
+            {
+              "id": "pd02-numpy-arrays-and-vectorised-thinking",
+              "kind": "lesson",
+              "number": 10,
+              "title": "NumPy arrays and vectorised thinking",
+              "topic": "Beyond Pandas: Fast, Reproducible Analysis",
+              "published": false
+            },
+            {
+              "id": "pd02-dates-time-zones-and-time-series-in-pand",
+              "kind": "lesson",
+              "number": 11,
+              "title": "Dates, time zones and time series in Pandas",
+              "topic": "Beyond Pandas: Fast, Reproducible Analysis",
+              "published": false
+            },
+            {
+              "id": "pd02-reading-from-databases-apis-and-excel-fi",
+              "kind": "lesson",
+              "number": 12,
+              "title": "Reading from databases, APIs and Excel files into Pandas",
+              "topic": "Beyond Pandas: Fast, Reproducible Analysis",
+              "published": false
+            },
+            {
+              "id": "pd02-fast-local-analytics-with-duckdb-and-pol",
+              "kind": "lesson",
+              "number": 13,
+              "title": "Fast local analytics with DuckDB and Polars",
+              "topic": "Beyond Pandas: Fast, Reproducible Analysis",
+              "published": false
+            },
+            {
+              "id": "pd02-memory-speed-and-working-with-large-file",
+              "kind": "lesson",
+              "number": 14,
+              "title": "Memory, speed and working with large files",
+              "topic": "Beyond Pandas: Fast, Reproducible Analysis",
+              "published": false
+            },
+            {
+              "id": "pd02-reproducible-analysis-notebooks-scripts",
+              "kind": "lesson",
+              "number": 15,
+              "title": "Reproducible analysis: notebooks, scripts and environments",
+              "topic": "Beyond Pandas: Fast, Reproducible Analysis",
+              "published": false
+            },
+            {
+              "id": "pd02-project-a-reproducible-pipeline-from-an-api-and",
+              "kind": "project",
+              "number": 16,
+              "title": "Project: A reproducible pipeline from an API and a database to a report",
+              "topic": "A reproducible pipeline from an API and a database to a report",
+              "published": false
+            },
+            {
+              "id": "pd02-review",
+              "kind": "review",
+              "title": "Module 2 review",
+              "topic": "Check what you learned in Module 2",
+              "published": false
+            },
+            {
+              "id": "pd02-interview",
+              "kind": "interview",
+              "title": "Module 2 interview questions",
+              "topic": "Interview questions on working beyond pandas",
+              "published": false
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "capstone": []
+}

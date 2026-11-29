@@ -1,5 +1,5 @@
 {
-  "_about": "The one list of courses on the site. Adding a course means adding an entry here and its outline in src/data/courses/<slug>.json. Status is one of: live (open), soon (has pages and a roadmap, not open yet), announced (named on the site, no pages yet). Counts live in catalogue-index.json, which `npm run catalogue` writes. The cards setting is \"page\" for a course whose every page has its own social card, and left out for the usual one card per module.",
+  "_about": "The one list of courses on the site. Adding a course means adding an entry here and its outline in src/data/courses/<slug>.json. Status is one of: live (open), soon (has pages and a roadmap, not open yet), announced (named on the site, no pages yet). Counts live in catalogue-index.json, which `npm run catalogue` writes. The cards setting is \"page\" for a course whose every page has its own social card, and left out for the usual one card per module. A course with \"hidden\": true stays in this file and keeps its outline and lessons, but is not shown anywhere on the site and its address returns not found. Remove the flag to bring it back.",
   "courses": [
     {
       "slug": "software-architecture",
@@ -29,24 +29,25 @@
       "levelIds": [
         "beginner",
         "intermediate"
-      ]
+      ],
+      "hidden": true
     },
     {
       "slug": "python",
       "path": "/python",
       "number": "02",
       "kind": "leveled",
-      "title": "Complete Python Programming",
-      "shortTitle": "Python",
+      "title": "Python for AI",
+      "shortTitle": "Python for AI",
       "category": "Programming",
       "author": "Nagendra Palla",
-      "description": "Learn Python from your first program to internals, concurrency and performance. Short lessons, then practice on your own computer.",
-      "seoDescription": "Learn Python from your first program to internals, concurrency and performance. A free course with short lessons and practice on your own computer.",
-      "lede": "From your first program to internals, concurrency and performance, with a lot of practice on your own computer.",
-      "keywords": "python, python programming, learn python, python course, python tutorial, python for beginners",
+      "description": "Learn the Python a data analyst uses every day: variables, data structures, functions, files, and the libraries for cleaning and analysing data. About 80% hands-on practice on your own computer.",
+      "seoDescription": "Learn Python for data analysis and AI: data structures, functions, files and the habits of an analyst. A free, hands-on course, about 80% practice.",
+      "lede": "Only the Python a data analyst needs, learned by writing code on your own computer.",
+      "keywords": "python for ai, python for data analysts, learn python, python for data analysis, python course, python tutorial, python for beginners",
       "tags": [
-        "Beginner to advanced",
-        "Learn by doing",
+        "Beginner friendly",
+        "80% hands-on",
         "Free"
       ],
       "status": "live",
@@ -83,7 +84,8 @@
         "versionQuestion": "Which version of Java is it written for?",
         "versionAnswer": "Java 21 LTS or newer, covering Java 8 through Java 27. When an example uses a feature added after Java 21, its code carries a badge such as “Java 25+”.",
         "readyNote": "All 32 modules across Beginner, Intermediate and Advanced Pure Core Java are open—start from setup or pick any module below."
-      }
+      },
+      "hidden": true
     },
     {
       "slug": "javascript",
@@ -110,7 +112,8 @@
         "versionQuestion": "Which version of Node.js / ECMAScript is it written for?",
         "versionAnswer": "Node.js 22+ / 24+ and modern evergreen browsers, covering pre-ES6 through ES2025. Browser-only DOM and Web API lessons run in DevTools.",
         "readyNote": "All 52 modules across Beginner, Intermediate, Advanced and ECMAScript Evolution are open—start from setup or pick any module below."
-      }
+      },
+      "hidden": true
     },
     {
       "slug": "prompt-engineering",
@@ -137,7 +140,8 @@
         "versionQuestion": "Which model is it written for?",
         "versionAnswer": "None in particular. The lessons teach ideas that hold across models. Every recorded answer names the model and version that produced it, and anything specific to one provider is in its own short lesson.",
         "readyNote": "Level 1 opens first. Later levels open as they are finished."
-      }
+      },
+      "hidden": true
     },
     {
       "slug": "generative-ai-fundamentals",
@@ -165,7 +169,8 @@
         "versionQuestion": "Which model or tool is it written for?",
         "versionAnswer": "None in particular. The lessons teach ideas that hold across providers, and name the version they were checked against wherever a lesson depends on one.",
         "readyNote": "This course is on the roadmap. It opens when its first level is ready."
-      }
+      },
+      "hidden": true
     },
     {
       "slug": "large-language-models",
@@ -193,7 +198,8 @@
         "versionQuestion": "Which model or tool is it written for?",
         "versionAnswer": "None in particular. The lessons teach ideas that hold across providers, and name the version they were checked against wherever a lesson depends on one.",
         "readyNote": "This course is on the roadmap. It opens when its first level is ready."
-      }
+      },
+      "hidden": true
     },
     {
       "slug": "context-engineering",
@@ -221,7 +227,8 @@
         "versionQuestion": "Which model or tool is it written for?",
         "versionAnswer": "None in particular. The lessons teach ideas that hold across providers, and name the version they were checked against wherever a lesson depends on one.",
         "readyNote": "This course is on the roadmap. It opens when its first level is ready."
-      }
+      },
+      "hidden": true
     },
     {
       "slug": "memory-engineering",
@@ -249,7 +256,8 @@
         "versionQuestion": "Which model or tool is it written for?",
         "versionAnswer": "None in particular. The lessons teach ideas that hold across providers, and name the version they were checked against wherever a lesson depends on one.",
         "readyNote": "This course is on the roadmap. It opens when its first level is ready."
-      }
+      },
+      "hidden": true
     },
     {
       "slug": "rag-knowledge-engineering",
@@ -277,7 +285,8 @@
         "versionQuestion": "Which model or tool is it written for?",
         "versionAnswer": "None in particular. The lessons teach ideas that hold across providers, and name the version they were checked against wherever a lesson depends on one.",
         "readyNote": "This course is on the roadmap. It opens when its first level is ready."
-      }
+      },
+      "hidden": true
     },
     {
       "slug": "tool-engineering-mcp",
@@ -305,7 +314,8 @@
         "versionQuestion": "Which model or tool is it written for?",
         "versionAnswer": "None in particular. The lessons teach ideas that hold across providers, and name the version they were checked against wherever a lesson depends on one.",
         "readyNote": "This course is on the roadmap. It opens when its first level is ready."
-      }
+      },
+      "hidden": true
     },
     {
       "slug": "llm-application-engineering",
@@ -333,7 +343,8 @@
         "versionQuestion": "Which model or tool is it written for?",
         "versionAnswer": "None in particular. The lessons teach ideas that hold across providers, and name the version they were checked against wherever a lesson depends on one.",
         "readyNote": "This course is on the roadmap. It opens when its first level is ready."
-      }
+      },
+      "hidden": true
     },
     {
       "slug": "multimodal-ai",
@@ -361,7 +372,8 @@
         "versionQuestion": "Which model or tool is it written for?",
         "versionAnswer": "None in particular. The lessons teach ideas that hold across providers, and name the version they were checked against wherever a lesson depends on one.",
         "readyNote": "This course is on the roadmap. It opens when its first level is ready."
-      }
+      },
+      "hidden": true
     },
     {
       "slug": "ai-agents",
@@ -389,7 +401,8 @@
         "versionQuestion": "Which model or tool is it written for?",
         "versionAnswer": "None in particular. The lessons teach ideas that hold across providers, and name the version they were checked against wherever a lesson depends on one.",
         "readyNote": "This course is on the roadmap. It opens when its first level is ready."
-      }
+      },
+      "hidden": true
     },
     {
       "slug": "harness-engineering",
@@ -417,7 +430,8 @@
         "versionQuestion": "Which model or tool is it written for?",
         "versionAnswer": "None in particular. The lessons teach ideas that hold across providers, and name the version they were checked against wherever a lesson depends on one.",
         "readyNote": "This course is on the roadmap. It opens when its first level is ready."
-      }
+      },
+      "hidden": true
     },
     {
       "slug": "ai-workflow-orchestration",
@@ -445,7 +459,8 @@
         "versionQuestion": "Which model or tool is it written for?",
         "versionAnswer": "None in particular. The lessons teach ideas that hold across providers, and name the version they were checked against wherever a lesson depends on one.",
         "readyNote": "This course is on the roadmap. It opens when its first level is ready."
-      }
+      },
+      "hidden": true
     },
     {
       "slug": "evaluation-engineering",
@@ -473,7 +488,8 @@
         "versionQuestion": "Which model or tool is it written for?",
         "versionAnswer": "None in particular. The lessons teach ideas that hold across providers, and name the version they were checked against wherever a lesson depends on one.",
         "readyNote": "This course is on the roadmap. It opens when its first level is ready."
-      }
+      },
+      "hidden": true
     },
     {
       "slug": "ai-security-governance",
@@ -501,7 +517,8 @@
         "versionQuestion": "Which model or tool is it written for?",
         "versionAnswer": "None in particular. The lessons teach ideas that hold across providers, and name the version they were checked against wherever a lesson depends on one.",
         "readyNote": "This course is on the roadmap. It opens when its first level is ready."
-      }
+      },
+      "hidden": true
     },
     {
       "slug": "llmops-observability",
@@ -529,7 +546,8 @@
         "versionQuestion": "Which model or tool is it written for?",
         "versionAnswer": "None in particular. The lessons teach ideas that hold across providers, and name the version they were checked against wherever a lesson depends on one.",
         "readyNote": "This course is on the roadmap. It opens when its first level is ready."
-      }
+      },
+      "hidden": true
     },
     {
       "slug": "model-selection-cost",
@@ -557,7 +575,8 @@
         "versionQuestion": "Which model or tool is it written for?",
         "versionAnswer": "None in particular. The lessons teach ideas that hold across providers, and name the version they were checked against wherever a lesson depends on one.",
         "readyNote": "This course is on the roadmap. It opens when its first level is ready."
-      }
+      },
+      "hidden": true
     },
     {
       "slug": "architecting-ai-systems",
@@ -585,7 +604,8 @@
         "versionQuestion": "Which model or tool is it written for?",
         "versionAnswer": "None in particular. The lessons teach ideas that hold across providers, and name the version they were checked against wherever a lesson depends on one.",
         "readyNote": "This course is on the roadmap. It opens when its first level is ready."
-      }
+      },
+      "hidden": true
     },
     {
       "slug": "ai-for-backend-engineers",
@@ -614,7 +634,8 @@
         "versionAnswer": "None in particular. The lessons teach ideas that hold across providers, and name the version they were checked against wherever a lesson depends on one.",
         "readyNote": "This course is on the roadmap. It opens when its first level is ready."
       },
-      "audience": "role"
+      "audience": "role",
+      "hidden": true
     },
     {
       "slug": "ai-for-data-analysts",
@@ -631,7 +652,7 @@
       "keywords": "data analyst course, excel, sql, python, pandas, power bi, statistics, ai for data analysts, job ready",
       "tags": [
         "Beginner to advanced",
-        "AI included",
+        "80% hands-on",
         "Free"
       ],
       "status": "soon",
@@ -643,7 +664,8 @@
         "versionAnswer": "The lessons teach ideas that hold across tool versions, and each lesson names the version it was checked against. Power BI Desktop runs on Windows, so the course gives alternatives for other systems. AI exercises use any general assistant and never depend on one product.",
         "readyNote": "This course is on the roadmap. It opens when its first level is ready."
       },
-      "audience": "role"
+      "audience": "role",
+      "hidden": true
     },
     {
       "slug": "ai-for-data-engineers",
@@ -672,7 +694,8 @@
         "versionAnswer": "None in particular. The lessons teach ideas that hold across providers, and name the version they were checked against wherever a lesson depends on one.",
         "readyNote": "This course is on the roadmap. It opens when its first level is ready."
       },
-      "audience": "role"
+      "audience": "role",
+      "hidden": true
     },
     {
       "slug": "ai-for-data-scientists",
@@ -701,7 +724,8 @@
         "versionAnswer": "None in particular. The lessons teach ideas that hold across providers, and name the version they were checked against wherever a lesson depends on one.",
         "readyNote": "This course is on the roadmap. It opens when its first level is ready."
       },
-      "audience": "role"
+      "audience": "role",
+      "hidden": true
     },
     {
       "slug": "dsa-python",
@@ -723,7 +747,8 @@
       "status": "soon",
       "faqSet": "general",
       "motif": "tree",
-      "catalogueId": "T1-04"
+      "catalogueId": "T1-04",
+      "hidden": true
     },
     {
       "slug": "coding-interview-sde",
@@ -745,7 +770,8 @@
       "status": "soon",
       "faqSet": "general",
       "motif": "interview",
-      "catalogueId": "T1-09"
+      "catalogueId": "T1-09",
+      "hidden": true
     },
     {
       "slug": "sql-fundamentals",
@@ -767,7 +793,8 @@
       "status": "soon",
       "faqSet": "general",
       "motif": "database",
-      "catalogueId": "T1-06"
+      "catalogueId": "T1-06",
+      "hidden": true
     },
     {
       "slug": "mysql",
@@ -789,7 +816,8 @@
       "status": "soon",
       "faqSet": "general",
       "motif": "bars",
-      "catalogueId": "T1-07"
+      "catalogueId": "T1-07",
+      "hidden": true
     },
     {
       "slug": "postgresql",
@@ -811,7 +839,8 @@
       "status": "soon",
       "faqSet": "general",
       "motif": "bars",
-      "catalogueId": "T1-08"
+      "catalogueId": "T1-08",
+      "hidden": true
     },
     {
       "slug": "spring-framework",
@@ -833,7 +862,8 @@
       "status": "soon",
       "faqSet": "general",
       "motif": "leaf",
-      "catalogueId": "T2-01"
+      "catalogueId": "T2-01",
+      "hidden": true
     },
     {
       "slug": "spring-boot",
@@ -855,7 +885,8 @@
       "status": "soon",
       "faqSet": "general",
       "motif": "window",
-      "catalogueId": "T2-02"
+      "catalogueId": "T2-02",
+      "hidden": true
     },
     {
       "slug": "spring-security",
@@ -877,7 +908,8 @@
       "status": "soon",
       "faqSet": "general",
       "motif": "shield",
-      "catalogueId": "T2-03"
+      "catalogueId": "T2-03",
+      "hidden": true
     },
     {
       "slug": "spring-data-jpa",
@@ -899,7 +931,8 @@
       "status": "soon",
       "faqSet": "general",
       "motif": "database",
-      "catalogueId": "T2-04"
+      "catalogueId": "T2-04",
+      "hidden": true
     },
     {
       "slug": "hibernate-jpa",
@@ -921,7 +954,8 @@
       "status": "soon",
       "faqSet": "general",
       "motif": "rag",
-      "catalogueId": "T2-05"
+      "catalogueId": "T2-05",
+      "hidden": true
     },
     {
       "slug": "microservices-spring-boot",
@@ -943,7 +977,8 @@
       "status": "soon",
       "faqSet": "general",
       "motif": "services",
-      "catalogueId": "T2-06"
+      "catalogueId": "T2-06",
+      "hidden": true
     },
     {
       "slug": "event-driven-architecture",
@@ -965,7 +1000,8 @@
       "status": "soon",
       "faqSet": "general",
       "motif": "events",
-      "catalogueId": "T2-07"
+      "catalogueId": "T2-07",
+      "hidden": true
     },
     {
       "slug": "distributed-systems-engineering",
@@ -987,7 +1023,8 @@
       "status": "soon",
       "faqSet": "general",
       "motif": "hub",
-      "catalogueId": "T2-08"
+      "catalogueId": "T2-08",
+      "hidden": true
     },
     {
       "slug": "system-design",
@@ -1009,7 +1046,8 @@
       "status": "soon",
       "faqSet": "general",
       "motif": "services",
-      "catalogueId": "T3-02"
+      "catalogueId": "T3-02",
+      "hidden": true
     },
     {
       "slug": "high-level-design",
@@ -1031,7 +1069,8 @@
       "status": "soon",
       "faqSet": "general",
       "motif": "blueprint",
-      "catalogueId": "T3-03"
+      "catalogueId": "T3-03",
+      "hidden": true
     },
     {
       "slug": "low-level-design",
@@ -1053,7 +1092,8 @@
       "status": "soon",
       "faqSet": "general",
       "motif": "layers",
-      "catalogueId": "T3-04"
+      "catalogueId": "T3-04",
+      "hidden": true
     },
     {
       "slug": "design-patterns",
@@ -1075,7 +1115,8 @@
       "status": "soon",
       "faqSet": "general",
       "motif": "tokens",
-      "catalogueId": "T3-05"
+      "catalogueId": "T3-05",
+      "hidden": true
     },
     {
       "slug": "design-principles",
@@ -1097,7 +1138,8 @@
       "status": "soon",
       "faqSet": "general",
       "motif": "harness",
-      "catalogueId": "T3-06"
+      "catalogueId": "T3-06",
+      "hidden": true
     },
     {
       "slug": "domain-driven-design",
@@ -1119,7 +1161,8 @@
       "status": "soon",
       "faqSet": "general",
       "motif": "braces",
-      "catalogueId": "T3-07"
+      "catalogueId": "T3-07",
+      "hidden": true
     },
     {
       "slug": "distributed-systems-design",
@@ -1141,7 +1184,8 @@
       "status": "soon",
       "faqSet": "general",
       "motif": "hub",
-      "catalogueId": "T3-08"
+      "catalogueId": "T3-08",
+      "hidden": true
     },
     {
       "slug": "architecture-decision-records",
@@ -1163,7 +1207,8 @@
       "status": "soon",
       "faqSet": "general",
       "motif": "docs",
-      "catalogueId": "T3-09"
+      "catalogueId": "T3-09",
+      "hidden": true
     },
     {
       "slug": "solution-architect",
@@ -1185,7 +1230,8 @@
       "status": "soon",
       "faqSet": "general",
       "motif": "tokens",
-      "catalogueId": "T3-10"
+      "catalogueId": "T3-10",
+      "hidden": true
     },
     {
       "slug": "attribute-driven-design",
@@ -1207,7 +1253,8 @@
       "status": "soon",
       "faqSet": "general",
       "motif": "sliders",
-      "catalogueId": "T3-11"
+      "catalogueId": "T3-11",
+      "hidden": true
     },
     {
       "slug": "software-architecture-patterns",
@@ -1229,7 +1276,8 @@
       "status": "soon",
       "faqSet": "general",
       "motif": "arch",
-      "catalogueId": "T3-12"
+      "catalogueId": "T3-12",
+      "hidden": true
     },
     {
       "slug": "architecting-modern-applications",
@@ -1251,7 +1299,8 @@
       "status": "soon",
       "faqSet": "general",
       "motif": "cloud",
-      "catalogueId": "T3-13"
+      "catalogueId": "T3-13",
+      "hidden": true
     },
     {
       "slug": "security-for-software-architects",
@@ -1273,7 +1322,8 @@
       "status": "soon",
       "faqSet": "general",
       "motif": "shield",
-      "catalogueId": "T3-14"
+      "catalogueId": "T3-14",
+      "hidden": true
     },
     {
       "slug": "documenting-reviewing-architectures",
@@ -1295,7 +1345,8 @@
       "status": "soon",
       "faqSet": "general",
       "motif": "rag",
-      "catalogueId": "T3-15"
+      "catalogueId": "T3-15",
+      "hidden": true
     },
     {
       "slug": "devops-and-software-architecture",
@@ -1317,7 +1368,8 @@
       "status": "soon",
       "faqSet": "general",
       "motif": "pipeline",
-      "catalogueId": "T3-16"
+      "catalogueId": "T3-16",
+      "hidden": true
     },
     {
       "slug": "soft-skills-for-architects",
@@ -1339,7 +1391,8 @@
       "status": "soon",
       "faqSet": "general",
       "motif": "people",
-      "catalogueId": "T3-17"
+      "catalogueId": "T3-17",
+      "hidden": true
     },
     {
       "slug": "mathematics-for-ml",
@@ -1361,7 +1414,8 @@
       "status": "soon",
       "faqSet": "general",
       "motif": "math",
-      "catalogueId": "T4-01"
+      "catalogueId": "T4-01",
+      "hidden": true
     },
     {
       "slug": "machine-learning",
@@ -1383,7 +1437,8 @@
       "status": "soon",
       "faqSet": "general",
       "motif": "math",
-      "catalogueId": "T4-02"
+      "catalogueId": "T4-02",
+      "hidden": true
     },
     {
       "slug": "artificial-intelligence",
@@ -1405,7 +1460,8 @@
       "status": "soon",
       "faqSet": "general",
       "motif": "flow",
-      "catalogueId": "T4-03"
+      "catalogueId": "T4-03",
+      "hidden": true
     },
     {
       "slug": "deep-neural-networks",
@@ -1427,7 +1483,8 @@
       "status": "soon",
       "faqSet": "general",
       "motif": "neural",
-      "catalogueId": "T4-04"
+      "catalogueId": "T4-04",
+      "hidden": true
     },
     {
       "slug": "nlp",
@@ -1449,7 +1506,8 @@
       "status": "soon",
       "faqSet": "general",
       "motif": "lang",
-      "catalogueId": "T4-05"
+      "catalogueId": "T4-05",
+      "hidden": true
     },
     {
       "slug": "deep-reinforcement-learning",
@@ -1471,7 +1529,8 @@
       "status": "soon",
       "faqSet": "general",
       "motif": "agent",
-      "catalogueId": "T4-06"
+      "catalogueId": "T4-06",
+      "hidden": true
     },
     {
       "slug": "computer-vision",
@@ -1493,7 +1552,8 @@
       "status": "soon",
       "faqSet": "general",
       "motif": "vision",
-      "catalogueId": "T4-07"
+      "catalogueId": "T4-07",
+      "hidden": true
     },
     {
       "slug": "applied-ai-projects",
@@ -1515,7 +1575,8 @@
       "status": "soon",
       "faqSet": "general",
       "motif": "chart",
-      "catalogueId": "T4-08"
+      "catalogueId": "T4-08",
+      "hidden": true
     },
     {
       "slug": "enterprise-ai-architecture",
@@ -1537,7 +1598,8 @@
       "status": "soon",
       "faqSet": "general",
       "motif": "stack",
-      "catalogueId": "T6-02"
+      "catalogueId": "T6-02",
+      "hidden": true
     },
     {
       "slug": "agentic-ai-architecture",
@@ -1559,7 +1621,8 @@
       "status": "soon",
       "faqSet": "general",
       "motif": "agent",
-      "catalogueId": "T6-03"
+      "catalogueId": "T6-03",
+      "hidden": true
     },
     {
       "slug": "multi-agent-systems",
@@ -1581,7 +1644,8 @@
       "status": "soon",
       "faqSet": "general",
       "motif": "people",
-      "catalogueId": "T6-04"
+      "catalogueId": "T6-04",
+      "hidden": true
     },
     {
       "slug": "ai-application-design-patterns",
@@ -1603,7 +1667,8 @@
       "status": "soon",
       "faqSet": "general",
       "motif": "sparkle",
-      "catalogueId": "T6-05"
+      "catalogueId": "T6-05",
+      "hidden": true
     },
     {
       "slug": "ai-infrastructure-deployment",
@@ -1625,7 +1690,8 @@
       "status": "soon",
       "faqSet": "general",
       "motif": "server",
-      "catalogueId": "T6-06"
+      "catalogueId": "T6-06",
+      "hidden": true
     },
     {
       "slug": "adlc",
@@ -1647,7 +1713,8 @@
       "status": "soon",
       "faqSet": "general",
       "motif": "flow",
-      "catalogueId": "T6-07"
+      "catalogueId": "T6-07",
+      "hidden": true
     },
     {
       "slug": "production-ai-systems",
@@ -1669,7 +1736,8 @@
       "status": "soon",
       "faqSet": "general",
       "motif": "chart",
-      "catalogueId": "T6-08"
+      "catalogueId": "T6-08",
+      "hidden": true
     },
     {
       "slug": "react",
@@ -1691,7 +1759,8 @@
       "status": "soon",
       "faqSet": "general",
       "motif": "web",
-      "catalogueId": "T7-01"
+      "catalogueId": "T7-01",
+      "hidden": true
     },
     {
       "slug": "angular",
@@ -1713,7 +1782,8 @@
       "status": "soon",
       "faqSet": "general",
       "motif": "window",
-      "catalogueId": "T7-02"
+      "catalogueId": "T7-02",
+      "hidden": true
     },
     {
       "slug": "nodejs",
@@ -1735,7 +1805,8 @@
       "status": "soon",
       "faqSet": "general",
       "motif": "server",
-      "catalogueId": "T7-03"
+      "catalogueId": "T7-03",
+      "hidden": true
     },
     {
       "slug": "full-stack-application-development",
@@ -1757,7 +1828,8 @@
       "status": "soon",
       "faqSet": "general",
       "motif": "stack",
-      "catalogueId": "T7-04"
+      "catalogueId": "T7-04",
+      "hidden": true
     },
     {
       "slug": "frontend-architecture",
@@ -1779,7 +1851,8 @@
       "status": "soon",
       "faqSet": "general",
       "motif": "window",
-      "catalogueId": "T7-05"
+      "catalogueId": "T7-05",
+      "hidden": true
     },
     {
       "slug": "frontend-performance",
@@ -1801,7 +1874,8 @@
       "status": "soon",
       "faqSet": "general",
       "motif": "perf",
-      "catalogueId": "T7-06"
+      "catalogueId": "T7-06",
+      "hidden": true
     },
     {
       "slug": "clean-code-refactoring",
@@ -1823,7 +1897,8 @@
       "status": "soon",
       "faqSet": "general",
       "motif": "refactor",
-      "catalogueId": "T8-01"
+      "catalogueId": "T8-01",
+      "hidden": true
     },
     {
       "slug": "software-testing-automation",
@@ -1845,7 +1920,8 @@
       "status": "soon",
       "faqSet": "general",
       "motif": "tests",
-      "catalogueId": "T8-02"
+      "catalogueId": "T8-02",
+      "hidden": true
     },
     {
       "slug": "cicd-devops-fundamentals",
@@ -1867,7 +1943,8 @@
       "status": "soon",
       "faqSet": "general",
       "motif": "pipeline",
-      "catalogueId": "T8-03"
+      "catalogueId": "T8-03",
+      "hidden": true
     },
     {
       "slug": "cloud-native-development",
@@ -1889,7 +1966,8 @@
       "status": "soon",
       "faqSet": "general",
       "motif": "cloud",
-      "catalogueId": "T8-04"
+      "catalogueId": "T8-04",
+      "hidden": true
     },
     {
       "slug": "application-security",
@@ -1911,7 +1989,8 @@
       "status": "soon",
       "faqSet": "general",
       "motif": "shield",
-      "catalogueId": "T8-05"
+      "catalogueId": "T8-05",
+      "hidden": true
     },
     {
       "slug": "performance-engineering",
@@ -1933,7 +2012,8 @@
       "status": "soon",
       "faqSet": "general",
       "motif": "perf",
-      "catalogueId": "T8-06"
+      "catalogueId": "T8-06",
+      "hidden": true
     },
     {
       "slug": "technical-leadership",
@@ -1955,7 +2035,8 @@
       "status": "soon",
       "faqSet": "general",
       "motif": "people",
-      "catalogueId": "T8-07"
+      "catalogueId": "T8-07",
+      "hidden": true
     },
     {
       "slug": "git-and-github",
@@ -1977,7 +2058,8 @@
       "status": "soon",
       "faqSet": "general",
       "motif": "git",
-      "catalogueId": "T8-08"
+      "catalogueId": "T8-08",
+      "hidden": true
     },
     {
       "slug": "cloud-fundamentals",
@@ -1999,7 +2081,8 @@
       "status": "soon",
       "faqSet": "general",
       "motif": "cloud",
-      "catalogueId": "T8-09"
+      "catalogueId": "T8-09",
+      "hidden": true
     },
     {
       "slug": "test-driven-development",
@@ -2021,7 +2104,8 @@
       "status": "soon",
       "faqSet": "general",
       "motif": "tests",
-      "catalogueId": "T8-10"
+      "catalogueId": "T8-10",
+      "hidden": true
     },
     {
       "slug": "sdlc-methodologies",
@@ -2043,7 +2127,8 @@
       "status": "soon",
       "faqSet": "general",
       "motif": "flow",
-      "catalogueId": "T8-11"
+      "catalogueId": "T8-11",
+      "hidden": true
     },
     {
       "slug": "django",
@@ -2065,7 +2150,8 @@
       "status": "soon",
       "faqSet": "general",
       "motif": "server",
-      "catalogueId": "T10-01"
+      "catalogueId": "T10-01",
+      "hidden": true
     },
     {
       "slug": "fastapi",
@@ -2087,7 +2173,8 @@
       "status": "soon",
       "faqSet": "general",
       "motif": "api",
-      "catalogueId": "T10-02"
+      "catalogueId": "T10-02",
+      "hidden": true
     },
     {
       "slug": "flask",
@@ -2109,7 +2196,8 @@
       "status": "soon",
       "faqSet": "general",
       "motif": "tokens",
-      "catalogueId": "T10-03"
+      "catalogueId": "T10-03",
+      "hidden": true
     },
     {
       "slug": "expressjs",
@@ -2131,7 +2219,8 @@
       "status": "soon",
       "faqSet": "general",
       "motif": "api",
-      "catalogueId": "T10-04"
+      "catalogueId": "T10-04",
+      "hidden": true
     },
     {
       "slug": "nestjs",
@@ -2153,7 +2242,8 @@
       "status": "soon",
       "faqSet": "general",
       "motif": "stack",
-      "catalogueId": "T10-05"
+      "catalogueId": "T10-05",
+      "hidden": true
     },
     {
       "slug": "nextjs",
@@ -2175,7 +2265,298 @@
       "status": "soon",
       "faqSet": "general",
       "motif": "web",
-      "catalogueId": "T10-06"
+      "catalogueId": "T10-06",
+      "hidden": true
+    },
+    {
+      "slug": "analytics-foundations",
+      "path": "/analytics-foundations",
+      "number": "93",
+      "kind": "leveled",
+      "title": "Analytics Foundations: Thinking, Excel and Statistics",
+      "shortTitle": "Analytics Foundations",
+      "category": "Data Analytics",
+      "author": "Nagendra Palla",
+      "description": "Think like an analyst, turn business questions into metrics, work in spreadsheets and reason with statistics. Learn by doing, about 80% practice.",
+      "seoDescription": "Learn analytics foundations: business questions, KPIs, Excel and statistics for data analysts. A free, hands-on course, about 80% practice.",
+      "lede": "Think like an analyst, then prove it in a spreadsheet and with statistics.",
+      "keywords": "data analytics fundamentals, excel for data analysts, statistics for analysts, kpi, data analyst course",
+      "tags": [
+        "Beginner to Intermediate",
+        "80% hands-on",
+        "Free"
+      ],
+      "status": "soon",
+      "faqSet": "ai",
+      "motif": "math",
+      "setupCta": "See what you need first",
+      "runtimeCopy": {
+        "runDetail": "Nothing runs on this site. You practise on your own computer with Excel or a free spreadsheet, using practice datasets.",
+        "versionQuestion": "Which tools and versions does it use?",
+        "versionAnswer": "The lessons teach ideas that hold across tool versions, and each lesson names the version it was checked against. AI exercises use any general assistant and never depend on one product.",
+        "readyNote": "This course is on the roadmap. It opens when its first level is ready."
+      }
+    },
+    {
+      "slug": "sql-for-data-analysts",
+      "path": "/sql-for-data-analysts",
+      "number": "94",
+      "kind": "leveled",
+      "title": "SQL for Data Analysts",
+      "shortTitle": "SQL for Analysts",
+      "category": "Data Analytics",
+      "author": "Nagendra Palla",
+      "description": "Query data like an analyst: filtering, joining and grouping, then window functions, funnels, cohorts and a small modern data stack. About 80% hands-on.",
+      "seoDescription": "Learn SQL for data analysis: joins, window functions, funnels, cohorts and a modern data stack. A free, hands-on course, about 80% practice.",
+      "lede": "From your first SELECT to cohort analysis and a small data stack.",
+      "keywords": "sql for data analysts, sql course, window functions, cohort analysis, dbt, postgresql",
+      "tags": [
+        "Beginner to Advanced",
+        "80% hands-on",
+        "Free"
+      ],
+      "status": "soon",
+      "faqSet": "ai",
+      "motif": "database",
+      "setupCta": "See what you need first",
+      "runtimeCopy": {
+        "runDetail": "Nothing runs on this site. You practise on your own computer with PostgreSQL (SQLite or DuckDB for the first exercises) and practice datasets.",
+        "versionQuestion": "Which tools and versions does it use?",
+        "versionAnswer": "The lessons teach ideas that hold across tool versions, and each lesson names the version it was checked against. AI exercises use any general assistant and never depend on one product.",
+        "readyNote": "This course is on the roadmap. It opens when its first level is ready."
+      }
+    },
+    {
+      "slug": "data-analysis-with-pandas",
+      "path": "/data-analysis-with-pandas",
+      "number": "95",
+      "kind": "leveled",
+      "title": "Data Analysis with Pandas",
+      "shortTitle": "Pandas",
+      "category": "Data Analytics",
+      "author": "Nagendra Palla",
+      "description": "Load, clean, reshape and explore data with Pandas, then chart it. Built on Python for AI, with about 80% hands-on practice.",
+      "seoDescription": "Learn data analysis with Pandas: loading, cleaning, grouping, merging and charting data. A free, hands-on course, about 80% practice.",
+      "lede": "Clean a messy dataset and explore it with Pandas.",
+      "keywords": "pandas, data analysis with pandas, python data analysis, data cleaning, eda",
+      "tags": [
+        "Intermediate",
+        "80% hands-on",
+        "Free"
+      ],
+      "status": "soon",
+      "faqSet": "ai",
+      "motif": "chart",
+      "setupCta": "See what you need first",
+      "runtimeCopy": {
+        "runDetail": "Nothing runs on this site. You practise on your own computer with Python, Jupyter and Pandas, using practice datasets.",
+        "versionQuestion": "Which tools and versions does it use?",
+        "versionAnswer": "The lessons teach ideas that hold across tool versions, and each lesson names the version it was checked against. AI exercises use any general assistant and never depend on one product.",
+        "readyNote": "This course is on the roadmap. It opens when its first level is ready."
+      }
+    },
+    {
+      "slug": "power-bi-and-storytelling",
+      "path": "/power-bi-and-storytelling",
+      "number": "96",
+      "kind": "leveled",
+      "title": "Power BI, Metrics and Data Storytelling",
+      "shortTitle": "Power BI and Storytelling",
+      "category": "Data Analytics",
+      "author": "Nagendra Palla",
+      "description": "Build dashboards in Power BI, define metrics you can trust, and present your findings so stakeholders act on them. About 80% hands-on.",
+      "seoDescription": "Learn Power BI, business metrics and data storytelling for analysts. A free, hands-on course, about 80% practice.",
+      "lede": "Dashboards, trusted metrics and a story people act on.",
+      "keywords": "power bi, business intelligence, semantic layer, data storytelling, dashboards, data analyst",
+      "tags": [
+        "Intermediate to Advanced",
+        "80% hands-on",
+        "Free"
+      ],
+      "status": "soon",
+      "faqSet": "ai",
+      "motif": "chart",
+      "setupCta": "See what you need first",
+      "runtimeCopy": {
+        "runDetail": "Nothing runs on this site. You practise on your own computer with Power BI Desktop (Windows; the course gives alternatives for other systems) and practice datasets.",
+        "versionQuestion": "Which tools and versions does it use?",
+        "versionAnswer": "The lessons teach ideas that hold across tool versions, and each lesson names the version it was checked against. AI exercises use any general assistant and never depend on one product.",
+        "readyNote": "This course is on the roadmap. It opens when its first level is ready."
+      }
+    },
+    {
+      "slug": "generative-ai-for-analysts",
+      "path": "/generative-ai-for-analysts",
+      "number": "97",
+      "kind": "leveled",
+      "title": "Generative AI, Prompting and Validation for Analysts",
+      "shortTitle": "Generative AI for Analysts",
+      "category": "Data Analytics",
+      "author": "Nagendra Palla",
+      "description": "Understand what language models can and cannot do, write prompts that work, and learn to prove every AI-produced result before you use it. About 80% hands-on.",
+      "seoDescription": "Learn generative AI, prompt engineering and validation for data analysts: limits, prompts and how to check AI-produced analysis. Free, about 80% practice.",
+      "lede": "Use AI the way an analyst should: clearly, carefully and with checks.",
+      "keywords": "generative ai for analysts, prompt engineering, validating ai analysis, llm, data analyst",
+      "tags": [
+        "AI",
+        "80% hands-on",
+        "Free"
+      ],
+      "status": "soon",
+      "faqSet": "ai",
+      "motif": "sparkle",
+      "setupCta": "See what you need first",
+      "runtimeCopy": {
+        "runDetail": "Nothing runs on this site. You practise with any general chat assistant of your choice. Nothing depends on one product.",
+        "versionQuestion": "Which tools and versions does it use?",
+        "versionAnswer": "The lessons teach ideas that hold across tool versions, and each lesson names the version it was checked against. AI exercises use any general assistant and never depend on one product.",
+        "readyNote": "This course is on the roadmap. It opens when its first level is ready."
+      }
+    },
+    {
+      "slug": "ai-powered-analytics",
+      "path": "/ai-powered-analytics",
+      "number": "98",
+      "kind": "leveled",
+      "title": "AI-Powered SQL, Python and BI",
+      "shortTitle": "AI-Powered Analytics",
+      "category": "Data Analytics",
+      "author": "Nagendra Palla",
+      "description": "Use AI to write and review SQL, Python and statistical analysis, and to ask questions of your data in plain language. About 80% hands-on.",
+      "seoDescription": "Learn AI-powered analytics: AI for SQL, Python, statistics and conversational BI. A free, hands-on course, about 80% practice.",
+      "lede": "Let AI draft, and learn to judge what it gives you.",
+      "keywords": "ai sql, text to sql, ai python analysis, conversational analytics, ai for data analysts",
+      "tags": [
+        "AI",
+        "80% hands-on",
+        "Free"
+      ],
+      "status": "soon",
+      "faqSet": "ai",
+      "motif": "lang",
+      "setupCta": "See what you need first",
+      "runtimeCopy": {
+        "runDetail": "Nothing runs on this site. You practise with any general chat assistant, plus SQL, Python and BI tools on your own computer, using synthetic practice datasets.",
+        "versionQuestion": "Which tools and versions does it use?",
+        "versionAnswer": "The lessons teach ideas that hold across tool versions, and each lesson names the version it was checked against. AI exercises use any general assistant and never depend on one product.",
+        "readyNote": "This course is on the roadmap. It opens when its first level is ready."
+      }
+    },
+    {
+      "slug": "analyst-portfolio-and-job-prep",
+      "path": "/analyst-portfolio-and-job-prep",
+      "number": "100",
+      "kind": "leveled",
+      "title": "Analyst Portfolio, Job Preparation and Capstone",
+      "shortTitle": "Portfolio and Job Prep",
+      "category": "Data Analytics",
+      "author": "Nagendra Palla",
+      "description": "Build a public portfolio, practise interviews and finish an end-to-end analytics project that proves you are job-ready. About 80% hands-on.",
+      "seoDescription": "Build a data analyst portfolio, prepare for interviews and finish a capstone project. A free, hands-on course.",
+      "lede": "Finish with a portfolio and a capstone you can show an employer.",
+      "keywords": "data analyst portfolio, data analyst interview, capstone project, job ready",
+      "tags": [
+        "AI",
+        "80% hands-on",
+        "Free"
+      ],
+      "status": "soon",
+      "faqSet": "ai",
+      "motif": "interview",
+      "setupCta": "See what you need first",
+      "runtimeCopy": {
+        "runDetail": "Nothing runs on this site. You work on your own computer with the tools from the earlier courses.",
+        "versionQuestion": "Which tools and versions does it use?",
+        "versionAnswer": "The lessons teach ideas that hold across tool versions, and each lesson names the version it was checked against. AI exercises use any general assistant and never depend on one product.",
+        "readyNote": "This course is on the roadmap. It opens when its first level is ready."
+      }
+    },
+    {
+      "slug": "ai-agents-for-analysts",
+      "path": "/ai-agents-for-analysts",
+      "number": "99",
+      "kind": "leveled",
+      "title": "Reporting Automation and AI Agents for Analysts",
+      "shortTitle": "AI Agents for Analysts",
+      "category": "Data Analytics",
+      "author": "Nagendra Palla",
+      "description": "Automate recurring reports and build a small, controlled analytics agent with approval steps, security controls and monitoring. About 80% hands-on.",
+      "seoDescription": "Learn automated reporting and AI agents for data analysts: pipelines, tools, approvals and monitoring. Free, hands-on, about 80% practice.",
+      "lede": "Automate the routine work, and keep the agent inside its controls.",
+      "keywords": "ai agents for analytics, automated reporting, rag, function calling, data analyst",
+      "tags": [
+        "Intermediate",
+        "80% hands-on",
+        "Free"
+      ],
+      "status": "soon",
+      "faqSet": "ai",
+      "motif": "agent",
+      "setupCta": "See what you need first",
+      "runtimeCopy": {
+        "runDetail": "Nothing runs on this site. You practise with any general chat assistant and Python on your own computer, using synthetic practice datasets only.",
+        "versionQuestion": "Which tools and versions does it use?",
+        "versionAnswer": "The lessons teach ideas that hold across tool versions, and each lesson names the version it was checked against. AI exercises use any general assistant and never depend on one product.",
+        "readyNote": "This course is on the roadmap. It opens when its first level is ready."
+      }
+    },
+    {
+      "slug": "advanced-analytics",
+      "path": "/advanced-analytics",
+      "number": "101",
+      "kind": "leveled",
+      "title": "Advanced Analytics: Experiments, Forecasting and Predictive Models",
+      "shortTitle": "Advanced Analytics",
+      "category": "Data Analytics",
+      "author": "Nagendra Palla",
+      "description": "Answer what caused it, what happens next and who will act: causal methods beyond the A/B test, forecasting with backtests, and segmentation and prediction with scikit-learn. About 80% hands-on.",
+      "seoDescription": "Learn advanced analytics: causal inference, forecasting and predictive modelling with scikit-learn. A free, hands-on course, about 80% practice.",
+      "lede": "The skills that separate a specialist from a report builder.",
+      "keywords": "causal inference, forecasting, time series, scikit-learn, customer segmentation, churn model, data analyst",
+      "tags": [
+        "Advanced",
+        "80% hands-on",
+        "Free"
+      ],
+      "status": "soon",
+      "faqSet": "ai",
+      "motif": "math",
+      "setupCta": "See what you need first",
+      "runtimeCopy": {
+        "runDetail": "Nothing runs on this site. You practise on your own computer with Python, Jupyter, Pandas and scikit-learn, using practice datasets.",
+        "versionQuestion": "Which tools and versions does it use?",
+        "versionAnswer": "The lessons teach ideas that hold across tool versions, and each lesson names the version it was checked against. AI exercises use any general assistant and never depend on one product.",
+        "readyNote": "This course is on the roadmap. It opens when its first level is ready."
+      }
+    },
+    {
+      "slug": "domain-analytics",
+      "path": "/domain-analytics",
+      "number": "102",
+      "kind": "leveled",
+      "title": "Domain Analytics: Product, Marketing, Finance and Operations",
+      "shortTitle": "Domain Analytics",
+      "category": "Data Analytics",
+      "author": "Nagendra Palla",
+      "description": "Apply the analyst toolkit inside a business function: product health, marketing channels, budgets, pricing, operations and risk. About 80% hands-on.",
+      "seoDescription": "Learn domain analytics for product, marketing, finance and operations. A free, hands-on course for data analysts, about 80% practice.",
+      "lede": "Speak the language of the team you are analysing for.",
+      "keywords": "product analytics, marketing analytics, finance analytics, operations analytics, unit economics, data analyst",
+      "tags": [
+        "Advanced",
+        "80% hands-on",
+        "Free"
+      ],
+      "status": "soon",
+      "faqSet": "ai",
+      "motif": "chart",
+      "setupCta": "See what you need first",
+      "runtimeCopy": {
+        "runDetail": "Nothing runs on this site. You practise on your own computer with SQL, Python or a spreadsheet, using practice datasets for a subscription app and a retailer.",
+        "versionQuestion": "Which tools and versions does it use?",
+        "versionAnswer": "The lessons teach ideas that hold across tool versions, and each lesson names the version it was checked against. AI exercises use any general assistant and never depend on one product.",
+        "readyNote": "This course is on the roadmap. It opens when its first level is ready."
+      }
     }
   ],
   "faqSets": {

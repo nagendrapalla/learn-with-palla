@@ -1,0 +1,329 @@
+{
+  "start": {
+    "id": "start",
+    "title": "Start here",
+    "items": [
+      {
+        "id": "setup",
+        "kind": "setup",
+        "number": 0,
+        "title": "Before you start: tools, datasets and how the course works",
+        "topic": "What you install, the practice datasets and the weekly rhythm",
+        "published": false
+      }
+    ]
+  },
+  "capstone": [],
+  "levels": [
+    {
+      "id": "advanced",
+      "name": "Level 1: Advanced analytics",
+      "short": "Advanced",
+      "objective": "Answer the questions that separate a specialist from a reporter: what caused it, what happens next and who will act.",
+      "completion": [
+        "Estimate a causal effect with and without an experiment",
+        "Build and backtest a forecast",
+        "Segment customers and build a predictive model with a stated error rate"
+      ],
+      "modules": [
+        {
+          "id": "aa01",
+          "number": 1,
+          "title": "Experimentation and Causal Thinking",
+          "summary": "Go beyond the simple A/B test: causal questions, experiment pitfalls and methods for data you cannot randomise.",
+          "topicCount": 7,
+          "projectCount": 1,
+          "plannedLessons": 7,
+          "projects": [
+            "Measure the real impact of a loyalty programme without an experiment"
+          ],
+          "items": [
+            {
+              "id": "aa01-overview",
+              "kind": "overview",
+              "title": "Module 1: Experimentation and Causal Thinking",
+              "topic": "Go beyond the simple A/B test: causal questions, experiment pitfalls and methods for data you cannot randomise.",
+              "published": false
+            },
+            {
+              "id": "aa01-correlation-is-not-causation-the-causal",
+              "kind": "lesson",
+              "number": 1,
+              "title": "Correlation is not causation: the causal questions analysts get asked",
+              "topic": "Experimentation and Causal Thinking",
+              "published": false
+            },
+            {
+              "id": "aa01-experiment-pitfalls-peeking-novelty-effe",
+              "kind": "lesson",
+              "number": 2,
+              "title": "Experiment pitfalls: peeking, novelty effects and sample-ratio mismatch",
+              "topic": "Experimentation and Causal Thinking",
+              "published": false
+            },
+            {
+              "id": "aa01-variance-reduction-and-guardrail-metrics",
+              "kind": "lesson",
+              "number": 3,
+              "title": "Variance reduction and guardrail metrics in experiments",
+              "topic": "Experimentation and Causal Thinking",
+              "published": false
+            },
+            {
+              "id": "aa01-quasi-experiments-difference-in-differen",
+              "kind": "lesson",
+              "number": 4,
+              "title": "Quasi-experiments: difference-in-differences and synthetic control",
+              "topic": "Experimentation and Causal Thinking",
+              "published": false
+            },
+            {
+              "id": "aa01-matching-and-propensity-scores-for-obser",
+              "kind": "lesson",
+              "number": 5,
+              "title": "Matching and propensity scores for observational data",
+              "topic": "Experimentation and Causal Thinking",
+              "published": false
+            },
+            {
+              "id": "aa01-heterogeneous-effects-and-uplift-analysi",
+              "kind": "lesson",
+              "number": 6,
+              "title": "Heterogeneous effects and uplift analysis",
+              "topic": "Experimentation and Causal Thinking",
+              "published": false
+            },
+            {
+              "id": "aa01-communicating-a-causal-claim-and-its-lim",
+              "kind": "lesson",
+              "number": 7,
+              "title": "Communicating a causal claim and its limits",
+              "topic": "Experimentation and Causal Thinking",
+              "published": false
+            },
+            {
+              "id": "aa01-project-measure-the-real-impact-of-a-loyalty-pro",
+              "kind": "project",
+              "number": 8,
+              "title": "Project: Measure the real impact of a loyalty programme without an experiment",
+              "topic": "Measure the real impact of a loyalty programme without an experiment",
+              "published": false
+            },
+            {
+              "id": "aa01-review",
+              "kind": "review",
+              "title": "Module 1 review",
+              "topic": "Check what you learned in Module 1",
+              "published": false
+            },
+            {
+              "id": "aa01-interview",
+              "kind": "interview",
+              "title": "Module 1 interview questions",
+              "topic": "Interview questions on causal inference and experimentation",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "aa02",
+          "number": 2,
+          "title": "Forecasting and Time Series Analytics",
+          "summary": "Forecast a business metric, test the forecast honestly and watch it for change.",
+          "topicCount": 7,
+          "projectCount": 1,
+          "plannedLessons": 7,
+          "projects": [
+            "A weekly demand forecast with a backtest"
+          ],
+          "items": [
+            {
+              "id": "aa02-overview",
+              "kind": "overview",
+              "title": "Module 2: Forecasting and Time Series Analytics",
+              "topic": "Forecast a business metric, test the forecast honestly and watch it for change.",
+              "published": false
+            },
+            {
+              "id": "aa02-time-series-anatomy-trend-seasonality-an",
+              "kind": "lesson",
+              "number": 9,
+              "title": "Time series anatomy: trend, seasonality and noise",
+              "topic": "Forecasting and Time Series Analytics",
+              "published": false
+            },
+            {
+              "id": "aa02-baselines-you-must-beat-naive-seasonal-n",
+              "kind": "lesson",
+              "number": 10,
+              "title": "Baselines you must beat: naive, seasonal naive and moving averages",
+              "topic": "Forecasting and Time Series Analytics",
+              "published": false
+            },
+            {
+              "id": "aa02-exponential-smoothing-and-arima-style-mo",
+              "kind": "lesson",
+              "number": 11,
+              "title": "Exponential smoothing and ARIMA-style models in practice",
+              "topic": "Forecasting and Time Series Analytics",
+              "published": false
+            },
+            {
+              "id": "aa02-forecasting-with-regression-features-hol",
+              "kind": "lesson",
+              "number": 12,
+              "title": "Forecasting with regression features, holidays and events",
+              "topic": "Forecasting and Time Series Analytics",
+              "published": false
+            },
+            {
+              "id": "aa02-backtesting-and-forecast-accuracy-metric",
+              "kind": "lesson",
+              "number": 13,
+              "title": "Backtesting and forecast accuracy metrics",
+              "topic": "Forecasting and Time Series Analytics",
+              "published": false
+            },
+            {
+              "id": "aa02-forecast-intervals-and-planning-with-unc",
+              "kind": "lesson",
+              "number": 14,
+              "title": "Forecast intervals and planning with uncertainty",
+              "topic": "Forecasting and Time Series Analytics",
+              "published": false
+            },
+            {
+              "id": "aa02-anomaly-and-change-point-detection-in-bu",
+              "kind": "lesson",
+              "number": 15,
+              "title": "Anomaly and change-point detection in business metrics",
+              "topic": "Forecasting and Time Series Analytics",
+              "published": false
+            },
+            {
+              "id": "aa02-project-a-weekly-demand-forecast-with-a-backtest",
+              "kind": "project",
+              "number": 16,
+              "title": "Project: A weekly demand forecast with a backtest",
+              "topic": "A weekly demand forecast with a backtest",
+              "published": false
+            },
+            {
+              "id": "aa02-review",
+              "kind": "review",
+              "title": "Module 2 review",
+              "topic": "Check what you learned in Module 2",
+              "published": false
+            },
+            {
+              "id": "aa02-interview",
+              "kind": "interview",
+              "title": "Module 2 interview questions",
+              "topic": "Interview questions on forecasting",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "aa03",
+          "number": 3,
+          "title": "Segmentation and Predictive Modelling with scikit-learn",
+          "summary": "Segment customers, build a predictive model and hand it to the business with its limits stated.",
+          "topicCount": 7,
+          "projectCount": 1,
+          "plannedLessons": 7,
+          "projects": [
+            "A churn prediction model and a retention playbook"
+          ],
+          "items": [
+            {
+              "id": "aa03-overview",
+              "kind": "overview",
+              "title": "Module 3: Segmentation and Predictive Modelling with scikit-learn",
+              "topic": "Segment customers, build a predictive model and hand it to the business with its limits stated.",
+              "published": false
+            },
+            {
+              "id": "aa03-from-analysis-to-prediction-framing-a-mo",
+              "kind": "lesson",
+              "number": 17,
+              "title": "From analysis to prediction: framing a modelling question",
+              "topic": "Segmentation and Predictive Modelling with scikit-learn",
+              "published": false
+            },
+            {
+              "id": "aa03-features-leakage-and-train-test-splits",
+              "kind": "lesson",
+              "number": 18,
+              "title": "Features, leakage and train-test splits",
+              "topic": "Segmentation and Predictive Modelling with scikit-learn",
+              "published": false
+            },
+            {
+              "id": "aa03-clustering-customers-into-segments-with",
+              "kind": "lesson",
+              "number": 19,
+              "title": "Clustering customers into segments with k-means",
+              "topic": "Segmentation and Predictive Modelling with scikit-learn",
+              "published": false
+            },
+            {
+              "id": "aa03-logistic-regression-and-decision-trees-f",
+              "kind": "lesson",
+              "number": 20,
+              "title": "Logistic regression and decision trees for classification",
+              "topic": "Segmentation and Predictive Modelling with scikit-learn",
+              "published": false
+            },
+            {
+              "id": "aa03-choosing-and-reading-classification-metr",
+              "kind": "lesson",
+              "number": 21,
+              "title": "Choosing and reading classification metrics",
+              "topic": "Segmentation and Predictive Modelling with scikit-learn",
+              "published": false
+            },
+            {
+              "id": "aa03-explaining-a-model-feature-importance-an",
+              "kind": "lesson",
+              "number": 22,
+              "title": "Explaining a model: feature importance and SHAP",
+              "topic": "Segmentation and Predictive Modelling with scikit-learn",
+              "published": false
+            },
+            {
+              "id": "aa03-handing-a-model-to-the-business-threshol",
+              "kind": "lesson",
+              "number": 23,
+              "title": "Handing a model to the business: thresholds, costs and monitoring",
+              "topic": "Segmentation and Predictive Modelling with scikit-learn",
+              "published": false
+            },
+            {
+              "id": "aa03-project-a-churn-prediction-model-and-a-retention",
+              "kind": "project",
+              "number": 24,
+              "title": "Project: A churn prediction model and a retention playbook",
+              "topic": "A churn prediction model and a retention playbook",
+              "published": false
+            },
+            {
+              "id": "aa03-review",
+              "kind": "review",
+              "title": "Module 3 review",
+              "topic": "Check what you learned in Module 3",
+              "published": false
+            },
+            {
+              "id": "aa03-interview",
+              "kind": "interview",
+              "title": "Module 3 interview questions",
+              "topic": "Interview questions on predictive modelling for analysts",
+              "published": false
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

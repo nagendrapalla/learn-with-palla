@@ -1,14 +1,34 @@
 # Learn With Palla
 
-Learn With Palla is a free learning portal for software and AI, built with React and Vite. Courses cover programming, software architecture and AI engineering, with short lessons, hands-on practice and projects.
+Learn With Palla is a free learning portal, built with React and Vite. **The whole site is focused on one role: data analyst.** Every course aims for about **80% hands-on practice and 20% theory**.
 
-## Courses
-- **60 Days of Software Architecture** (`/software-architecture`): available now, with 38 of 60 lessons published.
-- **Complete Python Programming** (`/python`): available now. 34 modules in three levels, with 162 lessons and 26 projects.
-- **Complete Core Java** (`/java`): available now. 32 modules in three levels, with 143 lessons and 26 projects.
-- **JavaScript** has no content yet and is listed as "Coming soon" (it is `announced` in `src/data/catalogue.json`).
+## Courses (visible)
+The data analyst route, in order. It is `data-analyst` in `src/data/paths.json`. The order is the order to learn in: foundations, SQL, Python, Pandas, BI, advanced analytics, domain skills, then AI (prompting and validation first, then AI-powered analytics, then agents), then the portfolio.
 
-The full plan, with every course, its prerequisites, the learning paths, the course standards and the order of publishing, is in [`docs/curriculum/`](docs/curriculum/README.md). What the platform itself must become to hold them all (build size, catalogue, search, verification) is in [`docs/PLATFORM_PLAN.md`](docs/PLATFORM_PLAN.md). It is the source of truth for what the platform will teach; `src/data/catalogue.json` is what is live.
+1. **Analytics Foundations: Thinking, Excel and Statistics** (`/analytics-foundations`), coming soon: 3 modules, 22 lessons, 3 projects
+2. **SQL for Data Analysts** (`/sql-for-data-analysts`), coming soon: 4 modules, 26 lessons, 4 projects
+3. **Python for AI** (`/python`), **open now**: 14 modules, 69 lessons, 4 projects
+4. **Data Analysis with Pandas** (`/data-analysis-with-pandas`), coming soon: 2 modules, 14 lessons, 2 projects
+5. **Power BI, Metrics and Data Storytelling** (`/power-bi-and-storytelling`), coming soon: 3 modules, 20 lessons, 3 projects
+6. **Advanced Analytics: Experiments, Forecasting and Predictive Models** (`/advanced-analytics`), coming soon: 3 modules, 21 lessons, 3 projects
+7. **Domain Analytics: Product, Marketing, Finance and Operations** (`/domain-analytics`), coming soon: 3 modules, 17 lessons, 3 projects
+8. **Generative AI, Prompting and Validation for Analysts** (`/generative-ai-for-analysts`), coming soon: 3 modules, 21 lessons, 3 projects
+9. **AI-Powered SQL, Python and BI** (`/ai-powered-analytics`), coming soon: 3 modules, 24 lessons, 3 projects
+10. **Reporting Automation and AI Agents for Analysts** (`/ai-agents-for-analysts`), coming soon: 1 modules, 8 lessons, 1 projects
+11. **Analyst Portfolio, Job Preparation and Capstone** (`/analyst-portfolio-and-job-prep`), coming soon: 1 modules, 11 lessons, 1 projects
+
+Courses 1, 2 and 4 to 11 are roadmaps with no lessons written yet. Courses 1, 2, 4, 5 and 8 to 10 come from the old single "AI for Data Analysts" course (now hidden), split by module and de-duplicated; Advanced Analytics and Domain Analytics are new.
+
+**No duplicate lessons.** `npm run catalogue` (and so `npm run build`) fails if two lessons or projects in the visible courses share a title or are near copies. Teach a concept once, where it is first needed; a later course applies it and links back instead of teaching it again.
+
+## Hidden, not deleted
+Everything else (AI for Data Analysts as one course, SQL Fundamentals, Software Architecture, Java, JavaScript, and the other roadmap courses) is **hidden**: it stays in the repository with its outline and lessons, but is not shown anywhere on the site and its address returns "not found".
+- A course is hidden with `"hidden": true` on its entry in `src/data/catalogue.json`. Remove the flag to bring it back.
+- A module is hidden with `"hidden": true` on its entry in the course's outline file (`src/data/courses/<slug>.json`). The Python course hides the modules the analyst role does not need this way.
+- A learning path is hidden with `"hidden": true` in `src/data/paths.json`.
+
+## Plans
+There is **one** place for future plans, and it lists roles, not courses: the Roles page (`/roles`, data in `src/data/roles.json`). The earlier course plans are kept for reference in [`docs/archive/`](docs/archive/). The data analyst curriculum is in [`docs/data-analyst-2027/`](docs/data-analyst-2027/README.md). The standard for every course (including the 80/20 rule) is [`docs/curriculum/COURSE_STANDARDS.md`](docs/curriculum/COURSE_STANDARDS.md).
 
 The portal is free and needs no account. It has a home page (`/`), a course catalog with search (`/courses`), a course page with the full curriculum (`/learning-path`), site-wide lesson search (`/search`), and an about page (`/about`). Lesson pages use a sidebar + content-window layout: the course outline and progress sit in the sidebar, the lesson in the content window, with a "Mark as complete" button and previous/next navigation.
 
@@ -40,10 +60,8 @@ The lesson part is made from the lesson title (`slugify` in `src/lib/courseBuild
 - **`npm run build`** runs `vite build`, then `scripts/prerender.mjs`. That writes a real HTML file for every public URL (`dist/<path>/index.html`) with its own head tags and a plain-text summary with links in `<noscript>`, plus `sitemap.xml` (with page images), `robots.txt`, `404.html` and small redirect pages for the old addresses. It also audits every page and prints a warning for a missing, duplicate or over-long title or description, or a missing social image. It works on any static host without rewrite rules; if you add one, rewrite unknown paths to `index.html` (or `404.html`) so the router can render them.
 - **Set `VITE_SITE_URL`** (see `.env.example`) where the site is built, for example `VITE_SITE_URL=https://example.com npm run build`. Without it, canonical links, social URLs, structured data and `sitemap.xml` are skipped, and the build says so.
 
-## Analytics
-Google Analytics 4 is built in and runs in production builds with the Measurement ID `G-W8CP0900PZ`, so there is nothing to configure. To use another property, set `VITE_GA_MEASUREMENT_ID`. To load a Google Tag Manager container instead, set `VITE_GTM_ID=GTM-XXXXXXX`; only one of the two runs, so nothing is counted twice.
-
-`src/lib/analytics.js` loads Google's script only in a production build, never on localhost, and **only after the visitor clicks Accept** on the cookie banner (`src/components/Consent.jsx`). Until then nothing is requested from Google and no cookie is set. Decline keeps it that way. The choice is stored in the browser (`lwp-consent`) and can be changed from "Cookie settings" in the footer or sidebar, which also removes the Google Analytics cookies when someone declines. `/privacy` explains what is collected. The site is a single-page app, so on every route change it sends a `page_view` with the page path, URL and title (the path only, never the query string). In Tag Manager mode it pushes a `virtual_page_view` event to the data layer instead. `trackEvent(name, params)` sends custom events either way. Every page view carries `content_group` (Lesson, Course, Courses, Home, About, Search), and lesson pages add `course`, `lesson_day` and `lesson_title`, so the reports can rank every lesson. The site also sends `share` (with the method), `lesson_complete` and `quiz_submit` (with the score).
+## Analytics, login and backend
+None for now. The site has no analytics, no cookie banner, no login, no API and no database; progress is saved in the visitor's browser only. They were removed on purpose and will be added back later. The earlier code is in git history (accounts API in `worker/`, Google Analytics in `src/lib/analytics.js`).
 
 ## Deploying
 The site deploys to Cloudflare as a Worker with static assets, built from GitHub (build command `npm run build`, deploy command `npx wrangler deploy`, production branch `main`). `wrangler.jsonc` points at `dist`, returns real 404s and drops trailing slashes. Set `VITE_SITE_URL` as a **build** variable. See `docs/CLOUDFLARE_DEPLOYMENT.md` for the exact settings, the security headers, the custom domain steps for `learnwithpalla.in`, rollback and troubleshooting.

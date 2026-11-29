@@ -23,7 +23,7 @@ const catalogue = JSON.parse(fs.readFileSync("src/data/catalogue.json", "utf8"))
 const slugify = (text) => text.toLowerCase().normalize("NFKD").replace(/[̀-ͯ]/g, "").replace(/['’"“”]/g, "").replace(/[^a-z0-9]+/g, "-").replace(/^-+|-+$/g, "");
 
 // ---- the pages to open ----
-let pages = ["/", "/courses", "/courses?topic=ai", "/courses?role=java-backend", "/about", "/privacy", "/sign-in", "/me", "/certificate", "/search?q=test", "/this-page-does-not-exist"];
+let pages = ["/", "/courses", "/roles", "/about", "/privacy", "/search?q=test", "/this-page-does-not-exist"];
 for (const course of JSON.parse(fs.readFileSync("src/data/catalogue.json", "utf8")).courses.filter((c) => c.status === "soon")) pages.push(`/${course.slug}`); // every Coming soon roadmap page
 if (all) {
   const sitemap = fs.readFileSync(path.join(dist, "sitemap.xml"), "utf8");

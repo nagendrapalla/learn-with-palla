@@ -97,10 +97,9 @@ The domain stays registered at Hostinger (renewals are paid there). Only its DNS
    curl -sI https://learnwithpalla.in/day-01.html | grep -i -E "^HTTP|^location"
    ```
    The first should return 200, the second a 301 to `https://learnwithpalla.in/`, and the third a 301 to `/software-architecture/think-like-a-software-architect`.
-9. **Analytics and search.**
+9. **Search.**
    - In Google Search Console, add `learnwithpalla.in` as a **Domain** property. It verifies with a TXT record that you add in Cloudflare DNS.
    - Submit `https://learnwithpalla.in/sitemap.xml`.
-   - Click **Accept** on the cookie banner, then in Google Analytics open **Reports > Realtime**, visit a few pages, and check that hits arrive.
 
 ## 6. Environment variables
 
@@ -109,10 +108,8 @@ The domain stays registered at Hostinger (renewals are paid there). Only its DNS
 | Name | Required | Purpose |
 | --- | --- | --- |
 | `VITE_SITE_URL` | Yes, for SEO | The public address with no trailing slash. Used for canonical links, social tags, structured data and `sitemap.xml`. Without it the build still passes and prints `VITE_SITE_URL is not set`. |
-| `VITE_GA_MEASUREMENT_ID` | No | Google Analytics 4 ID. Defaults to the ID built into `src/lib/analytics.js`. |
-| `VITE_GTM_ID` | No | Load Google Tag Manager instead of Google Analytics directly. This needs a looser Content Security Policy (see below). |
 
-Anything starting with `VITE_` is copied into the public JavaScript, so it is visible to every visitor. **Never put a password, API key or token in a `VITE_` variable.** This site needs no secrets. Analytics IDs are public by design. A `.env` file is ignored by git, and only `.env.example` is committed.
+Anything starting with `VITE_` is copied into the public JavaScript, so it is visible to every visitor. **Never put a password, API key or token in a `VITE_` variable.** This site needs no secrets. A `.env` file is ignored by git, and only `.env.example` is committed.
 
 After adding or changing a variable, run a new build (**Deployments > Retry build**, or push a commit), because the values are read at build time.
 
@@ -143,19 +140,18 @@ The policy was written for how this site actually works. It has no workers, WebA
 
 | Directive | Allows | Reason |
 | --- | --- | --- |
-| `script-src` | `'self'`, `www.googletagmanager.com` | Our own scripts and Google's Analytics script. The theme script is a separate file (`public/theme-init.js`), so no inline script is needed. |
+| `script-src` | `'self'` | Our own scripts. The theme script is a separate file (`public/theme-init.js`), so no inline script is needed. |
 | `style-src` | `'self'`, `fonts.googleapis.com` | Our stylesheet and Google Fonts. |
 | `style-src-attr` | `'unsafe-inline'` | React sets a few `style="..."` attributes (diagram sizes). Inline `<style>` blocks stay forbidden. |
 | `font-src` | `'self'`, `fonts.gstatic.com` | Google Fonts files. |
-| `img-src` | `'self'`, `data:`, Google Analytics hosts | Images and the analytics beacon. |
-| `connect-src` | `'self'`, Google Analytics and Tag Manager hosts | Where analytics sends its data. |
+| `img-src` | `'self'`, `data:` | Images. |
+| `connect-src` | `'self'` | The site makes no outside requests. |
 | `worker-src`, `frame-src`, `object-src` | `'none'` | Not used. |
 | `base-uri`, `form-action` | `'self'` | Blocks injected base tags and form hijacking. |
 | `upgrade-insecure-requests` | n/a | Upgrades any `http://` request to `https://`. |
 
 If something is blocked, the browser console says which directive refused it.
 
-**If you switch on Tag Manager** (`VITE_GTM_ID`), its tags can run inline scripts and load more hosts, so `script-src` will need `'unsafe-inline'` or nonces, and you must add the hosts your tags use. Test in Tag Manager's preview mode before publishing.
 
 **If you add an in-browser code editor later**, revisit the policy first. Editors that use Web Workers need `worker-src 'self' blob:`, WebAssembly runtimes need `'wasm-unsafe-eval'` in `script-src`, and runtimes loaded from a CDN need that host in `script-src` and `connect-src`. Running code in the browser protects the server, not the visitor's page: treat it as untrusted code and run it in a sandboxed frame or worker with the narrowest policy that works. The browser is not a secure server-side sandbox.
 
@@ -235,7 +231,7 @@ Or fix it in git: `git revert <bad commit>` on `main` and push, which deploys th
 | Unknown addresses return 200 instead of 404 | `not_found_handling` is `single-page-application` or a catch-all redirect was added. Use `404-page` and remove the rule. |
 | `/about` redirects to `/about/` | `html_handling` is the default. Set `drop-trailing-slash`. |
 | A page returns 404 | The page is not in `src/lib/seoRoutes.js`, so no file was built for it. Add it and redeploy. |
-| Blank page or missing fonts or analytics | A Content Security Policy violation. Read the console message, then change `hosting/rules.mjs`. |
+| Blank page or missing fonts | A Content Security Policy violation. Read the console message, then change `hosting/rules.mjs`. |
 | Headers are not applied | `dist/_headers` is written by the build from `hosting/rules.mjs`. Check it exists after `npm run build`. It may have at most 100 rules and 2000 characters per line. |
 | Old content after deploying | HTML is always revalidated. Hard refresh, and check that the build you expect is the production one. |
 | Analytics shows nothing | Tracking starts only after a visitor clicks **Accept** on the cookie banner, and never runs on `localhost` or in development. Click Accept first, then browse. Ad blockers also hide it. |

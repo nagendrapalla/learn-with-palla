@@ -1,12 +1,9 @@
 import { useEffect, useState } from "react";
 import { Link, NavLink, useLocation } from "react-router-dom";
-import { CookieSettingsLink } from "./Consent.jsx";
 import { Icon } from "./Icons.jsx";
-import { LIVE_COURSES, newsletterUrl, upcomingCourses } from "../lib/curriculum.js";
-import { TOPICS } from "../lib/topics.js";
+import { LIVE_COURSES, upcomingCourses } from "../lib/curriculum.js";
 import { useProgress } from "../lib/progress.js";
 import { toggleTheme, useTheme } from "../lib/theme.js";
-import { useAccount } from "../lib/account.js";
 
 // The footer names only the first few upcoming courses. The Courses page lists them all.
 const FOOTER_SOON = 5;
@@ -14,6 +11,7 @@ const FOOTER_SOON = 5;
 const navigation = [
   { to: "/", label: "Home" },
   { to: "/courses", label: "Courses" },
+  { to: "/roles", label: "Roles" },
   { to: "/about", label: "About me" },
 ];
 
@@ -44,7 +42,6 @@ export function Header() {
   const [menuOpen, setMenuOpen] = useState(false);
   const location = useLocation();
   const progress = useProgress();
-  const account = useAccount();
 
   useEffect(() => {
     setMenuOpen(false);
@@ -85,7 +82,6 @@ export function Header() {
               </NavLink>
             ))}
           </nav>
-          {account.available ? <Link className="nav-link account-link" to={account.user ? "/me" : "/sign-in"}>{account.user ? "My learning" : "Sign in"}</Link> : null}
           <Link className="btn btn-primary header-cta" to={progress.started ? progress.resumePath : "/courses"}>
             {progress.started ? "Continue learning" : "Start learning"}
           </Link>
@@ -102,22 +98,19 @@ export function Footer() {
         <div className="footer-about">
           <Brand />
           <p>
-            Free courses in programming, software architecture and AI engineering. Short lessons,
-            hands-on practice and no account needed, from your first program to production systems.
+            Free, hands-on courses for the data analyst role: Excel, SQL, Python, Power BI and AI-assisted analytics.
+            About 80% practice, 20% theory, and no account needed.
           </p>
         </div>
         <nav aria-label="Explore">
           <h2>Explore</h2>
           <Link to="/">Home</Link>
           <Link to="/courses">All courses</Link>
-          {TOPICS.map((topic) => (
-            <Link to={`/courses?topic=${topic.key}`} key={topic.key}>{topic.label}</Link>
-          ))}
+          <Link to="/roles">Roles</Link>
           <Link to="/about">About me</Link>
           <Link to="/about#contact">Chat on WhatsApp</Link>
           <Link to="/about#support">Support this site</Link>
           <Link to="/privacy">Privacy</Link>
-          <CookieSettingsLink className="link-button footer-cookie" />
         </nav>
         <nav aria-label="Courses">
           <h2>Courses</h2>
@@ -138,15 +131,6 @@ export function Footer() {
           {upcomingCourses.length > FOOTER_SOON ? <Link className="footer-soon" to="/courses">{upcomingCourses.length - FOOTER_SOON} more coming soon</Link> : null}
           <Link to="/search">Search lessons</Link>
         </nav>
-        <div>
-          <h2>Stay in the loop</h2>
-          <p className="footer-note">
-            A weekly newsletter on software architecture.
-          </p>
-          <a className="footer-link-strong" href={newsletterUrl} target="_blank" rel="noopener noreferrer">
-            Architect's Notebook <Icon name="external" />
-          </a>
-        </div>
       </div>
       <div className="container footer-base">
         <p>Made by Nagendra Palla for people who like to build</p>

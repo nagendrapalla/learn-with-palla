@@ -26,7 +26,9 @@ export const newsletterUrl =
 
 
 const sets = catalogueData.faqSets || {};
-export const CATALOGUE = catalogueData.courses.map((entry) => ({
+// A course with "hidden": true in catalogue.json stays on disk, outline and lessons included, but is not part of
+// the site: it is left out of every list, search and address.
+export const CATALOGUE = catalogueData.courses.filter((entry) => !entry.hidden).map((entry) => ({
   ...withKindDefaults(entry),
   runtimeCopy: entry.runtimeCopy || sets[entry.faqSet]?.runtimeCopy,
   setupCta: entry.setupCta || sets[entry.faqSet]?.setupCta,
@@ -48,14 +50,14 @@ export const COURSE_ENTRIES = CATALOGUE.filter((entry) => entry.status !== "anno
 export const LIVE_COURSES = CATALOGUE.filter((entry) => entry.status === "live");
 
 // The course that "Continue learning" falls back to when nothing else is known.
-export const DEFAULT_SLUG = "software-architecture";
+export const DEFAULT_SLUG = "python";
 export const DEFAULT_COURSE = metaBySlug.get(DEFAULT_SLUG);
 
 // Shared wording for the course pages of a family of courses (a course names its set in "faqSet").
 export const faqSets = catalogueData.faqSets || {};
 
 // Learning paths for the Courses page. Each step is a course, or a choice between courses.
-export const PATHS = pathData.paths.map((path) => ({
+export const PATHS = pathData.paths.filter((path) => !path.hidden).map((path) => ({
   ...path,
   coverCourse: metaBySlug.get(path.cover) || null,
   steps: path.steps
@@ -146,15 +148,13 @@ export function lessonFromPath(pathname) {
   return address ? getCourse(address.courseSlug)?.bySlug.get(address.slug) || null : null;
 }
 
-// Old Software Architecture addresses: /day-01.html and /learning-path. The day addresses need the
-// Software Architecture outline, so pass it (or null while it loads).
+// Old addresses: /day-01.html (the hidden Software Architecture course) and /learning-path.
 export const legacyDay = (pathname) => pathname.match(/^\/day-(\d+)\.html$/)?.[1] ?? null;
-export function legacyTarget(pathname, architecture) {
+export function legacyTarget(pathname) {
   if (/^\/learning-path\/?$/.test(pathname)) return DEFAULT_COURSE.path;
   const day = legacyDay(pathname);
   if (day === null) return null;
-  const lesson = architecture?.byNumber.get(Number(day));
-  return lesson ? lessonPath(lesson) : DEFAULT_COURSE.path;
+  return "/courses"; // the old 60-day course is hidden
 }
 
 // ---------- Search ----------

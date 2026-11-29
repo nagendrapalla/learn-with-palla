@@ -1,0 +1,338 @@
+{
+  "start": {
+    "id": "start",
+    "title": "Start here",
+    "items": [
+      {
+        "id": "setup",
+        "kind": "setup",
+        "number": 0,
+        "title": "Before you start: tools, datasets and how the course works",
+        "topic": "What you install, the practice datasets and the weekly rhythm",
+        "published": false
+      }
+    ]
+  },
+  "levels": [
+    {
+      "id": "beginner",
+      "name": "Level 1: Analyst foundations",
+      "short": "Beginner",
+      "objective": "Think like an analyst, work confidently in a spreadsheet and reason with statistics before you write any code.",
+      "completion": [
+        "Turn a business question into metrics and a plan",
+        "Clean, summarise and report on data in Excel",
+        "Choose and interpret a statistical test, and design an A/B test",
+        "Handle data responsibly and log how you fixed quality problems"
+      ],
+      "modules": [
+        {
+          "id": "m01",
+          "number": 1,
+          "title": "Data Analytics Fundamentals",
+          "summary": "Business questions, metrics, KPIs and data quality, learned through short case studies.",
+          "topicCount": 7,
+          "projectCount": 1,
+          "plannedLessons": 7,
+          "projects": [
+            "KPI tree and measurement plan for an online shop"
+          ],
+          "items": [
+            {
+              "id": "m01-overview",
+              "kind": "overview",
+              "title": "Module 1: Data Analytics Fundamentals",
+              "topic": "Business questions, metrics, KPIs and data quality, learned through short case studies.",
+              "published": false
+            },
+            {
+              "id": "m01-from-a-business-question-to-a-plan-the-a",
+              "kind": "lesson",
+              "number": 1,
+              "title": "From a business question to a plan: the analytics lifecycle",
+              "topic": "Data Analytics Fundamentals",
+              "published": false
+            },
+            {
+              "id": "m01-business-problems-and-analytical-thinkin",
+              "kind": "lesson",
+              "number": 2,
+              "title": "Business problems and analytical thinking",
+              "topic": "Data Analytics Fundamentals",
+              "published": false
+            },
+            {
+              "id": "m01-kpis-metrics-dimensions-and-measures",
+              "kind": "lesson",
+              "number": 3,
+              "title": "KPIs, metrics, dimensions and measures",
+              "topic": "Data Analytics Fundamentals",
+              "published": false
+            },
+            {
+              "id": "m01-building-a-kpi-tree",
+              "kind": "lesson",
+              "number": 4,
+              "title": "Building a KPI tree",
+              "topic": "Data Analytics Fundamentals",
+              "published": false
+            },
+            {
+              "id": "m01-data-types-and-data-quality",
+              "kind": "lesson",
+              "number": 5,
+              "title": "Data types and data quality",
+              "topic": "Data Analytics Fundamentals",
+              "published": false
+            },
+            {
+              "id": "m01-data-ethics-privacy-and-compliance-for-a",
+              "kind": "lesson",
+              "number": 6,
+              "title": "Data ethics, privacy and compliance for analysts",
+              "topic": "Data Analytics Fundamentals",
+              "published": false
+            },
+            {
+              "id": "m01-case-studies-retail-bank-and-clinic",
+              "kind": "lesson",
+              "number": 7,
+              "title": "Case studies: retail, bank and clinic",
+              "topic": "Data Analytics Fundamentals",
+              "published": false
+            },
+            {
+              "id": "m01-project-kpi-tree-and-measurement-plan-fo",
+              "kind": "project",
+              "number": 8,
+              "title": "Project: KPI tree and measurement plan for an online shop",
+              "topic": "KPI tree and measurement plan for an online shop",
+              "published": false
+            },
+            {
+              "id": "m01-review",
+              "kind": "review",
+              "title": "Module 1 review",
+              "topic": "Check what you learned in Module 1",
+              "published": false
+            },
+            {
+              "id": "m01-interview",
+              "kind": "interview",
+              "title": "Module 1 interview questions",
+              "topic": "Interview questions on data analytics fundamentals",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m02",
+          "number": 2,
+          "title": "Excel and Spreadsheet Analytics",
+          "summary": "Formulas, lookups, cleaning, PivotTables and an interactive dashboard, with 40 exercises.",
+          "topicCount": 8,
+          "projectCount": 1,
+          "plannedLessons": 8,
+          "projects": [
+            "Sales performance workbook with a dashboard"
+          ],
+          "items": [
+            {
+              "id": "m02-overview",
+              "kind": "overview",
+              "title": "Module 2: Excel and Spreadsheet Analytics",
+              "topic": "Formulas, lookups, cleaning, PivotTables and an interactive dashboard, with 40 exercises.",
+              "published": false
+            },
+            {
+              "id": "m02-tables-data-types-and-formatting",
+              "kind": "lesson",
+              "number": 9,
+              "title": "Tables, data types and formatting",
+              "topic": "Excel and Spreadsheet Analytics",
+              "published": false
+            },
+            {
+              "id": "m02-formulas-maths-and-logic",
+              "kind": "lesson",
+              "number": 10,
+              "title": "Formulas: maths and logic",
+              "topic": "Excel and Spreadsheet Analytics",
+              "published": false
+            },
+            {
+              "id": "m02-statistical-text-and-date-functions",
+              "kind": "lesson",
+              "number": 11,
+              "title": "Statistical, text and date functions",
+              "topic": "Excel and Spreadsheet Analytics",
+              "published": false
+            },
+            {
+              "id": "m02-lookups-xlookup-index-and-match",
+              "kind": "lesson",
+              "number": 12,
+              "title": "Lookups: XLOOKUP, INDEX and MATCH",
+              "topic": "Excel and Spreadsheet Analytics",
+              "published": false
+            },
+            {
+              "id": "m02-cleaning-data-with-functions-and-power-q",
+              "kind": "lesson",
+              "number": 13,
+              "title": "Cleaning data with functions and Power Query",
+              "topic": "Excel and Spreadsheet Analytics",
+              "published": false
+            },
+            {
+              "id": "m02-pivottables-and-pivot-charts",
+              "kind": "lesson",
+              "number": 14,
+              "title": "PivotTables and pivot charts",
+              "topic": "Excel and Spreadsheet Analytics",
+              "published": false
+            },
+            {
+              "id": "m02-interactive-dashboards-with-slicers",
+              "kind": "lesson",
+              "number": 15,
+              "title": "Interactive dashboards with slicers",
+              "topic": "Excel and Spreadsheet Analytics",
+              "published": false
+            },
+            {
+              "id": "m02-business-reporting-and-reconciliation",
+              "kind": "lesson",
+              "number": 16,
+              "title": "Business reporting and reconciliation",
+              "topic": "Excel and Spreadsheet Analytics",
+              "published": false
+            },
+            {
+              "id": "m02-project-sales-performance-workbook-with",
+              "kind": "project",
+              "number": 17,
+              "title": "Project: Sales performance workbook with a dashboard",
+              "topic": "Sales performance workbook with a dashboard",
+              "published": false
+            },
+            {
+              "id": "m02-review",
+              "kind": "review",
+              "title": "Module 2 review",
+              "topic": "Check what you learned in Module 2",
+              "published": false
+            },
+            {
+              "id": "m02-interview",
+              "kind": "interview",
+              "title": "Module 2 interview questions",
+              "topic": "Interview questions on excel and spreadsheet analytics",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m07",
+          "number": 3,
+          "title": "Statistics and Analytical Reasoning",
+          "summary": "Descriptive and inferential statistics, tests, regression and A/B testing, with 30 problems.",
+          "topicCount": 7,
+          "projectCount": 1,
+          "plannedLessons": 7,
+          "projects": [
+            "A/B test report"
+          ],
+          "items": [
+            {
+              "id": "m07-overview",
+              "kind": "overview",
+              "title": "Module 3: Statistics and Analytical Reasoning",
+              "topic": "Descriptive and inferential statistics, tests, regression and A/B testing, with 30 problems.",
+              "published": false
+            },
+            {
+              "id": "m07-descriptive-statistics-and-distributions",
+              "kind": "lesson",
+              "number": 18,
+              "title": "Descriptive statistics and distributions",
+              "topic": "Statistics and Analytical Reasoning",
+              "published": false
+            },
+            {
+              "id": "m07-probability-and-bayes-rule",
+              "kind": "lesson",
+              "number": 19,
+              "title": "Probability and Bayes' rule",
+              "topic": "Statistics and Analytical Reasoning",
+              "published": false
+            },
+            {
+              "id": "m07-sampling-and-confidence-intervals",
+              "kind": "lesson",
+              "number": 20,
+              "title": "Sampling and confidence intervals",
+              "topic": "Statistics and Analytical Reasoning",
+              "published": false
+            },
+            {
+              "id": "m07-hypothesis-testing-t-tests-and-chi-squar",
+              "kind": "lesson",
+              "number": 21,
+              "title": "Hypothesis testing: t-tests and chi-square",
+              "topic": "Statistics and Analytical Reasoning",
+              "published": false
+            },
+            {
+              "id": "m07-correlation-and-regression",
+              "kind": "lesson",
+              "number": 22,
+              "title": "Correlation and regression",
+              "topic": "Statistics and Analytical Reasoning",
+              "published": false
+            },
+            {
+              "id": "m07-interpreting-results-and-avoiding-common",
+              "kind": "lesson",
+              "number": 23,
+              "title": "Interpreting results and avoiding common mistakes",
+              "topic": "Statistics and Analytical Reasoning",
+              "published": false
+            },
+            {
+              "id": "m07-a-b-testing-design-power-and-analysis",
+              "kind": "lesson",
+              "number": 24,
+              "title": "A/B testing: design, power and analysis",
+              "topic": "Statistics and Analytical Reasoning",
+              "published": false
+            },
+            {
+              "id": "m07-project-a-b-test-report",
+              "kind": "project",
+              "number": 25,
+              "title": "Project: A/B test report",
+              "topic": "A/B test report",
+              "published": false
+            },
+            {
+              "id": "m07-review",
+              "kind": "review",
+              "title": "Module 3 review",
+              "topic": "Check what you learned in Module 3",
+              "published": false
+            },
+            {
+              "id": "m07-interview",
+              "kind": "interview",
+              "title": "Module 3 interview questions",
+              "topic": "Interview questions on statistics and analytical reasoning",
+              "published": false
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "capstone": []
+}

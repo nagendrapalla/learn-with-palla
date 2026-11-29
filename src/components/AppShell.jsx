@@ -2,7 +2,6 @@ import { useEffect, useState } from "react";
 import { Link, useLocation } from "react-router-dom";
 import { Brand, ThemeToggle } from "./Chrome.jsx";
 import { CourseOutline, ProgressBar } from "./Course.jsx";
-import { CookieSettingsLink } from "./Consent.jsx";
 import { Icon } from "./Icons.jsx";
 import { getCourse } from "../lib/curriculum.js";
 import { useProgress } from "../lib/progress.js";
@@ -70,7 +69,6 @@ export function AppShell({ lesson: lessonMatch, children }) {
         </div>
         <div className="sidebar-legal">
           <Link to="/privacy">Privacy</Link>
-          <CookieSettingsLink className="link-button" />
         </div>
       </aside>
       {open ? <div className="sidebar-backdrop" onClick={() => setOpen(false)} aria-hidden="true" /> : null}

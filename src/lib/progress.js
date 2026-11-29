@@ -1,4 +1,3 @@
-import { trackEvent } from "./analytics.js";
 import { useMemo, useSyncExternalStore } from "react";
 import { DEFAULT_COURSE, getCourse, getCourseMeta, lessonPath } from "./curriculum.js";
 import { useCourse } from "./useCourse.js";
@@ -64,20 +63,6 @@ function writeLocal(next) {
 
 let state = readLocal();
 
-// When someone is signed in, account.js registers a function here that sends each change to the server.
-let syncer = null;
-export const setProgressSyncer = (fn) => { syncer = fn; };
-export const exportProgress = () => state;
-// Add what the account holds to this browser. Finished lessons are only ever added here, never removed.
-export function mergeProgress(remote) {
-  const courses = { ...state.courses };
-  for (const [slug, slot] of Object.entries(remote?.courses || {})) {
-    const own = courses[slug] || blank();
-    courses[slug] = { completed: ids([...own.completed, ...(slot.completed || [])]), last: own.last ?? (slot.last == null ? null : String(slot.last)) };
-  }
-  write({ courses, lastCourse: state.lastCourse || remote?.lastCourse || null });
-}
-
 const emit = () => listeners.forEach((listener) => listener());
 
 function write(next) {
@@ -106,17 +91,10 @@ const withSlot = (slug, change) => ({
   courses: { ...state.courses, [slug]: { ...slotOf(slug), ...change } },
 });
 
-function announce(courseSlug, id) {
-  const lesson = getCourse(courseSlug)?.byId.get(String(id));
-  trackEvent("lesson_complete", { lesson_day: lesson?.number ?? String(id), lesson_id: String(id), course: courseSlug });
-}
-
 export function toggleComplete(courseSlug, id) {
   const key = String(id);
   const slot = slotOf(courseSlug);
   const has = slot.completed.includes(key);
-  if (!has) announce(courseSlug, key);
-  syncer?.({ course: courseSlug, lesson: key, completed: !has });
   write(withSlot(courseSlug, { completed: has ? slot.completed.filter((item) => item !== key) : [...slot.completed, key] }));
 }
 

@@ -1,0 +1,139 @@
+{
+  "start": {
+    "id": "start",
+    "title": "Start here",
+    "items": [
+      {
+        "id": "setup",
+        "kind": "setup",
+        "number": 0,
+        "title": "Before you start: tools, datasets and how the course works",
+        "topic": "What you install, the practice datasets and the weekly rhythm",
+        "published": false
+      }
+    ]
+  },
+  "capstone": [],
+  "levels": [
+    {
+      "id": "ai",
+      "name": "Level 1: Reporting automation and agents",
+      "short": "AI",
+      "objective": "Automate recurring reporting and build a small agent that stays inside its controls.",
+      "completion": [
+        "Build an automated report with checks and an approval step",
+        "Connect an agent to data with security controls",
+        "Evaluate and monitor an agent"
+      ],
+      "modules": [
+        {
+          "id": "m18",
+          "number": 1,
+          "title": "Automated Reporting and AI Agents for Analytics",
+          "summary": "Automated reports with checked numbers, then a small, controlled analytics agent with human approval.",
+          "topicCount": 8,
+          "projectCount": 1,
+          "plannedLessons": 8,
+          "projects": [
+            "A reporting agent with an approval step"
+          ],
+          "items": [
+            {
+              "id": "m18-overview",
+              "kind": "overview",
+              "title": "Module 1: Automated Reporting and AI Agents for Analytics",
+              "topic": "Automated reports with checked numbers, then a small, controlled analytics agent with human approval.",
+              "published": false
+            },
+            {
+              "id": "m18-the-reporting-pipeline-numbers-from-quer",
+              "kind": "lesson",
+              "number": 1,
+              "title": "The reporting pipeline: numbers from queries, words from the model",
+              "topic": "Automated Reporting and AI Agents for Analytics",
+              "published": false
+            },
+            {
+              "id": "m18-ranking-and-filtering-automated-findings",
+              "kind": "lesson",
+              "number": 2,
+              "title": "Ranking and filtering automated findings so people read what matters",
+              "topic": "Automated Reporting and AI Agents for Analytics",
+              "published": false
+            },
+            {
+              "id": "m18-agents-tools-and-function-calling",
+              "kind": "lesson",
+              "number": 3,
+              "title": "Agents, tools and function calling",
+              "topic": "Automated Reporting and AI Agents for Analytics",
+              "published": false
+            },
+            {
+              "id": "m18-a-multi-step-analytical-workflow",
+              "kind": "lesson",
+              "number": 4,
+              "title": "A multi-step analytical workflow",
+              "topic": "Automated Reporting and AI Agents for Analytics",
+              "published": false
+            },
+            {
+              "id": "m18-rag-fundamentals-retrieving-definitions",
+              "kind": "lesson",
+              "number": 5,
+              "title": "RAG fundamentals: retrieving definitions and documents",
+              "topic": "Automated Reporting and AI Agents for Analytics",
+              "published": false
+            },
+            {
+              "id": "m18-connecting-an-agent-to-a-database-and-to",
+              "kind": "lesson",
+              "number": 6,
+              "title": "Connecting an agent to a database and to Python, with security controls",
+              "topic": "Automated Reporting and AI Agents for Analytics",
+              "published": false
+            },
+            {
+              "id": "m18-human-approval-workflows",
+              "kind": "lesson",
+              "number": 7,
+              "title": "Human approval workflows",
+              "topic": "Automated Reporting and AI Agents for Analytics",
+              "published": false
+            },
+            {
+              "id": "m18-evaluating-and-monitoring-an-agent",
+              "kind": "lesson",
+              "number": 8,
+              "title": "Evaluating and monitoring an agent",
+              "topic": "Automated Reporting and AI Agents for Analytics",
+              "published": false
+            },
+            {
+              "id": "m18-project-a-reporting-agent-with-an-approv",
+              "kind": "project",
+              "number": 9,
+              "title": "Project: A reporting agent with an approval step",
+              "topic": "A reporting agent with an approval step",
+              "published": false
+            },
+            {
+              "id": "m18-review",
+              "kind": "review",
+              "title": "Module 1 review",
+              "topic": "Check what you learned in Module 1",
+              "published": false
+            },
+            {
+              "id": "m18-interview",
+              "kind": "interview",
+              "title": "Module 1 interview questions",
+              "topic": "Interview questions on automated reporting and ai agents for analytics",
+              "published": false
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

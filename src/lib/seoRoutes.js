@@ -2,9 +2,10 @@
 // Loaded by scripts/prerender.mjs through Vite, so it can read the lesson content directly.
 // It is never imported by the app itself.
 
-import { cardKey, lessonPath, newsletterUrl, upcomingCourses } from "./curriculum.js";
-import { ARCHITECTURE as DEFAULT_COURSE, COURSES, LIVE_FULL as LIVE_COURSES } from "./allCourses.js";
-import { aboutSeo, courseSeo, coursesSeo, homeSeo, lessonSeo, privacySeo, searchSeo } from "./seo.js";
+import { DEFAULT_COURSE, cardKey, lessonPath, newsletterUrl, upcomingCourses } from "./curriculum.js";
+import { COURSES, LIVE_FULL as LIVE_COURSES } from "./allCourses.js";
+import rolesData from "../data/roles.json";
+import { aboutSeo, courseSeo, coursesSeo, homeSeo, lessonSeo, privacySeo, rolesSeo, searchSeo } from "./seo.js";
 
 const content = import.meta.glob("../content/*/*.js", { eager: true });
 const contentFor = (course, item) => content[`../content/${course.contentDir}/${course.contentFile(item)}.js`]?.default;
@@ -14,7 +15,7 @@ const link = (path, label) => `<a href="${esc(path)}">${esc(label)}</a>`;
 const list = (items) => `<ul>${items.map((item) => `<li>${item}</li>`).join("")}</ul>`;
 
 const nav = () =>
-  `<nav aria-label="Main">${list([link("/", "Home"), link("/courses", "Courses"), ...LIVE_COURSES.map((course) => link(course.path, course.title)), link("/about", "About")])}</nav>`;
+  `<nav aria-label="Main">${list([link("/", "Home"), link("/courses", "Courses"), link("/roles", "Roles"), ...LIVE_COURSES.map((course) => link(course.path, course.title)), link("/about", "About")])}</nav>`;
 
 function lessonList(course) {
   return course.groups
@@ -29,6 +30,7 @@ const summaries = {
   home: () => `<h1>${esc("Learn With Palla")}</h1><p>${esc(homeSeo().description)}</p>${nav()}${LIVE_COURSES.map((course) => `<h2>${esc(course.title)}</h2><p>${esc(course.description)}</p>${lessonList(course)}`).join("")}`,
   courses: () => `<h1>Explore courses</h1><p>${esc(coursesSeo().description)}</p>${nav()}${list([...LIVE_COURSES.map((course) => `${link(course.path, course.title)}: ${esc(course.description)}`), ...upcomingCourses.map((c) => `${esc(c.title)} (coming soon)`)])}`,
   course: (course) => `<h1>${esc(course.title)}</h1><p>${esc(course.description)}</p>${nav()}<h2>Lessons</h2>${lessonList(course)}`,
+  roles: () => `<h1>Roles</h1><p>${esc(rolesSeo().description)}</p>${nav()}${list(rolesData.roles.map((role) => `${esc(role.title)} (${role.status === "now" ? "open now" : "planned"}): ${esc(role.summary)}`))}`,
   about: () => `<h1>About Learn With Palla</h1><p>${esc(aboutSeo().description)}</p>${nav()}<p>${link(newsletterUrl, "Follow the newsletter")}</p>`,
   lesson(course, lesson, data) {
     const takeaways = (data?.sections || []).flatMap((s) => s.blocks || []).find((b) => b.type === "takeaways")?.items || [];
@@ -57,16 +59,14 @@ export function indexableRoutes() {
     { path: "/", seo: homeSeo(), body: summaries.home() },
     { path: "/courses", seo: coursesSeo(), body: summaries.courses() },
     ...LIVE_COURSES.flatMap((course) => [courseRoute(course), ...course.pages.map((lesson) => lessonRoute(course, lesson))]),
+    { path: "/roles", seo: rolesSeo(), body: summaries.roles() },
     { path: "/about", seo: aboutSeo(), body: summaries.about() },
   ];
 }
 
-// Old addresses that now redirect. They all belong to the Software Architecture course.
+// Old addresses that now redirect. The /day-NN.html pages belonged to the Software Architecture course, which is hidden.
 export function legacyRedirects() {
-  return [
-    { from: "/learning-path/index.html", to: DEFAULT_COURSE.path },
-    ...DEFAULT_COURSE.lessons.map((lesson) => ({ from: `/day-${String(lesson.number).padStart(2, "0")}.html`, to: lessonPath(lesson) })),
-  ];
+  return [{ from: "/learning-path/index.html", to: DEFAULT_COURSE.path }];
 }
 
 export function duplicateSlugs() {
@@ -82,10 +82,6 @@ export function utilityRoutes() {
   return [
     { path: "/search", seo: searchSeo(), body: `<h1>Search lessons</h1><p>${esc(searchSeo().description)}</p>${nav()}` },
     { path: "/privacy", seo: privacySeo(), body: `<h1>Privacy and cookies</h1><p>${esc(privacySeo().description)}</p>${nav()}` },
-    ...[["/sign-in", "Sign in"], ["/me", "My learning"], ["/admin", "Admin"], ["/certificate", "Certificate"]].map(([path, name]) => {
-      const seo = { title: `${name} | Learn With Palla`, description: `${name} on Learn With Palla.`, path, noindex: true };
-      return { path, seo, body: `<h1>${name}</h1>${nav()}` };
-    }),
     ...COURSES.filter((course) => course.status !== "live").flatMap((course) => [courseRoute(course), ...course.pages.map((lesson) => lessonRoute(course, lesson))]),
   ];
 }
