@@ -1147,3 +1147,6 @@ a.tile:hover .tile-status:not(.is-done) { color: var(--accent); }
 .sidebar .lesson-row-text small { display: none; }
 .sidebar .lesson-row { align-items: center; padding: 8px 16px; }
 .sidebar .status-icon { margin-top: 0; }
+
+/* Sidebar: module titles in the brand amber, so they stand apart from the lesson names. */
+.sidebar .week-head .week-panel-title > span { color: var(--amber-soft); }
