@@ -234,7 +234,7 @@ export default function Home() {
                 <span className="lp-proj-kind"><Icon name="check" /> Capstone</span>
               </span>
               <b>An end-to-end analytics capstone</b>
-              <p>A business question, cleaned data, SQL, an analysis, a dashboard, validated AI use and a recommendation, from start to finish.</p>
+              <p>From a business question to a recommendation, with every earlier skill in one piece of work.</p>
               <small>Portfolio and Job Prep</small>
             </li>
           </ul>

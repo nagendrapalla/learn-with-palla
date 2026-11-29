@@ -1061,7 +1061,7 @@ a.tile:hover .tile-status:not(.is-done) { color: var(--accent); }
 .lp-geo-diamonds::before { opacity: 0.5; }
 
 /* What you will build: a bento grid of project cards, with the capstone as a wide card at the end. */
-.lp-proj-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 18px; max-width: 1040px; margin: 34px auto 0; padding: 0; list-style: none; }
+.lp-proj-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 18px; max-width: 1240px; margin: 34px auto 0; padding: 0; list-style: none; }
 .lp-proj { display: grid; align-content: start; gap: 10px; padding: 20px 22px 22px; border: 1px solid var(--line); border-top: 5px solid var(--amber); border-radius: 16px; background: var(--surface); box-shadow: 0 8px 22px rgba(1, 18, 41, 0.07); transition: transform 0.15s, box-shadow 0.15s; }
 .lp-proj:hover { transform: translateY(-3px); box-shadow: 0 14px 30px rgba(1, 18, 41, 0.12); }
 .lp-proj-top { display: flex; align-items: center; justify-content: space-between; gap: 10px; }
@@ -1070,13 +1070,13 @@ a.tile:hover .tile-status:not(.is-done) { color: var(--accent); }
 .lp-proj-kind svg { width: 16px; height: 16px; }
 .lp-proj b { margin-top: 6px; font: 800 1.22rem/1.25 var(--font-display); letter-spacing: -0.015em; }
 .lp-proj small { align-self: end; margin-top: 4px; color: var(--muted); font-size: 0.86rem; font-weight: 500; }
-.lp-proj.is-capstone { grid-column: span 2; border: 0; background: linear-gradient(135deg, #0E2742, var(--navy)); color: #FFFFFF; box-shadow: 0 16px 36px rgba(1, 18, 41, 0.28), inset 0 0 0 2px var(--amber); }
+.lp-proj.is-capstone { border: 0; background: linear-gradient(135deg, #0E2742, var(--navy)); color: #FFFFFF; box-shadow: 0 16px 36px rgba(1, 18, 41, 0.28), inset 0 0 0 2px var(--amber); }
 .lp-proj.is-capstone .lp-proj-no { background: var(--amber); color: var(--navy); }
 .lp-proj.is-capstone .lp-proj-kind { color: var(--amber); }
-.lp-proj.is-capstone b { font-size: clamp(1.4rem, 2.4vw, 1.8rem); }
-.lp-proj.is-capstone p { max-width: 52ch; color: #C5D0E0; font-size: 1rem; line-height: 1.55; }
+.lp-proj.is-capstone b { font-size: 1.22rem; }
+.lp-proj.is-capstone p { color: #C5D0E0; font-size: 0.92rem; line-height: 1.5; }
 .lp-proj.is-capstone small { color: #A9B7CB; }
 :root[data-theme="dark"] .lp-proj-kind { color: var(--amber); }
 :root[data-theme="dark"] .lp-proj-no { background: var(--amber); color: var(--navy); }
-@media (max-width: 900px) { .lp-proj-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } .lp-proj.is-capstone { grid-column: span 2; } }
-@media (max-width: 600px) { .lp-proj-grid { grid-template-columns: minmax(0, 1fr); } .lp-proj.is-capstone { grid-column: auto; } }
+@media (max-width: 1000px) { .lp-proj-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 600px) { .lp-proj-grid { grid-template-columns: minmax(0, 1fr); } }
