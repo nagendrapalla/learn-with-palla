@@ -855,7 +855,6 @@ a.tile:hover .tile-status:not(.is-done) { color: var(--accent); }
 .lp-head p { color: var(--muted); font-size: 1.04rem; }
 .lp-split { display: grid; grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr); gap: clamp(28px, 6vw, 96px); align-items: start; }
 .lp-split .lp-head { margin-bottom: 0; }
-.lp-more { margin-top: 26px; }
 
 /*gone*/
 
@@ -913,71 +912,17 @@ a.tile:hover .tile-status:not(.is-done) { color: var(--accent); }
 /* ---------- Landing page: the route as cards ---------- */
 
 /* ---------- Landing page: the route as plain text ---------- */
-.lp-more { margin-top: 28px; }
 
 /* ---------- Landing page: the route as a flow (navy, amber and white) ---------- */
-.lp-banner-wrap { display: flex; justify-content: center; }
-.lp-banner { padding: 14px clamp(20px, 4vw, 44px); border-radius: 10px; background: var(--navy); color: #FFFFFF; font: 800 clamp(1.25rem, 2.6vw, 1.9rem)/1.2 var(--font-display); letter-spacing: -0.02em; text-align: center; box-shadow: 0 4px 0 var(--amber); }
-:root[data-theme="dark"] .lp-banner { background: #0E2742; }
-.lp-flow-lede { max-width: 60ch; margin: 22px auto 0; color: var(--muted); font-size: 1.04rem; text-align: center; }
-.lp-more-center { text-align: center; }
-.lp-more-center { margin-top: 36px; }
 
 /* Desktop: five round bubbles in a row, joined by arrows. Labels alternate above and below on a short stem. */
-.lp-flow { --bubble: clamp(96px, 10.5vw, 124px); --label-h: 196px; --stem: 30px; display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); margin: 28px 0 0; padding: 0; list-style: none; }
-.lp-flow-item { position: relative; display: grid; grid-template-rows: var(--label-h) var(--stem) var(--bubble) var(--stem) var(--label-h); justify-items: center; padding-inline: 8px; }
-.lp-flow-item[data-side="top"] .lp-flow-label { grid-row: 1; }
-.lp-flow-item[data-side="top"] .lp-flow-stem { grid-row: 2; }
-.lp-flow-item[data-side="top"] .lp-flow-bubble { grid-row: 3; }
-.lp-flow-item[data-side="bottom"] .lp-flow-bubble { grid-row: 3; }
-.lp-flow-item[data-side="bottom"] .lp-flow-stem { grid-row: 4; }
-.lp-flow-item[data-side="bottom"] .lp-flow-label { grid-row: 5; align-self: start; }
-.lp-flow-item { --g1: #F8A108; --g2: #F26B3A; }
-.lp-flow-item[data-stage="2"] { --g1: #3B82F6; --g2: #22D3EE; }
-.lp-flow-item[data-stage="3"] { --g1: #8B5CF6; --g2: #3B82F6; }
-.lp-flow-item[data-stage="4"] { --g1: #6366F1; --g2: #A855F7; }
-.lp-flow-item[data-stage="5"] { --g1: #F8A108; --g2: #EF4444; }
 /* Each stage's content sits in a box, and each course in a small box of its own. */
-.lp-flow-label { z-index: 1; width: 100%; max-width: 236px; padding: 14px 14px 14px; border: 1px solid var(--line); border-top: 5px solid var(--g1); border-radius: 16px; background: var(--surface); box-shadow: 0 8px 22px rgba(1, 18, 41, 0.08); }
-.lp-flow-item[data-side="top"] .lp-flow-label { align-self: end; }
-.lp-flow-label h3 { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 8px; margin-bottom: 10px; color: var(--ink); font: 800 clamp(1.05rem, 1.5vw, 1.25rem)/1.2 var(--font-display); letter-spacing: -0.015em; }
-.lp-flow-label h3 span { display: grid; place-items: center; width: 26px; height: 26px; border-radius: 8px; background: linear-gradient(135deg, var(--g1), var(--g2)); color: #FFFFFF; font: 800 0.86rem var(--font-display); }
-.lp-flow-label h3 em { padding: 2px 9px; border-radius: 99px; background: var(--amber); color: var(--navy); font: 700 0.62rem var(--font-mono); font-style: normal; letter-spacing: 0.08em; text-transform: uppercase; }
-.lp-flow-label ul { display: grid; gap: 6px; margin: 0; padding: 0; list-style: none; }
-.lp-flow-label li { padding: 7px 10px; border: 1px solid color-mix(in srgb, var(--g1) 22%, transparent); border-left: 4px solid var(--g1); border-radius: 8px; background: color-mix(in srgb, var(--g1) 9%, var(--surface)); color: var(--ink); font-size: clamp(0.82rem, 1.05vw, 0.92rem); font-weight: 500; line-height: 1.3; }
-.lp-flow-stem { position: relative; z-index: 2; width: 3px; background: var(--navy); }
-.lp-flow-stem::before { content: ""; position: absolute; left: 50%; width: 15px; height: 15px; margin-left: -7.5px; border-radius: 50%; background: var(--navy); }
-.lp-flow-item[data-side="top"] .lp-flow-stem::before { top: -8px; }
-.lp-flow-item[data-side="bottom"] .lp-flow-stem::before { bottom: -8px; }
-:root[data-theme="dark"] .lp-flow-stem, :root[data-theme="dark"] .lp-flow-stem::before { background: var(--amber); }
-.lp-flow-bubble { display: grid; place-items: center; width: var(--bubble); height: var(--bubble); border: 4px solid #FFFFFF; border-radius: 50%; background: linear-gradient(135deg, var(--g1), var(--g2)); box-shadow: 0 12px 28px color-mix(in srgb, var(--g2) 42%, transparent), 0 0 0 6px color-mix(in srgb, var(--g1) 16%, transparent); }
-.lp-flow-bubble svg { width: 60%; height: 60%; fill: none; stroke: #FFFFFF; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; filter: drop-shadow(0 2px 3px rgba(1, 18, 41, 0.25)); }
-.lp-flow-bubble svg .wf { fill: rgba(255, 255, 255, 0.24); }
-.lp-flow-bubble svg .yf { fill: #FFE08A; stroke: none; }
-.lp-flow-bubble svg .yl { stroke: #FFE08A; stroke-width: 3.5; }
-.lp-flow-bubble svg .bar { stroke-width: 5; }
-.lp-flow-bubble svg .dark { stroke: #011229; stroke-width: 3.5; }
-:root[data-theme="dark"] .lp-flow-bubble { border-color: #0B1626; }
 /* The arrow from one bubble to the next. */
-.lp-flow-item:not(:last-child)::after { content: ""; position: absolute; top: calc(var(--label-h) + var(--stem) + var(--bubble) / 2 - 1.5px); left: calc(50% + var(--bubble) / 2 + 14px); width: calc(100% - var(--bubble) - 28px); height: 3px; background: var(--navy); }
-.lp-flow-item:not(:last-child)::before { content: ""; position: absolute; z-index: 1; top: calc(var(--label-h) + var(--stem) + var(--bubble) / 2 - 8px); left: calc(150% - var(--bubble) / 2 - 14px); width: 0; height: 0; border-left: 14px solid var(--navy); border-top: 8px solid transparent; border-bottom: 8px solid transparent; transform: translateX(-100%); }
-:root[data-theme="dark"] .lp-flow-item:not(:last-child)::after { background: var(--amber); }
-:root[data-theme="dark"] .lp-flow-item:not(:last-child)::before { border-left-color: var(--amber); }
 
 /* Smaller screens: the stages run down the page, each with its bubble beside its label. */
 @media (max-width: 1023px) {
-  .lp-flow { --bubble: 84px; grid-template-columns: minmax(0, 1fr); max-width: 560px; margin-inline: auto; gap: 0; }
-  .lp-flow-item, .lp-flow-item[data-side] { display: grid; grid-template-columns: var(--bubble) minmax(0, 1fr); grid-template-rows: auto; align-items: start; justify-items: start; gap: 18px; padding: 0 0 44px; }
-  .lp-flow-item .lp-flow-bubble, .lp-flow-item[data-side] .lp-flow-bubble { grid-row: 1; grid-column: 1; align-self: start; }
-  .lp-flow-item .lp-flow-label, .lp-flow-item[data-side] .lp-flow-label { grid-row: 1; grid-column: 2; align-self: start; max-width: none; }
-  .lp-flow-stem { display: none; }
-  .lp-flow-item:last-child { padding-bottom: 0; }
   /* A line runs down from each bubble to the next, ending in an arrowhead. */
-  .lp-flow-item:not(:last-child)::after { top: calc(var(--bubble) + 12px); bottom: 20px; left: calc(var(--bubble) / 2 - 1.5px); width: 3px; height: auto; }
-  .lp-flow-item:not(:last-child)::before { top: auto; bottom: 8px; left: calc(var(--bubble) / 2); transform: translateX(-50%); border-left: 8px solid transparent; border-right: 8px solid transparent; border-top: 12px solid var(--navy); border-bottom: 0; }
-  :root[data-theme="dark"] .lp-flow-item:not(:last-child)::before { border-top-color: var(--amber); border-left-color: transparent; }
 }
-
 
 /* ---------- Landing page: how you learn ---------- */
 .lp-learn-grid { display: grid; grid-template-columns: minmax(0, 0.95fr) minmax(0, 1.05fr); gap: clamp(28px, 6vw, 88px); align-items: center; }
