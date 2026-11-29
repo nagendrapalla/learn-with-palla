@@ -960,6 +960,8 @@ a.tile:hover .tile-status:not(.is-done) { color: var(--accent); }
 .lp-logo { flex: none; width: 22px; height: 22px; }
 .lp-logo + .lp-logo { margin-left: -2px; }
 .lp-skill-icon { flex: none; width: 22px; height: 22px; fill: none; stroke: #011229; stroke-width: 1.9; stroke-linecap: round; stroke-linejoin: round; }
-.lp-tools ul { gap: 6px 14px; }
+.lp-tools ul { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 10px 12px; }
+.lp-tools li { white-space: nowrap; }
+@media (max-width: 560px) { .lp-tools ul { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
 /* On a dark page the logos sit on a light chip, so their own colours (GitHub is black) stay visible. */
 :root[data-theme="dark"] .lp-tools-brand li { border-radius: 10px; background: #FFFFFF; color: #0E1B2E; }

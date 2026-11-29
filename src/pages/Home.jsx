@@ -29,12 +29,15 @@ const projects = [
 // Shown as a strip under the numbers, in place of an empty band. Tools carry their own logo in the logo's own colours.
 const tools = [
   { label: "Excel", logos: ["Excel"] },
+  { label: "Google Sheets", logos: ["Google Sheets"] },
   { label: "SQL", logos: ["SQL"] },
   { label: "Python", logos: ["Python"] },
+  { label: "NumPy", logos: ["NumPy"] },
   { label: "Pandas", logos: ["Pandas"] },
+  { label: "Jupyter", logos: ["Jupyter"] },
+  { label: "scikit-learn", logos: ["scikit-learn"] },
   { label: "Power BI", logos: ["Power BI"] },
   { label: "dbt", logos: ["dbt"] },
-  { label: "scikit-learn", logos: ["scikit-learn"] },
   { label: "Git", logos: ["Git"] },
   { label: "GitHub", logos: ["GitHub"] },
 ];
