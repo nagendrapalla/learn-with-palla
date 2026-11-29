@@ -4,13 +4,13 @@ import { LIVE_COURSES, PATHS } from "../lib/curriculum.js";
 import { homeSeo } from "../lib/seo.js";
 import { useSeo } from "../lib/useSeo.js";
 
-// One drawing for each stage of the route: navy lines with amber fills.
+// One illustration for each stage of the route, drawn in white and yellow on the stage's colour.
 const STAGE_ICONS = [
-  <svg viewBox="0 0 64 64" key="1"><path d="M12 52V12M12 52h42" /><rect x="20" y="34" width="9" height="18" className="fill" /><rect x="34" y="24" width="9" height="28" /><rect x="48" y="14" width="9" height="38" className="fill" /></svg>,
-  <svg viewBox="0 0 64 64" key="2"><ellipse cx="32" cy="16" rx="20" ry="8" className="fill" /><path d="M12 16v16c0 4.4 9 8 20 8s20-3.6 20-8V16M12 32v16c0 4.4 9 8 20 8s20-3.6 20-8V32" /></svg>,
-  <svg viewBox="0 0 64 64" key="3"><circle cx="32" cy="32" r="22" /><circle cx="32" cy="32" r="13" /><circle cx="32" cy="32" r="4" className="fill" /><path d="M32 6v10M32 48v10M6 32h10M48 32h10" /></svg>,
-  <svg viewBox="0 0 64 64" key="4"><path d="M30 8l6 18 18 6-18 6-6 18-6-18-18-6 18-6z" className="fill" /><path d="M52 8v10M47 13h10M12 46v8M8 50h8" /></svg>,
-  <svg viewBox="0 0 64 64" key="5"><rect x="8" y="22" width="48" height="32" rx="5" /><path d="M23 22v-7a3 3 0 0 1 3-3h12a3 3 0 0 1 3 3v7M8 37h48" /><rect x="27" y="33" width="10" height="9" rx="2" className="fill" /></svg>,
+  <svg viewBox="0 0 64 64" key="1"><rect x="8" y="10" width="48" height="34" rx="6" className="wf" /><path d="M18 36V28M28 36V22M38 36V30M48 36V18" className="bar" /><path d="M14 30l11-9 9 6 16-12" className="yl" /><circle cx="50" cy="15" r="3" className="yf" /><path d="M22 54h20M32 44v10" /></svg>,
+  <svg viewBox="0 0 64 64" key="2"><ellipse cx="30" cy="15" rx="18" ry="7" className="wf" /><path d="M12 15v16c0 3.9 8 7 18 7s18-3.1 18-7V15M12 31v16c0 3.9 8 7 18 7s18-3.1 18-7V31" className="wf" /><path d="M12 23c0 3.9 8 7 18 7s18-3.1 18-7" className="yl" /><circle cx="50" cy="48" r="10" className="yf" /><path d="M45 48h10M50 43v10" className="dark" /></svg>,
+  <svg viewBox="0 0 64 64" key="3"><circle cx="30" cy="34" r="22" className="wf" /><circle cx="30" cy="34" r="14" /><circle cx="30" cy="34" r="6" /><circle cx="30" cy="34" r="2.5" className="yf" /><path d="M32 32l20-20" className="yl" /><path d="M44 8l12-0M56 8v12M44 12l8-0" className="yl" /></svg>,
+  <svg viewBox="0 0 64 64" key="4"><path d="M28 8l6 18 18 6-18 6-6 18-6-18-18-6 18-6z" className="wf" /><path d="M28 8l6 18 18 6-18 6-6 18-6-18-18-6 18-6z" /><path d="M50 4l2.5 6 6 2.5-6 2.5-2.5 6-2.5-6-6-2.5 6-2.5z" className="yf" /><path d="M52 44l1.7 4.3 4.3 1.7-4.3 1.7-1.7 4.3-1.7-4.3-4.3-1.7 4.3-1.7z" className="yf" /></svg>,
+  <svg viewBox="0 0 64 64" key="5"><rect x="6" y="20" width="44" height="30" rx="6" className="wf" /><path d="M20 20v-6a3 3 0 0 1 3-3h10a3 3 0 0 1 3 3v6M6 34h44" /><rect x="24" y="30" width="8" height="9" rx="2" className="yf" /><circle cx="49" cy="44" r="11" className="yf" /><path d="M43.5 44.5l4 4 7-8" className="dark" /></svg>,
 ];
 
 // The rhythm of a one-hour lesson (docs/data-analyst-2027/README.md, section 3). Ten minutes of reading, fifty of doing.
@@ -126,9 +126,9 @@ export default function Home() {
             {stages.map((stage, index) => {
               const open = stage.steps.some((course) => course.status === "live");
               return (
-                <li className="lp-flow-item" data-side={index % 2 === 0 ? "top" : "bottom"} key={stage.title}>
+                <li className="lp-flow-item" data-side={index % 2 === 0 ? "top" : "bottom"} data-stage={index + 1} key={stage.title}>
                   <div className="lp-flow-label">
-                    <h3><span>{index + 1}.</span> {stage.title}{open ? <em>Open now</em> : null}</h3>
+                    <h3><span>{index + 1}</span> {stage.title}{open ? <em>Open now</em> : null}</h3>
                     <ul>
                       {stage.steps.map((course) => <li key={course.slug}>{course.shortTitle || course.title}</li>)}
                     </ul>
