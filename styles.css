@@ -867,11 +867,6 @@ a.tile:hover .tile-status:not(.is-done) { color: var(--accent); }
 .lp-by { margin-top: 10px; }
 .lp-by a { color: var(--ink); font-weight: 600; }
 
-.lp-cta { color: #FFFFFF; background: radial-gradient(ellipse at 85% 0%, rgba(47, 124, 246, 0.3), transparent 55%), var(--navy); }
-.lp-cta-inner { display: grid; justify-items: start; gap: 10px; padding-block: clamp(44px, 6vw, 80px); }
-.lp-cta h2 { font-size: clamp(1.9rem, 3.6vw, 2.9rem); font-weight: 800; letter-spacing: -0.03em; }
-.lp-cta p { color: #BFCBDC; font-size: 1.08rem; }
-
 @media (max-width: 960px) {
   .lp-hero-grid, .lp-split { grid-template-columns: minmax(0, 1fr); }
   .lp-route-card { max-width: 520px; }

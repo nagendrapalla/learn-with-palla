@@ -194,19 +194,6 @@ export default function Home() {
           </div>
         </div>
       </section>
-
-      <section className="lp-cta" aria-labelledby="cta-heading">
-        <div className="container lp-cta-inner">
-          <h2 id="cta-heading">Ready to start?</h2>
-          <p>Open the first course and write your first line of Python today.</p>
-          <div className="lp-actions">
-            <Link className="btn btn-primary btn-lg" to={first ? first.path : "/courses"}>
-              {first ? `Start with ${first.title}` : "See the courses"} <Icon name="arrow" />
-            </Link>
-            <Link className="btn btn-outline-light btn-lg" to="/courses">All courses</Link>
-          </div>
-        </div>
-      </section>
     </main>
   );
 }
