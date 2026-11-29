@@ -1,7 +1,6 @@
 import { Link } from "react-router-dom";
 import { Icon } from "../components/Icons.jsx";
 import { CourseList } from "../components/CourseList.jsx";
-import { CourseArt } from "../components/CourseArt.jsx";
 import { ProgressBar } from "../components/Course.jsx";
 import { LIVE_COURSES, PATHS, lessonPath } from "../lib/curriculum.js";
 import { useProgress } from "../lib/progress.js";
@@ -34,35 +33,24 @@ export default function Home() {
   const resume = progress.resume;
   const route = PATHS.find((path) => path.id === "data-analyst")?.steps || [];
   const first = LIVE_COURSES[0];
-  const tiles = ["sql-for-data-analysts", "python", "power-bi-and-storytelling", "ai-powered-analytics"].map((slug) => route.find((course) => course.slug === slug)).filter(Boolean);
 
   return (
     <main>
       <section className="intro">
-        <div className="container intro-grid">
-          <div className="intro-inner">
-            <p className="eyebrow">Learn With Palla · for data analysts</p>
-            <h1>Become a data analyst, <em>by doing the work.</em></h1>
-            <p className="lede">
-              {route.length} free courses, in order: Excel, SQL, Python, Power BI, forecasting and AI-assisted analytics.
-              About 80% practice, 20% theory.
-            </p>
-            <div className="intro-actions">
-              <Link className="btn btn-primary btn-lg" to={first ? first.path : "/courses"}>
-                {first ? `Start with ${first.title}` : "See the courses"} <Icon name="arrow" />
-              </Link>
-              <Link className="text-link" to="/courses">See all courses</Link>
-            </div>
-            <p className="facts">{route.length} courses · 80% hands-on · Free · No sign-up</p>
+        <div className="container intro-inner">
+          <p className="eyebrow">Learn With Palla · for data analysts</p>
+          <h1>Become a data analyst, <em>by doing the work.</em></h1>
+          <p className="lede">
+            {route.length} free courses, in order: Excel, SQL, Python, Power BI, forecasting and AI-assisted analytics.
+            About 80% practice, 20% theory.
+          </p>
+          <div className="intro-actions">
+            <Link className="btn btn-primary btn-lg" to={first ? first.path : "/courses"}>
+              {first ? `Start with ${first.title}` : "See the courses"} <Icon name="arrow" />
+            </Link>
+            <Link className="text-link" to="/courses">See all courses</Link>
           </div>
-          <div className="intro-tiles" aria-hidden="true">
-            {tiles.map((course) => (
-              <Link className="intro-tile" to={course.path} tabIndex={-1} key={course.slug}>
-                <CourseArt course={course} label={false} />
-                <span>{course.shortTitle || course.title}</span>
-              </Link>
-            ))}
-          </div>
+          <p className="facts">{route.length} courses · 80% hands-on · Free · No sign-up</p>
         </div>
       </section>
 
@@ -101,7 +89,7 @@ export default function Home() {
       <section className="section section-line" aria-labelledby="finish-heading">
         <div className="container split">
           <h2 id="finish-heading">What you finish with.</h2>
-          <ul className="finish-list">
+          <ul className="plain-list">
             {finish.map(([title, text]) => (
               <li key={title}><b>{title}</b><span>{text}</span></li>
             ))}

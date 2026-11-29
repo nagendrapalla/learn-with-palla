@@ -1,5 +1,4 @@
 import { Link } from "react-router-dom";
-import { CourseArt } from "../components/CourseArt.jsx";
 import { Icon } from "../components/Icons.jsx";
 import { ProgressBar } from "../components/Course.jsx";
 import { faqSets, lessonPath } from "../lib/curriculum.js";
@@ -118,29 +117,26 @@ export default function LevelCoursePage({ course }) {
 
   return (
     <main className="lvl">
-      <section className="page-head page-head-course">
-        <div className="container head-grid">
-          <div>
-            <nav className="crumbs" aria-label="Breadcrumb">
-              <Link to="/courses">Courses</Link>
-            </nav>
-            <h1>{course.title}</h1>
-            <p className="lede">{course.lede}</p>
-            <p className="facts">{stats.join(" · ")} · {open ? "Open now" : "Coming soon"}</p>
-            <div className="intro-actions">
-              <Link className="btn btn-primary btn-lg" to={startPath}>
-                {startLabel} <Icon name="arrow" />
-              </Link>
-              {setup ? <Link className="text-link" to={lessonPath(setup)}>{course.setupCta || "Set up first"}</Link> : null}
-            </div>
-            {progress.total && progress.started ? (
-              <div className="course-progress">
-                <ProgressBar percent={progress.percent} label={`${progress.done} of ${progress.total} lessons complete`} />
-                <small>{progress.done} of {progress.total} open lessons complete</small>
-              </div>
-            ) : null}
+      <section className="page-head">
+        <div className="container">
+          <nav className="crumbs" aria-label="Breadcrumb">
+            <Link to="/courses">Courses</Link>
+          </nav>
+          <h1>{course.title}</h1>
+          <p className="lede">{course.lede}</p>
+          <p className="facts">{stats.join(" · ")} · {open ? "Open now" : "Coming soon"}</p>
+          <div className="intro-actions">
+            <Link className="btn btn-primary btn-lg" to={startPath}>
+              {startLabel} <Icon name="arrow" />
+            </Link>
+            {setup ? <Link className="text-link" to={lessonPath(setup)}>{course.setupCta || "Set up first"}</Link> : null}
           </div>
-          <div className="head-art" aria-hidden="true"><CourseArt course={course} /></div>
+          {progress.total && progress.started ? (
+            <div className="course-progress">
+              <ProgressBar percent={progress.percent} label={`${progress.done} of ${progress.total} lessons complete`} />
+              <small>{progress.done} of {progress.total} open lessons complete</small>
+            </div>
+          ) : null}
         </div>
       </section>
 
