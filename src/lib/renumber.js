@@ -33,7 +33,7 @@ export function makeRenumberer(allModules, shownModules) {
   const knownModules = new Set(allModules.map((module) => module.number));
   const changed = [...moduleNo].some(([from, to]) => from !== to) || [...lessonNo].some(([from, to]) => from !== to) || [...projectNo].some(([from, to]) => typeof from === "number" && from !== to);
 
-  const later = (match, before) => (/(^|[.!?]\s+|["“(]\s*)$/.test(before) ? "A later module" : "a later module");
+  const later = (match, before) => (/(^|[.!?]\s+|["“]\s*)$/.test(before) ? "A later module" : "a later module");
   function text(value, fromModule = null) {
     if (!changed || typeof value !== "string") return value;
     return value
