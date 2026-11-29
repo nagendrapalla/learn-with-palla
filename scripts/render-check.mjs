@@ -60,7 +60,7 @@ try {
   for (let i = 0; i < 60 && !served; i += 1) { served = await fetch(base).then((r) => r.ok).catch(() => false); if (!served) await sleep(500); }
   if (!served) throw new Error(`The preview server did not answer at ${base}.`);
   let targets;
-  for (let i = 0; i < 40 && !targets; i += 1) { await sleep(250); targets = await fetch(`http://127.0.0.1:${DEBUG}/json`).then((r) => r.json()).catch(() => null); }
+  for (let i = 0; i < 240 && !targets; i += 1) { await sleep(250); targets = await fetch(`http://127.0.0.1:${DEBUG}/json`).then((r) => r.json()).catch(() => null); }
   if (!targets) throw new Error("Could not start Chrome. Set CHROME to its path.");
   const ws = new WebSocket(targets.find((t) => t.type === "page").webSocketDebuggerUrl);
   await new Promise((resolve) => (ws.onopen = resolve));
