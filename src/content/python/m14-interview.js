@@ -2,7 +2,7 @@ import { interview, a, code } from "./_kit.js";
 
 export default interview({
   id: "m14-interview", module: 14,
-  title: "Module 14 interview questions: Iterators and Generators",
+  title: "Interview questions: Iterators and Generators",
   about: "iterators and generators",
   basic: [
     a("What is the difference between an iterable and an iterator?", "basic", ["An iterable is anything you can loop over, and it can give you an iterator through __iter__. An iterator does the stepping, remembers its position and produces the next item through __next__. Lists are iterables, and iter(a_list) is an iterator."]),

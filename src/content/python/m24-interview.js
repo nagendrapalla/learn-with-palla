@@ -2,7 +2,7 @@ import { interview, a, code } from "./_kit.js";
 
 export default interview({
   id: "m24-interview", module: 24,
-  title: "Module 24 interview questions: Advanced Object-Oriented Python",
+  title: "Interview questions: Advanced Object-Oriented Python",
   about: "advanced object-oriented Python",
   basic: [
     a("What are special methods, and who calls them?", "basic", ["Methods with names such as __len__ and __add__, which Python calls for you when you use len(), operators, indexing, iteration or a call. They are looked up on the type of the object, and not on the instance."]),

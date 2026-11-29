@@ -7,7 +7,10 @@ import { COURSES, LIVE_FULL as LIVE_COURSES } from "./allCourses.js";
 import { aboutSeo, courseSeo, coursesSeo, homeSeo, lessonSeo, privacySeo, searchSeo } from "./seo.js";
 
 const content = import.meta.glob("../content/*/*.js", { eager: true });
-const contentFor = (course, item) => content[`../content/${course.contentDir}/${course.contentFile(item)}.js`]?.default;
+const contentFor = (course, item) => {
+  const data = content[`../content/${course.contentDir}/${course.contentFile(item)}.js`]?.default;
+  return data && course.renumber ? course.renumber.lesson(data) : data;
+};
 
 const esc = (text = "") => String(text).replace(/\[([^\]]+)\]\((?:https?:\/\/|\/)[^\s)]*\)/g, "$1").replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
 const link = (path, label) => `<a href="${esc(path)}">${esc(label)}</a>`;

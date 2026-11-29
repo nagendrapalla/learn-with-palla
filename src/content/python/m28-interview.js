@@ -2,7 +2,7 @@ import { interview, a, code } from "./_kit.js";
 
 export default interview({
   id: "m28-interview", module: 28,
-  title: "Module 28 interview questions: Advanced File Handling and Serialization",
+  title: "Interview questions: Advanced File Handling and Serialization",
   about: "file handling and serialization",
   basic: [
     a("How do you read a file that is bigger than memory?", "basic", ["Iterate over the file object line by line, or read fixed-size chunks in a loop, so that only a small piece is in memory at a time."]),

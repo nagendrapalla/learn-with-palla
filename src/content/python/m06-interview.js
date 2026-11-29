@@ -2,7 +2,7 @@ import { interview, a, code } from "./_kit.js";
 
 export default interview({
   id: "m06-interview", module: 6,
-  title: "Module 6 interview questions: Functions Fundamentals",
+  title: "Interview questions: Functions Fundamentals",
   about: "functions",
   basic: [
     a("What is a function, and why use one?", "basic", ["A named block of code that can be called with inputs and can return a result. Functions avoid repetition, give code meaningful names, make testing easier and keep a change in one place."]),

@@ -2,7 +2,7 @@ import { interview, a, code } from "./_kit.js";
 
 export default interview({
   id: "m22-interview", module: 22,
-  title: "Module 22 interview questions: Python Internals and Execution Model",
+  title: "Interview questions: Python Internals and Execution Model",
   about: "Python internals",
   basic: [
     a("What happens when you run a Python file?", "basic", ["CPython tokenizes the text, parses it into an abstract syntax tree, compiles the tree to bytecode in a code object, and a virtual machine loop executes the bytecode. For imported modules, the bytecode is cached in a .pyc file."]),

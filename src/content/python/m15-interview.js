@@ -2,7 +2,7 @@ import { interview, a, code } from "./_kit.js";
 
 export default interview({
   id: "m15-interview", module: 15,
-  title: "Module 15 interview questions: Decorators and Context Managers",
+  title: "Interview questions: Decorators and Context Managers",
   about: "decorators and context managers",
   basic: [
     a("What is a decorator?", "basic", ["A function that takes a function and returns a function, usually a wrapper that adds behaviour around the original. @decorator above a def is shorthand for name = decorator(name) just after it."], code("def shout(func):\n    def wrapper(*args, **kwargs):\n        return func(*args, **kwargs).upper()\n    return wrapper\n\n@shout\ndef greet():\n    return 'hi'\n\nprint(greet())", "HI")),

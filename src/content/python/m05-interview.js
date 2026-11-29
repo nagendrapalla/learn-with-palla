@@ -2,7 +2,7 @@ import { interview, a, code } from "./_kit.js";
 
 export default interview({
   id: "m05-interview", module: 5,
-  title: "Module 5 interview questions: Python Data Structures",
+  title: "Interview questions: Python Data Structures",
   about: "strings, lists, tuples, sets and dictionaries",
   basic: [
     a("What is the difference between a list and a tuple?", "basic", ["A list is mutable: you can add, remove and change items. A tuple is immutable, so it is fixed once created. Tuples suit small groups of related values and can be dictionary keys when their items are hashable."]),

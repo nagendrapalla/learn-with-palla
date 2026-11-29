@@ -7,7 +7,7 @@ import { ReflectionPanel } from "./blocks/Closing.jsx";
 import { ShareLinks } from "../components/Share.jsx";
 import { LessonContext } from "./context.js";
 import { FIGURES, SceneFigure } from "./article/figures.jsx";
-import { pythonBlocks } from "./article/pyblocks.jsx";
+import { ExerciseBlock, pythonBlocks } from "./article/pyblocks.jsx";
 import { ExternalLink, Rich } from "./article/rich.jsx";
 import { lessonActions, useLessonState } from "./lessonState.js";
 import { outlineActions, scrollToSection, useOutline } from "./nav.js";
@@ -203,6 +203,91 @@ function SectionPanel({ sections, active, done, reading }) {
   );
 }
 
+// Practice opens in a popup with one tab per question (five at most), so the lesson itself stays short.
+const MAX_QUESTIONS = 5;
+
+function PracticeDialog({ open, onClose, exercises, day }) {
+  const ref = useRef(null);
+  const [tab, setTab] = useState(0);
+  useEffect(() => {
+    const dialog = ref.current;
+    if (!dialog) return undefined;
+    if (open && !dialog.open) dialog.showModal();
+    if (!open && dialog.open) dialog.close();
+    document.documentElement.style.overflow = open ? "hidden" : "";
+    return () => {
+      document.documentElement.style.overflow = "";
+    };
+  }, [open]);
+  const state = useLessonState(day);
+  const onKeyDown = (event) => {
+    const step = { ArrowRight: 1, ArrowLeft: -1 }[event.key];
+    if (!step) return;
+    event.preventDefault();
+    const next = (tab + step + exercises.length) % exercises.length;
+    setTab(next);
+    document.getElementById(`practice-tab-${next}`)?.focus();
+  };
+  return (
+    <dialog ref={ref} className="art-dialog is-practice" aria-labelledby="art-practice-title" onClose={onClose} onClick={(event) => event.target === ref.current && onClose()}>
+      <div className="art-dialog-head">
+        <h2 id="art-practice-title">Practice</h2>
+        <button type="button" className="art-dialog-x" onClick={onClose} aria-label="Close practice">✕</button>
+      </div>
+      <div className="art-tabs" role="tablist" aria-label="Practice questions" onKeyDown={onKeyDown}>
+        {exercises.map((exercise, i) => {
+          const solved = Boolean(state.exercises[exercise.id]?.solved);
+          return (
+            <button key={exercise.id} id={`practice-tab-${i}`} type="button" role="tab" aria-selected={tab === i} aria-controls={`practice-panel-${i}`} tabIndex={tab === i ? 0 : -1} className={`art-tab${solved ? " is-solved" : ""}`} onClick={() => setTab(i)}>
+              Question {i + 1}{solved ? <span aria-label="solved"> ✓</span> : null}
+            </button>
+          );
+        })}
+      </div>
+      <div className="art-dialog-body">
+        {open
+          ? exercises.map((exercise, i) => (
+              <div key={exercise.id} id={`practice-panel-${i}`} role="tabpanel" aria-labelledby={`practice-tab-${i}`} hidden={tab !== i}>
+                <ExerciseBlock block={{ ...exercise, n: i + 1, total: exercises.length }} />
+              </div>
+            ))
+          : null}
+      </div>
+    </dialog>
+  );
+}
+
+function PracticeLauncher({ exercises, day }) {
+  const [open, setOpen] = useState(false);
+  const state = useLessonState(day);
+  const solved = exercises.filter((exercise) => state.exercises[exercise.id]?.solved).length;
+  return (
+    <div className="art-quiz art-practice">
+      <p>
+        {exercises.length} {exercises.length === 1 ? "question" : "questions"}, one tab each, with hints and the expected output when you want to check. {solved ? <><b>{solved} of {exercises.length}</b> marked solved.</> : "Your progress is saved in this browser."}
+      </p>
+      <button type="button" className="eng-btn" onClick={() => setOpen(true)}>{solved ? "Continue practice" : "Start practice"}</button>
+      <PracticeDialog open={open} onClose={() => setOpen(false)} exercises={exercises} day={day} />
+    </div>
+  );
+}
+
+// A section's own blocks, with its exercises gathered into one popup launcher where the first exercise stood.
+function SectionBlocks({ blocks, day }) {
+  const exercises = blocks.filter((block) => block.type === "exercise").slice(0, MAX_QUESTIONS);
+  if (!exercises.length) return <Blocks blocks={blocks} />;
+  const firstAt = blocks.findIndex((block) => block.type === "exercise");
+  const before = blocks.slice(0, firstAt);
+  const after = blocks.slice(firstAt).filter((block) => block.type !== "exercise");
+  return (
+    <>
+      <Blocks blocks={before} />
+      <PracticeLauncher exercises={exercises} day={day} />
+      <Blocks blocks={after} />
+    </>
+  );
+}
+
 // The assessment opens in a popup, so the article stays short.
 function QuizDialog({ open, onClose }) {
   const ref = useRef(null);
@@ -336,7 +421,7 @@ export default function ArticleLesson({ lesson }) {
         {sections.map((section) => (
           <section key={section.sectionId} id={`sec-${section.sectionId}`} tabIndex={-1} className="art-sec" aria-labelledby={`h-${section.sectionId}`}>
             <h2 id={`h-${section.sectionId}`} className={section.sectionId === "introduction" ? "sr-only" : undefined}>{section.title}</h2>
-            <Blocks blocks={section.blocks.filter((b) => !["assessment", "takeaways", "reflection", "nextDay"].includes(b.type))} />
+            <SectionBlocks day={day} blocks={section.blocks.filter((b) => !["assessment", "takeaways", "reflection", "nextDay"].includes(b.type))} />
 
             {section.sectionId === "introduction" ? (
               <>

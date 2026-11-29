@@ -2,7 +2,7 @@ import { interview, a, code } from "./_kit.js";
 
 export default interview({
   id: "m13-interview", module: 13,
-  title: "Module 13 interview questions: Advanced Collections and Comprehensions",
+  title: "Interview questions: Advanced Collections and Comprehensions",
   about: "collections and comprehensions",
   basic: [
     a("What is a list comprehension?", "basic", ["A compact way to build a list from an iterable, optionally filtering and transforming: [expression for item in iterable if condition]. It makes a new list, and reads as one idea."], code("print([n * n for n in range(5) if n % 2 == 0])", "[0, 4, 16]")),

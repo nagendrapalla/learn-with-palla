@@ -55,7 +55,7 @@ print(len(seen))`, `O False
 print(d)`, "{1: 'float'}", { filename: "same_key.py", note: "All three are equal and have the same hash, so they are one key. The key stays 1, and the last value wins." }),
     ),
     part("classes", "Your own classes", 3,
-      p("By default, an object of your own class is hashable, and its hash comes from its identity, so two separate objects are never equal and never share a key. Lesson 66 showed what happens when you define __eq__: Python removes the default __hash__. If you want equal objects to act as the same key, define both from the same values, and only for objects whose values do not change."),
+      p("By default, an object of your own class is hashable, and its hash comes from its identity, so two separate objects are never equal and never share a key. When you define __eq__ in your own class, Python removes the default __hash__. If you want equal objects to act as the same key, define both from the same values, and only for objects whose values do not change."),
       under("Why Python does not make everything hashable", p("A list could be given a hash worked out from its items. But the moment it changed, the hash would no longer match the position where the list is stored, and the dictionary could no longer find it. Python avoids this whole class of bug by refusing, instead of letting you break a dictionary silently."), code(`print(hash(42), hash(-1), hash(-2))`, "42 -2 -2", { filename: "int_hash.py", note: "In CPython, a small integer is its own hash, except that -1 is reserved as an error signal inside the interpreter, so it becomes -2. This is an implementation detail, shown out of interest." })),
     ),
   ],

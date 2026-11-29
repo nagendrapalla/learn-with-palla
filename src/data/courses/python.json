@@ -59,7 +59,8 @@
               "number": 2,
               "title": "One language, several implementations",
               "topic": "CPython and the others, Python versions, editors and IDEs",
-              "published": true
+              "published": true,
+              "hidden": true
             },
             {
               "id": "m01-interpreter-modes",
@@ -75,7 +76,8 @@
               "number": 4,
               "title": "What happens between your file and the output",
               "topic": "Compiling to bytecode, the virtual machine and the execution process",
-              "published": true
+              "published": true,
+              "hidden": true
             },
             {
               "id": "m01-syntax-basics",
@@ -98,13 +100,6 @@
               "kind": "review",
               "title": "Module 1 review: check yourself and build a small program",
               "topic": "Recap, quiz, real-world case and mini project",
-              "published": true
-            },
-            {
-              "id": "m01-interview",
-              "kind": "interview",
-              "title": "Module 1 interview questions: Introduction to Python",
-              "topic": "Questions asked about Python basics, with answers",
               "published": true
             }
           ]
@@ -171,13 +166,6 @@
               "title": "Module 2 review: check yourself and build a tip calculator",
               "topic": "Recap, quiz, real-world case and mini project",
               "published": true
-            },
-            {
-              "id": "m02-interview",
-              "kind": "interview",
-              "title": "Module 2 interview questions: Variables and Data Types",
-              "topic": "Questions asked about variables, types and conversion, with answers",
-              "published": true
             }
           ]
         },
@@ -235,13 +223,6 @@
               "title": "Module 3 review: check yourself and build a time converter",
               "topic": "Recap, quiz, real-world case and mini project",
               "published": true
-            },
-            {
-              "id": "m03-interview",
-              "kind": "interview",
-              "title": "Module 3 interview questions: Operators and Expressions",
-              "topic": "Questions asked about operators and expressions, with answers",
-              "published": true
             }
           ]
         },
@@ -275,7 +256,8 @@
               "number": 17,
               "title": "Matching a value against patterns",
               "topic": "The match-case statement",
-              "published": true
+              "published": true,
+              "hidden": true
             },
             {
               "id": "m04-for-loops",
@@ -299,20 +281,14 @@
               "number": 20,
               "title": "Loops inside loops, and patterns made of text",
               "topic": "Nested loops and pattern-based programming exercises",
-              "published": true
+              "published": true,
+              "hidden": true
             },
             {
               "id": "m04-review",
               "kind": "review",
               "title": "Module 4 review: check yourself and build FizzBuzz",
               "topic": "Recap, quiz, real-world case and mini project",
-              "published": true
-            },
-            {
-              "id": "m04-interview",
-              "kind": "interview",
-              "title": "Module 4 interview questions: Conditional Statements and Loops",
-              "topic": "Questions asked about conditions and loops, with answers",
               "published": true
             }
           ]
@@ -427,13 +403,6 @@
               "title": "Module 5 review: check yourself and build a word counter",
               "topic": "Recap, quiz, real-world case and mini project",
               "published": true
-            },
-            {
-              "id": "m05-interview",
-              "kind": "interview",
-              "title": "Module 5 interview questions: Python Data Structures",
-              "topic": "Questions asked about strings, lists, tuples, sets and dictionaries, with answers",
-              "published": true
             }
           ]
         },
@@ -500,13 +469,6 @@
               "title": "Module 6 review: check yourself and build a report card",
               "topic": "Recap, quiz, real-world case and mini project",
               "published": true
-            },
-            {
-              "id": "m06-interview",
-              "kind": "interview",
-              "title": "Module 6 interview questions: Functions Fundamentals",
-              "topic": "Questions asked about functions, with answers",
-              "published": true
             }
           ]
         },
@@ -564,13 +526,6 @@
               "title": "Module 7 review: check yourself and build a safe calculator",
               "topic": "Recap, quiz, real-world case and mini project",
               "published": true
-            },
-            {
-              "id": "m07-interview",
-              "kind": "interview",
-              "title": "Module 7 interview questions: Exception Handling Basics",
-              "topic": "Questions asked about exceptions, with answers",
-              "published": true
             }
           ]
         },
@@ -604,7 +559,8 @@
               "number": 42,
               "title": "Running or importing: __name__ and __main__",
               "topic": "The __name__ variable, __main__ and where Python looks for modules",
-              "published": true
+              "published": true,
+              "hidden": true
             },
             {
               "id": "m08-packages",
@@ -612,7 +568,8 @@
               "number": 43,
               "title": "Packages: folders of modules",
               "topic": "Packages, __init__.py, and absolute and relative imports",
-              "published": true
+              "published": true,
+              "hidden": true
             },
             {
               "id": "m08-pip",
@@ -635,13 +592,6 @@
               "kind": "review",
               "title": "Module 8 review: check yourself and build a unit converter module",
               "topic": "Recap, quiz, real-world case and mini project",
-              "published": true
-            },
-            {
-              "id": "m08-interview",
-              "kind": "interview",
-              "title": "Module 8 interview questions: Modules and Packages",
-              "topic": "Questions asked about modules, packages and environments, with answers",
               "published": true
             }
           ]
@@ -684,7 +634,8 @@
               "number": 48,
               "title": "Binary files, and moving around in a file",
               "topic": "Binary files, bytes, file position and pointers",
-              "published": true
+              "published": true,
+              "hidden": true
             },
             {
               "id": "m09-csv-json",
@@ -699,13 +650,6 @@
               "kind": "review",
               "title": "Module 9 review: check yourself and build an expense summary",
               "topic": "Recap, quiz, real-world case and mini project",
-              "published": true
-            },
-            {
-              "id": "m09-interview",
-              "kind": "interview",
-              "title": "Module 9 interview questions: File Handling",
-              "topic": "Questions asked about files, with answers",
               "published": true
             }
           ]
@@ -827,13 +771,6 @@
               "title": "Project 12: reconcile two exports and list the mismatches",
               "topic": "Reconcile two exports",
               "published": false
-            },
-            {
-              "id": "m10-interview",
-              "kind": "interview",
-              "title": "Module 10 interview questions: Beginner Python Projects",
-              "topic": "Questions interviewers ask beginners, with answers",
-              "published": true
             }
           ],
           "projects": [
@@ -936,11 +873,12 @@
             {
               "id": "m11-interview",
               "kind": "interview",
-              "title": "Module 11 interview questions: Advanced Functions",
+              "title": "Interview questions: Advanced Functions",
               "topic": "Questions asked about advanced functions, with answers",
               "published": true
             }
-          ]
+          ],
+          "hidden": true
         },
         {
           "id": "m12",
@@ -1032,7 +970,7 @@
             {
               "id": "m12-interview",
               "kind": "interview",
-              "title": "Module 12 interview questions: Object-Oriented Programming",
+              "title": "Interview questions: Object-Oriented Programming",
               "topic": "Questions asked about object-oriented programming, with answers",
               "published": true
             }
@@ -1085,7 +1023,8 @@
               "number": 75,
               "title": "Hashable objects: what can be a key or a set member",
               "topic": "hash(), hashable and unhashable objects, tuples and frozensets as keys",
-              "published": true
+              "published": true,
+              "hidden": true
             },
             {
               "id": "m13-counter-defaultdict-namedtuple",
@@ -1101,20 +1040,14 @@
               "number": 77,
               "title": "The collections module (2): deque, OrderedDict, ChainMap and choosing well",
               "topic": "deque, OrderedDict, ChainMap, and collection selection and performance",
-              "published": true
+              "published": true,
+              "hidden": true
             },
             {
               "id": "m13-review",
               "kind": "review",
               "title": "Module 13 review: check yourself and build a word counter",
               "topic": "Recap, quiz, real-world case and mini project",
-              "published": true
-            },
-            {
-              "id": "m13-interview",
-              "kind": "interview",
-              "title": "Module 13 interview questions: Advanced Collections and Comprehensions",
-              "topic": "Questions asked about collections and comprehensions, with answers",
               "published": true
             }
           ]
@@ -1185,7 +1118,7 @@
             {
               "id": "m14-interview",
               "kind": "interview",
-              "title": "Module 14 interview questions: Iterators and Generators",
+              "title": "Interview questions: Iterators and Generators",
               "topic": "Questions asked about iterators and generators, with answers",
               "published": true
             }
@@ -1258,7 +1191,7 @@
             {
               "id": "m15-interview",
               "kind": "interview",
-              "title": "Module 15 interview questions: Decorators and Context Managers",
+              "title": "Interview questions: Decorators and Context Managers",
               "topic": "Questions asked about decorators and context managers, with answers",
               "published": true
             }
@@ -1331,7 +1264,7 @@
             {
               "id": "m16-interview",
               "kind": "interview",
-              "title": "Module 16 interview questions: Functional Programming",
+              "title": "Interview questions: Functional Programming",
               "topic": "Questions asked about functional programming, with answers",
               "published": true
             }
@@ -1388,7 +1321,7 @@
             {
               "id": "m17-interview",
               "kind": "interview",
-              "title": "Module 17 interview questions: Advanced Exception Handling",
+              "title": "Interview questions: Advanced Exception Handling",
               "topic": "Questions asked about exception handling, with answers",
               "published": true
             }
@@ -1467,13 +1400,6 @@
               "title": "Module 18 review: check yourself and build a log summary",
               "topic": "Recap, quiz, real-world case and mini project",
               "published": true
-            },
-            {
-              "id": "m18-interview",
-              "kind": "interview",
-              "title": "Module 18 interview questions: The Python Standard Library",
-              "topic": "Questions asked about the standard library, with answers",
-              "published": true
             }
           ]
         },
@@ -1551,7 +1477,7 @@
             {
               "id": "m19-interview",
               "kind": "interview",
-              "title": "Module 19 interview questions: Type Hints and Modern Python",
+              "title": "Interview questions: Type Hints and Modern Python",
               "topic": "Questions asked about type hints and modern Python, with answers",
               "published": true
             }
@@ -1604,7 +1530,8 @@
               "number": 111,
               "title": "Mocks, doctest, coverage and the habits of good tests",
               "topic": "Mocking fundamentals, doctest, code coverage concepts and testing best practices",
-              "published": true
+              "published": true,
+              "hidden": true
             },
             {
               "id": "m20-debug-issues",
@@ -1619,13 +1546,6 @@
               "kind": "review",
               "title": "Module 20 review: check yourself and test a small toolkit",
               "topic": "Recap, quiz, real-world case and mini project",
-              "published": true
-            },
-            {
-              "id": "m20-interview",
-              "kind": "interview",
-              "title": "Module 20 interview questions: Testing and Debugging",
-              "topic": "Questions asked about testing and debugging, with answers",
               "published": true
             }
           ]
@@ -1713,7 +1633,7 @@
             {
               "id": "m21-interview",
               "kind": "interview",
-              "title": "Module 21 interview questions: Level 2 in review",
+              "title": "Interview questions: Level 2 in review",
               "topic": "Questions asked about intermediate Python, with answers",
               "published": true
             }
@@ -1729,6 +1649,108 @@
             "File synchronization utility"
           ],
           "hidden": true
+        },
+        {
+          "id": "m35",
+          "number": 35,
+          "title": "Interview Questions",
+          "summary": "Questions asked in Python interviews for analyst roles, grouped by module, with every answer open.",
+          "topicCount": 13,
+          "projectCount": 0,
+          "plannedLessons": 0,
+          "items": [
+            {
+              "id": "m01-interview",
+              "kind": "interview",
+              "title": "Interview questions: Introduction to Python",
+              "topic": "Questions asked about Python basics, with answers",
+              "published": true
+            },
+            {
+              "id": "m02-interview",
+              "kind": "interview",
+              "title": "Interview questions: Variables and Data Types",
+              "topic": "Questions asked about variables, types and conversion, with answers",
+              "published": true
+            },
+            {
+              "id": "m03-interview",
+              "kind": "interview",
+              "title": "Interview questions: Operators and Expressions",
+              "topic": "Questions asked about operators and expressions, with answers",
+              "published": true
+            },
+            {
+              "id": "m04-interview",
+              "kind": "interview",
+              "title": "Interview questions: Conditional Statements and Loops",
+              "topic": "Questions asked about conditions and loops, with answers",
+              "published": true
+            },
+            {
+              "id": "m05-interview",
+              "kind": "interview",
+              "title": "Interview questions: Python Data Structures",
+              "topic": "Questions asked about strings, lists, tuples, sets and dictionaries, with answers",
+              "published": true
+            },
+            {
+              "id": "m06-interview",
+              "kind": "interview",
+              "title": "Interview questions: Functions Fundamentals",
+              "topic": "Questions asked about functions, with answers",
+              "published": true
+            },
+            {
+              "id": "m07-interview",
+              "kind": "interview",
+              "title": "Interview questions: Exception Handling Basics",
+              "topic": "Questions asked about exceptions, with answers",
+              "published": true
+            },
+            {
+              "id": "m08-interview",
+              "kind": "interview",
+              "title": "Interview questions: Modules and Packages",
+              "topic": "Questions asked about modules, packages and environments, with answers",
+              "published": true
+            },
+            {
+              "id": "m09-interview",
+              "kind": "interview",
+              "title": "Interview questions: File Handling",
+              "topic": "Questions asked about files, with answers",
+              "published": true
+            },
+            {
+              "id": "m10-interview",
+              "kind": "interview",
+              "title": "Interview questions: Beginner Python Projects",
+              "topic": "Questions interviewers ask beginners, with answers",
+              "published": true
+            },
+            {
+              "id": "m13-interview",
+              "kind": "interview",
+              "title": "Interview questions: Advanced Collections and Comprehensions",
+              "topic": "Questions asked about collections and comprehensions, with answers",
+              "published": true
+            },
+            {
+              "id": "m18-interview",
+              "kind": "interview",
+              "title": "Interview questions: The Python Standard Library",
+              "topic": "Questions asked about the standard library, with answers",
+              "published": true
+            },
+            {
+              "id": "m20-interview",
+              "kind": "interview",
+              "title": "Interview questions: Testing and Debugging",
+              "topic": "Questions asked about testing and debugging, with answers",
+              "published": true
+            }
+          ]
         }
       ]
     },
@@ -1816,7 +1838,7 @@
             {
               "id": "m22-interview",
               "kind": "interview",
-              "title": "Module 22 interview questions: Python Internals and Execution Model",
+              "title": "Interview questions: Python Internals and Execution Model",
               "topic": "Questions asked about Python internals, with answers",
               "published": true
             }
@@ -1889,7 +1911,7 @@
             {
               "id": "m23-interview",
               "kind": "interview",
-              "title": "Module 23 interview questions: Memory Management and Garbage Collection",
+              "title": "Interview questions: Memory Management and Garbage Collection",
               "topic": "Questions asked about memory management, with answers",
               "published": true
             }
@@ -1970,7 +1992,7 @@
             {
               "id": "m24-interview",
               "kind": "interview",
-              "title": "Module 24 interview questions: Advanced Object-Oriented Python",
+              "title": "Interview questions: Advanced Object-Oriented Python",
               "topic": "Questions asked about advanced object-oriented Python, with answers",
               "published": true
             }
@@ -2051,7 +2073,7 @@
             {
               "id": "m25-interview",
               "kind": "interview",
-              "title": "Module 25 interview questions: Multithreading and Concurrency",
+              "title": "Interview questions: Multithreading and Concurrency",
               "topic": "Questions asked about threads and concurrency, with answers",
               "published": true
             }
@@ -2116,7 +2138,7 @@
             {
               "id": "m26-interview",
               "kind": "interview",
-              "title": "Module 26 interview questions: Multiprocessing and Parallel Computing",
+              "title": "Interview questions: Multiprocessing and Parallel Computing",
               "topic": "Questions asked about multiprocessing and parallelism, with answers",
               "published": true
             }
@@ -2197,7 +2219,7 @@
             {
               "id": "m27-interview",
               "kind": "interview",
-              "title": "Module 27 interview questions: Asynchronous Programming",
+              "title": "Interview questions: Asynchronous Programming",
               "topic": "Questions asked about asyncio and asynchronous programming, with answers",
               "published": true
             }
@@ -2262,7 +2284,7 @@
             {
               "id": "m28-interview",
               "kind": "interview",
-              "title": "Module 28 interview questions: Advanced File Handling and Serialization",
+              "title": "Interview questions: Advanced File Handling and Serialization",
               "topic": "Questions asked about file handling and serialization, with answers",
               "published": true
             }
@@ -2327,7 +2349,7 @@
             {
               "id": "m29-interview",
               "kind": "interview",
-              "title": "Module 29 interview questions: Networking and System Programming",
+              "title": "Interview questions: Networking and System Programming",
               "topic": "Questions asked about networking and system programming, with answers",
               "published": true
             }
@@ -2392,7 +2414,7 @@
             {
               "id": "m30-interview",
               "kind": "interview",
-              "title": "Module 30 interview questions: Advanced Security",
+              "title": "Interview questions: Advanced Security",
               "topic": "Questions asked about security in Python, with answers",
               "published": true
             }
@@ -2465,7 +2487,7 @@
             {
               "id": "m31-interview",
               "kind": "interview",
-              "title": "Module 31 interview questions: Python Performance Optimization",
+              "title": "Interview questions: Python Performance Optimization",
               "topic": "Questions asked about performance optimization, with answers",
               "published": true
             }
@@ -2530,7 +2552,7 @@
             {
               "id": "m32-interview",
               "kind": "interview",
-              "title": "Module 32 interview questions: Advanced Python Language Features",
+              "title": "Interview questions: Advanced Python Language Features",
               "topic": "Questions asked about advanced language features, with answers",
               "published": true
             }
@@ -2603,7 +2625,7 @@
             {
               "id": "m33-interview",
               "kind": "interview",
-              "title": "Module 33 interview questions: Python Version Evolution",
+              "title": "Interview questions: Python Version Evolution",
               "topic": "Questions asked about Python versions and their history, with answers",
               "published": true
             }
@@ -2709,7 +2731,7 @@
             {
               "id": "m34-interview",
               "kind": "interview",
-              "title": "Module 34 interview questions: advanced Python",
+              "title": "Interview questions: advanced Python",
               "topic": "Questions asked about advanced Python, across Level 3, with answers",
               "published": true
             }

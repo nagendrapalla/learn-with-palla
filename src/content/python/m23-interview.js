@@ -2,7 +2,7 @@ import { interview, a, code } from "./_kit.js";
 
 export default interview({
   id: "m23-interview", module: 23,
-  title: "Module 23 interview questions: Memory Management and Garbage Collection",
+  title: "Interview questions: Memory Management and Garbage Collection",
   about: "memory management",
   basic: [
     a("How does Python manage memory?", "basic", ["CPython counts the references to each object, and frees the object the moment the count reaches zero. A cyclic garbage collector also finds groups of objects that refer only to each other, and frees them. Small objects come from the interpreter’s own allocator, pymalloc."]),

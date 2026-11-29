@@ -42,7 +42,7 @@ export const hasStructuredLesson = (course, item) => keyFor(course, item) in loa
 export async function loadStructuredLesson(course, item) {
   const load = loaders[keyFor(course, item)];
   if (!load) return null;
-  const lesson = (await load()).default;
+  const lesson = course.renumber ? course.renumber.lesson((await load()).default) : (await load()).default;
   if (import.meta.env.DEV) {
     const problems = validateLesson(lesson);
     if (problems.length) console.warn(`Lesson ${item.id} schema problems:\n- ${problems.join("\n- ")}`);

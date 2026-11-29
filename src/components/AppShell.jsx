@@ -30,7 +30,7 @@ function LessonSidebar({ lesson }) {
           <small>Lessons are published module by module.</small>
         )}
       </div>
-      <CourseOutline course={course} currentId={lesson.id} openAll={course.groups.length <= 8} />
+      <CourseOutline course={course} currentId={lesson.id} />
     </>
   );
 }

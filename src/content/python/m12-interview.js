@@ -2,7 +2,7 @@ import { interview, a, code } from "./_kit.js";
 
 export default interview({
   id: "m12-interview", module: 12,
-  title: "Module 12 interview questions: Object-Oriented Programming",
+  title: "Interview questions: Object-Oriented Programming",
   about: "object-oriented programming",
   basic: [
     a("What is the difference between a class and an object?", "basic", ["A class is the definition, the plan for a kind of thing, with the data and methods it has. An object, or instance, is one thing made from that plan. Many objects can come from one class, and each has its own data."]),

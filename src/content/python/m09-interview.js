@@ -2,7 +2,7 @@ import { interview, a, code } from "./_kit.js";
 
 export default interview({
   id: "m09-interview", module: 9,
-  title: "Module 9 interview questions: File Handling",
+  title: "Interview questions: File Handling",
   about: "files",
   basic: [
     a("How do you read a text file in Python?", "basic", ["Open it with with open(path, encoding=\"utf-8\") as f: and then call f.read() for everything, f.readline() for one line, or loop over f for one line at a time."], code("with open(\"poem.txt\", encoding=\"utf-8\") as f:\n    first = f.readline().strip()\nprint(first)", "one", { files: { "poem.txt": "one\ntwo\n" } })),

@@ -1,4 +1,3 @@
-import { useEffect, useState } from "react";
 import { Link } from "react-router-dom";
 import { Icon } from "./Icons.jsx";
 import { courseOf, lessonPath, newsletterUrl } from "../lib/curriculum.js";
@@ -34,6 +33,7 @@ function LessonRow({ course, lesson, current, done }) {
       className={`lesson-row${current ? " is-current" : ""}${done ? " is-done" : ""}`}
       to={lessonPath(lesson)}
       aria-current={current ? "page" : undefined}
+      title={lesson.title}
     >
       <StatusIcon done={done} current={current} />
       <span className="lesson-row-text">
@@ -44,26 +44,22 @@ function LessonRow({ course, lesson, current, done }) {
   );
 }
 
-function GroupPanel({ course, group, open, onToggle, currentId, completed }) {
+function GroupPanel({ course, group, currentId, completed }) {
   const countable = group.published.filter((lesson) => course.lessons.includes(lesson));
   const doneCount = countable.filter((lesson) => completed.has(lesson.id)).length;
-  const panelId = `group-${group.id}`;
   const planned = group.plannedLessons || group.projectCount || 0;
   return (
-    <section className={`week-panel${open ? " open" : ""}`}>
-      <h3>
-        <button type="button" aria-expanded={open} aria-controls={panelId} onClick={onToggle}>
-          <span className="week-panel-title">
-            <small>{group.name} · {group.range}</small>
-            <span>{group.title}</span>
-          </span>
-          <span className="week-panel-meta">
-            {group.published.length ? (countable.length ? `${doneCount}/${countable.length}` : "") : "Soon"}
-            <Icon name="chevron" />
-          </span>
-        </button>
+    <section className="week-panel open">
+      <h3 className="week-head">
+        <span className="week-panel-title">
+          <small>{group.name} · {group.range}</small>
+          <span>{group.title}</span>
+        </span>
+        <span className="week-panel-meta">
+          {group.published.length ? (countable.length ? `${doneCount}/${countable.length}` : "") : "Soon"}
+        </span>
       </h3>
-      <div className="week-panel-body" id={panelId} hidden={!open}>
+      <div className="week-panel-body">
         {group.published.map((lesson) => (
           <LessonRow key={lesson.id} course={course} lesson={lesson} current={lesson.id === currentId} done={completed.has(lesson.id)} />
         ))}
@@ -90,49 +86,14 @@ function GroupPanel({ course, group, open, onToggle, currentId, completed }) {
   );
 }
 
-// Accordion of every group (a week or a module) of a course. `currentId` highlights the open lesson and
-// keeps its group expanded.
-export function CourseOutline({ course, currentId = null, defaultOpenId = null, openAll = false }) {
+// Every group (a week or a module) of a course, all open. `currentId` highlights the open lesson.
+export function CourseOutline({ course, currentId = null }) {
   const progress = useProgress(course.slug);
-  const focusId = currentId ?? defaultOpenId;
-  const groups = course.groups;
-  const focusGroup = groups.find((group) => group.published.some((lesson) => lesson.id === focusId));
-  const [openGroups, setOpenGroups] = useState(
-    () => new Set(openAll ? groups.map((group) => group.id) : [(focusGroup || groups[0]).id]),
-  );
-
-  useEffect(() => {
-    if (focusGroup) setOpenGroups((open) => new Set(open).add(focusGroup.id));
-  }, [focusGroup]);
-
-  const allOpen = openGroups.size === groups.length;
-  function toggle(id) {
-    setOpenGroups((open) => {
-      const next = new Set(open);
-      next.has(id) ? next.delete(id) : next.add(id);
-      return next;
-    });
-  }
-
   return (
     <div className="outline">
-      <div className="outline-tools">
-        <span>{groups.filter((group) => group.id !== "start").length || groups.length} {course.groupWord}s{course.lessons.length ? ` · ${course.lessons.length} lessons` : ""}</span>
-        <button type="button" onClick={() => setOpenGroups(allOpen ? new Set() : new Set(groups.map((group) => group.id)))}>
-          {allOpen ? "Collapse all" : "Expand all"}
-        </button>
-      </div>
       <div className="outline-weeks">
-        {groups.map((group) => (
-          <GroupPanel
-            key={group.id}
-            course={course}
-            group={group}
-            open={openGroups.has(group.id)}
-            onToggle={() => toggle(group.id)}
-            currentId={currentId}
-            completed={progress.completed}
-          />
+        {course.groups.map((group) => (
+          <GroupPanel key={group.id} course={course} group={group} currentId={currentId} completed={progress.completed} />
         ))}
       </div>
     </div>

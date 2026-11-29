@@ -2,7 +2,7 @@ import { interview, a, code } from "./_kit.js";
 
 export default interview({
   id: "m17-interview", module: 17,
-  title: "Module 17 interview questions: Advanced Exception Handling",
+  title: "Interview questions: Advanced Exception Handling",
   about: "exception handling",
   basic: [
     a("What is the difference between try, except, else and finally?", "basic", ["try holds the code that may fail. except handles an error of a given type. else runs only if the try block raised nothing. finally runs always, whether or not there was an error, and is used for clean-up."]),

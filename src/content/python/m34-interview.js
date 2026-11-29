@@ -2,7 +2,7 @@ import { interview, a, code } from "./_kit.js";
 
 export default interview({
   id: "m34-interview", module: 34,
-  title: "Module 34 interview questions: advanced Python",
+  title: "Interview questions: advanced Python",
   about: "advanced Python, across Level 3",
   basic: [
     a("When would you choose threads, processes or asyncio?", "basic", ["Threads for a modest amount of work that waits, or for blocking libraries. asyncio for very many connections or timers, with libraries that support await. Processes for calculation in pure Python. Measure first, and keep the simplest program that is fast enough."]),

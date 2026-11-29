@@ -110,6 +110,8 @@ export function ExerciseBlock({ block }) {
   const solved = Boolean(saved.solved);
   const [shown, setShown] = useState(0);
   const hints = block.hints || [];
+  // The solution shows what the code prints, not the code itself.
+  const solutionOutput = block.expected !== undefined ? block.expected : block.solution?.output;
   return (
     <section className={`py-ex${solved ? " is-solved" : ""}`} aria-labelledby={`ex-${block.id}`}>
       <header>
@@ -119,14 +121,6 @@ export function ExerciseBlock({ block }) {
       <h3 id={`ex-${block.id}`}>{block.title}</h3>
       <p><Rich text={block.prompt} /></p>
       {block.code ? <CodeBlock block={{ code: block.code, lang: block.lang || defaultLang, filename: block.filename }} /> : null}
-      {block.expected !== undefined ? (
-        <figure className="py-code py-code-out">
-          <div className="py-output">
-            <span>{block.kind === "predict" ? "Check your prediction by running it. It should print" : "Expected output"}</span>
-            <pre tabIndex={0}>{block.expected}</pre>
-          </div>
-        </figure>
-      ) : null}
       {hints.length ? (
         <div className="py-hints">
           {hints.slice(0, shown).map((hint, i) => (
@@ -139,12 +133,21 @@ export function ExerciseBlock({ block }) {
           ) : null}
         </div>
       ) : null}
-      {block.solution ? (
+      {block.solution || block.expected !== undefined ? (
         <details className="py-solution">
-          <summary>Show the solution</summary>
+          <summary>Show solution</summary>
           <p className="py-solution-warn">Try it yourself first. Looking after a real attempt teaches more than looking first.</p>
-          <CodeBlock block={{ code: block.solution.code, lang: block.lang || defaultLang, filename: block.solution.filename || block.filename, output: block.solution.output }} />
-          {block.solution.explanation ? <p><Rich text={block.solution.explanation} /></p> : null}
+          {solutionOutput !== undefined ? (
+            <figure className="py-code py-code-out">
+              <div className="py-output">
+                <span>{block.kind === "predict" ? "It prints" : "Output"}</span>
+                <pre tabIndex={0}>{solutionOutput}</pre>
+              </div>
+            </figure>
+          ) : block.solution ? (
+            <CodeBlock block={{ code: block.solution.code, lang: block.lang || defaultLang, filename: block.solution.filename || block.filename }} />
+          ) : null}
+          {block.solution?.explanation ? <p><Rich text={block.solution.explanation} /></p> : null}
         </details>
       ) : null}
       <label className="py-solved">
@@ -254,21 +257,22 @@ export function InternalsBlock({ block, Blocks }) {
 const LEVELS = { basic: "Basic", intermediate: "Intermediate", advanced: "Advanced" };
 
 export function QaBlock({ block, Blocks }) {
+  // Every answer stays open: there is nothing to expand or collapse.
   return (
     <div className="py-qa">
       {block.items.map((item, i) => (
-        <details key={item.q} className="py-qa-item">
-          <summary>
+        <article key={item.q} className="py-qa-item">
+          <h4 className="py-qa-q">
             <span className="py-qa-n">{i + 1}</span>
             <span>{item.q}</span>
             {item.level ? <small>{LEVELS[item.level] || item.level}</small> : null}
-          </summary>
+          </h4>
           <div className="py-qa-body">
             {(Array.isArray(item.a) ? item.a : [item.a]).map((text) => <p key={text}><Rich text={text} /></p>)}
             {item.code ? <CodeBlock block={item.code} /> : null}
             {item.blocks ? <Blocks blocks={item.blocks} /> : null}
           </div>
-        </details>
+        </article>
       ))}
     </div>
   );

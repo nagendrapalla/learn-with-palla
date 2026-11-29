@@ -2,7 +2,7 @@ import { interview, a, code } from "./_kit.js";
 
 export default interview({
   id: "m16-interview", module: 16,
-  title: "Module 16 interview questions: Functional Programming",
+  title: "Interview questions: Functional Programming",
   about: "functional programming",
   basic: [
     a("What is a pure function?", "basic", ["A function whose result depends only on its arguments, and which changes nothing outside itself: no printing, no modifying arguments or globals, no reading the clock. The same arguments always give the same result."]),

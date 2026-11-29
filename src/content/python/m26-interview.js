@@ -2,7 +2,7 @@ import { interview, a, code } from "./_kit.js";
 
 export default interview({
   id: "m26-interview", module: 26,
-  title: "Module 26 interview questions: Multiprocessing and Parallel Computing",
+  title: "Interview questions: Multiprocessing and Parallel Computing",
   about: "multiprocessing and parallelism",
   basic: [
     a("Why use processes instead of threads for calculation?", "basic", ["Each process has its own interpreter and its own GIL, so processes run Python code in parallel on several processors. In the standard build, threads take turns."]),

@@ -2,7 +2,7 @@ import { interview, a, code } from "./_kit.js";
 
 export default interview({
   id: "m18-interview", module: 18,
-  title: "Module 18 interview questions: The Python Standard Library",
+  title: "Interview questions: The Python Standard Library",
   about: "the standard library",
   basic: [
     a("What does “batteries included” mean for Python?", "basic", ["That a standard installation comes with a large library for common jobs, such as files, dates, JSON, CSV, regular expressions, logging, networking and testing, so that many programs need no outside packages."]),

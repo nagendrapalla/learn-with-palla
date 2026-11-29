@@ -2,7 +2,7 @@ import { interview, a, code } from "./_kit.js";
 
 export default interview({
   id: "m25-interview", module: 25,
-  title: "Module 25 interview questions: Multithreading and Concurrency",
+  title: "Interview questions: Multithreading and Concurrency",
   about: "threads and concurrency",
   basic: [
     a("What is the difference between concurrency and parallelism?", "basic", ["Concurrency is having several tasks in progress in the same period, perhaps taking turns on one processor. Parallelism is running them at the same instant on several processors. Concurrency is about structure, and parallelism is about execution."]),

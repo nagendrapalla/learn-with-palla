@@ -2,7 +2,7 @@ import { interview, a, code } from "./_kit.js";
 
 export default interview({
   id: "m31-interview", module: 31,
-  title: "Module 31 interview questions: Python Performance Optimization",
+  title: "Interview questions: Python Performance Optimization",
   about: "performance optimization",
   basic: [
     a("What is big-O notation?", "basic", ["A way to describe how the work of an algorithm grows with the size of its input, ignoring constant factors. O(1) is constant, O(n) linear, O(n²) quadratic."]),

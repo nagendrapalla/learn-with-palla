@@ -38,12 +38,12 @@
 .py-copy { padding: 5px 12px; border: 1px solid var(--code-line); border-radius: 8px; background: rgba(255, 255, 255, 0.06); color: var(--code-ink); font: 500 0.76rem var(--font-mono); cursor: pointer; }
 .py-copy:hover { background: rgba(255, 255, 255, 0.14); }
 .py-code > .py-copy { position: absolute; top: 8px; right: 8px; }
-.py-code pre { margin: 0; padding: 16px 18px; overflow-x: auto; font: 400 0.9rem/1.65 var(--font-mono); tab-size: 4; }
+.py-code pre { margin: 0; padding: 16px 18px; overflow-x: auto; font: 400 0.83rem/1.6 var(--font-mono); tab-size: 4; }
 .py-code > .py-copy + pre { padding-right: 90px; }
 .py-code code { font: inherit; }
 .py-output { border-top: 1px dashed var(--code-line); padding: 10px 18px 14px; background: rgba(255, 255, 255, 0.04); }
 .py-output > span { display: block; margin-bottom: 4px; color: var(--code-muted); font: 500 0.7rem var(--font-mono); letter-spacing: 0.08em; text-transform: uppercase; }
-.py-output pre { padding: 0; color: var(--tok-string); font-size: 0.88rem; }
+.py-output pre { padding: 0; color: var(--tok-string); font-size: 0.82rem; }
 .art a.art-ext { color: var(--accent); font-weight: 500; text-decoration: underline; text-underline-offset: 3px; }
 .art a.art-ext::after { content: "\2197"; margin-left: 2px; font-size: 0.8em; text-decoration: none; display: inline-block; }
 .art a.art-ext:hover { text-decoration-thickness: 2px; }
@@ -60,13 +60,13 @@
 .py-ex-kind { padding: 3px 10px; border-radius: 99px; background: var(--navy); color: #fff; font: 500 0.7rem var(--font-mono); letter-spacing: 0.06em; text-transform: uppercase; }
 :root[data-theme="dark"] .py-ex-kind { background: var(--amber); color: var(--navy); }
 .py-ex-n { color: var(--muted); font: 500 0.72rem var(--font-mono); letter-spacing: 0.06em; text-transform: uppercase; }
-.art .py-ex h3 { margin: 4px 0 8px; font-size: 1.15rem; }
+.art .py-ex h3 { margin: 4px 0 8px; font-size: 1.04rem; }
 .art .py-ex > p { margin: 0 0 12px; }
-.py-hints p { margin: 0 0 10px; padding-left: 14px; border-left: 2px solid var(--amber); color: var(--muted); font-size: 0.98rem; }
+.py-hints p { margin: 0 0 10px; padding-left: 14px; border-left: 2px solid var(--amber); color: var(--muted); font-size: 0.9rem; }
 .py-link { padding: 0; border: 0; background: none; color: var(--accent); font-weight: 600; text-decoration: underline; text-underline-offset: 3px; cursor: pointer; }
 .py-solution { margin: 12px 0 6px; border-top: 1px solid var(--line); }
 .py-solution > summary { padding: 12px 0; font-weight: 650; cursor: pointer; }
-.art .py-solution-warn { color: var(--muted); font-size: 0.95rem; }
+.art .py-solution-warn { color: var(--muted); font-size: 0.88rem; }
 .py-solved { display: inline-flex; align-items: center; gap: 8px; margin-top: 8px; font-weight: 600; cursor: pointer; }
 .py-solved input { width: 18px; height: 18px; accent-color: var(--good); }
 
@@ -90,11 +90,10 @@
 
 /* ---------- Interview Q&A ---------- */
 .py-qa { margin: 18px 0; border-top: 1px solid var(--line); }
-.py-qa-item { border-bottom: 1px solid var(--line); }
-.py-qa-item > summary { display: flex; align-items: baseline; gap: 12px; padding: 14px 0; font-weight: 650; line-height: 1.45; cursor: pointer; list-style: none; }
-.py-qa-item > summary::-webkit-details-marker { display: none; }
-.py-qa-item > summary > span:nth-child(2) { flex: 1; }
-.py-qa-item > summary small { color: var(--muted); font: 500 0.68rem var(--font-mono); letter-spacing: 0.06em; text-transform: uppercase; white-space: nowrap; }
+.py-qa-item { padding: 16px 0 8px; border-bottom: 1px solid var(--line); }
+.art .py-qa-q { font-family: var(--font-body); text-transform: none; display: flex; align-items: baseline; gap: 12px; margin: 0 0 8px; font-size: 1rem; font-weight: 650; line-height: 1.45; letter-spacing: 0; }
+.py-qa-q > span:nth-child(2) { flex: 1; }
+.py-qa-q small { color: var(--muted); font: 500 0.68rem var(--font-mono); letter-spacing: 0.06em; text-transform: uppercase; white-space: nowrap; }
 .py-qa-n { color: var(--accent); font: 600 0.8rem var(--font-mono); }
 .py-qa-body { padding: 0 0 8px 28px; }
 
@@ -106,7 +105,7 @@
 
 /* ---------- Practice pack ---------- */
 .py-pack { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 14px; margin: 28px 0; padding: 16px 20px; border: 1px solid var(--line); border-radius: 14px; background: var(--bg-soft); }
-.art .py-pack p { margin: 4px 0 0; color: var(--muted); font-size: 0.98rem; line-height: 1.55; }
+.art .py-pack p { margin: 4px 0 0; color: var(--muted); font-size: 0.9rem; line-height: 1.55; }
 .py-pack .eng-btn { text-decoration: none; }
 
 /* ---------- Links to other pages ---------- */
