@@ -45,6 +45,16 @@ const faqs = [
   { q: "What about other roles?", a: "The whole site is focused on the data analyst role for now. The Roles page lists the roles that may follow." },
 ];
 
+// Every section of this page opens the same way: a navy banner with an amber underline, then one line of context.
+function SectionHead({ id, title, children }) {
+  return (
+    <div className="lp-sec-head">
+      <h2 className="lp-banner" id={id}>{title}</h2>
+      {children ? <p className="lp-sec-lede">{children}</p> : null}
+    </div>
+  );
+}
+
 export default function Home() {
   useSeo(homeSeo());
   const analyst = PATHS.find((path) => path.id === "data-analyst");
@@ -87,7 +97,7 @@ export default function Home() {
               {stages.map((stage, index) => {
                 const open = stage.steps.some((course) => course.status === "live");
                 return (
-                  <li key={stage.title}>
+                  <li data-tone={index + 1} key={stage.title}>
                     <a href="#route">
                       <span className={`lp-step${open ? " is-open" : ""}`}>{index + 1}</span>
                       <span className="lp-route-text">
@@ -117,10 +127,9 @@ export default function Home() {
 
       <section className="lp-section" id="route" aria-labelledby="route-heading">
         <div className="container">
-          <div className="lp-banner-wrap">
-            <h2 className="lp-banner" id="route-heading">Data Analyst Roadmap: Learn It in Five Stages</h2>
-          </div>
-          <p className="lp-flow-lede">{totals.courses} courses, in the order to take them. Each one builds on the last, and nothing is taught twice.</p>
+          <SectionHead id="route-heading" title="Data Analyst Roadmap: Learn It in Five Stages">
+            {totals.courses} courses, in the order to take them. Each one builds on the last, and nothing is taught twice.
+          </SectionHead>
 
           <ol className="lp-flow">
             {stages.map((stage, index) => {
@@ -147,77 +156,74 @@ export default function Home() {
       </section>
 
       <section className="lp-section lp-soft" aria-labelledby="learn-heading">
-        <div className="container lp-learn-grid">
-          <div className="lp-learn-intro">
-            <span className="kicker">How you learn</span>
-            <h2 id="learn-heading">80% doing, <em>20% reading.</em></h2>
-            <p>
-              Every lesson follows the same one-hour rhythm: a few minutes of explanation, then the rest of the time you
-              work on real data. Each module ends in a project you keep.
-            </p>
-            <div className="lp-donut" role="img" aria-label="Eighty percent practice, twenty percent theory">
-              <div><b>80%</b><span>practice</span></div>
+        <div className="container">
+          <SectionHead id="learn-heading" title="How You Learn: 80% Doing, 20% Reading">
+            Every lesson follows the same one-hour rhythm: a few minutes of explanation, then the rest of the time you work on real data.
+          </SectionHead>
+          <div className="lp-learn-grid">
+            <div className="lp-box lp-learn-card" data-tone="1">
+              <div className="lp-donut" role="img" aria-label="Eighty percent practice, twenty percent theory">
+                <div><b>80%</b><span>practice</span></div>
+              </div>
+              <ul className="lp-keys" aria-hidden="true">
+                <li><i className="is-practice" /> Practice: writing, running, checking</li>
+                <li><i className="is-theory" /> Theory: short and to the point</li>
+              </ul>
+              <p>Each module ends in a project you keep.</p>
             </div>
-            <ul className="lp-keys" aria-hidden="true">
-              <li><i className="is-practice" /> Practice: writing, running, checking</li>
-              <li><i className="is-theory" /> Theory: short and to the point</li>
-            </ul>
-          </div>
 
-          <div className="lp-lesson">
-            <p className="lp-lesson-title">A one-hour lesson</p>
-            <div className="lp-lessonbar" aria-hidden="true">
-              {lessonSteps.map(([name, minutes, kind]) => (
-                <span className={kind === "practice" ? "is-practice" : "is-theory"} style={{ flexGrow: minutes }} key={name}>{minutes}</span>
-              ))}
+            <div className="lp-box lp-lesson" data-tone="2">
+              <p className="lp-lesson-title">A one-hour lesson</p>
+              <div className="lp-lessonbar" aria-hidden="true">
+                {lessonSteps.map(([name, minutes, kind]) => (
+                  <span className={kind === "practice" ? "is-practice" : "is-theory"} style={{ flexGrow: minutes }} key={name}>{minutes}</span>
+                ))}
+              </div>
+              <ol className="lp-lesson-steps">
+                {lessonSteps.map(([name, minutes, kind, text]) => (
+                  <li key={name}>
+                    <i className={kind === "practice" ? "is-practice" : "is-theory"} aria-hidden="true" />
+                    <div>
+                      <b>{name} <small>{minutes} min · {kind}</small></b>
+                      <p>{text}</p>
+                    </div>
+                  </li>
+                ))}
+              </ol>
             </div>
-            <ol className="lp-lesson-steps">
-              {lessonSteps.map(([name, minutes, kind, text]) => (
-                <li key={name}>
-                  <i className={kind === "practice" ? "is-practice" : "is-theory"} aria-hidden="true" />
-                  <div>
-                    <b>{name} <small>{minutes} min · {kind}</small></b>
-                    <p>{text}</p>
-                  </div>
-                </li>
-              ))}
-            </ol>
           </div>
         </div>
       </section>
 
       <section className="lp-section" aria-labelledby="build-heading">
         <div className="container">
-          <div className="lp-head">
-            <span className="kicker">What you will build</span>
-            <h2 id="build-heading">Work you can show an employer.</h2>
-          </div>
+          <SectionHead id="build-heading" title="What You Will Build: Work You Can Show an Employer">
+            Every module ends in a project on realistic data. These are the ones that go in your portfolio.
+          </SectionHead>
           <ul className="lp-projects">
             {projects.map(([name, course], index) => (
-              <li key={name}>
-                <span>{String(index + 1).padStart(2, "0")}</span>
+              <li className="lp-box" data-tone={(index % 5) + 1} key={name}>
+                <span className="lp-badge">{index + 1}</span>
                 <b>{name}</b>
                 <small>{course}</small>
               </li>
             ))}
           </ul>
           <ul className="lp-skills" aria-label="Skills you finish with">
-            {skills.map((skill) => <li key={skill}>{skill}</li>)}
+            {skills.map((skill, index) => <li data-tone={(index % 5) + 1} key={skill}>{skill}</li>)}
           </ul>
         </div>
       </section>
 
       <section className="lp-section lp-soft" aria-labelledby="faq-heading">
-        <div className="container lp-split">
-          <div className="lp-head">
-            <span className="kicker">Questions</span>
-            <h2 id="faq-heading">Good to know before you start.</h2>
-            <p className="lp-by">Written by <Link to="/about">Nagendra Palla</Link>.</p>
-          </div>
-          <div className="faq-list">
-            {faqs.map((item) => (
-              <details key={item.q}>
-                <summary>{item.q}<Icon name="chevron" /></summary>
+        <div className="container">
+          <SectionHead id="faq-heading" title="Questions: Good to Know Before You Start">
+            Written by <Link to="/about">Nagendra Palla</Link>.
+          </SectionHead>
+          <div className="lp-faq">
+            {faqs.map((item, index) => (
+              <details className="lp-box" data-tone={(index % 5) + 1} key={item.q}>
+                <summary><span className="lp-badge">{index + 1}</span>{item.q}<Icon name="chevron" /></summary>
                 <p>{item.a}</p>
               </details>
             ))}
@@ -227,7 +233,7 @@ export default function Home() {
 
       <section className="lp-cta" aria-labelledby="cta-heading">
         <div className="container lp-cta-inner">
-          <h2 id="cta-heading">Ready to start?</h2>
+          <h2 className="lp-banner lp-banner-light" id="cta-heading">Ready to Start?</h2>
           <p>Open the first course and write your first line of Python today.</p>
           <div className="lp-actions">
             <Link className="btn btn-primary btn-lg" to={first ? first.path : "/courses"}>
