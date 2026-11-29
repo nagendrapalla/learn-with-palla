@@ -49,6 +49,21 @@ function Stat({ value, label }) {
   );
 }
 
+const KIND_LABEL = { overview: "Overview", review: "Review", interview: "Interview", setup: "Setup", project: "Project" };
+
+// The lessons that are planned but not written yet, listed by title so a learner can see the whole module.
+function PlannedList({ items }) {
+  return items.map((page) => (
+    <li key={page.id} className="is-planned">
+      <span className="mod-plan">
+        <span className="mod-kind">{KIND_LABEL[page.kind] || `Lesson ${page.number}`}</span>
+        {page.title}
+        <em>Planned</em>
+      </span>
+    </li>
+  ));
+}
+
 function ModuleRow({ course, module, completed, open }) {
   const pages = module.published;
   const countable = pages.filter((page) => course.lessons.includes(page));
@@ -79,7 +94,23 @@ function ModuleRow({ course, module, completed, open }) {
       </span>
     </>
   );
-  if (!pages.length) return <li className="mod is-soon">{head}</li>;
+  if (!pages.length) {
+    return (
+      <li className="mod is-open is-planned-module">
+        <details open>
+          <summary>
+            {head}
+            <Icon name="chevron" />
+          </summary>
+          <div className="mod-body">
+            <ol>
+              <PlannedList items={module.upcoming} />
+            </ol>
+          </div>
+        </details>
+      </li>
+    );
+  }
   const target = pages.find((page) => course.lessons.includes(page) && !completed.has(page.id)) || pages[0];
   return (
     <li className="mod is-open">
@@ -99,6 +130,7 @@ function ModuleRow({ course, module, completed, open }) {
                 </Link>
               </li>
             ))}
+                      <PlannedList items={module.upcoming} />
           </ol>
           <Link className="btn btn-outline" to={lessonPath(target)}>
             {done > 0 ? "Continue this module" : "Start this module"} <Icon name="arrow" />

@@ -1106,3 +1106,8 @@ a.tile:hover .tile-status:not(.is-done) { color: var(--accent); }
   .tl-state { grid-column: 2; justify-self: start; }
 }
 .tl-art text { display: none; }
+
+/* Planned (not yet written) lessons listed by title inside a module */
+.mod-plan { display: flex; align-items: baseline; gap: 12px; padding: 10px 2px; color: var(--muted); font-weight: 500; }
+.mod-plan em { margin-left: auto; padding: 2px 9px; border-radius: 99px; background: var(--bg-soft); color: var(--muted); font: 500 0.66rem var(--font-mono); font-style: normal; letter-spacing: 0.06em; text-transform: uppercase; }
+.mod-planned-module .mod-state, .is-planned-module .mod-soon { color: var(--muted); }
