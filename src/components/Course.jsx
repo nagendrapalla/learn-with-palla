@@ -19,6 +19,74 @@ export function ProgressBar({ percent, label }) {
   );
 }
 
+function CourseIllustration({ slug }) {
+  if (slug === "software-architecture") {
+    return (
+      <svg className="art-svg" viewBox="0 0 280 180" fill="none" aria-hidden="true">
+        <path d="M72 64 L140 42 L208 64 M72 64 L106 126 M208 64 L174 126 M106 126 L174 126" stroke="rgba(248,161,8,0.65)" strokeWidth="1.75" strokeDasharray="4 4" />
+        <circle cx="140" cy="42" r="5" fill="#F8A108" />
+        <rect x="44" y="46" width="56" height="36" rx="8" fill="rgba(248,161,8,0.12)" stroke="#F8A108" strokeWidth="1.5" />
+        <text x="72" y="68" textAnchor="middle" fill="#FFFFFF" fontSize="11" fontWeight="600" fontFamily="monospace">API</text>
+        <rect x="180" y="46" width="56" height="36" rx="8" fill="rgba(248,161,8,0.12)" stroke="#F8A108" strokeWidth="1.5" />
+        <text x="208" y="68" textAnchor="middle" fill="#FFFFFF" fontSize="11" fontWeight="600" fontFamily="monospace">Queue</text>
+        <rect x="78" y="108" width="56" height="36" rx="8" fill="rgba(196,214,232,0.1)" stroke="rgba(196,214,232,0.75)" strokeWidth="1.5" />
+        <text x="106" y="130" textAnchor="middle" fill="#C4D6E8" fontSize="11" fontWeight="600" fontFamily="monospace">Cache</text>
+        <rect x="146" y="108" width="56" height="36" rx="8" fill="rgba(196,214,232,0.1)" stroke="rgba(196,214,232,0.75)" strokeWidth="1.5" />
+        <text x="174" y="130" textAnchor="middle" fill="#C4D6E8" fontSize="11" fontWeight="600" fontFamily="monospace">DB</text>
+      </svg>
+    );
+  }
+  if (slug === "python") {
+    return (
+      <svg className="art-svg" viewBox="0 0 280 180" fill="none" aria-hidden="true">
+        <rect x="34" y="40" width="212" height="114" rx="10" fill="rgba(255,255,255,0.04)" stroke="rgba(248,161,8,0.55)" strokeWidth="1.5" />
+        <circle cx="52" cy="56" r="3.5" fill="#F8A108" />
+        <circle cx="64" cy="56" r="3.5" fill="rgba(196,214,232,0.5)" />
+        <circle cx="76" cy="56" r="3.5" fill="rgba(196,214,232,0.3)" />
+        <text x="50" y="84" fill="#F8A108" fontSize="12" fontWeight="700" fontFamily="monospace">def solve(items):</text>
+        <rect x="66" y="94" width="110" height="8" rx="4" fill="rgba(196,214,232,0.28)" />
+        <rect x="66" y="110" width="142" height="8" rx="4" fill="rgba(248,161,8,0.35)" />
+        <text x="50" y="138" fill="#C4D6E8" fontSize="11" fontFamily="monospace">&gt;&gt;&gt; [x * 2 for x in data]</text>
+      </svg>
+    );
+  }
+  if (slug === "java") {
+    return (
+      <svg className="art-svg" viewBox="0 0 280 180" fill="none" aria-hidden="true">
+        <rect x="40" y="44" width="200" height="34" rx="8" fill="rgba(248,161,8,0.14)" stroke="#F8A108" strokeWidth="1.5" />
+        <text x="140" y="65" textAnchor="middle" fill="#FFFFFF" fontSize="12" fontWeight="700" fontFamily="monospace">class CoreJava</text>
+        <rect x="40" y="88" width="94" height="30" rx="7" fill="rgba(196,214,232,0.1)" stroke="rgba(196,214,232,0.7)" strokeWidth="1.5" />
+        <text x="87" y="107" textAnchor="middle" fill="#C4D6E8" fontSize="11" fontFamily="monospace">Streams</text>
+        <rect x="146" y="88" width="94" height="30" rx="7" fill="rgba(196,214,232,0.1)" stroke="rgba(196,214,232,0.7)" strokeWidth="1.5" />
+        <text x="193" y="107" textAnchor="middle" fill="#C4D6E8" fontSize="11" fontFamily="monospace">Threads</text>
+        <rect x="40" y="128" width="200" height="26" rx="7" fill="rgba(248,161,8,0.08)" stroke="rgba(248,161,8,0.55)" strokeWidth="1.25" strokeDasharray="4 3" />
+        <text x="140" y="145" textAnchor="middle" fill="#F8A108" fontSize="11" fontWeight="600" fontFamily="monospace">JVM · Bytecode · GC</text>
+      </svg>
+    );
+  }
+  if (slug === "javascript") {
+    return (
+      <svg className="art-svg" viewBox="0 0 280 180" fill="none" aria-hidden="true">
+        <circle cx="96" cy="98" r="36" stroke="#F8A108" strokeWidth="2" strokeDasharray="8 5" />
+        <path d="M122 72 L128 84 L115 84 Z" fill="#F8A108" />
+        <text x="96" y="95" textAnchor="middle" fill="#FFFFFF" fontSize="11" fontWeight="700" fontFamily="monospace">Event</text>
+        <text x="96" y="110" textAnchor="middle" fill="#F8A108" fontSize="11" fontWeight="700" fontFamily="monospace">Loop</text>
+        <rect x="156" y="54" width="88" height="28" rx="7" fill="rgba(248,161,8,0.14)" stroke="#F8A108" strokeWidth="1.5" />
+        <text x="200" y="72" textAnchor="middle" fill="#FFFFFF" fontSize="11" fontFamily="monospace">async/await</text>
+        <rect x="156" y="92" width="88" height="26" rx="7" fill="rgba(196,214,232,0.1)" stroke="rgba(196,214,232,0.7)" strokeWidth="1.5" />
+        <text x="200" y="109" textAnchor="middle" fill="#C4D6E8" fontSize="11" fontFamily="monospace">Microtasks</text>
+        <rect x="156" y="128" width="88" height="26" rx="7" fill="rgba(196,214,232,0.08)" stroke="rgba(196,214,232,0.5)" strokeWidth="1.25" />
+        <text x="200" y="145" textAnchor="middle" fill="#C4D6E8" fontSize="11" fontFamily="monospace">{"{ ES2025 }"}</text>
+      </svg>
+    );
+  }
+  return (
+    <div className="art-diagram">
+      <i /><i /><i /><b />
+    </div>
+  );
+}
+
 export function CourseArt({ course }) {
   const soon = course.status !== "live";
   return (
@@ -29,9 +97,7 @@ export function CourseArt({ course }) {
       {soon ? (
         <span className="art-word">{course.shortTitle || course.title}</span>
       ) : (
-        <div className="art-diagram">
-          <i /><i /><i /><b />
-        </div>
+        <CourseIllustration slug={course.slug} />
       )}
     </div>
   );
