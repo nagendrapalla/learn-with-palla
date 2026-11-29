@@ -218,25 +218,13 @@ export default function Home() {
             <p>Every module ends in a project on realistic data. Seven stand on their own, and the capstone ties them together.</p>
           </div>
           <ul className="lp-proj-grid">
-            {projects.map(([name, course, kind, icon], index) => (
-              <li className="lp-proj" key={name}>
-                <span className="lp-proj-top">
-                  <span className="lp-proj-no">{String(index + 1).padStart(2, "0")}</span>
-                  <span className="lp-proj-kind"><Icon name={icon} /> {kind}</span>
-                </span>
+            {[...projects, ["An end-to-end analytics capstone", "Portfolio and Job Prep", "Capstone"]].map(([name, course, kind]) => (
+              <li className={`lp-proj${kind === "Capstone" ? " is-capstone" : ""}`} key={name}>
+                <span className="lp-proj-kind">{kind}</span>
                 <b>{name}</b>
                 <small>{course}</small>
               </li>
             ))}
-            <li className="lp-proj is-capstone">
-              <span className="lp-proj-top">
-                <span className="lp-proj-no">08</span>
-                <span className="lp-proj-kind"><Icon name="check" /> Capstone</span>
-              </span>
-              <b>An end-to-end analytics capstone</b>
-              <p>From a business question to a recommendation, with every earlier skill in one piece of work.</p>
-              <small>Portfolio and Job Prep</small>
-            </li>
           </ul>
         </div>
       </section>

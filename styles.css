@@ -1064,19 +1064,39 @@ a.tile:hover .tile-status:not(.is-done) { color: var(--accent); }
 .lp-proj-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 18px; max-width: 1240px; margin: 34px auto 0; padding: 0; list-style: none; }
 .lp-proj { display: grid; align-content: start; gap: 10px; padding: 20px 22px 22px; border: 1px solid var(--line); border-top: 5px solid var(--amber); border-radius: 16px; background: var(--surface); box-shadow: 0 8px 22px rgba(1, 18, 41, 0.07); transition: transform 0.15s, box-shadow 0.15s; }
 .lp-proj:hover { transform: translateY(-3px); box-shadow: 0 14px 30px rgba(1, 18, 41, 0.12); }
-.lp-proj-top { display: flex; align-items: center; justify-content: space-between; gap: 10px; }
-.lp-proj-no { display: grid; place-items: center; min-width: 38px; height: 38px; padding-inline: 8px; border-radius: 10px; background: var(--navy); color: var(--amber); font: 800 0.95rem var(--font-mono); letter-spacing: 0.04em; }
 .lp-proj-kind { display: inline-flex; align-items: center; gap: 6px; color: #B45309; font: 700 0.72rem var(--font-mono); letter-spacing: 0.08em; text-transform: uppercase; }
 .lp-proj-kind svg { width: 16px; height: 16px; }
 .lp-proj b { margin-top: 6px; font: 800 1.22rem/1.25 var(--font-display); letter-spacing: -0.015em; }
 .lp-proj small { align-self: end; margin-top: 4px; color: var(--muted); font-size: 0.86rem; font-weight: 500; }
 .lp-proj.is-capstone { border: 0; background: linear-gradient(135deg, #0E2742, var(--navy)); color: #FFFFFF; box-shadow: 0 16px 36px rgba(1, 18, 41, 0.28), inset 0 0 0 2px var(--amber); }
-.lp-proj.is-capstone .lp-proj-no { background: var(--amber); color: var(--navy); }
 .lp-proj.is-capstone .lp-proj-kind { color: var(--amber); }
 .lp-proj.is-capstone b { font-size: 1.22rem; }
 .lp-proj.is-capstone p { color: #C5D0E0; font-size: 0.92rem; line-height: 1.5; }
 .lp-proj.is-capstone small { color: #A9B7CB; }
 :root[data-theme="dark"] .lp-proj-kind { color: var(--amber); }
-:root[data-theme="dark"] .lp-proj-no { background: var(--amber); color: var(--navy); }
 @media (max-width: 1000px) { .lp-proj-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
 @media (max-width: 600px) { .lp-proj-grid { grid-template-columns: minmax(0, 1fr); } }
+
+/* What you will build, kept as simple as the numbers: text cells divided by thin lines that fade at their ends. */
+.lp-proj-grid { grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 0; max-width: 1120px; }
+.lp-proj, .lp-proj:hover { display: grid; justify-items: center; align-content: center; gap: 8px; padding: 36px 22px; border: 0; border-radius: 0; background: none; box-shadow: none; text-align: center; transform: none; }
+.lp-proj:not(:nth-child(4n)) { border-right: 1px solid; border-image: linear-gradient(to bottom, transparent, var(--line-strong) 18%, var(--line-strong) 82%, transparent) 1; }
+.lp-proj:nth-child(-n+4) { border-bottom: 1px solid; border-image: linear-gradient(to right, transparent, var(--line-strong) 12%, var(--line-strong) 88%, transparent) 1; }
+.lp-proj:nth-child(-n+4):not(:nth-child(4n)) { border-image: none; border-right: 1px solid var(--line-strong); border-bottom: 1px solid var(--line-strong); }
+.lp-proj-kind { display: block; color: #B45309; font: 700 0.74rem var(--font-mono); letter-spacing: 0.1em; text-transform: uppercase; }
+.lp-proj b, .lp-proj.is-capstone b { margin: 0; color: var(--ink); font: 800 clamp(1.1rem, 1.6vw, 1.3rem)/1.25 var(--font-display); letter-spacing: -0.015em; }
+.lp-proj small, .lp-proj.is-capstone small { align-self: auto; margin: 0; color: var(--muted); font-size: 0.95rem; font-weight: 400; }
+.lp-proj.is-capstone { background: none; color: inherit; box-shadow: none; border-top: 0; }
+.lp-proj.is-capstone .lp-proj-kind { color: var(--ink); }
+:root[data-theme="dark"] .lp-proj-kind { color: var(--amber); }
+@media (max-width: 1000px) {
+  .lp-proj-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .lp-proj, .lp-proj:nth-child(n) { border: 0; border-image: none; padding: 28px 14px; }
+  .lp-proj:nth-child(odd) { border-right: 1px solid var(--line-strong); }
+  .lp-proj:nth-child(-n+6) { border-bottom: 1px solid var(--line-strong); }
+}
+@media (max-width: 600px) {
+  .lp-proj-grid { grid-template-columns: minmax(0, 1fr); }
+  .lp-proj:nth-child(n) { border-right: 0; border-bottom: 1px solid var(--line-strong); }
+  .lp-proj:last-child { border-bottom: 0; }
+}
