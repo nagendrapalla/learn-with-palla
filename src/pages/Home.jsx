@@ -175,7 +175,7 @@ export default function Home() {
         </div>
       </section>
 
-      <section className="lp-section lp-soft lp-learn lp-geo lp-geo-stripes" aria-labelledby="learn-heading">
+      <section className="lp-section lp-soft lp-learn lp-geo lp-geo-diamonds" aria-labelledby="learn-heading">
         <div className="container">
           <div className="lp-numbers-head">
             <span className="kicker">How you learn</span>
