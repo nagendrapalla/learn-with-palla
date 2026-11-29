@@ -4,6 +4,15 @@ import { LIVE_COURSES, PATHS } from "../lib/curriculum.js";
 import { homeSeo } from "../lib/seo.js";
 import { useSeo } from "../lib/useSeo.js";
 
+// One drawing for each stage of the route: navy lines with amber fills.
+const STAGE_ICONS = [
+  <svg viewBox="0 0 64 64" key="1"><path d="M12 52V12M12 52h42" /><rect x="20" y="34" width="9" height="18" className="fill" /><rect x="34" y="24" width="9" height="28" /><rect x="48" y="14" width="9" height="38" className="fill" /></svg>,
+  <svg viewBox="0 0 64 64" key="2"><ellipse cx="32" cy="16" rx="20" ry="8" className="fill" /><path d="M12 16v16c0 4.4 9 8 20 8s20-3.6 20-8V16M12 32v16c0 4.4 9 8 20 8s20-3.6 20-8V32" /></svg>,
+  <svg viewBox="0 0 64 64" key="3"><circle cx="32" cy="32" r="22" /><circle cx="32" cy="32" r="13" /><circle cx="32" cy="32" r="4" className="fill" /><path d="M32 6v10M32 48v10M6 32h10M48 32h10" /></svg>,
+  <svg viewBox="0 0 64 64" key="4"><path d="M30 8l6 18 18 6-18 6-6 18-6-18-18-6 18-6z" className="fill" /><path d="M52 8v10M47 13h10M12 46v8M8 50h8" /></svg>,
+  <svg viewBox="0 0 64 64" key="5"><rect x="8" y="22" width="48" height="32" rx="5" /><path d="M23 22v-7a3 3 0 0 1 3-3h12a3 3 0 0 1 3 3v7M8 37h48" /><rect x="27" y="33" width="10" height="9" rx="2" className="fill" /></svg>,
+];
+
 // The rhythm of a one-hour lesson (docs/data-analyst-2027/README.md, section 3). Ten minutes of reading, fifty of doing.
 const lessonSteps = [
   ["Understand", 5, "theory", "One idea, one picture, and why an analyst needs it."],
@@ -108,47 +117,28 @@ export default function Home() {
 
       <section className="lp-section" id="route" aria-labelledby="route-heading">
         <div className="container">
-          <div className="lp-head lp-head-center">
-            <span className="kicker">The route</span>
-            <h2 id="route-heading">Your <em>data analyst</em> route</h2>
-            <p>{totals.courses} courses in five stages. Take them in order: each one builds on the last, and nothing is taught twice.</p>
+          <div className="lp-banner-wrap">
+            <h2 className="lp-banner" id="route-heading">Data Analyst Roadmap: Learn It in Five Stages</h2>
           </div>
+          <p className="lp-flow-lede">{totals.courses} courses, in the order to take them. Each one builds on the last, and nothing is taught twice.</p>
 
-          <div className="lp-map">
-            <svg className="lp-map-lines" viewBox="0 0 1120 660" preserveAspectRatio="none" aria-hidden="true">
-              <path d="M380 85 C 430 85, 410 205, 452 228" />
-              <path d="M740 85 C 690 85, 710 205, 668 228" />
-              <path d="M740 395 C 690 395, 710 275, 668 262" />
-              <path d="M380 395 C 430 395, 410 275, 452 262" />
-              <path d="M560 335 L560 505" strokeDasharray="7 7" />
-              <circle cx="380" cy="85" r="6" />
-              <circle cx="740" cy="85" r="6" />
-              <circle cx="740" cy="395" r="6" />
-              <circle cx="380" cy="395" r="6" />
-              <circle cx="560" cy="505" r="6" />
-            </svg>
-            <div className="lp-hub">
-              <svg viewBox="0 0 48 48" width="52" height="52" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
-                <circle cx="24" cy="24" r="17" /><path d="m30 18-4 10-10 4 4-10z" /><path d="M24 3v4M24 41v4M3 24h4M41 24h4" />
-              </svg>
-              <strong>Job-ready data analyst</strong>
-              <span>{totals.courses} courses · {stages.length} stages</span>
-            </div>
-            <ol className="lp-map-nodes">
-              {stages.map((stage, index) => {
-                const open = stage.steps.some((course) => course.status === "live");
-                return (
-                  <li className="lp-stage-pill" data-stage={index + 1} key={stage.title}>
-                    <span className="lp-stage-icon" aria-hidden="true">{index + 1}</span>
-                    <span className="lp-stage-text">
-                      <b>{stage.title}{open ? <em>Open now</em> : null}</b>
-                      <span>{stage.steps.map((course) => course.shortTitle || course.title).join(" · ")}</span>
-                    </span>
-                  </li>
-                );
-              })}
-            </ol>
-          </div>
+          <ol className="lp-flow">
+            {stages.map((stage, index) => {
+              const open = stage.steps.some((course) => course.status === "live");
+              return (
+                <li className="lp-flow-item" data-side={index % 2 === 0 ? "top" : "bottom"} key={stage.title}>
+                  <div className="lp-flow-label">
+                    <h3><span>{index + 1}.</span> {stage.title}{open ? <em>Open now</em> : null}</h3>
+                    <ul>
+                      {stage.steps.map((course) => <li key={course.slug}>{course.shortTitle || course.title}</li>)}
+                    </ul>
+                  </div>
+                  <span className="lp-flow-stem" aria-hidden="true" />
+                  <span className="lp-flow-bubble" aria-hidden="true">{STAGE_ICONS[index]}</span>
+                </li>
+              );
+            })}
+          </ol>
 
           <p className="lp-more lp-more-center">
             <Link className="btn btn-primary btn-lg" to="/courses">See course details <Icon name="arrow" /></Link>
