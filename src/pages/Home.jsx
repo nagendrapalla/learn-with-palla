@@ -6,15 +6,6 @@ import { useProgress } from "../lib/progress.js";
 import { homeSeo } from "../lib/seo.js";
 import { useSeo } from "../lib/useSeo.js";
 
-// What each stage of the route is for.
-const STAGE_NOTES = {
-  Foundations: "Think like an analyst, query data with SQL and write the Python you need.",
-  "Core tools": "Clean and explore data with Pandas, then build dashboards and tell the story.",
-  Specialise: "Answer causal and forecasting questions, and speak the language of a business function.",
-  "With AI": "Prompt well, validate every result, and automate the routine work with AI you can trust.",
-  "Get hired": "Turn what you built into a portfolio, a position and an offer.",
-};
-
 const learn = [
   ["A little theory", "About 20% of each lesson: one idea in plain words, then straight to the task."],
   ["A lot of practice", "About 80%: you write the query, run the code and clean the data on your own computer."],
@@ -43,17 +34,22 @@ const faqs = [
   { q: "What about other roles?", a: "The whole site is focused on the data analyst role for now. The Roles page lists the roles that may follow." },
 ];
 
-function CourseCard({ course }) {
+// One course as a card: its picture, where it sits in the route, what it covers, and whether it is open.
+function CourseCard({ course, number, stage, tone }) {
   const live = course.status === "live";
   const progress = useProgress(course.slug);
+  const facts = [course.totalLessons ? `${course.totalLessons} lessons` : null, course.totalProjects ? `${course.totalProjects} ${course.totalProjects === 1 ? "project" : "projects"}` : null].filter(Boolean).join(" · ");
   return (
-    <Link className={`lp-course${live ? " is-open" : ""}`} to={course.path}>
-      <span className="lp-course-art" aria-hidden="true"><CourseArt course={course} label={false} /></span>
-      <span className="lp-course-body">
-        <span className={`lp-tag ${live ? "is-open" : ""}`}>{live ? (progress.started ? `${progress.percent}% done` : "Open now") : "Coming soon"}</span>
-        <b>{course.title}</b>
-        <span>{course.lede || course.description}</span>
-        <small>{[course.totalLessons ? `${course.totalLessons} lessons` : null, course.totalProjects ? `${course.totalProjects} ${course.totalProjects === 1 ? "project" : "projects"}` : null].filter(Boolean).join(" · ")}</small>
+    <Link className={`lp-card${live ? " is-open" : ""}`} data-tone={tone} to={course.path}>
+      <span className="lp-card-art" aria-hidden="true"><CourseArt course={course} label={false} /></span>
+      <span className="lp-card-body">
+        <span className="lp-card-step"><b>{String(number).padStart(2, "0")}</b> {stage}</span>
+        <strong>{course.title}</strong>
+        <span className="lp-card-lede">{course.lede || course.description}</span>
+        <span className="lp-card-foot">
+          <small>{facts}</small>
+          <span className={`lp-tag ${live ? "is-open" : ""}`}>{live ? (progress.started ? `${progress.percent}% done` : "Open now") : "Coming soon"}</span>
+        </span>
       </span>
     </Link>
   );
@@ -136,18 +132,9 @@ export default function Home() {
             <h2 id="route-heading">{totals.courses} courses, five stages.</h2>
             <p>Take them in order. Each one builds on the last, and nothing is taught twice.</p>
           </div>
-          <div className="lp-stages">
-            {stages.map((stage, index) => (
-              <div className="lp-stage" key={stage.title}>
-                <div className="lp-stage-head">
-                  <span className="lp-step">{index + 1}</span>
-                  <h3>{stage.title}</h3>
-                  <p>{STAGE_NOTES[stage.title]}</p>
-                </div>
-                <div className="lp-stage-cards">
-                  {stage.steps.map((course) => <CourseCard course={course} key={course.slug} />)}
-                </div>
-              </div>
+          <div className="lp-cards">
+            {stages.flatMap((stage, stageIndex) => stage.steps.map((course) => ({ course, stage: stage.title, tone: stageIndex + 1 }))).map(({ course, stage, tone }, index) => (
+              <CourseCard course={course} number={index + 1} stage={stage} tone={tone} key={course.slug} />
             ))}
           </div>
           <p className="lp-more"><Link className="section-link" to="/courses">Course details <Icon name="arrow" /></Link></p>
