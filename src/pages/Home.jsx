@@ -132,7 +132,11 @@ export default function Home() {
             <li><b>{totals.projects}</b><span>projects to keep</span></li>
             <li><b>80%</b><span>hands-on practice</span></li>
           </ul>
+        </div>
+      </section>
 
+      <section className="lp-section lp-white" aria-label="Tools and skills">
+        <div className="container">
           <div className="lp-tools">
             <div>
               <p>Tools you will use</p>
