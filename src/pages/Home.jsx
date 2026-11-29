@@ -179,7 +179,7 @@ export default function Home() {
         <div className="container">
           <div className="lp-numbers-head">
             <span className="kicker">How you learn</span>
-            <h2 id="learn-heading">80% doing, <em>20% reading</em></h2>
+            <h2 id="learn-heading"><span className="lp-h-theory">20% reading</span>, <span className="lp-h-practice">80% doing</span></h2>
             <p>Every lesson follows the same one-hour rhythm: a few minutes of explanation, then the rest of the time you work on real data.</p>
           </div>
 

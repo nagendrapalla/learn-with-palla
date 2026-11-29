@@ -1011,3 +1011,8 @@ a.tile:hover .tile-status:not(.is-done) { color: var(--accent); }
   .lp-hour-labels span { font-size: 0.66rem; letter-spacing: 0.04em; }
   .lp-hour-bar span small { display: none; }
 }
+
+/* The heading uses the same two colours as the bar below it: navy for theory, amber for practice. */
+.lp-h-theory { color: var(--navy); }
+.lp-h-practice { color: var(--amber); }
+:root[data-theme="dark"] .lp-h-theory { color: #FFFFFF; }
