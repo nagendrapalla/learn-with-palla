@@ -147,7 +147,7 @@ export function lesson(c) {
     { id: "introduction", short: "Introduction", title: c.introTitle || "Where this fits", blocks: [lead(rest || c.intro), ...(c.introExtra || [])] },
     ...c.parts,
     ...(c.mistakes ? [{ id: "mistakes", short: "Common mistakes", title: "Common mistakes at this stage", minutes: 1, blocks: [{ type: "list", items: c.mistakes }] }] : []),
-    { id: "practice", short: "Practice", title: "Practice", minutes: 4, blocks: [...(c.practiceIntro ? [p(c.practiceIntro)] : []), ...c.exercises] },
+    { id: "practice", short: "Practice", title: "Practice", minutes: c.practiceMinutes || 4, blocks: [...(c.practiceIntro ? [p(c.practiceIntro)] : []), ...c.exercises] },
   ];
   return makePythonPage({
     id: c.id, number: c.n, module: c.module,
