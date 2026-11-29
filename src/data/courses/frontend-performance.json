@@ -1,0 +1,450 @@
+{
+  "start": {
+    "id": "start",
+    "title": "Start here",
+    "items": [
+      {
+        "id": "setup",
+        "kind": "setup",
+        "number": 0,
+        "title": "Before you start: prerequisites and tools",
+        "topic": "What you need, and how the course is organised",
+        "published": false
+      }
+    ]
+  },
+  "levels": [
+    {
+      "id": "intermediate",
+      "name": "Level 1: Intermediate",
+      "short": "Intermediate",
+      "objective": "Measure and improve page performance.",
+      "completion": [
+        "Measure Core Web Vitals",
+        "Optimise loading and rendering",
+        "Reduce JavaScript and image cost"
+      ],
+      "modules": [
+        {
+          "id": "m01",
+          "number": 1,
+          "title": "Measuring",
+          "summary": "Why performance matters, core Web Vitals and lab and field data.",
+          "topicCount": 5,
+          "projectCount": 0,
+          "plannedLessons": 5,
+          "items": [
+            {
+              "id": "m01-overview",
+              "kind": "overview",
+              "title": "Module 1: Measuring",
+              "topic": "Why performance matters, core Web Vitals and lab and field data.",
+              "published": false
+            },
+            {
+              "id": "m01-why-performance-matters",
+              "kind": "lesson",
+              "number": 1,
+              "title": "Why performance matters",
+              "topic": "Measuring",
+              "published": false
+            },
+            {
+              "id": "m01-core-web-vitals",
+              "kind": "lesson",
+              "number": 2,
+              "title": "Core Web Vitals",
+              "topic": "Measuring",
+              "published": false
+            },
+            {
+              "id": "m01-lab-and-field-data",
+              "kind": "lesson",
+              "number": 3,
+              "title": "Lab and field data",
+              "topic": "Measuring",
+              "published": false
+            },
+            {
+              "id": "m01-lighthouse-and-devtools",
+              "kind": "lesson",
+              "number": 4,
+              "title": "Lighthouse and DevTools",
+              "topic": "Measuring",
+              "published": false
+            },
+            {
+              "id": "m01-performance-budgets",
+              "kind": "lesson",
+              "number": 5,
+              "title": "Performance budgets",
+              "topic": "Measuring",
+              "published": false
+            },
+            {
+              "id": "m01-review",
+              "kind": "review",
+              "title": "Module 1 review",
+              "topic": "Check what you learned in Module 1",
+              "published": false
+            },
+            {
+              "id": "m01-interview",
+              "kind": "interview",
+              "title": "Module 1 interview questions",
+              "topic": "Interview questions on measuring",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m02",
+          "number": 2,
+          "title": "Loading",
+          "summary": "Critical rendering path, resource hints and caching and CDNs.",
+          "topicCount": 5,
+          "projectCount": 0,
+          "plannedLessons": 5,
+          "items": [
+            {
+              "id": "m02-overview",
+              "kind": "overview",
+              "title": "Module 2: Loading",
+              "topic": "Critical rendering path, resource hints and caching and CDNs.",
+              "published": false
+            },
+            {
+              "id": "m02-critical-rendering-path",
+              "kind": "lesson",
+              "number": 6,
+              "title": "Critical rendering path",
+              "topic": "Loading",
+              "published": false
+            },
+            {
+              "id": "m02-resource-hints",
+              "kind": "lesson",
+              "number": 7,
+              "title": "Resource hints",
+              "topic": "Loading",
+              "published": false
+            },
+            {
+              "id": "m02-caching-and-cdns",
+              "kind": "lesson",
+              "number": 8,
+              "title": "Caching and CDNs",
+              "topic": "Loading",
+              "published": false
+            },
+            {
+              "id": "m02-fonts",
+              "kind": "lesson",
+              "number": 9,
+              "title": "Fonts",
+              "topic": "Loading",
+              "published": false
+            },
+            {
+              "id": "m02-third-party-scripts",
+              "kind": "lesson",
+              "number": 10,
+              "title": "Third-party scripts",
+              "topic": "Loading",
+              "published": false
+            },
+            {
+              "id": "m02-review",
+              "kind": "review",
+              "title": "Module 2 review",
+              "topic": "Check what you learned in Module 2",
+              "published": false
+            },
+            {
+              "id": "m02-interview",
+              "kind": "interview",
+              "title": "Module 2 interview questions",
+              "topic": "Interview questions on loading",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m03",
+          "number": 3,
+          "title": "Rendering and JavaScript",
+          "summary": "Layout and paint, long tasks and bundle splitting.",
+          "topicCount": 5,
+          "projectCount": 0,
+          "plannedLessons": 5,
+          "items": [
+            {
+              "id": "m03-overview",
+              "kind": "overview",
+              "title": "Module 3: Rendering and JavaScript",
+              "topic": "Layout and paint, long tasks and bundle splitting.",
+              "published": false
+            },
+            {
+              "id": "m03-layout-and-paint",
+              "kind": "lesson",
+              "number": 11,
+              "title": "Layout and paint",
+              "topic": "Rendering and JavaScript",
+              "published": false
+            },
+            {
+              "id": "m03-long-tasks",
+              "kind": "lesson",
+              "number": 12,
+              "title": "Long tasks",
+              "topic": "Rendering and JavaScript",
+              "published": false
+            },
+            {
+              "id": "m03-bundle-splitting",
+              "kind": "lesson",
+              "number": 13,
+              "title": "Bundle splitting",
+              "topic": "Rendering and JavaScript",
+              "published": false
+            },
+            {
+              "id": "m03-hydration-cost",
+              "kind": "lesson",
+              "number": 14,
+              "title": "Hydration cost",
+              "topic": "Rendering and JavaScript",
+              "published": false
+            },
+            {
+              "id": "m03-image-and-video-optimisation",
+              "kind": "lesson",
+              "number": 15,
+              "title": "Image and video optimisation",
+              "topic": "Rendering and JavaScript",
+              "published": false
+            },
+            {
+              "id": "m03-review",
+              "kind": "review",
+              "title": "Module 3 review",
+              "topic": "Check what you learned in Module 3",
+              "published": false
+            },
+            {
+              "id": "m03-interview",
+              "kind": "interview",
+              "title": "Module 3 interview questions",
+              "topic": "Interview questions on rendering and javascript",
+              "published": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "advanced",
+      "name": "Level 2: Advanced",
+      "short": "Advanced",
+      "objective": "Build performance into a team's workflow.",
+      "completion": [
+        "Set and enforce budgets in CI",
+        "Diagnose complex regressions",
+        "Optimise for slow devices and networks"
+      ],
+      "modules": [
+        {
+          "id": "m04",
+          "number": 4,
+          "title": "Advanced optimisation",
+          "summary": "Server rendering and streaming, edge delivery and service workers.",
+          "topicCount": 5,
+          "projectCount": 0,
+          "plannedLessons": 5,
+          "items": [
+            {
+              "id": "m04-overview",
+              "kind": "overview",
+              "title": "Module 4: Advanced optimisation",
+              "topic": "Server rendering and streaming, edge delivery and service workers.",
+              "published": false
+            },
+            {
+              "id": "m04-server-rendering-and-streaming",
+              "kind": "lesson",
+              "number": 16,
+              "title": "Server rendering and streaming",
+              "topic": "Advanced optimisation",
+              "published": false
+            },
+            {
+              "id": "m04-edge-delivery",
+              "kind": "lesson",
+              "number": 17,
+              "title": "Edge delivery",
+              "topic": "Advanced optimisation",
+              "published": false
+            },
+            {
+              "id": "m04-service-workers",
+              "kind": "lesson",
+              "number": 18,
+              "title": "Service workers",
+              "topic": "Advanced optimisation",
+              "published": false
+            },
+            {
+              "id": "m04-memory-and-battery",
+              "kind": "lesson",
+              "number": 19,
+              "title": "Memory and battery",
+              "topic": "Advanced optimisation",
+              "published": false
+            },
+            {
+              "id": "m04-low-end-devices",
+              "kind": "lesson",
+              "number": 20,
+              "title": "Low-end devices",
+              "topic": "Advanced optimisation",
+              "published": false
+            },
+            {
+              "id": "m04-review",
+              "kind": "review",
+              "title": "Module 4 review",
+              "topic": "Check what you learned in Module 4",
+              "published": false
+            },
+            {
+              "id": "m04-interview",
+              "kind": "interview",
+              "title": "Module 4 interview questions",
+              "topic": "Interview questions on advanced optimisation",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m05",
+          "number": 5,
+          "title": "Performance culture",
+          "summary": "Budgets in CI, real-user monitoring and regression analysis.",
+          "topicCount": 5,
+          "projectCount": 0,
+          "plannedLessons": 5,
+          "items": [
+            {
+              "id": "m05-overview",
+              "kind": "overview",
+              "title": "Module 5: Performance culture",
+              "topic": "Budgets in CI, real-user monitoring and regression analysis.",
+              "published": false
+            },
+            {
+              "id": "m05-budgets-in-ci",
+              "kind": "lesson",
+              "number": 21,
+              "title": "Budgets in CI",
+              "topic": "Performance culture",
+              "published": false
+            },
+            {
+              "id": "m05-real-user-monitoring",
+              "kind": "lesson",
+              "number": 22,
+              "title": "Real-user monitoring",
+              "topic": "Performance culture",
+              "published": false
+            },
+            {
+              "id": "m05-regression-analysis",
+              "kind": "lesson",
+              "number": 23,
+              "title": "Regression analysis",
+              "topic": "Performance culture",
+              "published": false
+            },
+            {
+              "id": "m05-prioritising-work",
+              "kind": "lesson",
+              "number": 24,
+              "title": "Prioritising work",
+              "topic": "Performance culture",
+              "published": false
+            },
+            {
+              "id": "m05-reporting-results",
+              "kind": "lesson",
+              "number": 25,
+              "title": "Reporting results",
+              "topic": "Performance culture",
+              "published": false
+            },
+            {
+              "id": "m05-review",
+              "kind": "review",
+              "title": "Module 5 review",
+              "topic": "Check what you learned in Module 5",
+              "published": false
+            },
+            {
+              "id": "m05-interview",
+              "kind": "interview",
+              "title": "Module 5 interview questions",
+              "topic": "Interview questions on performance culture",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m06",
+          "number": 6,
+          "title": "Advanced projects",
+          "summary": "Projects that use what this level taught, small to demanding.",
+          "topicCount": 0,
+          "projectCount": 1,
+          "plannedLessons": 0,
+          "items": [
+            {
+              "id": "m06-overview",
+              "kind": "overview",
+              "title": "Module 6: Advanced projects",
+              "topic": "Projects that use what this level taught, small to demanding.",
+              "published": false
+            },
+            {
+              "id": "m06-capstone-audit-and-speed-up-a-real-site",
+              "kind": "project",
+              "number": 26,
+              "title": "Capstone: audit and speed up a real site with before and after measurements",
+              "topic": "audit and speed up a real site with before and after measurements",
+              "published": false
+            },
+            {
+              "id": "m06-review",
+              "kind": "review",
+              "title": "Module 6 review",
+              "topic": "Check what you learned in Module 6",
+              "published": false
+            },
+            {
+              "id": "m06-interview",
+              "kind": "interview",
+              "title": "Module 6 interview questions",
+              "topic": "Interview questions on advanced projects",
+              "published": false
+            }
+          ],
+          "projects": [
+            "Capstone: audit and speed up a real site with before and after measurements"
+          ]
+        }
+      ]
+    }
+  ],
+  "capstone": [
+    "audit and speed up a real site with before and after measurements"
+  ]
+}

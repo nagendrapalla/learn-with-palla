@@ -1,0 +1,731 @@
+{
+  "start": {
+    "id": "start",
+    "title": "Start here",
+    "items": [
+      {
+        "id": "setup",
+        "kind": "setup",
+        "number": 0,
+        "title": "Before you start: prerequisites and tools",
+        "topic": "What you need, and how the course is organised",
+        "published": false
+      }
+    ]
+  },
+  "levels": [
+    {
+      "id": "beginner",
+      "name": "Level 1: Beginner",
+      "short": "Beginner",
+      "objective": "Build Angular components and services.",
+      "completion": [
+        "Write components and templates",
+        "Use services and dependency injection",
+        "Navigate with the router"
+      ],
+      "modules": [
+        {
+          "id": "m01",
+          "number": 1,
+          "title": "Getting started",
+          "summary": "Angular CLI and project structure, typeScript basics and components and templates.",
+          "topicCount": 5,
+          "projectCount": 0,
+          "plannedLessons": 5,
+          "items": [
+            {
+              "id": "m01-overview",
+              "kind": "overview",
+              "title": "Module 1: Getting started",
+              "topic": "Angular CLI and project structure, typeScript basics and components and templates.",
+              "published": false
+            },
+            {
+              "id": "m01-angular-cli-and-project-structure",
+              "kind": "lesson",
+              "number": 1,
+              "title": "Angular CLI and project structure",
+              "topic": "Getting started",
+              "published": false
+            },
+            {
+              "id": "m01-typescript-basics",
+              "kind": "lesson",
+              "number": 2,
+              "title": "TypeScript basics",
+              "topic": "Getting started",
+              "published": false
+            },
+            {
+              "id": "m01-components-and-templates",
+              "kind": "lesson",
+              "number": 3,
+              "title": "Components and templates",
+              "topic": "Getting started",
+              "published": false
+            },
+            {
+              "id": "m01-data-binding",
+              "kind": "lesson",
+              "number": 4,
+              "title": "Data binding",
+              "topic": "Getting started",
+              "published": false
+            },
+            {
+              "id": "m01-directives-and-pipes",
+              "kind": "lesson",
+              "number": 5,
+              "title": "Directives and pipes",
+              "topic": "Getting started",
+              "published": false
+            },
+            {
+              "id": "m01-review",
+              "kind": "review",
+              "title": "Module 1 review",
+              "topic": "Check what you learned in Module 1",
+              "published": false
+            },
+            {
+              "id": "m01-interview",
+              "kind": "interview",
+              "title": "Module 1 interview questions",
+              "topic": "Interview questions on getting started",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m02",
+          "number": 2,
+          "title": "Services and routing",
+          "summary": "Services and dependency injection, the router and route guards.",
+          "topicCount": 5,
+          "projectCount": 0,
+          "plannedLessons": 5,
+          "items": [
+            {
+              "id": "m02-overview",
+              "kind": "overview",
+              "title": "Module 2: Services and routing",
+              "topic": "Services and dependency injection, the router and route guards.",
+              "published": false
+            },
+            {
+              "id": "m02-services-and-dependency-injection",
+              "kind": "lesson",
+              "number": 6,
+              "title": "Services and dependency injection",
+              "topic": "Services and routing",
+              "published": false
+            },
+            {
+              "id": "m02-the-router",
+              "kind": "lesson",
+              "number": 7,
+              "title": "The router",
+              "topic": "Services and routing",
+              "published": false
+            },
+            {
+              "id": "m02-route-guards",
+              "kind": "lesson",
+              "number": 8,
+              "title": "Route guards",
+              "topic": "Services and routing",
+              "published": false
+            },
+            {
+              "id": "m02-lazy-loading",
+              "kind": "lesson",
+              "number": 9,
+              "title": "Lazy loading",
+              "topic": "Services and routing",
+              "published": false
+            },
+            {
+              "id": "m02-resolvers",
+              "kind": "lesson",
+              "number": 10,
+              "title": "Resolvers",
+              "topic": "Services and routing",
+              "published": false
+            },
+            {
+              "id": "m02-review",
+              "kind": "review",
+              "title": "Module 2 review",
+              "topic": "Check what you learned in Module 2",
+              "published": false
+            },
+            {
+              "id": "m02-interview",
+              "kind": "interview",
+              "title": "Module 2 interview questions",
+              "topic": "Interview questions on services and routing",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m03",
+          "number": 3,
+          "title": "Forms and HTTP",
+          "summary": "Template-driven forms, reactive forms and validation.",
+          "topicCount": 5,
+          "projectCount": 0,
+          "plannedLessons": 5,
+          "items": [
+            {
+              "id": "m03-overview",
+              "kind": "overview",
+              "title": "Module 3: Forms and HTTP",
+              "topic": "Template-driven forms, reactive forms and validation.",
+              "published": false
+            },
+            {
+              "id": "m03-template-driven-forms",
+              "kind": "lesson",
+              "number": 11,
+              "title": "Template-driven forms",
+              "topic": "Forms and HTTP",
+              "published": false
+            },
+            {
+              "id": "m03-reactive-forms",
+              "kind": "lesson",
+              "number": 12,
+              "title": "Reactive forms",
+              "topic": "Forms and HTTP",
+              "published": false
+            },
+            {
+              "id": "m03-validation",
+              "kind": "lesson",
+              "number": 13,
+              "title": "Validation",
+              "topic": "Forms and HTTP",
+              "published": false
+            },
+            {
+              "id": "m03-httpclient",
+              "kind": "lesson",
+              "number": 14,
+              "title": "HttpClient",
+              "topic": "Forms and HTTP",
+              "published": false
+            },
+            {
+              "id": "m03-interceptors",
+              "kind": "lesson",
+              "number": 15,
+              "title": "Interceptors",
+              "topic": "Forms and HTTP",
+              "published": false
+            },
+            {
+              "id": "m03-review",
+              "kind": "review",
+              "title": "Module 3 review",
+              "topic": "Check what you learned in Module 3",
+              "published": false
+            },
+            {
+              "id": "m03-interview",
+              "kind": "interview",
+              "title": "Module 3 interview questions",
+              "topic": "Interview questions on forms and http",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m04",
+          "number": 4,
+          "title": "Beginner projects",
+          "summary": "Projects that use what this level taught, small to demanding.",
+          "topicCount": 0,
+          "projectCount": 2,
+          "plannedLessons": 0,
+          "items": [
+            {
+              "id": "m04-overview",
+              "kind": "overview",
+              "title": "Module 4: Beginner projects",
+              "topic": "Projects that use what this level taught, small to demanding.",
+              "published": false
+            },
+            {
+              "id": "m04-contact-manager",
+              "kind": "project",
+              "number": 41,
+              "title": "Project: Contact manager",
+              "topic": "Contact manager",
+              "published": false
+            },
+            {
+              "id": "m04-product-catalogue",
+              "kind": "project",
+              "number": 42,
+              "title": "Project: Product catalogue",
+              "topic": "Product catalogue",
+              "published": false
+            },
+            {
+              "id": "m04-review",
+              "kind": "review",
+              "title": "Module 4 review",
+              "topic": "Check what you learned in Module 4",
+              "published": false
+            },
+            {
+              "id": "m04-interview",
+              "kind": "interview",
+              "title": "Module 4 interview questions",
+              "topic": "Interview questions on beginner projects",
+              "published": false
+            }
+          ],
+          "projects": [
+            "Contact manager",
+            "Product catalogue"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "intermediate",
+      "name": "Level 2: Intermediate",
+      "short": "Intermediate",
+      "objective": "Use RxJS, state and testing properly.",
+      "completion": [
+        "Compose streams with RxJS",
+        "Manage application state",
+        "Test components and services"
+      ],
+      "modules": [
+        {
+          "id": "m05",
+          "number": 5,
+          "title": "RxJS",
+          "summary": "Observables and operators, subjects and error handling.",
+          "topicCount": 5,
+          "projectCount": 0,
+          "plannedLessons": 5,
+          "items": [
+            {
+              "id": "m05-overview",
+              "kind": "overview",
+              "title": "Module 5: RxJS",
+              "topic": "Observables and operators, subjects and error handling.",
+              "published": false
+            },
+            {
+              "id": "m05-observables-and-operators",
+              "kind": "lesson",
+              "number": 16,
+              "title": "Observables and operators",
+              "topic": "RxJS",
+              "published": false
+            },
+            {
+              "id": "m05-subjects",
+              "kind": "lesson",
+              "number": 17,
+              "title": "Subjects",
+              "topic": "RxJS",
+              "published": false
+            },
+            {
+              "id": "m05-error-handling",
+              "kind": "lesson",
+              "number": 18,
+              "title": "Error handling",
+              "topic": "RxJS",
+              "published": false
+            },
+            {
+              "id": "m05-combining-streams",
+              "kind": "lesson",
+              "number": 19,
+              "title": "Combining streams",
+              "topic": "RxJS",
+              "published": false
+            },
+            {
+              "id": "m05-avoiding-memory-leaks",
+              "kind": "lesson",
+              "number": 20,
+              "title": "Avoiding memory leaks",
+              "topic": "RxJS",
+              "published": false
+            },
+            {
+              "id": "m05-review",
+              "kind": "review",
+              "title": "Module 5 review",
+              "topic": "Check what you learned in Module 5",
+              "published": false
+            },
+            {
+              "id": "m05-interview",
+              "kind": "interview",
+              "title": "Module 5 interview questions",
+              "topic": "Interview questions on rxjs",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m06",
+          "number": 6,
+          "title": "State and architecture",
+          "summary": "Signals, state management libraries and feature modules and standalone components.",
+          "topicCount": 5,
+          "projectCount": 0,
+          "plannedLessons": 5,
+          "items": [
+            {
+              "id": "m06-overview",
+              "kind": "overview",
+              "title": "Module 6: State and architecture",
+              "topic": "Signals, state management libraries and feature modules and standalone components.",
+              "published": false
+            },
+            {
+              "id": "m06-signals",
+              "kind": "lesson",
+              "number": 21,
+              "title": "Signals",
+              "topic": "State and architecture",
+              "published": false
+            },
+            {
+              "id": "m06-state-management-libraries",
+              "kind": "lesson",
+              "number": 22,
+              "title": "State management libraries",
+              "topic": "State and architecture",
+              "published": false
+            },
+            {
+              "id": "m06-feature-modules-and-standalone-component",
+              "kind": "lesson",
+              "number": 23,
+              "title": "Feature modules and standalone components",
+              "topic": "State and architecture",
+              "published": false
+            },
+            {
+              "id": "m06-smart-and-presentational-components",
+              "kind": "lesson",
+              "number": 24,
+              "title": "Smart and presentational components",
+              "topic": "State and architecture",
+              "published": false
+            },
+            {
+              "id": "m06-project-structure",
+              "kind": "lesson",
+              "number": 25,
+              "title": "Project structure",
+              "topic": "State and architecture",
+              "published": false
+            },
+            {
+              "id": "m06-review",
+              "kind": "review",
+              "title": "Module 6 review",
+              "topic": "Check what you learned in Module 6",
+              "published": false
+            },
+            {
+              "id": "m06-interview",
+              "kind": "interview",
+              "title": "Module 6 interview questions",
+              "topic": "Interview questions on state and architecture",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m07",
+          "number": 7,
+          "title": "Testing and quality",
+          "summary": "Unit tests, component tests and end-to-end tests.",
+          "topicCount": 5,
+          "projectCount": 0,
+          "plannedLessons": 5,
+          "items": [
+            {
+              "id": "m07-overview",
+              "kind": "overview",
+              "title": "Module 7: Testing and quality",
+              "topic": "Unit tests, component tests and end-to-end tests.",
+              "published": false
+            },
+            {
+              "id": "m07-unit-tests",
+              "kind": "lesson",
+              "number": 26,
+              "title": "Unit tests",
+              "topic": "Testing and quality",
+              "published": false
+            },
+            {
+              "id": "m07-component-tests",
+              "kind": "lesson",
+              "number": 27,
+              "title": "Component tests",
+              "topic": "Testing and quality",
+              "published": false
+            },
+            {
+              "id": "m07-end-to-end-tests",
+              "kind": "lesson",
+              "number": 28,
+              "title": "End-to-end tests",
+              "topic": "Testing and quality",
+              "published": false
+            },
+            {
+              "id": "m07-accessibility",
+              "kind": "lesson",
+              "number": 29,
+              "title": "Accessibility",
+              "topic": "Testing and quality",
+              "published": false
+            },
+            {
+              "id": "m07-performance-basics",
+              "kind": "lesson",
+              "number": 30,
+              "title": "Performance basics",
+              "topic": "Testing and quality",
+              "published": false
+            },
+            {
+              "id": "m07-review",
+              "kind": "review",
+              "title": "Module 7 review",
+              "topic": "Check what you learned in Module 7",
+              "published": false
+            },
+            {
+              "id": "m07-interview",
+              "kind": "interview",
+              "title": "Module 7 interview questions",
+              "topic": "Interview questions on testing and quality",
+              "published": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "advanced",
+      "name": "Level 3: Advanced",
+      "short": "Advanced",
+      "objective": "Scale and optimise Angular applications.",
+      "completion": [
+        "Optimise change detection and bundles",
+        "Build reusable libraries",
+        "Server-side render an app"
+      ],
+      "modules": [
+        {
+          "id": "m08",
+          "number": 8,
+          "title": "Performance",
+          "summary": "Change detection, onPush and signals and lazy loading and preloading.",
+          "topicCount": 5,
+          "projectCount": 0,
+          "plannedLessons": 5,
+          "items": [
+            {
+              "id": "m08-overview",
+              "kind": "overview",
+              "title": "Module 8: Performance",
+              "topic": "Change detection, onPush and signals and lazy loading and preloading.",
+              "published": false
+            },
+            {
+              "id": "m08-change-detection",
+              "kind": "lesson",
+              "number": 31,
+              "title": "Change detection",
+              "topic": "Performance",
+              "published": false
+            },
+            {
+              "id": "m08-onpush-and-signals",
+              "kind": "lesson",
+              "number": 32,
+              "title": "OnPush and signals",
+              "topic": "Performance",
+              "published": false
+            },
+            {
+              "id": "m08-lazy-loading-and-preloading",
+              "kind": "lesson",
+              "number": 33,
+              "title": "Lazy loading and preloading",
+              "topic": "Performance",
+              "published": false
+            },
+            {
+              "id": "m08-bundle-analysis",
+              "kind": "lesson",
+              "number": 34,
+              "title": "Bundle analysis",
+              "topic": "Performance",
+              "published": false
+            },
+            {
+              "id": "m08-image-and-asset-optimisation",
+              "kind": "lesson",
+              "number": 35,
+              "title": "Image and asset optimisation",
+              "topic": "Performance",
+              "published": false
+            },
+            {
+              "id": "m08-review",
+              "kind": "review",
+              "title": "Module 8 review",
+              "topic": "Check what you learned in Module 8",
+              "published": false
+            },
+            {
+              "id": "m08-interview",
+              "kind": "interview",
+              "title": "Module 8 interview questions",
+              "topic": "Interview questions on performance",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m09",
+          "number": 9,
+          "title": "Advanced topics",
+          "summary": "Custom directives and structural directives, libraries and monorepos and server-side rendering.",
+          "topicCount": 5,
+          "projectCount": 0,
+          "plannedLessons": 5,
+          "items": [
+            {
+              "id": "m09-overview",
+              "kind": "overview",
+              "title": "Module 9: Advanced topics",
+              "topic": "Custom directives and structural directives, libraries and monorepos and server-side rendering.",
+              "published": false
+            },
+            {
+              "id": "m09-custom-directives-and-structural-directi",
+              "kind": "lesson",
+              "number": 36,
+              "title": "Custom directives and structural directives",
+              "topic": "Advanced topics",
+              "published": false
+            },
+            {
+              "id": "m09-libraries-and-monorepos",
+              "kind": "lesson",
+              "number": 37,
+              "title": "Libraries and monorepos",
+              "topic": "Advanced topics",
+              "published": false
+            },
+            {
+              "id": "m09-server-side-rendering",
+              "kind": "lesson",
+              "number": 38,
+              "title": "Server-side rendering",
+              "topic": "Advanced topics",
+              "published": false
+            },
+            {
+              "id": "m09-internationalisation",
+              "kind": "lesson",
+              "number": 39,
+              "title": "Internationalisation",
+              "topic": "Advanced topics",
+              "published": false
+            },
+            {
+              "id": "m09-upgrading-angular",
+              "kind": "lesson",
+              "number": 40,
+              "title": "Upgrading Angular",
+              "topic": "Advanced topics",
+              "published": false
+            },
+            {
+              "id": "m09-review",
+              "kind": "review",
+              "title": "Module 9 review",
+              "topic": "Check what you learned in Module 9",
+              "published": false
+            },
+            {
+              "id": "m09-interview",
+              "kind": "interview",
+              "title": "Module 9 interview questions",
+              "topic": "Interview questions on advanced topics",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m10",
+          "number": 10,
+          "title": "Advanced projects",
+          "summary": "Projects that use what this level taught, small to demanding.",
+          "topicCount": 0,
+          "projectCount": 1,
+          "plannedLessons": 0,
+          "items": [
+            {
+              "id": "m10-overview",
+              "kind": "overview",
+              "title": "Module 10: Advanced projects",
+              "topic": "Projects that use what this level taught, small to demanding.",
+              "published": false
+            },
+            {
+              "id": "m10-capstone-an-enterprise-style-angular-app",
+              "kind": "project",
+              "number": 43,
+              "title": "Capstone: an enterprise-style Angular application with tests and CI",
+              "topic": "an enterprise-style Angular application with tests and CI",
+              "published": false
+            },
+            {
+              "id": "m10-review",
+              "kind": "review",
+              "title": "Module 10 review",
+              "topic": "Check what you learned in Module 10",
+              "published": false
+            },
+            {
+              "id": "m10-interview",
+              "kind": "interview",
+              "title": "Module 10 interview questions",
+              "topic": "Interview questions on advanced projects",
+              "published": false
+            }
+          ],
+          "projects": [
+            "Capstone: an enterprise-style Angular application with tests and CI"
+          ]
+        }
+      ]
+    }
+  ],
+  "capstone": [
+    "an enterprise-style Angular application with tests and CI"
+  ]
+}

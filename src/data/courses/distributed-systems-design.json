@@ -1,0 +1,522 @@
+{
+  "start": {
+    "id": "start",
+    "title": "Start here",
+    "items": [
+      {
+        "id": "setup",
+        "kind": "setup",
+        "number": 0,
+        "title": "Before you start: prerequisites and tools",
+        "topic": "What you need, and how the course is organised",
+        "published": false
+      }
+    ]
+  },
+  "levels": [
+    {
+      "id": "intermediate",
+      "name": "Level 1: Intermediate",
+      "short": "Intermediate",
+      "objective": "Understand the concepts that shape distributed designs.",
+      "completion": [
+        "Explain consistency, availability and partition tolerance trade-offs",
+        "Choose a replication and partitioning strategy",
+        "Design for failure"
+      ],
+      "modules": [
+        {
+          "id": "m01",
+          "number": 1,
+          "title": "Foundations",
+          "summary": "What makes systems distributed, latency and bandwidth and failure models.",
+          "topicCount": 5,
+          "projectCount": 0,
+          "plannedLessons": 5,
+          "items": [
+            {
+              "id": "m01-overview",
+              "kind": "overview",
+              "title": "Module 1: Foundations",
+              "topic": "What makes systems distributed, latency and bandwidth and failure models.",
+              "published": false
+            },
+            {
+              "id": "m01-what-makes-systems-distributed",
+              "kind": "lesson",
+              "number": 1,
+              "title": "What makes systems distributed",
+              "topic": "Foundations",
+              "published": false
+            },
+            {
+              "id": "m01-latency-and-bandwidth",
+              "kind": "lesson",
+              "number": 2,
+              "title": "Latency and bandwidth",
+              "topic": "Foundations",
+              "published": false
+            },
+            {
+              "id": "m01-failure-models",
+              "kind": "lesson",
+              "number": 3,
+              "title": "Failure models",
+              "topic": "Foundations",
+              "published": false
+            },
+            {
+              "id": "m01-time-and-ordering",
+              "kind": "lesson",
+              "number": 4,
+              "title": "Time and ordering",
+              "topic": "Foundations",
+              "published": false
+            },
+            {
+              "id": "m01-idempotency",
+              "kind": "lesson",
+              "number": 5,
+              "title": "Idempotency",
+              "topic": "Foundations",
+              "published": false
+            },
+            {
+              "id": "m01-review",
+              "kind": "review",
+              "title": "Module 1 review",
+              "topic": "Check what you learned in Module 1",
+              "published": false
+            },
+            {
+              "id": "m01-interview",
+              "kind": "interview",
+              "title": "Module 1 interview questions",
+              "topic": "Interview questions on foundations",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m02",
+          "number": 2,
+          "title": "Data distribution",
+          "summary": "Replication, partitioning and consistency models.",
+          "topicCount": 5,
+          "projectCount": 0,
+          "plannedLessons": 5,
+          "items": [
+            {
+              "id": "m02-overview",
+              "kind": "overview",
+              "title": "Module 2: Data distribution",
+              "topic": "Replication, partitioning and consistency models.",
+              "published": false
+            },
+            {
+              "id": "m02-replication",
+              "kind": "lesson",
+              "number": 6,
+              "title": "Replication",
+              "topic": "Data distribution",
+              "published": false
+            },
+            {
+              "id": "m02-partitioning",
+              "kind": "lesson",
+              "number": 7,
+              "title": "Partitioning",
+              "topic": "Data distribution",
+              "published": false
+            },
+            {
+              "id": "m02-consistency-models",
+              "kind": "lesson",
+              "number": 8,
+              "title": "Consistency models",
+              "topic": "Data distribution",
+              "published": false
+            },
+            {
+              "id": "m02-quorums",
+              "kind": "lesson",
+              "number": 9,
+              "title": "Quorums",
+              "topic": "Data distribution",
+              "published": false
+            },
+            {
+              "id": "m02-conflict-resolution",
+              "kind": "lesson",
+              "number": 10,
+              "title": "Conflict resolution",
+              "topic": "Data distribution",
+              "published": false
+            },
+            {
+              "id": "m02-review",
+              "kind": "review",
+              "title": "Module 2 review",
+              "topic": "Check what you learned in Module 2",
+              "published": false
+            },
+            {
+              "id": "m02-interview",
+              "kind": "interview",
+              "title": "Module 2 interview questions",
+              "topic": "Interview questions on data distribution",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m03",
+          "number": 3,
+          "title": "Coordination",
+          "summary": "Leader election, consensus (idea) and distributed transactions.",
+          "topicCount": 5,
+          "projectCount": 0,
+          "plannedLessons": 5,
+          "items": [
+            {
+              "id": "m03-overview",
+              "kind": "overview",
+              "title": "Module 3: Coordination",
+              "topic": "Leader election, consensus (idea) and distributed transactions.",
+              "published": false
+            },
+            {
+              "id": "m03-leader-election",
+              "kind": "lesson",
+              "number": 11,
+              "title": "Leader election",
+              "topic": "Coordination",
+              "published": false
+            },
+            {
+              "id": "m03-consensus-idea",
+              "kind": "lesson",
+              "number": 12,
+              "title": "Consensus (idea)",
+              "topic": "Coordination",
+              "published": false
+            },
+            {
+              "id": "m03-distributed-transactions",
+              "kind": "lesson",
+              "number": 13,
+              "title": "Distributed transactions",
+              "topic": "Coordination",
+              "published": false
+            },
+            {
+              "id": "m03-sagas",
+              "kind": "lesson",
+              "number": 14,
+              "title": "Sagas",
+              "topic": "Coordination",
+              "published": false
+            },
+            {
+              "id": "m03-locks-and-leases",
+              "kind": "lesson",
+              "number": 15,
+              "title": "Locks and leases",
+              "topic": "Coordination",
+              "published": false
+            },
+            {
+              "id": "m03-review",
+              "kind": "review",
+              "title": "Module 3 review",
+              "topic": "Check what you learned in Module 3",
+              "published": false
+            },
+            {
+              "id": "m03-interview",
+              "kind": "interview",
+              "title": "Module 3 interview questions",
+              "topic": "Interview questions on coordination",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m04",
+          "number": 4,
+          "title": "Communication",
+          "summary": "RPC and messaging, delivery guarantees and backpressure.",
+          "topicCount": 5,
+          "projectCount": 0,
+          "plannedLessons": 5,
+          "items": [
+            {
+              "id": "m04-overview",
+              "kind": "overview",
+              "title": "Module 4: Communication",
+              "topic": "RPC and messaging, delivery guarantees and backpressure.",
+              "published": false
+            },
+            {
+              "id": "m04-rpc-and-messaging",
+              "kind": "lesson",
+              "number": 16,
+              "title": "RPC and messaging",
+              "topic": "Communication",
+              "published": false
+            },
+            {
+              "id": "m04-delivery-guarantees",
+              "kind": "lesson",
+              "number": 17,
+              "title": "Delivery guarantees",
+              "topic": "Communication",
+              "published": false
+            },
+            {
+              "id": "m04-backpressure",
+              "kind": "lesson",
+              "number": 18,
+              "title": "Backpressure",
+              "topic": "Communication",
+              "published": false
+            },
+            {
+              "id": "m04-service-discovery",
+              "kind": "lesson",
+              "number": 19,
+              "title": "Service discovery",
+              "topic": "Communication",
+              "published": false
+            },
+            {
+              "id": "m04-gateways",
+              "kind": "lesson",
+              "number": 20,
+              "title": "Gateways",
+              "topic": "Communication",
+              "published": false
+            },
+            {
+              "id": "m04-review",
+              "kind": "review",
+              "title": "Module 4 review",
+              "topic": "Check what you learned in Module 4",
+              "published": false
+            },
+            {
+              "id": "m04-interview",
+              "kind": "interview",
+              "title": "Module 4 interview questions",
+              "topic": "Interview questions on communication",
+              "published": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "advanced",
+      "name": "Level 2: Advanced",
+      "short": "Advanced",
+      "objective": "Design resilient, observable distributed systems.",
+      "completion": [
+        "Design for graceful degradation",
+        "Plan capacity and failure tests",
+        "Review a distributed design"
+      ],
+      "modules": [
+        {
+          "id": "m05",
+          "number": 5,
+          "title": "Resilience",
+          "summary": "Timeouts, retries and circuit breakers, bulkheads and graceful degradation.",
+          "topicCount": 5,
+          "projectCount": 0,
+          "plannedLessons": 5,
+          "items": [
+            {
+              "id": "m05-overview",
+              "kind": "overview",
+              "title": "Module 5: Resilience",
+              "topic": "Timeouts, retries and circuit breakers, bulkheads and graceful degradation.",
+              "published": false
+            },
+            {
+              "id": "m05-timeouts-retries-and-circuit-breakers",
+              "kind": "lesson",
+              "number": 21,
+              "title": "Timeouts, retries and circuit breakers",
+              "topic": "Resilience",
+              "published": false
+            },
+            {
+              "id": "m05-bulkheads",
+              "kind": "lesson",
+              "number": 22,
+              "title": "Bulkheads",
+              "topic": "Resilience",
+              "published": false
+            },
+            {
+              "id": "m05-graceful-degradation",
+              "kind": "lesson",
+              "number": 23,
+              "title": "Graceful degradation",
+              "topic": "Resilience",
+              "published": false
+            },
+            {
+              "id": "m05-chaos-engineering",
+              "kind": "lesson",
+              "number": 24,
+              "title": "Chaos engineering",
+              "topic": "Resilience",
+              "published": false
+            },
+            {
+              "id": "m05-disaster-recovery",
+              "kind": "lesson",
+              "number": 25,
+              "title": "Disaster recovery",
+              "topic": "Resilience",
+              "published": false
+            },
+            {
+              "id": "m05-review",
+              "kind": "review",
+              "title": "Module 5 review",
+              "topic": "Check what you learned in Module 5",
+              "published": false
+            },
+            {
+              "id": "m05-interview",
+              "kind": "interview",
+              "title": "Module 5 interview questions",
+              "topic": "Interview questions on resilience",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m06",
+          "number": 6,
+          "title": "Operating distributed systems",
+          "summary": "Observability, sLOs and error budgets and capacity planning.",
+          "topicCount": 5,
+          "projectCount": 0,
+          "plannedLessons": 5,
+          "items": [
+            {
+              "id": "m06-overview",
+              "kind": "overview",
+              "title": "Module 6: Operating distributed systems",
+              "topic": "Observability, sLOs and error budgets and capacity planning.",
+              "published": false
+            },
+            {
+              "id": "m06-observability",
+              "kind": "lesson",
+              "number": 26,
+              "title": "Observability",
+              "topic": "Operating distributed systems",
+              "published": false
+            },
+            {
+              "id": "m06-slos-and-error-budgets",
+              "kind": "lesson",
+              "number": 27,
+              "title": "SLOs and error budgets",
+              "topic": "Operating distributed systems",
+              "published": false
+            },
+            {
+              "id": "m06-capacity-planning",
+              "kind": "lesson",
+              "number": 28,
+              "title": "Capacity planning",
+              "topic": "Operating distributed systems",
+              "published": false
+            },
+            {
+              "id": "m06-incident-response",
+              "kind": "lesson",
+              "number": 29,
+              "title": "Incident response",
+              "topic": "Operating distributed systems",
+              "published": false
+            },
+            {
+              "id": "m06-cost",
+              "kind": "lesson",
+              "number": 30,
+              "title": "Cost",
+              "topic": "Operating distributed systems",
+              "published": false
+            },
+            {
+              "id": "m06-review",
+              "kind": "review",
+              "title": "Module 6 review",
+              "topic": "Check what you learned in Module 6",
+              "published": false
+            },
+            {
+              "id": "m06-interview",
+              "kind": "interview",
+              "title": "Module 6 interview questions",
+              "topic": "Interview questions on operating distributed systems",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m07",
+          "number": 7,
+          "title": "Advanced projects",
+          "summary": "Projects that use what this level taught, small to demanding.",
+          "topicCount": 0,
+          "projectCount": 1,
+          "plannedLessons": 0,
+          "items": [
+            {
+              "id": "m07-overview",
+              "kind": "overview",
+              "title": "Module 7: Advanced projects",
+              "topic": "Projects that use what this level taught, small to demanding.",
+              "published": false
+            },
+            {
+              "id": "m07-capstone-a-design-review-of-a-distribute",
+              "kind": "project",
+              "number": 31,
+              "title": "Capstone: a design review of a distributed system with a failure analysis",
+              "topic": "a design review of a distributed system with a failure analysis",
+              "published": false
+            },
+            {
+              "id": "m07-review",
+              "kind": "review",
+              "title": "Module 7 review",
+              "topic": "Check what you learned in Module 7",
+              "published": false
+            },
+            {
+              "id": "m07-interview",
+              "kind": "interview",
+              "title": "Module 7 interview questions",
+              "topic": "Interview questions on advanced projects",
+              "published": false
+            }
+          ],
+          "projects": [
+            "Capstone: a design review of a distributed system with a failure analysis"
+          ]
+        }
+      ]
+    }
+  ],
+  "capstone": [
+    "a design review of a distributed system with a failure analysis"
+  ]
+}

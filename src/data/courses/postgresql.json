@@ -1,0 +1,718 @@
+{
+  "start": {
+    "id": "start",
+    "title": "Start here",
+    "items": [
+      {
+        "id": "setup",
+        "kind": "setup",
+        "number": 0,
+        "title": "Before you start: prerequisites and tools",
+        "topic": "What you need, and how the course is organised",
+        "published": false
+      }
+    ]
+  },
+  "levels": [
+    {
+      "id": "intermediate",
+      "name": "Level 1: Intermediate",
+      "short": "Intermediate",
+      "objective": "Use PostgreSQL's advanced SQL and types.",
+      "completion": [
+        "Write advanced PostgreSQL queries",
+        "Use JSON, arrays and full-text search",
+        "Read query plans and add the right index"
+      ],
+      "modules": [
+        {
+          "id": "m01",
+          "number": 1,
+          "title": "PostgreSQL basics",
+          "summary": "Installing and psql, schemas and roles and data types.",
+          "topicCount": 5,
+          "projectCount": 0,
+          "plannedLessons": 5,
+          "items": [
+            {
+              "id": "m01-overview",
+              "kind": "overview",
+              "title": "Module 1: PostgreSQL basics",
+              "topic": "Installing and psql, schemas and roles and data types.",
+              "published": false
+            },
+            {
+              "id": "m01-installing-and-psql",
+              "kind": "lesson",
+              "number": 1,
+              "title": "Installing and psql",
+              "topic": "PostgreSQL basics",
+              "published": false
+            },
+            {
+              "id": "m01-schemas-and-roles",
+              "kind": "lesson",
+              "number": 2,
+              "title": "Schemas and roles",
+              "topic": "PostgreSQL basics",
+              "published": false
+            },
+            {
+              "id": "m01-data-types",
+              "kind": "lesson",
+              "number": 3,
+              "title": "Data types",
+              "topic": "PostgreSQL basics",
+              "published": false
+            },
+            {
+              "id": "m01-constraints",
+              "kind": "lesson",
+              "number": 4,
+              "title": "Constraints",
+              "topic": "PostgreSQL basics",
+              "published": false
+            },
+            {
+              "id": "m01-sequences-and-identity-columns",
+              "kind": "lesson",
+              "number": 5,
+              "title": "Sequences and identity columns",
+              "topic": "PostgreSQL basics",
+              "published": false
+            },
+            {
+              "id": "m01-review",
+              "kind": "review",
+              "title": "Module 1 review",
+              "topic": "Check what you learned in Module 1",
+              "published": false
+            },
+            {
+              "id": "m01-interview",
+              "kind": "interview",
+              "title": "Module 1 interview questions",
+              "topic": "Interview questions on postgresql basics",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m02",
+          "number": 2,
+          "title": "Advanced SQL",
+          "summary": "CTEs and recursive queries, window functions and lATERAL joins.",
+          "topicCount": 5,
+          "projectCount": 0,
+          "plannedLessons": 5,
+          "items": [
+            {
+              "id": "m02-overview",
+              "kind": "overview",
+              "title": "Module 2: Advanced SQL",
+              "topic": "CTEs and recursive queries, window functions and lATERAL joins.",
+              "published": false
+            },
+            {
+              "id": "m02-ctes-and-recursive-queries",
+              "kind": "lesson",
+              "number": 6,
+              "title": "CTEs and recursive queries",
+              "topic": "Advanced SQL",
+              "published": false
+            },
+            {
+              "id": "m02-window-functions",
+              "kind": "lesson",
+              "number": 7,
+              "title": "Window functions",
+              "topic": "Advanced SQL",
+              "published": false
+            },
+            {
+              "id": "m02-lateral-joins",
+              "kind": "lesson",
+              "number": 8,
+              "title": "LATERAL joins",
+              "topic": "Advanced SQL",
+              "published": false
+            },
+            {
+              "id": "m02-upserts-with-on-conflict",
+              "kind": "lesson",
+              "number": 9,
+              "title": "Upserts with ON CONFLICT",
+              "topic": "Advanced SQL",
+              "published": false
+            },
+            {
+              "id": "m02-generating-series-and-dates",
+              "kind": "lesson",
+              "number": 10,
+              "title": "Generating series and dates",
+              "topic": "Advanced SQL",
+              "published": false
+            },
+            {
+              "id": "m02-review",
+              "kind": "review",
+              "title": "Module 2 review",
+              "topic": "Check what you learned in Module 2",
+              "published": false
+            },
+            {
+              "id": "m02-interview",
+              "kind": "interview",
+              "title": "Module 2 interview questions",
+              "topic": "Interview questions on advanced sql",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m03",
+          "number": 3,
+          "title": "JSON, arrays and text search",
+          "summary": "JSONB queries, arrays and ranges and full-text search.",
+          "topicCount": 5,
+          "projectCount": 0,
+          "plannedLessons": 5,
+          "items": [
+            {
+              "id": "m03-overview",
+              "kind": "overview",
+              "title": "Module 3: JSON, arrays and text search",
+              "topic": "JSONB queries, arrays and ranges and full-text search.",
+              "published": false
+            },
+            {
+              "id": "m03-jsonb-queries",
+              "kind": "lesson",
+              "number": 11,
+              "title": "JSONB queries",
+              "topic": "JSON, arrays and text search",
+              "published": false
+            },
+            {
+              "id": "m03-arrays-and-ranges",
+              "kind": "lesson",
+              "number": 12,
+              "title": "Arrays and ranges",
+              "topic": "JSON, arrays and text search",
+              "published": false
+            },
+            {
+              "id": "m03-full-text-search",
+              "kind": "lesson",
+              "number": 13,
+              "title": "Full-text search",
+              "topic": "JSON, arrays and text search",
+              "published": false
+            },
+            {
+              "id": "m03-trigram-search",
+              "kind": "lesson",
+              "number": 14,
+              "title": "Trigram search",
+              "topic": "JSON, arrays and text search",
+              "published": false
+            },
+            {
+              "id": "m03-choosing-a-document-or-relational-design",
+              "kind": "lesson",
+              "number": 15,
+              "title": "Choosing a document or relational design",
+              "topic": "JSON, arrays and text search",
+              "published": false
+            },
+            {
+              "id": "m03-review",
+              "kind": "review",
+              "title": "Module 3 review",
+              "topic": "Check what you learned in Module 3",
+              "published": false
+            },
+            {
+              "id": "m03-interview",
+              "kind": "interview",
+              "title": "Module 3 interview questions",
+              "topic": "Interview questions on json, arrays and text search",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m04",
+          "number": 4,
+          "title": "Indexes and plans",
+          "summary": "Index types: B-tree, GIN, GiST, BRIN, eXPLAIN ANALYZE and partial and expression indexes.",
+          "topicCount": 5,
+          "projectCount": 0,
+          "plannedLessons": 5,
+          "items": [
+            {
+              "id": "m04-overview",
+              "kind": "overview",
+              "title": "Module 4: Indexes and plans",
+              "topic": "Index types: B-tree, GIN, GiST, BRIN, eXPLAIN ANALYZE and partial and expression indexes.",
+              "published": false
+            },
+            {
+              "id": "m04-index-types-b-tree-gin-gist-brin",
+              "kind": "lesson",
+              "number": 16,
+              "title": "Index types: B-tree, GIN, GiST, BRIN",
+              "topic": "Indexes and plans",
+              "published": false
+            },
+            {
+              "id": "m04-explain-analyze",
+              "kind": "lesson",
+              "number": 17,
+              "title": "EXPLAIN ANALYZE",
+              "topic": "Indexes and plans",
+              "published": false
+            },
+            {
+              "id": "m04-partial-and-expression-indexes",
+              "kind": "lesson",
+              "number": 18,
+              "title": "Partial and expression indexes",
+              "topic": "Indexes and plans",
+              "published": false
+            },
+            {
+              "id": "m04-statistics-and-the-planner",
+              "kind": "lesson",
+              "number": 19,
+              "title": "Statistics and the planner",
+              "topic": "Indexes and plans",
+              "published": false
+            },
+            {
+              "id": "m04-fixing-slow-queries",
+              "kind": "lesson",
+              "number": 20,
+              "title": "Fixing slow queries",
+              "topic": "Indexes and plans",
+              "published": false
+            },
+            {
+              "id": "m04-review",
+              "kind": "review",
+              "title": "Module 4 review",
+              "topic": "Check what you learned in Module 4",
+              "published": false
+            },
+            {
+              "id": "m04-interview",
+              "kind": "interview",
+              "title": "Module 4 interview questions",
+              "topic": "Interview questions on indexes and plans",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m05",
+          "number": 5,
+          "title": "Intermediate projects",
+          "summary": "Projects that use what this level taught, small to demanding.",
+          "topicCount": 0,
+          "projectCount": 2,
+          "plannedLessons": 0,
+          "items": [
+            {
+              "id": "m05-overview",
+              "kind": "overview",
+              "title": "Module 5: Intermediate projects",
+              "topic": "Projects that use what this level taught, small to demanding.",
+              "published": false
+            },
+            {
+              "id": "m05-search-service-on-postgresql",
+              "kind": "project",
+              "number": 41,
+              "title": "Project: Search service on PostgreSQL",
+              "topic": "Search service on PostgreSQL",
+              "published": false
+            },
+            {
+              "id": "m05-analytics-queries-on-event-data",
+              "kind": "project",
+              "number": 42,
+              "title": "Project: Analytics queries on event data",
+              "topic": "Analytics queries on event data",
+              "published": false
+            },
+            {
+              "id": "m05-review",
+              "kind": "review",
+              "title": "Module 5 review",
+              "topic": "Check what you learned in Module 5",
+              "published": false
+            },
+            {
+              "id": "m05-interview",
+              "kind": "interview",
+              "title": "Module 5 interview questions",
+              "topic": "Interview questions on intermediate projects",
+              "published": false
+            }
+          ],
+          "projects": [
+            "Search service on PostgreSQL",
+            "Analytics queries on event data"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "advanced",
+      "name": "Level 2: Advanced",
+      "short": "Advanced",
+      "objective": "Operate and scale PostgreSQL.",
+      "completion": [
+        "Tune and monitor a server",
+        "Plan backups, replication and upgrades",
+        "Use extensions responsibly"
+      ],
+      "modules": [
+        {
+          "id": "m06",
+          "number": 6,
+          "title": "Transactions and concurrency",
+          "summary": "MVCC, isolation levels and locks and advisory locks.",
+          "topicCount": 5,
+          "projectCount": 0,
+          "plannedLessons": 5,
+          "items": [
+            {
+              "id": "m06-overview",
+              "kind": "overview",
+              "title": "Module 6: Transactions and concurrency",
+              "topic": "MVCC, isolation levels and locks and advisory locks.",
+              "published": false
+            },
+            {
+              "id": "m06-mvcc",
+              "kind": "lesson",
+              "number": 21,
+              "title": "MVCC",
+              "topic": "Transactions and concurrency",
+              "published": false
+            },
+            {
+              "id": "m06-isolation-levels",
+              "kind": "lesson",
+              "number": 22,
+              "title": "Isolation levels",
+              "topic": "Transactions and concurrency",
+              "published": false
+            },
+            {
+              "id": "m06-locks-and-advisory-locks",
+              "kind": "lesson",
+              "number": 23,
+              "title": "Locks and advisory locks",
+              "topic": "Transactions and concurrency",
+              "published": false
+            },
+            {
+              "id": "m06-vacuum-and-bloat",
+              "kind": "lesson",
+              "number": 24,
+              "title": "Vacuum and bloat",
+              "topic": "Transactions and concurrency",
+              "published": false
+            },
+            {
+              "id": "m06-long-running-transaction-problems",
+              "kind": "lesson",
+              "number": 25,
+              "title": "Long-running transaction problems",
+              "topic": "Transactions and concurrency",
+              "published": false
+            },
+            {
+              "id": "m06-review",
+              "kind": "review",
+              "title": "Module 6 review",
+              "topic": "Check what you learned in Module 6",
+              "published": false
+            },
+            {
+              "id": "m06-interview",
+              "kind": "interview",
+              "title": "Module 6 interview questions",
+              "topic": "Interview questions on transactions and concurrency",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m07",
+          "number": 7,
+          "title": "Operations",
+          "summary": "Configuration, backups with pg_dump and base backups and point-in-time recovery.",
+          "topicCount": 5,
+          "projectCount": 0,
+          "plannedLessons": 5,
+          "items": [
+            {
+              "id": "m07-overview",
+              "kind": "overview",
+              "title": "Module 7: Operations",
+              "topic": "Configuration, backups with pg_dump and base backups and point-in-time recovery.",
+              "published": false
+            },
+            {
+              "id": "m07-configuration",
+              "kind": "lesson",
+              "number": 26,
+              "title": "Configuration",
+              "topic": "Operations",
+              "published": false
+            },
+            {
+              "id": "m07-backups-with-pg-dump-and-base-backups",
+              "kind": "lesson",
+              "number": 27,
+              "title": "Backups with pg_dump and base backups",
+              "topic": "Operations",
+              "published": false
+            },
+            {
+              "id": "m07-point-in-time-recovery",
+              "kind": "lesson",
+              "number": 28,
+              "title": "Point-in-time recovery",
+              "topic": "Operations",
+              "published": false
+            },
+            {
+              "id": "m07-streaming-replication",
+              "kind": "lesson",
+              "number": 29,
+              "title": "Streaming replication",
+              "topic": "Operations",
+              "published": false
+            },
+            {
+              "id": "m07-upgrades",
+              "kind": "lesson",
+              "number": 30,
+              "title": "Upgrades",
+              "topic": "Operations",
+              "published": false
+            },
+            {
+              "id": "m07-review",
+              "kind": "review",
+              "title": "Module 7 review",
+              "topic": "Check what you learned in Module 7",
+              "published": false
+            },
+            {
+              "id": "m07-interview",
+              "kind": "interview",
+              "title": "Module 7 interview questions",
+              "topic": "Interview questions on operations",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m08",
+          "number": 8,
+          "title": "Scaling and extensions",
+          "summary": "Partitioning, connection pooling and logical replication.",
+          "topicCount": 5,
+          "projectCount": 0,
+          "plannedLessons": 5,
+          "items": [
+            {
+              "id": "m08-overview",
+              "kind": "overview",
+              "title": "Module 8: Scaling and extensions",
+              "topic": "Partitioning, connection pooling and logical replication.",
+              "published": false
+            },
+            {
+              "id": "m08-partitioning",
+              "kind": "lesson",
+              "number": 31,
+              "title": "Partitioning",
+              "topic": "Scaling and extensions",
+              "published": false
+            },
+            {
+              "id": "m08-connection-pooling",
+              "kind": "lesson",
+              "number": 32,
+              "title": "Connection pooling",
+              "topic": "Scaling and extensions",
+              "published": false
+            },
+            {
+              "id": "m08-logical-replication",
+              "kind": "lesson",
+              "number": 33,
+              "title": "Logical replication",
+              "topic": "Scaling and extensions",
+              "published": false
+            },
+            {
+              "id": "m08-extensions-such-as-pgvector-and-postgis",
+              "kind": "lesson",
+              "number": 34,
+              "title": "Extensions such as pgvector and PostGIS (idea)",
+              "topic": "Scaling and extensions",
+              "published": false
+            },
+            {
+              "id": "m08-read-replicas",
+              "kind": "lesson",
+              "number": 35,
+              "title": "Read replicas",
+              "topic": "Scaling and extensions",
+              "published": false
+            },
+            {
+              "id": "m08-review",
+              "kind": "review",
+              "title": "Module 8 review",
+              "topic": "Check what you learned in Module 8",
+              "published": false
+            },
+            {
+              "id": "m08-interview",
+              "kind": "interview",
+              "title": "Module 8 interview questions",
+              "topic": "Interview questions on scaling and extensions",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m09",
+          "number": 9,
+          "title": "Security and monitoring",
+          "summary": "Roles and row-level security, auditing and pg_stat views.",
+          "topicCount": 5,
+          "projectCount": 0,
+          "plannedLessons": 5,
+          "items": [
+            {
+              "id": "m09-overview",
+              "kind": "overview",
+              "title": "Module 9: Security and monitoring",
+              "topic": "Roles and row-level security, auditing and pg_stat views.",
+              "published": false
+            },
+            {
+              "id": "m09-roles-and-row-level-security",
+              "kind": "lesson",
+              "number": 36,
+              "title": "Roles and row-level security",
+              "topic": "Security and monitoring",
+              "published": false
+            },
+            {
+              "id": "m09-auditing",
+              "kind": "lesson",
+              "number": 37,
+              "title": "Auditing",
+              "topic": "Security and monitoring",
+              "published": false
+            },
+            {
+              "id": "m09-pg-stat-views",
+              "kind": "lesson",
+              "number": 38,
+              "title": "pg_stat views",
+              "topic": "Security and monitoring",
+              "published": false
+            },
+            {
+              "id": "m09-alerting",
+              "kind": "lesson",
+              "number": 39,
+              "title": "Alerting",
+              "topic": "Security and monitoring",
+              "published": false
+            },
+            {
+              "id": "m09-capacity-planning",
+              "kind": "lesson",
+              "number": 40,
+              "title": "Capacity planning",
+              "topic": "Security and monitoring",
+              "published": false
+            },
+            {
+              "id": "m09-review",
+              "kind": "review",
+              "title": "Module 9 review",
+              "topic": "Check what you learned in Module 9",
+              "published": false
+            },
+            {
+              "id": "m09-interview",
+              "kind": "interview",
+              "title": "Module 9 interview questions",
+              "topic": "Interview questions on security and monitoring",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m10",
+          "number": 10,
+          "title": "Advanced projects",
+          "summary": "Projects that use what this level taught, small to demanding.",
+          "topicCount": 0,
+          "projectCount": 1,
+          "plannedLessons": 0,
+          "items": [
+            {
+              "id": "m10-overview",
+              "kind": "overview",
+              "title": "Module 10: Advanced projects",
+              "topic": "Projects that use what this level taught, small to demanding.",
+              "published": false
+            },
+            {
+              "id": "m10-capstone-a-production-ready-postgresql-s",
+              "kind": "project",
+              "number": 43,
+              "title": "Capstone: a production-ready PostgreSQL setup with backups, replication and monitoring",
+              "topic": "a production-ready PostgreSQL setup with backups, replication and monitoring",
+              "published": false
+            },
+            {
+              "id": "m10-review",
+              "kind": "review",
+              "title": "Module 10 review",
+              "topic": "Check what you learned in Module 10",
+              "published": false
+            },
+            {
+              "id": "m10-interview",
+              "kind": "interview",
+              "title": "Module 10 interview questions",
+              "topic": "Interview questions on advanced projects",
+              "published": false
+            }
+          ],
+          "projects": [
+            "Capstone: a production-ready PostgreSQL setup with backups, replication and monitoring"
+          ]
+        }
+      ]
+    }
+  ],
+  "capstone": [
+    "a production-ready PostgreSQL setup with backups, replication and monitoring"
+  ]
+}

@@ -14,6 +14,7 @@
 
 import catalogueData from "../data/catalogue.json";
 import indexData from "../data/catalogue-index.json";
+import pathData from "../data/paths.json";
 import { buildCourse, slugify, withKindDefaults } from "./courseBuilder.js";
 
 export { slugify };
@@ -23,14 +24,21 @@ export const newsletterUrl =
 
 // ---------- The catalogue (light) ----------
 
+
+const sets = catalogueData.faqSets || {};
 export const CATALOGUE = catalogueData.courses.map((entry) => ({
   ...withKindDefaults(entry),
+  runtimeCopy: entry.runtimeCopy || sets[entry.faqSet]?.runtimeCopy,
+  setupCta: entry.setupCta || sets[entry.faqSet]?.setupCta,
   publishedCount: indexData.courses[entry.slug]?.publishedCount ?? 0,
   totalLessons: indexData.courses[entry.slug]?.totalLessons ?? entry.totalLessons ?? 0,
   totalProjects: indexData.courses[entry.slug]?.totalProjects ?? 0,
   // Pages that count towards progress when the course is complete: its lessons and its projects.
   totalPlanned: (indexData.courses[entry.slug]?.totalLessons ?? entry.totalLessons ?? 0) + (indexData.courses[entry.slug]?.totalProjects ?? 0),
   firstPath: indexData.courses[entry.slug]?.firstPath ?? entry.path ?? null,
+  // The levels a course covers and how many modules it has, for filters and cards. A catalogue entry may state its own levels.
+  levelIds: entry.levelIds || indexData.courses[entry.slug]?.levelIds || [],
+  moduleCount: indexData.courses[entry.slug]?.moduleCount ?? 0,
 }));
 const metaBySlug = new Map(CATALOGUE.map((entry) => [entry.slug, entry]));
 export const getCourseMeta = (slug) => metaBySlug.get(slug) || null;
@@ -45,6 +53,20 @@ export const DEFAULT_COURSE = metaBySlug.get(DEFAULT_SLUG);
 
 // Shared wording for the course pages of a family of courses (a course names its set in "faqSet").
 export const faqSets = catalogueData.faqSets || {};
+
+// Learning paths for the Courses page. Each step is a course, or a choice between courses.
+export const PATHS = pathData.paths.map((path) => ({
+  ...path,
+  coverCourse: metaBySlug.get(path.cover) || null,
+  steps: path.steps
+    .map((step) => (typeof step === "string" ? metaBySlug.get(step) : { choose: step.choose.map((slug) => metaBySlug.get(slug)).filter(Boolean) }))
+    .filter(Boolean),
+}));
+
+// The learning paths a course belongs to.
+const pathIdsBySlug = new Map();
+for (const path of PATHS) for (const step of path.steps) for (const course of step.choose || [step]) pathIdsBySlug.set(course.slug, [...(pathIdsBySlug.get(course.slug) || []), path.id]);
+export const pathsOf = (slug) => pathIdsBySlug.get(slug) || [];
 
 // Lesson titles that two courses share. Their title tags get the course name added.
 export const sharedTitles = new Set(indexData.sharedTitles);
@@ -154,6 +176,13 @@ export function searchLessons(query, courses) {
         matches(query, `${course.unit} ${lesson.number} ${lesson.title} ${lesson.topic} ${lesson.group} ${lesson.groupTitle} ${course.title}`),
       ),
     );
+}
+
+// Every course that has pages (open or coming soon) that matches a search, in catalogue order.
+export function searchCourses(query) {
+  return COURSE_ENTRIES.filter((course) =>
+    matches(query, `${course.title} ${course.category} ${course.description} ${(course.tags || []).join(" ")} ${course.author} ${course.status === "live" ? "" : "coming soon"}`),
+  );
 }
 
 // Courses that are published and match a search.

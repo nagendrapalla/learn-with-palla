@@ -4,151 +4,1020 @@
       "publishedCount": 38,
       "totalLessons": 60,
       "totalProjects": 0,
-      "firstPath": "/software-architecture/think-like-a-software-architect"
+      "firstPath": "/software-architecture/think-like-a-software-architect",
+      "levelIds": [],
+      "moduleCount": 6
     },
     "python": {
       "publishedCount": 188,
       "totalLessons": 162,
       "totalProjects": 26,
-      "firstPath": "/python/what-python-is-and-why-so-many-people-use-it"
+      "firstPath": "/python/what-python-is-and-why-so-many-people-use-it",
+      "levelIds": [
+        "beginner",
+        "intermediate",
+        "advanced"
+      ],
+      "moduleCount": 34
     },
     "java": {
       "publishedCount": 169,
       "totalLessons": 143,
       "totalProjects": 26,
-      "firstPath": "/java/what-java-is-and-why-so-many-systems-run-on-it"
+      "firstPath": "/java/what-java-is-and-why-so-many-systems-run-on-it",
+      "levelIds": [
+        "beginner",
+        "intermediate",
+        "advanced"
+      ],
+      "moduleCount": 32
     },
     "javascript": {
       "publishedCount": 202,
       "totalLessons": 202,
       "totalProjects": 26,
-      "firstPath": "/javascript/what-javascript-is-and-how-it-runs"
+      "firstPath": "/javascript/what-javascript-is-and-how-it-runs",
+      "levelIds": [
+        "beginner",
+        "intermediate",
+        "advanced",
+        "evolution"
+      ],
+      "moduleCount": 52
     },
     "prompt-engineering": {
       "publishedCount": 0,
       "totalLessons": 86,
       "totalProjects": 12,
-      "firstPath": "/prompt-engineering"
+      "firstPath": "/prompt-engineering",
+      "levelIds": [
+        "beginner",
+        "intermediate",
+        "advanced"
+      ],
+      "moduleCount": 19
     },
     "generative-ai-fundamentals": {
       "publishedCount": 0,
       "totalLessons": 46,
       "totalProjects": 6,
-      "firstPath": "/generative-ai-fundamentals"
+      "firstPath": "/generative-ai-fundamentals",
+      "levelIds": [
+        "beginner",
+        "intermediate"
+      ],
+      "moduleCount": 10
     },
     "large-language-models": {
       "publishedCount": 0,
       "totalLessons": 64,
       "totalProjects": 5,
-      "firstPath": "/large-language-models"
+      "firstPath": "/large-language-models",
+      "levelIds": [
+        "beginner",
+        "intermediate",
+        "advanced"
+      ],
+      "moduleCount": 12
     },
     "context-engineering": {
       "publishedCount": 0,
       "totalLessons": 56,
       "totalProjects": 6,
-      "firstPath": "/context-engineering"
+      "firstPath": "/context-engineering",
+      "levelIds": [
+        "intermediate",
+        "advanced"
+      ],
+      "moduleCount": 12
     },
     "memory-engineering": {
       "publishedCount": 0,
       "totalLessons": 49,
       "totalProjects": 5,
-      "firstPath": "/memory-engineering"
+      "firstPath": "/memory-engineering",
+      "levelIds": [
+        "intermediate",
+        "advanced"
+      ],
+      "moduleCount": 10
     },
     "rag-knowledge-engineering": {
       "publishedCount": 0,
       "totalLessons": 79,
       "totalProjects": 6,
-      "firstPath": "/rag-knowledge-engineering"
+      "firstPath": "/rag-knowledge-engineering",
+      "levelIds": [
+        "beginner",
+        "intermediate",
+        "advanced"
+      ],
+      "moduleCount": 16
     },
     "tool-engineering-mcp": {
       "publishedCount": 0,
       "totalLessons": 71,
       "totalProjects": 6,
-      "firstPath": "/tool-engineering-mcp"
+      "firstPath": "/tool-engineering-mcp",
+      "levelIds": [
+        "beginner",
+        "intermediate",
+        "advanced"
+      ],
+      "moduleCount": 15
     },
     "llm-application-engineering": {
       "publishedCount": 0,
       "totalLessons": 63,
       "totalProjects": 6,
-      "firstPath": "/llm-application-engineering"
+      "firstPath": "/llm-application-engineering",
+      "levelIds": [
+        "intermediate",
+        "advanced"
+      ],
+      "moduleCount": 13
     },
     "multimodal-ai": {
       "publishedCount": 0,
       "totalLessons": 61,
       "totalProjects": 8,
-      "firstPath": "/multimodal-ai"
+      "firstPath": "/multimodal-ai",
+      "levelIds": [
+        "beginner",
+        "intermediate",
+        "advanced"
+      ],
+      "moduleCount": 14
     },
     "ai-agents": {
       "publishedCount": 0,
       "totalLessons": 74,
       "totalProjects": 6,
-      "firstPath": "/ai-agents"
+      "firstPath": "/ai-agents",
+      "levelIds": [
+        "intermediate",
+        "advanced"
+      ],
+      "moduleCount": 17
     },
     "harness-engineering": {
       "publishedCount": 0,
       "totalLessons": 62,
       "totalProjects": 4,
-      "firstPath": "/harness-engineering"
+      "firstPath": "/harness-engineering",
+      "levelIds": [
+        "advanced"
+      ],
+      "moduleCount": 13
     },
     "ai-workflow-orchestration": {
       "publishedCount": 0,
       "totalLessons": 52,
       "totalProjects": 6,
-      "firstPath": "/ai-workflow-orchestration"
+      "firstPath": "/ai-workflow-orchestration",
+      "levelIds": [
+        "intermediate",
+        "advanced"
+      ],
+      "moduleCount": 13
     },
     "evaluation-engineering": {
       "publishedCount": 0,
       "totalLessons": 72,
       "totalProjects": 9,
-      "firstPath": "/evaluation-engineering"
+      "firstPath": "/evaluation-engineering",
+      "levelIds": [
+        "beginner",
+        "intermediate",
+        "advanced"
+      ],
+      "moduleCount": 17
     },
     "ai-security-governance": {
       "publishedCount": 0,
       "totalLessons": 87,
       "totalProjects": 9,
-      "firstPath": "/ai-security-governance"
+      "firstPath": "/ai-security-governance",
+      "levelIds": [
+        "beginner",
+        "intermediate",
+        "advanced"
+      ],
+      "moduleCount": 19
     },
     "llmops-observability": {
       "publishedCount": 0,
       "totalLessons": 55,
       "totalProjects": 6,
-      "firstPath": "/llmops-observability"
+      "firstPath": "/llmops-observability",
+      "levelIds": [
+        "intermediate",
+        "advanced"
+      ],
+      "moduleCount": 13
     },
     "model-selection-cost": {
       "publishedCount": 0,
       "totalLessons": 81,
       "totalProjects": 9,
-      "firstPath": "/model-selection-cost"
+      "firstPath": "/model-selection-cost",
+      "levelIds": [
+        "beginner",
+        "intermediate",
+        "advanced"
+      ],
+      "moduleCount": 19
     },
     "architecting-ai-systems": {
       "publishedCount": 0,
       "totalLessons": 97,
       "totalProjects": 10,
-      "firstPath": "/architecting-ai-systems"
+      "firstPath": "/architecting-ai-systems",
+      "levelIds": [
+        "intermediate",
+        "advanced"
+      ],
+      "moduleCount": 17
     },
     "ai-for-backend-engineers": {
       "publishedCount": 0,
       "totalLessons": 111,
       "totalProjects": 1,
-      "firstPath": "/ai-for-backend-engineers"
+      "firstPath": "/ai-for-backend-engineers",
+      "levelIds": [
+        "track"
+      ],
+      "moduleCount": 12
     },
     "ai-for-data-analysts": {
       "publishedCount": 0,
-      "totalLessons": 93,
-      "totalProjects": 1,
-      "firstPath": "/ai-for-data-analysts"
+      "totalLessons": 148,
+      "totalProjects": 20,
+      "firstPath": "/ai-for-data-analysts",
+      "levelIds": [
+        "beginner",
+        "intermediate",
+        "advanced",
+        "ai"
+      ],
+      "moduleCount": 20
     },
     "ai-for-data-engineers": {
       "publishedCount": 0,
       "totalLessons": 116,
       "totalProjects": 1,
-      "firstPath": "/ai-for-data-engineers"
+      "firstPath": "/ai-for-data-engineers",
+      "levelIds": [
+        "track"
+      ],
+      "moduleCount": 12
     },
     "ai-for-data-scientists": {
       "publishedCount": 0,
       "totalLessons": 133,
       "totalProjects": 1,
-      "firstPath": "/ai-for-data-scientists"
+      "firstPath": "/ai-for-data-scientists",
+      "levelIds": [
+        "track"
+      ],
+      "moduleCount": 12
+    },
+    "dsa-python": {
+      "publishedCount": 0,
+      "totalLessons": 70,
+      "totalProjects": 9,
+      "firstPath": "/dsa-python",
+      "levelIds": [
+        "beginner",
+        "intermediate",
+        "advanced"
+      ],
+      "moduleCount": 17
+    },
+    "coding-interview-sde": {
+      "publishedCount": 0,
+      "totalLessons": 65,
+      "totalProjects": 5,
+      "firstPath": "/coding-interview-sde",
+      "levelIds": [
+        "beginner",
+        "intermediate",
+        "advanced"
+      ],
+      "moduleCount": 16
+    },
+    "sql-fundamentals": {
+      "publishedCount": 0,
+      "totalLessons": 40,
+      "totalProjects": 6,
+      "firstPath": "/sql-fundamentals",
+      "levelIds": [
+        "beginner",
+        "intermediate"
+      ],
+      "moduleCount": 10
+    },
+    "mysql": {
+      "publishedCount": 0,
+      "totalLessons": 40,
+      "totalProjects": 3,
+      "firstPath": "/mysql",
+      "levelIds": [
+        "intermediate",
+        "advanced"
+      ],
+      "moduleCount": 10
+    },
+    "postgresql": {
+      "publishedCount": 0,
+      "totalLessons": 40,
+      "totalProjects": 3,
+      "firstPath": "/postgresql",
+      "levelIds": [
+        "intermediate",
+        "advanced"
+      ],
+      "moduleCount": 10
+    },
+    "spring-framework": {
+      "publishedCount": 0,
+      "totalLessons": 40,
+      "totalProjects": 3,
+      "firstPath": "/spring-framework",
+      "levelIds": [
+        "intermediate",
+        "advanced"
+      ],
+      "moduleCount": 10
+    },
+    "spring-boot": {
+      "publishedCount": 0,
+      "totalLessons": 55,
+      "totalProjects": 5,
+      "firstPath": "/spring-boot",
+      "levelIds": [
+        "beginner",
+        "intermediate",
+        "advanced"
+      ],
+      "moduleCount": 14
+    },
+    "spring-security": {
+      "publishedCount": 0,
+      "totalLessons": 40,
+      "totalProjects": 1,
+      "firstPath": "/spring-security",
+      "levelIds": [
+        "intermediate",
+        "advanced"
+      ],
+      "moduleCount": 9
+    },
+    "spring-data-jpa": {
+      "publishedCount": 0,
+      "totalLessons": 30,
+      "totalProjects": 1,
+      "firstPath": "/spring-data-jpa",
+      "levelIds": [
+        "intermediate",
+        "advanced"
+      ],
+      "moduleCount": 7
+    },
+    "hibernate-jpa": {
+      "publishedCount": 0,
+      "totalLessons": 30,
+      "totalProjects": 1,
+      "firstPath": "/hibernate-jpa",
+      "levelIds": [
+        "intermediate",
+        "advanced"
+      ],
+      "moduleCount": 7
+    },
+    "microservices-spring-boot": {
+      "publishedCount": 0,
+      "totalLessons": 35,
+      "totalProjects": 1,
+      "firstPath": "/microservices-spring-boot",
+      "levelIds": [
+        "intermediate",
+        "advanced"
+      ],
+      "moduleCount": 8
+    },
+    "event-driven-architecture": {
+      "publishedCount": 0,
+      "totalLessons": 35,
+      "totalProjects": 1,
+      "firstPath": "/event-driven-architecture",
+      "levelIds": [
+        "intermediate",
+        "advanced"
+      ],
+      "moduleCount": 8
+    },
+    "distributed-systems-engineering": {
+      "publishedCount": 0,
+      "totalLessons": 25,
+      "totalProjects": 2,
+      "firstPath": "/distributed-systems-engineering",
+      "levelIds": [
+        "advanced"
+      ],
+      "moduleCount": 6
+    },
+    "system-design": {
+      "publishedCount": 0,
+      "totalLessons": 55,
+      "totalProjects": 5,
+      "firstPath": "/system-design",
+      "levelIds": [
+        "beginner",
+        "intermediate",
+        "advanced"
+      ],
+      "moduleCount": 14
+    },
+    "high-level-design": {
+      "publishedCount": 0,
+      "totalLessons": 30,
+      "totalProjects": 3,
+      "firstPath": "/high-level-design",
+      "levelIds": [
+        "intermediate",
+        "advanced"
+      ],
+      "moduleCount": 8
+    },
+    "low-level-design": {
+      "publishedCount": 0,
+      "totalLessons": 30,
+      "totalProjects": 1,
+      "firstPath": "/low-level-design",
+      "levelIds": [
+        "intermediate",
+        "advanced"
+      ],
+      "moduleCount": 7
+    },
+    "design-patterns": {
+      "publishedCount": 0,
+      "totalLessons": 35,
+      "totalProjects": 1,
+      "firstPath": "/design-patterns",
+      "levelIds": [
+        "intermediate",
+        "advanced"
+      ],
+      "moduleCount": 8
+    },
+    "design-principles": {
+      "publishedCount": 0,
+      "totalLessons": 35,
+      "totalProjects": 2,
+      "firstPath": "/design-principles",
+      "levelIds": [
+        "beginner",
+        "intermediate"
+      ],
+      "moduleCount": 8
+    },
+    "domain-driven-design": {
+      "publishedCount": 0,
+      "totalLessons": 30,
+      "totalProjects": 1,
+      "firstPath": "/domain-driven-design",
+      "levelIds": [
+        "intermediate",
+        "advanced"
+      ],
+      "moduleCount": 7
+    },
+    "distributed-systems-design": {
+      "publishedCount": 0,
+      "totalLessons": 30,
+      "totalProjects": 1,
+      "firstPath": "/distributed-systems-design",
+      "levelIds": [
+        "intermediate",
+        "advanced"
+      ],
+      "moduleCount": 7
+    },
+    "architecture-decision-records": {
+      "publishedCount": 0,
+      "totalLessons": 15,
+      "totalProjects": 2,
+      "firstPath": "/architecture-decision-records",
+      "levelIds": [
+        "beginner"
+      ],
+      "moduleCount": 4
+    },
+    "solution-architect": {
+      "publishedCount": 0,
+      "totalLessons": 30,
+      "totalProjects": 1,
+      "firstPath": "/solution-architect",
+      "levelIds": [
+        "intermediate",
+        "advanced"
+      ],
+      "moduleCount": 7
+    },
+    "attribute-driven-design": {
+      "publishedCount": 0,
+      "totalLessons": 30,
+      "totalProjects": 1,
+      "firstPath": "/attribute-driven-design",
+      "levelIds": [
+        "intermediate",
+        "advanced"
+      ],
+      "moduleCount": 7
+    },
+    "software-architecture-patterns": {
+      "publishedCount": 0,
+      "totalLessons": 30,
+      "totalProjects": 1,
+      "firstPath": "/software-architecture-patterns",
+      "levelIds": [
+        "intermediate",
+        "advanced"
+      ],
+      "moduleCount": 7
+    },
+    "architecting-modern-applications": {
+      "publishedCount": 0,
+      "totalLessons": 35,
+      "totalProjects": 1,
+      "firstPath": "/architecting-modern-applications",
+      "levelIds": [
+        "intermediate",
+        "advanced"
+      ],
+      "moduleCount": 8
+    },
+    "security-for-software-architects": {
+      "publishedCount": 0,
+      "totalLessons": 30,
+      "totalProjects": 1,
+      "firstPath": "/security-for-software-architects",
+      "levelIds": [
+        "intermediate",
+        "advanced"
+      ],
+      "moduleCount": 7
+    },
+    "documenting-reviewing-architectures": {
+      "publishedCount": 0,
+      "totalLessons": 25,
+      "totalProjects": 1,
+      "firstPath": "/documenting-reviewing-architectures",
+      "levelIds": [
+        "intermediate",
+        "advanced"
+      ],
+      "moduleCount": 6
+    },
+    "devops-and-software-architecture": {
+      "publishedCount": 0,
+      "totalLessons": 30,
+      "totalProjects": 1,
+      "firstPath": "/devops-and-software-architecture",
+      "levelIds": [
+        "intermediate",
+        "advanced"
+      ],
+      "moduleCount": 7
+    },
+    "soft-skills-for-architects": {
+      "publishedCount": 0,
+      "totalLessons": 25,
+      "totalProjects": 2,
+      "firstPath": "/soft-skills-for-architects",
+      "levelIds": [
+        "beginner",
+        "intermediate"
+      ],
+      "moduleCount": 6
+    },
+    "mathematics-for-ml": {
+      "publishedCount": 0,
+      "totalLessons": 30,
+      "totalProjects": 2,
+      "firstPath": "/mathematics-for-ml",
+      "levelIds": [
+        "beginner",
+        "intermediate"
+      ],
+      "moduleCount": 7
+    },
+    "machine-learning": {
+      "publishedCount": 0,
+      "totalLessons": 50,
+      "totalProjects": 3,
+      "firstPath": "/machine-learning",
+      "levelIds": [
+        "beginner",
+        "intermediate",
+        "advanced"
+      ],
+      "moduleCount": 12
+    },
+    "artificial-intelligence": {
+      "publishedCount": 0,
+      "totalLessons": 25,
+      "totalProjects": 1,
+      "firstPath": "/artificial-intelligence",
+      "levelIds": [
+        "intermediate",
+        "advanced"
+      ],
+      "moduleCount": 6
+    },
+    "deep-neural-networks": {
+      "publishedCount": 0,
+      "totalLessons": 30,
+      "totalProjects": 2,
+      "firstPath": "/deep-neural-networks",
+      "levelIds": [
+        "intermediate",
+        "advanced"
+      ],
+      "moduleCount": 7
+    },
+    "nlp": {
+      "publishedCount": 0,
+      "totalLessons": 25,
+      "totalProjects": 1,
+      "firstPath": "/nlp",
+      "levelIds": [
+        "intermediate",
+        "advanced"
+      ],
+      "moduleCount": 6
+    },
+    "deep-reinforcement-learning": {
+      "publishedCount": 0,
+      "totalLessons": 20,
+      "totalProjects": 2,
+      "firstPath": "/deep-reinforcement-learning",
+      "levelIds": [
+        "advanced"
+      ],
+      "moduleCount": 5
+    },
+    "computer-vision": {
+      "publishedCount": 0,
+      "totalLessons": 20,
+      "totalProjects": 1,
+      "firstPath": "/computer-vision",
+      "levelIds": [
+        "intermediate",
+        "advanced"
+      ],
+      "moduleCount": 5
+    },
+    "applied-ai-projects": {
+      "publishedCount": 0,
+      "totalLessons": 20,
+      "totalProjects": 1,
+      "firstPath": "/applied-ai-projects",
+      "levelIds": [
+        "intermediate",
+        "advanced"
+      ],
+      "moduleCount": 5
+    },
+    "enterprise-ai-architecture": {
+      "publishedCount": 0,
+      "totalLessons": 20,
+      "totalProjects": 1,
+      "firstPath": "/enterprise-ai-architecture",
+      "levelIds": [
+        "advanced"
+      ],
+      "moduleCount": 5
+    },
+    "agentic-ai-architecture": {
+      "publishedCount": 0,
+      "totalLessons": 15,
+      "totalProjects": 1,
+      "firstPath": "/agentic-ai-architecture",
+      "levelIds": [
+        "advanced"
+      ],
+      "moduleCount": 4
+    },
+    "multi-agent-systems": {
+      "publishedCount": 0,
+      "totalLessons": 15,
+      "totalProjects": 1,
+      "firstPath": "/multi-agent-systems",
+      "levelIds": [
+        "advanced"
+      ],
+      "moduleCount": 4
+    },
+    "ai-application-design-patterns": {
+      "publishedCount": 0,
+      "totalLessons": 15,
+      "totalProjects": 1,
+      "firstPath": "/ai-application-design-patterns",
+      "levelIds": [
+        "intermediate"
+      ],
+      "moduleCount": 4
+    },
+    "ai-infrastructure-deployment": {
+      "publishedCount": 0,
+      "totalLessons": 15,
+      "totalProjects": 1,
+      "firstPath": "/ai-infrastructure-deployment",
+      "levelIds": [
+        "advanced"
+      ],
+      "moduleCount": 4
+    },
+    "adlc": {
+      "publishedCount": 0,
+      "totalLessons": 15,
+      "totalProjects": 1,
+      "firstPath": "/adlc",
+      "levelIds": [
+        "intermediate"
+      ],
+      "moduleCount": 4
+    },
+    "production-ai-systems": {
+      "publishedCount": 0,
+      "totalLessons": 20,
+      "totalProjects": 1,
+      "firstPath": "/production-ai-systems",
+      "levelIds": [
+        "advanced"
+      ],
+      "moduleCount": 5
+    },
+    "react": {
+      "publishedCount": 0,
+      "totalLessons": 40,
+      "totalProjects": 3,
+      "firstPath": "/react",
+      "levelIds": [
+        "beginner",
+        "intermediate",
+        "advanced"
+      ],
+      "moduleCount": 10
+    },
+    "angular": {
+      "publishedCount": 0,
+      "totalLessons": 40,
+      "totalProjects": 3,
+      "firstPath": "/angular",
+      "levelIds": [
+        "beginner",
+        "intermediate",
+        "advanced"
+      ],
+      "moduleCount": 10
+    },
+    "nodejs": {
+      "publishedCount": 0,
+      "totalLessons": 40,
+      "totalProjects": 3,
+      "firstPath": "/nodejs",
+      "levelIds": [
+        "beginner",
+        "intermediate",
+        "advanced"
+      ],
+      "moduleCount": 10
+    },
+    "full-stack-application-development": {
+      "publishedCount": 0,
+      "totalLessons": 30,
+      "totalProjects": 1,
+      "firstPath": "/full-stack-application-development",
+      "levelIds": [
+        "intermediate",
+        "advanced"
+      ],
+      "moduleCount": 7
+    },
+    "frontend-architecture": {
+      "publishedCount": 0,
+      "totalLessons": 20,
+      "totalProjects": 1,
+      "firstPath": "/frontend-architecture",
+      "levelIds": [
+        "advanced"
+      ],
+      "moduleCount": 5
+    },
+    "frontend-performance": {
+      "publishedCount": 0,
+      "totalLessons": 25,
+      "totalProjects": 1,
+      "firstPath": "/frontend-performance",
+      "levelIds": [
+        "intermediate",
+        "advanced"
+      ],
+      "moduleCount": 6
+    },
+    "clean-code-refactoring": {
+      "publishedCount": 0,
+      "totalLessons": 20,
+      "totalProjects": 2,
+      "firstPath": "/clean-code-refactoring",
+      "levelIds": [
+        "beginner",
+        "intermediate"
+      ],
+      "moduleCount": 5
+    },
+    "software-testing-automation": {
+      "publishedCount": 0,
+      "totalLessons": 30,
+      "totalProjects": 1,
+      "firstPath": "/software-testing-automation",
+      "levelIds": [
+        "beginner",
+        "intermediate",
+        "advanced"
+      ],
+      "moduleCount": 7
+    },
+    "cicd-devops-fundamentals": {
+      "publishedCount": 0,
+      "totalLessons": 30,
+      "totalProjects": 3,
+      "firstPath": "/cicd-devops-fundamentals",
+      "levelIds": [
+        "beginner",
+        "intermediate"
+      ],
+      "moduleCount": 8
+    },
+    "cloud-native-development": {
+      "publishedCount": 0,
+      "totalLessons": 25,
+      "totalProjects": 1,
+      "firstPath": "/cloud-native-development",
+      "levelIds": [
+        "intermediate",
+        "advanced"
+      ],
+      "moduleCount": 6
+    },
+    "application-security": {
+      "publishedCount": 0,
+      "totalLessons": 25,
+      "totalProjects": 1,
+      "firstPath": "/application-security",
+      "levelIds": [
+        "intermediate",
+        "advanced"
+      ],
+      "moduleCount": 6
+    },
+    "performance-engineering": {
+      "publishedCount": 0,
+      "totalLessons": 25,
+      "totalProjects": 1,
+      "firstPath": "/performance-engineering",
+      "levelIds": [
+        "intermediate",
+        "advanced"
+      ],
+      "moduleCount": 6
+    },
+    "technical-leadership": {
+      "publishedCount": 0,
+      "totalLessons": 20,
+      "totalProjects": 1,
+      "firstPath": "/technical-leadership",
+      "levelIds": [
+        "intermediate",
+        "advanced"
+      ],
+      "moduleCount": 5
+    },
+    "git-and-github": {
+      "publishedCount": 0,
+      "totalLessons": 30,
+      "totalProjects": 3,
+      "firstPath": "/git-and-github",
+      "levelIds": [
+        "beginner",
+        "intermediate"
+      ],
+      "moduleCount": 8
+    },
+    "cloud-fundamentals": {
+      "publishedCount": 0,
+      "totalLessons": 25,
+      "totalProjects": 3,
+      "firstPath": "/cloud-fundamentals",
+      "levelIds": [
+        "beginner",
+        "intermediate"
+      ],
+      "moduleCount": 7
+    },
+    "test-driven-development": {
+      "publishedCount": 0,
+      "totalLessons": 20,
+      "totalProjects": 2,
+      "firstPath": "/test-driven-development",
+      "levelIds": [
+        "beginner",
+        "intermediate"
+      ],
+      "moduleCount": 6
+    },
+    "sdlc-methodologies": {
+      "publishedCount": 0,
+      "totalLessons": 30,
+      "totalProjects": 1,
+      "firstPath": "/sdlc-methodologies",
+      "levelIds": [
+        "beginner",
+        "intermediate"
+      ],
+      "moduleCount": 7
+    },
+    "django": {
+      "publishedCount": 0,
+      "totalLessons": 40,
+      "totalProjects": 3,
+      "firstPath": "/django",
+      "levelIds": [
+        "beginner",
+        "intermediate",
+        "advanced"
+      ],
+      "moduleCount": 10
+    },
+    "fastapi": {
+      "publishedCount": 0,
+      "totalLessons": 40,
+      "totalProjects": 3,
+      "firstPath": "/fastapi",
+      "levelIds": [
+        "beginner",
+        "intermediate",
+        "advanced"
+      ],
+      "moduleCount": 10
+    },
+    "flask": {
+      "publishedCount": 0,
+      "totalLessons": 25,
+      "totalProjects": 3,
+      "firstPath": "/flask",
+      "levelIds": [
+        "beginner",
+        "intermediate"
+      ],
+      "moduleCount": 7
+    },
+    "expressjs": {
+      "publishedCount": 0,
+      "totalLessons": 25,
+      "totalProjects": 3,
+      "firstPath": "/expressjs",
+      "levelIds": [
+        "beginner",
+        "intermediate"
+      ],
+      "moduleCount": 7
+    },
+    "nestjs": {
+      "publishedCount": 0,
+      "totalLessons": 30,
+      "totalProjects": 1,
+      "firstPath": "/nestjs",
+      "levelIds": [
+        "intermediate",
+        "advanced"
+      ],
+      "moduleCount": 7
+    },
+    "nextjs": {
+      "publishedCount": 0,
+      "totalLessons": 30,
+      "totalProjects": 1,
+      "firstPath": "/nextjs",
+      "levelIds": [
+        "intermediate",
+        "advanced"
+      ],
+      "moduleCount": 7
     }
   },
   "sharedTitles": [

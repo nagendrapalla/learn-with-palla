@@ -26,6 +26,7 @@ Level 1 means Modules 1 to 10 of T1-03.
 | T1-06 | SQL Fundamentals | none | none |
 | T1-07 | MySQL | T1-06 | Having run a database server |
 | T1-08 | PostgreSQL | T1-06 | none. MySQL is not required |
+| T1-09 | Cracking the Coding Interview for SDE Jobs | Programming in one language (T1-03, T1-01 or T1-05 Level 1). Level 2 and 3 need T1-04 Level 1 | T1-04 |
 
 ## Track 2: Backend Engineering, Java Ecosystem
 
@@ -49,11 +50,18 @@ Level 1 means Modules 1 to 10 of T1-03.
 | T3-03 | HLD | Programming fundamentals, software design fundamentals (F-DESIGN) | T3-02 |
 | T3-04 | LLD | Programming fundamentals, F-OOP, F-DESIGN | T3-05, T3-06 |
 | T3-05 | Design Patterns | F-OOP | T3-06 |
-| T3-06 | SOLID Principles | F-OOP | none |
+| T3-06 | Design Principles | F-OOP | none |
 | T3-07 | DDD | F-OOP | T3-01 (Week 3), T3-04 |
 | T3-08 | Distributed Systems Design | F-WEB, programming fundamentals | T3-01 (Weeks 5 and 6); T3-02 |
 | T3-09 | ADR | none | T3-01 (Day 12) |
 | T3-10 | Solution Architect | Working experience building software in any language, F-WEB, F-DIST | T3-01 (Weeks 2, 5 and 6), T3-02, T3-03, T3-09, T8-04, T8-05 |
+| T3-11 | Attribute-Driven Design (ADD) | T3-01 or working experience designing software | T3-09, T3-12 |
+| T3-12 | Software Architecture Patterns | T3-01 (survey) or equivalent architecture knowledge | T3-05, T3-06 |
+| T3-13 | Architecting Modern Applications | T3-01 or equivalent | T3-12, T2-06, T8-04 |
+| T3-14 | Security Considerations for Software Architects | T3-01 or working experience; F-WEB | T8-05, F-SEC |
+| T3-15 | Documenting and Reviewing Software Architectures | T3-01 or equivalent | T3-09 |
+| T3-16 | DevOps and Software Architecture | T3-01 or equivalent, T8-03 basics | T8-04 |
+| T3-17 | Soft Skills for Software Architects | Working experience as an engineer | T3-01, T8-07 |
 
 ## Track 4: Artificial Intelligence and Machine Learning
 
@@ -124,6 +132,10 @@ Level 1 means Modules 1 to 10 of T1-03.
 | T8-05 | Application Security | F-WEB, programming fundamentals | T8-02 |
 | T8-06 | Performance Engineering | Programming fundamentals | T1-06 or T7-06 as the target system needs |
 | T8-07 | Technical Leadership for Engineers | Working experience as an engineer | T3-01 |
+| T8-08 | Git and GitHub for Developers | none | none |
+| T8-09 | Cloud Fundamentals | none | F-WEB |
+| T8-10 | Test-Driven Development | Programming fundamentals in any language | T8-02 |
+| T8-11 | Software Development Life Cycle (SDLC) and Methodologies | none | none |
 
 ## Track 9: AI Role Tracks
 
@@ -133,9 +145,20 @@ Levels 1 and 2 are enough for the roles that do not need its Level 3) and T6-01.
 | ID | Course | Mandatory | Recommended |
 | --- | --- | --- | --- |
 | T9-01 | AI for Full Stack and Backend Engineers | The whole Foundation (T5-01 to T5-16 and T6-01), one backend stack (Python, Java with Spring Boot, or JavaScript with Node.js), HTTP APIs and a relational database | T2-02, T7-03 |
-| T9-02 | AI for Data Analysts | T5-01, T5-02, T5-03, T5-04, T5-05, T5-08, T5-09, T5-10, T5-13, T5-14, T5-16, T1-06 SQL Fundamentals, basic statistics | The rest of the Foundation |
+| T9-02 | AI for Data Analysts | none for Levels 1 to 3 (it starts from zero). Level 4 needs Levels 1 and 2 of this course | T5-01 and T5-03 for more depth on the AI foundations that Modules 13 and 14 teach in a short form; T1-06 SQL Fundamentals is not required |
 | T9-03 | AI for Data Engineers | T5-01, T5-02, T5-04, T5-08, T5-09, T5-15, T6-01 (Modules 1, 3 and 8), SQL, Python, working knowledge of batch data pipelines | The rest of the Foundation |
 | T9-04 | AI for Data Scientists | T5-01, T5-02, T5-03, T5-08, T5-09, T5-16, T1-03 Levels 1 and 2, school mathematics | T4-01, T4-02; the rest of the Foundation |
+
+## Track 10: Language Frameworks
+
+| ID | Course | Mandatory | Recommended |
+| --- | --- | --- | --- |
+| T10-01 | Django | T1-03 Levels 1 and 2, F-WEB | T1-06 SQL Fundamentals |
+| T10-02 | FastAPI | T1-03 Levels 1 and 2, F-WEB | T1-06 |
+| T10-03 | Flask | T1-03 Levels 1 and 2, F-WEB | T1-06 |
+| T10-04 | Express.js | T1-05 JavaScript, F-WEB | T7-03 Node.js |
+| T10-05 | NestJS | T1-05 JavaScript, TypeScript basics, F-WEB | T7-03 Node.js |
+| T10-06 | Next.js | T7-01 React, T1-05 | T7-03 |
 
 ## Foundations: knowledge that is not a course
 

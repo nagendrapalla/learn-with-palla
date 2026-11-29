@@ -82,6 +82,10 @@ export function utilityRoutes() {
   return [
     { path: "/search", seo: searchSeo(), body: `<h1>Search lessons</h1><p>${esc(searchSeo().description)}</p>${nav()}` },
     { path: "/privacy", seo: privacySeo(), body: `<h1>Privacy and cookies</h1><p>${esc(privacySeo().description)}</p>${nav()}` },
+    ...[["/sign-in", "Sign in"], ["/me", "My learning"], ["/admin", "Admin"], ["/certificate", "Certificate"]].map(([path, name]) => {
+      const seo = { title: `${name} | Learn With Palla`, description: `${name} on Learn With Palla.`, path, noindex: true };
+      return { path, seo, body: `<h1>${name}</h1>${nav()}` };
+    }),
     ...COURSES.filter((course) => course.status !== "live").flatMap((course) => [courseRoute(course), ...course.pages.map((lesson) => lessonRoute(course, lesson))]),
   ];
 }
@@ -101,14 +105,14 @@ function moduleCards(course) {
 // One social card (1200 x 630) for every indexable page, drawn by scripts/seo-assets.mjs.
 export function socialCards() {
   return [
-    { key: "home", kicker: "Free · No sign-up", title: "Learn software architecture, one story at a time." },
-    { key: "courses", kicker: "Free courses", title: "Explore software engineering courses" },
+    { key: "home", kicker: "Free · No sign-up", title: "Learn software and AI, from first principles to production." },
+    { key: "courses", kicker: "Free courses", title: "Explore courses in software and AI" },
     ...LIVE_COURSES.flatMap((course) => [
       { key: course.slug, kicker: `Free course · ${course.totalLessons} ${course.unit.toLowerCase()}s`, title: course.title },
       ...(course.cards === "page"
         ? course.pages.map((lesson) => ({ key: cardKey(lesson), kicker: `${course.unit} ${lesson.number} · ${lesson.groupTitle}`, title: lesson.title }))
         : moduleCards(course)),
     ]),
-    { key: "about", kicker: "About Learn With Palla", title: "Software engineering, made more human." },
+    { key: "about", kicker: "About me", title: "Hi, I'm Nagendra Palla." },
   ];
 }

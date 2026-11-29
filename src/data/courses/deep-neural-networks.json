@@ -1,0 +1,531 @@
+{
+  "start": {
+    "id": "start",
+    "title": "Start here",
+    "items": [
+      {
+        "id": "setup",
+        "kind": "setup",
+        "number": 0,
+        "title": "Before you start: prerequisites and tools",
+        "topic": "What you need, and how the course is organised",
+        "published": false
+      }
+    ]
+  },
+  "levels": [
+    {
+      "id": "intermediate",
+      "name": "Level 1: Intermediate",
+      "short": "Intermediate",
+      "objective": "Build and train neural networks.",
+      "completion": [
+        "Explain forward and backward propagation",
+        "Train a network in a framework",
+        "Diagnose a model that will not learn"
+      ],
+      "modules": [
+        {
+          "id": "m01",
+          "number": 1,
+          "title": "Neural network foundations",
+          "summary": "Neurons and layers, activation functions and forward propagation.",
+          "topicCount": 5,
+          "projectCount": 0,
+          "plannedLessons": 5,
+          "items": [
+            {
+              "id": "m01-overview",
+              "kind": "overview",
+              "title": "Module 1: Neural network foundations",
+              "topic": "Neurons and layers, activation functions and forward propagation.",
+              "published": false
+            },
+            {
+              "id": "m01-neurons-and-layers",
+              "kind": "lesson",
+              "number": 1,
+              "title": "Neurons and layers",
+              "topic": "Neural network foundations",
+              "published": false
+            },
+            {
+              "id": "m01-activation-functions",
+              "kind": "lesson",
+              "number": 2,
+              "title": "Activation functions",
+              "topic": "Neural network foundations",
+              "published": false
+            },
+            {
+              "id": "m01-forward-propagation",
+              "kind": "lesson",
+              "number": 3,
+              "title": "Forward propagation",
+              "topic": "Neural network foundations",
+              "published": false
+            },
+            {
+              "id": "m01-loss-functions",
+              "kind": "lesson",
+              "number": 4,
+              "title": "Loss functions",
+              "topic": "Neural network foundations",
+              "published": false
+            },
+            {
+              "id": "m01-backpropagation-by-hand",
+              "kind": "lesson",
+              "number": 5,
+              "title": "Backpropagation by hand",
+              "topic": "Neural network foundations",
+              "published": false
+            },
+            {
+              "id": "m01-review",
+              "kind": "review",
+              "title": "Module 1 review",
+              "topic": "Check what you learned in Module 1",
+              "published": false
+            },
+            {
+              "id": "m01-interview",
+              "kind": "interview",
+              "title": "Module 1 interview questions",
+              "topic": "Interview questions on neural network foundations",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m02",
+          "number": 2,
+          "title": "Training",
+          "summary": "Optimisers, initialisation and normalisation and regularisation and dropout.",
+          "topicCount": 5,
+          "projectCount": 0,
+          "plannedLessons": 5,
+          "items": [
+            {
+              "id": "m02-overview",
+              "kind": "overview",
+              "title": "Module 2: Training",
+              "topic": "Optimisers, initialisation and normalisation and regularisation and dropout.",
+              "published": false
+            },
+            {
+              "id": "m02-optimisers",
+              "kind": "lesson",
+              "number": 6,
+              "title": "Optimisers",
+              "topic": "Training",
+              "published": false
+            },
+            {
+              "id": "m02-initialisation-and-normalisation",
+              "kind": "lesson",
+              "number": 7,
+              "title": "Initialisation and normalisation",
+              "topic": "Training",
+              "published": false
+            },
+            {
+              "id": "m02-regularisation-and-dropout",
+              "kind": "lesson",
+              "number": 8,
+              "title": "Regularisation and dropout",
+              "topic": "Training",
+              "published": false
+            },
+            {
+              "id": "m02-learning-rate-schedules",
+              "kind": "lesson",
+              "number": 9,
+              "title": "Learning-rate schedules",
+              "topic": "Training",
+              "published": false
+            },
+            {
+              "id": "m02-debugging-training",
+              "kind": "lesson",
+              "number": 10,
+              "title": "Debugging training",
+              "topic": "Training",
+              "published": false
+            },
+            {
+              "id": "m02-review",
+              "kind": "review",
+              "title": "Module 2 review",
+              "topic": "Check what you learned in Module 2",
+              "published": false
+            },
+            {
+              "id": "m02-interview",
+              "kind": "interview",
+              "title": "Module 2 interview questions",
+              "topic": "Interview questions on training",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m03",
+          "number": 3,
+          "title": "Convolutional networks",
+          "summary": "Convolutions and pooling, classic architectures and transfer learning.",
+          "topicCount": 5,
+          "projectCount": 0,
+          "plannedLessons": 5,
+          "items": [
+            {
+              "id": "m03-overview",
+              "kind": "overview",
+              "title": "Module 3: Convolutional networks",
+              "topic": "Convolutions and pooling, classic architectures and transfer learning.",
+              "published": false
+            },
+            {
+              "id": "m03-convolutions-and-pooling",
+              "kind": "lesson",
+              "number": 11,
+              "title": "Convolutions and pooling",
+              "topic": "Convolutional networks",
+              "published": false
+            },
+            {
+              "id": "m03-classic-architectures",
+              "kind": "lesson",
+              "number": 12,
+              "title": "Classic architectures",
+              "topic": "Convolutional networks",
+              "published": false
+            },
+            {
+              "id": "m03-transfer-learning",
+              "kind": "lesson",
+              "number": 13,
+              "title": "Transfer learning",
+              "topic": "Convolutional networks",
+              "published": false
+            },
+            {
+              "id": "m03-data-augmentation",
+              "kind": "lesson",
+              "number": 14,
+              "title": "Data augmentation",
+              "topic": "Convolutional networks",
+              "published": false
+            },
+            {
+              "id": "m03-visualising-what-a-cnn-learns",
+              "kind": "lesson",
+              "number": 15,
+              "title": "Visualising what a CNN learns",
+              "topic": "Convolutional networks",
+              "published": false
+            },
+            {
+              "id": "m03-review",
+              "kind": "review",
+              "title": "Module 3 review",
+              "topic": "Check what you learned in Module 3",
+              "published": false
+            },
+            {
+              "id": "m03-interview",
+              "kind": "interview",
+              "title": "Module 3 interview questions",
+              "topic": "Interview questions on convolutional networks",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m04",
+          "number": 4,
+          "title": "Sequence models",
+          "summary": "Recurrent networks, lSTM and GRU and sequence tasks.",
+          "topicCount": 5,
+          "projectCount": 0,
+          "plannedLessons": 5,
+          "items": [
+            {
+              "id": "m04-overview",
+              "kind": "overview",
+              "title": "Module 4: Sequence models",
+              "topic": "Recurrent networks, lSTM and GRU and sequence tasks.",
+              "published": false
+            },
+            {
+              "id": "m04-recurrent-networks",
+              "kind": "lesson",
+              "number": 16,
+              "title": "Recurrent networks",
+              "topic": "Sequence models",
+              "published": false
+            },
+            {
+              "id": "m04-lstm-and-gru",
+              "kind": "lesson",
+              "number": 17,
+              "title": "LSTM and GRU",
+              "topic": "Sequence models",
+              "published": false
+            },
+            {
+              "id": "m04-sequence-tasks",
+              "kind": "lesson",
+              "number": 18,
+              "title": "Sequence tasks",
+              "topic": "Sequence models",
+              "published": false
+            },
+            {
+              "id": "m04-attention-idea",
+              "kind": "lesson",
+              "number": 19,
+              "title": "Attention (idea)",
+              "topic": "Sequence models",
+              "published": false
+            },
+            {
+              "id": "m04-limits-of-recurrence",
+              "kind": "lesson",
+              "number": 20,
+              "title": "Limits of recurrence",
+              "topic": "Sequence models",
+              "published": false
+            },
+            {
+              "id": "m04-review",
+              "kind": "review",
+              "title": "Module 4 review",
+              "topic": "Check what you learned in Module 4",
+              "published": false
+            },
+            {
+              "id": "m04-interview",
+              "kind": "interview",
+              "title": "Module 4 interview questions",
+              "topic": "Interview questions on sequence models",
+              "published": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "advanced",
+      "name": "Level 2: Advanced",
+      "short": "Advanced",
+      "objective": "Design and scale deep learning systems.",
+      "completion": [
+        "Use modern architectures",
+        "Train at scale",
+        "Evaluate and deploy deep models"
+      ],
+      "modules": [
+        {
+          "id": "m05",
+          "number": 5,
+          "title": "Modern architectures",
+          "summary": "Residual networks, transformers and autoencoders.",
+          "topicCount": 5,
+          "projectCount": 0,
+          "plannedLessons": 5,
+          "items": [
+            {
+              "id": "m05-overview",
+              "kind": "overview",
+              "title": "Module 5: Modern architectures",
+              "topic": "Residual networks, transformers and autoencoders.",
+              "published": false
+            },
+            {
+              "id": "m05-residual-networks",
+              "kind": "lesson",
+              "number": 21,
+              "title": "Residual networks",
+              "topic": "Modern architectures",
+              "published": false
+            },
+            {
+              "id": "m05-transformers",
+              "kind": "lesson",
+              "number": 22,
+              "title": "Transformers",
+              "topic": "Modern architectures",
+              "published": false
+            },
+            {
+              "id": "m05-autoencoders",
+              "kind": "lesson",
+              "number": 23,
+              "title": "Autoencoders",
+              "topic": "Modern architectures",
+              "published": false
+            },
+            {
+              "id": "m05-generative-models-overview",
+              "kind": "lesson",
+              "number": 24,
+              "title": "Generative models overview",
+              "topic": "Modern architectures",
+              "published": false
+            },
+            {
+              "id": "m05-self-supervised-learning",
+              "kind": "lesson",
+              "number": 25,
+              "title": "Self-supervised learning",
+              "topic": "Modern architectures",
+              "published": false
+            },
+            {
+              "id": "m05-review",
+              "kind": "review",
+              "title": "Module 5 review",
+              "topic": "Check what you learned in Module 5",
+              "published": false
+            },
+            {
+              "id": "m05-interview",
+              "kind": "interview",
+              "title": "Module 5 interview questions",
+              "topic": "Interview questions on modern architectures",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m06",
+          "number": 6,
+          "title": "Scaling and deployment",
+          "summary": "Mixed precision and GPUs, distributed training (idea) and model compression.",
+          "topicCount": 5,
+          "projectCount": 0,
+          "plannedLessons": 5,
+          "items": [
+            {
+              "id": "m06-overview",
+              "kind": "overview",
+              "title": "Module 6: Scaling and deployment",
+              "topic": "Mixed precision and GPUs, distributed training (idea) and model compression.",
+              "published": false
+            },
+            {
+              "id": "m06-mixed-precision-and-gpus",
+              "kind": "lesson",
+              "number": 26,
+              "title": "Mixed precision and GPUs",
+              "topic": "Scaling and deployment",
+              "published": false
+            },
+            {
+              "id": "m06-distributed-training-idea",
+              "kind": "lesson",
+              "number": 27,
+              "title": "Distributed training (idea)",
+              "topic": "Scaling and deployment",
+              "published": false
+            },
+            {
+              "id": "m06-model-compression",
+              "kind": "lesson",
+              "number": 28,
+              "title": "Model compression",
+              "topic": "Scaling and deployment",
+              "published": false
+            },
+            {
+              "id": "m06-serving",
+              "kind": "lesson",
+              "number": 29,
+              "title": "Serving",
+              "topic": "Scaling and deployment",
+              "published": false
+            },
+            {
+              "id": "m06-reproducibility",
+              "kind": "lesson",
+              "number": 30,
+              "title": "Reproducibility",
+              "topic": "Scaling and deployment",
+              "published": false
+            },
+            {
+              "id": "m06-review",
+              "kind": "review",
+              "title": "Module 6 review",
+              "topic": "Check what you learned in Module 6",
+              "published": false
+            },
+            {
+              "id": "m06-interview",
+              "kind": "interview",
+              "title": "Module 6 interview questions",
+              "topic": "Interview questions on scaling and deployment",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m07",
+          "number": 7,
+          "title": "Advanced projects",
+          "summary": "Projects that use what this level taught, small to demanding.",
+          "topicCount": 0,
+          "projectCount": 2,
+          "plannedLessons": 0,
+          "items": [
+            {
+              "id": "m07-overview",
+              "kind": "overview",
+              "title": "Module 7: Advanced projects",
+              "topic": "Projects that use what this level taught, small to demanding.",
+              "published": false
+            },
+            {
+              "id": "m07-image-classifier-with-transfer-learning",
+              "kind": "project",
+              "number": 31,
+              "title": "Project: Image classifier with transfer learning",
+              "topic": "Image classifier with transfer learning",
+              "published": false
+            },
+            {
+              "id": "m07-capstone-train-tune-and-deploy-a-deep-mo",
+              "kind": "project",
+              "number": 32,
+              "title": "Capstone: train, tune and deploy a deep model",
+              "topic": "train, tune and deploy a deep model",
+              "published": false
+            },
+            {
+              "id": "m07-review",
+              "kind": "review",
+              "title": "Module 7 review",
+              "topic": "Check what you learned in Module 7",
+              "published": false
+            },
+            {
+              "id": "m07-interview",
+              "kind": "interview",
+              "title": "Module 7 interview questions",
+              "topic": "Interview questions on advanced projects",
+              "published": false
+            }
+          ],
+          "projects": [
+            "Image classifier with transfer learning",
+            "Capstone: train, tune and deploy a deep model"
+          ]
+        }
+      ]
+    }
+  ],
+  "capstone": [
+    "train, tune and deploy a deep model"
+  ]
+}

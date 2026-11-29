@@ -1,0 +1,522 @@
+{
+  "start": {
+    "id": "start",
+    "title": "Start here",
+    "items": [
+      {
+        "id": "setup",
+        "kind": "setup",
+        "number": 0,
+        "title": "Before you start: prerequisites and tools",
+        "topic": "What you need, and how the course is organised",
+        "published": false
+      }
+    ]
+  },
+  "levels": [
+    {
+      "id": "intermediate",
+      "name": "Level 1: Intermediate",
+      "short": "Intermediate",
+      "objective": "Turn a business problem into a solution proposal.",
+      "completion": [
+        "Gather and analyse requirements and constraints",
+        "Compare solution options with a trade-off matrix",
+        "Estimate cost and risk"
+      ],
+      "modules": [
+        {
+          "id": "m01",
+          "number": 1,
+          "title": "The solution architect role",
+          "summary": "Role and responsibilities, working with stakeholders and business goals and constraints.",
+          "topicCount": 5,
+          "projectCount": 0,
+          "plannedLessons": 5,
+          "items": [
+            {
+              "id": "m01-overview",
+              "kind": "overview",
+              "title": "Module 1: The solution architect role",
+              "topic": "Role and responsibilities, working with stakeholders and business goals and constraints.",
+              "published": false
+            },
+            {
+              "id": "m01-role-and-responsibilities",
+              "kind": "lesson",
+              "number": 1,
+              "title": "Role and responsibilities",
+              "topic": "The solution architect role",
+              "published": false
+            },
+            {
+              "id": "m01-working-with-stakeholders",
+              "kind": "lesson",
+              "number": 2,
+              "title": "Working with stakeholders",
+              "topic": "The solution architect role",
+              "published": false
+            },
+            {
+              "id": "m01-business-goals-and-constraints",
+              "kind": "lesson",
+              "number": 3,
+              "title": "Business goals and constraints",
+              "topic": "The solution architect role",
+              "published": false
+            },
+            {
+              "id": "m01-requirements-analysis",
+              "kind": "lesson",
+              "number": 4,
+              "title": "Requirements analysis",
+              "topic": "The solution architect role",
+              "published": false
+            },
+            {
+              "id": "m01-scoping-a-solution",
+              "kind": "lesson",
+              "number": 5,
+              "title": "Scoping a solution",
+              "topic": "The solution architect role",
+              "published": false
+            },
+            {
+              "id": "m01-review",
+              "kind": "review",
+              "title": "Module 1 review",
+              "topic": "Check what you learned in Module 1",
+              "published": false
+            },
+            {
+              "id": "m01-interview",
+              "kind": "interview",
+              "title": "Module 1 interview questions",
+              "topic": "Interview questions on the solution architect role",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m02",
+          "number": 2,
+          "title": "Options and selection",
+          "summary": "Generating options, trade-off matrices and build, buy or integrate.",
+          "topicCount": 5,
+          "projectCount": 0,
+          "plannedLessons": 5,
+          "items": [
+            {
+              "id": "m02-overview",
+              "kind": "overview",
+              "title": "Module 2: Options and selection",
+              "topic": "Generating options, trade-off matrices and build, buy or integrate.",
+              "published": false
+            },
+            {
+              "id": "m02-generating-options",
+              "kind": "lesson",
+              "number": 6,
+              "title": "Generating options",
+              "topic": "Options and selection",
+              "published": false
+            },
+            {
+              "id": "m02-trade-off-matrices",
+              "kind": "lesson",
+              "number": 7,
+              "title": "Trade-off matrices",
+              "topic": "Options and selection",
+              "published": false
+            },
+            {
+              "id": "m02-build-buy-or-integrate",
+              "kind": "lesson",
+              "number": 8,
+              "title": "Build, buy or integrate",
+              "topic": "Options and selection",
+              "published": false
+            },
+            {
+              "id": "m02-technology-selection",
+              "kind": "lesson",
+              "number": 9,
+              "title": "Technology selection",
+              "topic": "Options and selection",
+              "published": false
+            },
+            {
+              "id": "m02-decision-records",
+              "kind": "lesson",
+              "number": 10,
+              "title": "Decision records",
+              "topic": "Options and selection",
+              "published": false
+            },
+            {
+              "id": "m02-review",
+              "kind": "review",
+              "title": "Module 2 review",
+              "topic": "Check what you learned in Module 2",
+              "published": false
+            },
+            {
+              "id": "m02-interview",
+              "kind": "interview",
+              "title": "Module 2 interview questions",
+              "topic": "Interview questions on options and selection",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m03",
+          "number": 3,
+          "title": "Integration and migration",
+          "summary": "Integrating with existing systems, data migration and phased delivery.",
+          "topicCount": 5,
+          "projectCount": 0,
+          "plannedLessons": 5,
+          "items": [
+            {
+              "id": "m03-overview",
+              "kind": "overview",
+              "title": "Module 3: Integration and migration",
+              "topic": "Integrating with existing systems, data migration and phased delivery.",
+              "published": false
+            },
+            {
+              "id": "m03-integrating-with-existing-systems",
+              "kind": "lesson",
+              "number": 11,
+              "title": "Integrating with existing systems",
+              "topic": "Integration and migration",
+              "published": false
+            },
+            {
+              "id": "m03-data-migration",
+              "kind": "lesson",
+              "number": 12,
+              "title": "Data migration",
+              "topic": "Integration and migration",
+              "published": false
+            },
+            {
+              "id": "m03-phased-delivery",
+              "kind": "lesson",
+              "number": 13,
+              "title": "Phased delivery",
+              "topic": "Integration and migration",
+              "published": false
+            },
+            {
+              "id": "m03-dependencies-and-risks",
+              "kind": "lesson",
+              "number": 14,
+              "title": "Dependencies and risks",
+              "topic": "Integration and migration",
+              "published": false
+            },
+            {
+              "id": "m03-exit-plans",
+              "kind": "lesson",
+              "number": 15,
+              "title": "Exit plans",
+              "topic": "Integration and migration",
+              "published": false
+            },
+            {
+              "id": "m03-review",
+              "kind": "review",
+              "title": "Module 3 review",
+              "topic": "Check what you learned in Module 3",
+              "published": false
+            },
+            {
+              "id": "m03-interview",
+              "kind": "interview",
+              "title": "Module 3 interview questions",
+              "topic": "Interview questions on integration and migration",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m04",
+          "number": 4,
+          "title": "Cost, risk and compliance",
+          "summary": "Cost estimation, total cost of ownership and risk registers.",
+          "topicCount": 5,
+          "projectCount": 0,
+          "plannedLessons": 5,
+          "items": [
+            {
+              "id": "m04-overview",
+              "kind": "overview",
+              "title": "Module 4: Cost, risk and compliance",
+              "topic": "Cost estimation, total cost of ownership and risk registers.",
+              "published": false
+            },
+            {
+              "id": "m04-cost-estimation",
+              "kind": "lesson",
+              "number": 16,
+              "title": "Cost estimation",
+              "topic": "Cost, risk and compliance",
+              "published": false
+            },
+            {
+              "id": "m04-total-cost-of-ownership",
+              "kind": "lesson",
+              "number": 17,
+              "title": "Total cost of ownership",
+              "topic": "Cost, risk and compliance",
+              "published": false
+            },
+            {
+              "id": "m04-risk-registers",
+              "kind": "lesson",
+              "number": 18,
+              "title": "Risk registers",
+              "topic": "Cost, risk and compliance",
+              "published": false
+            },
+            {
+              "id": "m04-security-and-compliance",
+              "kind": "lesson",
+              "number": 19,
+              "title": "Security and compliance",
+              "topic": "Cost, risk and compliance",
+              "published": false
+            },
+            {
+              "id": "m04-non-functional-requirements",
+              "kind": "lesson",
+              "number": 20,
+              "title": "Non-functional requirements",
+              "topic": "Cost, risk and compliance",
+              "published": false
+            },
+            {
+              "id": "m04-review",
+              "kind": "review",
+              "title": "Module 4 review",
+              "topic": "Check what you learned in Module 4",
+              "published": false
+            },
+            {
+              "id": "m04-interview",
+              "kind": "interview",
+              "title": "Module 4 interview questions",
+              "topic": "Interview questions on cost, risk and compliance",
+              "published": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "advanced",
+      "name": "Level 2: Advanced",
+      "short": "Advanced",
+      "objective": "Present, defend and deliver a solution.",
+      "completion": [
+        "Write a complete solution document",
+        "Present to non-technical stakeholders",
+        "Guide delivery after the proposal"
+      ],
+      "modules": [
+        {
+          "id": "m05",
+          "number": 5,
+          "title": "Solution documentation",
+          "summary": "Views and diagrams, the solution document and assumptions and open questions.",
+          "topicCount": 5,
+          "projectCount": 0,
+          "plannedLessons": 5,
+          "items": [
+            {
+              "id": "m05-overview",
+              "kind": "overview",
+              "title": "Module 5: Solution documentation",
+              "topic": "Views and diagrams, the solution document and assumptions and open questions.",
+              "published": false
+            },
+            {
+              "id": "m05-views-and-diagrams",
+              "kind": "lesson",
+              "number": 21,
+              "title": "Views and diagrams",
+              "topic": "Solution documentation",
+              "published": false
+            },
+            {
+              "id": "m05-the-solution-document",
+              "kind": "lesson",
+              "number": 22,
+              "title": "The solution document",
+              "topic": "Solution documentation",
+              "published": false
+            },
+            {
+              "id": "m05-assumptions-and-open-questions",
+              "kind": "lesson",
+              "number": 23,
+              "title": "Assumptions and open questions",
+              "topic": "Solution documentation",
+              "published": false
+            },
+            {
+              "id": "m05-review-and-sign-off",
+              "kind": "lesson",
+              "number": 24,
+              "title": "Review and sign-off",
+              "topic": "Solution documentation",
+              "published": false
+            },
+            {
+              "id": "m05-keeping-documents-alive",
+              "kind": "lesson",
+              "number": 25,
+              "title": "Keeping documents alive",
+              "topic": "Solution documentation",
+              "published": false
+            },
+            {
+              "id": "m05-review",
+              "kind": "review",
+              "title": "Module 5 review",
+              "topic": "Check what you learned in Module 5",
+              "published": false
+            },
+            {
+              "id": "m05-interview",
+              "kind": "interview",
+              "title": "Module 5 interview questions",
+              "topic": "Interview questions on solution documentation",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m06",
+          "number": 6,
+          "title": "Communicating the solution",
+          "summary": "Presenting to executives, handling objections and negotiation.",
+          "topicCount": 5,
+          "projectCount": 0,
+          "plannedLessons": 5,
+          "items": [
+            {
+              "id": "m06-overview",
+              "kind": "overview",
+              "title": "Module 6: Communicating the solution",
+              "topic": "Presenting to executives, handling objections and negotiation.",
+              "published": false
+            },
+            {
+              "id": "m06-presenting-to-executives",
+              "kind": "lesson",
+              "number": 26,
+              "title": "Presenting to executives",
+              "topic": "Communicating the solution",
+              "published": false
+            },
+            {
+              "id": "m06-handling-objections",
+              "kind": "lesson",
+              "number": 27,
+              "title": "Handling objections",
+              "topic": "Communicating the solution",
+              "published": false
+            },
+            {
+              "id": "m06-negotiation",
+              "kind": "lesson",
+              "number": 28,
+              "title": "Negotiation",
+              "topic": "Communicating the solution",
+              "published": false
+            },
+            {
+              "id": "m06-working-with-delivery-teams",
+              "kind": "lesson",
+              "number": 29,
+              "title": "Working with delivery teams",
+              "topic": "Communicating the solution",
+              "published": false
+            },
+            {
+              "id": "m06-governance",
+              "kind": "lesson",
+              "number": 30,
+              "title": "Governance",
+              "topic": "Communicating the solution",
+              "published": false
+            },
+            {
+              "id": "m06-review",
+              "kind": "review",
+              "title": "Module 6 review",
+              "topic": "Check what you learned in Module 6",
+              "published": false
+            },
+            {
+              "id": "m06-interview",
+              "kind": "interview",
+              "title": "Module 6 interview questions",
+              "topic": "Interview questions on communicating the solution",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m07",
+          "number": 7,
+          "title": "Advanced projects",
+          "summary": "Projects that use what this level taught, small to demanding.",
+          "topicCount": 0,
+          "projectCount": 1,
+          "plannedLessons": 0,
+          "items": [
+            {
+              "id": "m07-overview",
+              "kind": "overview",
+              "title": "Module 7: Advanced projects",
+              "topic": "Projects that use what this level taught, small to demanding.",
+              "published": false
+            },
+            {
+              "id": "m07-capstone-a-full-solution-proposal-for-a",
+              "kind": "project",
+              "number": 31,
+              "title": "Capstone: a full solution proposal for a case brief, with a stakeholder presentation",
+              "topic": "a full solution proposal for a case brief, with a stakeholder presentation",
+              "published": false
+            },
+            {
+              "id": "m07-review",
+              "kind": "review",
+              "title": "Module 7 review",
+              "topic": "Check what you learned in Module 7",
+              "published": false
+            },
+            {
+              "id": "m07-interview",
+              "kind": "interview",
+              "title": "Module 7 interview questions",
+              "topic": "Interview questions on advanced projects",
+              "published": false
+            }
+          ],
+          "projects": [
+            "Capstone: a full solution proposal for a case brief, with a stakeholder presentation"
+          ]
+        }
+      ]
+    }
+  ],
+  "capstone": [
+    "a full solution proposal for a case brief, with a stakeholder presentation"
+  ]
+}

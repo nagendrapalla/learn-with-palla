@@ -1,0 +1,450 @@
+{
+  "start": {
+    "id": "start",
+    "title": "Start here",
+    "items": [
+      {
+        "id": "setup",
+        "kind": "setup",
+        "number": 0,
+        "title": "Before you start: prerequisites and tools",
+        "topic": "What you need, and how the course is organised",
+        "published": false
+      }
+    ]
+  },
+  "levels": [
+    {
+      "id": "intermediate",
+      "name": "Level 1: Intermediate",
+      "short": "Intermediate",
+      "objective": "Measure and find bottlenecks.",
+      "completion": [
+        "Define performance goals",
+        "Profile CPU and memory",
+        "Run a load test"
+      ],
+      "modules": [
+        {
+          "id": "m01",
+          "number": 1,
+          "title": "Measuring performance",
+          "summary": "Latency, throughput and percentiles, performance goals and benchmarking pitfalls.",
+          "topicCount": 5,
+          "projectCount": 0,
+          "plannedLessons": 5,
+          "items": [
+            {
+              "id": "m01-overview",
+              "kind": "overview",
+              "title": "Module 1: Measuring performance",
+              "topic": "Latency, throughput and percentiles, performance goals and benchmarking pitfalls.",
+              "published": false
+            },
+            {
+              "id": "m01-latency-throughput-and-percentiles",
+              "kind": "lesson",
+              "number": 1,
+              "title": "Latency, throughput and percentiles",
+              "topic": "Measuring performance",
+              "published": false
+            },
+            {
+              "id": "m01-performance-goals",
+              "kind": "lesson",
+              "number": 2,
+              "title": "Performance goals",
+              "topic": "Measuring performance",
+              "published": false
+            },
+            {
+              "id": "m01-benchmarking-pitfalls",
+              "kind": "lesson",
+              "number": 3,
+              "title": "Benchmarking pitfalls",
+              "topic": "Measuring performance",
+              "published": false
+            },
+            {
+              "id": "m01-profiling-tools",
+              "kind": "lesson",
+              "number": 4,
+              "title": "Profiling tools",
+              "topic": "Measuring performance",
+              "published": false
+            },
+            {
+              "id": "m01-observability-for-performance",
+              "kind": "lesson",
+              "number": 5,
+              "title": "Observability for performance",
+              "topic": "Measuring performance",
+              "published": false
+            },
+            {
+              "id": "m01-review",
+              "kind": "review",
+              "title": "Module 1 review",
+              "topic": "Check what you learned in Module 1",
+              "published": false
+            },
+            {
+              "id": "m01-interview",
+              "kind": "interview",
+              "title": "Module 1 interview questions",
+              "topic": "Interview questions on measuring performance",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m02",
+          "number": 2,
+          "title": "Finding bottlenecks",
+          "summary": "CPU and memory profiling, database performance and network and I/O.",
+          "topicCount": 5,
+          "projectCount": 0,
+          "plannedLessons": 5,
+          "items": [
+            {
+              "id": "m02-overview",
+              "kind": "overview",
+              "title": "Module 2: Finding bottlenecks",
+              "topic": "CPU and memory profiling, database performance and network and I/O.",
+              "published": false
+            },
+            {
+              "id": "m02-cpu-and-memory-profiling",
+              "kind": "lesson",
+              "number": 6,
+              "title": "CPU and memory profiling",
+              "topic": "Finding bottlenecks",
+              "published": false
+            },
+            {
+              "id": "m02-database-performance",
+              "kind": "lesson",
+              "number": 7,
+              "title": "Database performance",
+              "topic": "Finding bottlenecks",
+              "published": false
+            },
+            {
+              "id": "m02-network-and-i-o",
+              "kind": "lesson",
+              "number": 8,
+              "title": "Network and I/O",
+              "topic": "Finding bottlenecks",
+              "published": false
+            },
+            {
+              "id": "m02-concurrency-problems",
+              "kind": "lesson",
+              "number": 9,
+              "title": "Concurrency problems",
+              "topic": "Finding bottlenecks",
+              "published": false
+            },
+            {
+              "id": "m02-reading-flame-graphs",
+              "kind": "lesson",
+              "number": 10,
+              "title": "Reading flame graphs",
+              "topic": "Finding bottlenecks",
+              "published": false
+            },
+            {
+              "id": "m02-review",
+              "kind": "review",
+              "title": "Module 2 review",
+              "topic": "Check what you learned in Module 2",
+              "published": false
+            },
+            {
+              "id": "m02-interview",
+              "kind": "interview",
+              "title": "Module 2 interview questions",
+              "topic": "Interview questions on finding bottlenecks",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m03",
+          "number": 3,
+          "title": "Load and capacity",
+          "summary": "Load testing, stress and soak tests and capacity planning.",
+          "topicCount": 5,
+          "projectCount": 0,
+          "plannedLessons": 5,
+          "items": [
+            {
+              "id": "m03-overview",
+              "kind": "overview",
+              "title": "Module 3: Load and capacity",
+              "topic": "Load testing, stress and soak tests and capacity planning.",
+              "published": false
+            },
+            {
+              "id": "m03-load-testing",
+              "kind": "lesson",
+              "number": 11,
+              "title": "Load testing",
+              "topic": "Load and capacity",
+              "published": false
+            },
+            {
+              "id": "m03-stress-and-soak-tests",
+              "kind": "lesson",
+              "number": 12,
+              "title": "Stress and soak tests",
+              "topic": "Load and capacity",
+              "published": false
+            },
+            {
+              "id": "m03-capacity-planning",
+              "kind": "lesson",
+              "number": 13,
+              "title": "Capacity planning",
+              "topic": "Load and capacity",
+              "published": false
+            },
+            {
+              "id": "m03-queuing-theory-basics",
+              "kind": "lesson",
+              "number": 14,
+              "title": "Queuing theory basics",
+              "topic": "Load and capacity",
+              "published": false
+            },
+            {
+              "id": "m03-caching",
+              "kind": "lesson",
+              "number": 15,
+              "title": "Caching",
+              "topic": "Load and capacity",
+              "published": false
+            },
+            {
+              "id": "m03-review",
+              "kind": "review",
+              "title": "Module 3 review",
+              "topic": "Check what you learned in Module 3",
+              "published": false
+            },
+            {
+              "id": "m03-interview",
+              "kind": "interview",
+              "title": "Module 3 interview questions",
+              "topic": "Interview questions on load and capacity",
+              "published": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "advanced",
+      "name": "Level 2: Advanced",
+      "short": "Advanced",
+      "objective": "Improve performance systematically.",
+      "completion": [
+        "Optimise across layers",
+        "Make performance part of delivery",
+        "Plan capacity and cost"
+      ],
+      "modules": [
+        {
+          "id": "m04",
+          "number": 4,
+          "title": "Optimisation",
+          "summary": "Algorithms and data structures, caching strategies and database tuning.",
+          "topicCount": 5,
+          "projectCount": 0,
+          "plannedLessons": 5,
+          "items": [
+            {
+              "id": "m04-overview",
+              "kind": "overview",
+              "title": "Module 4: Optimisation",
+              "topic": "Algorithms and data structures, caching strategies and database tuning.",
+              "published": false
+            },
+            {
+              "id": "m04-algorithms-and-data-structures",
+              "kind": "lesson",
+              "number": 16,
+              "title": "Algorithms and data structures",
+              "topic": "Optimisation",
+              "published": false
+            },
+            {
+              "id": "m04-caching-strategies",
+              "kind": "lesson",
+              "number": 17,
+              "title": "Caching strategies",
+              "topic": "Optimisation",
+              "published": false
+            },
+            {
+              "id": "m04-database-tuning",
+              "kind": "lesson",
+              "number": 18,
+              "title": "Database tuning",
+              "topic": "Optimisation",
+              "published": false
+            },
+            {
+              "id": "m04-concurrency-tuning",
+              "kind": "lesson",
+              "number": 19,
+              "title": "Concurrency tuning",
+              "topic": "Optimisation",
+              "published": false
+            },
+            {
+              "id": "m04-trade-offs-of-optimisation",
+              "kind": "lesson",
+              "number": 20,
+              "title": "Trade-offs of optimisation",
+              "topic": "Optimisation",
+              "published": false
+            },
+            {
+              "id": "m04-review",
+              "kind": "review",
+              "title": "Module 4 review",
+              "topic": "Check what you learned in Module 4",
+              "published": false
+            },
+            {
+              "id": "m04-interview",
+              "kind": "interview",
+              "title": "Module 4 interview questions",
+              "topic": "Interview questions on optimisation",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m05",
+          "number": 5,
+          "title": "Performance in teams",
+          "summary": "Budgets and regression tests, performance reviews and production profiling.",
+          "topicCount": 5,
+          "projectCount": 0,
+          "plannedLessons": 5,
+          "items": [
+            {
+              "id": "m05-overview",
+              "kind": "overview",
+              "title": "Module 5: Performance in teams",
+              "topic": "Budgets and regression tests, performance reviews and production profiling.",
+              "published": false
+            },
+            {
+              "id": "m05-budgets-and-regression-tests",
+              "kind": "lesson",
+              "number": 21,
+              "title": "Budgets and regression tests",
+              "topic": "Performance in teams",
+              "published": false
+            },
+            {
+              "id": "m05-performance-reviews",
+              "kind": "lesson",
+              "number": 22,
+              "title": "Performance reviews",
+              "topic": "Performance in teams",
+              "published": false
+            },
+            {
+              "id": "m05-production-profiling",
+              "kind": "lesson",
+              "number": 23,
+              "title": "Production profiling",
+              "topic": "Performance in teams",
+              "published": false
+            },
+            {
+              "id": "m05-communicating-results",
+              "kind": "lesson",
+              "number": 24,
+              "title": "Communicating results",
+              "topic": "Performance in teams",
+              "published": false
+            },
+            {
+              "id": "m05-cost-performance-trade-offs",
+              "kind": "lesson",
+              "number": 25,
+              "title": "Cost-performance trade-offs",
+              "topic": "Performance in teams",
+              "published": false
+            },
+            {
+              "id": "m05-review",
+              "kind": "review",
+              "title": "Module 5 review",
+              "topic": "Check what you learned in Module 5",
+              "published": false
+            },
+            {
+              "id": "m05-interview",
+              "kind": "interview",
+              "title": "Module 5 interview questions",
+              "topic": "Interview questions on performance in teams",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m06",
+          "number": 6,
+          "title": "Advanced projects",
+          "summary": "Projects that use what this level taught, small to demanding.",
+          "topicCount": 0,
+          "projectCount": 1,
+          "plannedLessons": 0,
+          "items": [
+            {
+              "id": "m06-overview",
+              "kind": "overview",
+              "title": "Module 6: Advanced projects",
+              "topic": "Projects that use what this level taught, small to demanding.",
+              "published": false
+            },
+            {
+              "id": "m06-capstone-diagnose-and-fix-performance-pr",
+              "kind": "project",
+              "number": 26,
+              "title": "Capstone: diagnose and fix performance problems in a sample service with evidence",
+              "topic": "diagnose and fix performance problems in a sample service with evidence",
+              "published": false
+            },
+            {
+              "id": "m06-review",
+              "kind": "review",
+              "title": "Module 6 review",
+              "topic": "Check what you learned in Module 6",
+              "published": false
+            },
+            {
+              "id": "m06-interview",
+              "kind": "interview",
+              "title": "Module 6 interview questions",
+              "topic": "Interview questions on advanced projects",
+              "published": false
+            }
+          ],
+          "projects": [
+            "Capstone: diagnose and fix performance problems in a sample service with evidence"
+          ]
+        }
+      ]
+    }
+  ],
+  "capstone": [
+    "diagnose and fix performance problems in a sample service with evidence"
+  ]
+}

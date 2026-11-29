@@ -1,0 +1,502 @@
+{
+  "start": {
+    "id": "start",
+    "title": "Start here",
+    "items": [
+      {
+        "id": "setup",
+        "kind": "setup",
+        "number": 0,
+        "title": "Before you start: prerequisites and tools",
+        "topic": "What you need, and how the course is organised",
+        "published": false
+      }
+    ]
+  },
+  "levels": [
+    {
+      "id": "beginner",
+      "name": "Level 1: Beginner",
+      "short": "Beginner",
+      "objective": "Build a first Flask application.",
+      "completion": [
+        "Define routes and views",
+        "Render templates",
+        "Handle forms and sessions"
+      ],
+      "modules": [
+        {
+          "id": "m01",
+          "number": 1,
+          "title": "Getting started",
+          "summary": "What Flask is, routes and views and templates with Jinja.",
+          "topicCount": 5,
+          "projectCount": 0,
+          "plannedLessons": 5,
+          "items": [
+            {
+              "id": "m01-overview",
+              "kind": "overview",
+              "title": "Module 1: Getting started",
+              "topic": "What Flask is, routes and views and templates with Jinja.",
+              "published": false
+            },
+            {
+              "id": "m01-what-flask-is",
+              "kind": "lesson",
+              "number": 1,
+              "title": "What Flask is",
+              "topic": "Getting started",
+              "published": false
+            },
+            {
+              "id": "m01-routes-and-views",
+              "kind": "lesson",
+              "number": 2,
+              "title": "Routes and views",
+              "topic": "Getting started",
+              "published": false
+            },
+            {
+              "id": "m01-templates-with-jinja",
+              "kind": "lesson",
+              "number": 3,
+              "title": "Templates with Jinja",
+              "topic": "Getting started",
+              "published": false
+            },
+            {
+              "id": "m01-static-files",
+              "kind": "lesson",
+              "number": 4,
+              "title": "Static files",
+              "topic": "Getting started",
+              "published": false
+            },
+            {
+              "id": "m01-configuration",
+              "kind": "lesson",
+              "number": 5,
+              "title": "Configuration",
+              "topic": "Getting started",
+              "published": false
+            },
+            {
+              "id": "m01-review",
+              "kind": "review",
+              "title": "Module 1 review",
+              "topic": "Check what you learned in Module 1",
+              "published": false
+            },
+            {
+              "id": "m01-interview",
+              "kind": "interview",
+              "title": "Module 1 interview questions",
+              "topic": "Interview questions on getting started",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m02",
+          "number": 2,
+          "title": "Forms and data",
+          "summary": "Handling forms, validation and sQLAlchemy and migrations.",
+          "topicCount": 5,
+          "projectCount": 0,
+          "plannedLessons": 5,
+          "items": [
+            {
+              "id": "m02-overview",
+              "kind": "overview",
+              "title": "Module 2: Forms and data",
+              "topic": "Handling forms, validation and sQLAlchemy and migrations.",
+              "published": false
+            },
+            {
+              "id": "m02-handling-forms",
+              "kind": "lesson",
+              "number": 6,
+              "title": "Handling forms",
+              "topic": "Forms and data",
+              "published": false
+            },
+            {
+              "id": "m02-validation",
+              "kind": "lesson",
+              "number": 7,
+              "title": "Validation",
+              "topic": "Forms and data",
+              "published": false
+            },
+            {
+              "id": "m02-sqlalchemy-and-migrations",
+              "kind": "lesson",
+              "number": 8,
+              "title": "SQLAlchemy and migrations",
+              "topic": "Forms and data",
+              "published": false
+            },
+            {
+              "id": "m02-sessions-and-flash-messages",
+              "kind": "lesson",
+              "number": 9,
+              "title": "Sessions and flash messages",
+              "topic": "Forms and data",
+              "published": false
+            },
+            {
+              "id": "m02-blueprints",
+              "kind": "lesson",
+              "number": 10,
+              "title": "Blueprints",
+              "topic": "Forms and data",
+              "published": false
+            },
+            {
+              "id": "m02-review",
+              "kind": "review",
+              "title": "Module 2 review",
+              "topic": "Check what you learned in Module 2",
+              "published": false
+            },
+            {
+              "id": "m02-interview",
+              "kind": "interview",
+              "title": "Module 2 interview questions",
+              "topic": "Interview questions on forms and data",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m03",
+          "number": 3,
+          "title": "Beginner projects",
+          "summary": "Projects that use what this level taught, small to demanding.",
+          "topicCount": 0,
+          "projectCount": 2,
+          "plannedLessons": 0,
+          "items": [
+            {
+              "id": "m03-overview",
+              "kind": "overview",
+              "title": "Module 3: Beginner projects",
+              "topic": "Projects that use what this level taught, small to demanding.",
+              "published": false
+            },
+            {
+              "id": "m03-guestbook",
+              "kind": "project",
+              "number": 26,
+              "title": "Project: Guestbook",
+              "topic": "Guestbook",
+              "published": false
+            },
+            {
+              "id": "m03-link-shortener",
+              "kind": "project",
+              "number": 27,
+              "title": "Project: Link shortener",
+              "topic": "Link shortener",
+              "published": false
+            },
+            {
+              "id": "m03-review",
+              "kind": "review",
+              "title": "Module 3 review",
+              "topic": "Check what you learned in Module 3",
+              "published": false
+            },
+            {
+              "id": "m03-interview",
+              "kind": "interview",
+              "title": "Module 3 interview questions",
+              "topic": "Interview questions on beginner projects",
+              "published": false
+            }
+          ],
+          "projects": [
+            "Guestbook",
+            "Link shortener"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "intermediate",
+      "name": "Level 2: Intermediate",
+      "short": "Intermediate",
+      "objective": "Structure, secure and test Flask applications.",
+      "completion": [
+        "Use the application factory pattern",
+        "Add authentication and APIs",
+        "Test and deploy"
+      ],
+      "modules": [
+        {
+          "id": "m04",
+          "number": 4,
+          "title": "Application structure",
+          "summary": "Application factory, blueprints and structure and extensions.",
+          "topicCount": 5,
+          "projectCount": 0,
+          "plannedLessons": 5,
+          "items": [
+            {
+              "id": "m04-overview",
+              "kind": "overview",
+              "title": "Module 4: Application structure",
+              "topic": "Application factory, blueprints and structure and extensions.",
+              "published": false
+            },
+            {
+              "id": "m04-application-factory",
+              "kind": "lesson",
+              "number": 11,
+              "title": "Application factory",
+              "topic": "Application structure",
+              "published": false
+            },
+            {
+              "id": "m04-blueprints-and-structure",
+              "kind": "lesson",
+              "number": 12,
+              "title": "Blueprints and structure",
+              "topic": "Application structure",
+              "published": false
+            },
+            {
+              "id": "m04-extensions",
+              "kind": "lesson",
+              "number": 13,
+              "title": "Extensions",
+              "topic": "Application structure",
+              "published": false
+            },
+            {
+              "id": "m04-configuration-per-environment",
+              "kind": "lesson",
+              "number": 14,
+              "title": "Configuration per environment",
+              "topic": "Application structure",
+              "published": false
+            },
+            {
+              "id": "m04-error-handling",
+              "kind": "lesson",
+              "number": 15,
+              "title": "Error handling",
+              "topic": "Application structure",
+              "published": false
+            },
+            {
+              "id": "m04-review",
+              "kind": "review",
+              "title": "Module 4 review",
+              "topic": "Check what you learned in Module 4",
+              "published": false
+            },
+            {
+              "id": "m04-interview",
+              "kind": "interview",
+              "title": "Module 4 interview questions",
+              "topic": "Interview questions on application structure",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m05",
+          "number": 5,
+          "title": "APIs and security",
+          "summary": "Building JSON APIs, authentication and cSRF and security headers.",
+          "topicCount": 5,
+          "projectCount": 0,
+          "plannedLessons": 5,
+          "items": [
+            {
+              "id": "m05-overview",
+              "kind": "overview",
+              "title": "Module 5: APIs and security",
+              "topic": "Building JSON APIs, authentication and cSRF and security headers.",
+              "published": false
+            },
+            {
+              "id": "m05-building-json-apis",
+              "kind": "lesson",
+              "number": 16,
+              "title": "Building JSON APIs",
+              "topic": "APIs and security",
+              "published": false
+            },
+            {
+              "id": "m05-authentication",
+              "kind": "lesson",
+              "number": 17,
+              "title": "Authentication",
+              "topic": "APIs and security",
+              "published": false
+            },
+            {
+              "id": "m05-csrf-and-security-headers",
+              "kind": "lesson",
+              "number": 18,
+              "title": "CSRF and security headers",
+              "topic": "APIs and security",
+              "published": false
+            },
+            {
+              "id": "m05-rate-limiting",
+              "kind": "lesson",
+              "number": 19,
+              "title": "Rate limiting",
+              "topic": "APIs and security",
+              "published": false
+            },
+            {
+              "id": "m05-input-validation",
+              "kind": "lesson",
+              "number": 20,
+              "title": "Input validation",
+              "topic": "APIs and security",
+              "published": false
+            },
+            {
+              "id": "m05-review",
+              "kind": "review",
+              "title": "Module 5 review",
+              "topic": "Check what you learned in Module 5",
+              "published": false
+            },
+            {
+              "id": "m05-interview",
+              "kind": "interview",
+              "title": "Module 5 interview questions",
+              "topic": "Interview questions on apis and security",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m06",
+          "number": 6,
+          "title": "Testing and deployment",
+          "summary": "Testing with pytest, logging and gunicorn and a web server.",
+          "topicCount": 5,
+          "projectCount": 0,
+          "plannedLessons": 5,
+          "items": [
+            {
+              "id": "m06-overview",
+              "kind": "overview",
+              "title": "Module 6: Testing and deployment",
+              "topic": "Testing with pytest, logging and gunicorn and a web server.",
+              "published": false
+            },
+            {
+              "id": "m06-testing-with-pytest",
+              "kind": "lesson",
+              "number": 21,
+              "title": "Testing with pytest",
+              "topic": "Testing and deployment",
+              "published": false
+            },
+            {
+              "id": "m06-logging",
+              "kind": "lesson",
+              "number": 22,
+              "title": "Logging",
+              "topic": "Testing and deployment",
+              "published": false
+            },
+            {
+              "id": "m06-gunicorn-and-a-web-server",
+              "kind": "lesson",
+              "number": 23,
+              "title": "Gunicorn and a web server",
+              "topic": "Testing and deployment",
+              "published": false
+            },
+            {
+              "id": "m06-containers",
+              "kind": "lesson",
+              "number": 24,
+              "title": "Containers",
+              "topic": "Testing and deployment",
+              "published": false
+            },
+            {
+              "id": "m06-background-tasks",
+              "kind": "lesson",
+              "number": 25,
+              "title": "Background tasks",
+              "topic": "Testing and deployment",
+              "published": false
+            },
+            {
+              "id": "m06-review",
+              "kind": "review",
+              "title": "Module 6 review",
+              "topic": "Check what you learned in Module 6",
+              "published": false
+            },
+            {
+              "id": "m06-interview",
+              "kind": "interview",
+              "title": "Module 6 interview questions",
+              "topic": "Interview questions on testing and deployment",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m07",
+          "number": 7,
+          "title": "Intermediate projects",
+          "summary": "Projects that use what this level taught, small to demanding.",
+          "topicCount": 0,
+          "projectCount": 1,
+          "plannedLessons": 0,
+          "items": [
+            {
+              "id": "m07-overview",
+              "kind": "overview",
+              "title": "Module 7: Intermediate projects",
+              "topic": "Projects that use what this level taught, small to demanding.",
+              "published": false
+            },
+            {
+              "id": "m07-capstone-a-deployed-flask-application-wi",
+              "kind": "project",
+              "number": 28,
+              "title": "Capstone: a deployed Flask application with tests",
+              "topic": "a deployed Flask application with tests",
+              "published": false
+            },
+            {
+              "id": "m07-review",
+              "kind": "review",
+              "title": "Module 7 review",
+              "topic": "Check what you learned in Module 7",
+              "published": false
+            },
+            {
+              "id": "m07-interview",
+              "kind": "interview",
+              "title": "Module 7 interview questions",
+              "topic": "Interview questions on intermediate projects",
+              "published": false
+            }
+          ],
+          "projects": [
+            "Capstone: a deployed Flask application with tests"
+          ]
+        }
+      ]
+    }
+  ],
+  "capstone": [
+    "a deployed Flask application with tests"
+  ]
+}

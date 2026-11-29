@@ -1,0 +1,293 @@
+{
+  "start": {
+    "id": "start",
+    "title": "Start here",
+    "items": [
+      {
+        "id": "setup",
+        "kind": "setup",
+        "number": 0,
+        "title": "Before you start: prerequisites and tools",
+        "topic": "What you need, and how the course is organised",
+        "published": false
+      }
+    ]
+  },
+  "levels": [
+    {
+      "id": "advanced",
+      "name": "Level 1: Advanced",
+      "short": "Advanced",
+      "objective": "Design agent systems with clear boundaries.",
+      "completion": [
+        "Choose an autonomy level and justify it",
+        "Design orchestration, state and tools",
+        "Contain agent failures"
+      ],
+      "modules": [
+        {
+          "id": "m01",
+          "number": 1,
+          "title": "Agent architecture",
+          "summary": "Agents, workflows and tools, autonomy levels and reference architectures.",
+          "topicCount": 5,
+          "projectCount": 0,
+          "plannedLessons": 5,
+          "items": [
+            {
+              "id": "m01-overview",
+              "kind": "overview",
+              "title": "Module 1: Agent architecture",
+              "topic": "Agents, workflows and tools, autonomy levels and reference architectures.",
+              "published": false
+            },
+            {
+              "id": "m01-agents-workflows-and-tools",
+              "kind": "lesson",
+              "number": 1,
+              "title": "Agents, workflows and tools",
+              "topic": "Agent architecture",
+              "published": false
+            },
+            {
+              "id": "m01-autonomy-levels",
+              "kind": "lesson",
+              "number": 2,
+              "title": "Autonomy levels",
+              "topic": "Agent architecture",
+              "published": false
+            },
+            {
+              "id": "m01-reference-architectures",
+              "kind": "lesson",
+              "number": 3,
+              "title": "Reference architectures",
+              "topic": "Agent architecture",
+              "published": false
+            },
+            {
+              "id": "m01-state-and-memory",
+              "kind": "lesson",
+              "number": 4,
+              "title": "State and memory",
+              "topic": "Agent architecture",
+              "published": false
+            },
+            {
+              "id": "m01-human-oversight",
+              "kind": "lesson",
+              "number": 5,
+              "title": "Human oversight",
+              "topic": "Agent architecture",
+              "published": false
+            },
+            {
+              "id": "m01-review",
+              "kind": "review",
+              "title": "Module 1 review",
+              "topic": "Check what you learned in Module 1",
+              "published": false
+            },
+            {
+              "id": "m01-interview",
+              "kind": "interview",
+              "title": "Module 1 interview questions",
+              "topic": "Interview questions on agent architecture",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m02",
+          "number": 2,
+          "title": "Orchestration",
+          "summary": "Single-agent and multi-agent topologies, planning and delegation and tool layers and protocols.",
+          "topicCount": 5,
+          "projectCount": 0,
+          "plannedLessons": 5,
+          "items": [
+            {
+              "id": "m02-overview",
+              "kind": "overview",
+              "title": "Module 2: Orchestration",
+              "topic": "Single-agent and multi-agent topologies, planning and delegation and tool layers and protocols.",
+              "published": false
+            },
+            {
+              "id": "m02-single-agent-and-multi-agent-topologies",
+              "kind": "lesson",
+              "number": 6,
+              "title": "Single-agent and multi-agent topologies",
+              "topic": "Orchestration",
+              "published": false
+            },
+            {
+              "id": "m02-planning-and-delegation",
+              "kind": "lesson",
+              "number": 7,
+              "title": "Planning and delegation",
+              "topic": "Orchestration",
+              "published": false
+            },
+            {
+              "id": "m02-tool-layers-and-protocols",
+              "kind": "lesson",
+              "number": 8,
+              "title": "Tool layers and protocols",
+              "topic": "Orchestration",
+              "published": false
+            },
+            {
+              "id": "m02-event-driven-agents",
+              "kind": "lesson",
+              "number": 9,
+              "title": "Event-driven agents",
+              "topic": "Orchestration",
+              "published": false
+            },
+            {
+              "id": "m02-cost-control",
+              "kind": "lesson",
+              "number": 10,
+              "title": "Cost control",
+              "topic": "Orchestration",
+              "published": false
+            },
+            {
+              "id": "m02-review",
+              "kind": "review",
+              "title": "Module 2 review",
+              "topic": "Check what you learned in Module 2",
+              "published": false
+            },
+            {
+              "id": "m02-interview",
+              "kind": "interview",
+              "title": "Module 2 interview questions",
+              "topic": "Interview questions on orchestration",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m03",
+          "number": 3,
+          "title": "Safety and reliability",
+          "summary": "Failure containment, permissions and sandboxes and evaluation gates.",
+          "topicCount": 5,
+          "projectCount": 0,
+          "plannedLessons": 5,
+          "items": [
+            {
+              "id": "m03-overview",
+              "kind": "overview",
+              "title": "Module 3: Safety and reliability",
+              "topic": "Failure containment, permissions and sandboxes and evaluation gates.",
+              "published": false
+            },
+            {
+              "id": "m03-failure-containment",
+              "kind": "lesson",
+              "number": 11,
+              "title": "Failure containment",
+              "topic": "Safety and reliability",
+              "published": false
+            },
+            {
+              "id": "m03-permissions-and-sandboxes",
+              "kind": "lesson",
+              "number": 12,
+              "title": "Permissions and sandboxes",
+              "topic": "Safety and reliability",
+              "published": false
+            },
+            {
+              "id": "m03-evaluation-gates",
+              "kind": "lesson",
+              "number": 13,
+              "title": "Evaluation gates",
+              "topic": "Safety and reliability",
+              "published": false
+            },
+            {
+              "id": "m03-observability",
+              "kind": "lesson",
+              "number": 14,
+              "title": "Observability",
+              "topic": "Safety and reliability",
+              "published": false
+            },
+            {
+              "id": "m03-incident-response",
+              "kind": "lesson",
+              "number": 15,
+              "title": "Incident response",
+              "topic": "Safety and reliability",
+              "published": false
+            },
+            {
+              "id": "m03-review",
+              "kind": "review",
+              "title": "Module 3 review",
+              "topic": "Check what you learned in Module 3",
+              "published": false
+            },
+            {
+              "id": "m03-interview",
+              "kind": "interview",
+              "title": "Module 3 interview questions",
+              "topic": "Interview questions on safety and reliability",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m04",
+          "number": 4,
+          "title": "Advanced projects",
+          "summary": "Projects that use what this level taught, small to demanding.",
+          "topicCount": 0,
+          "projectCount": 1,
+          "plannedLessons": 0,
+          "items": [
+            {
+              "id": "m04-overview",
+              "kind": "overview",
+              "title": "Module 4: Advanced projects",
+              "topic": "Projects that use what this level taught, small to demanding.",
+              "published": false
+            },
+            {
+              "id": "m04-capstone-an-architecture-package-for-an",
+              "kind": "project",
+              "number": 16,
+              "title": "Capstone: an architecture package for an agentic system with a risk register",
+              "topic": "an architecture package for an agentic system with a risk register",
+              "published": false
+            },
+            {
+              "id": "m04-review",
+              "kind": "review",
+              "title": "Module 4 review",
+              "topic": "Check what you learned in Module 4",
+              "published": false
+            },
+            {
+              "id": "m04-interview",
+              "kind": "interview",
+              "title": "Module 4 interview questions",
+              "topic": "Interview questions on advanced projects",
+              "published": false
+            }
+          ],
+          "projects": [
+            "Capstone: an architecture package for an agentic system with a risk register"
+          ]
+        }
+      ]
+    }
+  ],
+  "capstone": [
+    "an architecture package for an agentic system with a risk register"
+  ]
+}

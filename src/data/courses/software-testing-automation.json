@@ -1,0 +1,535 @@
+{
+  "start": {
+    "id": "start",
+    "title": "Start here",
+    "items": [
+      {
+        "id": "setup",
+        "kind": "setup",
+        "number": 0,
+        "title": "Before you start: prerequisites and tools",
+        "topic": "What you need, and how the course is organised",
+        "published": false
+      }
+    ]
+  },
+  "levels": [
+    {
+      "id": "beginner",
+      "name": "Level 1: Beginner",
+      "short": "Beginner",
+      "objective": "Learn what to test and how.",
+      "completion": [
+        "Design test cases",
+        "Write unit tests",
+        "Read test results and failures"
+      ],
+      "modules": [
+        {
+          "id": "m01",
+          "number": 1,
+          "title": "Testing basics",
+          "summary": "Why test, types of tests and the test pyramid.",
+          "topicCount": 5,
+          "projectCount": 0,
+          "plannedLessons": 5,
+          "items": [
+            {
+              "id": "m01-overview",
+              "kind": "overview",
+              "title": "Module 1: Testing basics",
+              "topic": "Why test, types of tests and the test pyramid.",
+              "published": false
+            },
+            {
+              "id": "m01-why-test",
+              "kind": "lesson",
+              "number": 1,
+              "title": "Why test",
+              "topic": "Testing basics",
+              "published": false
+            },
+            {
+              "id": "m01-types-of-tests",
+              "kind": "lesson",
+              "number": 2,
+              "title": "Types of tests",
+              "topic": "Testing basics",
+              "published": false
+            },
+            {
+              "id": "m01-the-test-pyramid",
+              "kind": "lesson",
+              "number": 3,
+              "title": "The test pyramid",
+              "topic": "Testing basics",
+              "published": false
+            },
+            {
+              "id": "m01-test-design-techniques",
+              "kind": "lesson",
+              "number": 4,
+              "title": "Test design techniques",
+              "topic": "Testing basics",
+              "published": false
+            },
+            {
+              "id": "m01-bugs-and-defect-reports",
+              "kind": "lesson",
+              "number": 5,
+              "title": "Bugs and defect reports",
+              "topic": "Testing basics",
+              "published": false
+            },
+            {
+              "id": "m01-review",
+              "kind": "review",
+              "title": "Module 1 review",
+              "topic": "Check what you learned in Module 1",
+              "published": false
+            },
+            {
+              "id": "m01-interview",
+              "kind": "interview",
+              "title": "Module 1 interview questions",
+              "topic": "Interview questions on testing basics",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m02",
+          "number": 2,
+          "title": "Unit testing",
+          "summary": "Writing a unit test, assertions and test doubles.",
+          "topicCount": 5,
+          "projectCount": 0,
+          "plannedLessons": 5,
+          "items": [
+            {
+              "id": "m02-overview",
+              "kind": "overview",
+              "title": "Module 2: Unit testing",
+              "topic": "Writing a unit test, assertions and test doubles.",
+              "published": false
+            },
+            {
+              "id": "m02-writing-a-unit-test",
+              "kind": "lesson",
+              "number": 6,
+              "title": "Writing a unit test",
+              "topic": "Unit testing",
+              "published": false
+            },
+            {
+              "id": "m02-assertions",
+              "kind": "lesson",
+              "number": 7,
+              "title": "Assertions",
+              "topic": "Unit testing",
+              "published": false
+            },
+            {
+              "id": "m02-test-doubles",
+              "kind": "lesson",
+              "number": 8,
+              "title": "Test doubles",
+              "topic": "Unit testing",
+              "published": false
+            },
+            {
+              "id": "m02-test-structure",
+              "kind": "lesson",
+              "number": 9,
+              "title": "Test structure",
+              "topic": "Unit testing",
+              "published": false
+            },
+            {
+              "id": "m02-running-tests-in-ci",
+              "kind": "lesson",
+              "number": 10,
+              "title": "Running tests in CI",
+              "topic": "Unit testing",
+              "published": false
+            },
+            {
+              "id": "m02-review",
+              "kind": "review",
+              "title": "Module 2 review",
+              "topic": "Check what you learned in Module 2",
+              "published": false
+            },
+            {
+              "id": "m02-interview",
+              "kind": "interview",
+              "title": "Module 2 interview questions",
+              "topic": "Interview questions on unit testing",
+              "published": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "intermediate",
+      "name": "Level 2: Intermediate",
+      "short": "Intermediate",
+      "objective": "Automate tests at every level.",
+      "completion": [
+        "Write integration and API tests",
+        "Automate end-to-end tests",
+        "Manage flaky tests"
+      ],
+      "modules": [
+        {
+          "id": "m03",
+          "number": 3,
+          "title": "Integration and API testing",
+          "summary": "Integration tests, aPI testing and test data.",
+          "topicCount": 5,
+          "projectCount": 0,
+          "plannedLessons": 5,
+          "items": [
+            {
+              "id": "m03-overview",
+              "kind": "overview",
+              "title": "Module 3: Integration and API testing",
+              "topic": "Integration tests, aPI testing and test data.",
+              "published": false
+            },
+            {
+              "id": "m03-integration-tests",
+              "kind": "lesson",
+              "number": 11,
+              "title": "Integration tests",
+              "topic": "Integration and API testing",
+              "published": false
+            },
+            {
+              "id": "m03-api-testing",
+              "kind": "lesson",
+              "number": 12,
+              "title": "API testing",
+              "topic": "Integration and API testing",
+              "published": false
+            },
+            {
+              "id": "m03-test-data",
+              "kind": "lesson",
+              "number": 13,
+              "title": "Test data",
+              "topic": "Integration and API testing",
+              "published": false
+            },
+            {
+              "id": "m03-contract-testing",
+              "kind": "lesson",
+              "number": 14,
+              "title": "Contract testing",
+              "topic": "Integration and API testing",
+              "published": false
+            },
+            {
+              "id": "m03-testing-with-containers",
+              "kind": "lesson",
+              "number": 15,
+              "title": "Testing with containers",
+              "topic": "Integration and API testing",
+              "published": false
+            },
+            {
+              "id": "m03-review",
+              "kind": "review",
+              "title": "Module 3 review",
+              "topic": "Check what you learned in Module 3",
+              "published": false
+            },
+            {
+              "id": "m03-interview",
+              "kind": "interview",
+              "title": "Module 3 interview questions",
+              "topic": "Interview questions on integration and api testing",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m04",
+          "number": 4,
+          "title": "End-to-end and UI",
+          "summary": "Browser automation, page objects and visual testing.",
+          "topicCount": 5,
+          "projectCount": 0,
+          "plannedLessons": 5,
+          "items": [
+            {
+              "id": "m04-overview",
+              "kind": "overview",
+              "title": "Module 4: End-to-end and UI",
+              "topic": "Browser automation, page objects and visual testing.",
+              "published": false
+            },
+            {
+              "id": "m04-browser-automation",
+              "kind": "lesson",
+              "number": 16,
+              "title": "Browser automation",
+              "topic": "End-to-end and UI",
+              "published": false
+            },
+            {
+              "id": "m04-page-objects",
+              "kind": "lesson",
+              "number": 17,
+              "title": "Page objects",
+              "topic": "End-to-end and UI",
+              "published": false
+            },
+            {
+              "id": "m04-visual-testing",
+              "kind": "lesson",
+              "number": 18,
+              "title": "Visual testing",
+              "topic": "End-to-end and UI",
+              "published": false
+            },
+            {
+              "id": "m04-accessibility-testing",
+              "kind": "lesson",
+              "number": 19,
+              "title": "Accessibility testing",
+              "topic": "End-to-end and UI",
+              "published": false
+            },
+            {
+              "id": "m04-flaky-tests",
+              "kind": "lesson",
+              "number": 20,
+              "title": "Flaky tests",
+              "topic": "End-to-end and UI",
+              "published": false
+            },
+            {
+              "id": "m04-review",
+              "kind": "review",
+              "title": "Module 4 review",
+              "topic": "Check what you learned in Module 4",
+              "published": false
+            },
+            {
+              "id": "m04-interview",
+              "kind": "interview",
+              "title": "Module 4 interview questions",
+              "topic": "Interview questions on end-to-end and ui",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m05",
+          "number": 5,
+          "title": "Test strategy",
+          "summary": "Risk-based testing, coverage and its limits and performance and security testing (idea).",
+          "topicCount": 5,
+          "projectCount": 0,
+          "plannedLessons": 5,
+          "items": [
+            {
+              "id": "m05-overview",
+              "kind": "overview",
+              "title": "Module 5: Test strategy",
+              "topic": "Risk-based testing, coverage and its limits and performance and security testing (idea).",
+              "published": false
+            },
+            {
+              "id": "m05-risk-based-testing",
+              "kind": "lesson",
+              "number": 21,
+              "title": "Risk-based testing",
+              "topic": "Test strategy",
+              "published": false
+            },
+            {
+              "id": "m05-coverage-and-its-limits",
+              "kind": "lesson",
+              "number": 22,
+              "title": "Coverage and its limits",
+              "topic": "Test strategy",
+              "published": false
+            },
+            {
+              "id": "m05-performance-and-security-testing-idea",
+              "kind": "lesson",
+              "number": 23,
+              "title": "Performance and security testing (idea)",
+              "topic": "Test strategy",
+              "published": false
+            },
+            {
+              "id": "m05-testing-in-production",
+              "kind": "lesson",
+              "number": 24,
+              "title": "Testing in production",
+              "topic": "Test strategy",
+              "published": false
+            },
+            {
+              "id": "m05-quality-metrics",
+              "kind": "lesson",
+              "number": 25,
+              "title": "Quality metrics",
+              "topic": "Test strategy",
+              "published": false
+            },
+            {
+              "id": "m05-review",
+              "kind": "review",
+              "title": "Module 5 review",
+              "topic": "Check what you learned in Module 5",
+              "published": false
+            },
+            {
+              "id": "m05-interview",
+              "kind": "interview",
+              "title": "Module 5 interview questions",
+              "topic": "Interview questions on test strategy",
+              "published": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "advanced",
+      "name": "Level 3: Advanced",
+      "short": "Advanced",
+      "objective": "Build a test strategy for a team.",
+      "completion": [
+        "Design a whole-team test strategy",
+        "Measure test effectiveness",
+        "Test distributed systems"
+      ],
+      "modules": [
+        {
+          "id": "m06",
+          "number": 6,
+          "title": "Advanced testing",
+          "summary": "Property-based testing, mutation testing and testing microservices.",
+          "topicCount": 5,
+          "projectCount": 0,
+          "plannedLessons": 5,
+          "items": [
+            {
+              "id": "m06-overview",
+              "kind": "overview",
+              "title": "Module 6: Advanced testing",
+              "topic": "Property-based testing, mutation testing and testing microservices.",
+              "published": false
+            },
+            {
+              "id": "m06-property-based-testing",
+              "kind": "lesson",
+              "number": 26,
+              "title": "Property-based testing",
+              "topic": "Advanced testing",
+              "published": false
+            },
+            {
+              "id": "m06-mutation-testing",
+              "kind": "lesson",
+              "number": 27,
+              "title": "Mutation testing",
+              "topic": "Advanced testing",
+              "published": false
+            },
+            {
+              "id": "m06-testing-microservices",
+              "kind": "lesson",
+              "number": 28,
+              "title": "Testing microservices",
+              "topic": "Advanced testing",
+              "published": false
+            },
+            {
+              "id": "m06-chaos-experiments",
+              "kind": "lesson",
+              "number": 29,
+              "title": "Chaos experiments",
+              "topic": "Advanced testing",
+              "published": false
+            },
+            {
+              "id": "m06-test-architecture",
+              "kind": "lesson",
+              "number": 30,
+              "title": "Test architecture",
+              "topic": "Advanced testing",
+              "published": false
+            },
+            {
+              "id": "m06-review",
+              "kind": "review",
+              "title": "Module 6 review",
+              "topic": "Check what you learned in Module 6",
+              "published": false
+            },
+            {
+              "id": "m06-interview",
+              "kind": "interview",
+              "title": "Module 6 interview questions",
+              "topic": "Interview questions on advanced testing",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m07",
+          "number": 7,
+          "title": "Advanced projects",
+          "summary": "Projects that use what this level taught, small to demanding.",
+          "topicCount": 0,
+          "projectCount": 1,
+          "plannedLessons": 0,
+          "items": [
+            {
+              "id": "m07-overview",
+              "kind": "overview",
+              "title": "Module 7: Advanced projects",
+              "topic": "Projects that use what this level taught, small to demanding.",
+              "published": false
+            },
+            {
+              "id": "m07-capstone-a-test-strategy-and-automation",
+              "kind": "project",
+              "number": 31,
+              "title": "Capstone: a test strategy and automation suite for a sample application",
+              "topic": "a test strategy and automation suite for a sample application",
+              "published": false
+            },
+            {
+              "id": "m07-review",
+              "kind": "review",
+              "title": "Module 7 review",
+              "topic": "Check what you learned in Module 7",
+              "published": false
+            },
+            {
+              "id": "m07-interview",
+              "kind": "interview",
+              "title": "Module 7 interview questions",
+              "topic": "Interview questions on advanced projects",
+              "published": false
+            }
+          ],
+          "projects": [
+            "Capstone: a test strategy and automation suite for a sample application"
+          ]
+        }
+      ]
+    }
+  ],
+  "capstone": [
+    "a test strategy and automation suite for a sample application"
+  ]
+}

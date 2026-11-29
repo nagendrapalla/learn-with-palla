@@ -1,6 +1,6 @@
 # Learn With Palla
 
-Learn With Palla is a React learning portal built with Vite. Lessons use short stories, practical examples, and animated walk-throughs.
+Learn With Palla is a free learning portal for software and AI, built with React and Vite. Courses cover programming, software architecture and AI engineering, with short lessons, hands-on practice and projects.
 
 ## Courses
 - **60 Days of Software Architecture** (`/software-architecture`): available now, with 38 of 60 lessons published.

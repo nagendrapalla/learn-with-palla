@@ -1,0 +1,522 @@
+{
+  "start": {
+    "id": "start",
+    "title": "Start here",
+    "items": [
+      {
+        "id": "setup",
+        "kind": "setup",
+        "number": 0,
+        "title": "Before you start: prerequisites and tools",
+        "topic": "What you need, and how the course is organised",
+        "published": false
+      }
+    ]
+  },
+  "levels": [
+    {
+      "id": "intermediate",
+      "name": "Level 1: Intermediate",
+      "short": "Intermediate",
+      "objective": "Use the ADD method to design from drivers.",
+      "completion": [
+        "Capture architectural drivers and quality attribute scenarios",
+        "Choose tactics and patterns that satisfy them",
+        "Run design iterations and record results"
+      ],
+      "modules": [
+        {
+          "id": "m01",
+          "number": 1,
+          "title": "Architectural drivers",
+          "summary": "Functional requirements and constraints, quality attributes and quality attribute scenarios.",
+          "topicCount": 5,
+          "projectCount": 0,
+          "plannedLessons": 5,
+          "items": [
+            {
+              "id": "m01-overview",
+              "kind": "overview",
+              "title": "Module 1: Architectural drivers",
+              "topic": "Functional requirements and constraints, quality attributes and quality attribute scenarios.",
+              "published": false
+            },
+            {
+              "id": "m01-functional-requirements-and-constraints",
+              "kind": "lesson",
+              "number": 1,
+              "title": "Functional requirements and constraints",
+              "topic": "Architectural drivers",
+              "published": false
+            },
+            {
+              "id": "m01-quality-attributes",
+              "kind": "lesson",
+              "number": 2,
+              "title": "Quality attributes",
+              "topic": "Architectural drivers",
+              "published": false
+            },
+            {
+              "id": "m01-quality-attribute-scenarios",
+              "kind": "lesson",
+              "number": 3,
+              "title": "Quality attribute scenarios",
+              "topic": "Architectural drivers",
+              "published": false
+            },
+            {
+              "id": "m01-prioritising-drivers",
+              "kind": "lesson",
+              "number": 4,
+              "title": "Prioritising drivers",
+              "topic": "Architectural drivers",
+              "published": false
+            },
+            {
+              "id": "m01-concerns-and-risks",
+              "kind": "lesson",
+              "number": 5,
+              "title": "Concerns and risks",
+              "topic": "Architectural drivers",
+              "published": false
+            },
+            {
+              "id": "m01-review",
+              "kind": "review",
+              "title": "Module 1 review",
+              "topic": "Check what you learned in Module 1",
+              "published": false
+            },
+            {
+              "id": "m01-interview",
+              "kind": "interview",
+              "title": "Module 1 interview questions",
+              "topic": "Interview questions on architectural drivers",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m02",
+          "number": 2,
+          "title": "The ADD method",
+          "summary": "Overview of ADD, choosing what to design next and selecting design concepts.",
+          "topicCount": 5,
+          "projectCount": 0,
+          "plannedLessons": 5,
+          "items": [
+            {
+              "id": "m02-overview",
+              "kind": "overview",
+              "title": "Module 2: The ADD method",
+              "topic": "Overview of ADD, choosing what to design next and selecting design concepts.",
+              "published": false
+            },
+            {
+              "id": "m02-overview-of-add",
+              "kind": "lesson",
+              "number": 6,
+              "title": "Overview of ADD",
+              "topic": "The ADD method",
+              "published": false
+            },
+            {
+              "id": "m02-choosing-what-to-design-next",
+              "kind": "lesson",
+              "number": 7,
+              "title": "Choosing what to design next",
+              "topic": "The ADD method",
+              "published": false
+            },
+            {
+              "id": "m02-selecting-design-concepts",
+              "kind": "lesson",
+              "number": 8,
+              "title": "Selecting design concepts",
+              "topic": "The ADD method",
+              "published": false
+            },
+            {
+              "id": "m02-instantiating-elements",
+              "kind": "lesson",
+              "number": 9,
+              "title": "Instantiating elements",
+              "topic": "The ADD method",
+              "published": false
+            },
+            {
+              "id": "m02-defining-interfaces",
+              "kind": "lesson",
+              "number": 10,
+              "title": "Defining interfaces",
+              "topic": "The ADD method",
+              "published": false
+            },
+            {
+              "id": "m02-review",
+              "kind": "review",
+              "title": "Module 2 review",
+              "topic": "Check what you learned in Module 2",
+              "published": false
+            },
+            {
+              "id": "m02-interview",
+              "kind": "interview",
+              "title": "Module 2 interview questions",
+              "topic": "Interview questions on the add method",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m03",
+          "number": 3,
+          "title": "Tactics and patterns",
+          "summary": "Availability tactics, performance tactics and security tactics.",
+          "topicCount": 5,
+          "projectCount": 0,
+          "plannedLessons": 5,
+          "items": [
+            {
+              "id": "m03-overview",
+              "kind": "overview",
+              "title": "Module 3: Tactics and patterns",
+              "topic": "Availability tactics, performance tactics and security tactics.",
+              "published": false
+            },
+            {
+              "id": "m03-availability-tactics",
+              "kind": "lesson",
+              "number": 11,
+              "title": "Availability tactics",
+              "topic": "Tactics and patterns",
+              "published": false
+            },
+            {
+              "id": "m03-performance-tactics",
+              "kind": "lesson",
+              "number": 12,
+              "title": "Performance tactics",
+              "topic": "Tactics and patterns",
+              "published": false
+            },
+            {
+              "id": "m03-security-tactics",
+              "kind": "lesson",
+              "number": 13,
+              "title": "Security tactics",
+              "topic": "Tactics and patterns",
+              "published": false
+            },
+            {
+              "id": "m03-modifiability-tactics",
+              "kind": "lesson",
+              "number": 14,
+              "title": "Modifiability tactics",
+              "topic": "Tactics and patterns",
+              "published": false
+            },
+            {
+              "id": "m03-testability-and-usability-tactics",
+              "kind": "lesson",
+              "number": 15,
+              "title": "Testability and usability tactics",
+              "topic": "Tactics and patterns",
+              "published": false
+            },
+            {
+              "id": "m03-review",
+              "kind": "review",
+              "title": "Module 3 review",
+              "topic": "Check what you learned in Module 3",
+              "published": false
+            },
+            {
+              "id": "m03-interview",
+              "kind": "interview",
+              "title": "Module 3 interview questions",
+              "topic": "Interview questions on tactics and patterns",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m04",
+          "number": 4,
+          "title": "Iterating and evaluating",
+          "summary": "Design iterations, sketching views and analysing the design.",
+          "topicCount": 5,
+          "projectCount": 0,
+          "plannedLessons": 5,
+          "items": [
+            {
+              "id": "m04-overview",
+              "kind": "overview",
+              "title": "Module 4: Iterating and evaluating",
+              "topic": "Design iterations, sketching views and analysing the design.",
+              "published": false
+            },
+            {
+              "id": "m04-design-iterations",
+              "kind": "lesson",
+              "number": 16,
+              "title": "Design iterations",
+              "topic": "Iterating and evaluating",
+              "published": false
+            },
+            {
+              "id": "m04-sketching-views",
+              "kind": "lesson",
+              "number": 17,
+              "title": "Sketching views",
+              "topic": "Iterating and evaluating",
+              "published": false
+            },
+            {
+              "id": "m04-analysing-the-design",
+              "kind": "lesson",
+              "number": 18,
+              "title": "Analysing the design",
+              "topic": "Iterating and evaluating",
+              "published": false
+            },
+            {
+              "id": "m04-recording-decisions",
+              "kind": "lesson",
+              "number": 19,
+              "title": "Recording decisions",
+              "topic": "Iterating and evaluating",
+              "published": false
+            },
+            {
+              "id": "m04-moving-to-the-next-iteration",
+              "kind": "lesson",
+              "number": 20,
+              "title": "Moving to the next iteration",
+              "topic": "Iterating and evaluating",
+              "published": false
+            },
+            {
+              "id": "m04-review",
+              "kind": "review",
+              "title": "Module 4 review",
+              "topic": "Check what you learned in Module 4",
+              "published": false
+            },
+            {
+              "id": "m04-interview",
+              "kind": "interview",
+              "title": "Module 4 interview questions",
+              "topic": "Interview questions on iterating and evaluating",
+              "published": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "advanced",
+      "name": "Level 2: Advanced",
+      "short": "Advanced",
+      "objective": "Apply ADD to a large system.",
+      "completion": [
+        "Run ADD with a team",
+        "Evaluate a design with scenarios",
+        "Evolve a design as drivers change"
+      ],
+      "modules": [
+        {
+          "id": "m05",
+          "number": 5,
+          "title": "ADD in practice",
+          "summary": "Workshops and facilitation, working with stakeholders and aDD in agile teams.",
+          "topicCount": 5,
+          "projectCount": 0,
+          "plannedLessons": 5,
+          "items": [
+            {
+              "id": "m05-overview",
+              "kind": "overview",
+              "title": "Module 5: ADD in practice",
+              "topic": "Workshops and facilitation, working with stakeholders and aDD in agile teams.",
+              "published": false
+            },
+            {
+              "id": "m05-workshops-and-facilitation",
+              "kind": "lesson",
+              "number": 21,
+              "title": "Workshops and facilitation",
+              "topic": "ADD in practice",
+              "published": false
+            },
+            {
+              "id": "m05-working-with-stakeholders",
+              "kind": "lesson",
+              "number": 22,
+              "title": "Working with stakeholders",
+              "topic": "ADD in practice",
+              "published": false
+            },
+            {
+              "id": "m05-add-in-agile-teams",
+              "kind": "lesson",
+              "number": 23,
+              "title": "ADD in agile teams",
+              "topic": "ADD in practice",
+              "published": false
+            },
+            {
+              "id": "m05-tooling",
+              "kind": "lesson",
+              "number": 24,
+              "title": "Tooling",
+              "topic": "ADD in practice",
+              "published": false
+            },
+            {
+              "id": "m05-common-mistakes",
+              "kind": "lesson",
+              "number": 25,
+              "title": "Common mistakes",
+              "topic": "ADD in practice",
+              "published": false
+            },
+            {
+              "id": "m05-review",
+              "kind": "review",
+              "title": "Module 5 review",
+              "topic": "Check what you learned in Module 5",
+              "published": false
+            },
+            {
+              "id": "m05-interview",
+              "kind": "interview",
+              "title": "Module 5 interview questions",
+              "topic": "Interview questions on add in practice",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m06",
+          "number": 6,
+          "title": "Evaluation",
+          "summary": "Scenario-based evaluation, prototypes and spikes and risks and trade-offs.",
+          "topicCount": 5,
+          "projectCount": 0,
+          "plannedLessons": 5,
+          "items": [
+            {
+              "id": "m06-overview",
+              "kind": "overview",
+              "title": "Module 6: Evaluation",
+              "topic": "Scenario-based evaluation, prototypes and spikes and risks and trade-offs.",
+              "published": false
+            },
+            {
+              "id": "m06-scenario-based-evaluation",
+              "kind": "lesson",
+              "number": 26,
+              "title": "Scenario-based evaluation",
+              "topic": "Evaluation",
+              "published": false
+            },
+            {
+              "id": "m06-prototypes-and-spikes",
+              "kind": "lesson",
+              "number": 27,
+              "title": "Prototypes and spikes",
+              "topic": "Evaluation",
+              "published": false
+            },
+            {
+              "id": "m06-risks-and-trade-offs",
+              "kind": "lesson",
+              "number": 28,
+              "title": "Risks and trade-offs",
+              "topic": "Evaluation",
+              "published": false
+            },
+            {
+              "id": "m06-fitness-functions",
+              "kind": "lesson",
+              "number": 29,
+              "title": "Fitness functions",
+              "topic": "Evaluation",
+              "published": false
+            },
+            {
+              "id": "m06-presenting-results",
+              "kind": "lesson",
+              "number": 30,
+              "title": "Presenting results",
+              "topic": "Evaluation",
+              "published": false
+            },
+            {
+              "id": "m06-review",
+              "kind": "review",
+              "title": "Module 6 review",
+              "topic": "Check what you learned in Module 6",
+              "published": false
+            },
+            {
+              "id": "m06-interview",
+              "kind": "interview",
+              "title": "Module 6 interview questions",
+              "topic": "Interview questions on evaluation",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m07",
+          "number": 7,
+          "title": "Advanced projects",
+          "summary": "Projects that use what this level taught, small to demanding.",
+          "topicCount": 0,
+          "projectCount": 1,
+          "plannedLessons": 0,
+          "items": [
+            {
+              "id": "m07-overview",
+              "kind": "overview",
+              "title": "Module 7: Advanced projects",
+              "topic": "Projects that use what this level taught, small to demanding.",
+              "published": false
+            },
+            {
+              "id": "m07-capstone-an-add-design-of-a-system-with",
+              "kind": "project",
+              "number": 31,
+              "title": "Capstone: an ADD design of a system with documented iterations",
+              "topic": "an ADD design of a system with documented iterations",
+              "published": false
+            },
+            {
+              "id": "m07-review",
+              "kind": "review",
+              "title": "Module 7 review",
+              "topic": "Check what you learned in Module 7",
+              "published": false
+            },
+            {
+              "id": "m07-interview",
+              "kind": "interview",
+              "title": "Module 7 interview questions",
+              "topic": "Interview questions on advanced projects",
+              "published": false
+            }
+          ],
+          "projects": [
+            "Capstone: an ADD design of a system with documented iterations"
+          ]
+        }
+      ]
+    }
+  ],
+  "capstone": [
+    "an ADD design of a system with documented iterations"
+  ]
+}

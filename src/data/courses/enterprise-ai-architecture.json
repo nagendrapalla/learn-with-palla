@@ -1,0 +1,365 @@
+{
+  "start": {
+    "id": "start",
+    "title": "Start here",
+    "items": [
+      {
+        "id": "setup",
+        "kind": "setup",
+        "number": 0,
+        "title": "Before you start: prerequisites and tools",
+        "topic": "What you need, and how the course is organised",
+        "published": false
+      }
+    ]
+  },
+  "levels": [
+    {
+      "id": "advanced",
+      "name": "Level 1: Advanced",
+      "short": "Advanced",
+      "objective": "Design AI platforms and integrate AI into the enterprise.",
+      "completion": [
+        "Design an enterprise AI platform",
+        "Integrate AI with existing systems",
+        "Set up governance and cost control"
+      ],
+      "modules": [
+        {
+          "id": "m01",
+          "number": 1,
+          "title": "AI in the enterprise",
+          "summary": "Strategy and use-case selection, operating models and platform versus product teams.",
+          "topicCount": 5,
+          "projectCount": 0,
+          "plannedLessons": 5,
+          "items": [
+            {
+              "id": "m01-overview",
+              "kind": "overview",
+              "title": "Module 1: AI in the enterprise",
+              "topic": "Strategy and use-case selection, operating models and platform versus product teams.",
+              "published": false
+            },
+            {
+              "id": "m01-strategy-and-use-case-selection",
+              "kind": "lesson",
+              "number": 1,
+              "title": "Strategy and use-case selection",
+              "topic": "AI in the enterprise",
+              "published": false
+            },
+            {
+              "id": "m01-operating-models",
+              "kind": "lesson",
+              "number": 2,
+              "title": "Operating models",
+              "topic": "AI in the enterprise",
+              "published": false
+            },
+            {
+              "id": "m01-platform-versus-product-teams",
+              "kind": "lesson",
+              "number": 3,
+              "title": "Platform versus product teams",
+              "topic": "AI in the enterprise",
+              "published": false
+            },
+            {
+              "id": "m01-build-buy-or-partner",
+              "kind": "lesson",
+              "number": 4,
+              "title": "Build, buy or partner",
+              "topic": "AI in the enterprise",
+              "published": false
+            },
+            {
+              "id": "m01-maturity-models",
+              "kind": "lesson",
+              "number": 5,
+              "title": "Maturity models",
+              "topic": "AI in the enterprise",
+              "published": false
+            },
+            {
+              "id": "m01-review",
+              "kind": "review",
+              "title": "Module 1 review",
+              "topic": "Check what you learned in Module 1",
+              "published": false
+            },
+            {
+              "id": "m01-interview",
+              "kind": "interview",
+              "title": "Module 1 interview questions",
+              "topic": "Interview questions on ai in the enterprise",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m02",
+          "number": 2,
+          "title": "Platforms and data",
+          "summary": "AI platform components, data foundations for AI and model and prompt registries.",
+          "topicCount": 5,
+          "projectCount": 0,
+          "plannedLessons": 5,
+          "items": [
+            {
+              "id": "m02-overview",
+              "kind": "overview",
+              "title": "Module 2: Platforms and data",
+              "topic": "AI platform components, data foundations for AI and model and prompt registries.",
+              "published": false
+            },
+            {
+              "id": "m02-ai-platform-components",
+              "kind": "lesson",
+              "number": 6,
+              "title": "AI platform components",
+              "topic": "Platforms and data",
+              "published": false
+            },
+            {
+              "id": "m02-data-foundations-for-ai",
+              "kind": "lesson",
+              "number": 7,
+              "title": "Data foundations for AI",
+              "topic": "Platforms and data",
+              "published": false
+            },
+            {
+              "id": "m02-model-and-prompt-registries",
+              "kind": "lesson",
+              "number": 8,
+              "title": "Model and prompt registries",
+              "topic": "Platforms and data",
+              "published": false
+            },
+            {
+              "id": "m02-shared-services",
+              "kind": "lesson",
+              "number": 9,
+              "title": "Shared services",
+              "topic": "Platforms and data",
+              "published": false
+            },
+            {
+              "id": "m02-multi-tenancy",
+              "kind": "lesson",
+              "number": 10,
+              "title": "Multi-tenancy",
+              "topic": "Platforms and data",
+              "published": false
+            },
+            {
+              "id": "m02-review",
+              "kind": "review",
+              "title": "Module 2 review",
+              "topic": "Check what you learned in Module 2",
+              "published": false
+            },
+            {
+              "id": "m02-interview",
+              "kind": "interview",
+              "title": "Module 2 interview questions",
+              "topic": "Interview questions on platforms and data",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m03",
+          "number": 3,
+          "title": "Integration",
+          "summary": "Integrating with ERP and CRM, aPIs and events and legacy systems.",
+          "topicCount": 5,
+          "projectCount": 0,
+          "plannedLessons": 5,
+          "items": [
+            {
+              "id": "m03-overview",
+              "kind": "overview",
+              "title": "Module 3: Integration",
+              "topic": "Integrating with ERP and CRM, aPIs and events and legacy systems.",
+              "published": false
+            },
+            {
+              "id": "m03-integrating-with-erp-and-crm",
+              "kind": "lesson",
+              "number": 11,
+              "title": "Integrating with ERP and CRM",
+              "topic": "Integration",
+              "published": false
+            },
+            {
+              "id": "m03-apis-and-events",
+              "kind": "lesson",
+              "number": 12,
+              "title": "APIs and events",
+              "topic": "Integration",
+              "published": false
+            },
+            {
+              "id": "m03-legacy-systems",
+              "kind": "lesson",
+              "number": 13,
+              "title": "Legacy systems",
+              "topic": "Integration",
+              "published": false
+            },
+            {
+              "id": "m03-identity-and-access",
+              "kind": "lesson",
+              "number": 14,
+              "title": "Identity and access",
+              "topic": "Integration",
+              "published": false
+            },
+            {
+              "id": "m03-change-management",
+              "kind": "lesson",
+              "number": 15,
+              "title": "Change management",
+              "topic": "Integration",
+              "published": false
+            },
+            {
+              "id": "m03-review",
+              "kind": "review",
+              "title": "Module 3 review",
+              "topic": "Check what you learned in Module 3",
+              "published": false
+            },
+            {
+              "id": "m03-interview",
+              "kind": "interview",
+              "title": "Module 3 interview questions",
+              "topic": "Interview questions on integration",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m04",
+          "number": 4,
+          "title": "Governance and cost",
+          "summary": "Risk tiers and approvals, policy and audit and finOps for AI.",
+          "topicCount": 5,
+          "projectCount": 0,
+          "plannedLessons": 5,
+          "items": [
+            {
+              "id": "m04-overview",
+              "kind": "overview",
+              "title": "Module 4: Governance and cost",
+              "topic": "Risk tiers and approvals, policy and audit and finOps for AI.",
+              "published": false
+            },
+            {
+              "id": "m04-risk-tiers-and-approvals",
+              "kind": "lesson",
+              "number": 16,
+              "title": "Risk tiers and approvals",
+              "topic": "Governance and cost",
+              "published": false
+            },
+            {
+              "id": "m04-policy-and-audit",
+              "kind": "lesson",
+              "number": 17,
+              "title": "Policy and audit",
+              "topic": "Governance and cost",
+              "published": false
+            },
+            {
+              "id": "m04-finops-for-ai",
+              "kind": "lesson",
+              "number": 18,
+              "title": "FinOps for AI",
+              "topic": "Governance and cost",
+              "published": false
+            },
+            {
+              "id": "m04-vendor-management",
+              "kind": "lesson",
+              "number": 19,
+              "title": "Vendor management",
+              "topic": "Governance and cost",
+              "published": false
+            },
+            {
+              "id": "m04-measuring-value",
+              "kind": "lesson",
+              "number": 20,
+              "title": "Measuring value",
+              "topic": "Governance and cost",
+              "published": false
+            },
+            {
+              "id": "m04-review",
+              "kind": "review",
+              "title": "Module 4 review",
+              "topic": "Check what you learned in Module 4",
+              "published": false
+            },
+            {
+              "id": "m04-interview",
+              "kind": "interview",
+              "title": "Module 4 interview questions",
+              "topic": "Interview questions on governance and cost",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m05",
+          "number": 5,
+          "title": "Advanced projects",
+          "summary": "Projects that use what this level taught, small to demanding.",
+          "topicCount": 0,
+          "projectCount": 1,
+          "plannedLessons": 0,
+          "items": [
+            {
+              "id": "m05-overview",
+              "kind": "overview",
+              "title": "Module 5: Advanced projects",
+              "topic": "Projects that use what this level taught, small to demanding.",
+              "published": false
+            },
+            {
+              "id": "m05-capstone-an-enterprise-ai-blueprint-with",
+              "kind": "project",
+              "number": 21,
+              "title": "Capstone: an enterprise AI blueprint with a governance model",
+              "topic": "an enterprise AI blueprint with a governance model",
+              "published": false
+            },
+            {
+              "id": "m05-review",
+              "kind": "review",
+              "title": "Module 5 review",
+              "topic": "Check what you learned in Module 5",
+              "published": false
+            },
+            {
+              "id": "m05-interview",
+              "kind": "interview",
+              "title": "Module 5 interview questions",
+              "topic": "Interview questions on advanced projects",
+              "published": false
+            }
+          ],
+          "projects": [
+            "Capstone: an enterprise AI blueprint with a governance model"
+          ]
+        }
+      ]
+    }
+  ],
+  "capstone": [
+    "an enterprise AI blueprint with a governance model"
+  ]
+}

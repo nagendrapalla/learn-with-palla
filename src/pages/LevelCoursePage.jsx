@@ -35,7 +35,7 @@ const defaultFaq = (course, allOpen) => [
   { q: "What do I need?", a: `A computer running Windows, macOS or Linux, an internet connection for the install, and a text editor. ${course.shortTitle || course.title} and every tool the course uses are free.` },
   ...(course.runtimeCopy?.versionQuestion ? [{ q: course.runtimeCopy.versionQuestion, a: course.runtimeCopy.versionAnswer }] : []),
   ...(!allOpen ? [{ q: "Why are some modules not open yet?", a: "Each lesson is written, and every example in it is run and verified, before it is published. So modules open in order, a level at a time." }] : []),
-  { q: "Is it free? Do I need an account?", a: "It is free and there is no account. Your progress and your ticked exercises are saved in your own browser." },
+  { q: "Is it free? Do I need an account?", a: "It is free, and you do not need an account. Your progress is saved in your own browser. An optional free account syncs it across your devices." },
 ];
 
 const sum = (list, pick) => list.reduce((total, item) => total + pick(item), 0);
@@ -237,7 +237,7 @@ export default function LevelCoursePage({ course }) {
           <div className="band-head">
             <div>
               <span className="kicker">Your path</span>
-              <h2 id="path-heading">{({ 2: "Two", 3: "Three", 4: "Four", 5: "Five" }[levels.length] || levels.length)} {levels.length === 1 ? "level" : "levels"}, from first program to internals</h2>
+              <h2 id="path-heading">{({ 2: "Two", 3: "Three", 4: "Four", 5: "Five" }[levels.length] || levels.length)} {levels.length === 1 ? "level" : "levels"}, {faqSets[course.faqSet]?.levelsTail || "from first program to internals"}</h2>
             </div>
           </div>
           <ol className="lvl-path">

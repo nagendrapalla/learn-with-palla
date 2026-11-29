@@ -1,0 +1,446 @@
+{
+  "start": {
+    "id": "start",
+    "title": "Start here",
+    "items": [
+      {
+        "id": "setup",
+        "kind": "setup",
+        "number": 0,
+        "title": "Before you start: prerequisites and tools",
+        "topic": "What you need, and how the course is organised",
+        "published": false
+      }
+    ]
+  },
+  "levels": [
+    {
+      "id": "advanced",
+      "name": "Level 1: Advanced",
+      "short": "Advanced",
+      "objective": "Understand how distributed systems work and fail.",
+      "completion": [
+        "Explain consistency models and their trade-offs",
+        "Design for partial failure",
+        "Implement and test core distributed algorithms"
+      ],
+      "modules": [
+        {
+          "id": "m01",
+          "number": 1,
+          "title": "Foundations",
+          "summary": "Why distribute, networks fail and time and clocks.",
+          "topicCount": 5,
+          "projectCount": 0,
+          "plannedLessons": 5,
+          "items": [
+            {
+              "id": "m01-overview",
+              "kind": "overview",
+              "title": "Module 1: Foundations",
+              "topic": "Why distribute, networks fail and time and clocks.",
+              "published": false
+            },
+            {
+              "id": "m01-why-distribute",
+              "kind": "lesson",
+              "number": 1,
+              "title": "Why distribute",
+              "topic": "Foundations",
+              "published": false
+            },
+            {
+              "id": "m01-networks-fail",
+              "kind": "lesson",
+              "number": 2,
+              "title": "Networks fail",
+              "topic": "Foundations",
+              "published": false
+            },
+            {
+              "id": "m01-time-and-clocks",
+              "kind": "lesson",
+              "number": 3,
+              "title": "Time and clocks",
+              "topic": "Foundations",
+              "published": false
+            },
+            {
+              "id": "m01-failure-models",
+              "kind": "lesson",
+              "number": 4,
+              "title": "Failure models",
+              "topic": "Foundations",
+              "published": false
+            },
+            {
+              "id": "m01-the-cap-and-pacelc-trade-offs",
+              "kind": "lesson",
+              "number": 5,
+              "title": "The CAP and PACELC trade-offs",
+              "topic": "Foundations",
+              "published": false
+            },
+            {
+              "id": "m01-review",
+              "kind": "review",
+              "title": "Module 1 review",
+              "topic": "Check what you learned in Module 1",
+              "published": false
+            },
+            {
+              "id": "m01-interview",
+              "kind": "interview",
+              "title": "Module 1 interview questions",
+              "topic": "Interview questions on foundations",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m02",
+          "number": 2,
+          "title": "Replication and consistency",
+          "summary": "Leader-based replication, multi-leader and leaderless and consistency models.",
+          "topicCount": 5,
+          "projectCount": 0,
+          "plannedLessons": 5,
+          "items": [
+            {
+              "id": "m02-overview",
+              "kind": "overview",
+              "title": "Module 2: Replication and consistency",
+              "topic": "Leader-based replication, multi-leader and leaderless and consistency models.",
+              "published": false
+            },
+            {
+              "id": "m02-leader-based-replication",
+              "kind": "lesson",
+              "number": 6,
+              "title": "Leader-based replication",
+              "topic": "Replication and consistency",
+              "published": false
+            },
+            {
+              "id": "m02-multi-leader-and-leaderless",
+              "kind": "lesson",
+              "number": 7,
+              "title": "Multi-leader and leaderless",
+              "topic": "Replication and consistency",
+              "published": false
+            },
+            {
+              "id": "m02-consistency-models",
+              "kind": "lesson",
+              "number": 8,
+              "title": "Consistency models",
+              "topic": "Replication and consistency",
+              "published": false
+            },
+            {
+              "id": "m02-quorums",
+              "kind": "lesson",
+              "number": 9,
+              "title": "Quorums",
+              "topic": "Replication and consistency",
+              "published": false
+            },
+            {
+              "id": "m02-conflict-resolution",
+              "kind": "lesson",
+              "number": 10,
+              "title": "Conflict resolution",
+              "topic": "Replication and consistency",
+              "published": false
+            },
+            {
+              "id": "m02-review",
+              "kind": "review",
+              "title": "Module 2 review",
+              "topic": "Check what you learned in Module 2",
+              "published": false
+            },
+            {
+              "id": "m02-interview",
+              "kind": "interview",
+              "title": "Module 2 interview questions",
+              "topic": "Interview questions on replication and consistency",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m03",
+          "number": 3,
+          "title": "Partitioning",
+          "summary": "Sharding strategies, consistent hashing and rebalancing.",
+          "topicCount": 5,
+          "projectCount": 0,
+          "plannedLessons": 5,
+          "items": [
+            {
+              "id": "m03-overview",
+              "kind": "overview",
+              "title": "Module 3: Partitioning",
+              "topic": "Sharding strategies, consistent hashing and rebalancing.",
+              "published": false
+            },
+            {
+              "id": "m03-sharding-strategies",
+              "kind": "lesson",
+              "number": 11,
+              "title": "Sharding strategies",
+              "topic": "Partitioning",
+              "published": false
+            },
+            {
+              "id": "m03-consistent-hashing",
+              "kind": "lesson",
+              "number": 12,
+              "title": "Consistent hashing",
+              "topic": "Partitioning",
+              "published": false
+            },
+            {
+              "id": "m03-rebalancing",
+              "kind": "lesson",
+              "number": 13,
+              "title": "Rebalancing",
+              "topic": "Partitioning",
+              "published": false
+            },
+            {
+              "id": "m03-hot-spots",
+              "kind": "lesson",
+              "number": 14,
+              "title": "Hot spots",
+              "topic": "Partitioning",
+              "published": false
+            },
+            {
+              "id": "m03-secondary-indexes",
+              "kind": "lesson",
+              "number": 15,
+              "title": "Secondary indexes",
+              "topic": "Partitioning",
+              "published": false
+            },
+            {
+              "id": "m03-review",
+              "kind": "review",
+              "title": "Module 3 review",
+              "topic": "Check what you learned in Module 3",
+              "published": false
+            },
+            {
+              "id": "m03-interview",
+              "kind": "interview",
+              "title": "Module 3 interview questions",
+              "topic": "Interview questions on partitioning",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m04",
+          "number": 4,
+          "title": "Consensus and coordination",
+          "summary": "Leader election, paxos and Raft in plain words and distributed locks.",
+          "topicCount": 5,
+          "projectCount": 0,
+          "plannedLessons": 5,
+          "items": [
+            {
+              "id": "m04-overview",
+              "kind": "overview",
+              "title": "Module 4: Consensus and coordination",
+              "topic": "Leader election, paxos and Raft in plain words and distributed locks.",
+              "published": false
+            },
+            {
+              "id": "m04-leader-election",
+              "kind": "lesson",
+              "number": 16,
+              "title": "Leader election",
+              "topic": "Consensus and coordination",
+              "published": false
+            },
+            {
+              "id": "m04-paxos-and-raft-in-plain-words",
+              "kind": "lesson",
+              "number": 17,
+              "title": "Paxos and Raft in plain words",
+              "topic": "Consensus and coordination",
+              "published": false
+            },
+            {
+              "id": "m04-distributed-locks",
+              "kind": "lesson",
+              "number": 18,
+              "title": "Distributed locks",
+              "topic": "Consensus and coordination",
+              "published": false
+            },
+            {
+              "id": "m04-coordination-services",
+              "kind": "lesson",
+              "number": 19,
+              "title": "Coordination services",
+              "topic": "Consensus and coordination",
+              "published": false
+            },
+            {
+              "id": "m04-membership-and-gossip",
+              "kind": "lesson",
+              "number": 20,
+              "title": "Membership and gossip",
+              "topic": "Consensus and coordination",
+              "published": false
+            },
+            {
+              "id": "m04-review",
+              "kind": "review",
+              "title": "Module 4 review",
+              "topic": "Check what you learned in Module 4",
+              "published": false
+            },
+            {
+              "id": "m04-interview",
+              "kind": "interview",
+              "title": "Module 4 interview questions",
+              "topic": "Interview questions on consensus and coordination",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m05",
+          "number": 5,
+          "title": "Building and operating",
+          "summary": "Idempotency and retries, backpressure and chaos testing.",
+          "topicCount": 5,
+          "projectCount": 0,
+          "plannedLessons": 5,
+          "items": [
+            {
+              "id": "m05-overview",
+              "kind": "overview",
+              "title": "Module 5: Building and operating",
+              "topic": "Idempotency and retries, backpressure and chaos testing.",
+              "published": false
+            },
+            {
+              "id": "m05-idempotency-and-retries",
+              "kind": "lesson",
+              "number": 21,
+              "title": "Idempotency and retries",
+              "topic": "Building and operating",
+              "published": false
+            },
+            {
+              "id": "m05-backpressure",
+              "kind": "lesson",
+              "number": 22,
+              "title": "Backpressure",
+              "topic": "Building and operating",
+              "published": false
+            },
+            {
+              "id": "m05-chaos-testing",
+              "kind": "lesson",
+              "number": 23,
+              "title": "Chaos testing",
+              "topic": "Building and operating",
+              "published": false
+            },
+            {
+              "id": "m05-observability",
+              "kind": "lesson",
+              "number": 24,
+              "title": "Observability",
+              "topic": "Building and operating",
+              "published": false
+            },
+            {
+              "id": "m05-incident-learning",
+              "kind": "lesson",
+              "number": 25,
+              "title": "Incident learning",
+              "topic": "Building and operating",
+              "published": false
+            },
+            {
+              "id": "m05-review",
+              "kind": "review",
+              "title": "Module 5 review",
+              "topic": "Check what you learned in Module 5",
+              "published": false
+            },
+            {
+              "id": "m05-interview",
+              "kind": "interview",
+              "title": "Module 5 interview questions",
+              "topic": "Interview questions on building and operating",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m06",
+          "number": 6,
+          "title": "Advanced projects",
+          "summary": "Projects that use what this level taught, small to demanding.",
+          "topicCount": 0,
+          "projectCount": 2,
+          "plannedLessons": 0,
+          "items": [
+            {
+              "id": "m06-overview",
+              "kind": "overview",
+              "title": "Module 6: Advanced projects",
+              "topic": "Projects that use what this level taught, small to demanding.",
+              "published": false
+            },
+            {
+              "id": "m06-implement-a-replicated-key-value-store",
+              "kind": "project",
+              "number": 26,
+              "title": "Project: Implement a replicated key-value store",
+              "topic": "Implement a replicated key-value store",
+              "published": false
+            },
+            {
+              "id": "m06-capstone-a-fault-injection-test-of-a-dis",
+              "kind": "project",
+              "number": 27,
+              "title": "Capstone: a fault-injection test of a distributed system",
+              "topic": "a fault-injection test of a distributed system",
+              "published": false
+            },
+            {
+              "id": "m06-review",
+              "kind": "review",
+              "title": "Module 6 review",
+              "topic": "Check what you learned in Module 6",
+              "published": false
+            },
+            {
+              "id": "m06-interview",
+              "kind": "interview",
+              "title": "Module 6 interview questions",
+              "topic": "Interview questions on advanced projects",
+              "published": false
+            }
+          ],
+          "projects": [
+            "Implement a replicated key-value store",
+            "Capstone: a fault-injection test of a distributed system"
+          ]
+        }
+      ]
+    }
+  ],
+  "capstone": [
+    "a fault-injection test of a distributed system"
+  ]
+}

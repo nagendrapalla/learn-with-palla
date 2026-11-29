@@ -1,0 +1,574 @@
+{
+  "start": {
+    "id": "start",
+    "title": "Start here",
+    "items": [
+      {
+        "id": "setup",
+        "kind": "setup",
+        "number": 0,
+        "title": "Before you start: prerequisites and tools",
+        "topic": "What you need, and how the course is organised",
+        "published": false
+      }
+    ]
+  },
+  "levels": [
+    {
+      "id": "beginner",
+      "name": "Level 1: Beginner",
+      "short": "Beginner",
+      "objective": "Build a first delivery pipeline.",
+      "completion": [
+        "Explain continuous integration and delivery",
+        "Build and test automatically",
+        "Package an application in a container"
+      ],
+      "modules": [
+        {
+          "id": "m01",
+          "number": 1,
+          "title": "DevOps ideas",
+          "summary": "What DevOps is, culture and practices and version control workflows.",
+          "topicCount": 5,
+          "projectCount": 0,
+          "plannedLessons": 5,
+          "items": [
+            {
+              "id": "m01-overview",
+              "kind": "overview",
+              "title": "Module 1: DevOps ideas",
+              "topic": "What DevOps is, culture and practices and version control workflows.",
+              "published": false
+            },
+            {
+              "id": "m01-what-devops-is",
+              "kind": "lesson",
+              "number": 1,
+              "title": "What DevOps is",
+              "topic": "DevOps ideas",
+              "published": false
+            },
+            {
+              "id": "m01-culture-and-practices",
+              "kind": "lesson",
+              "number": 2,
+              "title": "Culture and practices",
+              "topic": "DevOps ideas",
+              "published": false
+            },
+            {
+              "id": "m01-version-control-workflows",
+              "kind": "lesson",
+              "number": 3,
+              "title": "Version control workflows",
+              "topic": "DevOps ideas",
+              "published": false
+            },
+            {
+              "id": "m01-continuous-integration",
+              "kind": "lesson",
+              "number": 4,
+              "title": "Continuous integration",
+              "topic": "DevOps ideas",
+              "published": false
+            },
+            {
+              "id": "m01-continuous-delivery-and-deployment",
+              "kind": "lesson",
+              "number": 5,
+              "title": "Continuous delivery and deployment",
+              "topic": "DevOps ideas",
+              "published": false
+            },
+            {
+              "id": "m01-review",
+              "kind": "review",
+              "title": "Module 1 review",
+              "topic": "Check what you learned in Module 1",
+              "published": false
+            },
+            {
+              "id": "m01-interview",
+              "kind": "interview",
+              "title": "Module 1 interview questions",
+              "topic": "Interview questions on devops ideas",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m02",
+          "number": 2,
+          "title": "Pipelines",
+          "summary": "Pipeline stages, build and test automation and artifacts.",
+          "topicCount": 5,
+          "projectCount": 0,
+          "plannedLessons": 5,
+          "items": [
+            {
+              "id": "m02-overview",
+              "kind": "overview",
+              "title": "Module 2: Pipelines",
+              "topic": "Pipeline stages, build and test automation and artifacts.",
+              "published": false
+            },
+            {
+              "id": "m02-pipeline-stages",
+              "kind": "lesson",
+              "number": 6,
+              "title": "Pipeline stages",
+              "topic": "Pipelines",
+              "published": false
+            },
+            {
+              "id": "m02-build-and-test-automation",
+              "kind": "lesson",
+              "number": 7,
+              "title": "Build and test automation",
+              "topic": "Pipelines",
+              "published": false
+            },
+            {
+              "id": "m02-artifacts",
+              "kind": "lesson",
+              "number": 8,
+              "title": "Artifacts",
+              "topic": "Pipelines",
+              "published": false
+            },
+            {
+              "id": "m02-pipeline-environments",
+              "kind": "lesson",
+              "number": 9,
+              "title": "Pipeline environments",
+              "topic": "Pipelines",
+              "published": false
+            },
+            {
+              "id": "m02-secrets-in-pipelines",
+              "kind": "lesson",
+              "number": 10,
+              "title": "Secrets in pipelines",
+              "topic": "Pipelines",
+              "published": false
+            },
+            {
+              "id": "m02-review",
+              "kind": "review",
+              "title": "Module 2 review",
+              "topic": "Check what you learned in Module 2",
+              "published": false
+            },
+            {
+              "id": "m02-interview",
+              "kind": "interview",
+              "title": "Module 2 interview questions",
+              "topic": "Interview questions on pipelines",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m03",
+          "number": 3,
+          "title": "Containers",
+          "summary": "Containers and images, dockerfiles and registries.",
+          "topicCount": 5,
+          "projectCount": 0,
+          "plannedLessons": 5,
+          "items": [
+            {
+              "id": "m03-overview",
+              "kind": "overview",
+              "title": "Module 3: Containers",
+              "topic": "Containers and images, dockerfiles and registries.",
+              "published": false
+            },
+            {
+              "id": "m03-containers-and-images",
+              "kind": "lesson",
+              "number": 11,
+              "title": "Containers and images",
+              "topic": "Containers",
+              "published": false
+            },
+            {
+              "id": "m03-dockerfiles",
+              "kind": "lesson",
+              "number": 12,
+              "title": "Dockerfiles",
+              "topic": "Containers",
+              "published": false
+            },
+            {
+              "id": "m03-registries",
+              "kind": "lesson",
+              "number": 13,
+              "title": "Registries",
+              "topic": "Containers",
+              "published": false
+            },
+            {
+              "id": "m03-running-containers",
+              "kind": "lesson",
+              "number": 14,
+              "title": "Running containers",
+              "topic": "Containers",
+              "published": false
+            },
+            {
+              "id": "m03-compose-for-local-environments",
+              "kind": "lesson",
+              "number": 15,
+              "title": "Compose for local environments",
+              "topic": "Containers",
+              "published": false
+            },
+            {
+              "id": "m03-review",
+              "kind": "review",
+              "title": "Module 3 review",
+              "topic": "Check what you learned in Module 3",
+              "published": false
+            },
+            {
+              "id": "m03-interview",
+              "kind": "interview",
+              "title": "Module 3 interview questions",
+              "topic": "Interview questions on containers",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m04",
+          "number": 4,
+          "title": "Beginner projects",
+          "summary": "Projects that use what this level taught, small to demanding.",
+          "topicCount": 0,
+          "projectCount": 2,
+          "plannedLessons": 0,
+          "items": [
+            {
+              "id": "m04-overview",
+              "kind": "overview",
+              "title": "Module 4: Beginner projects",
+              "topic": "Projects that use what this level taught, small to demanding.",
+              "published": false
+            },
+            {
+              "id": "m04-a-pipeline-for-a-sample-app",
+              "kind": "project",
+              "number": 31,
+              "title": "Project: A pipeline for a sample app",
+              "topic": "A pipeline for a sample app",
+              "published": false
+            },
+            {
+              "id": "m04-containerise-an-application",
+              "kind": "project",
+              "number": 32,
+              "title": "Project: Containerise an application",
+              "topic": "Containerise an application",
+              "published": false
+            },
+            {
+              "id": "m04-review",
+              "kind": "review",
+              "title": "Module 4 review",
+              "topic": "Check what you learned in Module 4",
+              "published": false
+            },
+            {
+              "id": "m04-interview",
+              "kind": "interview",
+              "title": "Module 4 interview questions",
+              "topic": "Interview questions on beginner projects",
+              "published": false
+            }
+          ],
+          "projects": [
+            "A pipeline for a sample app",
+            "Containerise an application"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "intermediate",
+      "name": "Level 2: Intermediate",
+      "short": "Intermediate",
+      "objective": "Deploy and operate reliably.",
+      "completion": [
+        "Deploy with strategies that limit risk",
+        "Define infrastructure as code",
+        "Monitor what you deploy"
+      ],
+      "modules": [
+        {
+          "id": "m05",
+          "number": 5,
+          "title": "Deployment",
+          "summary": "Deployment strategies, rolling, blue-green and canary and feature flags.",
+          "topicCount": 5,
+          "projectCount": 0,
+          "plannedLessons": 5,
+          "items": [
+            {
+              "id": "m05-overview",
+              "kind": "overview",
+              "title": "Module 5: Deployment",
+              "topic": "Deployment strategies, rolling, blue-green and canary and feature flags.",
+              "published": false
+            },
+            {
+              "id": "m05-deployment-strategies",
+              "kind": "lesson",
+              "number": 16,
+              "title": "Deployment strategies",
+              "topic": "Deployment",
+              "published": false
+            },
+            {
+              "id": "m05-rolling-blue-green-and-canary",
+              "kind": "lesson",
+              "number": 17,
+              "title": "Rolling, blue-green and canary",
+              "topic": "Deployment",
+              "published": false
+            },
+            {
+              "id": "m05-feature-flags",
+              "kind": "lesson",
+              "number": 18,
+              "title": "Feature flags",
+              "topic": "Deployment",
+              "published": false
+            },
+            {
+              "id": "m05-rollbacks",
+              "kind": "lesson",
+              "number": 19,
+              "title": "Rollbacks",
+              "topic": "Deployment",
+              "published": false
+            },
+            {
+              "id": "m05-database-changes",
+              "kind": "lesson",
+              "number": 20,
+              "title": "Database changes",
+              "topic": "Deployment",
+              "published": false
+            },
+            {
+              "id": "m05-review",
+              "kind": "review",
+              "title": "Module 5 review",
+              "topic": "Check what you learned in Module 5",
+              "published": false
+            },
+            {
+              "id": "m05-interview",
+              "kind": "interview",
+              "title": "Module 5 interview questions",
+              "topic": "Interview questions on deployment",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m06",
+          "number": 6,
+          "title": "Infrastructure as code",
+          "summary": "Declarative infrastructure, terraform basics and configuration management.",
+          "topicCount": 5,
+          "projectCount": 0,
+          "plannedLessons": 5,
+          "items": [
+            {
+              "id": "m06-overview",
+              "kind": "overview",
+              "title": "Module 6: Infrastructure as code",
+              "topic": "Declarative infrastructure, terraform basics and configuration management.",
+              "published": false
+            },
+            {
+              "id": "m06-declarative-infrastructure",
+              "kind": "lesson",
+              "number": 21,
+              "title": "Declarative infrastructure",
+              "topic": "Infrastructure as code",
+              "published": false
+            },
+            {
+              "id": "m06-terraform-basics",
+              "kind": "lesson",
+              "number": 22,
+              "title": "Terraform basics",
+              "topic": "Infrastructure as code",
+              "published": false
+            },
+            {
+              "id": "m06-configuration-management",
+              "kind": "lesson",
+              "number": 23,
+              "title": "Configuration management",
+              "topic": "Infrastructure as code",
+              "published": false
+            },
+            {
+              "id": "m06-environments",
+              "kind": "lesson",
+              "number": 24,
+              "title": "Environments",
+              "topic": "Infrastructure as code",
+              "published": false
+            },
+            {
+              "id": "m06-policy-checks",
+              "kind": "lesson",
+              "number": 25,
+              "title": "Policy checks",
+              "topic": "Infrastructure as code",
+              "published": false
+            },
+            {
+              "id": "m06-review",
+              "kind": "review",
+              "title": "Module 6 review",
+              "topic": "Check what you learned in Module 6",
+              "published": false
+            },
+            {
+              "id": "m06-interview",
+              "kind": "interview",
+              "title": "Module 6 interview questions",
+              "topic": "Interview questions on infrastructure as code",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m07",
+          "number": 7,
+          "title": "Operations",
+          "summary": "Monitoring and logging, alerts and on-call and sLOs.",
+          "topicCount": 5,
+          "projectCount": 0,
+          "plannedLessons": 5,
+          "items": [
+            {
+              "id": "m07-overview",
+              "kind": "overview",
+              "title": "Module 7: Operations",
+              "topic": "Monitoring and logging, alerts and on-call and sLOs.",
+              "published": false
+            },
+            {
+              "id": "m07-monitoring-and-logging",
+              "kind": "lesson",
+              "number": 26,
+              "title": "Monitoring and logging",
+              "topic": "Operations",
+              "published": false
+            },
+            {
+              "id": "m07-alerts-and-on-call",
+              "kind": "lesson",
+              "number": 27,
+              "title": "Alerts and on-call",
+              "topic": "Operations",
+              "published": false
+            },
+            {
+              "id": "m07-slos",
+              "kind": "lesson",
+              "number": 28,
+              "title": "SLOs",
+              "topic": "Operations",
+              "published": false
+            },
+            {
+              "id": "m07-incident-handling",
+              "kind": "lesson",
+              "number": 29,
+              "title": "Incident handling",
+              "topic": "Operations",
+              "published": false
+            },
+            {
+              "id": "m07-cost-basics",
+              "kind": "lesson",
+              "number": 30,
+              "title": "Cost basics",
+              "topic": "Operations",
+              "published": false
+            },
+            {
+              "id": "m07-review",
+              "kind": "review",
+              "title": "Module 7 review",
+              "topic": "Check what you learned in Module 7",
+              "published": false
+            },
+            {
+              "id": "m07-interview",
+              "kind": "interview",
+              "title": "Module 7 interview questions",
+              "topic": "Interview questions on operations",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m08",
+          "number": 8,
+          "title": "Intermediate projects",
+          "summary": "Projects that use what this level taught, small to demanding.",
+          "topicCount": 0,
+          "projectCount": 1,
+          "plannedLessons": 0,
+          "items": [
+            {
+              "id": "m08-overview",
+              "kind": "overview",
+              "title": "Module 8: Intermediate projects",
+              "topic": "Projects that use what this level taught, small to demanding.",
+              "published": false
+            },
+            {
+              "id": "m08-capstone-a-full-pipeline-from-commit-to",
+              "kind": "project",
+              "number": 33,
+              "title": "Capstone: a full pipeline from commit to monitored production",
+              "topic": "a full pipeline from commit to monitored production",
+              "published": false
+            },
+            {
+              "id": "m08-review",
+              "kind": "review",
+              "title": "Module 8 review",
+              "topic": "Check what you learned in Module 8",
+              "published": false
+            },
+            {
+              "id": "m08-interview",
+              "kind": "interview",
+              "title": "Module 8 interview questions",
+              "topic": "Interview questions on intermediate projects",
+              "published": false
+            }
+          ],
+          "projects": [
+            "Capstone: a full pipeline from commit to monitored production"
+          ]
+        }
+      ]
+    }
+  ],
+  "capstone": [
+    "a full pipeline from commit to monitored production"
+  ]
+}

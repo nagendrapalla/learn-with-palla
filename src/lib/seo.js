@@ -8,9 +8,9 @@ import { DEFAULT_COURSE, LIVE_COURSES, cardKey, getCourseMeta, lessonPath, share
 
 export const SITE = {
   name: "Learn With Palla",
-  tagline: "Free courses for software engineers",
+  tagline: "Learn software and AI, free",
   description:
-    "Free, story-led courses for software engineers. Learn software architecture one idea at a time through short stories and interactive walkthroughs.",
+    "Free courses in programming, software architecture and AI engineering. Short lessons, hands-on practice and projects. No account, no cost.",
   logo: "/brand/learn-with-palla-icon.png",
   image: "/og/home.jpg",
   imageSize: [1200, 630],
@@ -169,8 +169,8 @@ export const homeSeo = () => ({
 });
 
 export const coursesSeo = () => ({
-  title: titled("Free software engineering courses"),
-  description: "Browse free, practical courses for software engineers, starting with 60 Days of Software Architecture. No account and no cost.",
+  title: titled("Free software and AI courses"),
+  description: "Browse free courses in programming, software architecture and AI engineering, from first steps to production systems. No account, no cost.",
   path: "/courses",
   image: ogImage("courses"),
   jsonLd: [
@@ -209,8 +209,8 @@ export const courseSeo = (course) => ({
 });
 
 export const aboutSeo = () => ({
-  title: titled("About"),
-  description: "Learn With Palla turns hard-won engineering lessons into clear, practical learning you can carry into your next design conversation. Free for everyone.",
+  title: titled("About me"),
+  description: "Meet Nagendra Palla, the author of Learn With Palla: free courses in software and AI, how they are made, and how to chat on WhatsApp.",
   path: "/about",
   image: ogImage("about"),
   jsonLd: [

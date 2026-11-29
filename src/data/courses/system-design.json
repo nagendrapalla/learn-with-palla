@@ -1,0 +1,999 @@
+{
+  "start": {
+    "id": "start",
+    "title": "Start here",
+    "items": [
+      {
+        "id": "setup",
+        "kind": "setup",
+        "number": 0,
+        "title": "Before you start: prerequisites and tools",
+        "topic": "What you need, and how the course is organised",
+        "published": false
+      }
+    ]
+  },
+  "levels": [
+    {
+      "id": "beginner",
+      "name": "Level 1: Beginner",
+      "short": "Beginner",
+      "objective": "Learn the building blocks and a method for design problems.",
+      "completion": [
+        "Turn requirements into a design plan",
+        "Estimate load and storage",
+        "Explain the main building blocks"
+      ],
+      "modules": [
+        {
+          "id": "m01",
+          "number": 1,
+          "title": "A method for system design",
+          "summary": "Functional and non-functional requirements, back-of-the-envelope estimation and aPIs and data model first.",
+          "topicCount": 5,
+          "projectCount": 0,
+          "plannedLessons": 5,
+          "items": [
+            {
+              "id": "m01-overview",
+              "kind": "overview",
+              "title": "Module 1: A method for system design",
+              "topic": "Functional and non-functional requirements, back-of-the-envelope estimation and aPIs and data model first.",
+              "published": false
+            },
+            {
+              "id": "m01-functional-and-non-functional-requiremen",
+              "kind": "lesson",
+              "number": 1,
+              "title": "Functional and non-functional requirements",
+              "topic": "A method for system design",
+              "published": false
+            },
+            {
+              "id": "m01-back-of-the-envelope-estimation",
+              "kind": "lesson",
+              "number": 2,
+              "title": "Back-of-the-envelope estimation",
+              "topic": "A method for system design",
+              "published": false
+            },
+            {
+              "id": "m01-apis-and-data-model-first",
+              "kind": "lesson",
+              "number": 3,
+              "title": "APIs and data model first",
+              "topic": "A method for system design",
+              "published": false
+            },
+            {
+              "id": "m01-drawing-the-architecture",
+              "kind": "lesson",
+              "number": 4,
+              "title": "Drawing the architecture",
+              "topic": "A method for system design",
+              "published": false
+            },
+            {
+              "id": "m01-discussing-trade-offs",
+              "kind": "lesson",
+              "number": 5,
+              "title": "Discussing trade-offs",
+              "topic": "A method for system design",
+              "published": false
+            },
+            {
+              "id": "m01-review",
+              "kind": "review",
+              "title": "Module 1 review",
+              "topic": "Check what you learned in Module 1",
+              "published": false
+            },
+            {
+              "id": "m01-interview",
+              "kind": "interview",
+              "title": "Module 1 interview questions",
+              "topic": "Interview questions on a method for system design",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m02",
+          "number": 2,
+          "title": "Building blocks",
+          "summary": "Clients, servers and DNS, load balancers and databases: SQL and NoSQL.",
+          "topicCount": 5,
+          "projectCount": 0,
+          "plannedLessons": 5,
+          "items": [
+            {
+              "id": "m02-overview",
+              "kind": "overview",
+              "title": "Module 2: Building blocks",
+              "topic": "Clients, servers and DNS, load balancers and databases: SQL and NoSQL.",
+              "published": false
+            },
+            {
+              "id": "m02-clients-servers-and-dns",
+              "kind": "lesson",
+              "number": 6,
+              "title": "Clients, servers and DNS",
+              "topic": "Building blocks",
+              "published": false
+            },
+            {
+              "id": "m02-load-balancers",
+              "kind": "lesson",
+              "number": 7,
+              "title": "Load balancers",
+              "topic": "Building blocks",
+              "published": false
+            },
+            {
+              "id": "m02-databases-sql-and-nosql",
+              "kind": "lesson",
+              "number": 8,
+              "title": "Databases: SQL and NoSQL",
+              "topic": "Building blocks",
+              "published": false
+            },
+            {
+              "id": "m02-caches",
+              "kind": "lesson",
+              "number": 9,
+              "title": "Caches",
+              "topic": "Building blocks",
+              "published": false
+            },
+            {
+              "id": "m02-message-queues",
+              "kind": "lesson",
+              "number": 10,
+              "title": "Message queues",
+              "topic": "Building blocks",
+              "published": false
+            },
+            {
+              "id": "m02-review",
+              "kind": "review",
+              "title": "Module 2 review",
+              "topic": "Check what you learned in Module 2",
+              "published": false
+            },
+            {
+              "id": "m02-interview",
+              "kind": "interview",
+              "title": "Module 2 interview questions",
+              "topic": "Interview questions on building blocks",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m03",
+          "number": 3,
+          "title": "Data and storage",
+          "summary": "Choosing a data model, indexes and query patterns and replication.",
+          "topicCount": 5,
+          "projectCount": 0,
+          "plannedLessons": 5,
+          "items": [
+            {
+              "id": "m03-overview",
+              "kind": "overview",
+              "title": "Module 3: Data and storage",
+              "topic": "Choosing a data model, indexes and query patterns and replication.",
+              "published": false
+            },
+            {
+              "id": "m03-choosing-a-data-model",
+              "kind": "lesson",
+              "number": 11,
+              "title": "Choosing a data model",
+              "topic": "Data and storage",
+              "published": false
+            },
+            {
+              "id": "m03-indexes-and-query-patterns",
+              "kind": "lesson",
+              "number": 12,
+              "title": "Indexes and query patterns",
+              "topic": "Data and storage",
+              "published": false
+            },
+            {
+              "id": "m03-replication",
+              "kind": "lesson",
+              "number": 13,
+              "title": "Replication",
+              "topic": "Data and storage",
+              "published": false
+            },
+            {
+              "id": "m03-sharding",
+              "kind": "lesson",
+              "number": 14,
+              "title": "Sharding",
+              "topic": "Data and storage",
+              "published": false
+            },
+            {
+              "id": "m03-object-storage-and-cdns",
+              "kind": "lesson",
+              "number": 15,
+              "title": "Object storage and CDNs",
+              "topic": "Data and storage",
+              "published": false
+            },
+            {
+              "id": "m03-review",
+              "kind": "review",
+              "title": "Module 3 review",
+              "topic": "Check what you learned in Module 3",
+              "published": false
+            },
+            {
+              "id": "m03-interview",
+              "kind": "interview",
+              "title": "Module 3 interview questions",
+              "topic": "Interview questions on data and storage",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m04",
+          "number": 4,
+          "title": "Worked examples: part 1",
+          "summary": "URL shortener, pastebin and rate limiter.",
+          "topicCount": 5,
+          "projectCount": 0,
+          "plannedLessons": 5,
+          "items": [
+            {
+              "id": "m04-overview",
+              "kind": "overview",
+              "title": "Module 4: Worked examples: part 1",
+              "topic": "URL shortener, pastebin and rate limiter.",
+              "published": false
+            },
+            {
+              "id": "m04-url-shortener",
+              "kind": "lesson",
+              "number": 16,
+              "title": "URL shortener",
+              "topic": "Worked examples: part 1",
+              "published": false
+            },
+            {
+              "id": "m04-pastebin",
+              "kind": "lesson",
+              "number": 17,
+              "title": "Pastebin",
+              "topic": "Worked examples: part 1",
+              "published": false
+            },
+            {
+              "id": "m04-rate-limiter",
+              "kind": "lesson",
+              "number": 18,
+              "title": "Rate limiter",
+              "topic": "Worked examples: part 1",
+              "published": false
+            },
+            {
+              "id": "m04-key-value-store",
+              "kind": "lesson",
+              "number": 19,
+              "title": "Key-value store",
+              "topic": "Worked examples: part 1",
+              "published": false
+            },
+            {
+              "id": "m04-unique-id-generator",
+              "kind": "lesson",
+              "number": 20,
+              "title": "Unique id generator",
+              "topic": "Worked examples: part 1",
+              "published": false
+            },
+            {
+              "id": "m04-review",
+              "kind": "review",
+              "title": "Module 4 review",
+              "topic": "Check what you learned in Module 4",
+              "published": false
+            },
+            {
+              "id": "m04-interview",
+              "kind": "interview",
+              "title": "Module 4 interview questions",
+              "topic": "Interview questions on worked examples: part 1",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m05",
+          "number": 5,
+          "title": "Beginner projects",
+          "summary": "Projects that use what this level taught, small to demanding.",
+          "topicCount": 0,
+          "projectCount": 2,
+          "plannedLessons": 0,
+          "items": [
+            {
+              "id": "m05-overview",
+              "kind": "overview",
+              "title": "Module 5: Beginner projects",
+              "topic": "Projects that use what this level taught, small to demanding.",
+              "published": false
+            },
+            {
+              "id": "m05-design-a-url-shortener-end-to-end",
+              "kind": "project",
+              "number": 56,
+              "title": "Project: Design a URL shortener end to end",
+              "topic": "Design a URL shortener end to end",
+              "published": false
+            },
+            {
+              "id": "m05-design-a-rate-limiter",
+              "kind": "project",
+              "number": 57,
+              "title": "Project: Design a rate limiter",
+              "topic": "Design a rate limiter",
+              "published": false
+            },
+            {
+              "id": "m05-review",
+              "kind": "review",
+              "title": "Module 5 review",
+              "topic": "Check what you learned in Module 5",
+              "published": false
+            },
+            {
+              "id": "m05-interview",
+              "kind": "interview",
+              "title": "Module 5 interview questions",
+              "topic": "Interview questions on beginner projects",
+              "published": false
+            }
+          ],
+          "projects": [
+            "Design a URL shortener end to end",
+            "Design a rate limiter"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "intermediate",
+      "name": "Level 2: Intermediate",
+      "short": "Intermediate",
+      "objective": "Design larger, more realistic systems.",
+      "completion": [
+        "Design for high availability and scale",
+        "Choose consistency and caching strategies",
+        "Break a system into services"
+      ],
+      "modules": [
+        {
+          "id": "m06",
+          "number": 6,
+          "title": "Scalability",
+          "summary": "Horizontal and vertical scaling, stateless services and caching strategies.",
+          "topicCount": 5,
+          "projectCount": 0,
+          "plannedLessons": 5,
+          "items": [
+            {
+              "id": "m06-overview",
+              "kind": "overview",
+              "title": "Module 6: Scalability",
+              "topic": "Horizontal and vertical scaling, stateless services and caching strategies.",
+              "published": false
+            },
+            {
+              "id": "m06-horizontal-and-vertical-scaling",
+              "kind": "lesson",
+              "number": 21,
+              "title": "Horizontal and vertical scaling",
+              "topic": "Scalability",
+              "published": false
+            },
+            {
+              "id": "m06-stateless-services",
+              "kind": "lesson",
+              "number": 22,
+              "title": "Stateless services",
+              "topic": "Scalability",
+              "published": false
+            },
+            {
+              "id": "m06-caching-strategies",
+              "kind": "lesson",
+              "number": 23,
+              "title": "Caching strategies",
+              "topic": "Scalability",
+              "published": false
+            },
+            {
+              "id": "m06-database-scaling",
+              "kind": "lesson",
+              "number": 24,
+              "title": "Database scaling",
+              "topic": "Scalability",
+              "published": false
+            },
+            {
+              "id": "m06-handling-hot-keys",
+              "kind": "lesson",
+              "number": 25,
+              "title": "Handling hot keys",
+              "topic": "Scalability",
+              "published": false
+            },
+            {
+              "id": "m06-review",
+              "kind": "review",
+              "title": "Module 6 review",
+              "topic": "Check what you learned in Module 6",
+              "published": false
+            },
+            {
+              "id": "m06-interview",
+              "kind": "interview",
+              "title": "Module 6 interview questions",
+              "topic": "Interview questions on scalability",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m07",
+          "number": 7,
+          "title": "Reliability",
+          "summary": "Availability and SLAs, redundancy and failover and rate limiting and load shedding.",
+          "topicCount": 5,
+          "projectCount": 0,
+          "plannedLessons": 5,
+          "items": [
+            {
+              "id": "m07-overview",
+              "kind": "overview",
+              "title": "Module 7: Reliability",
+              "topic": "Availability and SLAs, redundancy and failover and rate limiting and load shedding.",
+              "published": false
+            },
+            {
+              "id": "m07-availability-and-slas",
+              "kind": "lesson",
+              "number": 26,
+              "title": "Availability and SLAs",
+              "topic": "Reliability",
+              "published": false
+            },
+            {
+              "id": "m07-redundancy-and-failover",
+              "kind": "lesson",
+              "number": 27,
+              "title": "Redundancy and failover",
+              "topic": "Reliability",
+              "published": false
+            },
+            {
+              "id": "m07-rate-limiting-and-load-shedding",
+              "kind": "lesson",
+              "number": 28,
+              "title": "Rate limiting and load shedding",
+              "topic": "Reliability",
+              "published": false
+            },
+            {
+              "id": "m07-retries-and-idempotency",
+              "kind": "lesson",
+              "number": 29,
+              "title": "Retries and idempotency",
+              "topic": "Reliability",
+              "published": false
+            },
+            {
+              "id": "m07-disaster-recovery",
+              "kind": "lesson",
+              "number": 30,
+              "title": "Disaster recovery",
+              "topic": "Reliability",
+              "published": false
+            },
+            {
+              "id": "m07-review",
+              "kind": "review",
+              "title": "Module 7 review",
+              "topic": "Check what you learned in Module 7",
+              "published": false
+            },
+            {
+              "id": "m07-interview",
+              "kind": "interview",
+              "title": "Module 7 interview questions",
+              "topic": "Interview questions on reliability",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m08",
+          "number": 8,
+          "title": "Consistency and data",
+          "summary": "Strong and eventual consistency, transactions across services and search and indexing.",
+          "topicCount": 5,
+          "projectCount": 0,
+          "plannedLessons": 5,
+          "items": [
+            {
+              "id": "m08-overview",
+              "kind": "overview",
+              "title": "Module 8: Consistency and data",
+              "topic": "Strong and eventual consistency, transactions across services and search and indexing.",
+              "published": false
+            },
+            {
+              "id": "m08-strong-and-eventual-consistency",
+              "kind": "lesson",
+              "number": 31,
+              "title": "Strong and eventual consistency",
+              "topic": "Consistency and data",
+              "published": false
+            },
+            {
+              "id": "m08-transactions-across-services",
+              "kind": "lesson",
+              "number": 32,
+              "title": "Transactions across services",
+              "topic": "Consistency and data",
+              "published": false
+            },
+            {
+              "id": "m08-search-and-indexing",
+              "kind": "lesson",
+              "number": 33,
+              "title": "Search and indexing",
+              "topic": "Consistency and data",
+              "published": false
+            },
+            {
+              "id": "m08-time-series-and-analytics",
+              "kind": "lesson",
+              "number": 34,
+              "title": "Time-series and analytics",
+              "topic": "Consistency and data",
+              "published": false
+            },
+            {
+              "id": "m08-data-pipelines",
+              "kind": "lesson",
+              "number": 35,
+              "title": "Data pipelines",
+              "topic": "Consistency and data",
+              "published": false
+            },
+            {
+              "id": "m08-review",
+              "kind": "review",
+              "title": "Module 8 review",
+              "topic": "Check what you learned in Module 8",
+              "published": false
+            },
+            {
+              "id": "m08-interview",
+              "kind": "interview",
+              "title": "Module 8 interview questions",
+              "topic": "Interview questions on consistency and data",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m09",
+          "number": 9,
+          "title": "Worked examples: part 2",
+          "summary": "News feed, chat application and video streaming.",
+          "topicCount": 5,
+          "projectCount": 0,
+          "plannedLessons": 5,
+          "items": [
+            {
+              "id": "m09-overview",
+              "kind": "overview",
+              "title": "Module 9: Worked examples: part 2",
+              "topic": "News feed, chat application and video streaming.",
+              "published": false
+            },
+            {
+              "id": "m09-news-feed",
+              "kind": "lesson",
+              "number": 36,
+              "title": "News feed",
+              "topic": "Worked examples: part 2",
+              "published": false
+            },
+            {
+              "id": "m09-chat-application",
+              "kind": "lesson",
+              "number": 37,
+              "title": "Chat application",
+              "topic": "Worked examples: part 2",
+              "published": false
+            },
+            {
+              "id": "m09-video-streaming",
+              "kind": "lesson",
+              "number": 38,
+              "title": "Video streaming",
+              "topic": "Worked examples: part 2",
+              "published": false
+            },
+            {
+              "id": "m09-ride-hailing",
+              "kind": "lesson",
+              "number": 39,
+              "title": "Ride-hailing",
+              "topic": "Worked examples: part 2",
+              "published": false
+            },
+            {
+              "id": "m09-notification-system",
+              "kind": "lesson",
+              "number": 40,
+              "title": "Notification system",
+              "topic": "Worked examples: part 2",
+              "published": false
+            },
+            {
+              "id": "m09-review",
+              "kind": "review",
+              "title": "Module 9 review",
+              "topic": "Check what you learned in Module 9",
+              "published": false
+            },
+            {
+              "id": "m09-interview",
+              "kind": "interview",
+              "title": "Module 9 interview questions",
+              "topic": "Interview questions on worked examples: part 2",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m10",
+          "number": 10,
+          "title": "Intermediate projects",
+          "summary": "Projects that use what this level taught, small to demanding.",
+          "topicCount": 0,
+          "projectCount": 2,
+          "plannedLessons": 0,
+          "items": [
+            {
+              "id": "m10-overview",
+              "kind": "overview",
+              "title": "Module 10: Intermediate projects",
+              "topic": "Projects that use what this level taught, small to demanding.",
+              "published": false
+            },
+            {
+              "id": "m10-design-a-chat-system",
+              "kind": "project",
+              "number": 58,
+              "title": "Project: Design a chat system",
+              "topic": "Design a chat system",
+              "published": false
+            },
+            {
+              "id": "m10-design-a-news-feed",
+              "kind": "project",
+              "number": 59,
+              "title": "Project: Design a news feed",
+              "topic": "Design a news feed",
+              "published": false
+            },
+            {
+              "id": "m10-review",
+              "kind": "review",
+              "title": "Module 10 review",
+              "topic": "Check what you learned in Module 10",
+              "published": false
+            },
+            {
+              "id": "m10-interview",
+              "kind": "interview",
+              "title": "Module 10 interview questions",
+              "topic": "Interview questions on intermediate projects",
+              "published": false
+            }
+          ],
+          "projects": [
+            "Design a chat system",
+            "Design a news feed"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "advanced",
+      "name": "Level 3: Advanced",
+      "short": "Advanced",
+      "objective": "Handle the hardest design questions and trade-offs.",
+      "completion": [
+        "Design globally distributed systems",
+        "Plan capacity and cost",
+        "Defend a design under questioning"
+      ],
+      "modules": [
+        {
+          "id": "m11",
+          "number": 11,
+          "title": "Global systems",
+          "summary": "Multi-region architecture, data locality and compliance and conflict resolution.",
+          "topicCount": 5,
+          "projectCount": 0,
+          "plannedLessons": 5,
+          "items": [
+            {
+              "id": "m11-overview",
+              "kind": "overview",
+              "title": "Module 11: Global systems",
+              "topic": "Multi-region architecture, data locality and compliance and conflict resolution.",
+              "published": false
+            },
+            {
+              "id": "m11-multi-region-architecture",
+              "kind": "lesson",
+              "number": 41,
+              "title": "Multi-region architecture",
+              "topic": "Global systems",
+              "published": false
+            },
+            {
+              "id": "m11-data-locality-and-compliance",
+              "kind": "lesson",
+              "number": 42,
+              "title": "Data locality and compliance",
+              "topic": "Global systems",
+              "published": false
+            },
+            {
+              "id": "m11-conflict-resolution",
+              "kind": "lesson",
+              "number": 43,
+              "title": "Conflict resolution",
+              "topic": "Global systems",
+              "published": false
+            },
+            {
+              "id": "m11-latency-budgets",
+              "kind": "lesson",
+              "number": 44,
+              "title": "Latency budgets",
+              "topic": "Global systems",
+              "published": false
+            },
+            {
+              "id": "m11-traffic-management",
+              "kind": "lesson",
+              "number": 45,
+              "title": "Traffic management",
+              "topic": "Global systems",
+              "published": false
+            },
+            {
+              "id": "m11-review",
+              "kind": "review",
+              "title": "Module 11 review",
+              "topic": "Check what you learned in Module 11",
+              "published": false
+            },
+            {
+              "id": "m11-interview",
+              "kind": "interview",
+              "title": "Module 11 interview questions",
+              "topic": "Interview questions on global systems",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m12",
+          "number": 12,
+          "title": "Capacity, cost and operations",
+          "summary": "Capacity planning, cost modelling and monitoring and SLOs.",
+          "topicCount": 5,
+          "projectCount": 0,
+          "plannedLessons": 5,
+          "items": [
+            {
+              "id": "m12-overview",
+              "kind": "overview",
+              "title": "Module 12: Capacity, cost and operations",
+              "topic": "Capacity planning, cost modelling and monitoring and SLOs.",
+              "published": false
+            },
+            {
+              "id": "m12-capacity-planning",
+              "kind": "lesson",
+              "number": 46,
+              "title": "Capacity planning",
+              "topic": "Capacity, cost and operations",
+              "published": false
+            },
+            {
+              "id": "m12-cost-modelling",
+              "kind": "lesson",
+              "number": 47,
+              "title": "Cost modelling",
+              "topic": "Capacity, cost and operations",
+              "published": false
+            },
+            {
+              "id": "m12-monitoring-and-slos",
+              "kind": "lesson",
+              "number": 48,
+              "title": "Monitoring and SLOs",
+              "topic": "Capacity, cost and operations",
+              "published": false
+            },
+            {
+              "id": "m12-on-call-and-incident-response",
+              "kind": "lesson",
+              "number": 49,
+              "title": "On-call and incident response",
+              "topic": "Capacity, cost and operations",
+              "published": false
+            },
+            {
+              "id": "m12-evolving-a-design",
+              "kind": "lesson",
+              "number": 50,
+              "title": "Evolving a design",
+              "topic": "Capacity, cost and operations",
+              "published": false
+            },
+            {
+              "id": "m12-review",
+              "kind": "review",
+              "title": "Module 12 review",
+              "topic": "Check what you learned in Module 12",
+              "published": false
+            },
+            {
+              "id": "m12-interview",
+              "kind": "interview",
+              "title": "Module 12 interview questions",
+              "topic": "Interview questions on capacity, cost and operations",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m13",
+          "number": 13,
+          "title": "Worked examples: part 3",
+          "summary": "Search engine, payment system and collaborative editor.",
+          "topicCount": 5,
+          "projectCount": 0,
+          "plannedLessons": 5,
+          "items": [
+            {
+              "id": "m13-overview",
+              "kind": "overview",
+              "title": "Module 13: Worked examples: part 3",
+              "topic": "Search engine, payment system and collaborative editor.",
+              "published": false
+            },
+            {
+              "id": "m13-search-engine",
+              "kind": "lesson",
+              "number": 51,
+              "title": "Search engine",
+              "topic": "Worked examples: part 3",
+              "published": false
+            },
+            {
+              "id": "m13-payment-system",
+              "kind": "lesson",
+              "number": 52,
+              "title": "Payment system",
+              "topic": "Worked examples: part 3",
+              "published": false
+            },
+            {
+              "id": "m13-collaborative-editor",
+              "kind": "lesson",
+              "number": 53,
+              "title": "Collaborative editor",
+              "topic": "Worked examples: part 3",
+              "published": false
+            },
+            {
+              "id": "m13-metrics-platform",
+              "kind": "lesson",
+              "number": 54,
+              "title": "Metrics platform",
+              "topic": "Worked examples: part 3",
+              "published": false
+            },
+            {
+              "id": "m13-ticket-booking",
+              "kind": "lesson",
+              "number": 55,
+              "title": "Ticket booking",
+              "topic": "Worked examples: part 3",
+              "published": false
+            },
+            {
+              "id": "m13-review",
+              "kind": "review",
+              "title": "Module 13 review",
+              "topic": "Check what you learned in Module 13",
+              "published": false
+            },
+            {
+              "id": "m13-interview",
+              "kind": "interview",
+              "title": "Module 13 interview questions",
+              "topic": "Interview questions on worked examples: part 3",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m14",
+          "number": 14,
+          "title": "Advanced projects",
+          "summary": "Projects that use what this level taught, small to demanding.",
+          "topicCount": 0,
+          "projectCount": 1,
+          "plannedLessons": 0,
+          "items": [
+            {
+              "id": "m14-overview",
+              "kind": "overview",
+              "title": "Module 14: Advanced projects",
+              "topic": "Projects that use what this level taught, small to demanding.",
+              "published": false
+            },
+            {
+              "id": "m14-capstone-a-full-design-document-for-a-gl",
+              "kind": "project",
+              "number": 60,
+              "title": "Capstone: a full design document for a global product with reviewed trade-offs",
+              "topic": "a full design document for a global product with reviewed trade-offs",
+              "published": false
+            },
+            {
+              "id": "m14-review",
+              "kind": "review",
+              "title": "Module 14 review",
+              "topic": "Check what you learned in Module 14",
+              "published": false
+            },
+            {
+              "id": "m14-interview",
+              "kind": "interview",
+              "title": "Module 14 interview questions",
+              "topic": "Interview questions on advanced projects",
+              "published": false
+            }
+          ],
+          "projects": [
+            "Capstone: a full design document for a global product with reviewed trade-offs"
+          ]
+        }
+      ]
+    }
+  ],
+  "capstone": [
+    "a full design document for a global product with reviewed trade-offs"
+  ]
+}

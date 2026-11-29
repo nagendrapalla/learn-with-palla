@@ -1,0 +1,594 @@
+{
+  "start": {
+    "id": "start",
+    "title": "Start here",
+    "items": [
+      {
+        "id": "setup",
+        "kind": "setup",
+        "number": 0,
+        "title": "Before you start: prerequisites and tools",
+        "topic": "What you need, and how the course is organised",
+        "published": false
+      }
+    ]
+  },
+  "levels": [
+    {
+      "id": "intermediate",
+      "name": "Level 1: Intermediate",
+      "short": "Intermediate",
+      "objective": "Build a small set of cooperating services.",
+      "completion": [
+        "Split a system into services",
+        "Make services communicate reliably",
+        "Add discovery, gateway and configuration"
+      ],
+      "modules": [
+        {
+          "id": "m01",
+          "number": 1,
+          "title": "Service design",
+          "summary": "Monolith versus microservices, finding service boundaries and aPI design between services.",
+          "topicCount": 5,
+          "projectCount": 0,
+          "plannedLessons": 5,
+          "items": [
+            {
+              "id": "m01-overview",
+              "kind": "overview",
+              "title": "Module 1: Service design",
+              "topic": "Monolith versus microservices, finding service boundaries and aPI design between services.",
+              "published": false
+            },
+            {
+              "id": "m01-monolith-versus-microservices",
+              "kind": "lesson",
+              "number": 1,
+              "title": "Monolith versus microservices",
+              "topic": "Service design",
+              "published": false
+            },
+            {
+              "id": "m01-finding-service-boundaries",
+              "kind": "lesson",
+              "number": 2,
+              "title": "Finding service boundaries",
+              "topic": "Service design",
+              "published": false
+            },
+            {
+              "id": "m01-api-design-between-services",
+              "kind": "lesson",
+              "number": 3,
+              "title": "API design between services",
+              "topic": "Service design",
+              "published": false
+            },
+            {
+              "id": "m01-data-ownership",
+              "kind": "lesson",
+              "number": 4,
+              "title": "Data ownership",
+              "topic": "Service design",
+              "published": false
+            },
+            {
+              "id": "m01-versioning",
+              "kind": "lesson",
+              "number": 5,
+              "title": "Versioning",
+              "topic": "Service design",
+              "published": false
+            },
+            {
+              "id": "m01-review",
+              "kind": "review",
+              "title": "Module 1 review",
+              "topic": "Check what you learned in Module 1",
+              "published": false
+            },
+            {
+              "id": "m01-interview",
+              "kind": "interview",
+              "title": "Module 1 interview questions",
+              "topic": "Interview questions on service design",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m02",
+          "number": 2,
+          "title": "Communication",
+          "summary": "REST between services, messaging and events and synchronous versus asynchronous.",
+          "topicCount": 5,
+          "projectCount": 0,
+          "plannedLessons": 5,
+          "items": [
+            {
+              "id": "m02-overview",
+              "kind": "overview",
+              "title": "Module 2: Communication",
+              "topic": "REST between services, messaging and events and synchronous versus asynchronous.",
+              "published": false
+            },
+            {
+              "id": "m02-rest-between-services",
+              "kind": "lesson",
+              "number": 6,
+              "title": "REST between services",
+              "topic": "Communication",
+              "published": false
+            },
+            {
+              "id": "m02-messaging-and-events",
+              "kind": "lesson",
+              "number": 7,
+              "title": "Messaging and events",
+              "topic": "Communication",
+              "published": false
+            },
+            {
+              "id": "m02-synchronous-versus-asynchronous",
+              "kind": "lesson",
+              "number": 8,
+              "title": "Synchronous versus asynchronous",
+              "topic": "Communication",
+              "published": false
+            },
+            {
+              "id": "m02-idempotency",
+              "kind": "lesson",
+              "number": 9,
+              "title": "Idempotency",
+              "topic": "Communication",
+              "published": false
+            },
+            {
+              "id": "m02-handling-failures",
+              "kind": "lesson",
+              "number": 10,
+              "title": "Handling failures",
+              "topic": "Communication",
+              "published": false
+            },
+            {
+              "id": "m02-review",
+              "kind": "review",
+              "title": "Module 2 review",
+              "topic": "Check what you learned in Module 2",
+              "published": false
+            },
+            {
+              "id": "m02-interview",
+              "kind": "interview",
+              "title": "Module 2 interview questions",
+              "topic": "Interview questions on communication",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m03",
+          "number": 3,
+          "title": "Platform services",
+          "summary": "Service discovery, aPI gateway and central configuration.",
+          "topicCount": 5,
+          "projectCount": 0,
+          "plannedLessons": 5,
+          "items": [
+            {
+              "id": "m03-overview",
+              "kind": "overview",
+              "title": "Module 3: Platform services",
+              "topic": "Service discovery, aPI gateway and central configuration.",
+              "published": false
+            },
+            {
+              "id": "m03-service-discovery",
+              "kind": "lesson",
+              "number": 11,
+              "title": "Service discovery",
+              "topic": "Platform services",
+              "published": false
+            },
+            {
+              "id": "m03-api-gateway",
+              "kind": "lesson",
+              "number": 12,
+              "title": "API gateway",
+              "topic": "Platform services",
+              "published": false
+            },
+            {
+              "id": "m03-central-configuration",
+              "kind": "lesson",
+              "number": 13,
+              "title": "Central configuration",
+              "topic": "Platform services",
+              "published": false
+            },
+            {
+              "id": "m03-load-balancing",
+              "kind": "lesson",
+              "number": 14,
+              "title": "Load balancing",
+              "topic": "Platform services",
+              "published": false
+            },
+            {
+              "id": "m03-authentication-across-services",
+              "kind": "lesson",
+              "number": 15,
+              "title": "Authentication across services",
+              "topic": "Platform services",
+              "published": false
+            },
+            {
+              "id": "m03-review",
+              "kind": "review",
+              "title": "Module 3 review",
+              "topic": "Check what you learned in Module 3",
+              "published": false
+            },
+            {
+              "id": "m03-interview",
+              "kind": "interview",
+              "title": "Module 3 interview questions",
+              "topic": "Interview questions on platform services",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m04",
+          "number": 4,
+          "title": "Resilience",
+          "summary": "Timeouts and retries, circuit breakers and bulkheads.",
+          "topicCount": 5,
+          "projectCount": 0,
+          "plannedLessons": 5,
+          "items": [
+            {
+              "id": "m04-overview",
+              "kind": "overview",
+              "title": "Module 4: Resilience",
+              "topic": "Timeouts and retries, circuit breakers and bulkheads.",
+              "published": false
+            },
+            {
+              "id": "m04-timeouts-and-retries",
+              "kind": "lesson",
+              "number": 16,
+              "title": "Timeouts and retries",
+              "topic": "Resilience",
+              "published": false
+            },
+            {
+              "id": "m04-circuit-breakers",
+              "kind": "lesson",
+              "number": 17,
+              "title": "Circuit breakers",
+              "topic": "Resilience",
+              "published": false
+            },
+            {
+              "id": "m04-bulkheads",
+              "kind": "lesson",
+              "number": 18,
+              "title": "Bulkheads",
+              "topic": "Resilience",
+              "published": false
+            },
+            {
+              "id": "m04-fallbacks",
+              "kind": "lesson",
+              "number": 19,
+              "title": "Fallbacks",
+              "topic": "Resilience",
+              "published": false
+            },
+            {
+              "id": "m04-testing-failure",
+              "kind": "lesson",
+              "number": 20,
+              "title": "Testing failure",
+              "topic": "Resilience",
+              "published": false
+            },
+            {
+              "id": "m04-review",
+              "kind": "review",
+              "title": "Module 4 review",
+              "topic": "Check what you learned in Module 4",
+              "published": false
+            },
+            {
+              "id": "m04-interview",
+              "kind": "interview",
+              "title": "Module 4 interview questions",
+              "topic": "Interview questions on resilience",
+              "published": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "advanced",
+      "name": "Level 2: Advanced",
+      "short": "Advanced",
+      "objective": "Run microservices in production.",
+      "completion": [
+        "Trace a request across services",
+        "Handle distributed data consistency",
+        "Deploy and scale with containers"
+      ],
+      "modules": [
+        {
+          "id": "m05",
+          "number": 5,
+          "title": "Distributed data",
+          "summary": "Database per service, sagas and outbox pattern.",
+          "topicCount": 5,
+          "projectCount": 0,
+          "plannedLessons": 5,
+          "items": [
+            {
+              "id": "m05-overview",
+              "kind": "overview",
+              "title": "Module 5: Distributed data",
+              "topic": "Database per service, sagas and outbox pattern.",
+              "published": false
+            },
+            {
+              "id": "m05-database-per-service",
+              "kind": "lesson",
+              "number": 21,
+              "title": "Database per service",
+              "topic": "Distributed data",
+              "published": false
+            },
+            {
+              "id": "m05-sagas",
+              "kind": "lesson",
+              "number": 22,
+              "title": "Sagas",
+              "topic": "Distributed data",
+              "published": false
+            },
+            {
+              "id": "m05-outbox-pattern",
+              "kind": "lesson",
+              "number": 23,
+              "title": "Outbox pattern",
+              "topic": "Distributed data",
+              "published": false
+            },
+            {
+              "id": "m05-eventual-consistency",
+              "kind": "lesson",
+              "number": 24,
+              "title": "Eventual consistency",
+              "topic": "Distributed data",
+              "published": false
+            },
+            {
+              "id": "m05-query-composition",
+              "kind": "lesson",
+              "number": 25,
+              "title": "Query composition",
+              "topic": "Distributed data",
+              "published": false
+            },
+            {
+              "id": "m05-review",
+              "kind": "review",
+              "title": "Module 5 review",
+              "topic": "Check what you learned in Module 5",
+              "published": false
+            },
+            {
+              "id": "m05-interview",
+              "kind": "interview",
+              "title": "Module 5 interview questions",
+              "topic": "Interview questions on distributed data",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m06",
+          "number": 6,
+          "title": "Observability",
+          "summary": "Distributed tracing, metrics and log correlation.",
+          "topicCount": 5,
+          "projectCount": 0,
+          "plannedLessons": 5,
+          "items": [
+            {
+              "id": "m06-overview",
+              "kind": "overview",
+              "title": "Module 6: Observability",
+              "topic": "Distributed tracing, metrics and log correlation.",
+              "published": false
+            },
+            {
+              "id": "m06-distributed-tracing",
+              "kind": "lesson",
+              "number": 26,
+              "title": "Distributed tracing",
+              "topic": "Observability",
+              "published": false
+            },
+            {
+              "id": "m06-metrics",
+              "kind": "lesson",
+              "number": 27,
+              "title": "Metrics",
+              "topic": "Observability",
+              "published": false
+            },
+            {
+              "id": "m06-log-correlation",
+              "kind": "lesson",
+              "number": 28,
+              "title": "Log correlation",
+              "topic": "Observability",
+              "published": false
+            },
+            {
+              "id": "m06-health-and-readiness",
+              "kind": "lesson",
+              "number": 29,
+              "title": "Health and readiness",
+              "topic": "Observability",
+              "published": false
+            },
+            {
+              "id": "m06-alerting",
+              "kind": "lesson",
+              "number": 30,
+              "title": "Alerting",
+              "topic": "Observability",
+              "published": false
+            },
+            {
+              "id": "m06-review",
+              "kind": "review",
+              "title": "Module 6 review",
+              "topic": "Check what you learned in Module 6",
+              "published": false
+            },
+            {
+              "id": "m06-interview",
+              "kind": "interview",
+              "title": "Module 6 interview questions",
+              "topic": "Interview questions on observability",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m07",
+          "number": 7,
+          "title": "Deployment",
+          "summary": "Containers and Kubernetes, cI/CD for many services and blue-green and canary.",
+          "topicCount": 5,
+          "projectCount": 0,
+          "plannedLessons": 5,
+          "items": [
+            {
+              "id": "m07-overview",
+              "kind": "overview",
+              "title": "Module 7: Deployment",
+              "topic": "Containers and Kubernetes, cI/CD for many services and blue-green and canary.",
+              "published": false
+            },
+            {
+              "id": "m07-containers-and-kubernetes",
+              "kind": "lesson",
+              "number": 31,
+              "title": "Containers and Kubernetes",
+              "topic": "Deployment",
+              "published": false
+            },
+            {
+              "id": "m07-ci-cd-for-many-services",
+              "kind": "lesson",
+              "number": 32,
+              "title": "CI/CD for many services",
+              "topic": "Deployment",
+              "published": false
+            },
+            {
+              "id": "m07-blue-green-and-canary",
+              "kind": "lesson",
+              "number": 33,
+              "title": "Blue-green and canary",
+              "topic": "Deployment",
+              "published": false
+            },
+            {
+              "id": "m07-service-mesh-idea",
+              "kind": "lesson",
+              "number": 34,
+              "title": "Service mesh (idea)",
+              "topic": "Deployment",
+              "published": false
+            },
+            {
+              "id": "m07-cost-and-complexity",
+              "kind": "lesson",
+              "number": 35,
+              "title": "Cost and complexity",
+              "topic": "Deployment",
+              "published": false
+            },
+            {
+              "id": "m07-review",
+              "kind": "review",
+              "title": "Module 7 review",
+              "topic": "Check what you learned in Module 7",
+              "published": false
+            },
+            {
+              "id": "m07-interview",
+              "kind": "interview",
+              "title": "Module 7 interview questions",
+              "topic": "Interview questions on deployment",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m08",
+          "number": 8,
+          "title": "Advanced projects",
+          "summary": "Projects that use what this level taught, small to demanding.",
+          "topicCount": 0,
+          "projectCount": 1,
+          "plannedLessons": 0,
+          "items": [
+            {
+              "id": "m08-overview",
+              "kind": "overview",
+              "title": "Module 8: Advanced projects",
+              "topic": "Projects that use what this level taught, small to demanding.",
+              "published": false
+            },
+            {
+              "id": "m08-capstone-an-order-platform-of-five-servi",
+              "kind": "project",
+              "number": 36,
+              "title": "Capstone: an order platform of five services with tracing and a failure drill",
+              "topic": "an order platform of five services with tracing and a failure drill",
+              "published": false
+            },
+            {
+              "id": "m08-review",
+              "kind": "review",
+              "title": "Module 8 review",
+              "topic": "Check what you learned in Module 8",
+              "published": false
+            },
+            {
+              "id": "m08-interview",
+              "kind": "interview",
+              "title": "Module 8 interview questions",
+              "topic": "Interview questions on advanced projects",
+              "published": false
+            }
+          ],
+          "projects": [
+            "Capstone: an order platform of five services with tracing and a failure drill"
+          ]
+        }
+      ]
+    }
+  ],
+  "capstone": [
+    "an order platform of five services with tracing and a failure drill"
+  ]
+}

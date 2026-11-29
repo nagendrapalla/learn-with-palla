@@ -1,6 +1,6 @@
 # Master course catalogue
 
-Nine tracks, 74 courses. The IDs go up to 75, because T1-02 is retired and its ID is kept (IDs are never reused). Each course has an ID, the levels it covers (B = Beginner, I = Intermediate,
+Ten tracks, 92 courses. The IDs go up to 93, because T1-02 is retired and its ID is kept (IDs are never reused). Each course has an ID, the levels it covers (B = Beginner, I = Intermediate,
 A = Advanced), its status (see the vocabulary in [README.md](README.md)), and a one-sentence scope.
 Prerequisites are in [PREREQUISITES.md](PREREQUISITES.md); the order of publishing is in
 [PUBLISHING_ROADMAP.md](PUBLISHING_ROADMAP.md).
@@ -17,52 +17,60 @@ projects. "B–A" means the course has modules at all three levels.
 | T1-01 | Core Java | B–A | **Published** (32 modules, 143 lessons, 26 projects) | The existing course *Complete Core Java* (`/java`): the language, the JVM, collections, streams, concurrency and virtual threads, JDBC, and Java 8 to 27 evolution. Frameworks, build tools and design patterns are excluded and belong to other courses. This course absorbed what the plan first called Advanced Java |
 | T1-02 | Advanced Java | n/a | **Retired**, merged into T1-01 | Its planned scope (concurrency, the memory model, JVM internals, streams, Java version evolution) is Level 3 of T1-01, *Complete Core Java*. The ID stays so references remain valid, and is never reused |
 | T1-03 | Python Programming | B–A | **Published** (34 modules, 162 lessons, 26 projects) | The existing course *Complete Python Programming*, from the first program to internals, concurrency and performance |
-| T1-04 | Data Structures and Algorithms using Python | B–A | Planned | Structures, algorithms, complexity and problem solving, implemented in Python |
+| T1-04 | Data Structures and Algorithms using Python | B–A | In progress (roadmap) | Structures, algorithms, complexity and problem solving, implemented in Python |
 | T1-05 | JavaScript | B–I | Planned (announced on the site) | The language, the browser and the runtime, asynchronous code, and modern JavaScript |
-| T1-06 | SQL Fundamentals | B–I | Planned | Relational thinking and standard SQL: querying, joins, aggregation, modelling, constraints and transactions |
-| T1-07 | MySQL | I | Planned | MySQL specifically: its engines, indexing and query plans, administration basics and its differences from standard SQL |
-| T1-08 | PostgreSQL | I–A | Planned | PostgreSQL specifically: its type system, indexing options, query planner, concurrency model and extensions |
+| T1-06 | SQL Fundamentals | B–I | In progress (roadmap) | Relational thinking and standard SQL: querying, joins, aggregation, modelling, constraints and transactions |
+| T1-07 | MySQL | I | In progress (roadmap) | MySQL specifically: its engines, indexing and query plans, administration basics and its differences from standard SQL |
+| T1-08 | PostgreSQL | I–A | In progress (roadmap) | PostgreSQL specifically: its type system, indexing options, query planner, concurrency model and extensions |
+| T1-09 | Cracking the Coding Interview for SDE Jobs | B–A | In progress (roadmap) | Prepare for software engineer interviews: a method for problems, the patterns that recur, design rounds and behavioural answers. 16 modules, 65 lessons |
 
 ## Track 2: Backend Engineering, Java Ecosystem
 
 | ID | Course | Levels | Status | Scope |
 | --- | --- | --- | --- | --- |
-| T2-01 | Spring Framework | I–A | Planned | The container underneath Spring: dependency injection, bean lifecycle, configuration, AOP and how the framework works inside |
-| T2-02 | Spring Boot | B–A | Planned | Building and running Spring applications with Boot: auto-configuration, web layer, configuration, testing and production features |
-| T2-03 | Spring Security | I–A | Planned | Authentication, authorization, the filter chain, sessions and tokens, and securing a Spring application |
-| T2-04 | Spring Data JPA | I | Planned | Repositories, queries, transactions and paging with Spring Data over JPA |
-| T2-05 | Hibernate and JPA | I–A | Planned | The persistence model: entity mapping, the persistence context, fetching, caching and the problems they cause |
-| T2-06 | Microservices using Spring Boot | I–A | Planned | Building a system of Spring Boot services: service boundaries, communication, configuration, resilience and deployment |
-| T2-07 | Event-Driven Architecture | I–A | Planned | Events, messaging and streaming in practice: brokers, delivery guarantees, idempotency and event-driven services |
-| T2-08 | Distributed Systems Engineering | A | Planned | Building and operating distributed systems in code: failure handling, replication in practice, messaging, tracing and testing under failure |
+| T2-01 | Spring Framework | I–A | In progress (roadmap) | The container underneath Spring: dependency injection, bean lifecycle, configuration, AOP and how the framework works inside |
+| T2-02 | Spring Boot | B–A | In progress (roadmap) | Building and running Spring applications with Boot: auto-configuration, web layer, configuration, testing and production features |
+| T2-03 | Spring Security | I–A | In progress (roadmap) | Authentication, authorization, the filter chain, sessions and tokens, and securing a Spring application |
+| T2-04 | Spring Data JPA | I | In progress (roadmap) | Repositories, queries, transactions and paging with Spring Data over JPA |
+| T2-05 | Hibernate and JPA | I–A | In progress (roadmap) | The persistence model: entity mapping, the persistence context, fetching, caching and the problems they cause |
+| T2-06 | Microservices using Spring Boot | I–A | In progress (roadmap) | Building a system of Spring Boot services: service boundaries, communication, configuration, resilience and deployment |
+| T2-07 | Event-Driven Architecture | I–A | In progress (roadmap) | Events, messaging and streaming in practice: brokers, delivery guarantees, idempotency and event-driven services |
+| T2-08 | Distributed Systems Engineering | A | In progress (roadmap) | Building and operating distributed systems in code: failure handling, replication in practice, messaging, tracing and testing under failure |
 
 ## Track 3: Software Architecture and System Design
 
 | ID | Course | Levels | Status | Scope |
 | --- | --- | --- | --- | --- |
 | T3-01 | Software Architecture Fundamentals | B–A | **Published** (38 of 60 lessons) | The existing course *60 Days of Software Architecture*. It is the survey that the standalone courses below go deeper on |
-| T3-02 | System Design | I–A | Planned | Taking an open problem to a design: requirements, estimation, scalability, reliability and trade-offs |
-| T3-03 | High-Level Design (HLD) | I–A | Planned | Components, services, integrations, infrastructure and data flow for a whole system |
-| T3-04 | Low-Level Design (LLD) | I–A | Planned | Classes, interfaces, APIs and object interactions inside a component |
-| T3-05 | Design Patterns | I | Planned | Reusable solutions to recurring design problems, when to use each and when not to |
-| T3-06 | SOLID Principles | B–I | Planned | The object-oriented design principles, with code that breaks them and code that follows them |
-| T3-07 | Domain-Driven Design (DDD) | I–A | Planned | Modelling a business domain: language, bounded contexts, aggregates and strategic design |
-| T3-08 | Distributed Systems Design | I–A | Planned | The design-level concepts: consistency, partitioning, replication, time, consensus and their trade-offs, independent of a language |
-| T3-09 | Architecture Decision Records (ADR) | B–I | Planned | Recording, reviewing and maintaining architecture decisions. Small enough to be a short course |
-| T3-10 | Solution Architect | I–A | Planned | The solution architect's job: turning one organization's business need into a complete, costed and defensible technical solution, choosing among options, fitting existing systems, and carrying it from proposal to delivery |
+| T3-02 | System Design | I–A | In progress (roadmap) | Taking an open problem to a design: requirements, estimation, scalability, reliability and trade-offs |
+| T3-03 | High-Level Design (HLD) | I–A | In progress (roadmap) | Components, services, integrations, infrastructure and data flow for a whole system |
+| T3-04 | Low-Level Design (LLD) | I–A | In progress (roadmap) | Classes, interfaces, APIs and object interactions inside a component |
+| T3-05 | Design Patterns | I | In progress (roadmap) | Reusable solutions to recurring design problems, when to use each and when not to |
+| T3-06 | Design Principles | B–I | In progress (roadmap) | The object-oriented design principles, with code that breaks them and code that follows them |
+| T3-07 | Domain-Driven Design (DDD) | I–A | In progress (roadmap) | Modelling a business domain: language, bounded contexts, aggregates and strategic design |
+| T3-08 | Distributed Systems Design | I–A | In progress (roadmap) | The design-level concepts: consistency, partitioning, replication, time, consensus and their trade-offs, independent of a language |
+| T3-09 | Architecture Decision Records (ADR) | B–I | In progress (roadmap) | Recording, reviewing and maintaining architecture decisions. Small enough to be a short course |
+| T3-10 | Solution Architect | I–A | In progress (roadmap) | The solution architect's job: turning one organization's business need into a complete, costed and defensible technical solution, choosing among options, fitting existing systems, and carrying it from proposal to delivery |
+| T3-11 | Attribute-Driven Design (ADD) | I–A | In progress (roadmap) | Design architectures from quality attributes: scenarios, tactics, design iterations and evaluation. 7 modules, 30 lessons |
+| T3-12 | Software Architecture Patterns | I–A | In progress (roadmap) | Compare the main architecture patterns: layered, hexagonal, event-driven, microkernel, pipeline and more. 7 modules, 30 lessons |
+| T3-13 | Architecting Modern Applications | I–A | In progress (roadmap) | Choose between monolith, modular monolith, microservices, serverless and cloud-native architectures, with evidence. 8 modules, 35 lessons |
+| T3-14 | Security Considerations for Software Architects | I–A | In progress (roadmap) | Design security into architectures: threat modelling, trust boundaries, identity, data protection and compliance. 7 modules, 30 lessons |
+| T3-15 | Documenting and Reviewing Software Architectures | I–A | In progress (roadmap) | Document architectures so people can use them, and review them so problems are found early. 6 modules, 25 lessons |
+| T3-16 | DevOps and Software Architecture | I–A | In progress (roadmap) | See how architecture and DevOps shape each other: deployability, observability, delivery pipelines and operability. 7 modules, 30 lessons |
+| T3-17 | Soft Skills for Software Architects | B–I | In progress (roadmap) | Build the human skills architects need: communication, influence, facilitation, negotiation and leadership. 6 modules, 25 lessons |
 
 ## Track 4: Artificial Intelligence and Machine Learning
 
 | ID | Course | Levels | Status | Scope |
 | --- | --- | --- | --- | --- |
-| T4-01 | Mathematics for Machine Learning | B–I | Planned | The linear algebra, calculus, probability and statistics that machine learning uses, taught for that use |
-| T4-02 | Machine Learning | B–A | Planned | Classical algorithms and model development: data preparation, training, evaluation and error analysis |
-| T4-03 | Artificial and Computational Intelligence | I | Planned | Search, planning, knowledge representation and computational-intelligence methods such as evolutionary computing |
-| T4-04 | Deep Neural Networks | I–A | Planned | Neural architectures, training, optimization and evaluation |
-| T4-05 | Natural Language Processing (NLP) | I–A | Planned | Processing language: text pipelines, tokenization, embeddings and language models, and the tasks built on them |
-| T4-06 | Deep Reinforcement Learning | A | Planned | Learning from interaction: the reinforcement-learning foundations, then deep methods |
-| T4-07 | Computer Vision | I–A | Planned | Images and video: classical methods, convolutional and transformer models, and applications |
-| T4-08 | Applied AI Projects | A | Planned | End-to-end projects that combine the track: data, modelling, evaluation and delivery |
+| T4-01 | Mathematics for Machine Learning | B–I | In progress (roadmap) | The linear algebra, calculus, probability and statistics that machine learning uses, taught for that use |
+| T4-02 | Machine Learning | B–A | In progress (roadmap) | Classical algorithms and model development: data preparation, training, evaluation and error analysis |
+| T4-03 | Artificial and Computational Intelligence | I | In progress (roadmap) | Search, planning, knowledge representation and computational-intelligence methods such as evolutionary computing |
+| T4-04 | Deep Neural Networks | I–A | In progress (roadmap) | Neural architectures, training, optimization and evaluation |
+| T4-05 | Natural Language Processing (NLP) | I–A | In progress (roadmap) | Processing language: text pipelines, tokenization, embeddings and language models, and the tasks built on them |
+| T4-06 | Deep Reinforcement Learning | A | In progress (roadmap) | Learning from interaction: the reinforcement-learning foundations, then deep methods |
+| T4-07 | Computer Vision | I–A | In progress (roadmap) | Images and video: classical methods, convolutional and transformer models, and applications |
+| T4-08 | Applied AI Projects | A | In progress (roadmap) | End-to-end projects that combine the track: data, modelling, evaluation and delivery |
 
 ## Track 5: Generative AI and LLM Engineering
 
@@ -90,36 +98,40 @@ projects. "B–A" means the course has modules at all three levels.
 | ID | Course | Levels | Status | Scope |
 | --- | --- | --- | --- | --- |
 | T6-01 | Architecting AI Systems | I–A | In progress (roadmap) | The end-to-end architecture of an AI-powered application and where the model sits in it |
-| T6-02 | Enterprise AI Architecture | A | Planned | AI in an organization: platforms, data, integration with existing systems, governance and cost |
-| T6-03 | Agentic AI Architecture | A | Planned | Architectures for systems of autonomous or semi-autonomous agents and the decisions that shape them |
-| T6-04 | Multi-Agent Systems | A | Planned | Several agents working together: coordination, communication, delegation and failure modes |
-| T6-05 | AI Application Design Patterns | I–A | Planned | Recurring designs in AI applications and when each applies |
-| T6-06 | AI Infrastructure and Deployment | I–A | Planned | Serving models, scaling inference, hosting choices, cost and release engineering for AI |
-| T6-07 | AI Development Lifecycle (ADLC) | I–A | Planned | Lifecycle management of AI systems: evaluation, deployment, monitoring, governance and continuous improvement |
-| T6-08 | Production AI Systems | A | Planned | Running AI in production: reliability, incidents, quality over time, security and operating cost |
+| T6-02 | Enterprise AI Architecture | A | In progress (roadmap) | AI in an organization: platforms, data, integration with existing systems, governance and cost |
+| T6-03 | Agentic AI Architecture | A | In progress (roadmap) | Architectures for systems of autonomous or semi-autonomous agents and the decisions that shape them |
+| T6-04 | Multi-Agent Systems | A | In progress (roadmap) | Several agents working together: coordination, communication, delegation and failure modes |
+| T6-05 | AI Application Design Patterns | I–A | In progress (roadmap) | Recurring designs in AI applications and when each applies |
+| T6-06 | AI Infrastructure and Deployment | I–A | In progress (roadmap) | Serving models, scaling inference, hosting choices, cost and release engineering for AI |
+| T6-07 | AI Development Lifecycle (ADLC) | I–A | In progress (roadmap) | Lifecycle management of AI systems: evaluation, deployment, monitoring, governance and continuous improvement |
+| T6-08 | Production AI Systems | A | In progress (roadmap) | Running AI in production: reliability, incidents, quality over time, security and operating cost |
 
 ## Track 7: Frontend and Full-Stack Development
 
 | ID | Course | Levels | Status | Scope |
 | --- | --- | --- | --- | --- |
-| T7-01 | React | B–A | Planned | Components, state, rendering and the React ecosystem |
-| T7-02 | Angular | B–A | Planned | The Angular framework: components, modules, services, routing and tooling |
-| T7-03 | Node.js | B–A | Planned | JavaScript on the server: the runtime, the event loop, APIs, and building services |
-| T7-04 | Full-Stack Application Development | I–A | Planned | A whole application from interface to data, wired together and shipped |
-| T7-05 | Frontend Architecture | A | Planned | Structuring large frontends: state, modularity, rendering strategies and team boundaries |
-| T7-06 | Frontend Performance and Optimization | I–A | Planned | Measuring and improving load, rendering and interaction speed |
+| T7-01 | React | B–A | In progress (roadmap) | Components, state, rendering and the React ecosystem |
+| T7-02 | Angular | B–A | In progress (roadmap) | The Angular framework: components, modules, services, routing and tooling |
+| T7-03 | Node.js | B–A | In progress (roadmap) | JavaScript on the server: the runtime, the event loop, APIs, and building services |
+| T7-04 | Full-Stack Application Development | I–A | In progress (roadmap) | A whole application from interface to data, wired together and shipped |
+| T7-05 | Frontend Architecture | A | In progress (roadmap) | Structuring large frontends: state, modularity, rendering strategies and team boundaries |
+| T7-06 | Frontend Performance and Optimization | I–A | In progress (roadmap) | Measuring and improving load, rendering and interaction speed |
 
 ## Track 8: Engineering Practices and Professional Development
 
 | ID | Course | Levels | Status | Scope |
 | --- | --- | --- | --- | --- |
-| T8-01 | Clean Code and Refactoring | B–I | Planned | Writing readable code and changing existing code safely |
-| T8-02 | Software Testing and Test Automation | B–A | Planned | Test design, test levels, automation and a test strategy |
-| T8-03 | CI/CD and DevOps Fundamentals | B–I | Planned | Building, testing and delivering software automatically, and operating what is delivered |
-| T8-04 | Cloud-Native Application Development | I–A | Planned | Designing and running applications for containers and managed platforms |
-| T8-05 | Application Security | I–A | Planned | Finding and preventing vulnerabilities in application code and its deployment |
-| T8-06 | Performance Engineering | I–A | Planned | Measuring, profiling and improving performance of running systems |
-| T8-07 | Technical Leadership for Engineers | I–A | Planned | Leading technical work without necessarily managing people: influence, decisions, communication and mentoring |
+| T8-01 | Clean Code and Refactoring | B–I | In progress (roadmap) | Writing readable code and changing existing code safely |
+| T8-02 | Software Testing and Test Automation | B–A | In progress (roadmap) | Test design, test levels, automation and a test strategy |
+| T8-03 | CI/CD and DevOps Fundamentals | B–I | In progress (roadmap) | Building, testing and delivering software automatically, and operating what is delivered |
+| T8-04 | Cloud-Native Application Development | I–A | In progress (roadmap) | Designing and running applications for containers and managed platforms |
+| T8-05 | Application Security | I–A | In progress (roadmap) | Finding and preventing vulnerabilities in application code and its deployment |
+| T8-06 | Performance Engineering | I–A | In progress (roadmap) | Measuring, profiling and improving performance of running systems |
+| T8-07 | Technical Leadership for Engineers | I–A | In progress (roadmap) | Leading technical work without necessarily managing people: influence, decisions, communication and mentoring |
+| T8-08 | Git and GitHub for Developers | B–I | In progress (roadmap) | Use Git and GitHub with confidence: commits, branches, merging, pull requests, collaboration and recovering from mistakes. 8 modules, 30 lessons |
+| T8-09 | Cloud Fundamentals | B–I | In progress (roadmap) | Learn cloud computing: compute, storage, networking, databases, identity, cost and the main service models. 7 modules, 25 lessons |
+| T8-10 | Test-Driven Development | B–I | In progress (roadmap) | Learn TDD: the red-green-refactor cycle, designing through tests, and applying TDD to real code. 6 modules, 20 lessons |
+| T8-11 | Software Development Life Cycle (SDLC) and Methodologies | B–I | In progress (roadmap) | Learn how software is planned, built, tested and released: SDLC phases, Agile, Scrum, Kanban and DevOps. 7 modules, 30 lessons |
 
 ## Track 9: AI Role Tracks
 
@@ -130,9 +142,22 @@ courses by ID. It never reproduces them.
 | ID | Course | Levels | Status | Scope |
 | --- | --- | --- | --- | --- |
 | T9-01 | AI for Full Stack and Backend Engineers | I–A | In progress (roadmap) | Model clients in Python, Spring Boot and Node.js, AI APIs and streaming, backend integration patterns, vector and hybrid search in PostgreSQL, conversation state, production RAG, agent execution, secure tools, testing and release, and coding agents. 11 modules and a capstone |
-| T9-02 | AI for Data Analysts | I–A | In progress (roadmap) | AI-assisted SQL, text-to-SQL systems, AI-powered BI, conversational analytics, AI-assisted statistics, automated reporting, semantic layers, data storytelling and validating AI-generated results. 9 modules and a capstone |
+| T9-02 | AI for Data Analysts | B–A | In progress (roadmap) | A job-ready path from zero: Excel, SQL, Python and Pandas, statistics, Power BI, advanced SQL, modern data stack, metrics and semantic layers, storytelling, then AI: generative AI and prompting fundamentals, AI-powered SQL, Python and BI, automated reporting and agents, validating AI results, and a portfolio with a capstone. 20 modules, 148 lessons and 280 practice exercises. Outline: `docs/data-analyst-2027/` |
 | T9-03 | AI for Data Engineers | I–A | In progress (roadmap) | AI-ready data platforms, pipelines, document ingestion, embedding pipelines, vector and hybrid search infrastructure, RAG data pipelines, data quality, governance and lineage, streaming, and scale. 11 modules and a capstone |
 | T9-04 | AI for Data Scientists | I–A | In progress (roadmap) | Mathematics and statistics for AI, classical ML, features and model selection, deep learning, NLP and transformers, fine-tuning, parameter-efficient methods, evaluation, generative models, MLOps, explainability and fairness. 11 modules and a capstone |
+
+## Track 10: Language Frameworks
+
+Frameworks for the languages on the site that Track 2 (Java and Spring) and Track 7 (JavaScript front end and Node.js) do not already cover.
+
+| ID | Course | Levels | Status | Scope |
+| --- | --- | --- | --- | --- |
+| T10-01 | Django | B–A | In progress (roadmap) | Build web applications with Django: models, views, templates, forms, the admin, REST APIs and deployment. 10 modules, 40 lessons |
+| T10-02 | FastAPI | B–A | In progress (roadmap) | Build fast Python APIs with FastAPI: type hints, validation, async, dependency injection, databases and testing. 10 modules, 40 lessons |
+| T10-03 | Flask | B–I | In progress (roadmap) | Build web applications and APIs with Flask: routing, templates, extensions, testing and deployment. 7 modules, 25 lessons |
+| T10-04 | Express.js | B–I | In progress (roadmap) | Build web servers and APIs with Express: routing, middleware, validation, authentication and testing. 7 modules, 25 lessons |
+| T10-05 | NestJS | I–A | In progress (roadmap) | Build structured back ends with NestJS and TypeScript: modules, providers, controllers, pipes, guards and testing. 7 modules, 30 lessons |
+| T10-06 | Next.js | I–A | In progress (roadmap) | Build full-stack React applications with Next.js: routing, rendering strategies, data fetching, APIs and deployment. 7 modules, 30 lessons |
 
 ## Keeping similar courses apart
 

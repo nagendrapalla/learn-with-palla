@@ -1,0 +1,450 @@
+{
+  "start": {
+    "id": "start",
+    "title": "Start here",
+    "items": [
+      {
+        "id": "setup",
+        "kind": "setup",
+        "number": 0,
+        "title": "Before you start: prerequisites and tools",
+        "topic": "What you need, and how the course is organised",
+        "published": false
+      }
+    ]
+  },
+  "levels": [
+    {
+      "id": "intermediate",
+      "name": "Level 1: Intermediate",
+      "short": "Intermediate",
+      "objective": "Document an architecture clearly.",
+      "completion": [
+        "Choose views for different audiences",
+        "Draw readable diagrams",
+        "Keep documentation useful and current"
+      ],
+      "modules": [
+        {
+          "id": "m01",
+          "number": 1,
+          "title": "Why and what to document",
+          "summary": "Audiences and needs, views and viewpoints and documentation that gets read.",
+          "topicCount": 5,
+          "projectCount": 0,
+          "plannedLessons": 5,
+          "items": [
+            {
+              "id": "m01-overview",
+              "kind": "overview",
+              "title": "Module 1: Why and what to document",
+              "topic": "Audiences and needs, views and viewpoints and documentation that gets read.",
+              "published": false
+            },
+            {
+              "id": "m01-audiences-and-needs",
+              "kind": "lesson",
+              "number": 1,
+              "title": "Audiences and needs",
+              "topic": "Why and what to document",
+              "published": false
+            },
+            {
+              "id": "m01-views-and-viewpoints",
+              "kind": "lesson",
+              "number": 2,
+              "title": "Views and viewpoints",
+              "topic": "Why and what to document",
+              "published": false
+            },
+            {
+              "id": "m01-documentation-that-gets-read",
+              "kind": "lesson",
+              "number": 3,
+              "title": "Documentation that gets read",
+              "topic": "Why and what to document",
+              "published": false
+            },
+            {
+              "id": "m01-architecture-decision-records",
+              "kind": "lesson",
+              "number": 4,
+              "title": "Architecture decision records",
+              "topic": "Why and what to document",
+              "published": false
+            },
+            {
+              "id": "m01-docs-as-code",
+              "kind": "lesson",
+              "number": 5,
+              "title": "Docs as code",
+              "topic": "Why and what to document",
+              "published": false
+            },
+            {
+              "id": "m01-review",
+              "kind": "review",
+              "title": "Module 1 review",
+              "topic": "Check what you learned in Module 1",
+              "published": false
+            },
+            {
+              "id": "m01-interview",
+              "kind": "interview",
+              "title": "Module 1 interview questions",
+              "topic": "Interview questions on why and what to document",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m02",
+          "number": 2,
+          "title": "Diagrams that work",
+          "summary": "The C4 model, uML essentials and sequence and deployment diagrams.",
+          "topicCount": 5,
+          "projectCount": 0,
+          "plannedLessons": 5,
+          "items": [
+            {
+              "id": "m02-overview",
+              "kind": "overview",
+              "title": "Module 2: Diagrams that work",
+              "topic": "The C4 model, uML essentials and sequence and deployment diagrams.",
+              "published": false
+            },
+            {
+              "id": "m02-the-c4-model",
+              "kind": "lesson",
+              "number": 6,
+              "title": "The C4 model",
+              "topic": "Diagrams that work",
+              "published": false
+            },
+            {
+              "id": "m02-uml-essentials",
+              "kind": "lesson",
+              "number": 7,
+              "title": "UML essentials",
+              "topic": "Diagrams that work",
+              "published": false
+            },
+            {
+              "id": "m02-sequence-and-deployment-diagrams",
+              "kind": "lesson",
+              "number": 8,
+              "title": "Sequence and deployment diagrams",
+              "topic": "Diagrams that work",
+              "published": false
+            },
+            {
+              "id": "m02-notation-and-legends",
+              "kind": "lesson",
+              "number": 9,
+              "title": "Notation and legends",
+              "topic": "Diagrams that work",
+              "published": false
+            },
+            {
+              "id": "m02-tools",
+              "kind": "lesson",
+              "number": 10,
+              "title": "Tools",
+              "topic": "Diagrams that work",
+              "published": false
+            },
+            {
+              "id": "m02-review",
+              "kind": "review",
+              "title": "Module 2 review",
+              "topic": "Check what you learned in Module 2",
+              "published": false
+            },
+            {
+              "id": "m02-interview",
+              "kind": "interview",
+              "title": "Module 2 interview questions",
+              "topic": "Interview questions on diagrams that work",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m03",
+          "number": 3,
+          "title": "Documenting quality and decisions",
+          "summary": "Quality attribute scenarios, constraints and assumptions and risks and trade-offs.",
+          "topicCount": 5,
+          "projectCount": 0,
+          "plannedLessons": 5,
+          "items": [
+            {
+              "id": "m03-overview",
+              "kind": "overview",
+              "title": "Module 3: Documenting quality and decisions",
+              "topic": "Quality attribute scenarios, constraints and assumptions and risks and trade-offs.",
+              "published": false
+            },
+            {
+              "id": "m03-quality-attribute-scenarios",
+              "kind": "lesson",
+              "number": 11,
+              "title": "Quality attribute scenarios",
+              "topic": "Documenting quality and decisions",
+              "published": false
+            },
+            {
+              "id": "m03-constraints-and-assumptions",
+              "kind": "lesson",
+              "number": 12,
+              "title": "Constraints and assumptions",
+              "topic": "Documenting quality and decisions",
+              "published": false
+            },
+            {
+              "id": "m03-risks-and-trade-offs",
+              "kind": "lesson",
+              "number": 13,
+              "title": "Risks and trade-offs",
+              "topic": "Documenting quality and decisions",
+              "published": false
+            },
+            {
+              "id": "m03-interfaces-and-contracts",
+              "kind": "lesson",
+              "number": 14,
+              "title": "Interfaces and contracts",
+              "topic": "Documenting quality and decisions",
+              "published": false
+            },
+            {
+              "id": "m03-glossaries",
+              "kind": "lesson",
+              "number": 15,
+              "title": "Glossaries",
+              "topic": "Documenting quality and decisions",
+              "published": false
+            },
+            {
+              "id": "m03-review",
+              "kind": "review",
+              "title": "Module 3 review",
+              "topic": "Check what you learned in Module 3",
+              "published": false
+            },
+            {
+              "id": "m03-interview",
+              "kind": "interview",
+              "title": "Module 3 interview questions",
+              "topic": "Interview questions on documenting quality and decisions",
+              "published": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "advanced",
+      "name": "Level 2: Advanced",
+      "short": "Advanced",
+      "objective": "Review architectures effectively.",
+      "completion": [
+        "Run an architecture review",
+        "Use scenarios and checklists",
+        "Write review findings people act on"
+      ],
+      "modules": [
+        {
+          "id": "m04",
+          "number": 4,
+          "title": "Architecture evaluation",
+          "summary": "Review goals and types, scenario-based evaluation and checklists.",
+          "topicCount": 5,
+          "projectCount": 0,
+          "plannedLessons": 5,
+          "items": [
+            {
+              "id": "m04-overview",
+              "kind": "overview",
+              "title": "Module 4: Architecture evaluation",
+              "topic": "Review goals and types, scenario-based evaluation and checklists.",
+              "published": false
+            },
+            {
+              "id": "m04-review-goals-and-types",
+              "kind": "lesson",
+              "number": 16,
+              "title": "Review goals and types",
+              "topic": "Architecture evaluation",
+              "published": false
+            },
+            {
+              "id": "m04-scenario-based-evaluation",
+              "kind": "lesson",
+              "number": 17,
+              "title": "Scenario-based evaluation",
+              "topic": "Architecture evaluation",
+              "published": false
+            },
+            {
+              "id": "m04-checklists",
+              "kind": "lesson",
+              "number": 18,
+              "title": "Checklists",
+              "topic": "Architecture evaluation",
+              "published": false
+            },
+            {
+              "id": "m04-fitness-functions",
+              "kind": "lesson",
+              "number": 19,
+              "title": "Fitness functions",
+              "topic": "Architecture evaluation",
+              "published": false
+            },
+            {
+              "id": "m04-prototyping-to-reduce-risk",
+              "kind": "lesson",
+              "number": 20,
+              "title": "Prototyping to reduce risk",
+              "topic": "Architecture evaluation",
+              "published": false
+            },
+            {
+              "id": "m04-review",
+              "kind": "review",
+              "title": "Module 4 review",
+              "topic": "Check what you learned in Module 4",
+              "published": false
+            },
+            {
+              "id": "m04-interview",
+              "kind": "interview",
+              "title": "Module 4 interview questions",
+              "topic": "Interview questions on architecture evaluation",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m05",
+          "number": 5,
+          "title": "Running reviews",
+          "summary": "Preparing and scoping, facilitating the session and finding and ranking issues.",
+          "topicCount": 5,
+          "projectCount": 0,
+          "plannedLessons": 5,
+          "items": [
+            {
+              "id": "m05-overview",
+              "kind": "overview",
+              "title": "Module 5: Running reviews",
+              "topic": "Preparing and scoping, facilitating the session and finding and ranking issues.",
+              "published": false
+            },
+            {
+              "id": "m05-preparing-and-scoping",
+              "kind": "lesson",
+              "number": 21,
+              "title": "Preparing and scoping",
+              "topic": "Running reviews",
+              "published": false
+            },
+            {
+              "id": "m05-facilitating-the-session",
+              "kind": "lesson",
+              "number": 22,
+              "title": "Facilitating the session",
+              "topic": "Running reviews",
+              "published": false
+            },
+            {
+              "id": "m05-finding-and-ranking-issues",
+              "kind": "lesson",
+              "number": 23,
+              "title": "Finding and ranking issues",
+              "topic": "Running reviews",
+              "published": false
+            },
+            {
+              "id": "m05-writing-the-report",
+              "kind": "lesson",
+              "number": 24,
+              "title": "Writing the report",
+              "topic": "Running reviews",
+              "published": false
+            },
+            {
+              "id": "m05-follow-up",
+              "kind": "lesson",
+              "number": 25,
+              "title": "Follow-up",
+              "topic": "Running reviews",
+              "published": false
+            },
+            {
+              "id": "m05-review",
+              "kind": "review",
+              "title": "Module 5 review",
+              "topic": "Check what you learned in Module 5",
+              "published": false
+            },
+            {
+              "id": "m05-interview",
+              "kind": "interview",
+              "title": "Module 5 interview questions",
+              "topic": "Interview questions on running reviews",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m06",
+          "number": 6,
+          "title": "Advanced projects",
+          "summary": "Projects that use what this level taught, small to demanding.",
+          "topicCount": 0,
+          "projectCount": 1,
+          "plannedLessons": 0,
+          "items": [
+            {
+              "id": "m06-overview",
+              "kind": "overview",
+              "title": "Module 6: Advanced projects",
+              "topic": "Projects that use what this level taught, small to demanding.",
+              "published": false
+            },
+            {
+              "id": "m06-capstone-document-and-review-a-sample-ar",
+              "kind": "project",
+              "number": 26,
+              "title": "Capstone: document and review a sample architecture, with findings and actions",
+              "topic": "document and review a sample architecture, with findings and actions",
+              "published": false
+            },
+            {
+              "id": "m06-review",
+              "kind": "review",
+              "title": "Module 6 review",
+              "topic": "Check what you learned in Module 6",
+              "published": false
+            },
+            {
+              "id": "m06-interview",
+              "kind": "interview",
+              "title": "Module 6 interview questions",
+              "topic": "Interview questions on advanced projects",
+              "published": false
+            }
+          ],
+          "projects": [
+            "Capstone: document and review a sample architecture, with findings and actions"
+          ]
+        }
+      ]
+    }
+  ],
+  "capstone": [
+    "document and review a sample architecture, with findings and actions"
+  ]
+}

@@ -1,0 +1,731 @@
+{
+  "start": {
+    "id": "start",
+    "title": "Start here",
+    "items": [
+      {
+        "id": "setup",
+        "kind": "setup",
+        "number": 0,
+        "title": "Before you start: prerequisites and tools",
+        "topic": "What you need, and how the course is organised",
+        "published": false
+      }
+    ]
+  },
+  "levels": [
+    {
+      "id": "beginner",
+      "name": "Level 1: Beginner",
+      "short": "Beginner",
+      "objective": "Build interactive interfaces with components.",
+      "completion": [
+        "Build components with props and state",
+        "Handle events and forms",
+        "Fetch and show data"
+      ],
+      "modules": [
+        {
+          "id": "m01",
+          "number": 1,
+          "title": "Getting started",
+          "summary": "What React is, jSX and components and props.",
+          "topicCount": 5,
+          "projectCount": 0,
+          "plannedLessons": 5,
+          "items": [
+            {
+              "id": "m01-overview",
+              "kind": "overview",
+              "title": "Module 1: Getting started",
+              "topic": "What React is, jSX and components and props.",
+              "published": false
+            },
+            {
+              "id": "m01-what-react-is",
+              "kind": "lesson",
+              "number": 1,
+              "title": "What React is",
+              "topic": "Getting started",
+              "published": false
+            },
+            {
+              "id": "m01-jsx",
+              "kind": "lesson",
+              "number": 2,
+              "title": "JSX",
+              "topic": "Getting started",
+              "published": false
+            },
+            {
+              "id": "m01-components-and-props",
+              "kind": "lesson",
+              "number": 3,
+              "title": "Components and props",
+              "topic": "Getting started",
+              "published": false
+            },
+            {
+              "id": "m01-rendering-lists",
+              "kind": "lesson",
+              "number": 4,
+              "title": "Rendering lists",
+              "topic": "Getting started",
+              "published": false
+            },
+            {
+              "id": "m01-conditional-rendering",
+              "kind": "lesson",
+              "number": 5,
+              "title": "Conditional rendering",
+              "topic": "Getting started",
+              "published": false
+            },
+            {
+              "id": "m01-review",
+              "kind": "review",
+              "title": "Module 1 review",
+              "topic": "Check what you learned in Module 1",
+              "published": false
+            },
+            {
+              "id": "m01-interview",
+              "kind": "interview",
+              "title": "Module 1 interview questions",
+              "topic": "Interview questions on getting started",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m02",
+          "number": 2,
+          "title": "State and events",
+          "summary": "UseState, handling events and forms and controlled inputs.",
+          "topicCount": 5,
+          "projectCount": 0,
+          "plannedLessons": 5,
+          "items": [
+            {
+              "id": "m02-overview",
+              "kind": "overview",
+              "title": "Module 2: State and events",
+              "topic": "UseState, handling events and forms and controlled inputs.",
+              "published": false
+            },
+            {
+              "id": "m02-usestate",
+              "kind": "lesson",
+              "number": 6,
+              "title": "useState",
+              "topic": "State and events",
+              "published": false
+            },
+            {
+              "id": "m02-handling-events",
+              "kind": "lesson",
+              "number": 7,
+              "title": "Handling events",
+              "topic": "State and events",
+              "published": false
+            },
+            {
+              "id": "m02-forms-and-controlled-inputs",
+              "kind": "lesson",
+              "number": 8,
+              "title": "Forms and controlled inputs",
+              "topic": "State and events",
+              "published": false
+            },
+            {
+              "id": "m02-lifting-state-up",
+              "kind": "lesson",
+              "number": 9,
+              "title": "Lifting state up",
+              "topic": "State and events",
+              "published": false
+            },
+            {
+              "id": "m02-derived-state",
+              "kind": "lesson",
+              "number": 10,
+              "title": "Derived state",
+              "topic": "State and events",
+              "published": false
+            },
+            {
+              "id": "m02-review",
+              "kind": "review",
+              "title": "Module 2 review",
+              "topic": "Check what you learned in Module 2",
+              "published": false
+            },
+            {
+              "id": "m02-interview",
+              "kind": "interview",
+              "title": "Module 2 interview questions",
+              "topic": "Interview questions on state and events",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m03",
+          "number": 3,
+          "title": "Effects and data",
+          "summary": "UseEffect, fetching data and loading and error states.",
+          "topicCount": 5,
+          "projectCount": 0,
+          "plannedLessons": 5,
+          "items": [
+            {
+              "id": "m03-overview",
+              "kind": "overview",
+              "title": "Module 3: Effects and data",
+              "topic": "UseEffect, fetching data and loading and error states.",
+              "published": false
+            },
+            {
+              "id": "m03-useeffect",
+              "kind": "lesson",
+              "number": 11,
+              "title": "useEffect",
+              "topic": "Effects and data",
+              "published": false
+            },
+            {
+              "id": "m03-fetching-data",
+              "kind": "lesson",
+              "number": 12,
+              "title": "Fetching data",
+              "topic": "Effects and data",
+              "published": false
+            },
+            {
+              "id": "m03-loading-and-error-states",
+              "kind": "lesson",
+              "number": 13,
+              "title": "Loading and error states",
+              "topic": "Effects and data",
+              "published": false
+            },
+            {
+              "id": "m03-cleanup",
+              "kind": "lesson",
+              "number": 14,
+              "title": "Cleanup",
+              "topic": "Effects and data",
+              "published": false
+            },
+            {
+              "id": "m03-custom-hooks",
+              "kind": "lesson",
+              "number": 15,
+              "title": "Custom hooks",
+              "topic": "Effects and data",
+              "published": false
+            },
+            {
+              "id": "m03-review",
+              "kind": "review",
+              "title": "Module 3 review",
+              "topic": "Check what you learned in Module 3",
+              "published": false
+            },
+            {
+              "id": "m03-interview",
+              "kind": "interview",
+              "title": "Module 3 interview questions",
+              "topic": "Interview questions on effects and data",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m04",
+          "number": 4,
+          "title": "Beginner projects",
+          "summary": "Projects that use what this level taught, small to demanding.",
+          "topicCount": 0,
+          "projectCount": 2,
+          "plannedLessons": 0,
+          "items": [
+            {
+              "id": "m04-overview",
+              "kind": "overview",
+              "title": "Module 4: Beginner projects",
+              "topic": "Projects that use what this level taught, small to demanding.",
+              "published": false
+            },
+            {
+              "id": "m04-todo-app",
+              "kind": "project",
+              "number": 41,
+              "title": "Project: Todo app",
+              "topic": "Todo app",
+              "published": false
+            },
+            {
+              "id": "m04-weather-dashboard",
+              "kind": "project",
+              "number": 42,
+              "title": "Project: Weather dashboard",
+              "topic": "Weather dashboard",
+              "published": false
+            },
+            {
+              "id": "m04-review",
+              "kind": "review",
+              "title": "Module 4 review",
+              "topic": "Check what you learned in Module 4",
+              "published": false
+            },
+            {
+              "id": "m04-interview",
+              "kind": "interview",
+              "title": "Module 4 interview questions",
+              "topic": "Interview questions on beginner projects",
+              "published": false
+            }
+          ],
+          "projects": [
+            "Todo app",
+            "Weather dashboard"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "intermediate",
+      "name": "Level 2: Intermediate",
+      "short": "Intermediate",
+      "objective": "Structure larger React applications.",
+      "completion": [
+        "Manage shared state",
+        "Add routing and code splitting",
+        "Test components"
+      ],
+      "modules": [
+        {
+          "id": "m05",
+          "number": 5,
+          "title": "State management",
+          "summary": "Context, reducers and external state libraries.",
+          "topicCount": 5,
+          "projectCount": 0,
+          "plannedLessons": 5,
+          "items": [
+            {
+              "id": "m05-overview",
+              "kind": "overview",
+              "title": "Module 5: State management",
+              "topic": "Context, reducers and external state libraries.",
+              "published": false
+            },
+            {
+              "id": "m05-context",
+              "kind": "lesson",
+              "number": 16,
+              "title": "Context",
+              "topic": "State management",
+              "published": false
+            },
+            {
+              "id": "m05-reducers",
+              "kind": "lesson",
+              "number": 17,
+              "title": "Reducers",
+              "topic": "State management",
+              "published": false
+            },
+            {
+              "id": "m05-external-state-libraries",
+              "kind": "lesson",
+              "number": 18,
+              "title": "External state libraries",
+              "topic": "State management",
+              "published": false
+            },
+            {
+              "id": "m05-server-state-with-a-data-library",
+              "kind": "lesson",
+              "number": 19,
+              "title": "Server state with a data library",
+              "topic": "State management",
+              "published": false
+            },
+            {
+              "id": "m05-choosing-a-tool",
+              "kind": "lesson",
+              "number": 20,
+              "title": "Choosing a tool",
+              "topic": "State management",
+              "published": false
+            },
+            {
+              "id": "m05-review",
+              "kind": "review",
+              "title": "Module 5 review",
+              "topic": "Check what you learned in Module 5",
+              "published": false
+            },
+            {
+              "id": "m05-interview",
+              "kind": "interview",
+              "title": "Module 5 interview questions",
+              "topic": "Interview questions on state management",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m06",
+          "number": 6,
+          "title": "Routing and structure",
+          "summary": "Client-side routing, nested routes and project structure.",
+          "topicCount": 5,
+          "projectCount": 0,
+          "plannedLessons": 5,
+          "items": [
+            {
+              "id": "m06-overview",
+              "kind": "overview",
+              "title": "Module 6: Routing and structure",
+              "topic": "Client-side routing, nested routes and project structure.",
+              "published": false
+            },
+            {
+              "id": "m06-client-side-routing",
+              "kind": "lesson",
+              "number": 21,
+              "title": "Client-side routing",
+              "topic": "Routing and structure",
+              "published": false
+            },
+            {
+              "id": "m06-nested-routes",
+              "kind": "lesson",
+              "number": 22,
+              "title": "Nested routes",
+              "topic": "Routing and structure",
+              "published": false
+            },
+            {
+              "id": "m06-project-structure",
+              "kind": "lesson",
+              "number": 23,
+              "title": "Project structure",
+              "topic": "Routing and structure",
+              "published": false
+            },
+            {
+              "id": "m06-error-boundaries",
+              "kind": "lesson",
+              "number": 24,
+              "title": "Error boundaries",
+              "topic": "Routing and structure",
+              "published": false
+            },
+            {
+              "id": "m06-code-splitting",
+              "kind": "lesson",
+              "number": 25,
+              "title": "Code splitting",
+              "topic": "Routing and structure",
+              "published": false
+            },
+            {
+              "id": "m06-review",
+              "kind": "review",
+              "title": "Module 6 review",
+              "topic": "Check what you learned in Module 6",
+              "published": false
+            },
+            {
+              "id": "m06-interview",
+              "kind": "interview",
+              "title": "Module 6 interview questions",
+              "topic": "Interview questions on routing and structure",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m07",
+          "number": 7,
+          "title": "Testing and quality",
+          "summary": "Component tests, user-event testing and mocking APIs.",
+          "topicCount": 5,
+          "projectCount": 0,
+          "plannedLessons": 5,
+          "items": [
+            {
+              "id": "m07-overview",
+              "kind": "overview",
+              "title": "Module 7: Testing and quality",
+              "topic": "Component tests, user-event testing and mocking APIs.",
+              "published": false
+            },
+            {
+              "id": "m07-component-tests",
+              "kind": "lesson",
+              "number": 26,
+              "title": "Component tests",
+              "topic": "Testing and quality",
+              "published": false
+            },
+            {
+              "id": "m07-user-event-testing",
+              "kind": "lesson",
+              "number": 27,
+              "title": "User-event testing",
+              "topic": "Testing and quality",
+              "published": false
+            },
+            {
+              "id": "m07-mocking-apis",
+              "kind": "lesson",
+              "number": 28,
+              "title": "Mocking APIs",
+              "topic": "Testing and quality",
+              "published": false
+            },
+            {
+              "id": "m07-accessibility",
+              "kind": "lesson",
+              "number": 29,
+              "title": "Accessibility",
+              "topic": "Testing and quality",
+              "published": false
+            },
+            {
+              "id": "m07-linting-and-types",
+              "kind": "lesson",
+              "number": 30,
+              "title": "Linting and types",
+              "topic": "Testing and quality",
+              "published": false
+            },
+            {
+              "id": "m07-review",
+              "kind": "review",
+              "title": "Module 7 review",
+              "topic": "Check what you learned in Module 7",
+              "published": false
+            },
+            {
+              "id": "m07-interview",
+              "kind": "interview",
+              "title": "Module 7 interview questions",
+              "topic": "Interview questions on testing and quality",
+              "published": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "advanced",
+      "name": "Level 3: Advanced",
+      "short": "Advanced",
+      "objective": "Make React applications fast and robust.",
+      "completion": [
+        "Profile and optimise rendering",
+        "Use server rendering and modern React features",
+        "Design a component library"
+      ],
+      "modules": [
+        {
+          "id": "m08",
+          "number": 8,
+          "title": "Performance",
+          "summary": "Rendering and reconciliation, memoisation and virtualised lists.",
+          "topicCount": 5,
+          "projectCount": 0,
+          "plannedLessons": 5,
+          "items": [
+            {
+              "id": "m08-overview",
+              "kind": "overview",
+              "title": "Module 8: Performance",
+              "topic": "Rendering and reconciliation, memoisation and virtualised lists.",
+              "published": false
+            },
+            {
+              "id": "m08-rendering-and-reconciliation",
+              "kind": "lesson",
+              "number": 31,
+              "title": "Rendering and reconciliation",
+              "topic": "Performance",
+              "published": false
+            },
+            {
+              "id": "m08-memoisation",
+              "kind": "lesson",
+              "number": 32,
+              "title": "Memoisation",
+              "topic": "Performance",
+              "published": false
+            },
+            {
+              "id": "m08-virtualised-lists",
+              "kind": "lesson",
+              "number": 33,
+              "title": "Virtualised lists",
+              "topic": "Performance",
+              "published": false
+            },
+            {
+              "id": "m08-profiling",
+              "kind": "lesson",
+              "number": 34,
+              "title": "Profiling",
+              "topic": "Performance",
+              "published": false
+            },
+            {
+              "id": "m08-bundle-size",
+              "kind": "lesson",
+              "number": 35,
+              "title": "Bundle size",
+              "topic": "Performance",
+              "published": false
+            },
+            {
+              "id": "m08-review",
+              "kind": "review",
+              "title": "Module 8 review",
+              "topic": "Check what you learned in Module 8",
+              "published": false
+            },
+            {
+              "id": "m08-interview",
+              "kind": "interview",
+              "title": "Module 8 interview questions",
+              "topic": "Interview questions on performance",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m09",
+          "number": 9,
+          "title": "Advanced React",
+          "summary": "Concurrent features, server components and rendering (idea) and suspense.",
+          "topicCount": 5,
+          "projectCount": 0,
+          "plannedLessons": 5,
+          "items": [
+            {
+              "id": "m09-overview",
+              "kind": "overview",
+              "title": "Module 9: Advanced React",
+              "topic": "Concurrent features, server components and rendering (idea) and suspense.",
+              "published": false
+            },
+            {
+              "id": "m09-concurrent-features",
+              "kind": "lesson",
+              "number": 36,
+              "title": "Concurrent features",
+              "topic": "Advanced React",
+              "published": false
+            },
+            {
+              "id": "m09-server-components-and-rendering-idea",
+              "kind": "lesson",
+              "number": 37,
+              "title": "Server components and rendering (idea)",
+              "topic": "Advanced React",
+              "published": false
+            },
+            {
+              "id": "m09-suspense",
+              "kind": "lesson",
+              "number": 38,
+              "title": "Suspense",
+              "topic": "Advanced React",
+              "published": false
+            },
+            {
+              "id": "m09-design-systems",
+              "kind": "lesson",
+              "number": 39,
+              "title": "Design systems",
+              "topic": "Advanced React",
+              "published": false
+            },
+            {
+              "id": "m09-micro-frontends-idea",
+              "kind": "lesson",
+              "number": 40,
+              "title": "Micro-frontends (idea)",
+              "topic": "Advanced React",
+              "published": false
+            },
+            {
+              "id": "m09-review",
+              "kind": "review",
+              "title": "Module 9 review",
+              "topic": "Check what you learned in Module 9",
+              "published": false
+            },
+            {
+              "id": "m09-interview",
+              "kind": "interview",
+              "title": "Module 9 interview questions",
+              "topic": "Interview questions on advanced react",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m10",
+          "number": 10,
+          "title": "Advanced projects",
+          "summary": "Projects that use what this level taught, small to demanding.",
+          "topicCount": 0,
+          "projectCount": 1,
+          "plannedLessons": 0,
+          "items": [
+            {
+              "id": "m10-overview",
+              "kind": "overview",
+              "title": "Module 10: Advanced projects",
+              "topic": "Projects that use what this level taught, small to demanding.",
+              "published": false
+            },
+            {
+              "id": "m10-capstone-a-production-ready-react-applic",
+              "kind": "project",
+              "number": 43,
+              "title": "Capstone: a production-ready React application with tests and performance budget",
+              "topic": "a production-ready React application with tests and performance budget",
+              "published": false
+            },
+            {
+              "id": "m10-review",
+              "kind": "review",
+              "title": "Module 10 review",
+              "topic": "Check what you learned in Module 10",
+              "published": false
+            },
+            {
+              "id": "m10-interview",
+              "kind": "interview",
+              "title": "Module 10 interview questions",
+              "topic": "Interview questions on advanced projects",
+              "published": false
+            }
+          ],
+          "projects": [
+            "Capstone: a production-ready React application with tests and performance budget"
+          ]
+        }
+      ]
+    }
+  ],
+  "capstone": [
+    "a production-ready React application with tests and performance budget"
+  ]
+}

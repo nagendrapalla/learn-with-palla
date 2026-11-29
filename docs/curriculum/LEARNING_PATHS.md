@@ -163,6 +163,14 @@ Some courses serve several paths. They are not on a path of their own:
 | ADR (T3-09) | A and C |
 | Solution Architect (T3-10) | A and C, as an optional step |
 
+## Paths on the site
+
+The Courses page shows learning paths (`src/data/paths.json`): ordered routes through courses that are on the
+site now, with "Open" or "Soon" next to each step and a "Choose your role" step where a learner picks one course.
+They are shorter than the paths in this document because they can only use courses that exist on the site.
+`npm run catalogue -- --check` fails if a path names a course that is not in `src/data/catalogue.json`, or lists a
+course twice. When a planned course gets a catalogue entry, add it to the paths where it belongs.
+
 ## Adding a path
 
 A new path needs a goal sentence, an ordered list of catalogue IDs with statuses, and one note per place where

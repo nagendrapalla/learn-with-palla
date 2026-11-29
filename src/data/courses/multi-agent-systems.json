@@ -1,0 +1,293 @@
+{
+  "start": {
+    "id": "start",
+    "title": "Start here",
+    "items": [
+      {
+        "id": "setup",
+        "kind": "setup",
+        "number": 0,
+        "title": "Before you start: prerequisites and tools",
+        "topic": "What you need, and how the course is organised",
+        "published": false
+      }
+    ]
+  },
+  "levels": [
+    {
+      "id": "advanced",
+      "name": "Level 1: Advanced",
+      "short": "Advanced",
+      "objective": "Build and evaluate multi-agent systems.",
+      "completion": [
+        "Choose a multi-agent pattern",
+        "Design delegation and communication",
+        "Diagnose coordination failures"
+      ],
+      "modules": [
+        {
+          "id": "m01",
+          "number": 1,
+          "title": "Patterns",
+          "summary": "Why several agents, orchestrator and workers and pipelines and hand-offs.",
+          "topicCount": 5,
+          "projectCount": 0,
+          "plannedLessons": 5,
+          "items": [
+            {
+              "id": "m01-overview",
+              "kind": "overview",
+              "title": "Module 1: Patterns",
+              "topic": "Why several agents, orchestrator and workers and pipelines and hand-offs.",
+              "published": false
+            },
+            {
+              "id": "m01-why-several-agents",
+              "kind": "lesson",
+              "number": 1,
+              "title": "Why several agents",
+              "topic": "Patterns",
+              "published": false
+            },
+            {
+              "id": "m01-orchestrator-and-workers",
+              "kind": "lesson",
+              "number": 2,
+              "title": "Orchestrator and workers",
+              "topic": "Patterns",
+              "published": false
+            },
+            {
+              "id": "m01-pipelines-and-hand-offs",
+              "kind": "lesson",
+              "number": 3,
+              "title": "Pipelines and hand-offs",
+              "topic": "Patterns",
+              "published": false
+            },
+            {
+              "id": "m01-debate-and-critique",
+              "kind": "lesson",
+              "number": 4,
+              "title": "Debate and critique",
+              "topic": "Patterns",
+              "published": false
+            },
+            {
+              "id": "m01-blackboard-systems",
+              "kind": "lesson",
+              "number": 5,
+              "title": "Blackboard systems",
+              "topic": "Patterns",
+              "published": false
+            },
+            {
+              "id": "m01-review",
+              "kind": "review",
+              "title": "Module 1 review",
+              "topic": "Check what you learned in Module 1",
+              "published": false
+            },
+            {
+              "id": "m01-interview",
+              "kind": "interview",
+              "title": "Module 1 interview questions",
+              "topic": "Interview questions on patterns",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m02",
+          "number": 2,
+          "title": "Coordination",
+          "summary": "Delegation and task contracts, message formats and protocols and shared state.",
+          "topicCount": 5,
+          "projectCount": 0,
+          "plannedLessons": 5,
+          "items": [
+            {
+              "id": "m02-overview",
+              "kind": "overview",
+              "title": "Module 2: Coordination",
+              "topic": "Delegation and task contracts, message formats and protocols and shared state.",
+              "published": false
+            },
+            {
+              "id": "m02-delegation-and-task-contracts",
+              "kind": "lesson",
+              "number": 6,
+              "title": "Delegation and task contracts",
+              "topic": "Coordination",
+              "published": false
+            },
+            {
+              "id": "m02-message-formats-and-protocols",
+              "kind": "lesson",
+              "number": 7,
+              "title": "Message formats and protocols",
+              "topic": "Coordination",
+              "published": false
+            },
+            {
+              "id": "m02-shared-state",
+              "kind": "lesson",
+              "number": 8,
+              "title": "Shared state",
+              "topic": "Coordination",
+              "published": false
+            },
+            {
+              "id": "m02-conflict-resolution",
+              "kind": "lesson",
+              "number": 9,
+              "title": "Conflict resolution",
+              "topic": "Coordination",
+              "published": false
+            },
+            {
+              "id": "m02-context-isolation",
+              "kind": "lesson",
+              "number": 10,
+              "title": "Context isolation",
+              "topic": "Coordination",
+              "published": false
+            },
+            {
+              "id": "m02-review",
+              "kind": "review",
+              "title": "Module 2 review",
+              "topic": "Check what you learned in Module 2",
+              "published": false
+            },
+            {
+              "id": "m02-interview",
+              "kind": "interview",
+              "title": "Module 2 interview questions",
+              "topic": "Interview questions on coordination",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m03",
+          "number": 3,
+          "title": "Reliability",
+          "summary": "Failure modes, verification between agents and cost multiplication.",
+          "topicCount": 5,
+          "projectCount": 0,
+          "plannedLessons": 5,
+          "items": [
+            {
+              "id": "m03-overview",
+              "kind": "overview",
+              "title": "Module 3: Reliability",
+              "topic": "Failure modes, verification between agents and cost multiplication.",
+              "published": false
+            },
+            {
+              "id": "m03-failure-modes",
+              "kind": "lesson",
+              "number": 11,
+              "title": "Failure modes",
+              "topic": "Reliability",
+              "published": false
+            },
+            {
+              "id": "m03-verification-between-agents",
+              "kind": "lesson",
+              "number": 12,
+              "title": "Verification between agents",
+              "topic": "Reliability",
+              "published": false
+            },
+            {
+              "id": "m03-cost-multiplication",
+              "kind": "lesson",
+              "number": 13,
+              "title": "Cost multiplication",
+              "topic": "Reliability",
+              "published": false
+            },
+            {
+              "id": "m03-evaluation",
+              "kind": "lesson",
+              "number": 14,
+              "title": "Evaluation",
+              "topic": "Reliability",
+              "published": false
+            },
+            {
+              "id": "m03-debugging-multi-agent-runs",
+              "kind": "lesson",
+              "number": 15,
+              "title": "Debugging multi-agent runs",
+              "topic": "Reliability",
+              "published": false
+            },
+            {
+              "id": "m03-review",
+              "kind": "review",
+              "title": "Module 3 review",
+              "topic": "Check what you learned in Module 3",
+              "published": false
+            },
+            {
+              "id": "m03-interview",
+              "kind": "interview",
+              "title": "Module 3 interview questions",
+              "topic": "Interview questions on reliability",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m04",
+          "number": 4,
+          "title": "Advanced projects",
+          "summary": "Projects that use what this level taught, small to demanding.",
+          "topicCount": 0,
+          "projectCount": 1,
+          "plannedLessons": 0,
+          "items": [
+            {
+              "id": "m04-overview",
+              "kind": "overview",
+              "title": "Module 4: Advanced projects",
+              "topic": "Projects that use what this level taught, small to demanding.",
+              "published": false
+            },
+            {
+              "id": "m04-capstone-a-multi-agent-system-compared-w",
+              "kind": "project",
+              "number": 16,
+              "title": "Capstone: a multi-agent system compared with a single agent on cost and success",
+              "topic": "a multi-agent system compared with a single agent on cost and success",
+              "published": false
+            },
+            {
+              "id": "m04-review",
+              "kind": "review",
+              "title": "Module 4 review",
+              "topic": "Check what you learned in Module 4",
+              "published": false
+            },
+            {
+              "id": "m04-interview",
+              "kind": "interview",
+              "title": "Module 4 interview questions",
+              "topic": "Interview questions on advanced projects",
+              "published": false
+            }
+          ],
+          "projects": [
+            "Capstone: a multi-agent system compared with a single agent on cost and success"
+          ]
+        }
+      ]
+    }
+  ],
+  "capstone": [
+    "a multi-agent system compared with a single agent on cost and success"
+  ]
+}

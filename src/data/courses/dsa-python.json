@@ -1,0 +1,1251 @@
+{
+  "start": {
+    "id": "start",
+    "title": "Start here",
+    "items": [
+      {
+        "id": "setup",
+        "kind": "setup",
+        "number": 0,
+        "title": "Before you start: prerequisites and tools",
+        "topic": "What you need, and how the course is organised",
+        "published": false
+      }
+    ]
+  },
+  "levels": [
+    {
+      "id": "beginner",
+      "name": "Level 1: Beginner",
+      "short": "Beginner",
+      "objective": "Learn the basic structures and how to measure cost.",
+      "completion": [
+        "Explain Big-O for time and space",
+        "Use lists, stacks, queues and hash maps",
+        "Write and test recursive functions"
+      ],
+      "modules": [
+        {
+          "id": "m01",
+          "number": 1,
+          "title": "Complexity and analysis",
+          "summary": "What an algorithm is, time and space complexity and big-O in practice.",
+          "topicCount": 5,
+          "projectCount": 0,
+          "plannedLessons": 5,
+          "items": [
+            {
+              "id": "m01-overview",
+              "kind": "overview",
+              "title": "Module 1: Complexity and analysis",
+              "topic": "What an algorithm is, time and space complexity and big-O in practice.",
+              "published": false
+            },
+            {
+              "id": "m01-what-an-algorithm-is",
+              "kind": "lesson",
+              "number": 1,
+              "title": "What an algorithm is",
+              "topic": "Complexity and analysis",
+              "published": false
+            },
+            {
+              "id": "m01-time-and-space-complexity",
+              "kind": "lesson",
+              "number": 2,
+              "title": "Time and space complexity",
+              "topic": "Complexity and analysis",
+              "published": false
+            },
+            {
+              "id": "m01-big-o-in-practice",
+              "kind": "lesson",
+              "number": 3,
+              "title": "Big-O in practice",
+              "topic": "Complexity and analysis",
+              "published": false
+            },
+            {
+              "id": "m01-best-average-and-worst-case",
+              "kind": "lesson",
+              "number": 4,
+              "title": "Best, average and worst case",
+              "topic": "Complexity and analysis",
+              "published": false
+            },
+            {
+              "id": "m01-measuring-runtime-in-python",
+              "kind": "lesson",
+              "number": 5,
+              "title": "Measuring runtime in Python",
+              "topic": "Complexity and analysis",
+              "published": false
+            },
+            {
+              "id": "m01-review",
+              "kind": "review",
+              "title": "Module 1 review",
+              "topic": "Check what you learned in Module 1",
+              "published": false
+            },
+            {
+              "id": "m01-interview",
+              "kind": "interview",
+              "title": "Module 1 interview questions",
+              "topic": "Interview questions on complexity and analysis",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m02",
+          "number": 2,
+          "title": "Arrays, strings and lists",
+          "summary": "Python lists under the hood, slicing and in-place updates and string processing patterns.",
+          "topicCount": 5,
+          "projectCount": 0,
+          "plannedLessons": 5,
+          "items": [
+            {
+              "id": "m02-overview",
+              "kind": "overview",
+              "title": "Module 2: Arrays, strings and lists",
+              "topic": "Python lists under the hood, slicing and in-place updates and string processing patterns.",
+              "published": false
+            },
+            {
+              "id": "m02-python-lists-under-the-hood",
+              "kind": "lesson",
+              "number": 6,
+              "title": "Python lists under the hood",
+              "topic": "Arrays, strings and lists",
+              "published": false
+            },
+            {
+              "id": "m02-slicing-and-in-place-updates",
+              "kind": "lesson",
+              "number": 7,
+              "title": "Slicing and in-place updates",
+              "topic": "Arrays, strings and lists",
+              "published": false
+            },
+            {
+              "id": "m02-string-processing-patterns",
+              "kind": "lesson",
+              "number": 8,
+              "title": "String processing patterns",
+              "topic": "Arrays, strings and lists",
+              "published": false
+            },
+            {
+              "id": "m02-two-pointer-technique",
+              "kind": "lesson",
+              "number": 9,
+              "title": "Two-pointer technique",
+              "topic": "Arrays, strings and lists",
+              "published": false
+            },
+            {
+              "id": "m02-prefix-sums",
+              "kind": "lesson",
+              "number": 10,
+              "title": "Prefix sums",
+              "topic": "Arrays, strings and lists",
+              "published": false
+            },
+            {
+              "id": "m02-review",
+              "kind": "review",
+              "title": "Module 2 review",
+              "topic": "Check what you learned in Module 2",
+              "published": false
+            },
+            {
+              "id": "m02-interview",
+              "kind": "interview",
+              "title": "Module 2 interview questions",
+              "topic": "Interview questions on arrays, strings and lists",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m03",
+          "number": 3,
+          "title": "Stacks and queues",
+          "summary": "Stacks and the call stack, queues and deques and balanced brackets and parsing.",
+          "topicCount": 5,
+          "projectCount": 0,
+          "plannedLessons": 5,
+          "items": [
+            {
+              "id": "m03-overview",
+              "kind": "overview",
+              "title": "Module 3: Stacks and queues",
+              "topic": "Stacks and the call stack, queues and deques and balanced brackets and parsing.",
+              "published": false
+            },
+            {
+              "id": "m03-stacks-and-the-call-stack",
+              "kind": "lesson",
+              "number": 11,
+              "title": "Stacks and the call stack",
+              "topic": "Stacks and queues",
+              "published": false
+            },
+            {
+              "id": "m03-queues-and-deques",
+              "kind": "lesson",
+              "number": 12,
+              "title": "Queues and deques",
+              "topic": "Stacks and queues",
+              "published": false
+            },
+            {
+              "id": "m03-balanced-brackets-and-parsing",
+              "kind": "lesson",
+              "number": 13,
+              "title": "Balanced brackets and parsing",
+              "topic": "Stacks and queues",
+              "published": false
+            },
+            {
+              "id": "m03-monotonic-stacks",
+              "kind": "lesson",
+              "number": 14,
+              "title": "Monotonic stacks",
+              "topic": "Stacks and queues",
+              "published": false
+            },
+            {
+              "id": "m03-queue-based-simulations",
+              "kind": "lesson",
+              "number": 15,
+              "title": "Queue-based simulations",
+              "topic": "Stacks and queues",
+              "published": false
+            },
+            {
+              "id": "m03-review",
+              "kind": "review",
+              "title": "Module 3 review",
+              "topic": "Check what you learned in Module 3",
+              "published": false
+            },
+            {
+              "id": "m03-interview",
+              "kind": "interview",
+              "title": "Module 3 interview questions",
+              "topic": "Interview questions on stacks and queues",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m04",
+          "number": 4,
+          "title": "Hash maps and sets",
+          "summary": "How hashing works, counting with dictionaries and sets and membership.",
+          "topicCount": 5,
+          "projectCount": 0,
+          "plannedLessons": 5,
+          "items": [
+            {
+              "id": "m04-overview",
+              "kind": "overview",
+              "title": "Module 4: Hash maps and sets",
+              "topic": "How hashing works, counting with dictionaries and sets and membership.",
+              "published": false
+            },
+            {
+              "id": "m04-how-hashing-works",
+              "kind": "lesson",
+              "number": 16,
+              "title": "How hashing works",
+              "topic": "Hash maps and sets",
+              "published": false
+            },
+            {
+              "id": "m04-counting-with-dictionaries",
+              "kind": "lesson",
+              "number": 17,
+              "title": "Counting with dictionaries",
+              "topic": "Hash maps and sets",
+              "published": false
+            },
+            {
+              "id": "m04-sets-and-membership",
+              "kind": "lesson",
+              "number": 18,
+              "title": "Sets and membership",
+              "topic": "Hash maps and sets",
+              "published": false
+            },
+            {
+              "id": "m04-anagrams-and-grouping",
+              "kind": "lesson",
+              "number": 19,
+              "title": "Anagrams and grouping",
+              "topic": "Hash maps and sets",
+              "published": false
+            },
+            {
+              "id": "m04-hash-collisions-and-cost",
+              "kind": "lesson",
+              "number": 20,
+              "title": "Hash collisions and cost",
+              "topic": "Hash maps and sets",
+              "published": false
+            },
+            {
+              "id": "m04-review",
+              "kind": "review",
+              "title": "Module 4 review",
+              "topic": "Check what you learned in Module 4",
+              "published": false
+            },
+            {
+              "id": "m04-interview",
+              "kind": "interview",
+              "title": "Module 4 interview questions",
+              "topic": "Interview questions on hash maps and sets",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m05",
+          "number": 5,
+          "title": "Recursion",
+          "summary": "Thinking recursively, base cases and recursion trees and memoization.",
+          "topicCount": 5,
+          "projectCount": 0,
+          "plannedLessons": 5,
+          "items": [
+            {
+              "id": "m05-overview",
+              "kind": "overview",
+              "title": "Module 5: Recursion",
+              "topic": "Thinking recursively, base cases and recursion trees and memoization.",
+              "published": false
+            },
+            {
+              "id": "m05-thinking-recursively",
+              "kind": "lesson",
+              "number": 21,
+              "title": "Thinking recursively",
+              "topic": "Recursion",
+              "published": false
+            },
+            {
+              "id": "m05-base-cases-and-recursion-trees",
+              "kind": "lesson",
+              "number": 22,
+              "title": "Base cases and recursion trees",
+              "topic": "Recursion",
+              "published": false
+            },
+            {
+              "id": "m05-memoization",
+              "kind": "lesson",
+              "number": 23,
+              "title": "Memoization",
+              "topic": "Recursion",
+              "published": false
+            },
+            {
+              "id": "m05-recursion-versus-iteration",
+              "kind": "lesson",
+              "number": 24,
+              "title": "Recursion versus iteration",
+              "topic": "Recursion",
+              "published": false
+            },
+            {
+              "id": "m05-debugging-recursion",
+              "kind": "lesson",
+              "number": 25,
+              "title": "Debugging recursion",
+              "topic": "Recursion",
+              "published": false
+            },
+            {
+              "id": "m05-review",
+              "kind": "review",
+              "title": "Module 5 review",
+              "topic": "Check what you learned in Module 5",
+              "published": false
+            },
+            {
+              "id": "m05-interview",
+              "kind": "interview",
+              "title": "Module 5 interview questions",
+              "topic": "Interview questions on recursion",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m06",
+          "number": 6,
+          "title": "Beginner projects",
+          "summary": "Projects that use what this level taught, small to demanding.",
+          "topicCount": 0,
+          "projectCount": 3,
+          "plannedLessons": 0,
+          "items": [
+            {
+              "id": "m06-overview",
+              "kind": "overview",
+              "title": "Module 6: Beginner projects",
+              "topic": "Projects that use what this level taught, small to demanding.",
+              "published": false
+            },
+            {
+              "id": "m06-text-analyser",
+              "kind": "project",
+              "number": 71,
+              "title": "Project: Text analyser",
+              "topic": "Text analyser",
+              "published": false
+            },
+            {
+              "id": "m06-browser-history-with-stacks",
+              "kind": "project",
+              "number": 72,
+              "title": "Project: Browser history with stacks",
+              "topic": "Browser history with stacks",
+              "published": false
+            },
+            {
+              "id": "m06-autocomplete-with-hash-maps",
+              "kind": "project",
+              "number": 73,
+              "title": "Project: Autocomplete with hash maps",
+              "topic": "Autocomplete with hash maps",
+              "published": false
+            },
+            {
+              "id": "m06-review",
+              "kind": "review",
+              "title": "Module 6 review",
+              "topic": "Check what you learned in Module 6",
+              "published": false
+            },
+            {
+              "id": "m06-interview",
+              "kind": "interview",
+              "title": "Module 6 interview questions",
+              "topic": "Interview questions on beginner projects",
+              "published": false
+            }
+          ],
+          "projects": [
+            "Text analyser",
+            "Browser history with stacks",
+            "Autocomplete with hash maps"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "intermediate",
+      "name": "Level 2: Intermediate",
+      "short": "Intermediate",
+      "objective": "Work with linked structures, trees, graphs and sorting.",
+      "completion": [
+        "Implement linked lists, trees and heaps",
+        "Choose and implement sorting and searching algorithms",
+        "Traverse a graph with BFS and DFS"
+      ],
+      "modules": [
+        {
+          "id": "m07",
+          "number": 7,
+          "title": "Linked lists",
+          "summary": "Singly and doubly linked lists, insert, delete and reverse and cycle detection.",
+          "topicCount": 5,
+          "projectCount": 0,
+          "plannedLessons": 5,
+          "items": [
+            {
+              "id": "m07-overview",
+              "kind": "overview",
+              "title": "Module 7: Linked lists",
+              "topic": "Singly and doubly linked lists, insert, delete and reverse and cycle detection.",
+              "published": false
+            },
+            {
+              "id": "m07-singly-and-doubly-linked-lists",
+              "kind": "lesson",
+              "number": 26,
+              "title": "Singly and doubly linked lists",
+              "topic": "Linked lists",
+              "published": false
+            },
+            {
+              "id": "m07-insert-delete-and-reverse",
+              "kind": "lesson",
+              "number": 27,
+              "title": "Insert, delete and reverse",
+              "topic": "Linked lists",
+              "published": false
+            },
+            {
+              "id": "m07-cycle-detection",
+              "kind": "lesson",
+              "number": 28,
+              "title": "Cycle detection",
+              "topic": "Linked lists",
+              "published": false
+            },
+            {
+              "id": "m07-merging-lists",
+              "kind": "lesson",
+              "number": 29,
+              "title": "Merging lists",
+              "topic": "Linked lists",
+              "published": false
+            },
+            {
+              "id": "m07-linked-lists-in-the-real-world",
+              "kind": "lesson",
+              "number": 30,
+              "title": "Linked lists in the real world",
+              "topic": "Linked lists",
+              "published": false
+            },
+            {
+              "id": "m07-review",
+              "kind": "review",
+              "title": "Module 7 review",
+              "topic": "Check what you learned in Module 7",
+              "published": false
+            },
+            {
+              "id": "m07-interview",
+              "kind": "interview",
+              "title": "Module 7 interview questions",
+              "topic": "Interview questions on linked lists",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m08",
+          "number": 8,
+          "title": "Trees and binary search trees",
+          "summary": "Tree terms and traversals, binary search trees and balanced trees (idea).",
+          "topicCount": 5,
+          "projectCount": 0,
+          "plannedLessons": 5,
+          "items": [
+            {
+              "id": "m08-overview",
+              "kind": "overview",
+              "title": "Module 8: Trees and binary search trees",
+              "topic": "Tree terms and traversals, binary search trees and balanced trees (idea).",
+              "published": false
+            },
+            {
+              "id": "m08-tree-terms-and-traversals",
+              "kind": "lesson",
+              "number": 31,
+              "title": "Tree terms and traversals",
+              "topic": "Trees and binary search trees",
+              "published": false
+            },
+            {
+              "id": "m08-binary-search-trees",
+              "kind": "lesson",
+              "number": 32,
+              "title": "Binary search trees",
+              "topic": "Trees and binary search trees",
+              "published": false
+            },
+            {
+              "id": "m08-balanced-trees-idea",
+              "kind": "lesson",
+              "number": 33,
+              "title": "Balanced trees (idea)",
+              "topic": "Trees and binary search trees",
+              "published": false
+            },
+            {
+              "id": "m08-tree-recursion-patterns",
+              "kind": "lesson",
+              "number": 34,
+              "title": "Tree recursion patterns",
+              "topic": "Trees and binary search trees",
+              "published": false
+            },
+            {
+              "id": "m08-lowest-common-ancestor",
+              "kind": "lesson",
+              "number": 35,
+              "title": "Lowest common ancestor",
+              "topic": "Trees and binary search trees",
+              "published": false
+            },
+            {
+              "id": "m08-review",
+              "kind": "review",
+              "title": "Module 8 review",
+              "topic": "Check what you learned in Module 8",
+              "published": false
+            },
+            {
+              "id": "m08-interview",
+              "kind": "interview",
+              "title": "Module 8 interview questions",
+              "topic": "Interview questions on trees and binary search trees",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m09",
+          "number": 9,
+          "title": "Heaps and priority queues",
+          "summary": "Heap structure, heapify and heap sort and top-k problems.",
+          "topicCount": 5,
+          "projectCount": 0,
+          "plannedLessons": 5,
+          "items": [
+            {
+              "id": "m09-overview",
+              "kind": "overview",
+              "title": "Module 9: Heaps and priority queues",
+              "topic": "Heap structure, heapify and heap sort and top-k problems.",
+              "published": false
+            },
+            {
+              "id": "m09-heap-structure",
+              "kind": "lesson",
+              "number": 36,
+              "title": "Heap structure",
+              "topic": "Heaps and priority queues",
+              "published": false
+            },
+            {
+              "id": "m09-heapify-and-heap-sort",
+              "kind": "lesson",
+              "number": 37,
+              "title": "Heapify and heap sort",
+              "topic": "Heaps and priority queues",
+              "published": false
+            },
+            {
+              "id": "m09-top-k-problems",
+              "kind": "lesson",
+              "number": 38,
+              "title": "Top-k problems",
+              "topic": "Heaps and priority queues",
+              "published": false
+            },
+            {
+              "id": "m09-merging-sorted-streams",
+              "kind": "lesson",
+              "number": 39,
+              "title": "Merging sorted streams",
+              "topic": "Heaps and priority queues",
+              "published": false
+            },
+            {
+              "id": "m09-scheduling-with-a-heap",
+              "kind": "lesson",
+              "number": 40,
+              "title": "Scheduling with a heap",
+              "topic": "Heaps and priority queues",
+              "published": false
+            },
+            {
+              "id": "m09-review",
+              "kind": "review",
+              "title": "Module 9 review",
+              "topic": "Check what you learned in Module 9",
+              "published": false
+            },
+            {
+              "id": "m09-interview",
+              "kind": "interview",
+              "title": "Module 9 interview questions",
+              "topic": "Interview questions on heaps and priority queues",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m10",
+          "number": 10,
+          "title": "Sorting and searching",
+          "summary": "Bubble, selection and insertion sort, merge sort and quicksort and binary search and its variants.",
+          "topicCount": 5,
+          "projectCount": 0,
+          "plannedLessons": 5,
+          "items": [
+            {
+              "id": "m10-overview",
+              "kind": "overview",
+              "title": "Module 10: Sorting and searching",
+              "topic": "Bubble, selection and insertion sort, merge sort and quicksort and binary search and its variants.",
+              "published": false
+            },
+            {
+              "id": "m10-bubble-selection-and-insertion-sort",
+              "kind": "lesson",
+              "number": 41,
+              "title": "Bubble, selection and insertion sort",
+              "topic": "Sorting and searching",
+              "published": false
+            },
+            {
+              "id": "m10-merge-sort-and-quicksort",
+              "kind": "lesson",
+              "number": 42,
+              "title": "Merge sort and quicksort",
+              "topic": "Sorting and searching",
+              "published": false
+            },
+            {
+              "id": "m10-binary-search-and-its-variants",
+              "kind": "lesson",
+              "number": 43,
+              "title": "Binary search and its variants",
+              "topic": "Sorting and searching",
+              "published": false
+            },
+            {
+              "id": "m10-searching-rotated-and-sorted-data",
+              "kind": "lesson",
+              "number": 44,
+              "title": "Searching rotated and sorted data",
+              "topic": "Sorting and searching",
+              "published": false
+            },
+            {
+              "id": "m10-stability-and-python-s-sort",
+              "kind": "lesson",
+              "number": 45,
+              "title": "Stability and Python's sort",
+              "topic": "Sorting and searching",
+              "published": false
+            },
+            {
+              "id": "m10-review",
+              "kind": "review",
+              "title": "Module 10 review",
+              "topic": "Check what you learned in Module 10",
+              "published": false
+            },
+            {
+              "id": "m10-interview",
+              "kind": "interview",
+              "title": "Module 10 interview questions",
+              "topic": "Interview questions on sorting and searching",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m11",
+          "number": 11,
+          "title": "Graphs: the basics",
+          "summary": "Graph representations, breadth-first search and depth-first search.",
+          "topicCount": 5,
+          "projectCount": 0,
+          "plannedLessons": 5,
+          "items": [
+            {
+              "id": "m11-overview",
+              "kind": "overview",
+              "title": "Module 11: Graphs: the basics",
+              "topic": "Graph representations, breadth-first search and depth-first search.",
+              "published": false
+            },
+            {
+              "id": "m11-graph-representations",
+              "kind": "lesson",
+              "number": 46,
+              "title": "Graph representations",
+              "topic": "Graphs: the basics",
+              "published": false
+            },
+            {
+              "id": "m11-breadth-first-search",
+              "kind": "lesson",
+              "number": 47,
+              "title": "Breadth-first search",
+              "topic": "Graphs: the basics",
+              "published": false
+            },
+            {
+              "id": "m11-depth-first-search",
+              "kind": "lesson",
+              "number": 48,
+              "title": "Depth-first search",
+              "topic": "Graphs: the basics",
+              "published": false
+            },
+            {
+              "id": "m11-connected-components",
+              "kind": "lesson",
+              "number": 49,
+              "title": "Connected components",
+              "topic": "Graphs: the basics",
+              "published": false
+            },
+            {
+              "id": "m11-cycle-detection-and-topological-sort",
+              "kind": "lesson",
+              "number": 50,
+              "title": "Cycle detection and topological sort",
+              "topic": "Graphs: the basics",
+              "published": false
+            },
+            {
+              "id": "m11-review",
+              "kind": "review",
+              "title": "Module 11 review",
+              "topic": "Check what you learned in Module 11",
+              "published": false
+            },
+            {
+              "id": "m11-interview",
+              "kind": "interview",
+              "title": "Module 11 interview questions",
+              "topic": "Interview questions on graphs: the basics",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m12",
+          "number": 12,
+          "title": "Intermediate projects",
+          "summary": "Projects that use what this level taught, small to demanding.",
+          "topicCount": 0,
+          "projectCount": 3,
+          "plannedLessons": 0,
+          "items": [
+            {
+              "id": "m12-overview",
+              "kind": "overview",
+              "title": "Module 12: Intermediate projects",
+              "topic": "Projects that use what this level taught, small to demanding.",
+              "published": false
+            },
+            {
+              "id": "m12-task-scheduler-with-a-heap",
+              "kind": "project",
+              "number": 74,
+              "title": "Project: Task scheduler with a heap",
+              "topic": "Task scheduler with a heap",
+              "published": false
+            },
+            {
+              "id": "m12-file-system-tree-explorer",
+              "kind": "project",
+              "number": 75,
+              "title": "Project: File-system tree explorer",
+              "topic": "File-system tree explorer",
+              "published": false
+            },
+            {
+              "id": "m12-social-network-friend-finder",
+              "kind": "project",
+              "number": 76,
+              "title": "Project: Social-network friend finder",
+              "topic": "Social-network friend finder",
+              "published": false
+            },
+            {
+              "id": "m12-review",
+              "kind": "review",
+              "title": "Module 12 review",
+              "topic": "Check what you learned in Module 12",
+              "published": false
+            },
+            {
+              "id": "m12-interview",
+              "kind": "interview",
+              "title": "Module 12 interview questions",
+              "topic": "Interview questions on intermediate projects",
+              "published": false
+            }
+          ],
+          "projects": [
+            "Task scheduler with a heap",
+            "File-system tree explorer",
+            "Social-network friend finder"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "advanced",
+      "name": "Level 3: Advanced",
+      "short": "Advanced",
+      "objective": "Solve hard problems with dynamic programming and advanced graph algorithms.",
+      "completion": [
+        "Design dynamic-programming solutions",
+        "Apply shortest-path and spanning-tree algorithms",
+        "Choose the right structure for a hard problem"
+      ],
+      "modules": [
+        {
+          "id": "m13",
+          "number": 13,
+          "title": "Dynamic programming",
+          "summary": "Overlapping subproblems, top-down and bottom-up and knapsack and subset problems.",
+          "topicCount": 5,
+          "projectCount": 0,
+          "plannedLessons": 5,
+          "items": [
+            {
+              "id": "m13-overview",
+              "kind": "overview",
+              "title": "Module 13: Dynamic programming",
+              "topic": "Overlapping subproblems, top-down and bottom-up and knapsack and subset problems.",
+              "published": false
+            },
+            {
+              "id": "m13-overlapping-subproblems",
+              "kind": "lesson",
+              "number": 51,
+              "title": "Overlapping subproblems",
+              "topic": "Dynamic programming",
+              "published": false
+            },
+            {
+              "id": "m13-top-down-and-bottom-up",
+              "kind": "lesson",
+              "number": 52,
+              "title": "Top-down and bottom-up",
+              "topic": "Dynamic programming",
+              "published": false
+            },
+            {
+              "id": "m13-knapsack-and-subset-problems",
+              "kind": "lesson",
+              "number": 53,
+              "title": "Knapsack and subset problems",
+              "topic": "Dynamic programming",
+              "published": false
+            },
+            {
+              "id": "m13-sequences-and-strings-lcs-edit-distance",
+              "kind": "lesson",
+              "number": 54,
+              "title": "Sequences and strings (LCS, edit distance)",
+              "topic": "Dynamic programming",
+              "published": false
+            },
+            {
+              "id": "m13-optimising-space",
+              "kind": "lesson",
+              "number": 55,
+              "title": "Optimising space",
+              "topic": "Dynamic programming",
+              "published": false
+            },
+            {
+              "id": "m13-review",
+              "kind": "review",
+              "title": "Module 13 review",
+              "topic": "Check what you learned in Module 13",
+              "published": false
+            },
+            {
+              "id": "m13-interview",
+              "kind": "interview",
+              "title": "Module 13 interview questions",
+              "topic": "Interview questions on dynamic programming",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m14",
+          "number": 14,
+          "title": "Advanced graphs",
+          "summary": "Dijkstra's shortest path, bellman-Ford and negative edges and minimum spanning trees.",
+          "topicCount": 5,
+          "projectCount": 0,
+          "plannedLessons": 5,
+          "items": [
+            {
+              "id": "m14-overview",
+              "kind": "overview",
+              "title": "Module 14: Advanced graphs",
+              "topic": "Dijkstra's shortest path, bellman-Ford and negative edges and minimum spanning trees.",
+              "published": false
+            },
+            {
+              "id": "m14-dijkstra-s-shortest-path",
+              "kind": "lesson",
+              "number": 56,
+              "title": "Dijkstra's shortest path",
+              "topic": "Advanced graphs",
+              "published": false
+            },
+            {
+              "id": "m14-bellman-ford-and-negative-edges",
+              "kind": "lesson",
+              "number": 57,
+              "title": "Bellman-Ford and negative edges",
+              "topic": "Advanced graphs",
+              "published": false
+            },
+            {
+              "id": "m14-minimum-spanning-trees",
+              "kind": "lesson",
+              "number": 58,
+              "title": "Minimum spanning trees",
+              "topic": "Advanced graphs",
+              "published": false
+            },
+            {
+              "id": "m14-union-find",
+              "kind": "lesson",
+              "number": 59,
+              "title": "Union-find",
+              "topic": "Advanced graphs",
+              "published": false
+            },
+            {
+              "id": "m14-graph-problems-in-practice",
+              "kind": "lesson",
+              "number": 60,
+              "title": "Graph problems in practice",
+              "topic": "Advanced graphs",
+              "published": false
+            },
+            {
+              "id": "m14-review",
+              "kind": "review",
+              "title": "Module 14 review",
+              "topic": "Check what you learned in Module 14",
+              "published": false
+            },
+            {
+              "id": "m14-interview",
+              "kind": "interview",
+              "title": "Module 14 interview questions",
+              "topic": "Interview questions on advanced graphs",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m15",
+          "number": 15,
+          "title": "Greedy and backtracking",
+          "summary": "Greedy choice and proof sketches, interval scheduling and backtracking and pruning.",
+          "topicCount": 5,
+          "projectCount": 0,
+          "plannedLessons": 5,
+          "items": [
+            {
+              "id": "m15-overview",
+              "kind": "overview",
+              "title": "Module 15: Greedy and backtracking",
+              "topic": "Greedy choice and proof sketches, interval scheduling and backtracking and pruning.",
+              "published": false
+            },
+            {
+              "id": "m15-greedy-choice-and-proof-sketches",
+              "kind": "lesson",
+              "number": 61,
+              "title": "Greedy choice and proof sketches",
+              "topic": "Greedy and backtracking",
+              "published": false
+            },
+            {
+              "id": "m15-interval-scheduling",
+              "kind": "lesson",
+              "number": 62,
+              "title": "Interval scheduling",
+              "topic": "Greedy and backtracking",
+              "published": false
+            },
+            {
+              "id": "m15-backtracking-and-pruning",
+              "kind": "lesson",
+              "number": 63,
+              "title": "Backtracking and pruning",
+              "topic": "Greedy and backtracking",
+              "published": false
+            },
+            {
+              "id": "m15-n-queens-and-sudoku",
+              "kind": "lesson",
+              "number": 64,
+              "title": "N-Queens and Sudoku",
+              "topic": "Greedy and backtracking",
+              "published": false
+            },
+            {
+              "id": "m15-combinatorial-search",
+              "kind": "lesson",
+              "number": 65,
+              "title": "Combinatorial search",
+              "topic": "Greedy and backtracking",
+              "published": false
+            },
+            {
+              "id": "m15-review",
+              "kind": "review",
+              "title": "Module 15 review",
+              "topic": "Check what you learned in Module 15",
+              "published": false
+            },
+            {
+              "id": "m15-interview",
+              "kind": "interview",
+              "title": "Module 15 interview questions",
+              "topic": "Interview questions on greedy and backtracking",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m16",
+          "number": 16,
+          "title": "Tries and advanced structures",
+          "summary": "Tries and prefix search, segment trees (idea) and bloom filters (idea).",
+          "topicCount": 5,
+          "projectCount": 0,
+          "plannedLessons": 5,
+          "items": [
+            {
+              "id": "m16-overview",
+              "kind": "overview",
+              "title": "Module 16: Tries and advanced structures",
+              "topic": "Tries and prefix search, segment trees (idea) and bloom filters (idea).",
+              "published": false
+            },
+            {
+              "id": "m16-tries-and-prefix-search",
+              "kind": "lesson",
+              "number": 66,
+              "title": "Tries and prefix search",
+              "topic": "Tries and advanced structures",
+              "published": false
+            },
+            {
+              "id": "m16-segment-trees-idea",
+              "kind": "lesson",
+              "number": 67,
+              "title": "Segment trees (idea)",
+              "topic": "Tries and advanced structures",
+              "published": false
+            },
+            {
+              "id": "m16-bloom-filters-idea",
+              "kind": "lesson",
+              "number": 68,
+              "title": "Bloom filters (idea)",
+              "topic": "Tries and advanced structures",
+              "published": false
+            },
+            {
+              "id": "m16-lru-caches",
+              "kind": "lesson",
+              "number": 69,
+              "title": "LRU caches",
+              "topic": "Tries and advanced structures",
+              "published": false
+            },
+            {
+              "id": "m16-choosing-a-structure",
+              "kind": "lesson",
+              "number": 70,
+              "title": "Choosing a structure",
+              "topic": "Tries and advanced structures",
+              "published": false
+            },
+            {
+              "id": "m16-review",
+              "kind": "review",
+              "title": "Module 16 review",
+              "topic": "Check what you learned in Module 16",
+              "published": false
+            },
+            {
+              "id": "m16-interview",
+              "kind": "interview",
+              "title": "Module 16 interview questions",
+              "topic": "Interview questions on tries and advanced structures",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m17",
+          "number": 17,
+          "title": "Advanced projects",
+          "summary": "Projects that use what this level taught, small to demanding.",
+          "topicCount": 0,
+          "projectCount": 3,
+          "plannedLessons": 0,
+          "items": [
+            {
+              "id": "m17-overview",
+              "kind": "overview",
+              "title": "Module 17: Advanced projects",
+              "topic": "Projects that use what this level taught, small to demanding.",
+              "published": false
+            },
+            {
+              "id": "m17-route-planner-with-dijkstra",
+              "kind": "project",
+              "number": 77,
+              "title": "Project: Route planner with Dijkstra",
+              "topic": "Route planner with Dijkstra",
+              "published": false
+            },
+            {
+              "id": "m17-spell-checker-with-a-trie",
+              "kind": "project",
+              "number": 78,
+              "title": "Project: Spell checker with a trie",
+              "topic": "Spell checker with a trie",
+              "published": false
+            },
+            {
+              "id": "m17-capstone-a-library-of-tested-algorithms",
+              "kind": "project",
+              "number": 79,
+              "title": "Capstone: a library of tested algorithms",
+              "topic": "a library of tested algorithms",
+              "published": false
+            },
+            {
+              "id": "m17-review",
+              "kind": "review",
+              "title": "Module 17 review",
+              "topic": "Check what you learned in Module 17",
+              "published": false
+            },
+            {
+              "id": "m17-interview",
+              "kind": "interview",
+              "title": "Module 17 interview questions",
+              "topic": "Interview questions on advanced projects",
+              "published": false
+            }
+          ],
+          "projects": [
+            "Route planner with Dijkstra",
+            "Spell checker with a trie",
+            "Capstone: a library of tested algorithms"
+          ]
+        }
+      ]
+    }
+  ],
+  "capstone": [
+    "a library of tested algorithms"
+  ]
+}

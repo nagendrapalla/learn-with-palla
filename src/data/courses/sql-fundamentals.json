@@ -1,0 +1,745 @@
+{
+  "start": {
+    "id": "start",
+    "title": "Start here",
+    "items": [
+      {
+        "id": "setup",
+        "kind": "setup",
+        "number": 0,
+        "title": "Before you start: prerequisites and tools",
+        "topic": "What you need, and how the course is organised",
+        "published": false
+      }
+    ]
+  },
+  "levels": [
+    {
+      "id": "beginner",
+      "name": "Level 1: Beginner",
+      "short": "Beginner",
+      "objective": "Read data from a database and summarise it.",
+      "completion": [
+        "Write SELECT queries with filters and sorting",
+        "Group and aggregate data",
+        "Join tables correctly"
+      ],
+      "modules": [
+        {
+          "id": "m01",
+          "number": 1,
+          "title": "Databases and tables",
+          "summary": "What a relational database is, tables, rows and columns and keys and relationships.",
+          "topicCount": 5,
+          "projectCount": 0,
+          "plannedLessons": 5,
+          "items": [
+            {
+              "id": "m01-overview",
+              "kind": "overview",
+              "title": "Module 1: Databases and tables",
+              "topic": "What a relational database is, tables, rows and columns and keys and relationships.",
+              "published": false
+            },
+            {
+              "id": "m01-what-a-relational-database-is",
+              "kind": "lesson",
+              "number": 1,
+              "title": "What a relational database is",
+              "topic": "Databases and tables",
+              "published": false
+            },
+            {
+              "id": "m01-tables-rows-and-columns",
+              "kind": "lesson",
+              "number": 2,
+              "title": "Tables, rows and columns",
+              "topic": "Databases and tables",
+              "published": false
+            },
+            {
+              "id": "m01-keys-and-relationships",
+              "kind": "lesson",
+              "number": 3,
+              "title": "Keys and relationships",
+              "topic": "Databases and tables",
+              "published": false
+            },
+            {
+              "id": "m01-data-types",
+              "kind": "lesson",
+              "number": 4,
+              "title": "Data types",
+              "topic": "Databases and tables",
+              "published": false
+            },
+            {
+              "id": "m01-setting-up-a-practice-database",
+              "kind": "lesson",
+              "number": 5,
+              "title": "Setting up a practice database",
+              "topic": "Databases and tables",
+              "published": false
+            },
+            {
+              "id": "m01-review",
+              "kind": "review",
+              "title": "Module 1 review",
+              "topic": "Check what you learned in Module 1",
+              "published": false
+            },
+            {
+              "id": "m01-interview",
+              "kind": "interview",
+              "title": "Module 1 interview questions",
+              "topic": "Interview questions on databases and tables",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m02",
+          "number": 2,
+          "title": "Reading data",
+          "summary": "SELECT and FROM, wHERE and operators and oRDER BY and LIMIT.",
+          "topicCount": 5,
+          "projectCount": 0,
+          "plannedLessons": 5,
+          "items": [
+            {
+              "id": "m02-overview",
+              "kind": "overview",
+              "title": "Module 2: Reading data",
+              "topic": "SELECT and FROM, wHERE and operators and oRDER BY and LIMIT.",
+              "published": false
+            },
+            {
+              "id": "m02-select-and-from",
+              "kind": "lesson",
+              "number": 6,
+              "title": "SELECT and FROM",
+              "topic": "Reading data",
+              "published": false
+            },
+            {
+              "id": "m02-where-and-operators",
+              "kind": "lesson",
+              "number": 7,
+              "title": "WHERE and operators",
+              "topic": "Reading data",
+              "published": false
+            },
+            {
+              "id": "m02-order-by-and-limit",
+              "kind": "lesson",
+              "number": 8,
+              "title": "ORDER BY and LIMIT",
+              "topic": "Reading data",
+              "published": false
+            },
+            {
+              "id": "m02-distinct",
+              "kind": "lesson",
+              "number": 9,
+              "title": "DISTINCT",
+              "topic": "Reading data",
+              "published": false
+            },
+            {
+              "id": "m02-null-and-three-valued-logic",
+              "kind": "lesson",
+              "number": 10,
+              "title": "NULL and three-valued logic",
+              "topic": "Reading data",
+              "published": false
+            },
+            {
+              "id": "m02-review",
+              "kind": "review",
+              "title": "Module 2 review",
+              "topic": "Check what you learned in Module 2",
+              "published": false
+            },
+            {
+              "id": "m02-interview",
+              "kind": "interview",
+              "title": "Module 2 interview questions",
+              "topic": "Interview questions on reading data",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m03",
+          "number": 3,
+          "title": "Summarising data",
+          "summary": "Aggregate functions, gROUP BY and hAVING.",
+          "topicCount": 5,
+          "projectCount": 0,
+          "plannedLessons": 5,
+          "items": [
+            {
+              "id": "m03-overview",
+              "kind": "overview",
+              "title": "Module 3: Summarising data",
+              "topic": "Aggregate functions, gROUP BY and hAVING.",
+              "published": false
+            },
+            {
+              "id": "m03-aggregate-functions",
+              "kind": "lesson",
+              "number": 11,
+              "title": "Aggregate functions",
+              "topic": "Summarising data",
+              "published": false
+            },
+            {
+              "id": "m03-group-by",
+              "kind": "lesson",
+              "number": 12,
+              "title": "GROUP BY",
+              "topic": "Summarising data",
+              "published": false
+            },
+            {
+              "id": "m03-having",
+              "kind": "lesson",
+              "number": 13,
+              "title": "HAVING",
+              "topic": "Summarising data",
+              "published": false
+            },
+            {
+              "id": "m03-counting-distinct-values",
+              "kind": "lesson",
+              "number": 14,
+              "title": "Counting distinct values",
+              "topic": "Summarising data",
+              "published": false
+            },
+            {
+              "id": "m03-conditional-aggregation-with-case",
+              "kind": "lesson",
+              "number": 15,
+              "title": "Conditional aggregation with CASE",
+              "topic": "Summarising data",
+              "published": false
+            },
+            {
+              "id": "m03-review",
+              "kind": "review",
+              "title": "Module 3 review",
+              "topic": "Check what you learned in Module 3",
+              "published": false
+            },
+            {
+              "id": "m03-interview",
+              "kind": "interview",
+              "title": "Module 3 interview questions",
+              "topic": "Interview questions on summarising data",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m04",
+          "number": 4,
+          "title": "Joining tables",
+          "summary": "Inner joins, left, right and full joins and self joins.",
+          "topicCount": 5,
+          "projectCount": 0,
+          "plannedLessons": 5,
+          "items": [
+            {
+              "id": "m04-overview",
+              "kind": "overview",
+              "title": "Module 4: Joining tables",
+              "topic": "Inner joins, left, right and full joins and self joins.",
+              "published": false
+            },
+            {
+              "id": "m04-inner-joins",
+              "kind": "lesson",
+              "number": 16,
+              "title": "Inner joins",
+              "topic": "Joining tables",
+              "published": false
+            },
+            {
+              "id": "m04-left-right-and-full-joins",
+              "kind": "lesson",
+              "number": 17,
+              "title": "Left, right and full joins",
+              "topic": "Joining tables",
+              "published": false
+            },
+            {
+              "id": "m04-self-joins",
+              "kind": "lesson",
+              "number": 18,
+              "title": "Self joins",
+              "topic": "Joining tables",
+              "published": false
+            },
+            {
+              "id": "m04-join-mistakes-duplicates-and-missing-row",
+              "kind": "lesson",
+              "number": 19,
+              "title": "Join mistakes: duplicates and missing rows",
+              "topic": "Joining tables",
+              "published": false
+            },
+            {
+              "id": "m04-choosing-a-join",
+              "kind": "lesson",
+              "number": 20,
+              "title": "Choosing a join",
+              "topic": "Joining tables",
+              "published": false
+            },
+            {
+              "id": "m04-review",
+              "kind": "review",
+              "title": "Module 4 review",
+              "topic": "Check what you learned in Module 4",
+              "published": false
+            },
+            {
+              "id": "m04-interview",
+              "kind": "interview",
+              "title": "Module 4 interview questions",
+              "topic": "Interview questions on joining tables",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m05",
+          "number": 5,
+          "title": "Beginner projects",
+          "summary": "Projects that use what this level taught, small to demanding.",
+          "topicCount": 0,
+          "projectCount": 3,
+          "plannedLessons": 0,
+          "items": [
+            {
+              "id": "m05-overview",
+              "kind": "overview",
+              "title": "Module 5: Beginner projects",
+              "topic": "Projects that use what this level taught, small to demanding.",
+              "published": false
+            },
+            {
+              "id": "m05-sales-report",
+              "kind": "project",
+              "number": 41,
+              "title": "Project: Sales report",
+              "topic": "Sales report",
+              "published": false
+            },
+            {
+              "id": "m05-library-catalogue-queries",
+              "kind": "project",
+              "number": 42,
+              "title": "Project: Library catalogue queries",
+              "topic": "Library catalogue queries",
+              "published": false
+            },
+            {
+              "id": "m05-customer-segments",
+              "kind": "project",
+              "number": 43,
+              "title": "Project: Customer segments",
+              "topic": "Customer segments",
+              "published": false
+            },
+            {
+              "id": "m05-review",
+              "kind": "review",
+              "title": "Module 5 review",
+              "topic": "Check what you learned in Module 5",
+              "published": false
+            },
+            {
+              "id": "m05-interview",
+              "kind": "interview",
+              "title": "Module 5 interview questions",
+              "topic": "Interview questions on beginner projects",
+              "published": false
+            }
+          ],
+          "projects": [
+            "Sales report",
+            "Library catalogue queries",
+            "Customer segments"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "intermediate",
+      "name": "Level 2: Intermediate",
+      "short": "Intermediate",
+      "objective": "Write richer queries and change data safely.",
+      "completion": [
+        "Use subqueries and CTEs",
+        "Insert, update and delete safely",
+        "Design a small schema with constraints"
+      ],
+      "modules": [
+        {
+          "id": "m06",
+          "number": 6,
+          "title": "Subqueries and CTEs",
+          "summary": "Subqueries in WHERE and FROM, correlated subqueries and common table expressions.",
+          "topicCount": 5,
+          "projectCount": 0,
+          "plannedLessons": 5,
+          "items": [
+            {
+              "id": "m06-overview",
+              "kind": "overview",
+              "title": "Module 6: Subqueries and CTEs",
+              "topic": "Subqueries in WHERE and FROM, correlated subqueries and common table expressions.",
+              "published": false
+            },
+            {
+              "id": "m06-subqueries-in-where-and-from",
+              "kind": "lesson",
+              "number": 21,
+              "title": "Subqueries in WHERE and FROM",
+              "topic": "Subqueries and CTEs",
+              "published": false
+            },
+            {
+              "id": "m06-correlated-subqueries",
+              "kind": "lesson",
+              "number": 22,
+              "title": "Correlated subqueries",
+              "topic": "Subqueries and CTEs",
+              "published": false
+            },
+            {
+              "id": "m06-common-table-expressions",
+              "kind": "lesson",
+              "number": 23,
+              "title": "Common table expressions",
+              "topic": "Subqueries and CTEs",
+              "published": false
+            },
+            {
+              "id": "m06-set-operations",
+              "kind": "lesson",
+              "number": 24,
+              "title": "Set operations",
+              "topic": "Subqueries and CTEs",
+              "published": false
+            },
+            {
+              "id": "m06-readable-query-style",
+              "kind": "lesson",
+              "number": 25,
+              "title": "Readable query style",
+              "topic": "Subqueries and CTEs",
+              "published": false
+            },
+            {
+              "id": "m06-review",
+              "kind": "review",
+              "title": "Module 6 review",
+              "topic": "Check what you learned in Module 6",
+              "published": false
+            },
+            {
+              "id": "m06-interview",
+              "kind": "interview",
+              "title": "Module 6 interview questions",
+              "topic": "Interview questions on subqueries and ctes",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m07",
+          "number": 7,
+          "title": "Changing data",
+          "summary": "INSERT, uPDATE and DELETE safely and transactions.",
+          "topicCount": 5,
+          "projectCount": 0,
+          "plannedLessons": 5,
+          "items": [
+            {
+              "id": "m07-overview",
+              "kind": "overview",
+              "title": "Module 7: Changing data",
+              "topic": "INSERT, uPDATE and DELETE safely and transactions.",
+              "published": false
+            },
+            {
+              "id": "m07-insert",
+              "kind": "lesson",
+              "number": 26,
+              "title": "INSERT",
+              "topic": "Changing data",
+              "published": false
+            },
+            {
+              "id": "m07-update-and-delete-safely",
+              "kind": "lesson",
+              "number": 27,
+              "title": "UPDATE and DELETE safely",
+              "topic": "Changing data",
+              "published": false
+            },
+            {
+              "id": "m07-transactions",
+              "kind": "lesson",
+              "number": 28,
+              "title": "Transactions",
+              "topic": "Changing data",
+              "published": false
+            },
+            {
+              "id": "m07-upserts",
+              "kind": "lesson",
+              "number": 29,
+              "title": "Upserts",
+              "topic": "Changing data",
+              "published": false
+            },
+            {
+              "id": "m07-bulk-loading",
+              "kind": "lesson",
+              "number": 30,
+              "title": "Bulk loading",
+              "topic": "Changing data",
+              "published": false
+            },
+            {
+              "id": "m07-review",
+              "kind": "review",
+              "title": "Module 7 review",
+              "topic": "Check what you learned in Module 7",
+              "published": false
+            },
+            {
+              "id": "m07-interview",
+              "kind": "interview",
+              "title": "Module 7 interview questions",
+              "topic": "Interview questions on changing data",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m08",
+          "number": 8,
+          "title": "Designing tables",
+          "summary": "Normalisation, primary and foreign keys and constraints.",
+          "topicCount": 5,
+          "projectCount": 0,
+          "plannedLessons": 5,
+          "items": [
+            {
+              "id": "m08-overview",
+              "kind": "overview",
+              "title": "Module 8: Designing tables",
+              "topic": "Normalisation, primary and foreign keys and constraints.",
+              "published": false
+            },
+            {
+              "id": "m08-normalisation",
+              "kind": "lesson",
+              "number": 31,
+              "title": "Normalisation",
+              "topic": "Designing tables",
+              "published": false
+            },
+            {
+              "id": "m08-primary-and-foreign-keys",
+              "kind": "lesson",
+              "number": 32,
+              "title": "Primary and foreign keys",
+              "topic": "Designing tables",
+              "published": false
+            },
+            {
+              "id": "m08-constraints",
+              "kind": "lesson",
+              "number": 33,
+              "title": "Constraints",
+              "topic": "Designing tables",
+              "published": false
+            },
+            {
+              "id": "m08-indexes-the-idea",
+              "kind": "lesson",
+              "number": 34,
+              "title": "Indexes: the idea",
+              "topic": "Designing tables",
+              "published": false
+            },
+            {
+              "id": "m08-views",
+              "kind": "lesson",
+              "number": 35,
+              "title": "Views",
+              "topic": "Designing tables",
+              "published": false
+            },
+            {
+              "id": "m08-review",
+              "kind": "review",
+              "title": "Module 8 review",
+              "topic": "Check what you learned in Module 8",
+              "published": false
+            },
+            {
+              "id": "m08-interview",
+              "kind": "interview",
+              "title": "Module 8 interview questions",
+              "topic": "Interview questions on designing tables",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m09",
+          "number": 9,
+          "title": "Dates, strings and windows",
+          "summary": "Date functions, string functions and window functions: ranking.",
+          "topicCount": 5,
+          "projectCount": 0,
+          "plannedLessons": 5,
+          "items": [
+            {
+              "id": "m09-overview",
+              "kind": "overview",
+              "title": "Module 9: Dates, strings and windows",
+              "topic": "Date functions, string functions and window functions: ranking.",
+              "published": false
+            },
+            {
+              "id": "m09-date-functions",
+              "kind": "lesson",
+              "number": 36,
+              "title": "Date functions",
+              "topic": "Dates, strings and windows",
+              "published": false
+            },
+            {
+              "id": "m09-string-functions",
+              "kind": "lesson",
+              "number": 37,
+              "title": "String functions",
+              "topic": "Dates, strings and windows",
+              "published": false
+            },
+            {
+              "id": "m09-window-functions-ranking",
+              "kind": "lesson",
+              "number": 38,
+              "title": "Window functions: ranking",
+              "topic": "Dates, strings and windows",
+              "published": false
+            },
+            {
+              "id": "m09-running-totals",
+              "kind": "lesson",
+              "number": 39,
+              "title": "Running totals",
+              "topic": "Dates, strings and windows",
+              "published": false
+            },
+            {
+              "id": "m09-pivoting-data",
+              "kind": "lesson",
+              "number": 40,
+              "title": "Pivoting data",
+              "topic": "Dates, strings and windows",
+              "published": false
+            },
+            {
+              "id": "m09-review",
+              "kind": "review",
+              "title": "Module 9 review",
+              "topic": "Check what you learned in Module 9",
+              "published": false
+            },
+            {
+              "id": "m09-interview",
+              "kind": "interview",
+              "title": "Module 9 interview questions",
+              "topic": "Interview questions on dates, strings and windows",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m10",
+          "number": 10,
+          "title": "Intermediate projects",
+          "summary": "Projects that use what this level taught, small to demanding.",
+          "topicCount": 0,
+          "projectCount": 3,
+          "plannedLessons": 0,
+          "items": [
+            {
+              "id": "m10-overview",
+              "kind": "overview",
+              "title": "Module 10: Intermediate projects",
+              "topic": "Projects that use what this level taught, small to demanding.",
+              "published": false
+            },
+            {
+              "id": "m10-online-shop-schema",
+              "kind": "project",
+              "number": 44,
+              "title": "Project: Online shop schema",
+              "topic": "Online shop schema",
+              "published": false
+            },
+            {
+              "id": "m10-reporting-queries-with-ctes",
+              "kind": "project",
+              "number": 45,
+              "title": "Project: Reporting queries with CTEs",
+              "topic": "Reporting queries with CTEs",
+              "published": false
+            },
+            {
+              "id": "m10-data-clean-up-script",
+              "kind": "project",
+              "number": 46,
+              "title": "Project: Data clean-up script",
+              "topic": "Data clean-up script",
+              "published": false
+            },
+            {
+              "id": "m10-review",
+              "kind": "review",
+              "title": "Module 10 review",
+              "topic": "Check what you learned in Module 10",
+              "published": false
+            },
+            {
+              "id": "m10-interview",
+              "kind": "interview",
+              "title": "Module 10 interview questions",
+              "topic": "Interview questions on intermediate projects",
+              "published": false
+            }
+          ],
+          "projects": [
+            "Online shop schema",
+            "Reporting queries with CTEs",
+            "Data clean-up script"
+          ]
+        }
+      ]
+    }
+  ],
+  "capstone": [
+    "A portfolio project that uses the whole course: SQL Fundamentals"
+  ]
+}

@@ -1,0 +1,666 @@
+{
+  "start": {
+    "id": "start",
+    "title": "Start here",
+    "items": [
+      {
+        "id": "setup",
+        "kind": "setup",
+        "number": 0,
+        "title": "Before you start: prerequisites and tools",
+        "topic": "What you need, and how the course is organised",
+        "published": false
+      }
+    ]
+  },
+  "levels": [
+    {
+      "id": "intermediate",
+      "name": "Level 1: Intermediate",
+      "short": "Intermediate",
+      "objective": "Secure a Spring application end to end.",
+      "completion": [
+        "Configure authentication and authorisation",
+        "Protect an API with tokens",
+        "Defend against common web attacks"
+      ],
+      "modules": [
+        {
+          "id": "m01",
+          "number": 1,
+          "title": "Security fundamentals",
+          "summary": "Authentication versus authorisation, the filter chain and users and password storage.",
+          "topicCount": 5,
+          "projectCount": 0,
+          "plannedLessons": 5,
+          "items": [
+            {
+              "id": "m01-overview",
+              "kind": "overview",
+              "title": "Module 1: Security fundamentals",
+              "topic": "Authentication versus authorisation, the filter chain and users and password storage.",
+              "published": false
+            },
+            {
+              "id": "m01-authentication-versus-authorisation",
+              "kind": "lesson",
+              "number": 1,
+              "title": "Authentication versus authorisation",
+              "topic": "Security fundamentals",
+              "published": false
+            },
+            {
+              "id": "m01-the-filter-chain",
+              "kind": "lesson",
+              "number": 2,
+              "title": "The filter chain",
+              "topic": "Security fundamentals",
+              "published": false
+            },
+            {
+              "id": "m01-users-and-password-storage",
+              "kind": "lesson",
+              "number": 3,
+              "title": "Users and password storage",
+              "topic": "Security fundamentals",
+              "published": false
+            },
+            {
+              "id": "m01-roles-and-authorities",
+              "kind": "lesson",
+              "number": 4,
+              "title": "Roles and authorities",
+              "topic": "Security fundamentals",
+              "published": false
+            },
+            {
+              "id": "m01-securing-urls",
+              "kind": "lesson",
+              "number": 5,
+              "title": "Securing URLs",
+              "topic": "Security fundamentals",
+              "published": false
+            },
+            {
+              "id": "m01-review",
+              "kind": "review",
+              "title": "Module 1 review",
+              "topic": "Check what you learned in Module 1",
+              "published": false
+            },
+            {
+              "id": "m01-interview",
+              "kind": "interview",
+              "title": "Module 1 interview questions",
+              "topic": "Interview questions on security fundamentals",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m02",
+          "number": 2,
+          "title": "Authentication in practice",
+          "summary": "Form login, hTTP Basic and custom user stores.",
+          "topicCount": 5,
+          "projectCount": 0,
+          "plannedLessons": 5,
+          "items": [
+            {
+              "id": "m02-overview",
+              "kind": "overview",
+              "title": "Module 2: Authentication in practice",
+              "topic": "Form login, hTTP Basic and custom user stores.",
+              "published": false
+            },
+            {
+              "id": "m02-form-login",
+              "kind": "lesson",
+              "number": 6,
+              "title": "Form login",
+              "topic": "Authentication in practice",
+              "published": false
+            },
+            {
+              "id": "m02-http-basic",
+              "kind": "lesson",
+              "number": 7,
+              "title": "HTTP Basic",
+              "topic": "Authentication in practice",
+              "published": false
+            },
+            {
+              "id": "m02-custom-user-stores",
+              "kind": "lesson",
+              "number": 8,
+              "title": "Custom user stores",
+              "topic": "Authentication in practice",
+              "published": false
+            },
+            {
+              "id": "m02-remember-me-and-sessions",
+              "kind": "lesson",
+              "number": 9,
+              "title": "Remember-me and sessions",
+              "topic": "Authentication in practice",
+              "published": false
+            },
+            {
+              "id": "m02-testing-secured-endpoints",
+              "kind": "lesson",
+              "number": 10,
+              "title": "Testing secured endpoints",
+              "topic": "Authentication in practice",
+              "published": false
+            },
+            {
+              "id": "m02-review",
+              "kind": "review",
+              "title": "Module 2 review",
+              "topic": "Check what you learned in Module 2",
+              "published": false
+            },
+            {
+              "id": "m02-interview",
+              "kind": "interview",
+              "title": "Module 2 interview questions",
+              "topic": "Interview questions on authentication in practice",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m03",
+          "number": 3,
+          "title": "Tokens and OAuth 2",
+          "summary": "Sessions versus tokens, jWT basics and pitfalls and oAuth 2 flows.",
+          "topicCount": 5,
+          "projectCount": 0,
+          "plannedLessons": 5,
+          "items": [
+            {
+              "id": "m03-overview",
+              "kind": "overview",
+              "title": "Module 3: Tokens and OAuth 2",
+              "topic": "Sessions versus tokens, jWT basics and pitfalls and oAuth 2 flows.",
+              "published": false
+            },
+            {
+              "id": "m03-sessions-versus-tokens",
+              "kind": "lesson",
+              "number": 11,
+              "title": "Sessions versus tokens",
+              "topic": "Tokens and OAuth 2",
+              "published": false
+            },
+            {
+              "id": "m03-jwt-basics-and-pitfalls",
+              "kind": "lesson",
+              "number": 12,
+              "title": "JWT basics and pitfalls",
+              "topic": "Tokens and OAuth 2",
+              "published": false
+            },
+            {
+              "id": "m03-oauth-2-flows",
+              "kind": "lesson",
+              "number": 13,
+              "title": "OAuth 2 flows",
+              "topic": "Tokens and OAuth 2",
+              "published": false
+            },
+            {
+              "id": "m03-resource-servers",
+              "kind": "lesson",
+              "number": 14,
+              "title": "Resource servers",
+              "topic": "Tokens and OAuth 2",
+              "published": false
+            },
+            {
+              "id": "m03-openid-connect",
+              "kind": "lesson",
+              "number": 15,
+              "title": "OpenID Connect",
+              "topic": "Tokens and OAuth 2",
+              "published": false
+            },
+            {
+              "id": "m03-review",
+              "kind": "review",
+              "title": "Module 3 review",
+              "topic": "Check what you learned in Module 3",
+              "published": false
+            },
+            {
+              "id": "m03-interview",
+              "kind": "interview",
+              "title": "Module 3 interview questions",
+              "topic": "Interview questions on tokens and oauth 2",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m04",
+          "number": 4,
+          "title": "Method and data security",
+          "summary": "Method-level security, row-level access and auditing.",
+          "topicCount": 5,
+          "projectCount": 0,
+          "plannedLessons": 5,
+          "items": [
+            {
+              "id": "m04-overview",
+              "kind": "overview",
+              "title": "Module 4: Method and data security",
+              "topic": "Method-level security, row-level access and auditing.",
+              "published": false
+            },
+            {
+              "id": "m04-method-level-security",
+              "kind": "lesson",
+              "number": 16,
+              "title": "Method-level security",
+              "topic": "Method and data security",
+              "published": false
+            },
+            {
+              "id": "m04-row-level-access",
+              "kind": "lesson",
+              "number": 17,
+              "title": "Row-level access",
+              "topic": "Method and data security",
+              "published": false
+            },
+            {
+              "id": "m04-auditing",
+              "kind": "lesson",
+              "number": 18,
+              "title": "Auditing",
+              "topic": "Method and data security",
+              "published": false
+            },
+            {
+              "id": "m04-securing-messaging",
+              "kind": "lesson",
+              "number": 19,
+              "title": "Securing messaging",
+              "topic": "Method and data security",
+              "published": false
+            },
+            {
+              "id": "m04-secrets",
+              "kind": "lesson",
+              "number": 20,
+              "title": "Secrets",
+              "topic": "Method and data security",
+              "published": false
+            },
+            {
+              "id": "m04-review",
+              "kind": "review",
+              "title": "Module 4 review",
+              "topic": "Check what you learned in Module 4",
+              "published": false
+            },
+            {
+              "id": "m04-interview",
+              "kind": "interview",
+              "title": "Module 4 interview questions",
+              "topic": "Interview questions on method and data security",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m05",
+          "number": 5,
+          "title": "Attacks and defences",
+          "summary": "CSRF, cORS and xSS and headers.",
+          "topicCount": 5,
+          "projectCount": 0,
+          "plannedLessons": 5,
+          "items": [
+            {
+              "id": "m05-overview",
+              "kind": "overview",
+              "title": "Module 5: Attacks and defences",
+              "topic": "CSRF, cORS and xSS and headers.",
+              "published": false
+            },
+            {
+              "id": "m05-csrf",
+              "kind": "lesson",
+              "number": 21,
+              "title": "CSRF",
+              "topic": "Attacks and defences",
+              "published": false
+            },
+            {
+              "id": "m05-cors",
+              "kind": "lesson",
+              "number": 22,
+              "title": "CORS",
+              "topic": "Attacks and defences",
+              "published": false
+            },
+            {
+              "id": "m05-xss-and-headers",
+              "kind": "lesson",
+              "number": 23,
+              "title": "XSS and headers",
+              "topic": "Attacks and defences",
+              "published": false
+            },
+            {
+              "id": "m05-brute-force-and-rate-limiting",
+              "kind": "lesson",
+              "number": 24,
+              "title": "Brute force and rate limiting",
+              "topic": "Attacks and defences",
+              "published": false
+            },
+            {
+              "id": "m05-security-logging",
+              "kind": "lesson",
+              "number": 25,
+              "title": "Security logging",
+              "topic": "Attacks and defences",
+              "published": false
+            },
+            {
+              "id": "m05-review",
+              "kind": "review",
+              "title": "Module 5 review",
+              "topic": "Check what you learned in Module 5",
+              "published": false
+            },
+            {
+              "id": "m05-interview",
+              "kind": "interview",
+              "title": "Module 5 interview questions",
+              "topic": "Interview questions on attacks and defences",
+              "published": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "advanced",
+      "name": "Level 2: Advanced",
+      "short": "Advanced",
+      "objective": "Design secure systems with Spring.",
+      "completion": [
+        "Build an authorisation server",
+        "Apply zero-trust ideas to services",
+        "Review an application for security flaws"
+      ],
+      "modules": [
+        {
+          "id": "m06",
+          "number": 6,
+          "title": "Advanced authorisation",
+          "summary": "Custom voters and expressions, policy-based access and multi-tenant security.",
+          "topicCount": 5,
+          "projectCount": 0,
+          "plannedLessons": 5,
+          "items": [
+            {
+              "id": "m06-overview",
+              "kind": "overview",
+              "title": "Module 6: Advanced authorisation",
+              "topic": "Custom voters and expressions, policy-based access and multi-tenant security.",
+              "published": false
+            },
+            {
+              "id": "m06-custom-voters-and-expressions",
+              "kind": "lesson",
+              "number": 26,
+              "title": "Custom voters and expressions",
+              "topic": "Advanced authorisation",
+              "published": false
+            },
+            {
+              "id": "m06-policy-based-access",
+              "kind": "lesson",
+              "number": 27,
+              "title": "Policy-based access",
+              "topic": "Advanced authorisation",
+              "published": false
+            },
+            {
+              "id": "m06-multi-tenant-security",
+              "kind": "lesson",
+              "number": 28,
+              "title": "Multi-tenant security",
+              "topic": "Advanced authorisation",
+              "published": false
+            },
+            {
+              "id": "m06-delegation",
+              "kind": "lesson",
+              "number": 29,
+              "title": "Delegation",
+              "topic": "Advanced authorisation",
+              "published": false
+            },
+            {
+              "id": "m06-fine-grained-permissions",
+              "kind": "lesson",
+              "number": 30,
+              "title": "Fine-grained permissions",
+              "topic": "Advanced authorisation",
+              "published": false
+            },
+            {
+              "id": "m06-review",
+              "kind": "review",
+              "title": "Module 6 review",
+              "topic": "Check what you learned in Module 6",
+              "published": false
+            },
+            {
+              "id": "m06-interview",
+              "kind": "interview",
+              "title": "Module 6 interview questions",
+              "topic": "Interview questions on advanced authorisation",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m07",
+          "number": 7,
+          "title": "Service-to-service security",
+          "summary": "Mutual TLS, token exchange and aPI gateways.",
+          "topicCount": 5,
+          "projectCount": 0,
+          "plannedLessons": 5,
+          "items": [
+            {
+              "id": "m07-overview",
+              "kind": "overview",
+              "title": "Module 7: Service-to-service security",
+              "topic": "Mutual TLS, token exchange and aPI gateways.",
+              "published": false
+            },
+            {
+              "id": "m07-mutual-tls",
+              "kind": "lesson",
+              "number": 31,
+              "title": "Mutual TLS",
+              "topic": "Service-to-service security",
+              "published": false
+            },
+            {
+              "id": "m07-token-exchange",
+              "kind": "lesson",
+              "number": 32,
+              "title": "Token exchange",
+              "topic": "Service-to-service security",
+              "published": false
+            },
+            {
+              "id": "m07-api-gateways",
+              "kind": "lesson",
+              "number": 33,
+              "title": "API gateways",
+              "topic": "Service-to-service security",
+              "published": false
+            },
+            {
+              "id": "m07-zero-trust-principles",
+              "kind": "lesson",
+              "number": 34,
+              "title": "Zero-trust principles",
+              "topic": "Service-to-service security",
+              "published": false
+            },
+            {
+              "id": "m07-secrets-management",
+              "kind": "lesson",
+              "number": 35,
+              "title": "Secrets management",
+              "topic": "Service-to-service security",
+              "published": false
+            },
+            {
+              "id": "m07-review",
+              "kind": "review",
+              "title": "Module 7 review",
+              "topic": "Check what you learned in Module 7",
+              "published": false
+            },
+            {
+              "id": "m07-interview",
+              "kind": "interview",
+              "title": "Module 7 interview questions",
+              "topic": "Interview questions on service-to-service security",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m08",
+          "number": 8,
+          "title": "Security review",
+          "summary": "Threat modelling a Spring app, dependency and supply-chain risk and security testing.",
+          "topicCount": 5,
+          "projectCount": 0,
+          "plannedLessons": 5,
+          "items": [
+            {
+              "id": "m08-overview",
+              "kind": "overview",
+              "title": "Module 8: Security review",
+              "topic": "Threat modelling a Spring app, dependency and supply-chain risk and security testing.",
+              "published": false
+            },
+            {
+              "id": "m08-threat-modelling-a-spring-app",
+              "kind": "lesson",
+              "number": 36,
+              "title": "Threat modelling a Spring app",
+              "topic": "Security review",
+              "published": false
+            },
+            {
+              "id": "m08-dependency-and-supply-chain-risk",
+              "kind": "lesson",
+              "number": 37,
+              "title": "Dependency and supply-chain risk",
+              "topic": "Security review",
+              "published": false
+            },
+            {
+              "id": "m08-security-testing",
+              "kind": "lesson",
+              "number": 38,
+              "title": "Security testing",
+              "topic": "Security review",
+              "published": false
+            },
+            {
+              "id": "m08-incident-logging",
+              "kind": "lesson",
+              "number": 39,
+              "title": "Incident logging",
+              "topic": "Security review",
+              "published": false
+            },
+            {
+              "id": "m08-hardening-checklist",
+              "kind": "lesson",
+              "number": 40,
+              "title": "Hardening checklist",
+              "topic": "Security review",
+              "published": false
+            },
+            {
+              "id": "m08-review",
+              "kind": "review",
+              "title": "Module 8 review",
+              "topic": "Check what you learned in Module 8",
+              "published": false
+            },
+            {
+              "id": "m08-interview",
+              "kind": "interview",
+              "title": "Module 8 interview questions",
+              "topic": "Interview questions on security review",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m09",
+          "number": 9,
+          "title": "Advanced projects",
+          "summary": "Projects that use what this level taught, small to demanding.",
+          "topicCount": 0,
+          "projectCount": 1,
+          "plannedLessons": 0,
+          "items": [
+            {
+              "id": "m09-overview",
+              "kind": "overview",
+              "title": "Module 9: Advanced projects",
+              "topic": "Projects that use what this level taught, small to demanding.",
+              "published": false
+            },
+            {
+              "id": "m09-capstone-a-secured-multi-service-system",
+              "kind": "project",
+              "number": 41,
+              "title": "Capstone: a secured multi-service system with an OAuth 2 provider",
+              "topic": "a secured multi-service system with an OAuth 2 provider",
+              "published": false
+            },
+            {
+              "id": "m09-review",
+              "kind": "review",
+              "title": "Module 9 review",
+              "topic": "Check what you learned in Module 9",
+              "published": false
+            },
+            {
+              "id": "m09-interview",
+              "kind": "interview",
+              "title": "Module 9 interview questions",
+              "topic": "Interview questions on advanced projects",
+              "published": false
+            }
+          ],
+          "projects": [
+            "Capstone: a secured multi-service system with an OAuth 2 provider"
+          ]
+        }
+      ]
+    }
+  ],
+  "capstone": [
+    "a secured multi-service system with an OAuth 2 provider"
+  ]
+}

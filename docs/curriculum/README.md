@@ -7,7 +7,7 @@ should grow into.
 
 | File | What it holds |
 | --- | --- |
-| [CATALOGUE.md](CATALOGUE.md) | The nine tracks, every course with its level range, status and scope, and the boundaries between similar courses |
+| [CATALOGUE.md](CATALOGUE.md) | The ten tracks, every course with its level range, status and scope, and the boundaries between similar courses |
 | [PREREQUISITES.md](PREREQUISITES.md) | Mandatory and recommended prerequisites for every course, and where "background knowledge" that is not a course gets taught |
 | [LEARNING_PATHS.md](LEARNING_PATHS.md) | The five recommended paths, mapped onto catalogue courses |
 | [COURSE_STANDARDS.md](COURSE_STANDARDS.md) | The standard course and lesson structure, the instructional needs of each kind of course, and completion criteria |

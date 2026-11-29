@@ -1,0 +1,365 @@
+{
+  "start": {
+    "id": "start",
+    "title": "Start here",
+    "items": [
+      {
+        "id": "setup",
+        "kind": "setup",
+        "number": 0,
+        "title": "Before you start: prerequisites and tools",
+        "topic": "What you need, and how the course is organised",
+        "published": false
+      }
+    ]
+  },
+  "levels": [
+    {
+      "id": "advanced",
+      "name": "Level 1: Advanced",
+      "short": "Advanced",
+      "objective": "Design front ends that scale across teams.",
+      "completion": [
+        "Structure a large front-end codebase",
+        "Choose a state and data strategy",
+        "Plan a design system and testing strategy"
+      ],
+      "modules": [
+        {
+          "id": "m01",
+          "number": 1,
+          "title": "Structure",
+          "summary": "Architecture goals, feature-based structure and module boundaries.",
+          "topicCount": 5,
+          "projectCount": 0,
+          "plannedLessons": 5,
+          "items": [
+            {
+              "id": "m01-overview",
+              "kind": "overview",
+              "title": "Module 1: Structure",
+              "topic": "Architecture goals, feature-based structure and module boundaries.",
+              "published": false
+            },
+            {
+              "id": "m01-architecture-goals",
+              "kind": "lesson",
+              "number": 1,
+              "title": "Architecture goals",
+              "topic": "Structure",
+              "published": false
+            },
+            {
+              "id": "m01-feature-based-structure",
+              "kind": "lesson",
+              "number": 2,
+              "title": "Feature-based structure",
+              "topic": "Structure",
+              "published": false
+            },
+            {
+              "id": "m01-module-boundaries",
+              "kind": "lesson",
+              "number": 3,
+              "title": "Module boundaries",
+              "topic": "Structure",
+              "published": false
+            },
+            {
+              "id": "m01-dependency-rules",
+              "kind": "lesson",
+              "number": 4,
+              "title": "Dependency rules",
+              "topic": "Structure",
+              "published": false
+            },
+            {
+              "id": "m01-monorepos",
+              "kind": "lesson",
+              "number": 5,
+              "title": "Monorepos",
+              "topic": "Structure",
+              "published": false
+            },
+            {
+              "id": "m01-review",
+              "kind": "review",
+              "title": "Module 1 review",
+              "topic": "Check what you learned in Module 1",
+              "published": false
+            },
+            {
+              "id": "m01-interview",
+              "kind": "interview",
+              "title": "Module 1 interview questions",
+              "topic": "Interview questions on structure",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m02",
+          "number": 2,
+          "title": "State and data",
+          "summary": "State categories, server state and caching and forms at scale.",
+          "topicCount": 5,
+          "projectCount": 0,
+          "plannedLessons": 5,
+          "items": [
+            {
+              "id": "m02-overview",
+              "kind": "overview",
+              "title": "Module 2: State and data",
+              "topic": "State categories, server state and caching and forms at scale.",
+              "published": false
+            },
+            {
+              "id": "m02-state-categories",
+              "kind": "lesson",
+              "number": 6,
+              "title": "State categories",
+              "topic": "State and data",
+              "published": false
+            },
+            {
+              "id": "m02-server-state-and-caching",
+              "kind": "lesson",
+              "number": 7,
+              "title": "Server state and caching",
+              "topic": "State and data",
+              "published": false
+            },
+            {
+              "id": "m02-forms-at-scale",
+              "kind": "lesson",
+              "number": 8,
+              "title": "Forms at scale",
+              "topic": "State and data",
+              "published": false
+            },
+            {
+              "id": "m02-offline-and-sync",
+              "kind": "lesson",
+              "number": 9,
+              "title": "Offline and sync",
+              "topic": "State and data",
+              "published": false
+            },
+            {
+              "id": "m02-api-integration-patterns",
+              "kind": "lesson",
+              "number": 10,
+              "title": "API integration patterns",
+              "topic": "State and data",
+              "published": false
+            },
+            {
+              "id": "m02-review",
+              "kind": "review",
+              "title": "Module 2 review",
+              "topic": "Check what you learned in Module 2",
+              "published": false
+            },
+            {
+              "id": "m02-interview",
+              "kind": "interview",
+              "title": "Module 2 interview questions",
+              "topic": "Interview questions on state and data",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m03",
+          "number": 3,
+          "title": "Design systems",
+          "summary": "Component libraries, tokens and theming and accessibility.",
+          "topicCount": 5,
+          "projectCount": 0,
+          "plannedLessons": 5,
+          "items": [
+            {
+              "id": "m03-overview",
+              "kind": "overview",
+              "title": "Module 3: Design systems",
+              "topic": "Component libraries, tokens and theming and accessibility.",
+              "published": false
+            },
+            {
+              "id": "m03-component-libraries",
+              "kind": "lesson",
+              "number": 11,
+              "title": "Component libraries",
+              "topic": "Design systems",
+              "published": false
+            },
+            {
+              "id": "m03-tokens-and-theming",
+              "kind": "lesson",
+              "number": 12,
+              "title": "Tokens and theming",
+              "topic": "Design systems",
+              "published": false
+            },
+            {
+              "id": "m03-accessibility",
+              "kind": "lesson",
+              "number": 13,
+              "title": "Accessibility",
+              "topic": "Design systems",
+              "published": false
+            },
+            {
+              "id": "m03-documentation",
+              "kind": "lesson",
+              "number": 14,
+              "title": "Documentation",
+              "topic": "Design systems",
+              "published": false
+            },
+            {
+              "id": "m03-versioning-and-adoption",
+              "kind": "lesson",
+              "number": 15,
+              "title": "Versioning and adoption",
+              "topic": "Design systems",
+              "published": false
+            },
+            {
+              "id": "m03-review",
+              "kind": "review",
+              "title": "Module 3 review",
+              "topic": "Check what you learned in Module 3",
+              "published": false
+            },
+            {
+              "id": "m03-interview",
+              "kind": "interview",
+              "title": "Module 3 interview questions",
+              "topic": "Interview questions on design systems",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m04",
+          "number": 4,
+          "title": "Scaling teams and delivery",
+          "summary": "Micro-frontends, module federation (idea) and testing strategy.",
+          "topicCount": 5,
+          "projectCount": 0,
+          "plannedLessons": 5,
+          "items": [
+            {
+              "id": "m04-overview",
+              "kind": "overview",
+              "title": "Module 4: Scaling teams and delivery",
+              "topic": "Micro-frontends, module federation (idea) and testing strategy.",
+              "published": false
+            },
+            {
+              "id": "m04-micro-frontends",
+              "kind": "lesson",
+              "number": 16,
+              "title": "Micro-frontends",
+              "topic": "Scaling teams and delivery",
+              "published": false
+            },
+            {
+              "id": "m04-module-federation-idea",
+              "kind": "lesson",
+              "number": 17,
+              "title": "Module federation (idea)",
+              "topic": "Scaling teams and delivery",
+              "published": false
+            },
+            {
+              "id": "m04-testing-strategy",
+              "kind": "lesson",
+              "number": 18,
+              "title": "Testing strategy",
+              "topic": "Scaling teams and delivery",
+              "published": false
+            },
+            {
+              "id": "m04-performance-budgets",
+              "kind": "lesson",
+              "number": 19,
+              "title": "Performance budgets",
+              "topic": "Scaling teams and delivery",
+              "published": false
+            },
+            {
+              "id": "m04-release-and-feature-flags",
+              "kind": "lesson",
+              "number": 20,
+              "title": "Release and feature flags",
+              "topic": "Scaling teams and delivery",
+              "published": false
+            },
+            {
+              "id": "m04-review",
+              "kind": "review",
+              "title": "Module 4 review",
+              "topic": "Check what you learned in Module 4",
+              "published": false
+            },
+            {
+              "id": "m04-interview",
+              "kind": "interview",
+              "title": "Module 4 interview questions",
+              "topic": "Interview questions on scaling teams and delivery",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m05",
+          "number": 5,
+          "title": "Advanced projects",
+          "summary": "Projects that use what this level taught, small to demanding.",
+          "topicCount": 0,
+          "projectCount": 1,
+          "plannedLessons": 0,
+          "items": [
+            {
+              "id": "m05-overview",
+              "kind": "overview",
+              "title": "Module 5: Advanced projects",
+              "topic": "Projects that use what this level taught, small to demanding.",
+              "published": false
+            },
+            {
+              "id": "m05-capstone-an-architecture-document-for-a",
+              "kind": "project",
+              "number": 21,
+              "title": "Capstone: an architecture document for a multi-team front end",
+              "topic": "an architecture document for a multi-team front end",
+              "published": false
+            },
+            {
+              "id": "m05-review",
+              "kind": "review",
+              "title": "Module 5 review",
+              "topic": "Check what you learned in Module 5",
+              "published": false
+            },
+            {
+              "id": "m05-interview",
+              "kind": "interview",
+              "title": "Module 5 interview questions",
+              "topic": "Interview questions on advanced projects",
+              "published": false
+            }
+          ],
+          "projects": [
+            "Capstone: an architecture document for a multi-team front end"
+          ]
+        }
+      ]
+    }
+  ],
+  "capstone": [
+    "an architecture document for a multi-team front end"
+  ]
+}

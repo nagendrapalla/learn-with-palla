@@ -1,0 +1,718 @@
+{
+  "start": {
+    "id": "start",
+    "title": "Start here",
+    "items": [
+      {
+        "id": "setup",
+        "kind": "setup",
+        "number": 0,
+        "title": "Before you start: prerequisites and tools",
+        "topic": "What you need, and how the course is organised",
+        "published": false
+      }
+    ]
+  },
+  "levels": [
+    {
+      "id": "intermediate",
+      "name": "Level 1: Intermediate",
+      "short": "Intermediate",
+      "objective": "Understand how Spring wires an application together.",
+      "completion": [
+        "Explain inversion of control and dependency injection",
+        "Configure beans with annotations and Java config",
+        "Build a web layer with Spring MVC"
+      ],
+      "modules": [
+        {
+          "id": "m01",
+          "number": 1,
+          "title": "Inversion of control",
+          "summary": "Why a container, beans and the application context and dependency injection styles.",
+          "topicCount": 5,
+          "projectCount": 0,
+          "plannedLessons": 5,
+          "items": [
+            {
+              "id": "m01-overview",
+              "kind": "overview",
+              "title": "Module 1: Inversion of control",
+              "topic": "Why a container, beans and the application context and dependency injection styles.",
+              "published": false
+            },
+            {
+              "id": "m01-why-a-container",
+              "kind": "lesson",
+              "number": 1,
+              "title": "Why a container",
+              "topic": "Inversion of control",
+              "published": false
+            },
+            {
+              "id": "m01-beans-and-the-application-context",
+              "kind": "lesson",
+              "number": 2,
+              "title": "Beans and the application context",
+              "topic": "Inversion of control",
+              "published": false
+            },
+            {
+              "id": "m01-dependency-injection-styles",
+              "kind": "lesson",
+              "number": 3,
+              "title": "Dependency injection styles",
+              "topic": "Inversion of control",
+              "published": false
+            },
+            {
+              "id": "m01-bean-scopes",
+              "kind": "lesson",
+              "number": 4,
+              "title": "Bean scopes",
+              "topic": "Inversion of control",
+              "published": false
+            },
+            {
+              "id": "m01-lifecycle-callbacks",
+              "kind": "lesson",
+              "number": 5,
+              "title": "Lifecycle callbacks",
+              "topic": "Inversion of control",
+              "published": false
+            },
+            {
+              "id": "m01-review",
+              "kind": "review",
+              "title": "Module 1 review",
+              "topic": "Check what you learned in Module 1",
+              "published": false
+            },
+            {
+              "id": "m01-interview",
+              "kind": "interview",
+              "title": "Module 1 interview questions",
+              "topic": "Interview questions on inversion of control",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m02",
+          "number": 2,
+          "title": "Configuration",
+          "summary": "Java-based configuration, component scanning and profiles and environments.",
+          "topicCount": 5,
+          "projectCount": 0,
+          "plannedLessons": 5,
+          "items": [
+            {
+              "id": "m02-overview",
+              "kind": "overview",
+              "title": "Module 2: Configuration",
+              "topic": "Java-based configuration, component scanning and profiles and environments.",
+              "published": false
+            },
+            {
+              "id": "m02-java-based-configuration",
+              "kind": "lesson",
+              "number": 6,
+              "title": "Java-based configuration",
+              "topic": "Configuration",
+              "published": false
+            },
+            {
+              "id": "m02-component-scanning",
+              "kind": "lesson",
+              "number": 7,
+              "title": "Component scanning",
+              "topic": "Configuration",
+              "published": false
+            },
+            {
+              "id": "m02-profiles-and-environments",
+              "kind": "lesson",
+              "number": 8,
+              "title": "Profiles and environments",
+              "topic": "Configuration",
+              "published": false
+            },
+            {
+              "id": "m02-properties-and-externalised-config",
+              "kind": "lesson",
+              "number": 9,
+              "title": "Properties and externalised config",
+              "topic": "Configuration",
+              "published": false
+            },
+            {
+              "id": "m02-conditional-beans",
+              "kind": "lesson",
+              "number": 10,
+              "title": "Conditional beans",
+              "topic": "Configuration",
+              "published": false
+            },
+            {
+              "id": "m02-review",
+              "kind": "review",
+              "title": "Module 2 review",
+              "topic": "Check what you learned in Module 2",
+              "published": false
+            },
+            {
+              "id": "m02-interview",
+              "kind": "interview",
+              "title": "Module 2 interview questions",
+              "topic": "Interview questions on configuration",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m03",
+          "number": 3,
+          "title": "Aspect-oriented programming",
+          "summary": "Cross-cutting concerns, pointcuts and advice and proxies in Spring.",
+          "topicCount": 5,
+          "projectCount": 0,
+          "plannedLessons": 5,
+          "items": [
+            {
+              "id": "m03-overview",
+              "kind": "overview",
+              "title": "Module 3: Aspect-oriented programming",
+              "topic": "Cross-cutting concerns, pointcuts and advice and proxies in Spring.",
+              "published": false
+            },
+            {
+              "id": "m03-cross-cutting-concerns",
+              "kind": "lesson",
+              "number": 11,
+              "title": "Cross-cutting concerns",
+              "topic": "Aspect-oriented programming",
+              "published": false
+            },
+            {
+              "id": "m03-pointcuts-and-advice",
+              "kind": "lesson",
+              "number": 12,
+              "title": "Pointcuts and advice",
+              "topic": "Aspect-oriented programming",
+              "published": false
+            },
+            {
+              "id": "m03-proxies-in-spring",
+              "kind": "lesson",
+              "number": 13,
+              "title": "Proxies in Spring",
+              "topic": "Aspect-oriented programming",
+              "published": false
+            },
+            {
+              "id": "m03-transactions-through-aop",
+              "kind": "lesson",
+              "number": 14,
+              "title": "Transactions through AOP",
+              "topic": "Aspect-oriented programming",
+              "published": false
+            },
+            {
+              "id": "m03-pitfalls-of-proxies",
+              "kind": "lesson",
+              "number": 15,
+              "title": "Pitfalls of proxies",
+              "topic": "Aspect-oriented programming",
+              "published": false
+            },
+            {
+              "id": "m03-review",
+              "kind": "review",
+              "title": "Module 3 review",
+              "topic": "Check what you learned in Module 3",
+              "published": false
+            },
+            {
+              "id": "m03-interview",
+              "kind": "interview",
+              "title": "Module 3 interview questions",
+              "topic": "Interview questions on aspect-oriented programming",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m04",
+          "number": 4,
+          "title": "Data access",
+          "summary": "JDBC templates, transactions and exception translation.",
+          "topicCount": 5,
+          "projectCount": 0,
+          "plannedLessons": 5,
+          "items": [
+            {
+              "id": "m04-overview",
+              "kind": "overview",
+              "title": "Module 4: Data access",
+              "topic": "JDBC templates, transactions and exception translation.",
+              "published": false
+            },
+            {
+              "id": "m04-jdbc-templates",
+              "kind": "lesson",
+              "number": 16,
+              "title": "JDBC templates",
+              "topic": "Data access",
+              "published": false
+            },
+            {
+              "id": "m04-transactions",
+              "kind": "lesson",
+              "number": 17,
+              "title": "Transactions",
+              "topic": "Data access",
+              "published": false
+            },
+            {
+              "id": "m04-exception-translation",
+              "kind": "lesson",
+              "number": 18,
+              "title": "Exception translation",
+              "topic": "Data access",
+              "published": false
+            },
+            {
+              "id": "m04-integrating-with-jpa",
+              "kind": "lesson",
+              "number": 19,
+              "title": "Integrating with JPA",
+              "topic": "Data access",
+              "published": false
+            },
+            {
+              "id": "m04-testing-data-access",
+              "kind": "lesson",
+              "number": 20,
+              "title": "Testing data access",
+              "topic": "Data access",
+              "published": false
+            },
+            {
+              "id": "m04-review",
+              "kind": "review",
+              "title": "Module 4 review",
+              "topic": "Check what you learned in Module 4",
+              "published": false
+            },
+            {
+              "id": "m04-interview",
+              "kind": "interview",
+              "title": "Module 4 interview questions",
+              "topic": "Interview questions on data access",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m05",
+          "number": 5,
+          "title": "Spring MVC",
+          "summary": "Request lifecycle, controllers and mappings and validation.",
+          "topicCount": 5,
+          "projectCount": 0,
+          "plannedLessons": 5,
+          "items": [
+            {
+              "id": "m05-overview",
+              "kind": "overview",
+              "title": "Module 5: Spring MVC",
+              "topic": "Request lifecycle, controllers and mappings and validation.",
+              "published": false
+            },
+            {
+              "id": "m05-request-lifecycle",
+              "kind": "lesson",
+              "number": 21,
+              "title": "Request lifecycle",
+              "topic": "Spring MVC",
+              "published": false
+            },
+            {
+              "id": "m05-controllers-and-mappings",
+              "kind": "lesson",
+              "number": 22,
+              "title": "Controllers and mappings",
+              "topic": "Spring MVC",
+              "published": false
+            },
+            {
+              "id": "m05-validation",
+              "kind": "lesson",
+              "number": 23,
+              "title": "Validation",
+              "topic": "Spring MVC",
+              "published": false
+            },
+            {
+              "id": "m05-exception-handling",
+              "kind": "lesson",
+              "number": 24,
+              "title": "Exception handling",
+              "topic": "Spring MVC",
+              "published": false
+            },
+            {
+              "id": "m05-rest-controllers",
+              "kind": "lesson",
+              "number": 25,
+              "title": "REST controllers",
+              "topic": "Spring MVC",
+              "published": false
+            },
+            {
+              "id": "m05-review",
+              "kind": "review",
+              "title": "Module 5 review",
+              "topic": "Check what you learned in Module 5",
+              "published": false
+            },
+            {
+              "id": "m05-interview",
+              "kind": "interview",
+              "title": "Module 5 interview questions",
+              "topic": "Interview questions on spring mvc",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m06",
+          "number": 6,
+          "title": "Intermediate projects",
+          "summary": "Projects that use what this level taught, small to demanding.",
+          "topicCount": 0,
+          "projectCount": 2,
+          "plannedLessons": 0,
+          "items": [
+            {
+              "id": "m06-overview",
+              "kind": "overview",
+              "title": "Module 6: Intermediate projects",
+              "topic": "Projects that use what this level taught, small to demanding.",
+              "published": false
+            },
+            {
+              "id": "m06-layered-library-application",
+              "kind": "project",
+              "number": 41,
+              "title": "Project: Layered library application",
+              "topic": "Layered library application",
+              "published": false
+            },
+            {
+              "id": "m06-a-transactional-order-service",
+              "kind": "project",
+              "number": 42,
+              "title": "Project: A transactional order service",
+              "topic": "A transactional order service",
+              "published": false
+            },
+            {
+              "id": "m06-review",
+              "kind": "review",
+              "title": "Module 6 review",
+              "topic": "Check what you learned in Module 6",
+              "published": false
+            },
+            {
+              "id": "m06-interview",
+              "kind": "interview",
+              "title": "Module 6 interview questions",
+              "topic": "Interview questions on intermediate projects",
+              "published": false
+            }
+          ],
+          "projects": [
+            "Layered library application",
+            "A transactional order service"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "advanced",
+      "name": "Level 2: Advanced",
+      "short": "Advanced",
+      "objective": "Go inside the container and test Spring applications well.",
+      "completion": [
+        "Extend the container with post-processors",
+        "Write fast, focused Spring tests",
+        "Read Spring's internals when something goes wrong"
+      ],
+      "modules": [
+        {
+          "id": "m07",
+          "number": 7,
+          "title": "Inside the container",
+          "summary": "BeanFactory and ApplicationContext, bean definition and post-processors and circular dependencies.",
+          "topicCount": 5,
+          "projectCount": 0,
+          "plannedLessons": 5,
+          "items": [
+            {
+              "id": "m07-overview",
+              "kind": "overview",
+              "title": "Module 7: Inside the container",
+              "topic": "BeanFactory and ApplicationContext, bean definition and post-processors and circular dependencies.",
+              "published": false
+            },
+            {
+              "id": "m07-beanfactory-and-applicationcontext",
+              "kind": "lesson",
+              "number": 26,
+              "title": "BeanFactory and ApplicationContext",
+              "topic": "Inside the container",
+              "published": false
+            },
+            {
+              "id": "m07-bean-definition-and-post-processors",
+              "kind": "lesson",
+              "number": 27,
+              "title": "Bean definition and post-processors",
+              "topic": "Inside the container",
+              "published": false
+            },
+            {
+              "id": "m07-circular-dependencies",
+              "kind": "lesson",
+              "number": 28,
+              "title": "Circular dependencies",
+              "topic": "Inside the container",
+              "published": false
+            },
+            {
+              "id": "m07-events",
+              "kind": "lesson",
+              "number": 29,
+              "title": "Events",
+              "topic": "Inside the container",
+              "published": false
+            },
+            {
+              "id": "m07-custom-scopes",
+              "kind": "lesson",
+              "number": 30,
+              "title": "Custom scopes",
+              "topic": "Inside the container",
+              "published": false
+            },
+            {
+              "id": "m07-review",
+              "kind": "review",
+              "title": "Module 7 review",
+              "topic": "Check what you learned in Module 7",
+              "published": false
+            },
+            {
+              "id": "m07-interview",
+              "kind": "interview",
+              "title": "Module 7 interview questions",
+              "topic": "Interview questions on inside the container",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m08",
+          "number": 8,
+          "title": "Testing Spring applications",
+          "summary": "Unit tests without Spring, slice tests and integration tests.",
+          "topicCount": 5,
+          "projectCount": 0,
+          "plannedLessons": 5,
+          "items": [
+            {
+              "id": "m08-overview",
+              "kind": "overview",
+              "title": "Module 8: Testing Spring applications",
+              "topic": "Unit tests without Spring, slice tests and integration tests.",
+              "published": false
+            },
+            {
+              "id": "m08-unit-tests-without-spring",
+              "kind": "lesson",
+              "number": 31,
+              "title": "Unit tests without Spring",
+              "topic": "Testing Spring applications",
+              "published": false
+            },
+            {
+              "id": "m08-slice-tests",
+              "kind": "lesson",
+              "number": 32,
+              "title": "Slice tests",
+              "topic": "Testing Spring applications",
+              "published": false
+            },
+            {
+              "id": "m08-integration-tests",
+              "kind": "lesson",
+              "number": 33,
+              "title": "Integration tests",
+              "topic": "Testing Spring applications",
+              "published": false
+            },
+            {
+              "id": "m08-test-configuration",
+              "kind": "lesson",
+              "number": 34,
+              "title": "Test configuration",
+              "topic": "Testing Spring applications",
+              "published": false
+            },
+            {
+              "id": "m08-mocking-beans",
+              "kind": "lesson",
+              "number": 35,
+              "title": "Mocking beans",
+              "topic": "Testing Spring applications",
+              "published": false
+            },
+            {
+              "id": "m08-review",
+              "kind": "review",
+              "title": "Module 8 review",
+              "topic": "Check what you learned in Module 8",
+              "published": false
+            },
+            {
+              "id": "m08-interview",
+              "kind": "interview",
+              "title": "Module 8 interview questions",
+              "topic": "Interview questions on testing spring applications",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m09",
+          "number": 9,
+          "title": "Advanced web",
+          "summary": "Interceptors and filters, content negotiation and async and reactive overview.",
+          "topicCount": 5,
+          "projectCount": 0,
+          "plannedLessons": 5,
+          "items": [
+            {
+              "id": "m09-overview",
+              "kind": "overview",
+              "title": "Module 9: Advanced web",
+              "topic": "Interceptors and filters, content negotiation and async and reactive overview.",
+              "published": false
+            },
+            {
+              "id": "m09-interceptors-and-filters",
+              "kind": "lesson",
+              "number": 36,
+              "title": "Interceptors and filters",
+              "topic": "Advanced web",
+              "published": false
+            },
+            {
+              "id": "m09-content-negotiation",
+              "kind": "lesson",
+              "number": 37,
+              "title": "Content negotiation",
+              "topic": "Advanced web",
+              "published": false
+            },
+            {
+              "id": "m09-async-and-reactive-overview",
+              "kind": "lesson",
+              "number": 38,
+              "title": "Async and reactive overview",
+              "topic": "Advanced web",
+              "published": false
+            },
+            {
+              "id": "m09-security-hooks",
+              "kind": "lesson",
+              "number": 39,
+              "title": "Security hooks",
+              "topic": "Advanced web",
+              "published": false
+            },
+            {
+              "id": "m09-performance-tuning",
+              "kind": "lesson",
+              "number": 40,
+              "title": "Performance tuning",
+              "topic": "Advanced web",
+              "published": false
+            },
+            {
+              "id": "m09-review",
+              "kind": "review",
+              "title": "Module 9 review",
+              "topic": "Check what you learned in Module 9",
+              "published": false
+            },
+            {
+              "id": "m09-interview",
+              "kind": "interview",
+              "title": "Module 9 interview questions",
+              "topic": "Interview questions on advanced web",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m10",
+          "number": 10,
+          "title": "Advanced projects",
+          "summary": "Projects that use what this level taught, small to demanding.",
+          "topicCount": 0,
+          "projectCount": 1,
+          "plannedLessons": 0,
+          "items": [
+            {
+              "id": "m10-overview",
+              "kind": "overview",
+              "title": "Module 10: Advanced projects",
+              "topic": "Projects that use what this level taught, small to demanding.",
+              "published": false
+            },
+            {
+              "id": "m10-capstone-a-modular-spring-application-wi",
+              "kind": "project",
+              "number": 43,
+              "title": "Capstone: a modular Spring application with full test coverage",
+              "topic": "a modular Spring application with full test coverage",
+              "published": false
+            },
+            {
+              "id": "m10-review",
+              "kind": "review",
+              "title": "Module 10 review",
+              "topic": "Check what you learned in Module 10",
+              "published": false
+            },
+            {
+              "id": "m10-interview",
+              "kind": "interview",
+              "title": "Module 10 interview questions",
+              "topic": "Interview questions on advanced projects",
+              "published": false
+            }
+          ],
+          "projects": [
+            "Capstone: a modular Spring application with full test coverage"
+          ]
+        }
+      ]
+    }
+  ],
+  "capstone": [
+    "a modular Spring application with full test coverage"
+  ]
+}

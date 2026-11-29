@@ -1,0 +1,522 @@
+{
+  "start": {
+    "id": "start",
+    "title": "Start here",
+    "items": [
+      {
+        "id": "setup",
+        "kind": "setup",
+        "number": 0,
+        "title": "Before you start: prerequisites and tools",
+        "topic": "What you need, and how the course is organised",
+        "published": false
+      }
+    ]
+  },
+  "levels": [
+    {
+      "id": "intermediate",
+      "name": "Level 1: Intermediate",
+      "short": "Intermediate",
+      "objective": "Learn the tactical and strategic building blocks.",
+      "completion": [
+        "Build a shared language with the business",
+        "Model entities, value objects and aggregates",
+        "Find bounded contexts"
+      ],
+      "modules": [
+        {
+          "id": "m01",
+          "number": 1,
+          "title": "Understanding the domain",
+          "summary": "Why DDD, ubiquitous language and event Storming.",
+          "topicCount": 5,
+          "projectCount": 0,
+          "plannedLessons": 5,
+          "items": [
+            {
+              "id": "m01-overview",
+              "kind": "overview",
+              "title": "Module 1: Understanding the domain",
+              "topic": "Why DDD, ubiquitous language and event Storming.",
+              "published": false
+            },
+            {
+              "id": "m01-why-ddd",
+              "kind": "lesson",
+              "number": 1,
+              "title": "Why DDD",
+              "topic": "Understanding the domain",
+              "published": false
+            },
+            {
+              "id": "m01-ubiquitous-language",
+              "kind": "lesson",
+              "number": 2,
+              "title": "Ubiquitous language",
+              "topic": "Understanding the domain",
+              "published": false
+            },
+            {
+              "id": "m01-event-storming",
+              "kind": "lesson",
+              "number": 3,
+              "title": "Event Storming",
+              "topic": "Understanding the domain",
+              "published": false
+            },
+            {
+              "id": "m01-core-supporting-and-generic-domains",
+              "kind": "lesson",
+              "number": 4,
+              "title": "Core, supporting and generic domains",
+              "topic": "Understanding the domain",
+              "published": false
+            },
+            {
+              "id": "m01-domain-experts-and-developers",
+              "kind": "lesson",
+              "number": 5,
+              "title": "Domain experts and developers",
+              "topic": "Understanding the domain",
+              "published": false
+            },
+            {
+              "id": "m01-review",
+              "kind": "review",
+              "title": "Module 1 review",
+              "topic": "Check what you learned in Module 1",
+              "published": false
+            },
+            {
+              "id": "m01-interview",
+              "kind": "interview",
+              "title": "Module 1 interview questions",
+              "topic": "Interview questions on understanding the domain",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m02",
+          "number": 2,
+          "title": "Strategic design",
+          "summary": "Bounded contexts, context maps and integration patterns.",
+          "topicCount": 5,
+          "projectCount": 0,
+          "plannedLessons": 5,
+          "items": [
+            {
+              "id": "m02-overview",
+              "kind": "overview",
+              "title": "Module 2: Strategic design",
+              "topic": "Bounded contexts, context maps and integration patterns.",
+              "published": false
+            },
+            {
+              "id": "m02-bounded-contexts",
+              "kind": "lesson",
+              "number": 6,
+              "title": "Bounded contexts",
+              "topic": "Strategic design",
+              "published": false
+            },
+            {
+              "id": "m02-context-maps",
+              "kind": "lesson",
+              "number": 7,
+              "title": "Context maps",
+              "topic": "Strategic design",
+              "published": false
+            },
+            {
+              "id": "m02-integration-patterns",
+              "kind": "lesson",
+              "number": 8,
+              "title": "Integration patterns",
+              "topic": "Strategic design",
+              "published": false
+            },
+            {
+              "id": "m02-anti-corruption-layers",
+              "kind": "lesson",
+              "number": 9,
+              "title": "Anti-corruption layers",
+              "topic": "Strategic design",
+              "published": false
+            },
+            {
+              "id": "m02-shared-kernel-and-others",
+              "kind": "lesson",
+              "number": 10,
+              "title": "Shared kernel and others",
+              "topic": "Strategic design",
+              "published": false
+            },
+            {
+              "id": "m02-review",
+              "kind": "review",
+              "title": "Module 2 review",
+              "topic": "Check what you learned in Module 2",
+              "published": false
+            },
+            {
+              "id": "m02-interview",
+              "kind": "interview",
+              "title": "Module 2 interview questions",
+              "topic": "Interview questions on strategic design",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m03",
+          "number": 3,
+          "title": "Tactical design",
+          "summary": "Entities and value objects, aggregates and invariants and domain services.",
+          "topicCount": 5,
+          "projectCount": 0,
+          "plannedLessons": 5,
+          "items": [
+            {
+              "id": "m03-overview",
+              "kind": "overview",
+              "title": "Module 3: Tactical design",
+              "topic": "Entities and value objects, aggregates and invariants and domain services.",
+              "published": false
+            },
+            {
+              "id": "m03-entities-and-value-objects",
+              "kind": "lesson",
+              "number": 11,
+              "title": "Entities and value objects",
+              "topic": "Tactical design",
+              "published": false
+            },
+            {
+              "id": "m03-aggregates-and-invariants",
+              "kind": "lesson",
+              "number": 12,
+              "title": "Aggregates and invariants",
+              "topic": "Tactical design",
+              "published": false
+            },
+            {
+              "id": "m03-domain-services",
+              "kind": "lesson",
+              "number": 13,
+              "title": "Domain services",
+              "topic": "Tactical design",
+              "published": false
+            },
+            {
+              "id": "m03-repositories",
+              "kind": "lesson",
+              "number": 14,
+              "title": "Repositories",
+              "topic": "Tactical design",
+              "published": false
+            },
+            {
+              "id": "m03-domain-events",
+              "kind": "lesson",
+              "number": 15,
+              "title": "Domain events",
+              "topic": "Tactical design",
+              "published": false
+            },
+            {
+              "id": "m03-review",
+              "kind": "review",
+              "title": "Module 3 review",
+              "topic": "Check what you learned in Module 3",
+              "published": false
+            },
+            {
+              "id": "m03-interview",
+              "kind": "interview",
+              "title": "Module 3 interview questions",
+              "topic": "Interview questions on tactical design",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m04",
+          "number": 4,
+          "title": "Implementation",
+          "summary": "Layered and hexagonal architecture, persistence and application services.",
+          "topicCount": 5,
+          "projectCount": 0,
+          "plannedLessons": 5,
+          "items": [
+            {
+              "id": "m04-overview",
+              "kind": "overview",
+              "title": "Module 4: Implementation",
+              "topic": "Layered and hexagonal architecture, persistence and application services.",
+              "published": false
+            },
+            {
+              "id": "m04-layered-and-hexagonal-architecture",
+              "kind": "lesson",
+              "number": 16,
+              "title": "Layered and hexagonal architecture",
+              "topic": "Implementation",
+              "published": false
+            },
+            {
+              "id": "m04-persistence",
+              "kind": "lesson",
+              "number": 17,
+              "title": "Persistence",
+              "topic": "Implementation",
+              "published": false
+            },
+            {
+              "id": "m04-application-services",
+              "kind": "lesson",
+              "number": 18,
+              "title": "Application services",
+              "topic": "Implementation",
+              "published": false
+            },
+            {
+              "id": "m04-testing-the-domain",
+              "kind": "lesson",
+              "number": 19,
+              "title": "Testing the domain",
+              "topic": "Implementation",
+              "published": false
+            },
+            {
+              "id": "m04-common-mistakes",
+              "kind": "lesson",
+              "number": 20,
+              "title": "Common mistakes",
+              "topic": "Implementation",
+              "published": false
+            },
+            {
+              "id": "m04-review",
+              "kind": "review",
+              "title": "Module 4 review",
+              "topic": "Check what you learned in Module 4",
+              "published": false
+            },
+            {
+              "id": "m04-interview",
+              "kind": "interview",
+              "title": "Module 4 interview questions",
+              "topic": "Interview questions on implementation",
+              "published": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "advanced",
+      "name": "Level 2: Advanced",
+      "short": "Advanced",
+      "objective": "Apply DDD in large systems.",
+      "completion": [
+        "Combine DDD with microservices and events",
+        "Evolve a model over time",
+        "Introduce DDD in an existing codebase"
+      ],
+      "modules": [
+        {
+          "id": "m05",
+          "number": 5,
+          "title": "DDD and architecture",
+          "summary": "Bounded contexts as services, event sourcing and CQRS and sagas across contexts.",
+          "topicCount": 5,
+          "projectCount": 0,
+          "plannedLessons": 5,
+          "items": [
+            {
+              "id": "m05-overview",
+              "kind": "overview",
+              "title": "Module 5: DDD and architecture",
+              "topic": "Bounded contexts as services, event sourcing and CQRS and sagas across contexts.",
+              "published": false
+            },
+            {
+              "id": "m05-bounded-contexts-as-services",
+              "kind": "lesson",
+              "number": 21,
+              "title": "Bounded contexts as services",
+              "topic": "DDD and architecture",
+              "published": false
+            },
+            {
+              "id": "m05-event-sourcing-and-cqrs",
+              "kind": "lesson",
+              "number": 22,
+              "title": "Event sourcing and CQRS",
+              "topic": "DDD and architecture",
+              "published": false
+            },
+            {
+              "id": "m05-sagas-across-contexts",
+              "kind": "lesson",
+              "number": 23,
+              "title": "Sagas across contexts",
+              "topic": "DDD and architecture",
+              "published": false
+            },
+            {
+              "id": "m05-modular-monoliths",
+              "kind": "lesson",
+              "number": 24,
+              "title": "Modular monoliths",
+              "topic": "DDD and architecture",
+              "published": false
+            },
+            {
+              "id": "m05-team-topologies",
+              "kind": "lesson",
+              "number": 25,
+              "title": "Team topologies",
+              "topic": "DDD and architecture",
+              "published": false
+            },
+            {
+              "id": "m05-review",
+              "kind": "review",
+              "title": "Module 5 review",
+              "topic": "Check what you learned in Module 5",
+              "published": false
+            },
+            {
+              "id": "m05-interview",
+              "kind": "interview",
+              "title": "Module 5 interview questions",
+              "topic": "Interview questions on ddd and architecture",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m06",
+          "number": 6,
+          "title": "Evolving a model",
+          "summary": "Refactoring towards deeper insight, legacy systems and strangler pattern.",
+          "topicCount": 5,
+          "projectCount": 0,
+          "plannedLessons": 5,
+          "items": [
+            {
+              "id": "m06-overview",
+              "kind": "overview",
+              "title": "Module 6: Evolving a model",
+              "topic": "Refactoring towards deeper insight, legacy systems and strangler pattern.",
+              "published": false
+            },
+            {
+              "id": "m06-refactoring-towards-deeper-insight",
+              "kind": "lesson",
+              "number": 26,
+              "title": "Refactoring towards deeper insight",
+              "topic": "Evolving a model",
+              "published": false
+            },
+            {
+              "id": "m06-legacy-systems",
+              "kind": "lesson",
+              "number": 27,
+              "title": "Legacy systems",
+              "topic": "Evolving a model",
+              "published": false
+            },
+            {
+              "id": "m06-strangler-pattern",
+              "kind": "lesson",
+              "number": 28,
+              "title": "Strangler pattern",
+              "topic": "Evolving a model",
+              "published": false
+            },
+            {
+              "id": "m06-reviewing-a-model",
+              "kind": "lesson",
+              "number": 29,
+              "title": "Reviewing a model",
+              "topic": "Evolving a model",
+              "published": false
+            },
+            {
+              "id": "m06-teaching-ddd-to-a-team",
+              "kind": "lesson",
+              "number": 30,
+              "title": "Teaching DDD to a team",
+              "topic": "Evolving a model",
+              "published": false
+            },
+            {
+              "id": "m06-review",
+              "kind": "review",
+              "title": "Module 6 review",
+              "topic": "Check what you learned in Module 6",
+              "published": false
+            },
+            {
+              "id": "m06-interview",
+              "kind": "interview",
+              "title": "Module 6 interview questions",
+              "topic": "Interview questions on evolving a model",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m07",
+          "number": 7,
+          "title": "Advanced projects",
+          "summary": "Projects that use what this level taught, small to demanding.",
+          "topicCount": 0,
+          "projectCount": 1,
+          "plannedLessons": 0,
+          "items": [
+            {
+              "id": "m07-overview",
+              "kind": "overview",
+              "title": "Module 7: Advanced projects",
+              "topic": "Projects that use what this level taught, small to demanding.",
+              "published": false
+            },
+            {
+              "id": "m07-capstone-a-full-domain-model-with-contex",
+              "kind": "project",
+              "number": 31,
+              "title": "Capstone: a full domain model with context map and event storming outcome",
+              "topic": "a full domain model with context map and event storming outcome",
+              "published": false
+            },
+            {
+              "id": "m07-review",
+              "kind": "review",
+              "title": "Module 7 review",
+              "topic": "Check what you learned in Module 7",
+              "published": false
+            },
+            {
+              "id": "m07-interview",
+              "kind": "interview",
+              "title": "Module 7 interview questions",
+              "topic": "Interview questions on advanced projects",
+              "published": false
+            }
+          ],
+          "projects": [
+            "Capstone: a full domain model with context map and event storming outcome"
+          ]
+        }
+      ]
+    }
+  ],
+  "capstone": [
+    "a full domain model with context map and event storming outcome"
+  ]
+}

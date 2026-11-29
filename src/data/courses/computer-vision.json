@@ -1,0 +1,378 @@
+{
+  "start": {
+    "id": "start",
+    "title": "Start here",
+    "items": [
+      {
+        "id": "setup",
+        "kind": "setup",
+        "number": 0,
+        "title": "Before you start: prerequisites and tools",
+        "topic": "What you need, and how the course is organised",
+        "published": false
+      }
+    ]
+  },
+  "levels": [
+    {
+      "id": "intermediate",
+      "name": "Level 1: Intermediate",
+      "short": "Intermediate",
+      "objective": "Process images and classify them.",
+      "completion": [
+        "Process and augment images",
+        "Train a convolutional classifier",
+        "Use pretrained vision models"
+      ],
+      "modules": [
+        {
+          "id": "m01",
+          "number": 1,
+          "title": "Images and processing",
+          "summary": "Pixels and colour spaces, filters and edges and features and keypoints.",
+          "topicCount": 5,
+          "projectCount": 0,
+          "plannedLessons": 5,
+          "items": [
+            {
+              "id": "m01-overview",
+              "kind": "overview",
+              "title": "Module 1: Images and processing",
+              "topic": "Pixels and colour spaces, filters and edges and features and keypoints.",
+              "published": false
+            },
+            {
+              "id": "m01-pixels-and-colour-spaces",
+              "kind": "lesson",
+              "number": 1,
+              "title": "Pixels and colour spaces",
+              "topic": "Images and processing",
+              "published": false
+            },
+            {
+              "id": "m01-filters-and-edges",
+              "kind": "lesson",
+              "number": 2,
+              "title": "Filters and edges",
+              "topic": "Images and processing",
+              "published": false
+            },
+            {
+              "id": "m01-features-and-keypoints",
+              "kind": "lesson",
+              "number": 3,
+              "title": "Features and keypoints",
+              "topic": "Images and processing",
+              "published": false
+            },
+            {
+              "id": "m01-image-transforms",
+              "kind": "lesson",
+              "number": 4,
+              "title": "Image transforms",
+              "topic": "Images and processing",
+              "published": false
+            },
+            {
+              "id": "m01-augmentation",
+              "kind": "lesson",
+              "number": 5,
+              "title": "Augmentation",
+              "topic": "Images and processing",
+              "published": false
+            },
+            {
+              "id": "m01-review",
+              "kind": "review",
+              "title": "Module 1 review",
+              "topic": "Check what you learned in Module 1",
+              "published": false
+            },
+            {
+              "id": "m01-interview",
+              "kind": "interview",
+              "title": "Module 1 interview questions",
+              "topic": "Interview questions on images and processing",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m02",
+          "number": 2,
+          "title": "Image classification",
+          "summary": "CNN classifiers, transfer learning and evaluation.",
+          "topicCount": 5,
+          "projectCount": 0,
+          "plannedLessons": 5,
+          "items": [
+            {
+              "id": "m02-overview",
+              "kind": "overview",
+              "title": "Module 2: Image classification",
+              "topic": "CNN classifiers, transfer learning and evaluation.",
+              "published": false
+            },
+            {
+              "id": "m02-cnn-classifiers",
+              "kind": "lesson",
+              "number": 6,
+              "title": "CNN classifiers",
+              "topic": "Image classification",
+              "published": false
+            },
+            {
+              "id": "m02-transfer-learning",
+              "kind": "lesson",
+              "number": 7,
+              "title": "Transfer learning",
+              "topic": "Image classification",
+              "published": false
+            },
+            {
+              "id": "m02-evaluation",
+              "kind": "lesson",
+              "number": 8,
+              "title": "Evaluation",
+              "topic": "Image classification",
+              "published": false
+            },
+            {
+              "id": "m02-handling-small-datasets",
+              "kind": "lesson",
+              "number": 9,
+              "title": "Handling small datasets",
+              "topic": "Image classification",
+              "published": false
+            },
+            {
+              "id": "m02-explaining-predictions",
+              "kind": "lesson",
+              "number": 10,
+              "title": "Explaining predictions",
+              "topic": "Image classification",
+              "published": false
+            },
+            {
+              "id": "m02-review",
+              "kind": "review",
+              "title": "Module 2 review",
+              "topic": "Check what you learned in Module 2",
+              "published": false
+            },
+            {
+              "id": "m02-interview",
+              "kind": "interview",
+              "title": "Module 2 interview questions",
+              "topic": "Interview questions on image classification",
+              "published": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "advanced",
+      "name": "Level 2: Advanced",
+      "short": "Advanced",
+      "objective": "Detect, segment and understand scenes.",
+      "completion": [
+        "Train an object detector",
+        "Segment images",
+        "Use vision transformers and multimodal models"
+      ],
+      "modules": [
+        {
+          "id": "m03",
+          "number": 3,
+          "title": "Detection and segmentation",
+          "summary": "Object detection, instance and semantic segmentation and tracking.",
+          "topicCount": 5,
+          "projectCount": 0,
+          "plannedLessons": 5,
+          "items": [
+            {
+              "id": "m03-overview",
+              "kind": "overview",
+              "title": "Module 3: Detection and segmentation",
+              "topic": "Object detection, instance and semantic segmentation and tracking.",
+              "published": false
+            },
+            {
+              "id": "m03-object-detection",
+              "kind": "lesson",
+              "number": 11,
+              "title": "Object detection",
+              "topic": "Detection and segmentation",
+              "published": false
+            },
+            {
+              "id": "m03-instance-and-semantic-segmentation",
+              "kind": "lesson",
+              "number": 12,
+              "title": "Instance and semantic segmentation",
+              "topic": "Detection and segmentation",
+              "published": false
+            },
+            {
+              "id": "m03-tracking",
+              "kind": "lesson",
+              "number": 13,
+              "title": "Tracking",
+              "topic": "Detection and segmentation",
+              "published": false
+            },
+            {
+              "id": "m03-pose-estimation",
+              "kind": "lesson",
+              "number": 14,
+              "title": "Pose estimation",
+              "topic": "Detection and segmentation",
+              "published": false
+            },
+            {
+              "id": "m03-evaluation-metrics",
+              "kind": "lesson",
+              "number": 15,
+              "title": "Evaluation metrics",
+              "topic": "Detection and segmentation",
+              "published": false
+            },
+            {
+              "id": "m03-review",
+              "kind": "review",
+              "title": "Module 3 review",
+              "topic": "Check what you learned in Module 3",
+              "published": false
+            },
+            {
+              "id": "m03-interview",
+              "kind": "interview",
+              "title": "Module 3 interview questions",
+              "topic": "Interview questions on detection and segmentation",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m04",
+          "number": 4,
+          "title": "Modern vision",
+          "summary": "Vision transformers, self-supervised vision and vision-language models.",
+          "topicCount": 5,
+          "projectCount": 0,
+          "plannedLessons": 5,
+          "items": [
+            {
+              "id": "m04-overview",
+              "kind": "overview",
+              "title": "Module 4: Modern vision",
+              "topic": "Vision transformers, self-supervised vision and vision-language models.",
+              "published": false
+            },
+            {
+              "id": "m04-vision-transformers",
+              "kind": "lesson",
+              "number": 16,
+              "title": "Vision transformers",
+              "topic": "Modern vision",
+              "published": false
+            },
+            {
+              "id": "m04-self-supervised-vision",
+              "kind": "lesson",
+              "number": 17,
+              "title": "Self-supervised vision",
+              "topic": "Modern vision",
+              "published": false
+            },
+            {
+              "id": "m04-vision-language-models",
+              "kind": "lesson",
+              "number": 18,
+              "title": "Vision-language models",
+              "topic": "Modern vision",
+              "published": false
+            },
+            {
+              "id": "m04-generative-image-models",
+              "kind": "lesson",
+              "number": 19,
+              "title": "Generative image models",
+              "topic": "Modern vision",
+              "published": false
+            },
+            {
+              "id": "m04-efficient-deployment",
+              "kind": "lesson",
+              "number": 20,
+              "title": "Efficient deployment",
+              "topic": "Modern vision",
+              "published": false
+            },
+            {
+              "id": "m04-review",
+              "kind": "review",
+              "title": "Module 4 review",
+              "topic": "Check what you learned in Module 4",
+              "published": false
+            },
+            {
+              "id": "m04-interview",
+              "kind": "interview",
+              "title": "Module 4 interview questions",
+              "topic": "Interview questions on modern vision",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m05",
+          "number": 5,
+          "title": "Advanced projects",
+          "summary": "Projects that use what this level taught, small to demanding.",
+          "topicCount": 0,
+          "projectCount": 1,
+          "plannedLessons": 0,
+          "items": [
+            {
+              "id": "m05-overview",
+              "kind": "overview",
+              "title": "Module 5: Advanced projects",
+              "topic": "Projects that use what this level taught, small to demanding.",
+              "published": false
+            },
+            {
+              "id": "m05-capstone-a-detection-system-from-data-co",
+              "kind": "project",
+              "number": 21,
+              "title": "Capstone: a detection system from data collection to deployment",
+              "topic": "a detection system from data collection to deployment",
+              "published": false
+            },
+            {
+              "id": "m05-review",
+              "kind": "review",
+              "title": "Module 5 review",
+              "topic": "Check what you learned in Module 5",
+              "published": false
+            },
+            {
+              "id": "m05-interview",
+              "kind": "interview",
+              "title": "Module 5 interview questions",
+              "topic": "Interview questions on advanced projects",
+              "published": false
+            }
+          ],
+          "projects": [
+            "Capstone: a detection system from data collection to deployment"
+          ]
+        }
+      ]
+    }
+  ],
+  "capstone": [
+    "a detection system from data collection to deployment"
+  ]
+}

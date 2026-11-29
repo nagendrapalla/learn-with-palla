@@ -1,0 +1,502 @@
+{
+  "start": {
+    "id": "start",
+    "title": "Start here",
+    "items": [
+      {
+        "id": "setup",
+        "kind": "setup",
+        "number": 0,
+        "title": "Before you start: prerequisites and tools",
+        "topic": "What you need, and how the course is organised",
+        "published": false
+      }
+    ]
+  },
+  "levels": [
+    {
+      "id": "beginner",
+      "name": "Level 1: Beginner",
+      "short": "Beginner",
+      "objective": "Understand the cloud and its main building blocks.",
+      "completion": [
+        "Explain IaaS, PaaS and SaaS",
+        "Use compute, storage and networking services",
+        "Control access and cost"
+      ],
+      "modules": [
+        {
+          "id": "m01",
+          "number": 1,
+          "title": "Cloud basics",
+          "summary": "What the cloud is, service and deployment models and regions and availability zones.",
+          "topicCount": 5,
+          "projectCount": 0,
+          "plannedLessons": 5,
+          "items": [
+            {
+              "id": "m01-overview",
+              "kind": "overview",
+              "title": "Module 1: Cloud basics",
+              "topic": "What the cloud is, service and deployment models and regions and availability zones.",
+              "published": false
+            },
+            {
+              "id": "m01-what-the-cloud-is",
+              "kind": "lesson",
+              "number": 1,
+              "title": "What the cloud is",
+              "topic": "Cloud basics",
+              "published": false
+            },
+            {
+              "id": "m01-service-and-deployment-models",
+              "kind": "lesson",
+              "number": 2,
+              "title": "Service and deployment models",
+              "topic": "Cloud basics",
+              "published": false
+            },
+            {
+              "id": "m01-regions-and-availability-zones",
+              "kind": "lesson",
+              "number": 3,
+              "title": "Regions and availability zones",
+              "topic": "Cloud basics",
+              "published": false
+            },
+            {
+              "id": "m01-the-shared-responsibility-model",
+              "kind": "lesson",
+              "number": 4,
+              "title": "The shared responsibility model",
+              "topic": "Cloud basics",
+              "published": false
+            },
+            {
+              "id": "m01-provider-overview",
+              "kind": "lesson",
+              "number": 5,
+              "title": "Provider overview",
+              "topic": "Cloud basics",
+              "published": false
+            },
+            {
+              "id": "m01-review",
+              "kind": "review",
+              "title": "Module 1 review",
+              "topic": "Check what you learned in Module 1",
+              "published": false
+            },
+            {
+              "id": "m01-interview",
+              "kind": "interview",
+              "title": "Module 1 interview questions",
+              "topic": "Interview questions on cloud basics",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m02",
+          "number": 2,
+          "title": "Core services",
+          "summary": "Virtual machines, object and block storage and networking and VPCs.",
+          "topicCount": 5,
+          "projectCount": 0,
+          "plannedLessons": 5,
+          "items": [
+            {
+              "id": "m02-overview",
+              "kind": "overview",
+              "title": "Module 2: Core services",
+              "topic": "Virtual machines, object and block storage and networking and VPCs.",
+              "published": false
+            },
+            {
+              "id": "m02-virtual-machines",
+              "kind": "lesson",
+              "number": 6,
+              "title": "Virtual machines",
+              "topic": "Core services",
+              "published": false
+            },
+            {
+              "id": "m02-object-and-block-storage",
+              "kind": "lesson",
+              "number": 7,
+              "title": "Object and block storage",
+              "topic": "Core services",
+              "published": false
+            },
+            {
+              "id": "m02-networking-and-vpcs",
+              "kind": "lesson",
+              "number": 8,
+              "title": "Networking and VPCs",
+              "topic": "Core services",
+              "published": false
+            },
+            {
+              "id": "m02-managed-databases",
+              "kind": "lesson",
+              "number": 9,
+              "title": "Managed databases",
+              "topic": "Core services",
+              "published": false
+            },
+            {
+              "id": "m02-load-balancers-and-dns",
+              "kind": "lesson",
+              "number": 10,
+              "title": "Load balancers and DNS",
+              "topic": "Core services",
+              "published": false
+            },
+            {
+              "id": "m02-review",
+              "kind": "review",
+              "title": "Module 2 review",
+              "topic": "Check what you learned in Module 2",
+              "published": false
+            },
+            {
+              "id": "m02-interview",
+              "kind": "interview",
+              "title": "Module 2 interview questions",
+              "topic": "Interview questions on core services",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m03",
+          "number": 3,
+          "title": "Identity and cost",
+          "summary": "Identity and access management, security basics and pricing models.",
+          "topicCount": 5,
+          "projectCount": 0,
+          "plannedLessons": 5,
+          "items": [
+            {
+              "id": "m03-overview",
+              "kind": "overview",
+              "title": "Module 3: Identity and cost",
+              "topic": "Identity and access management, security basics and pricing models.",
+              "published": false
+            },
+            {
+              "id": "m03-identity-and-access-management",
+              "kind": "lesson",
+              "number": 11,
+              "title": "Identity and access management",
+              "topic": "Identity and cost",
+              "published": false
+            },
+            {
+              "id": "m03-security-basics",
+              "kind": "lesson",
+              "number": 12,
+              "title": "Security basics",
+              "topic": "Identity and cost",
+              "published": false
+            },
+            {
+              "id": "m03-pricing-models",
+              "kind": "lesson",
+              "number": 13,
+              "title": "Pricing models",
+              "topic": "Identity and cost",
+              "published": false
+            },
+            {
+              "id": "m03-budgets-and-alerts",
+              "kind": "lesson",
+              "number": 14,
+              "title": "Budgets and alerts",
+              "topic": "Identity and cost",
+              "published": false
+            },
+            {
+              "id": "m03-tagging-and-governance",
+              "kind": "lesson",
+              "number": 15,
+              "title": "Tagging and governance",
+              "topic": "Identity and cost",
+              "published": false
+            },
+            {
+              "id": "m03-review",
+              "kind": "review",
+              "title": "Module 3 review",
+              "topic": "Check what you learned in Module 3",
+              "published": false
+            },
+            {
+              "id": "m03-interview",
+              "kind": "interview",
+              "title": "Module 3 interview questions",
+              "topic": "Interview questions on identity and cost",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m04",
+          "number": 4,
+          "title": "Beginner projects",
+          "summary": "Projects that use what this level taught, small to demanding.",
+          "topicCount": 0,
+          "projectCount": 2,
+          "plannedLessons": 0,
+          "items": [
+            {
+              "id": "m04-overview",
+              "kind": "overview",
+              "title": "Module 4: Beginner projects",
+              "topic": "Projects that use what this level taught, small to demanding.",
+              "published": false
+            },
+            {
+              "id": "m04-host-a-static-site",
+              "kind": "project",
+              "number": 26,
+              "title": "Project: Host a static site",
+              "topic": "Host a static site",
+              "published": false
+            },
+            {
+              "id": "m04-deploy-a-web-app-with-a-database",
+              "kind": "project",
+              "number": 27,
+              "title": "Project: Deploy a web app with a database",
+              "topic": "Deploy a web app with a database",
+              "published": false
+            },
+            {
+              "id": "m04-review",
+              "kind": "review",
+              "title": "Module 4 review",
+              "topic": "Check what you learned in Module 4",
+              "published": false
+            },
+            {
+              "id": "m04-interview",
+              "kind": "interview",
+              "title": "Module 4 interview questions",
+              "topic": "Interview questions on beginner projects",
+              "published": false
+            }
+          ],
+          "projects": [
+            "Host a static site",
+            "Deploy a web app with a database"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "intermediate",
+      "name": "Level 2: Intermediate",
+      "short": "Intermediate",
+      "objective": "Build and operate workloads in the cloud.",
+      "completion": [
+        "Design for availability",
+        "Automate with infrastructure as code",
+        "Monitor and optimise"
+      ],
+      "modules": [
+        {
+          "id": "m05",
+          "number": 5,
+          "title": "Designing for the cloud",
+          "summary": "High availability, scaling and managed versus self-managed.",
+          "topicCount": 5,
+          "projectCount": 0,
+          "plannedLessons": 5,
+          "items": [
+            {
+              "id": "m05-overview",
+              "kind": "overview",
+              "title": "Module 5: Designing for the cloud",
+              "topic": "High availability, scaling and managed versus self-managed.",
+              "published": false
+            },
+            {
+              "id": "m05-high-availability",
+              "kind": "lesson",
+              "number": 16,
+              "title": "High availability",
+              "topic": "Designing for the cloud",
+              "published": false
+            },
+            {
+              "id": "m05-scaling",
+              "kind": "lesson",
+              "number": 17,
+              "title": "Scaling",
+              "topic": "Designing for the cloud",
+              "published": false
+            },
+            {
+              "id": "m05-managed-versus-self-managed",
+              "kind": "lesson",
+              "number": 18,
+              "title": "Managed versus self-managed",
+              "topic": "Designing for the cloud",
+              "published": false
+            },
+            {
+              "id": "m05-serverless-basics",
+              "kind": "lesson",
+              "number": 19,
+              "title": "Serverless basics",
+              "topic": "Designing for the cloud",
+              "published": false
+            },
+            {
+              "id": "m05-messaging-and-queues",
+              "kind": "lesson",
+              "number": 20,
+              "title": "Messaging and queues",
+              "topic": "Designing for the cloud",
+              "published": false
+            },
+            {
+              "id": "m05-review",
+              "kind": "review",
+              "title": "Module 5 review",
+              "topic": "Check what you learned in Module 5",
+              "published": false
+            },
+            {
+              "id": "m05-interview",
+              "kind": "interview",
+              "title": "Module 5 interview questions",
+              "topic": "Interview questions on designing for the cloud",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m06",
+          "number": 6,
+          "title": "Automation and operations",
+          "summary": "Infrastructure as code, cI/CD to the cloud and monitoring and logging.",
+          "topicCount": 5,
+          "projectCount": 0,
+          "plannedLessons": 5,
+          "items": [
+            {
+              "id": "m06-overview",
+              "kind": "overview",
+              "title": "Module 6: Automation and operations",
+              "topic": "Infrastructure as code, cI/CD to the cloud and monitoring and logging.",
+              "published": false
+            },
+            {
+              "id": "m06-infrastructure-as-code",
+              "kind": "lesson",
+              "number": 21,
+              "title": "Infrastructure as code",
+              "topic": "Automation and operations",
+              "published": false
+            },
+            {
+              "id": "m06-ci-cd-to-the-cloud",
+              "kind": "lesson",
+              "number": 22,
+              "title": "CI/CD to the cloud",
+              "topic": "Automation and operations",
+              "published": false
+            },
+            {
+              "id": "m06-monitoring-and-logging",
+              "kind": "lesson",
+              "number": 23,
+              "title": "Monitoring and logging",
+              "topic": "Automation and operations",
+              "published": false
+            },
+            {
+              "id": "m06-backup-and-recovery",
+              "kind": "lesson",
+              "number": 24,
+              "title": "Backup and recovery",
+              "topic": "Automation and operations",
+              "published": false
+            },
+            {
+              "id": "m06-cost-optimisation",
+              "kind": "lesson",
+              "number": 25,
+              "title": "Cost optimisation",
+              "topic": "Automation and operations",
+              "published": false
+            },
+            {
+              "id": "m06-review",
+              "kind": "review",
+              "title": "Module 6 review",
+              "topic": "Check what you learned in Module 6",
+              "published": false
+            },
+            {
+              "id": "m06-interview",
+              "kind": "interview",
+              "title": "Module 6 interview questions",
+              "topic": "Interview questions on automation and operations",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m07",
+          "number": 7,
+          "title": "Intermediate projects",
+          "summary": "Projects that use what this level taught, small to demanding.",
+          "topicCount": 0,
+          "projectCount": 1,
+          "plannedLessons": 0,
+          "items": [
+            {
+              "id": "m07-overview",
+              "kind": "overview",
+              "title": "Module 7: Intermediate projects",
+              "topic": "Projects that use what this level taught, small to demanding.",
+              "published": false
+            },
+            {
+              "id": "m07-capstone-a-highly-available-application",
+              "kind": "project",
+              "number": 28,
+              "title": "Capstone: a highly available application with infrastructure as code",
+              "topic": "a highly available application with infrastructure as code",
+              "published": false
+            },
+            {
+              "id": "m07-review",
+              "kind": "review",
+              "title": "Module 7 review",
+              "topic": "Check what you learned in Module 7",
+              "published": false
+            },
+            {
+              "id": "m07-interview",
+              "kind": "interview",
+              "title": "Module 7 interview questions",
+              "topic": "Interview questions on intermediate projects",
+              "published": false
+            }
+          ],
+          "projects": [
+            "Capstone: a highly available application with infrastructure as code"
+          ]
+        }
+      ]
+    }
+  ],
+  "capstone": [
+    "a highly available application with infrastructure as code"
+  ]
+}

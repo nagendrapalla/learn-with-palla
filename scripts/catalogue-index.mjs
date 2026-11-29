@@ -39,6 +39,19 @@ for (const file of fs.readdirSync(outlineDir).filter((name) => name.endsWith(".j
   if (!catalogue.some((entry) => entry.slug === slug && entry.status !== "announced")) problems.push(`${file}: no catalogue entry for this outline (add one to src/data/catalogue.json)`);
 }
 
+// Learning paths (src/data/paths.json) may only name courses that are in the catalogue.
+const known = new Set(catalogue.map((entry) => entry.slug));
+const paths = JSON.parse(fs.readFileSync(path.join(dataDir, "paths.json"), "utf8")).paths;
+const pathIds = new Set();
+for (const learningPath of paths) {
+  if (pathIds.has(learningPath.id)) problems.push(`paths: two paths share the id "${learningPath.id}"`);
+  pathIds.add(learningPath.id);
+  const slugs = learningPath.steps.flatMap((step) => (typeof step === "string" ? [step] : step.choose));
+  for (const slug of slugs) if (!known.has(slug)) problems.push(`paths: "${learningPath.id}" names "${slug}", which is not in the catalogue`);
+  if (learningPath.cover && !known.has(learningPath.cover)) problems.push(`paths: "${learningPath.id}" has cover "${learningPath.cover}", which is not in the catalogue`);
+  if (new Set(slugs).size !== slugs.length) problems.push(`paths: "${learningPath.id}" lists a course twice`);
+}
+
 const courses = {};
 const counts = new Map();
 for (const entry of catalogue) {
@@ -46,7 +59,7 @@ for (const entry of catalogue) {
   if (entry.status === "announced" || !fs.existsSync(file)) continue;
   const course = buildCourse(entry, JSON.parse(fs.readFileSync(file, "utf8")));
   const first = course.lessons[0];
-  courses[entry.slug] = { publishedCount: course.publishedCount, totalLessons: course.totalLessons, totalProjects: course.totalProjects ?? 0, firstPath: first ? `${entry.path}/${first.slug}` : entry.path };
+  courses[entry.slug] = { publishedCount: course.publishedCount, totalLessons: course.totalLessons, totalProjects: course.totalProjects ?? 0, firstPath: first ? `${entry.path}/${first.slug}` : entry.path, levelIds: (course.levels || []).map((level) => level.id), moduleCount: course.groups.filter((group) => group.id !== "start").length };
   course.pages.forEach((page) => counts.set(page.title, (counts.get(page.title) || 0) + 1));
 }
 // A title that appears in two courses (or twice in one) gets the course name added to its title tag.

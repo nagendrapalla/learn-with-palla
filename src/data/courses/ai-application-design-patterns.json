@@ -1,0 +1,293 @@
+{
+  "start": {
+    "id": "start",
+    "title": "Start here",
+    "items": [
+      {
+        "id": "setup",
+        "kind": "setup",
+        "number": 0,
+        "title": "Before you start: prerequisites and tools",
+        "topic": "What you need, and how the course is organised",
+        "published": false
+      }
+    ]
+  },
+  "levels": [
+    {
+      "id": "intermediate",
+      "name": "Level 1: Intermediate",
+      "short": "Intermediate",
+      "objective": "Learn the common AI application patterns.",
+      "completion": [
+        "Describe each pattern and its trade-offs",
+        "Pick patterns for a product",
+        "Combine patterns safely"
+      ],
+      "modules": [
+        {
+          "id": "m01",
+          "number": 1,
+          "title": "Core patterns",
+          "summary": "Model gateway, prompt and validate and chains and routers.",
+          "topicCount": 5,
+          "projectCount": 0,
+          "plannedLessons": 5,
+          "items": [
+            {
+              "id": "m01-overview",
+              "kind": "overview",
+              "title": "Module 1: Core patterns",
+              "topic": "Model gateway, prompt and validate and chains and routers.",
+              "published": false
+            },
+            {
+              "id": "m01-model-gateway",
+              "kind": "lesson",
+              "number": 1,
+              "title": "Model gateway",
+              "topic": "Core patterns",
+              "published": false
+            },
+            {
+              "id": "m01-prompt-and-validate",
+              "kind": "lesson",
+              "number": 2,
+              "title": "Prompt and validate",
+              "topic": "Core patterns",
+              "published": false
+            },
+            {
+              "id": "m01-chains-and-routers",
+              "kind": "lesson",
+              "number": 3,
+              "title": "Chains and routers",
+              "topic": "Core patterns",
+              "published": false
+            },
+            {
+              "id": "m01-retrieval-augmented-generation",
+              "kind": "lesson",
+              "number": 4,
+              "title": "Retrieval-augmented generation",
+              "topic": "Core patterns",
+              "published": false
+            },
+            {
+              "id": "m01-tool-use",
+              "kind": "lesson",
+              "number": 5,
+              "title": "Tool use",
+              "topic": "Core patterns",
+              "published": false
+            },
+            {
+              "id": "m01-review",
+              "kind": "review",
+              "title": "Module 1 review",
+              "topic": "Check what you learned in Module 1",
+              "published": false
+            },
+            {
+              "id": "m01-interview",
+              "kind": "interview",
+              "title": "Module 1 interview questions",
+              "topic": "Interview questions on core patterns",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m02",
+          "number": 2,
+          "title": "Quality and safety patterns",
+          "summary": "Guardrails, human-in-the-loop and fallbacks and degradation.",
+          "topicCount": 5,
+          "projectCount": 0,
+          "plannedLessons": 5,
+          "items": [
+            {
+              "id": "m02-overview",
+              "kind": "overview",
+              "title": "Module 2: Quality and safety patterns",
+              "topic": "Guardrails, human-in-the-loop and fallbacks and degradation.",
+              "published": false
+            },
+            {
+              "id": "m02-guardrails",
+              "kind": "lesson",
+              "number": 6,
+              "title": "Guardrails",
+              "topic": "Quality and safety patterns",
+              "published": false
+            },
+            {
+              "id": "m02-human-in-the-loop",
+              "kind": "lesson",
+              "number": 7,
+              "title": "Human-in-the-loop",
+              "topic": "Quality and safety patterns",
+              "published": false
+            },
+            {
+              "id": "m02-fallbacks-and-degradation",
+              "kind": "lesson",
+              "number": 8,
+              "title": "Fallbacks and degradation",
+              "topic": "Quality and safety patterns",
+              "published": false
+            },
+            {
+              "id": "m02-caching-and-batching",
+              "kind": "lesson",
+              "number": 9,
+              "title": "Caching and batching",
+              "topic": "Quality and safety patterns",
+              "published": false
+            },
+            {
+              "id": "m02-evaluation-gates",
+              "kind": "lesson",
+              "number": 10,
+              "title": "Evaluation gates",
+              "topic": "Quality and safety patterns",
+              "published": false
+            },
+            {
+              "id": "m02-review",
+              "kind": "review",
+              "title": "Module 2 review",
+              "topic": "Check what you learned in Module 2",
+              "published": false
+            },
+            {
+              "id": "m02-interview",
+              "kind": "interview",
+              "title": "Module 2 interview questions",
+              "topic": "Interview questions on quality and safety patterns",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m03",
+          "number": 3,
+          "title": "Putting patterns together",
+          "summary": "Pattern selection guide, anti-patterns and case studies.",
+          "topicCount": 5,
+          "projectCount": 0,
+          "plannedLessons": 5,
+          "items": [
+            {
+              "id": "m03-overview",
+              "kind": "overview",
+              "title": "Module 3: Putting patterns together",
+              "topic": "Pattern selection guide, anti-patterns and case studies.",
+              "published": false
+            },
+            {
+              "id": "m03-pattern-selection-guide",
+              "kind": "lesson",
+              "number": 11,
+              "title": "Pattern selection guide",
+              "topic": "Putting patterns together",
+              "published": false
+            },
+            {
+              "id": "m03-anti-patterns",
+              "kind": "lesson",
+              "number": 12,
+              "title": "Anti-patterns",
+              "topic": "Putting patterns together",
+              "published": false
+            },
+            {
+              "id": "m03-case-studies",
+              "kind": "lesson",
+              "number": 13,
+              "title": "Case studies",
+              "topic": "Putting patterns together",
+              "published": false
+            },
+            {
+              "id": "m03-documenting-pattern-choices",
+              "kind": "lesson",
+              "number": 14,
+              "title": "Documenting pattern choices",
+              "topic": "Putting patterns together",
+              "published": false
+            },
+            {
+              "id": "m03-evolving-a-design",
+              "kind": "lesson",
+              "number": 15,
+              "title": "Evolving a design",
+              "topic": "Putting patterns together",
+              "published": false
+            },
+            {
+              "id": "m03-review",
+              "kind": "review",
+              "title": "Module 3 review",
+              "topic": "Check what you learned in Module 3",
+              "published": false
+            },
+            {
+              "id": "m03-interview",
+              "kind": "interview",
+              "title": "Module 3 interview questions",
+              "topic": "Interview questions on putting patterns together",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m04",
+          "number": 4,
+          "title": "Intermediate projects",
+          "summary": "Projects that use what this level taught, small to demanding.",
+          "topicCount": 0,
+          "projectCount": 1,
+          "plannedLessons": 0,
+          "items": [
+            {
+              "id": "m04-overview",
+              "kind": "overview",
+              "title": "Module 4: Intermediate projects",
+              "topic": "Projects that use what this level taught, small to demanding.",
+              "published": false
+            },
+            {
+              "id": "m04-capstone-a-pattern-selection-document-wi",
+              "kind": "project",
+              "number": 16,
+              "title": "Capstone: a pattern-selection document with diagrams for three products",
+              "topic": "a pattern-selection document with diagrams for three products",
+              "published": false
+            },
+            {
+              "id": "m04-review",
+              "kind": "review",
+              "title": "Module 4 review",
+              "topic": "Check what you learned in Module 4",
+              "published": false
+            },
+            {
+              "id": "m04-interview",
+              "kind": "interview",
+              "title": "Module 4 interview questions",
+              "topic": "Interview questions on intermediate projects",
+              "published": false
+            }
+          ],
+          "projects": [
+            "Capstone: a pattern-selection document with diagrams for three products"
+          ]
+        }
+      ]
+    }
+  ],
+  "capstone": [
+    "a pattern-selection document with diagrams for three products"
+  ]
+}

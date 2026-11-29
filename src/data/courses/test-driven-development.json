@@ -1,0 +1,421 @@
+{
+  "start": {
+    "id": "start",
+    "title": "Start here",
+    "items": [
+      {
+        "id": "setup",
+        "kind": "setup",
+        "number": 0,
+        "title": "Before you start: prerequisites and tools",
+        "topic": "What you need, and how the course is organised",
+        "published": false
+      }
+    ]
+  },
+  "levels": [
+    {
+      "id": "beginner",
+      "name": "Level 1: Beginner",
+      "short": "Beginner",
+      "objective": "Practise the red-green-refactor cycle.",
+      "completion": [
+        "Write a failing test first",
+        "Make it pass simply and refactor",
+        "Use TDD on small problems"
+      ],
+      "modules": [
+        {
+          "id": "m01",
+          "number": 1,
+          "title": "The TDD cycle",
+          "summary": "Why TDD, red, green, refactor and writing a good first test.",
+          "topicCount": 5,
+          "projectCount": 0,
+          "plannedLessons": 5,
+          "items": [
+            {
+              "id": "m01-overview",
+              "kind": "overview",
+              "title": "Module 1: The TDD cycle",
+              "topic": "Why TDD, red, green, refactor and writing a good first test.",
+              "published": false
+            },
+            {
+              "id": "m01-why-tdd",
+              "kind": "lesson",
+              "number": 1,
+              "title": "Why TDD",
+              "topic": "The TDD cycle",
+              "published": false
+            },
+            {
+              "id": "m01-red-green-refactor",
+              "kind": "lesson",
+              "number": 2,
+              "title": "Red, green, refactor",
+              "topic": "The TDD cycle",
+              "published": false
+            },
+            {
+              "id": "m01-writing-a-good-first-test",
+              "kind": "lesson",
+              "number": 3,
+              "title": "Writing a good first test",
+              "topic": "The TDD cycle",
+              "published": false
+            },
+            {
+              "id": "m01-triangulation",
+              "kind": "lesson",
+              "number": 4,
+              "title": "Triangulation",
+              "topic": "The TDD cycle",
+              "published": false
+            },
+            {
+              "id": "m01-test-naming-and-structure",
+              "kind": "lesson",
+              "number": 5,
+              "title": "Test naming and structure",
+              "topic": "The TDD cycle",
+              "published": false
+            },
+            {
+              "id": "m01-review",
+              "kind": "review",
+              "title": "Module 1 review",
+              "topic": "Check what you learned in Module 1",
+              "published": false
+            },
+            {
+              "id": "m01-interview",
+              "kind": "interview",
+              "title": "Module 1 interview questions",
+              "topic": "Interview questions on the tdd cycle",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m02",
+          "number": 2,
+          "title": "Katas",
+          "summary": "String calculator kata, bowling kata and roman numerals kata.",
+          "topicCount": 5,
+          "projectCount": 0,
+          "plannedLessons": 5,
+          "items": [
+            {
+              "id": "m02-overview",
+              "kind": "overview",
+              "title": "Module 2: Katas",
+              "topic": "String calculator kata, bowling kata and roman numerals kata.",
+              "published": false
+            },
+            {
+              "id": "m02-string-calculator-kata",
+              "kind": "lesson",
+              "number": 6,
+              "title": "String calculator kata",
+              "topic": "Katas",
+              "published": false
+            },
+            {
+              "id": "m02-bowling-kata",
+              "kind": "lesson",
+              "number": 7,
+              "title": "Bowling kata",
+              "topic": "Katas",
+              "published": false
+            },
+            {
+              "id": "m02-roman-numerals-kata",
+              "kind": "lesson",
+              "number": 8,
+              "title": "Roman numerals kata",
+              "topic": "Katas",
+              "published": false
+            },
+            {
+              "id": "m02-tennis-kata",
+              "kind": "lesson",
+              "number": 9,
+              "title": "Tennis kata",
+              "topic": "Katas",
+              "published": false
+            },
+            {
+              "id": "m02-reflecting-on-your-practice",
+              "kind": "lesson",
+              "number": 10,
+              "title": "Reflecting on your practice",
+              "topic": "Katas",
+              "published": false
+            },
+            {
+              "id": "m02-review",
+              "kind": "review",
+              "title": "Module 2 review",
+              "topic": "Check what you learned in Module 2",
+              "published": false
+            },
+            {
+              "id": "m02-interview",
+              "kind": "interview",
+              "title": "Module 2 interview questions",
+              "topic": "Interview questions on katas",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m03",
+          "number": 3,
+          "title": "Beginner projects",
+          "summary": "Projects that use what this level taught, small to demanding.",
+          "topicCount": 0,
+          "projectCount": 1,
+          "plannedLessons": 0,
+          "items": [
+            {
+              "id": "m03-overview",
+              "kind": "overview",
+              "title": "Module 3: Beginner projects",
+              "topic": "Projects that use what this level taught, small to demanding.",
+              "published": false
+            },
+            {
+              "id": "m03-complete-three-katas-with-commit-history",
+              "kind": "project",
+              "number": 21,
+              "title": "Project: Complete three katas with commit history that shows the cycle",
+              "topic": "Complete three katas with commit history that shows the cycle",
+              "published": false
+            },
+            {
+              "id": "m03-review",
+              "kind": "review",
+              "title": "Module 3 review",
+              "topic": "Check what you learned in Module 3",
+              "published": false
+            },
+            {
+              "id": "m03-interview",
+              "kind": "interview",
+              "title": "Module 3 interview questions",
+              "topic": "Interview questions on beginner projects",
+              "published": false
+            }
+          ],
+          "projects": [
+            "Complete three katas with commit history that shows the cycle"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "intermediate",
+      "name": "Level 2: Intermediate",
+      "short": "Intermediate",
+      "objective": "Apply TDD to real systems.",
+      "completion": [
+        "Use test doubles well",
+        "Drive design with tests",
+        "Apply TDD to legacy and APIs"
+      ],
+      "modules": [
+        {
+          "id": "m04",
+          "number": 4,
+          "title": "TDD for design",
+          "summary": "Outside-in and inside-out TDD, mocks, stubs and fakes and designing for testability.",
+          "topicCount": 5,
+          "projectCount": 0,
+          "plannedLessons": 5,
+          "items": [
+            {
+              "id": "m04-overview",
+              "kind": "overview",
+              "title": "Module 4: TDD for design",
+              "topic": "Outside-in and inside-out TDD, mocks, stubs and fakes and designing for testability.",
+              "published": false
+            },
+            {
+              "id": "m04-outside-in-and-inside-out-tdd",
+              "kind": "lesson",
+              "number": 11,
+              "title": "Outside-in and inside-out TDD",
+              "topic": "TDD for design",
+              "published": false
+            },
+            {
+              "id": "m04-mocks-stubs-and-fakes",
+              "kind": "lesson",
+              "number": 12,
+              "title": "Mocks, stubs and fakes",
+              "topic": "TDD for design",
+              "published": false
+            },
+            {
+              "id": "m04-designing-for-testability",
+              "kind": "lesson",
+              "number": 13,
+              "title": "Designing for testability",
+              "topic": "TDD for design",
+              "published": false
+            },
+            {
+              "id": "m04-avoiding-over-mocking",
+              "kind": "lesson",
+              "number": 14,
+              "title": "Avoiding over-mocking",
+              "topic": "TDD for design",
+              "published": false
+            },
+            {
+              "id": "m04-test-smells",
+              "kind": "lesson",
+              "number": 15,
+              "title": "Test smells",
+              "topic": "TDD for design",
+              "published": false
+            },
+            {
+              "id": "m04-review",
+              "kind": "review",
+              "title": "Module 4 review",
+              "topic": "Check what you learned in Module 4",
+              "published": false
+            },
+            {
+              "id": "m04-interview",
+              "kind": "interview",
+              "title": "Module 4 interview questions",
+              "topic": "Interview questions on tdd for design",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m05",
+          "number": 5,
+          "title": "TDD in practice",
+          "summary": "TDD for web APIs, tDD for databases and tDD with legacy code.",
+          "topicCount": 5,
+          "projectCount": 0,
+          "plannedLessons": 5,
+          "items": [
+            {
+              "id": "m05-overview",
+              "kind": "overview",
+              "title": "Module 5: TDD in practice",
+              "topic": "TDD for web APIs, tDD for databases and tDD with legacy code.",
+              "published": false
+            },
+            {
+              "id": "m05-tdd-for-web-apis",
+              "kind": "lesson",
+              "number": 16,
+              "title": "TDD for web APIs",
+              "topic": "TDD in practice",
+              "published": false
+            },
+            {
+              "id": "m05-tdd-for-databases",
+              "kind": "lesson",
+              "number": 17,
+              "title": "TDD for databases",
+              "topic": "TDD in practice",
+              "published": false
+            },
+            {
+              "id": "m05-tdd-with-legacy-code",
+              "kind": "lesson",
+              "number": 18,
+              "title": "TDD with legacy code",
+              "topic": "TDD in practice",
+              "published": false
+            },
+            {
+              "id": "m05-tdd-in-teams",
+              "kind": "lesson",
+              "number": 19,
+              "title": "TDD in teams",
+              "topic": "TDD in practice",
+              "published": false
+            },
+            {
+              "id": "m05-when-tdd-is-not-the-right-tool",
+              "kind": "lesson",
+              "number": 20,
+              "title": "When TDD is not the right tool",
+              "topic": "TDD in practice",
+              "published": false
+            },
+            {
+              "id": "m05-review",
+              "kind": "review",
+              "title": "Module 5 review",
+              "topic": "Check what you learned in Module 5",
+              "published": false
+            },
+            {
+              "id": "m05-interview",
+              "kind": "interview",
+              "title": "Module 5 interview questions",
+              "topic": "Interview questions on tdd in practice",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m06",
+          "number": 6,
+          "title": "Intermediate projects",
+          "summary": "Projects that use what this level taught, small to demanding.",
+          "topicCount": 0,
+          "projectCount": 1,
+          "plannedLessons": 0,
+          "items": [
+            {
+              "id": "m06-overview",
+              "kind": "overview",
+              "title": "Module 6: Intermediate projects",
+              "topic": "Projects that use what this level taught, small to demanding.",
+              "published": false
+            },
+            {
+              "id": "m06-capstone-build-a-small-service-using-tdd",
+              "kind": "project",
+              "number": 22,
+              "title": "Capstone: build a small service using TDD with a documented history",
+              "topic": "build a small service using TDD with a documented history",
+              "published": false
+            },
+            {
+              "id": "m06-review",
+              "kind": "review",
+              "title": "Module 6 review",
+              "topic": "Check what you learned in Module 6",
+              "published": false
+            },
+            {
+              "id": "m06-interview",
+              "kind": "interview",
+              "title": "Module 6 interview questions",
+              "topic": "Interview questions on intermediate projects",
+              "published": false
+            }
+          ],
+          "projects": [
+            "Capstone: build a small service using TDD with a documented history"
+          ]
+        }
+      ]
+    }
+  ],
+  "capstone": [
+    "build a small service using TDD with a documented history"
+  ]
+}

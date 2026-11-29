@@ -39,7 +39,7 @@ h1{margin:16px 0 0;max-width:1030px;font-size:${titleSize(title)}px;line-height:
 </style></head><body><div class="grid"></div><div class="glow"></div><div class="wrap">
 <img class="logo" src="${wordmark}">
 <div><div class="kicker">${esc(kicker)}</div><h1>${esc(title)}</h1></div>
-<div class="foot"><span class="bar"></span><span>Free · Story-led · No sign-up</span></div>
+<div class="foot"><span class="bar"></span><span>Free · Hands-on · No sign-up</span></div>
 </div></body></html>`;
 
 const iconHtml = (size) => `<!doctype html><html><body style="margin:0;background:transparent"><img src="${icon}" width="${size}" height="${size}" style="display:block"></body></html>`;
@@ -112,7 +112,7 @@ try {
   fs.writeFileSync(path.join(publicDir, "site.webmanifest"), `${JSON.stringify({
     name: "Learn With Palla",
     short_name: "Learn With Palla",
-    description: "Free, story-led courses for software engineers.",
+    description: "Free courses in programming, software architecture and AI engineering.",
     start_url: "/",
     display: "browser",
     background_color: "#011229",

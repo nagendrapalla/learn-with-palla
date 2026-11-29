@@ -1,0 +1,305 @@
+{
+  "_about": "Learning paths shown on the Courses page: an ordered route through courses that are on the site. A step is a course slug from catalogue.json, or { \"choose\": [slugs] } when the learner picks one. `npm run catalogue -- --check` fails if a slug is not in the catalogue. The wider plan, with courses that do not exist yet, is docs/curriculum/LEARNING_PATHS.md. A path with a \"role\" label is offered on the Courses page as a role to choose; the others are still reachable by address.",
+  "paths": [
+    {
+      "id": "software-architect",
+      "title": "Software architect",
+      "goal": "From design principles to system design, architecture patterns, security and the soft skills of the role.",
+      "steps": [
+        "software-architecture",
+        "design-principles",
+        "design-patterns",
+        "system-design",
+        "high-level-design",
+        "low-level-design",
+        "software-architecture-patterns",
+        "domain-driven-design",
+        "architecting-modern-applications",
+        "security-for-software-architects",
+        "documenting-reviewing-architectures",
+        "devops-and-software-architecture",
+        "soft-skills-for-architects",
+        "solution-architect"
+      ],
+      "role": "Software architect",
+      "cover": "system-design"
+    },
+    {
+      "id": "sde-interview",
+      "title": "SDE interview preparation",
+      "goal": "Data structures, interview patterns, design rounds and Git, in the order that gets you ready.",
+      "steps": [
+        "python",
+        "git-and-github",
+        "dsa-python",
+        "coding-interview-sde",
+        "low-level-design",
+        "system-design"
+      ],
+      "role": "Software engineer",
+      "cover": "coding-interview-sde"
+    },
+    {
+      "id": "java-backend",
+      "title": "Java backend developer",
+      "goal": "From Core Java to Spring, data, security and microservices, with the delivery skills to ship them.",
+      "steps": [
+        "java",
+        "sql-fundamentals",
+        "git-and-github",
+        "spring-framework",
+        "spring-boot",
+        "spring-data-jpa",
+        "spring-security",
+        "microservices-spring-boot",
+        "cicd-devops-fundamentals",
+        "cloud-fundamentals"
+      ],
+      "role": "Java backend developer",
+      "cover": "java"
+    },
+    {
+      "id": "python-backend",
+      "title": "Python backend developer",
+      "goal": "Python, databases and a web framework of your choice, then testing and delivery.",
+      "steps": [
+        "python",
+        "git-and-github",
+        "sql-fundamentals",
+        "postgresql",
+        {
+          "choose": [
+            "django",
+            "fastapi",
+            "flask"
+          ]
+        },
+        "software-testing-automation",
+        "cicd-devops-fundamentals",
+        "cloud-fundamentals"
+      ],
+      "role": "Python backend developer",
+      "cover": "fastapi"
+    },
+    {
+      "id": "fullstack-js",
+      "title": "Full-stack JavaScript developer",
+      "goal": "JavaScript, React and Node.js, a database, and a full application you can deploy.",
+      "steps": [
+        "javascript",
+        "git-and-github",
+        "react",
+        "nodejs",
+        "expressjs",
+        "postgresql",
+        "full-stack-application-development",
+        "cicd-devops-fundamentals"
+      ],
+      "role": "Full-stack developer",
+      "cover": "react"
+    },
+    {
+      "id": "ml-engineer",
+      "title": "Machine learning engineer",
+      "goal": "The mathematics, machine learning and deep learning, then deploying and running models.",
+      "steps": [
+        "python",
+        "mathematics-for-ml",
+        "machine-learning",
+        "deep-neural-networks",
+        {
+          "choose": [
+            "nlp",
+            "computer-vision",
+            "deep-reinforcement-learning"
+          ]
+        },
+        "applied-ai-projects",
+        "ai-infrastructure-deployment",
+        "production-ai-systems"
+      ],
+      "role": "Machine learning engineer",
+      "cover": "deep-neural-networks"
+    },
+    {
+      "id": "engineering-practices",
+      "title": "Professional engineering practices",
+      "goal": "Git, clean code, testing and TDD, delivery, security and leadership.",
+      "steps": [
+        "git-and-github",
+        "clean-code-refactoring",
+        "test-driven-development",
+        "software-testing-automation",
+        "sdlc-methodologies",
+        "cicd-devops-fundamentals",
+        "application-security",
+        "performance-engineering",
+        "technical-leadership"
+      ]
+    },
+    {
+      "id": "ai-engineer",
+      "title": "AI engineer, step by step",
+      "goal": "The whole Learn AI in 2027 foundation, from how models work to designing production systems, then your role.",
+      "steps": [
+        "generative-ai-fundamentals",
+        "large-language-models",
+        "prompt-engineering",
+        "context-engineering",
+        "memory-engineering",
+        "rag-knowledge-engineering",
+        "tool-engineering-mcp",
+        "llm-application-engineering",
+        "multimodal-ai",
+        "ai-agents",
+        "harness-engineering",
+        "ai-workflow-orchestration",
+        "evaluation-engineering",
+        "ai-security-governance",
+        "llmops-observability",
+        "model-selection-cost",
+        "architecting-ai-systems",
+        {
+          "choose": [
+            "ai-for-backend-engineers",
+            "ai-for-data-analysts",
+            "ai-for-data-engineers",
+            "ai-for-data-scientists"
+          ]
+        }
+      ],
+      "role": "AI engineer",
+      "cover": "ai-agents"
+    },
+    {
+      "id": "ai-fast",
+      "title": "Fast path into AI",
+      "goal": "The essentials in eight courses, for people who want to build with AI soon.",
+      "steps": [
+        "generative-ai-fundamentals",
+        "large-language-models",
+        "prompt-engineering",
+        "context-engineering",
+        "rag-knowledge-engineering",
+        "tool-engineering-mcp",
+        "evaluation-engineering",
+        "ai-security-governance",
+        {
+          "choose": [
+            "ai-for-backend-engineers",
+            "ai-for-data-analysts",
+            "ai-for-data-engineers",
+            "ai-for-data-scientists"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "python-to-ai",
+      "title": "Python developer to AI engineer",
+      "goal": "Start from Python and move into building and testing AI features.",
+      "steps": [
+        "python",
+        "generative-ai-fundamentals",
+        "large-language-models",
+        "prompt-engineering",
+        "rag-knowledge-engineering",
+        "llm-application-engineering",
+        "ai-agents",
+        "evaluation-engineering",
+        {
+          "choose": [
+            "ai-for-backend-engineers",
+            "ai-for-data-scientists"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "backend-to-ai-architect",
+      "title": "Backend engineer to AI architect",
+      "goal": "From Java and system design to architecting AI systems and shipping them in services.",
+      "steps": [
+        "java",
+        "software-architecture",
+        "large-language-models",
+        "prompt-engineering",
+        "llm-application-engineering",
+        "rag-knowledge-engineering",
+        "tool-engineering-mcp",
+        "ai-agents",
+        "architecting-ai-systems",
+        "ai-for-backend-engineers"
+      ]
+    },
+    {
+      "id": "web-to-ai",
+      "title": "Web developer to AI engineer",
+      "goal": "Take your JavaScript skills into LLM applications, tools and agents.",
+      "steps": [
+        "javascript",
+        "generative-ai-fundamentals",
+        "prompt-engineering",
+        "llm-application-engineering",
+        "tool-engineering-mcp",
+        "ai-agents",
+        "ai-for-backend-engineers"
+      ]
+    },
+    {
+      "id": "data-professional",
+      "title": "Data professional with AI",
+      "goal": "Add AI to your data work, then choose the track for your role.",
+      "steps": [
+        "python",
+        "generative-ai-fundamentals",
+        "prompt-engineering",
+        "rag-knowledge-engineering",
+        "evaluation-engineering",
+        {
+          "choose": [
+            "ai-for-data-analysts",
+            "ai-for-data-engineers",
+            "ai-for-data-scientists"
+          ]
+        }
+      ],
+      "role": "Data analyst",
+      "cover": "ai-for-data-analysts"
+    },
+    {
+      "id": "data-scientist",
+      "title": "Data scientist",
+      "role": "Data scientist",
+      "cover": "ai-for-data-scientists",
+      "goal": "Python, statistics and machine learning, then the AI skills a data scientist uses every day.",
+      "steps": [
+        "python",
+        "sql-fundamentals",
+        "mathematics-for-ml",
+        "machine-learning",
+        "deep-neural-networks",
+        "prompt-engineering",
+        "ai-for-data-scientists",
+        "applied-ai-projects"
+      ]
+    },
+    {
+      "id": "data-engineer",
+      "title": "Data engineer",
+      "role": "Data engineer",
+      "cover": "ai-for-data-engineers",
+      "goal": "Python, SQL and databases, delivery and cloud, then AI-assisted data pipelines.",
+      "steps": [
+        "python",
+        "sql-fundamentals",
+        "postgresql",
+        "git-and-github",
+        "cicd-devops-fundamentals",
+        "cloud-fundamentals",
+        "prompt-engineering",
+        "ai-for-data-engineers"
+      ]
+    }
+  ]
+}

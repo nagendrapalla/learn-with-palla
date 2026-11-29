@@ -1,0 +1,365 @@
+{
+  "start": {
+    "id": "start",
+    "title": "Start here",
+    "items": [
+      {
+        "id": "setup",
+        "kind": "setup",
+        "number": 0,
+        "title": "Before you start: prerequisites and tools",
+        "topic": "What you need, and how the course is organised",
+        "published": false
+      }
+    ]
+  },
+  "levels": [
+    {
+      "id": "advanced",
+      "name": "Level 1: Advanced",
+      "short": "Advanced",
+      "objective": "Operate AI systems reliably.",
+      "completion": [
+        "Set service levels for AI features",
+        "Respond to AI incidents",
+        "Keep quality and cost under control"
+      ],
+      "modules": [
+        {
+          "id": "m01",
+          "number": 1,
+          "title": "Reliability",
+          "summary": "Failure modes of AI systems, timeouts, retries and fallbacks and redundancy across providers.",
+          "topicCount": 5,
+          "projectCount": 0,
+          "plannedLessons": 5,
+          "items": [
+            {
+              "id": "m01-overview",
+              "kind": "overview",
+              "title": "Module 1: Reliability",
+              "topic": "Failure modes of AI systems, timeouts, retries and fallbacks and redundancy across providers.",
+              "published": false
+            },
+            {
+              "id": "m01-failure-modes-of-ai-systems",
+              "kind": "lesson",
+              "number": 1,
+              "title": "Failure modes of AI systems",
+              "topic": "Reliability",
+              "published": false
+            },
+            {
+              "id": "m01-timeouts-retries-and-fallbacks",
+              "kind": "lesson",
+              "number": 2,
+              "title": "Timeouts, retries and fallbacks",
+              "topic": "Reliability",
+              "published": false
+            },
+            {
+              "id": "m01-redundancy-across-providers",
+              "kind": "lesson",
+              "number": 3,
+              "title": "Redundancy across providers",
+              "topic": "Reliability",
+              "published": false
+            },
+            {
+              "id": "m01-graceful-degradation",
+              "kind": "lesson",
+              "number": 4,
+              "title": "Graceful degradation",
+              "topic": "Reliability",
+              "published": false
+            },
+            {
+              "id": "m01-chaos-testing",
+              "kind": "lesson",
+              "number": 5,
+              "title": "Chaos testing",
+              "topic": "Reliability",
+              "published": false
+            },
+            {
+              "id": "m01-review",
+              "kind": "review",
+              "title": "Module 1 review",
+              "topic": "Check what you learned in Module 1",
+              "published": false
+            },
+            {
+              "id": "m01-interview",
+              "kind": "interview",
+              "title": "Module 1 interview questions",
+              "topic": "Interview questions on reliability",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m02",
+          "number": 2,
+          "title": "Quality in production",
+          "summary": "Quality metrics, drift and regression and online evaluation.",
+          "topicCount": 5,
+          "projectCount": 0,
+          "plannedLessons": 5,
+          "items": [
+            {
+              "id": "m02-overview",
+              "kind": "overview",
+              "title": "Module 2: Quality in production",
+              "topic": "Quality metrics, drift and regression and online evaluation.",
+              "published": false
+            },
+            {
+              "id": "m02-quality-metrics",
+              "kind": "lesson",
+              "number": 6,
+              "title": "Quality metrics",
+              "topic": "Quality in production",
+              "published": false
+            },
+            {
+              "id": "m02-drift-and-regression",
+              "kind": "lesson",
+              "number": 7,
+              "title": "Drift and regression",
+              "topic": "Quality in production",
+              "published": false
+            },
+            {
+              "id": "m02-online-evaluation",
+              "kind": "lesson",
+              "number": 8,
+              "title": "Online evaluation",
+              "topic": "Quality in production",
+              "published": false
+            },
+            {
+              "id": "m02-feedback-loops",
+              "kind": "lesson",
+              "number": 9,
+              "title": "Feedback loops",
+              "topic": "Quality in production",
+              "published": false
+            },
+            {
+              "id": "m02-human-review-at-scale",
+              "kind": "lesson",
+              "number": 10,
+              "title": "Human review at scale",
+              "topic": "Quality in production",
+              "published": false
+            },
+            {
+              "id": "m02-review",
+              "kind": "review",
+              "title": "Module 2 review",
+              "topic": "Check what you learned in Module 2",
+              "published": false
+            },
+            {
+              "id": "m02-interview",
+              "kind": "interview",
+              "title": "Module 2 interview questions",
+              "topic": "Interview questions on quality in production",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m03",
+          "number": 3,
+          "title": "Security and cost",
+          "summary": "AI security operations, abuse and cost attacks and cost attribution and budgets.",
+          "topicCount": 5,
+          "projectCount": 0,
+          "plannedLessons": 5,
+          "items": [
+            {
+              "id": "m03-overview",
+              "kind": "overview",
+              "title": "Module 3: Security and cost",
+              "topic": "AI security operations, abuse and cost attacks and cost attribution and budgets.",
+              "published": false
+            },
+            {
+              "id": "m03-ai-security-operations",
+              "kind": "lesson",
+              "number": 11,
+              "title": "AI security operations",
+              "topic": "Security and cost",
+              "published": false
+            },
+            {
+              "id": "m03-abuse-and-cost-attacks",
+              "kind": "lesson",
+              "number": 12,
+              "title": "Abuse and cost attacks",
+              "topic": "Security and cost",
+              "published": false
+            },
+            {
+              "id": "m03-cost-attribution-and-budgets",
+              "kind": "lesson",
+              "number": 13,
+              "title": "Cost attribution and budgets",
+              "topic": "Security and cost",
+              "published": false
+            },
+            {
+              "id": "m03-capacity-planning",
+              "kind": "lesson",
+              "number": 14,
+              "title": "Capacity planning",
+              "topic": "Security and cost",
+              "published": false
+            },
+            {
+              "id": "m03-vendor-risk",
+              "kind": "lesson",
+              "number": 15,
+              "title": "Vendor risk",
+              "topic": "Security and cost",
+              "published": false
+            },
+            {
+              "id": "m03-review",
+              "kind": "review",
+              "title": "Module 3 review",
+              "topic": "Check what you learned in Module 3",
+              "published": false
+            },
+            {
+              "id": "m03-interview",
+              "kind": "interview",
+              "title": "Module 3 interview questions",
+              "topic": "Interview questions on security and cost",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m04",
+          "number": 4,
+          "title": "Incidents and learning",
+          "summary": "Detection and triage, runbooks and postmortems.",
+          "topicCount": 5,
+          "projectCount": 0,
+          "plannedLessons": 5,
+          "items": [
+            {
+              "id": "m04-overview",
+              "kind": "overview",
+              "title": "Module 4: Incidents and learning",
+              "topic": "Detection and triage, runbooks and postmortems.",
+              "published": false
+            },
+            {
+              "id": "m04-detection-and-triage",
+              "kind": "lesson",
+              "number": 16,
+              "title": "Detection and triage",
+              "topic": "Incidents and learning",
+              "published": false
+            },
+            {
+              "id": "m04-runbooks",
+              "kind": "lesson",
+              "number": 17,
+              "title": "Runbooks",
+              "topic": "Incidents and learning",
+              "published": false
+            },
+            {
+              "id": "m04-postmortems",
+              "kind": "lesson",
+              "number": 18,
+              "title": "Postmortems",
+              "topic": "Incidents and learning",
+              "published": false
+            },
+            {
+              "id": "m04-turning-failures-into-tests",
+              "kind": "lesson",
+              "number": 19,
+              "title": "Turning failures into tests",
+              "topic": "Incidents and learning",
+              "published": false
+            },
+            {
+              "id": "m04-continuous-improvement",
+              "kind": "lesson",
+              "number": 20,
+              "title": "Continuous improvement",
+              "topic": "Incidents and learning",
+              "published": false
+            },
+            {
+              "id": "m04-review",
+              "kind": "review",
+              "title": "Module 4 review",
+              "topic": "Check what you learned in Module 4",
+              "published": false
+            },
+            {
+              "id": "m04-interview",
+              "kind": "interview",
+              "title": "Module 4 interview questions",
+              "topic": "Interview questions on incidents and learning",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m05",
+          "number": 5,
+          "title": "Advanced projects",
+          "summary": "Projects that use what this level taught, small to demanding.",
+          "topicCount": 0,
+          "projectCount": 1,
+          "plannedLessons": 0,
+          "items": [
+            {
+              "id": "m05-overview",
+              "kind": "overview",
+              "title": "Module 5: Advanced projects",
+              "topic": "Projects that use what this level taught, small to demanding.",
+              "published": false
+            },
+            {
+              "id": "m05-capstone-an-operations-playbook-for-a-pr",
+              "kind": "project",
+              "number": 21,
+              "title": "Capstone: an operations playbook for a production AI service",
+              "topic": "an operations playbook for a production AI service",
+              "published": false
+            },
+            {
+              "id": "m05-review",
+              "kind": "review",
+              "title": "Module 5 review",
+              "topic": "Check what you learned in Module 5",
+              "published": false
+            },
+            {
+              "id": "m05-interview",
+              "kind": "interview",
+              "title": "Module 5 interview questions",
+              "topic": "Interview questions on advanced projects",
+              "published": false
+            }
+          ],
+          "projects": [
+            "Capstone: an operations playbook for a production AI service"
+          ]
+        }
+      ]
+    }
+  ],
+  "capstone": [
+    "an operations playbook for a production AI service"
+  ]
+}

@@ -1,0 +1,374 @@
+{
+  "start": {
+    "id": "start",
+    "title": "Start here",
+    "items": [
+      {
+        "id": "setup",
+        "kind": "setup",
+        "number": 0,
+        "title": "Before you start: prerequisites and tools",
+        "topic": "What you need, and how the course is organised",
+        "published": false
+      }
+    ]
+  },
+  "levels": [
+    {
+      "id": "advanced",
+      "name": "Level 1: Advanced",
+      "short": "Advanced",
+      "objective": "Learn to train agents from reward.",
+      "completion": [
+        "Explain states, actions, rewards and policies",
+        "Implement Q-learning and policy gradients",
+        "Debug an agent that does not learn"
+      ],
+      "modules": [
+        {
+          "id": "m01",
+          "number": 1,
+          "title": "RL foundations",
+          "summary": "The RL problem, markov decision processes and value functions.",
+          "topicCount": 5,
+          "projectCount": 0,
+          "plannedLessons": 5,
+          "items": [
+            {
+              "id": "m01-overview",
+              "kind": "overview",
+              "title": "Module 1: RL foundations",
+              "topic": "The RL problem, markov decision processes and value functions.",
+              "published": false
+            },
+            {
+              "id": "m01-the-rl-problem",
+              "kind": "lesson",
+              "number": 1,
+              "title": "The RL problem",
+              "topic": "RL foundations",
+              "published": false
+            },
+            {
+              "id": "m01-markov-decision-processes",
+              "kind": "lesson",
+              "number": 2,
+              "title": "Markov decision processes",
+              "topic": "RL foundations",
+              "published": false
+            },
+            {
+              "id": "m01-value-functions",
+              "kind": "lesson",
+              "number": 3,
+              "title": "Value functions",
+              "topic": "RL foundations",
+              "published": false
+            },
+            {
+              "id": "m01-dynamic-programming",
+              "kind": "lesson",
+              "number": 4,
+              "title": "Dynamic programming",
+              "topic": "RL foundations",
+              "published": false
+            },
+            {
+              "id": "m01-exploration-versus-exploitation",
+              "kind": "lesson",
+              "number": 5,
+              "title": "Exploration versus exploitation",
+              "topic": "RL foundations",
+              "published": false
+            },
+            {
+              "id": "m01-review",
+              "kind": "review",
+              "title": "Module 1 review",
+              "topic": "Check what you learned in Module 1",
+              "published": false
+            },
+            {
+              "id": "m01-interview",
+              "kind": "interview",
+              "title": "Module 1 interview questions",
+              "topic": "Interview questions on rl foundations",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m02",
+          "number": 2,
+          "title": "Classic RL",
+          "summary": "Monte Carlo methods, temporal-difference learning and q-learning and SARSA.",
+          "topicCount": 5,
+          "projectCount": 0,
+          "plannedLessons": 5,
+          "items": [
+            {
+              "id": "m02-overview",
+              "kind": "overview",
+              "title": "Module 2: Classic RL",
+              "topic": "Monte Carlo methods, temporal-difference learning and q-learning and SARSA.",
+              "published": false
+            },
+            {
+              "id": "m02-monte-carlo-methods",
+              "kind": "lesson",
+              "number": 6,
+              "title": "Monte Carlo methods",
+              "topic": "Classic RL",
+              "published": false
+            },
+            {
+              "id": "m02-temporal-difference-learning",
+              "kind": "lesson",
+              "number": 7,
+              "title": "Temporal-difference learning",
+              "topic": "Classic RL",
+              "published": false
+            },
+            {
+              "id": "m02-q-learning-and-sarsa",
+              "kind": "lesson",
+              "number": 8,
+              "title": "Q-learning and SARSA",
+              "topic": "Classic RL",
+              "published": false
+            },
+            {
+              "id": "m02-function-approximation",
+              "kind": "lesson",
+              "number": 9,
+              "title": "Function approximation",
+              "topic": "Classic RL",
+              "published": false
+            },
+            {
+              "id": "m02-eligibility-traces",
+              "kind": "lesson",
+              "number": 10,
+              "title": "Eligibility traces",
+              "topic": "Classic RL",
+              "published": false
+            },
+            {
+              "id": "m02-review",
+              "kind": "review",
+              "title": "Module 2 review",
+              "topic": "Check what you learned in Module 2",
+              "published": false
+            },
+            {
+              "id": "m02-interview",
+              "kind": "interview",
+              "title": "Module 2 interview questions",
+              "topic": "Interview questions on classic rl",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m03",
+          "number": 3,
+          "title": "Deep RL",
+          "summary": "Deep Q-networks, policy gradients and actor-critic methods.",
+          "topicCount": 5,
+          "projectCount": 0,
+          "plannedLessons": 5,
+          "items": [
+            {
+              "id": "m03-overview",
+              "kind": "overview",
+              "title": "Module 3: Deep RL",
+              "topic": "Deep Q-networks, policy gradients and actor-critic methods.",
+              "published": false
+            },
+            {
+              "id": "m03-deep-q-networks",
+              "kind": "lesson",
+              "number": 11,
+              "title": "Deep Q-networks",
+              "topic": "Deep RL",
+              "published": false
+            },
+            {
+              "id": "m03-policy-gradients",
+              "kind": "lesson",
+              "number": 12,
+              "title": "Policy gradients",
+              "topic": "Deep RL",
+              "published": false
+            },
+            {
+              "id": "m03-actor-critic-methods",
+              "kind": "lesson",
+              "number": 13,
+              "title": "Actor-critic methods",
+              "topic": "Deep RL",
+              "published": false
+            },
+            {
+              "id": "m03-ppo-in-plain-words",
+              "kind": "lesson",
+              "number": 14,
+              "title": "PPO in plain words",
+              "topic": "Deep RL",
+              "published": false
+            },
+            {
+              "id": "m03-continuous-control",
+              "kind": "lesson",
+              "number": 15,
+              "title": "Continuous control",
+              "topic": "Deep RL",
+              "published": false
+            },
+            {
+              "id": "m03-review",
+              "kind": "review",
+              "title": "Module 3 review",
+              "topic": "Check what you learned in Module 3",
+              "published": false
+            },
+            {
+              "id": "m03-interview",
+              "kind": "interview",
+              "title": "Module 3 interview questions",
+              "topic": "Interview questions on deep rl",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m04",
+          "number": 4,
+          "title": "Practice",
+          "summary": "Environments and tooling, reward design and debugging and evaluation.",
+          "topicCount": 5,
+          "projectCount": 0,
+          "plannedLessons": 5,
+          "items": [
+            {
+              "id": "m04-overview",
+              "kind": "overview",
+              "title": "Module 4: Practice",
+              "topic": "Environments and tooling, reward design and debugging and evaluation.",
+              "published": false
+            },
+            {
+              "id": "m04-environments-and-tooling",
+              "kind": "lesson",
+              "number": 16,
+              "title": "Environments and tooling",
+              "topic": "Practice",
+              "published": false
+            },
+            {
+              "id": "m04-reward-design",
+              "kind": "lesson",
+              "number": 17,
+              "title": "Reward design",
+              "topic": "Practice",
+              "published": false
+            },
+            {
+              "id": "m04-debugging-and-evaluation",
+              "kind": "lesson",
+              "number": 18,
+              "title": "Debugging and evaluation",
+              "topic": "Practice",
+              "published": false
+            },
+            {
+              "id": "m04-multi-agent-rl-idea",
+              "kind": "lesson",
+              "number": 19,
+              "title": "Multi-agent RL (idea)",
+              "topic": "Practice",
+              "published": false
+            },
+            {
+              "id": "m04-rl-in-the-real-world",
+              "kind": "lesson",
+              "number": 20,
+              "title": "RL in the real world",
+              "topic": "Practice",
+              "published": false
+            },
+            {
+              "id": "m04-review",
+              "kind": "review",
+              "title": "Module 4 review",
+              "topic": "Check what you learned in Module 4",
+              "published": false
+            },
+            {
+              "id": "m04-interview",
+              "kind": "interview",
+              "title": "Module 4 interview questions",
+              "topic": "Interview questions on practice",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m05",
+          "number": 5,
+          "title": "Advanced projects",
+          "summary": "Projects that use what this level taught, small to demanding.",
+          "topicCount": 0,
+          "projectCount": 2,
+          "plannedLessons": 0,
+          "items": [
+            {
+              "id": "m05-overview",
+              "kind": "overview",
+              "title": "Module 5: Advanced projects",
+              "topic": "Projects that use what this level taught, small to demanding.",
+              "published": false
+            },
+            {
+              "id": "m05-train-an-agent-on-a-game",
+              "kind": "project",
+              "number": 21,
+              "title": "Project: Train an agent on a game",
+              "topic": "Train an agent on a game",
+              "published": false
+            },
+            {
+              "id": "m05-capstone-design-reward-and-train-an-agen",
+              "kind": "project",
+              "number": 22,
+              "title": "Capstone: design reward and train an agent for a custom task",
+              "topic": "design reward and train an agent for a custom task",
+              "published": false
+            },
+            {
+              "id": "m05-review",
+              "kind": "review",
+              "title": "Module 5 review",
+              "topic": "Check what you learned in Module 5",
+              "published": false
+            },
+            {
+              "id": "m05-interview",
+              "kind": "interview",
+              "title": "Module 5 interview questions",
+              "topic": "Interview questions on advanced projects",
+              "published": false
+            }
+          ],
+          "projects": [
+            "Train an agent on a game",
+            "Capstone: design reward and train an agent for a custom task"
+          ]
+        }
+      ]
+    }
+  ],
+  "capstone": [
+    "design reward and train an agent for a custom task"
+  ]
+}

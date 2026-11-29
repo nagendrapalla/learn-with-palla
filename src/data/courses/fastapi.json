@@ -1,0 +1,731 @@
+{
+  "start": {
+    "id": "start",
+    "title": "Start here",
+    "items": [
+      {
+        "id": "setup",
+        "kind": "setup",
+        "number": 0,
+        "title": "Before you start: prerequisites and tools",
+        "topic": "What you need, and how the course is organised",
+        "published": false
+      }
+    ]
+  },
+  "levels": [
+    {
+      "id": "beginner",
+      "name": "Level 1: Beginner",
+      "short": "Beginner",
+      "objective": "Build a first API.",
+      "completion": [
+        "Create routes with type hints",
+        "Validate requests with Pydantic",
+        "Document the API automatically"
+      ],
+      "modules": [
+        {
+          "id": "m01",
+          "number": 1,
+          "title": "Getting started",
+          "summary": "What FastAPI is, installing and running and path and query parameters.",
+          "topicCount": 5,
+          "projectCount": 0,
+          "plannedLessons": 5,
+          "items": [
+            {
+              "id": "m01-overview",
+              "kind": "overview",
+              "title": "Module 1: Getting started",
+              "topic": "What FastAPI is, installing and running and path and query parameters.",
+              "published": false
+            },
+            {
+              "id": "m01-what-fastapi-is",
+              "kind": "lesson",
+              "number": 1,
+              "title": "What FastAPI is",
+              "topic": "Getting started",
+              "published": false
+            },
+            {
+              "id": "m01-installing-and-running",
+              "kind": "lesson",
+              "number": 2,
+              "title": "Installing and running",
+              "topic": "Getting started",
+              "published": false
+            },
+            {
+              "id": "m01-path-and-query-parameters",
+              "kind": "lesson",
+              "number": 3,
+              "title": "Path and query parameters",
+              "topic": "Getting started",
+              "published": false
+            },
+            {
+              "id": "m01-request-bodies",
+              "kind": "lesson",
+              "number": 4,
+              "title": "Request bodies",
+              "topic": "Getting started",
+              "published": false
+            },
+            {
+              "id": "m01-automatic-documentation",
+              "kind": "lesson",
+              "number": 5,
+              "title": "Automatic documentation",
+              "topic": "Getting started",
+              "published": false
+            },
+            {
+              "id": "m01-review",
+              "kind": "review",
+              "title": "Module 1 review",
+              "topic": "Check what you learned in Module 1",
+              "published": false
+            },
+            {
+              "id": "m01-interview",
+              "kind": "interview",
+              "title": "Module 1 interview questions",
+              "topic": "Interview questions on getting started",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m02",
+          "number": 2,
+          "title": "Validation and responses",
+          "summary": "Pydantic models, response models and errors and status codes.",
+          "topicCount": 5,
+          "projectCount": 0,
+          "plannedLessons": 5,
+          "items": [
+            {
+              "id": "m02-overview",
+              "kind": "overview",
+              "title": "Module 2: Validation and responses",
+              "topic": "Pydantic models, response models and errors and status codes.",
+              "published": false
+            },
+            {
+              "id": "m02-pydantic-models",
+              "kind": "lesson",
+              "number": 6,
+              "title": "Pydantic models",
+              "topic": "Validation and responses",
+              "published": false
+            },
+            {
+              "id": "m02-response-models",
+              "kind": "lesson",
+              "number": 7,
+              "title": "Response models",
+              "topic": "Validation and responses",
+              "published": false
+            },
+            {
+              "id": "m02-errors-and-status-codes",
+              "kind": "lesson",
+              "number": 8,
+              "title": "Errors and status codes",
+              "topic": "Validation and responses",
+              "published": false
+            },
+            {
+              "id": "m02-headers-and-cookies",
+              "kind": "lesson",
+              "number": 9,
+              "title": "Headers and cookies",
+              "topic": "Validation and responses",
+              "published": false
+            },
+            {
+              "id": "m02-background-tasks",
+              "kind": "lesson",
+              "number": 10,
+              "title": "Background tasks",
+              "topic": "Validation and responses",
+              "published": false
+            },
+            {
+              "id": "m02-review",
+              "kind": "review",
+              "title": "Module 2 review",
+              "topic": "Check what you learned in Module 2",
+              "published": false
+            },
+            {
+              "id": "m02-interview",
+              "kind": "interview",
+              "title": "Module 2 interview questions",
+              "topic": "Interview questions on validation and responses",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m03",
+          "number": 3,
+          "title": "Data",
+          "summary": "Connecting to a database, sQLAlchemy and sessions and cRUD operations.",
+          "topicCount": 5,
+          "projectCount": 0,
+          "plannedLessons": 5,
+          "items": [
+            {
+              "id": "m03-overview",
+              "kind": "overview",
+              "title": "Module 3: Data",
+              "topic": "Connecting to a database, sQLAlchemy and sessions and cRUD operations.",
+              "published": false
+            },
+            {
+              "id": "m03-connecting-to-a-database",
+              "kind": "lesson",
+              "number": 11,
+              "title": "Connecting to a database",
+              "topic": "Data",
+              "published": false
+            },
+            {
+              "id": "m03-sqlalchemy-and-sessions",
+              "kind": "lesson",
+              "number": 12,
+              "title": "SQLAlchemy and sessions",
+              "topic": "Data",
+              "published": false
+            },
+            {
+              "id": "m03-crud-operations",
+              "kind": "lesson",
+              "number": 13,
+              "title": "CRUD operations",
+              "topic": "Data",
+              "published": false
+            },
+            {
+              "id": "m03-migrations",
+              "kind": "lesson",
+              "number": 14,
+              "title": "Migrations",
+              "topic": "Data",
+              "published": false
+            },
+            {
+              "id": "m03-testing-with-a-database",
+              "kind": "lesson",
+              "number": 15,
+              "title": "Testing with a database",
+              "topic": "Data",
+              "published": false
+            },
+            {
+              "id": "m03-review",
+              "kind": "review",
+              "title": "Module 3 review",
+              "topic": "Check what you learned in Module 3",
+              "published": false
+            },
+            {
+              "id": "m03-interview",
+              "kind": "interview",
+              "title": "Module 3 interview questions",
+              "topic": "Interview questions on data",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m04",
+          "number": 4,
+          "title": "Beginner projects",
+          "summary": "Projects that use what this level taught, small to demanding.",
+          "topicCount": 0,
+          "projectCount": 2,
+          "plannedLessons": 0,
+          "items": [
+            {
+              "id": "m04-overview",
+              "kind": "overview",
+              "title": "Module 4: Beginner projects",
+              "topic": "Projects that use what this level taught, small to demanding.",
+              "published": false
+            },
+            {
+              "id": "m04-notes-api",
+              "kind": "project",
+              "number": 41,
+              "title": "Project: Notes API",
+              "topic": "Notes API",
+              "published": false
+            },
+            {
+              "id": "m04-inventory-api",
+              "kind": "project",
+              "number": 42,
+              "title": "Project: Inventory API",
+              "topic": "Inventory API",
+              "published": false
+            },
+            {
+              "id": "m04-review",
+              "kind": "review",
+              "title": "Module 4 review",
+              "topic": "Check what you learned in Module 4",
+              "published": false
+            },
+            {
+              "id": "m04-interview",
+              "kind": "interview",
+              "title": "Module 4 interview questions",
+              "topic": "Interview questions on beginner projects",
+              "published": false
+            }
+          ],
+          "projects": [
+            "Notes API",
+            "Inventory API"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "intermediate",
+      "name": "Level 2: Intermediate",
+      "short": "Intermediate",
+      "objective": "Build secure, tested, async services.",
+      "completion": [
+        "Use dependency injection",
+        "Secure endpoints",
+        "Write async code correctly"
+      ],
+      "modules": [
+        {
+          "id": "m05",
+          "number": 5,
+          "title": "Structure and DI",
+          "summary": "Dependencies, routers and project layout and settings management.",
+          "topicCount": 5,
+          "projectCount": 0,
+          "plannedLessons": 5,
+          "items": [
+            {
+              "id": "m05-overview",
+              "kind": "overview",
+              "title": "Module 5: Structure and DI",
+              "topic": "Dependencies, routers and project layout and settings management.",
+              "published": false
+            },
+            {
+              "id": "m05-dependencies",
+              "kind": "lesson",
+              "number": 16,
+              "title": "Dependencies",
+              "topic": "Structure and DI",
+              "published": false
+            },
+            {
+              "id": "m05-routers-and-project-layout",
+              "kind": "lesson",
+              "number": 17,
+              "title": "Routers and project layout",
+              "topic": "Structure and DI",
+              "published": false
+            },
+            {
+              "id": "m05-settings-management",
+              "kind": "lesson",
+              "number": 18,
+              "title": "Settings management",
+              "topic": "Structure and DI",
+              "published": false
+            },
+            {
+              "id": "m05-middleware",
+              "kind": "lesson",
+              "number": 19,
+              "title": "Middleware",
+              "topic": "Structure and DI",
+              "published": false
+            },
+            {
+              "id": "m05-lifespan-events",
+              "kind": "lesson",
+              "number": 20,
+              "title": "Lifespan events",
+              "topic": "Structure and DI",
+              "published": false
+            },
+            {
+              "id": "m05-review",
+              "kind": "review",
+              "title": "Module 5 review",
+              "topic": "Check what you learned in Module 5",
+              "published": false
+            },
+            {
+              "id": "m05-interview",
+              "kind": "interview",
+              "title": "Module 5 interview questions",
+              "topic": "Interview questions on structure and di",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m06",
+          "number": 6,
+          "title": "Security",
+          "summary": "Authentication with tokens, oAuth 2 flows and permissions.",
+          "topicCount": 5,
+          "projectCount": 0,
+          "plannedLessons": 5,
+          "items": [
+            {
+              "id": "m06-overview",
+              "kind": "overview",
+              "title": "Module 6: Security",
+              "topic": "Authentication with tokens, oAuth 2 flows and permissions.",
+              "published": false
+            },
+            {
+              "id": "m06-authentication-with-tokens",
+              "kind": "lesson",
+              "number": 21,
+              "title": "Authentication with tokens",
+              "topic": "Security",
+              "published": false
+            },
+            {
+              "id": "m06-oauth-2-flows",
+              "kind": "lesson",
+              "number": 22,
+              "title": "OAuth 2 flows",
+              "topic": "Security",
+              "published": false
+            },
+            {
+              "id": "m06-permissions",
+              "kind": "lesson",
+              "number": 23,
+              "title": "Permissions",
+              "topic": "Security",
+              "published": false
+            },
+            {
+              "id": "m06-cors",
+              "kind": "lesson",
+              "number": 24,
+              "title": "CORS",
+              "topic": "Security",
+              "published": false
+            },
+            {
+              "id": "m06-rate-limiting",
+              "kind": "lesson",
+              "number": 25,
+              "title": "Rate limiting",
+              "topic": "Security",
+              "published": false
+            },
+            {
+              "id": "m06-review",
+              "kind": "review",
+              "title": "Module 6 review",
+              "topic": "Check what you learned in Module 6",
+              "published": false
+            },
+            {
+              "id": "m06-interview",
+              "kind": "interview",
+              "title": "Module 6 interview questions",
+              "topic": "Interview questions on security",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m07",
+          "number": 7,
+          "title": "Async and testing",
+          "summary": "Async versus sync, concurrency pitfalls and testing with a test client.",
+          "topicCount": 5,
+          "projectCount": 0,
+          "plannedLessons": 5,
+          "items": [
+            {
+              "id": "m07-overview",
+              "kind": "overview",
+              "title": "Module 7: Async and testing",
+              "topic": "Async versus sync, concurrency pitfalls and testing with a test client.",
+              "published": false
+            },
+            {
+              "id": "m07-async-versus-sync",
+              "kind": "lesson",
+              "number": 26,
+              "title": "Async versus sync",
+              "topic": "Async and testing",
+              "published": false
+            },
+            {
+              "id": "m07-concurrency-pitfalls",
+              "kind": "lesson",
+              "number": 27,
+              "title": "Concurrency pitfalls",
+              "topic": "Async and testing",
+              "published": false
+            },
+            {
+              "id": "m07-testing-with-a-test-client",
+              "kind": "lesson",
+              "number": 28,
+              "title": "Testing with a test client",
+              "topic": "Async and testing",
+              "published": false
+            },
+            {
+              "id": "m07-mocking-dependencies",
+              "kind": "lesson",
+              "number": 29,
+              "title": "Mocking dependencies",
+              "topic": "Async and testing",
+              "published": false
+            },
+            {
+              "id": "m07-load-testing",
+              "kind": "lesson",
+              "number": 30,
+              "title": "Load testing",
+              "topic": "Async and testing",
+              "published": false
+            },
+            {
+              "id": "m07-review",
+              "kind": "review",
+              "title": "Module 7 review",
+              "topic": "Check what you learned in Module 7",
+              "published": false
+            },
+            {
+              "id": "m07-interview",
+              "kind": "interview",
+              "title": "Module 7 interview questions",
+              "topic": "Interview questions on async and testing",
+              "published": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "advanced",
+      "name": "Level 3: Advanced",
+      "short": "Advanced",
+      "objective": "Run FastAPI in production.",
+      "completion": [
+        "Deploy and monitor",
+        "Design for performance",
+        "Integrate queues and other services"
+      ],
+      "modules": [
+        {
+          "id": "m08",
+          "number": 8,
+          "title": "Production",
+          "summary": "Uvicorn and Gunicorn, containers and observability.",
+          "topicCount": 5,
+          "projectCount": 0,
+          "plannedLessons": 5,
+          "items": [
+            {
+              "id": "m08-overview",
+              "kind": "overview",
+              "title": "Module 8: Production",
+              "topic": "Uvicorn and Gunicorn, containers and observability.",
+              "published": false
+            },
+            {
+              "id": "m08-uvicorn-and-gunicorn",
+              "kind": "lesson",
+              "number": 31,
+              "title": "Uvicorn and Gunicorn",
+              "topic": "Production",
+              "published": false
+            },
+            {
+              "id": "m08-containers",
+              "kind": "lesson",
+              "number": 32,
+              "title": "Containers",
+              "topic": "Production",
+              "published": false
+            },
+            {
+              "id": "m08-observability",
+              "kind": "lesson",
+              "number": 33,
+              "title": "Observability",
+              "topic": "Production",
+              "published": false
+            },
+            {
+              "id": "m08-caching",
+              "kind": "lesson",
+              "number": 34,
+              "title": "Caching",
+              "topic": "Production",
+              "published": false
+            },
+            {
+              "id": "m08-versioning-apis",
+              "kind": "lesson",
+              "number": 35,
+              "title": "Versioning APIs",
+              "topic": "Production",
+              "published": false
+            },
+            {
+              "id": "m08-review",
+              "kind": "review",
+              "title": "Module 8 review",
+              "topic": "Check what you learned in Module 8",
+              "published": false
+            },
+            {
+              "id": "m08-interview",
+              "kind": "interview",
+              "title": "Module 8 interview questions",
+              "topic": "Interview questions on production",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m09",
+          "number": 9,
+          "title": "Integration",
+          "summary": "Background workers and queues, webSockets and calling other services.",
+          "topicCount": 5,
+          "projectCount": 0,
+          "plannedLessons": 5,
+          "items": [
+            {
+              "id": "m09-overview",
+              "kind": "overview",
+              "title": "Module 9: Integration",
+              "topic": "Background workers and queues, webSockets and calling other services.",
+              "published": false
+            },
+            {
+              "id": "m09-background-workers-and-queues",
+              "kind": "lesson",
+              "number": 36,
+              "title": "Background workers and queues",
+              "topic": "Integration",
+              "published": false
+            },
+            {
+              "id": "m09-websockets",
+              "kind": "lesson",
+              "number": 37,
+              "title": "WebSockets",
+              "topic": "Integration",
+              "published": false
+            },
+            {
+              "id": "m09-calling-other-services",
+              "kind": "lesson",
+              "number": 38,
+              "title": "Calling other services",
+              "topic": "Integration",
+              "published": false
+            },
+            {
+              "id": "m09-streaming-responses",
+              "kind": "lesson",
+              "number": 39,
+              "title": "Streaming responses",
+              "topic": "Integration",
+              "published": false
+            },
+            {
+              "id": "m09-machine-learning-model-serving",
+              "kind": "lesson",
+              "number": 40,
+              "title": "Machine learning model serving",
+              "topic": "Integration",
+              "published": false
+            },
+            {
+              "id": "m09-review",
+              "kind": "review",
+              "title": "Module 9 review",
+              "topic": "Check what you learned in Module 9",
+              "published": false
+            },
+            {
+              "id": "m09-interview",
+              "kind": "interview",
+              "title": "Module 9 interview questions",
+              "topic": "Interview questions on integration",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m10",
+          "number": 10,
+          "title": "Advanced projects",
+          "summary": "Projects that use what this level taught, small to demanding.",
+          "topicCount": 0,
+          "projectCount": 1,
+          "plannedLessons": 0,
+          "items": [
+            {
+              "id": "m10-overview",
+              "kind": "overview",
+              "title": "Module 10: Advanced projects",
+              "topic": "Projects that use what this level taught, small to demanding.",
+              "published": false
+            },
+            {
+              "id": "m10-capstone-a-production-ready-fastapi-serv",
+              "kind": "project",
+              "number": 43,
+              "title": "Capstone: a production-ready FastAPI service with tests and CI",
+              "topic": "a production-ready FastAPI service with tests and CI",
+              "published": false
+            },
+            {
+              "id": "m10-review",
+              "kind": "review",
+              "title": "Module 10 review",
+              "topic": "Check what you learned in Module 10",
+              "published": false
+            },
+            {
+              "id": "m10-interview",
+              "kind": "interview",
+              "title": "Module 10 interview questions",
+              "topic": "Interview questions on advanced projects",
+              "published": false
+            }
+          ],
+          "projects": [
+            "Capstone: a production-ready FastAPI service with tests and CI"
+          ]
+        }
+      ]
+    }
+  ],
+  "capstone": [
+    "a production-ready FastAPI service with tests and CI"
+  ]
+}

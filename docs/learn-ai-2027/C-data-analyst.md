@@ -1,5 +1,10 @@
 # Track C: AI for Data Analysts
 
+> **Superseded by the combined course.** AI for Data Analysts (T9-02) is now a job-ready path from zero to advanced and AI, with 20 modules.
+> This earlier role-track outline was merged into it, and its nine modules (C1 to C9) are now taught in Modules 9, 11, 12, 15, 16, 17, 18 and 19 of
+> that course. The merge table is in `docs/data-analyst-2027/outline.md`. This file is kept for the thinking behind the topics.
+
+
 Prerequisites: the Common AI Foundation F01 to F08, F13, F14 and F16 (the rest of the Foundation is recommended),
 SQL Fundamentals (T1-06), and basic statistics (distributions, sampling, hypothesis testing, correlation).
 Course: a proposed Track 9 course. Tier: Standard (9 modules plus a capstone).

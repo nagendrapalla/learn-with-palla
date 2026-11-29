@@ -1,0 +1,522 @@
+{
+  "start": {
+    "id": "start",
+    "title": "Start here",
+    "items": [
+      {
+        "id": "setup",
+        "kind": "setup",
+        "number": 0,
+        "title": "Before you start: prerequisites and tools",
+        "topic": "What you need, and how the course is organised",
+        "published": false
+      }
+    ]
+  },
+  "levels": [
+    {
+      "id": "beginner",
+      "name": "Level 1: Beginner",
+      "short": "Beginner",
+      "objective": "Understand the stages of software development.",
+      "completion": [
+        "Describe the SDLC phases",
+        "Compare Waterfall, Agile and DevOps",
+        "Write requirements and user stories"
+      ],
+      "modules": [
+        {
+          "id": "m01",
+          "number": 1,
+          "title": "The life cycle",
+          "summary": "What the SDLC is, phases: plan, analyse, design, build, test, deploy, maintain and waterfall.",
+          "topicCount": 5,
+          "projectCount": 0,
+          "plannedLessons": 5,
+          "items": [
+            {
+              "id": "m01-overview",
+              "kind": "overview",
+              "title": "Module 1: The life cycle",
+              "topic": "What the SDLC is, phases: plan, analyse, design, build, test, deploy, maintain and waterfall.",
+              "published": false
+            },
+            {
+              "id": "m01-what-the-sdlc-is",
+              "kind": "lesson",
+              "number": 1,
+              "title": "What the SDLC is",
+              "topic": "The life cycle",
+              "published": false
+            },
+            {
+              "id": "m01-phases-plan-analyse-design-build-test-de",
+              "kind": "lesson",
+              "number": 2,
+              "title": "Phases: plan, analyse, design, build, test, deploy, maintain",
+              "topic": "The life cycle",
+              "published": false
+            },
+            {
+              "id": "m01-waterfall",
+              "kind": "lesson",
+              "number": 3,
+              "title": "Waterfall",
+              "topic": "The life cycle",
+              "published": false
+            },
+            {
+              "id": "m01-iterative-and-incremental-models",
+              "kind": "lesson",
+              "number": 4,
+              "title": "Iterative and incremental models",
+              "topic": "The life cycle",
+              "published": false
+            },
+            {
+              "id": "m01-v-model-and-spiral",
+              "kind": "lesson",
+              "number": 5,
+              "title": "V-model and spiral",
+              "topic": "The life cycle",
+              "published": false
+            },
+            {
+              "id": "m01-review",
+              "kind": "review",
+              "title": "Module 1 review",
+              "topic": "Check what you learned in Module 1",
+              "published": false
+            },
+            {
+              "id": "m01-interview",
+              "kind": "interview",
+              "title": "Module 1 interview questions",
+              "topic": "Interview questions on the life cycle",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m02",
+          "number": 2,
+          "title": "Requirements",
+          "summary": "Gathering requirements, user stories and acceptance criteria and prioritisation.",
+          "topicCount": 5,
+          "projectCount": 0,
+          "plannedLessons": 5,
+          "items": [
+            {
+              "id": "m02-overview",
+              "kind": "overview",
+              "title": "Module 2: Requirements",
+              "topic": "Gathering requirements, user stories and acceptance criteria and prioritisation.",
+              "published": false
+            },
+            {
+              "id": "m02-gathering-requirements",
+              "kind": "lesson",
+              "number": 6,
+              "title": "Gathering requirements",
+              "topic": "Requirements",
+              "published": false
+            },
+            {
+              "id": "m02-user-stories-and-acceptance-criteria",
+              "kind": "lesson",
+              "number": 7,
+              "title": "User stories and acceptance criteria",
+              "topic": "Requirements",
+              "published": false
+            },
+            {
+              "id": "m02-prioritisation",
+              "kind": "lesson",
+              "number": 8,
+              "title": "Prioritisation",
+              "topic": "Requirements",
+              "published": false
+            },
+            {
+              "id": "m02-non-functional-requirements",
+              "kind": "lesson",
+              "number": 9,
+              "title": "Non-functional requirements",
+              "topic": "Requirements",
+              "published": false
+            },
+            {
+              "id": "m02-requirements-traceability",
+              "kind": "lesson",
+              "number": 10,
+              "title": "Requirements traceability",
+              "topic": "Requirements",
+              "published": false
+            },
+            {
+              "id": "m02-review",
+              "kind": "review",
+              "title": "Module 2 review",
+              "topic": "Check what you learned in Module 2",
+              "published": false
+            },
+            {
+              "id": "m02-interview",
+              "kind": "interview",
+              "title": "Module 2 interview questions",
+              "topic": "Interview questions on requirements",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m03",
+          "number": 3,
+          "title": "Agile",
+          "summary": "Agile values and principles, scrum roles and events and kanban.",
+          "topicCount": 5,
+          "projectCount": 0,
+          "plannedLessons": 5,
+          "items": [
+            {
+              "id": "m03-overview",
+              "kind": "overview",
+              "title": "Module 3: Agile",
+              "topic": "Agile values and principles, scrum roles and events and kanban.",
+              "published": false
+            },
+            {
+              "id": "m03-agile-values-and-principles",
+              "kind": "lesson",
+              "number": 11,
+              "title": "Agile values and principles",
+              "topic": "Agile",
+              "published": false
+            },
+            {
+              "id": "m03-scrum-roles-and-events",
+              "kind": "lesson",
+              "number": 12,
+              "title": "Scrum roles and events",
+              "topic": "Agile",
+              "published": false
+            },
+            {
+              "id": "m03-kanban",
+              "kind": "lesson",
+              "number": 13,
+              "title": "Kanban",
+              "topic": "Agile",
+              "published": false
+            },
+            {
+              "id": "m03-estimation-and-planning",
+              "kind": "lesson",
+              "number": 14,
+              "title": "Estimation and planning",
+              "topic": "Agile",
+              "published": false
+            },
+            {
+              "id": "m03-retrospectives",
+              "kind": "lesson",
+              "number": 15,
+              "title": "Retrospectives",
+              "topic": "Agile",
+              "published": false
+            },
+            {
+              "id": "m03-review",
+              "kind": "review",
+              "title": "Module 3 review",
+              "topic": "Check what you learned in Module 3",
+              "published": false
+            },
+            {
+              "id": "m03-interview",
+              "kind": "interview",
+              "title": "Module 3 interview questions",
+              "topic": "Interview questions on agile",
+              "published": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "intermediate",
+      "name": "Level 2: Intermediate",
+      "short": "Intermediate",
+      "objective": "Run delivery well.",
+      "completion": [
+        "Plan and run sprints",
+        "Measure delivery",
+        "Combine Agile with DevOps"
+      ],
+      "modules": [
+        {
+          "id": "m04",
+          "number": 4,
+          "title": "Delivery in practice",
+          "summary": "Backlog management, definition of done and sprint planning.",
+          "topicCount": 5,
+          "projectCount": 0,
+          "plannedLessons": 5,
+          "items": [
+            {
+              "id": "m04-overview",
+              "kind": "overview",
+              "title": "Module 4: Delivery in practice",
+              "topic": "Backlog management, definition of done and sprint planning.",
+              "published": false
+            },
+            {
+              "id": "m04-backlog-management",
+              "kind": "lesson",
+              "number": 16,
+              "title": "Backlog management",
+              "topic": "Delivery in practice",
+              "published": false
+            },
+            {
+              "id": "m04-definition-of-done",
+              "kind": "lesson",
+              "number": 17,
+              "title": "Definition of done",
+              "topic": "Delivery in practice",
+              "published": false
+            },
+            {
+              "id": "m04-sprint-planning",
+              "kind": "lesson",
+              "number": 18,
+              "title": "Sprint planning",
+              "topic": "Delivery in practice",
+              "published": false
+            },
+            {
+              "id": "m04-release-planning",
+              "kind": "lesson",
+              "number": 19,
+              "title": "Release planning",
+              "topic": "Delivery in practice",
+              "published": false
+            },
+            {
+              "id": "m04-managing-change",
+              "kind": "lesson",
+              "number": 20,
+              "title": "Managing change",
+              "topic": "Delivery in practice",
+              "published": false
+            },
+            {
+              "id": "m04-review",
+              "kind": "review",
+              "title": "Module 4 review",
+              "topic": "Check what you learned in Module 4",
+              "published": false
+            },
+            {
+              "id": "m04-interview",
+              "kind": "interview",
+              "title": "Module 4 interview questions",
+              "topic": "Interview questions on delivery in practice",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m05",
+          "number": 5,
+          "title": "Quality and metrics",
+          "summary": "Testing in the life cycle, code review and velocity and flow metrics.",
+          "topicCount": 5,
+          "projectCount": 0,
+          "plannedLessons": 5,
+          "items": [
+            {
+              "id": "m05-overview",
+              "kind": "overview",
+              "title": "Module 5: Quality and metrics",
+              "topic": "Testing in the life cycle, code review and velocity and flow metrics.",
+              "published": false
+            },
+            {
+              "id": "m05-testing-in-the-life-cycle",
+              "kind": "lesson",
+              "number": 21,
+              "title": "Testing in the life cycle",
+              "topic": "Quality and metrics",
+              "published": false
+            },
+            {
+              "id": "m05-code-review",
+              "kind": "lesson",
+              "number": 22,
+              "title": "Code review",
+              "topic": "Quality and metrics",
+              "published": false
+            },
+            {
+              "id": "m05-velocity-and-flow-metrics",
+              "kind": "lesson",
+              "number": 23,
+              "title": "Velocity and flow metrics",
+              "topic": "Quality and metrics",
+              "published": false
+            },
+            {
+              "id": "m05-technical-debt",
+              "kind": "lesson",
+              "number": 24,
+              "title": "Technical debt",
+              "topic": "Quality and metrics",
+              "published": false
+            },
+            {
+              "id": "m05-risk-management",
+              "kind": "lesson",
+              "number": 25,
+              "title": "Risk management",
+              "topic": "Quality and metrics",
+              "published": false
+            },
+            {
+              "id": "m05-review",
+              "kind": "review",
+              "title": "Module 5 review",
+              "topic": "Check what you learned in Module 5",
+              "published": false
+            },
+            {
+              "id": "m05-interview",
+              "kind": "interview",
+              "title": "Module 5 interview questions",
+              "topic": "Interview questions on quality and metrics",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m06",
+          "number": 6,
+          "title": "Scaling and DevOps",
+          "summary": "Agile at scale, devOps and continuous delivery and roles in a modern team.",
+          "topicCount": 5,
+          "projectCount": 0,
+          "plannedLessons": 5,
+          "items": [
+            {
+              "id": "m06-overview",
+              "kind": "overview",
+              "title": "Module 6: Scaling and DevOps",
+              "topic": "Agile at scale, devOps and continuous delivery and roles in a modern team.",
+              "published": false
+            },
+            {
+              "id": "m06-agile-at-scale",
+              "kind": "lesson",
+              "number": 26,
+              "title": "Agile at scale",
+              "topic": "Scaling and DevOps",
+              "published": false
+            },
+            {
+              "id": "m06-devops-and-continuous-delivery",
+              "kind": "lesson",
+              "number": 27,
+              "title": "DevOps and continuous delivery",
+              "topic": "Scaling and DevOps",
+              "published": false
+            },
+            {
+              "id": "m06-roles-in-a-modern-team",
+              "kind": "lesson",
+              "number": 28,
+              "title": "Roles in a modern team",
+              "topic": "Scaling and DevOps",
+              "published": false
+            },
+            {
+              "id": "m06-tooling",
+              "kind": "lesson",
+              "number": 29,
+              "title": "Tooling",
+              "topic": "Scaling and DevOps",
+              "published": false
+            },
+            {
+              "id": "m06-choosing-a-methodology",
+              "kind": "lesson",
+              "number": 30,
+              "title": "Choosing a methodology",
+              "topic": "Scaling and DevOps",
+              "published": false
+            },
+            {
+              "id": "m06-review",
+              "kind": "review",
+              "title": "Module 6 review",
+              "topic": "Check what you learned in Module 6",
+              "published": false
+            },
+            {
+              "id": "m06-interview",
+              "kind": "interview",
+              "title": "Module 6 interview questions",
+              "topic": "Interview questions on scaling and devops",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m07",
+          "number": 7,
+          "title": "Intermediate projects",
+          "summary": "Projects that use what this level taught, small to demanding.",
+          "topicCount": 0,
+          "projectCount": 1,
+          "plannedLessons": 0,
+          "items": [
+            {
+              "id": "m07-overview",
+              "kind": "overview",
+              "title": "Module 7: Intermediate projects",
+              "topic": "Projects that use what this level taught, small to demanding.",
+              "published": false
+            },
+            {
+              "id": "m07-capstone-run-a-simulated-project-through",
+              "kind": "project",
+              "number": 31,
+              "title": "Capstone: run a simulated project through two sprints with artefacts",
+              "topic": "run a simulated project through two sprints with artefacts",
+              "published": false
+            },
+            {
+              "id": "m07-review",
+              "kind": "review",
+              "title": "Module 7 review",
+              "topic": "Check what you learned in Module 7",
+              "published": false
+            },
+            {
+              "id": "m07-interview",
+              "kind": "interview",
+              "title": "Module 7 interview questions",
+              "topic": "Interview questions on intermediate projects",
+              "published": false
+            }
+          ],
+          "projects": [
+            "Capstone: run a simulated project through two sprints with artefacts"
+          ]
+        }
+      ]
+    }
+  ],
+  "capstone": [
+    "run a simulated project through two sprints with artefacts"
+  ]
+}

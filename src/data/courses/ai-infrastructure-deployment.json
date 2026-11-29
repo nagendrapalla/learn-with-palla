@@ -1,0 +1,293 @@
+{
+  "start": {
+    "id": "start",
+    "title": "Start here",
+    "items": [
+      {
+        "id": "setup",
+        "kind": "setup",
+        "number": 0,
+        "title": "Before you start: prerequisites and tools",
+        "topic": "What you need, and how the course is organised",
+        "published": false
+      }
+    ]
+  },
+  "levels": [
+    {
+      "id": "advanced",
+      "name": "Level 1: Advanced",
+      "short": "Advanced",
+      "objective": "Deploy and scale AI workloads.",
+      "completion": [
+        "Choose between hosted and self-hosted models",
+        "Scale inference and manage capacity",
+        "Release models safely"
+      ],
+      "modules": [
+        {
+          "id": "m01",
+          "number": 1,
+          "title": "Hosting choices",
+          "summary": "Hosted APIs versus self-hosting, hardware and accelerators and latency and throughput targets.",
+          "topicCount": 5,
+          "projectCount": 0,
+          "plannedLessons": 5,
+          "items": [
+            {
+              "id": "m01-overview",
+              "kind": "overview",
+              "title": "Module 1: Hosting choices",
+              "topic": "Hosted APIs versus self-hosting, hardware and accelerators and latency and throughput targets.",
+              "published": false
+            },
+            {
+              "id": "m01-hosted-apis-versus-self-hosting",
+              "kind": "lesson",
+              "number": 1,
+              "title": "Hosted APIs versus self-hosting",
+              "topic": "Hosting choices",
+              "published": false
+            },
+            {
+              "id": "m01-hardware-and-accelerators",
+              "kind": "lesson",
+              "number": 2,
+              "title": "Hardware and accelerators",
+              "topic": "Hosting choices",
+              "published": false
+            },
+            {
+              "id": "m01-latency-and-throughput-targets",
+              "kind": "lesson",
+              "number": 3,
+              "title": "Latency and throughput targets",
+              "topic": "Hosting choices",
+              "published": false
+            },
+            {
+              "id": "m01-data-residency",
+              "kind": "lesson",
+              "number": 4,
+              "title": "Data residency",
+              "topic": "Hosting choices",
+              "published": false
+            },
+            {
+              "id": "m01-build-buy-or-host",
+              "kind": "lesson",
+              "number": 5,
+              "title": "Build, buy or host",
+              "topic": "Hosting choices",
+              "published": false
+            },
+            {
+              "id": "m01-review",
+              "kind": "review",
+              "title": "Module 1 review",
+              "topic": "Check what you learned in Module 1",
+              "published": false
+            },
+            {
+              "id": "m01-interview",
+              "kind": "interview",
+              "title": "Module 1 interview questions",
+              "topic": "Interview questions on hosting choices",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m02",
+          "number": 2,
+          "title": "Serving",
+          "summary": "Serving architectures, batching and caching and quantisation and smaller models.",
+          "topicCount": 5,
+          "projectCount": 0,
+          "plannedLessons": 5,
+          "items": [
+            {
+              "id": "m02-overview",
+              "kind": "overview",
+              "title": "Module 2: Serving",
+              "topic": "Serving architectures, batching and caching and quantisation and smaller models.",
+              "published": false
+            },
+            {
+              "id": "m02-serving-architectures",
+              "kind": "lesson",
+              "number": 6,
+              "title": "Serving architectures",
+              "topic": "Serving",
+              "published": false
+            },
+            {
+              "id": "m02-batching-and-caching",
+              "kind": "lesson",
+              "number": 7,
+              "title": "Batching and caching",
+              "topic": "Serving",
+              "published": false
+            },
+            {
+              "id": "m02-quantisation-and-smaller-models",
+              "kind": "lesson",
+              "number": 8,
+              "title": "Quantisation and smaller models",
+              "topic": "Serving",
+              "published": false
+            },
+            {
+              "id": "m02-autoscaling",
+              "kind": "lesson",
+              "number": 9,
+              "title": "Autoscaling",
+              "topic": "Serving",
+              "published": false
+            },
+            {
+              "id": "m02-gpu-scheduling",
+              "kind": "lesson",
+              "number": 10,
+              "title": "GPU scheduling",
+              "topic": "Serving",
+              "published": false
+            },
+            {
+              "id": "m02-review",
+              "kind": "review",
+              "title": "Module 2 review",
+              "topic": "Check what you learned in Module 2",
+              "published": false
+            },
+            {
+              "id": "m02-interview",
+              "kind": "interview",
+              "title": "Module 2 interview questions",
+              "topic": "Interview questions on serving",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m03",
+          "number": 3,
+          "title": "Release engineering",
+          "summary": "Model registries, canary and shadow releases and rollback.",
+          "topicCount": 5,
+          "projectCount": 0,
+          "plannedLessons": 5,
+          "items": [
+            {
+              "id": "m03-overview",
+              "kind": "overview",
+              "title": "Module 3: Release engineering",
+              "topic": "Model registries, canary and shadow releases and rollback.",
+              "published": false
+            },
+            {
+              "id": "m03-model-registries",
+              "kind": "lesson",
+              "number": 11,
+              "title": "Model registries",
+              "topic": "Release engineering",
+              "published": false
+            },
+            {
+              "id": "m03-canary-and-shadow-releases",
+              "kind": "lesson",
+              "number": 12,
+              "title": "Canary and shadow releases",
+              "topic": "Release engineering",
+              "published": false
+            },
+            {
+              "id": "m03-rollback",
+              "kind": "lesson",
+              "number": 13,
+              "title": "Rollback",
+              "topic": "Release engineering",
+              "published": false
+            },
+            {
+              "id": "m03-infrastructure-as-code",
+              "kind": "lesson",
+              "number": 14,
+              "title": "Infrastructure as code",
+              "topic": "Release engineering",
+              "published": false
+            },
+            {
+              "id": "m03-cost-tracking",
+              "kind": "lesson",
+              "number": 15,
+              "title": "Cost tracking",
+              "topic": "Release engineering",
+              "published": false
+            },
+            {
+              "id": "m03-review",
+              "kind": "review",
+              "title": "Module 3 review",
+              "topic": "Check what you learned in Module 3",
+              "published": false
+            },
+            {
+              "id": "m03-interview",
+              "kind": "interview",
+              "title": "Module 3 interview questions",
+              "topic": "Interview questions on release engineering",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m04",
+          "number": 4,
+          "title": "Advanced projects",
+          "summary": "Projects that use what this level taught, small to demanding.",
+          "topicCount": 0,
+          "projectCount": 1,
+          "plannedLessons": 0,
+          "items": [
+            {
+              "id": "m04-overview",
+              "kind": "overview",
+              "title": "Module 4: Advanced projects",
+              "topic": "Projects that use what this level taught, small to demanding.",
+              "published": false
+            },
+            {
+              "id": "m04-capstone-a-deployment-plan-with-load-tes",
+              "kind": "project",
+              "number": 16,
+              "title": "Capstone: a deployment plan with load tests and a cost model",
+              "topic": "a deployment plan with load tests and a cost model",
+              "published": false
+            },
+            {
+              "id": "m04-review",
+              "kind": "review",
+              "title": "Module 4 review",
+              "topic": "Check what you learned in Module 4",
+              "published": false
+            },
+            {
+              "id": "m04-interview",
+              "kind": "interview",
+              "title": "Module 4 interview questions",
+              "topic": "Interview questions on advanced projects",
+              "published": false
+            }
+          ],
+          "projects": [
+            "Capstone: a deployment plan with load tests and a cost model"
+          ]
+        }
+      ]
+    }
+  ],
+  "capstone": [
+    "a deployment plan with load tests and a cost model"
+  ]
+}

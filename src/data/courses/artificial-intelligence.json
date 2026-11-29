@@ -1,0 +1,450 @@
+{
+  "start": {
+    "id": "start",
+    "title": "Start here",
+    "items": [
+      {
+        "id": "setup",
+        "kind": "setup",
+        "number": 0,
+        "title": "Before you start: prerequisites and tools",
+        "topic": "What you need, and how the course is organised",
+        "published": false
+      }
+    ]
+  },
+  "levels": [
+    {
+      "id": "intermediate",
+      "name": "Level 1: Intermediate",
+      "short": "Intermediate",
+      "objective": "Learn the core techniques of classic AI.",
+      "completion": [
+        "Solve problems with search",
+        "Represent knowledge and reason with logic",
+        "Reason under uncertainty"
+      ],
+      "modules": [
+        {
+          "id": "m01",
+          "number": 1,
+          "title": "Intelligent agents and search",
+          "summary": "Agents and environments, uninformed search and heuristic search and A*.",
+          "topicCount": 5,
+          "projectCount": 0,
+          "plannedLessons": 5,
+          "items": [
+            {
+              "id": "m01-overview",
+              "kind": "overview",
+              "title": "Module 1: Intelligent agents and search",
+              "topic": "Agents and environments, uninformed search and heuristic search and A*.",
+              "published": false
+            },
+            {
+              "id": "m01-agents-and-environments",
+              "kind": "lesson",
+              "number": 1,
+              "title": "Agents and environments",
+              "topic": "Intelligent agents and search",
+              "published": false
+            },
+            {
+              "id": "m01-uninformed-search",
+              "kind": "lesson",
+              "number": 2,
+              "title": "Uninformed search",
+              "topic": "Intelligent agents and search",
+              "published": false
+            },
+            {
+              "id": "m01-heuristic-search-and-a",
+              "kind": "lesson",
+              "number": 3,
+              "title": "Heuristic search and A*",
+              "topic": "Intelligent agents and search",
+              "published": false
+            },
+            {
+              "id": "m01-adversarial-search",
+              "kind": "lesson",
+              "number": 4,
+              "title": "Adversarial search",
+              "topic": "Intelligent agents and search",
+              "published": false
+            },
+            {
+              "id": "m01-constraint-satisfaction",
+              "kind": "lesson",
+              "number": 5,
+              "title": "Constraint satisfaction",
+              "topic": "Intelligent agents and search",
+              "published": false
+            },
+            {
+              "id": "m01-review",
+              "kind": "review",
+              "title": "Module 1 review",
+              "topic": "Check what you learned in Module 1",
+              "published": false
+            },
+            {
+              "id": "m01-interview",
+              "kind": "interview",
+              "title": "Module 1 interview questions",
+              "topic": "Interview questions on intelligent agents and search",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m02",
+          "number": 2,
+          "title": "Knowledge and reasoning",
+          "summary": "Propositional and first-order logic, knowledge bases and logical inference.",
+          "topicCount": 5,
+          "projectCount": 0,
+          "plannedLessons": 5,
+          "items": [
+            {
+              "id": "m02-overview",
+              "kind": "overview",
+              "title": "Module 2: Knowledge and reasoning",
+              "topic": "Propositional and first-order logic, knowledge bases and logical inference.",
+              "published": false
+            },
+            {
+              "id": "m02-propositional-and-first-order-logic",
+              "kind": "lesson",
+              "number": 6,
+              "title": "Propositional and first-order logic",
+              "topic": "Knowledge and reasoning",
+              "published": false
+            },
+            {
+              "id": "m02-knowledge-bases",
+              "kind": "lesson",
+              "number": 7,
+              "title": "Knowledge bases",
+              "topic": "Knowledge and reasoning",
+              "published": false
+            },
+            {
+              "id": "m02-logical-inference",
+              "kind": "lesson",
+              "number": 8,
+              "title": "Logical inference",
+              "topic": "Knowledge and reasoning",
+              "published": false
+            },
+            {
+              "id": "m02-planning",
+              "kind": "lesson",
+              "number": 9,
+              "title": "Planning",
+              "topic": "Knowledge and reasoning",
+              "published": false
+            },
+            {
+              "id": "m02-rule-based-systems",
+              "kind": "lesson",
+              "number": 10,
+              "title": "Rule-based systems",
+              "topic": "Knowledge and reasoning",
+              "published": false
+            },
+            {
+              "id": "m02-review",
+              "kind": "review",
+              "title": "Module 2 review",
+              "topic": "Check what you learned in Module 2",
+              "published": false
+            },
+            {
+              "id": "m02-interview",
+              "kind": "interview",
+              "title": "Module 2 interview questions",
+              "topic": "Interview questions on knowledge and reasoning",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m03",
+          "number": 3,
+          "title": "Uncertainty",
+          "summary": "Probability and Bayesian networks, inference in Bayesian networks and hidden Markov models.",
+          "topicCount": 5,
+          "projectCount": 0,
+          "plannedLessons": 5,
+          "items": [
+            {
+              "id": "m03-overview",
+              "kind": "overview",
+              "title": "Module 3: Uncertainty",
+              "topic": "Probability and Bayesian networks, inference in Bayesian networks and hidden Markov models.",
+              "published": false
+            },
+            {
+              "id": "m03-probability-and-bayesian-networks",
+              "kind": "lesson",
+              "number": 11,
+              "title": "Probability and Bayesian networks",
+              "topic": "Uncertainty",
+              "published": false
+            },
+            {
+              "id": "m03-inference-in-bayesian-networks",
+              "kind": "lesson",
+              "number": 12,
+              "title": "Inference in Bayesian networks",
+              "topic": "Uncertainty",
+              "published": false
+            },
+            {
+              "id": "m03-hidden-markov-models",
+              "kind": "lesson",
+              "number": 13,
+              "title": "Hidden Markov models",
+              "topic": "Uncertainty",
+              "published": false
+            },
+            {
+              "id": "m03-decision-making",
+              "kind": "lesson",
+              "number": 14,
+              "title": "Decision making",
+              "topic": "Uncertainty",
+              "published": false
+            },
+            {
+              "id": "m03-markov-decision-processes",
+              "kind": "lesson",
+              "number": 15,
+              "title": "Markov decision processes",
+              "topic": "Uncertainty",
+              "published": false
+            },
+            {
+              "id": "m03-review",
+              "kind": "review",
+              "title": "Module 3 review",
+              "topic": "Check what you learned in Module 3",
+              "published": false
+            },
+            {
+              "id": "m03-interview",
+              "kind": "interview",
+              "title": "Module 3 interview questions",
+              "topic": "Interview questions on uncertainty",
+              "published": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "advanced",
+      "name": "Level 2: Advanced",
+      "short": "Advanced",
+      "objective": "Use computational intelligence methods.",
+      "completion": [
+        "Apply evolutionary algorithms",
+        "Use fuzzy systems and swarm methods",
+        "Compare classic and learned approaches"
+      ],
+      "modules": [
+        {
+          "id": "m04",
+          "number": 4,
+          "title": "Computational intelligence",
+          "summary": "Genetic algorithms, evolution strategies and swarm intelligence.",
+          "topicCount": 5,
+          "projectCount": 0,
+          "plannedLessons": 5,
+          "items": [
+            {
+              "id": "m04-overview",
+              "kind": "overview",
+              "title": "Module 4: Computational intelligence",
+              "topic": "Genetic algorithms, evolution strategies and swarm intelligence.",
+              "published": false
+            },
+            {
+              "id": "m04-genetic-algorithms",
+              "kind": "lesson",
+              "number": 16,
+              "title": "Genetic algorithms",
+              "topic": "Computational intelligence",
+              "published": false
+            },
+            {
+              "id": "m04-evolution-strategies",
+              "kind": "lesson",
+              "number": 17,
+              "title": "Evolution strategies",
+              "topic": "Computational intelligence",
+              "published": false
+            },
+            {
+              "id": "m04-swarm-intelligence",
+              "kind": "lesson",
+              "number": 18,
+              "title": "Swarm intelligence",
+              "topic": "Computational intelligence",
+              "published": false
+            },
+            {
+              "id": "m04-fuzzy-logic-and-systems",
+              "kind": "lesson",
+              "number": 19,
+              "title": "Fuzzy logic and systems",
+              "topic": "Computational intelligence",
+              "published": false
+            },
+            {
+              "id": "m04-hybrid-methods",
+              "kind": "lesson",
+              "number": 20,
+              "title": "Hybrid methods",
+              "topic": "Computational intelligence",
+              "published": false
+            },
+            {
+              "id": "m04-review",
+              "kind": "review",
+              "title": "Module 4 review",
+              "topic": "Check what you learned in Module 4",
+              "published": false
+            },
+            {
+              "id": "m04-interview",
+              "kind": "interview",
+              "title": "Module 4 interview questions",
+              "topic": "Interview questions on computational intelligence",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m05",
+          "number": 5,
+          "title": "AI in practice",
+          "summary": "Game-playing agents, planning in robotics and combining search and learning.",
+          "topicCount": 5,
+          "projectCount": 0,
+          "plannedLessons": 5,
+          "items": [
+            {
+              "id": "m05-overview",
+              "kind": "overview",
+              "title": "Module 5: AI in practice",
+              "topic": "Game-playing agents, planning in robotics and combining search and learning.",
+              "published": false
+            },
+            {
+              "id": "m05-game-playing-agents",
+              "kind": "lesson",
+              "number": 21,
+              "title": "Game-playing agents",
+              "topic": "AI in practice",
+              "published": false
+            },
+            {
+              "id": "m05-planning-in-robotics",
+              "kind": "lesson",
+              "number": 22,
+              "title": "Planning in robotics",
+              "topic": "AI in practice",
+              "published": false
+            },
+            {
+              "id": "m05-combining-search-and-learning",
+              "kind": "lesson",
+              "number": 23,
+              "title": "Combining search and learning",
+              "topic": "AI in practice",
+              "published": false
+            },
+            {
+              "id": "m05-evaluating-ai-systems",
+              "kind": "lesson",
+              "number": 24,
+              "title": "Evaluating AI systems",
+              "topic": "AI in practice",
+              "published": false
+            },
+            {
+              "id": "m05-ethics-and-safety",
+              "kind": "lesson",
+              "number": 25,
+              "title": "Ethics and safety",
+              "topic": "AI in practice",
+              "published": false
+            },
+            {
+              "id": "m05-review",
+              "kind": "review",
+              "title": "Module 5 review",
+              "topic": "Check what you learned in Module 5",
+              "published": false
+            },
+            {
+              "id": "m05-interview",
+              "kind": "interview",
+              "title": "Module 5 interview questions",
+              "topic": "Interview questions on ai in practice",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m06",
+          "number": 6,
+          "title": "Advanced projects",
+          "summary": "Projects that use what this level taught, small to demanding.",
+          "topicCount": 0,
+          "projectCount": 1,
+          "plannedLessons": 0,
+          "items": [
+            {
+              "id": "m06-overview",
+              "kind": "overview",
+              "title": "Module 6: Advanced projects",
+              "topic": "Projects that use what this level taught, small to demanding.",
+              "published": false
+            },
+            {
+              "id": "m06-capstone-build-and-compare-three-ai-agen",
+              "kind": "project",
+              "number": 26,
+              "title": "Capstone: build and compare three AI agents for one game",
+              "topic": "build and compare three AI agents for one game",
+              "published": false
+            },
+            {
+              "id": "m06-review",
+              "kind": "review",
+              "title": "Module 6 review",
+              "topic": "Check what you learned in Module 6",
+              "published": false
+            },
+            {
+              "id": "m06-interview",
+              "kind": "interview",
+              "title": "Module 6 interview questions",
+              "topic": "Interview questions on advanced projects",
+              "published": false
+            }
+          ],
+          "projects": [
+            "Capstone: build and compare three AI agents for one game"
+          ]
+        }
+      ]
+    }
+  ],
+  "capstone": [
+    "build and compare three AI agents for one game"
+  ]
+}

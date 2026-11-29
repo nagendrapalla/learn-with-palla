@@ -1,0 +1,522 @@
+{
+  "start": {
+    "id": "start",
+    "title": "Start here",
+    "items": [
+      {
+        "id": "setup",
+        "kind": "setup",
+        "number": 0,
+        "title": "Before you start: prerequisites and tools",
+        "topic": "What you need, and how the course is organised",
+        "published": false
+      }
+    ]
+  },
+  "levels": [
+    {
+      "id": "intermediate",
+      "name": "Level 1: Intermediate",
+      "short": "Intermediate",
+      "objective": "Bring security into architectural decisions.",
+      "completion": [
+        "Threat-model a system",
+        "Place trust boundaries and controls",
+        "Design identity and access"
+      ],
+      "modules": [
+        {
+          "id": "m01",
+          "number": 1,
+          "title": "Security as a quality attribute",
+          "summary": "Confidentiality, integrity and availability, security requirements and security tactics.",
+          "topicCount": 5,
+          "projectCount": 0,
+          "plannedLessons": 5,
+          "items": [
+            {
+              "id": "m01-overview",
+              "kind": "overview",
+              "title": "Module 1: Security as a quality attribute",
+              "topic": "Confidentiality, integrity and availability, security requirements and security tactics.",
+              "published": false
+            },
+            {
+              "id": "m01-confidentiality-integrity-and-availabili",
+              "kind": "lesson",
+              "number": 1,
+              "title": "Confidentiality, integrity and availability",
+              "topic": "Security as a quality attribute",
+              "published": false
+            },
+            {
+              "id": "m01-security-requirements",
+              "kind": "lesson",
+              "number": 2,
+              "title": "Security requirements",
+              "topic": "Security as a quality attribute",
+              "published": false
+            },
+            {
+              "id": "m01-security-tactics",
+              "kind": "lesson",
+              "number": 3,
+              "title": "Security tactics",
+              "topic": "Security as a quality attribute",
+              "published": false
+            },
+            {
+              "id": "m01-defence-in-depth",
+              "kind": "lesson",
+              "number": 4,
+              "title": "Defence in depth",
+              "topic": "Security as a quality attribute",
+              "published": false
+            },
+            {
+              "id": "m01-secure-by-design",
+              "kind": "lesson",
+              "number": 5,
+              "title": "Secure by design",
+              "topic": "Security as a quality attribute",
+              "published": false
+            },
+            {
+              "id": "m01-review",
+              "kind": "review",
+              "title": "Module 1 review",
+              "topic": "Check what you learned in Module 1",
+              "published": false
+            },
+            {
+              "id": "m01-interview",
+              "kind": "interview",
+              "title": "Module 1 interview questions",
+              "topic": "Interview questions on security as a quality attribute",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m02",
+          "number": 2,
+          "title": "Threat modelling",
+          "summary": "Assets and attackers, sTRIDE and data-flow diagrams and attack trees.",
+          "topicCount": 5,
+          "projectCount": 0,
+          "plannedLessons": 5,
+          "items": [
+            {
+              "id": "m02-overview",
+              "kind": "overview",
+              "title": "Module 2: Threat modelling",
+              "topic": "Assets and attackers, sTRIDE and data-flow diagrams and attack trees.",
+              "published": false
+            },
+            {
+              "id": "m02-assets-and-attackers",
+              "kind": "lesson",
+              "number": 6,
+              "title": "Assets and attackers",
+              "topic": "Threat modelling",
+              "published": false
+            },
+            {
+              "id": "m02-stride-and-data-flow-diagrams",
+              "kind": "lesson",
+              "number": 7,
+              "title": "STRIDE and data-flow diagrams",
+              "topic": "Threat modelling",
+              "published": false
+            },
+            {
+              "id": "m02-attack-trees",
+              "kind": "lesson",
+              "number": 8,
+              "title": "Attack trees",
+              "topic": "Threat modelling",
+              "published": false
+            },
+            {
+              "id": "m02-prioritising-threats",
+              "kind": "lesson",
+              "number": 9,
+              "title": "Prioritising threats",
+              "topic": "Threat modelling",
+              "published": false
+            },
+            {
+              "id": "m02-turning-threats-into-requirements",
+              "kind": "lesson",
+              "number": 10,
+              "title": "Turning threats into requirements",
+              "topic": "Threat modelling",
+              "published": false
+            },
+            {
+              "id": "m02-review",
+              "kind": "review",
+              "title": "Module 2 review",
+              "topic": "Check what you learned in Module 2",
+              "published": false
+            },
+            {
+              "id": "m02-interview",
+              "kind": "interview",
+              "title": "Module 2 interview questions",
+              "topic": "Interview questions on threat modelling",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m03",
+          "number": 3,
+          "title": "Identity and access",
+          "summary": "Authentication and authorisation, oAuth and OpenID Connect and service identity.",
+          "topicCount": 5,
+          "projectCount": 0,
+          "plannedLessons": 5,
+          "items": [
+            {
+              "id": "m03-overview",
+              "kind": "overview",
+              "title": "Module 3: Identity and access",
+              "topic": "Authentication and authorisation, oAuth and OpenID Connect and service identity.",
+              "published": false
+            },
+            {
+              "id": "m03-authentication-and-authorisation",
+              "kind": "lesson",
+              "number": 11,
+              "title": "Authentication and authorisation",
+              "topic": "Identity and access",
+              "published": false
+            },
+            {
+              "id": "m03-oauth-and-openid-connect",
+              "kind": "lesson",
+              "number": 12,
+              "title": "OAuth and OpenID Connect",
+              "topic": "Identity and access",
+              "published": false
+            },
+            {
+              "id": "m03-service-identity",
+              "kind": "lesson",
+              "number": 13,
+              "title": "Service identity",
+              "topic": "Identity and access",
+              "published": false
+            },
+            {
+              "id": "m03-least-privilege",
+              "kind": "lesson",
+              "number": 14,
+              "title": "Least privilege",
+              "topic": "Identity and access",
+              "published": false
+            },
+            {
+              "id": "m03-secrets-management",
+              "kind": "lesson",
+              "number": 15,
+              "title": "Secrets management",
+              "topic": "Identity and access",
+              "published": false
+            },
+            {
+              "id": "m03-review",
+              "kind": "review",
+              "title": "Module 3 review",
+              "topic": "Check what you learned in Module 3",
+              "published": false
+            },
+            {
+              "id": "m03-interview",
+              "kind": "interview",
+              "title": "Module 3 interview questions",
+              "topic": "Interview questions on identity and access",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m04",
+          "number": 4,
+          "title": "Data protection",
+          "summary": "Encryption at rest and in transit, key management and data classification.",
+          "topicCount": 5,
+          "projectCount": 0,
+          "plannedLessons": 5,
+          "items": [
+            {
+              "id": "m04-overview",
+              "kind": "overview",
+              "title": "Module 4: Data protection",
+              "topic": "Encryption at rest and in transit, key management and data classification.",
+              "published": false
+            },
+            {
+              "id": "m04-encryption-at-rest-and-in-transit",
+              "kind": "lesson",
+              "number": 16,
+              "title": "Encryption at rest and in transit",
+              "topic": "Data protection",
+              "published": false
+            },
+            {
+              "id": "m04-key-management",
+              "kind": "lesson",
+              "number": 17,
+              "title": "Key management",
+              "topic": "Data protection",
+              "published": false
+            },
+            {
+              "id": "m04-data-classification",
+              "kind": "lesson",
+              "number": 18,
+              "title": "Data classification",
+              "topic": "Data protection",
+              "published": false
+            },
+            {
+              "id": "m04-privacy-by-design",
+              "kind": "lesson",
+              "number": 19,
+              "title": "Privacy by design",
+              "topic": "Data protection",
+              "published": false
+            },
+            {
+              "id": "m04-retention-and-deletion",
+              "kind": "lesson",
+              "number": 20,
+              "title": "Retention and deletion",
+              "topic": "Data protection",
+              "published": false
+            },
+            {
+              "id": "m04-review",
+              "kind": "review",
+              "title": "Module 4 review",
+              "topic": "Check what you learned in Module 4",
+              "published": false
+            },
+            {
+              "id": "m04-interview",
+              "kind": "interview",
+              "title": "Module 4 interview questions",
+              "topic": "Interview questions on data protection",
+              "published": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "advanced",
+      "name": "Level 2: Advanced",
+      "short": "Advanced",
+      "objective": "Secure distributed systems and meet compliance.",
+      "completion": [
+        "Secure service-to-service traffic",
+        "Plan for incidents and audit",
+        "Meet common compliance needs"
+      ],
+      "modules": [
+        {
+          "id": "m05",
+          "number": 5,
+          "title": "Securing distributed systems",
+          "summary": "Zero trust, aPI gateways and mTLS and supply-chain security.",
+          "topicCount": 5,
+          "projectCount": 0,
+          "plannedLessons": 5,
+          "items": [
+            {
+              "id": "m05-overview",
+              "kind": "overview",
+              "title": "Module 5: Securing distributed systems",
+              "topic": "Zero trust, aPI gateways and mTLS and supply-chain security.",
+              "published": false
+            },
+            {
+              "id": "m05-zero-trust",
+              "kind": "lesson",
+              "number": 21,
+              "title": "Zero trust",
+              "topic": "Securing distributed systems",
+              "published": false
+            },
+            {
+              "id": "m05-api-gateways-and-mtls",
+              "kind": "lesson",
+              "number": 22,
+              "title": "API gateways and mTLS",
+              "topic": "Securing distributed systems",
+              "published": false
+            },
+            {
+              "id": "m05-supply-chain-security",
+              "kind": "lesson",
+              "number": 23,
+              "title": "Supply-chain security",
+              "topic": "Securing distributed systems",
+              "published": false
+            },
+            {
+              "id": "m05-container-and-cloud-security",
+              "kind": "lesson",
+              "number": 24,
+              "title": "Container and cloud security",
+              "topic": "Securing distributed systems",
+              "published": false
+            },
+            {
+              "id": "m05-network-segmentation",
+              "kind": "lesson",
+              "number": 25,
+              "title": "Network segmentation",
+              "topic": "Securing distributed systems",
+              "published": false
+            },
+            {
+              "id": "m05-review",
+              "kind": "review",
+              "title": "Module 5 review",
+              "topic": "Check what you learned in Module 5",
+              "published": false
+            },
+            {
+              "id": "m05-interview",
+              "kind": "interview",
+              "title": "Module 5 interview questions",
+              "topic": "Interview questions on securing distributed systems",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m06",
+          "number": 6,
+          "title": "Operations and compliance",
+          "summary": "Logging and detection, incident response and compliance frameworks.",
+          "topicCount": 5,
+          "projectCount": 0,
+          "plannedLessons": 5,
+          "items": [
+            {
+              "id": "m06-overview",
+              "kind": "overview",
+              "title": "Module 6: Operations and compliance",
+              "topic": "Logging and detection, incident response and compliance frameworks.",
+              "published": false
+            },
+            {
+              "id": "m06-logging-and-detection",
+              "kind": "lesson",
+              "number": 26,
+              "title": "Logging and detection",
+              "topic": "Operations and compliance",
+              "published": false
+            },
+            {
+              "id": "m06-incident-response",
+              "kind": "lesson",
+              "number": 27,
+              "title": "Incident response",
+              "topic": "Operations and compliance",
+              "published": false
+            },
+            {
+              "id": "m06-compliance-frameworks",
+              "kind": "lesson",
+              "number": 28,
+              "title": "Compliance frameworks",
+              "topic": "Operations and compliance",
+              "published": false
+            },
+            {
+              "id": "m06-audit-evidence",
+              "kind": "lesson",
+              "number": 29,
+              "title": "Audit evidence",
+              "topic": "Operations and compliance",
+              "published": false
+            },
+            {
+              "id": "m06-security-reviews-in-delivery",
+              "kind": "lesson",
+              "number": 30,
+              "title": "Security reviews in delivery",
+              "topic": "Operations and compliance",
+              "published": false
+            },
+            {
+              "id": "m06-review",
+              "kind": "review",
+              "title": "Module 6 review",
+              "topic": "Check what you learned in Module 6",
+              "published": false
+            },
+            {
+              "id": "m06-interview",
+              "kind": "interview",
+              "title": "Module 6 interview questions",
+              "topic": "Interview questions on operations and compliance",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m07",
+          "number": 7,
+          "title": "Advanced projects",
+          "summary": "Projects that use what this level taught, small to demanding.",
+          "topicCount": 0,
+          "projectCount": 1,
+          "plannedLessons": 0,
+          "items": [
+            {
+              "id": "m07-overview",
+              "kind": "overview",
+              "title": "Module 7: Advanced projects",
+              "topic": "Projects that use what this level taught, small to demanding.",
+              "published": false
+            },
+            {
+              "id": "m07-capstone-a-threat-model-and-security-arc",
+              "kind": "project",
+              "number": 31,
+              "title": "Capstone: a threat model and security architecture for a sample system",
+              "topic": "a threat model and security architecture for a sample system",
+              "published": false
+            },
+            {
+              "id": "m07-review",
+              "kind": "review",
+              "title": "Module 7 review",
+              "topic": "Check what you learned in Module 7",
+              "published": false
+            },
+            {
+              "id": "m07-interview",
+              "kind": "interview",
+              "title": "Module 7 interview questions",
+              "topic": "Interview questions on advanced projects",
+              "published": false
+            }
+          ],
+          "projects": [
+            "Capstone: a threat model and security architecture for a sample system"
+          ]
+        }
+      ]
+    }
+  ],
+  "capstone": [
+    "a threat model and security architecture for a sample system"
+  ]
+}

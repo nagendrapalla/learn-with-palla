@@ -1,0 +1,522 @@
+{
+  "start": {
+    "id": "start",
+    "title": "Start here",
+    "items": [
+      {
+        "id": "setup",
+        "kind": "setup",
+        "number": 0,
+        "title": "Before you start: prerequisites and tools",
+        "topic": "What you need, and how the course is organised",
+        "published": false
+      }
+    ]
+  },
+  "levels": [
+    {
+      "id": "intermediate",
+      "name": "Level 1: Intermediate",
+      "short": "Intermediate",
+      "objective": "Learn the main patterns and when each fits.",
+      "completion": [
+        "Describe the structure of each pattern",
+        "Match a pattern to quality goals",
+        "Spot a pattern's weak points"
+      ],
+      "modules": [
+        {
+          "id": "m01",
+          "number": 1,
+          "title": "Pattern basics",
+          "summary": "What an architecture pattern is, patterns versus styles and tactics and choosing by quality attributes.",
+          "topicCount": 5,
+          "projectCount": 0,
+          "plannedLessons": 5,
+          "items": [
+            {
+              "id": "m01-overview",
+              "kind": "overview",
+              "title": "Module 1: Pattern basics",
+              "topic": "What an architecture pattern is, patterns versus styles and tactics and choosing by quality attributes.",
+              "published": false
+            },
+            {
+              "id": "m01-what-an-architecture-pattern-is",
+              "kind": "lesson",
+              "number": 1,
+              "title": "What an architecture pattern is",
+              "topic": "Pattern basics",
+              "published": false
+            },
+            {
+              "id": "m01-patterns-versus-styles-and-tactics",
+              "kind": "lesson",
+              "number": 2,
+              "title": "Patterns versus styles and tactics",
+              "topic": "Pattern basics",
+              "published": false
+            },
+            {
+              "id": "m01-choosing-by-quality-attributes",
+              "kind": "lesson",
+              "number": 3,
+              "title": "Choosing by quality attributes",
+              "topic": "Pattern basics",
+              "published": false
+            },
+            {
+              "id": "m01-pattern-trade-offs",
+              "kind": "lesson",
+              "number": 4,
+              "title": "Pattern trade-offs",
+              "topic": "Pattern basics",
+              "published": false
+            },
+            {
+              "id": "m01-combining-patterns",
+              "kind": "lesson",
+              "number": 5,
+              "title": "Combining patterns",
+              "topic": "Pattern basics",
+              "published": false
+            },
+            {
+              "id": "m01-review",
+              "kind": "review",
+              "title": "Module 1 review",
+              "topic": "Check what you learned in Module 1",
+              "published": false
+            },
+            {
+              "id": "m01-interview",
+              "kind": "interview",
+              "title": "Module 1 interview questions",
+              "topic": "Interview questions on pattern basics",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m02",
+          "number": 2,
+          "title": "Structural patterns",
+          "summary": "Layered architecture, hexagonal (ports and adapters) and clean and onion architecture.",
+          "topicCount": 5,
+          "projectCount": 0,
+          "plannedLessons": 5,
+          "items": [
+            {
+              "id": "m02-overview",
+              "kind": "overview",
+              "title": "Module 2: Structural patterns",
+              "topic": "Layered architecture, hexagonal (ports and adapters) and clean and onion architecture.",
+              "published": false
+            },
+            {
+              "id": "m02-layered-architecture",
+              "kind": "lesson",
+              "number": 6,
+              "title": "Layered architecture",
+              "topic": "Structural patterns",
+              "published": false
+            },
+            {
+              "id": "m02-hexagonal-ports-and-adapters",
+              "kind": "lesson",
+              "number": 7,
+              "title": "Hexagonal (ports and adapters)",
+              "topic": "Structural patterns",
+              "published": false
+            },
+            {
+              "id": "m02-clean-and-onion-architecture",
+              "kind": "lesson",
+              "number": 8,
+              "title": "Clean and onion architecture",
+              "topic": "Structural patterns",
+              "published": false
+            },
+            {
+              "id": "m02-microkernel",
+              "kind": "lesson",
+              "number": 9,
+              "title": "Microkernel",
+              "topic": "Structural patterns",
+              "published": false
+            },
+            {
+              "id": "m02-modular-monolith",
+              "kind": "lesson",
+              "number": 10,
+              "title": "Modular monolith",
+              "topic": "Structural patterns",
+              "published": false
+            },
+            {
+              "id": "m02-review",
+              "kind": "review",
+              "title": "Module 2 review",
+              "topic": "Check what you learned in Module 2",
+              "published": false
+            },
+            {
+              "id": "m02-interview",
+              "kind": "interview",
+              "title": "Module 2 interview questions",
+              "topic": "Interview questions on structural patterns",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m03",
+          "number": 3,
+          "title": "Flow patterns",
+          "summary": "Pipes and filters, event-driven architecture and publish and subscribe.",
+          "topicCount": 5,
+          "projectCount": 0,
+          "plannedLessons": 5,
+          "items": [
+            {
+              "id": "m03-overview",
+              "kind": "overview",
+              "title": "Module 3: Flow patterns",
+              "topic": "Pipes and filters, event-driven architecture and publish and subscribe.",
+              "published": false
+            },
+            {
+              "id": "m03-pipes-and-filters",
+              "kind": "lesson",
+              "number": 11,
+              "title": "Pipes and filters",
+              "topic": "Flow patterns",
+              "published": false
+            },
+            {
+              "id": "m03-event-driven-architecture",
+              "kind": "lesson",
+              "number": 12,
+              "title": "Event-driven architecture",
+              "topic": "Flow patterns",
+              "published": false
+            },
+            {
+              "id": "m03-publish-and-subscribe",
+              "kind": "lesson",
+              "number": 13,
+              "title": "Publish and subscribe",
+              "topic": "Flow patterns",
+              "published": false
+            },
+            {
+              "id": "m03-broker-pattern",
+              "kind": "lesson",
+              "number": 14,
+              "title": "Broker pattern",
+              "topic": "Flow patterns",
+              "published": false
+            },
+            {
+              "id": "m03-space-based-architecture",
+              "kind": "lesson",
+              "number": 15,
+              "title": "Space-based architecture",
+              "topic": "Flow patterns",
+              "published": false
+            },
+            {
+              "id": "m03-review",
+              "kind": "review",
+              "title": "Module 3 review",
+              "topic": "Check what you learned in Module 3",
+              "published": false
+            },
+            {
+              "id": "m03-interview",
+              "kind": "interview",
+              "title": "Module 3 interview questions",
+              "topic": "Interview questions on flow patterns",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m04",
+          "number": 4,
+          "title": "Distributed patterns",
+          "summary": "Client-server and peer-to-peer, service-oriented architecture and microservices.",
+          "topicCount": 5,
+          "projectCount": 0,
+          "plannedLessons": 5,
+          "items": [
+            {
+              "id": "m04-overview",
+              "kind": "overview",
+              "title": "Module 4: Distributed patterns",
+              "topic": "Client-server and peer-to-peer, service-oriented architecture and microservices.",
+              "published": false
+            },
+            {
+              "id": "m04-client-server-and-peer-to-peer",
+              "kind": "lesson",
+              "number": 16,
+              "title": "Client-server and peer-to-peer",
+              "topic": "Distributed patterns",
+              "published": false
+            },
+            {
+              "id": "m04-service-oriented-architecture",
+              "kind": "lesson",
+              "number": 17,
+              "title": "Service-oriented architecture",
+              "topic": "Distributed patterns",
+              "published": false
+            },
+            {
+              "id": "m04-microservices",
+              "kind": "lesson",
+              "number": 18,
+              "title": "Microservices",
+              "topic": "Distributed patterns",
+              "published": false
+            },
+            {
+              "id": "m04-serverless",
+              "kind": "lesson",
+              "number": 19,
+              "title": "Serverless",
+              "topic": "Distributed patterns",
+              "published": false
+            },
+            {
+              "id": "m04-choreography-and-orchestration",
+              "kind": "lesson",
+              "number": 20,
+              "title": "Choreography and orchestration",
+              "topic": "Distributed patterns",
+              "published": false
+            },
+            {
+              "id": "m04-review",
+              "kind": "review",
+              "title": "Module 4 review",
+              "topic": "Check what you learned in Module 4",
+              "published": false
+            },
+            {
+              "id": "m04-interview",
+              "kind": "interview",
+              "title": "Module 4 interview questions",
+              "topic": "Interview questions on distributed patterns",
+              "published": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "advanced",
+      "name": "Level 2: Advanced",
+      "short": "Advanced",
+      "objective": "Apply patterns to real systems and evolve them.",
+      "completion": [
+        "Migrate between patterns",
+        "Review a system's pattern fit",
+        "Document a pattern choice"
+      ],
+      "modules": [
+        {
+          "id": "m05",
+          "number": 5,
+          "title": "Evolving architecture",
+          "summary": "Strangler fig, branch by abstraction and modularising a monolith.",
+          "topicCount": 5,
+          "projectCount": 0,
+          "plannedLessons": 5,
+          "items": [
+            {
+              "id": "m05-overview",
+              "kind": "overview",
+              "title": "Module 5: Evolving architecture",
+              "topic": "Strangler fig, branch by abstraction and modularising a monolith.",
+              "published": false
+            },
+            {
+              "id": "m05-strangler-fig",
+              "kind": "lesson",
+              "number": 21,
+              "title": "Strangler fig",
+              "topic": "Evolving architecture",
+              "published": false
+            },
+            {
+              "id": "m05-branch-by-abstraction",
+              "kind": "lesson",
+              "number": 22,
+              "title": "Branch by abstraction",
+              "topic": "Evolving architecture",
+              "published": false
+            },
+            {
+              "id": "m05-modularising-a-monolith",
+              "kind": "lesson",
+              "number": 23,
+              "title": "Modularising a monolith",
+              "topic": "Evolving architecture",
+              "published": false
+            },
+            {
+              "id": "m05-anti-patterns",
+              "kind": "lesson",
+              "number": 24,
+              "title": "Anti-patterns",
+              "topic": "Evolving architecture",
+              "published": false
+            },
+            {
+              "id": "m05-technical-debt",
+              "kind": "lesson",
+              "number": 25,
+              "title": "Technical debt",
+              "topic": "Evolving architecture",
+              "published": false
+            },
+            {
+              "id": "m05-review",
+              "kind": "review",
+              "title": "Module 5 review",
+              "topic": "Check what you learned in Module 5",
+              "published": false
+            },
+            {
+              "id": "m05-interview",
+              "kind": "interview",
+              "title": "Module 5 interview questions",
+              "topic": "Interview questions on evolving architecture",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m06",
+          "number": 6,
+          "title": "Case studies",
+          "summary": "E-commerce, banking and streaming platform.",
+          "topicCount": 5,
+          "projectCount": 0,
+          "plannedLessons": 5,
+          "items": [
+            {
+              "id": "m06-overview",
+              "kind": "overview",
+              "title": "Module 6: Case studies",
+              "topic": "E-commerce, banking and streaming platform.",
+              "published": false
+            },
+            {
+              "id": "m06-e-commerce",
+              "kind": "lesson",
+              "number": 26,
+              "title": "E-commerce",
+              "topic": "Case studies",
+              "published": false
+            },
+            {
+              "id": "m06-banking",
+              "kind": "lesson",
+              "number": 27,
+              "title": "Banking",
+              "topic": "Case studies",
+              "published": false
+            },
+            {
+              "id": "m06-streaming-platform",
+              "kind": "lesson",
+              "number": 28,
+              "title": "Streaming platform",
+              "topic": "Case studies",
+              "published": false
+            },
+            {
+              "id": "m06-iot-platform",
+              "kind": "lesson",
+              "number": 29,
+              "title": "IoT platform",
+              "topic": "Case studies",
+              "published": false
+            },
+            {
+              "id": "m06-lessons-learned",
+              "kind": "lesson",
+              "number": 30,
+              "title": "Lessons learned",
+              "topic": "Case studies",
+              "published": false
+            },
+            {
+              "id": "m06-review",
+              "kind": "review",
+              "title": "Module 6 review",
+              "topic": "Check what you learned in Module 6",
+              "published": false
+            },
+            {
+              "id": "m06-interview",
+              "kind": "interview",
+              "title": "Module 6 interview questions",
+              "topic": "Interview questions on case studies",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m07",
+          "number": 7,
+          "title": "Advanced projects",
+          "summary": "Projects that use what this level taught, small to demanding.",
+          "topicCount": 0,
+          "projectCount": 1,
+          "plannedLessons": 0,
+          "items": [
+            {
+              "id": "m07-overview",
+              "kind": "overview",
+              "title": "Module 7: Advanced projects",
+              "topic": "Projects that use what this level taught, small to demanding.",
+              "published": false
+            },
+            {
+              "id": "m07-capstone-choose-and-justify-patterns-for",
+              "kind": "project",
+              "number": 31,
+              "title": "Capstone: choose and justify patterns for three case briefs",
+              "topic": "choose and justify patterns for three case briefs",
+              "published": false
+            },
+            {
+              "id": "m07-review",
+              "kind": "review",
+              "title": "Module 7 review",
+              "topic": "Check what you learned in Module 7",
+              "published": false
+            },
+            {
+              "id": "m07-interview",
+              "kind": "interview",
+              "title": "Module 7 interview questions",
+              "topic": "Interview questions on advanced projects",
+              "published": false
+            }
+          ],
+          "projects": [
+            "Capstone: choose and justify patterns for three case briefs"
+          ]
+        }
+      ]
+    }
+  ],
+  "capstone": [
+    "choose and justify patterns for three case briefs"
+  ]
+}

@@ -1,0 +1,293 @@
+{
+  "start": {
+    "id": "start",
+    "title": "Start here",
+    "items": [
+      {
+        "id": "setup",
+        "kind": "setup",
+        "number": 0,
+        "title": "Before you start: prerequisites and tools",
+        "topic": "What you need, and how the course is organised",
+        "published": false
+      }
+    ]
+  },
+  "levels": [
+    {
+      "id": "intermediate",
+      "name": "Level 1: Intermediate",
+      "short": "Intermediate",
+      "objective": "Run AI projects through a repeatable lifecycle.",
+      "completion": [
+        "Describe each stage of the lifecycle",
+        "Define evaluation and release gates",
+        "Set up monitoring and a feedback loop"
+      ],
+      "modules": [
+        {
+          "id": "m01",
+          "number": 1,
+          "title": "The lifecycle",
+          "summary": "Why AI needs its own lifecycle, discovery and feasibility and data and prototyping.",
+          "topicCount": 5,
+          "projectCount": 0,
+          "plannedLessons": 5,
+          "items": [
+            {
+              "id": "m01-overview",
+              "kind": "overview",
+              "title": "Module 1: The lifecycle",
+              "topic": "Why AI needs its own lifecycle, discovery and feasibility and data and prototyping.",
+              "published": false
+            },
+            {
+              "id": "m01-why-ai-needs-its-own-lifecycle",
+              "kind": "lesson",
+              "number": 1,
+              "title": "Why AI needs its own lifecycle",
+              "topic": "The lifecycle",
+              "published": false
+            },
+            {
+              "id": "m01-discovery-and-feasibility",
+              "kind": "lesson",
+              "number": 2,
+              "title": "Discovery and feasibility",
+              "topic": "The lifecycle",
+              "published": false
+            },
+            {
+              "id": "m01-data-and-prototyping",
+              "kind": "lesson",
+              "number": 3,
+              "title": "Data and prototyping",
+              "topic": "The lifecycle",
+              "published": false
+            },
+            {
+              "id": "m01-evaluation-design",
+              "kind": "lesson",
+              "number": 4,
+              "title": "Evaluation design",
+              "topic": "The lifecycle",
+              "published": false
+            },
+            {
+              "id": "m01-roles-and-handoffs",
+              "kind": "lesson",
+              "number": 5,
+              "title": "Roles and handoffs",
+              "topic": "The lifecycle",
+              "published": false
+            },
+            {
+              "id": "m01-review",
+              "kind": "review",
+              "title": "Module 1 review",
+              "topic": "Check what you learned in Module 1",
+              "published": false
+            },
+            {
+              "id": "m01-interview",
+              "kind": "interview",
+              "title": "Module 1 interview questions",
+              "topic": "Interview questions on the lifecycle",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m02",
+          "number": 2,
+          "title": "Build and release",
+          "summary": "Development workflow, evaluation in CI and staged release.",
+          "topicCount": 5,
+          "projectCount": 0,
+          "plannedLessons": 5,
+          "items": [
+            {
+              "id": "m02-overview",
+              "kind": "overview",
+              "title": "Module 2: Build and release",
+              "topic": "Development workflow, evaluation in CI and staged release.",
+              "published": false
+            },
+            {
+              "id": "m02-development-workflow",
+              "kind": "lesson",
+              "number": 6,
+              "title": "Development workflow",
+              "topic": "Build and release",
+              "published": false
+            },
+            {
+              "id": "m02-evaluation-in-ci",
+              "kind": "lesson",
+              "number": 7,
+              "title": "Evaluation in CI",
+              "topic": "Build and release",
+              "published": false
+            },
+            {
+              "id": "m02-staged-release",
+              "kind": "lesson",
+              "number": 8,
+              "title": "Staged release",
+              "topic": "Build and release",
+              "published": false
+            },
+            {
+              "id": "m02-governance-checkpoints",
+              "kind": "lesson",
+              "number": 9,
+              "title": "Governance checkpoints",
+              "topic": "Build and release",
+              "published": false
+            },
+            {
+              "id": "m02-documentation",
+              "kind": "lesson",
+              "number": 10,
+              "title": "Documentation",
+              "topic": "Build and release",
+              "published": false
+            },
+            {
+              "id": "m02-review",
+              "kind": "review",
+              "title": "Module 2 review",
+              "topic": "Check what you learned in Module 2",
+              "published": false
+            },
+            {
+              "id": "m02-interview",
+              "kind": "interview",
+              "title": "Module 2 interview questions",
+              "topic": "Interview questions on build and release",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m03",
+          "number": 3,
+          "title": "Operate and improve",
+          "summary": "Monitoring quality and drift, feedback and labelling and incident handling.",
+          "topicCount": 5,
+          "projectCount": 0,
+          "plannedLessons": 5,
+          "items": [
+            {
+              "id": "m03-overview",
+              "kind": "overview",
+              "title": "Module 3: Operate and improve",
+              "topic": "Monitoring quality and drift, feedback and labelling and incident handling.",
+              "published": false
+            },
+            {
+              "id": "m03-monitoring-quality-and-drift",
+              "kind": "lesson",
+              "number": 11,
+              "title": "Monitoring quality and drift",
+              "topic": "Operate and improve",
+              "published": false
+            },
+            {
+              "id": "m03-feedback-and-labelling",
+              "kind": "lesson",
+              "number": 12,
+              "title": "Feedback and labelling",
+              "topic": "Operate and improve",
+              "published": false
+            },
+            {
+              "id": "m03-incident-handling",
+              "kind": "lesson",
+              "number": 13,
+              "title": "Incident handling",
+              "topic": "Operate and improve",
+              "published": false
+            },
+            {
+              "id": "m03-retraining-and-updates",
+              "kind": "lesson",
+              "number": 14,
+              "title": "Retraining and updates",
+              "topic": "Operate and improve",
+              "published": false
+            },
+            {
+              "id": "m03-retirement",
+              "kind": "lesson",
+              "number": 15,
+              "title": "Retirement",
+              "topic": "Operate and improve",
+              "published": false
+            },
+            {
+              "id": "m03-review",
+              "kind": "review",
+              "title": "Module 3 review",
+              "topic": "Check what you learned in Module 3",
+              "published": false
+            },
+            {
+              "id": "m03-interview",
+              "kind": "interview",
+              "title": "Module 3 interview questions",
+              "topic": "Interview questions on operate and improve",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m04",
+          "number": 4,
+          "title": "Intermediate projects",
+          "summary": "Projects that use what this level taught, small to demanding.",
+          "topicCount": 0,
+          "projectCount": 1,
+          "plannedLessons": 0,
+          "items": [
+            {
+              "id": "m04-overview",
+              "kind": "overview",
+              "title": "Module 4: Intermediate projects",
+              "topic": "Projects that use what this level taught, small to demanding.",
+              "published": false
+            },
+            {
+              "id": "m04-capstone-a-lifecycle-plan-for-an-ai-prod",
+              "kind": "project",
+              "number": 16,
+              "title": "Capstone: a lifecycle plan for an AI product with gates and metrics",
+              "topic": "a lifecycle plan for an AI product with gates and metrics",
+              "published": false
+            },
+            {
+              "id": "m04-review",
+              "kind": "review",
+              "title": "Module 4 review",
+              "topic": "Check what you learned in Module 4",
+              "published": false
+            },
+            {
+              "id": "m04-interview",
+              "kind": "interview",
+              "title": "Module 4 interview questions",
+              "topic": "Interview questions on intermediate projects",
+              "published": false
+            }
+          ],
+          "projects": [
+            "Capstone: a lifecycle plan for an AI product with gates and metrics"
+          ]
+        }
+      ]
+    }
+  ],
+  "capstone": [
+    "a lifecycle plan for an AI product with gates and metrics"
+  ]
+}

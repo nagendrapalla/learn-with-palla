@@ -1,0 +1,594 @@
+{
+  "start": {
+    "id": "start",
+    "title": "Start here",
+    "items": [
+      {
+        "id": "setup",
+        "kind": "setup",
+        "number": 0,
+        "title": "Before you start: prerequisites and tools",
+        "topic": "What you need, and how the course is organised",
+        "published": false
+      }
+    ]
+  },
+  "levels": [
+    {
+      "id": "intermediate",
+      "name": "Level 1: Intermediate",
+      "short": "Intermediate",
+      "objective": "Learn the creational, structural and behavioural patterns.",
+      "completion": [
+        "Recognise the problem each pattern solves",
+        "Implement the common patterns",
+        "Avoid over-using patterns"
+      ],
+      "modules": [
+        {
+          "id": "m01",
+          "number": 1,
+          "title": "Why patterns",
+          "summary": "Patterns as shared vocabulary, pattern structure and patterns and principles.",
+          "topicCount": 5,
+          "projectCount": 0,
+          "plannedLessons": 5,
+          "items": [
+            {
+              "id": "m01-overview",
+              "kind": "overview",
+              "title": "Module 1: Why patterns",
+              "topic": "Patterns as shared vocabulary, pattern structure and patterns and principles.",
+              "published": false
+            },
+            {
+              "id": "m01-patterns-as-shared-vocabulary",
+              "kind": "lesson",
+              "number": 1,
+              "title": "Patterns as shared vocabulary",
+              "topic": "Why patterns",
+              "published": false
+            },
+            {
+              "id": "m01-pattern-structure",
+              "kind": "lesson",
+              "number": 2,
+              "title": "Pattern structure",
+              "topic": "Why patterns",
+              "published": false
+            },
+            {
+              "id": "m01-patterns-and-principles",
+              "kind": "lesson",
+              "number": 3,
+              "title": "Patterns and principles",
+              "topic": "Why patterns",
+              "published": false
+            },
+            {
+              "id": "m01-anti-patterns",
+              "kind": "lesson",
+              "number": 4,
+              "title": "Anti-patterns",
+              "topic": "Why patterns",
+              "published": false
+            },
+            {
+              "id": "m01-patterns-in-modern-languages",
+              "kind": "lesson",
+              "number": 5,
+              "title": "Patterns in modern languages",
+              "topic": "Why patterns",
+              "published": false
+            },
+            {
+              "id": "m01-review",
+              "kind": "review",
+              "title": "Module 1 review",
+              "topic": "Check what you learned in Module 1",
+              "published": false
+            },
+            {
+              "id": "m01-interview",
+              "kind": "interview",
+              "title": "Module 1 interview questions",
+              "topic": "Interview questions on why patterns",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m02",
+          "number": 2,
+          "title": "Creational patterns",
+          "summary": "Singleton and its problems, factory Method and abstract Factory.",
+          "topicCount": 5,
+          "projectCount": 0,
+          "plannedLessons": 5,
+          "items": [
+            {
+              "id": "m02-overview",
+              "kind": "overview",
+              "title": "Module 2: Creational patterns",
+              "topic": "Singleton and its problems, factory Method and abstract Factory.",
+              "published": false
+            },
+            {
+              "id": "m02-singleton-and-its-problems",
+              "kind": "lesson",
+              "number": 6,
+              "title": "Singleton and its problems",
+              "topic": "Creational patterns",
+              "published": false
+            },
+            {
+              "id": "m02-factory-method",
+              "kind": "lesson",
+              "number": 7,
+              "title": "Factory Method",
+              "topic": "Creational patterns",
+              "published": false
+            },
+            {
+              "id": "m02-abstract-factory",
+              "kind": "lesson",
+              "number": 8,
+              "title": "Abstract Factory",
+              "topic": "Creational patterns",
+              "published": false
+            },
+            {
+              "id": "m02-builder",
+              "kind": "lesson",
+              "number": 9,
+              "title": "Builder",
+              "topic": "Creational patterns",
+              "published": false
+            },
+            {
+              "id": "m02-prototype",
+              "kind": "lesson",
+              "number": 10,
+              "title": "Prototype",
+              "topic": "Creational patterns",
+              "published": false
+            },
+            {
+              "id": "m02-review",
+              "kind": "review",
+              "title": "Module 2 review",
+              "topic": "Check what you learned in Module 2",
+              "published": false
+            },
+            {
+              "id": "m02-interview",
+              "kind": "interview",
+              "title": "Module 2 interview questions",
+              "topic": "Interview questions on creational patterns",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m03",
+          "number": 3,
+          "title": "Structural patterns",
+          "summary": "Adapter, decorator and facade.",
+          "topicCount": 5,
+          "projectCount": 0,
+          "plannedLessons": 5,
+          "items": [
+            {
+              "id": "m03-overview",
+              "kind": "overview",
+              "title": "Module 3: Structural patterns",
+              "topic": "Adapter, decorator and facade.",
+              "published": false
+            },
+            {
+              "id": "m03-adapter",
+              "kind": "lesson",
+              "number": 11,
+              "title": "Adapter",
+              "topic": "Structural patterns",
+              "published": false
+            },
+            {
+              "id": "m03-decorator",
+              "kind": "lesson",
+              "number": 12,
+              "title": "Decorator",
+              "topic": "Structural patterns",
+              "published": false
+            },
+            {
+              "id": "m03-facade",
+              "kind": "lesson",
+              "number": 13,
+              "title": "Facade",
+              "topic": "Structural patterns",
+              "published": false
+            },
+            {
+              "id": "m03-proxy",
+              "kind": "lesson",
+              "number": 14,
+              "title": "Proxy",
+              "topic": "Structural patterns",
+              "published": false
+            },
+            {
+              "id": "m03-composite",
+              "kind": "lesson",
+              "number": 15,
+              "title": "Composite",
+              "topic": "Structural patterns",
+              "published": false
+            },
+            {
+              "id": "m03-review",
+              "kind": "review",
+              "title": "Module 3 review",
+              "topic": "Check what you learned in Module 3",
+              "published": false
+            },
+            {
+              "id": "m03-interview",
+              "kind": "interview",
+              "title": "Module 3 interview questions",
+              "topic": "Interview questions on structural patterns",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m04",
+          "number": 4,
+          "title": "Behavioural patterns",
+          "summary": "Strategy, observer and command.",
+          "topicCount": 5,
+          "projectCount": 0,
+          "plannedLessons": 5,
+          "items": [
+            {
+              "id": "m04-overview",
+              "kind": "overview",
+              "title": "Module 4: Behavioural patterns",
+              "topic": "Strategy, observer and command.",
+              "published": false
+            },
+            {
+              "id": "m04-strategy",
+              "kind": "lesson",
+              "number": 16,
+              "title": "Strategy",
+              "topic": "Behavioural patterns",
+              "published": false
+            },
+            {
+              "id": "m04-observer",
+              "kind": "lesson",
+              "number": 17,
+              "title": "Observer",
+              "topic": "Behavioural patterns",
+              "published": false
+            },
+            {
+              "id": "m04-command",
+              "kind": "lesson",
+              "number": 18,
+              "title": "Command",
+              "topic": "Behavioural patterns",
+              "published": false
+            },
+            {
+              "id": "m04-state",
+              "kind": "lesson",
+              "number": 19,
+              "title": "State",
+              "topic": "Behavioural patterns",
+              "published": false
+            },
+            {
+              "id": "m04-template-method",
+              "kind": "lesson",
+              "number": 20,
+              "title": "Template Method",
+              "topic": "Behavioural patterns",
+              "published": false
+            },
+            {
+              "id": "m04-review",
+              "kind": "review",
+              "title": "Module 4 review",
+              "topic": "Check what you learned in Module 4",
+              "published": false
+            },
+            {
+              "id": "m04-interview",
+              "kind": "interview",
+              "title": "Module 4 interview questions",
+              "topic": "Interview questions on behavioural patterns",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m05",
+          "number": 5,
+          "title": "More behavioural patterns",
+          "summary": "Iterator, chain of Responsibility and mediator.",
+          "topicCount": 5,
+          "projectCount": 0,
+          "plannedLessons": 5,
+          "items": [
+            {
+              "id": "m05-overview",
+              "kind": "overview",
+              "title": "Module 5: More behavioural patterns",
+              "topic": "Iterator, chain of Responsibility and mediator.",
+              "published": false
+            },
+            {
+              "id": "m05-iterator",
+              "kind": "lesson",
+              "number": 21,
+              "title": "Iterator",
+              "topic": "More behavioural patterns",
+              "published": false
+            },
+            {
+              "id": "m05-chain-of-responsibility",
+              "kind": "lesson",
+              "number": 22,
+              "title": "Chain of Responsibility",
+              "topic": "More behavioural patterns",
+              "published": false
+            },
+            {
+              "id": "m05-mediator",
+              "kind": "lesson",
+              "number": 23,
+              "title": "Mediator",
+              "topic": "More behavioural patterns",
+              "published": false
+            },
+            {
+              "id": "m05-visitor",
+              "kind": "lesson",
+              "number": 24,
+              "title": "Visitor",
+              "topic": "More behavioural patterns",
+              "published": false
+            },
+            {
+              "id": "m05-memento",
+              "kind": "lesson",
+              "number": 25,
+              "title": "Memento",
+              "topic": "More behavioural patterns",
+              "published": false
+            },
+            {
+              "id": "m05-review",
+              "kind": "review",
+              "title": "Module 5 review",
+              "topic": "Check what you learned in Module 5",
+              "published": false
+            },
+            {
+              "id": "m05-interview",
+              "kind": "interview",
+              "title": "Module 5 interview questions",
+              "topic": "Interview questions on more behavioural patterns",
+              "published": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "advanced",
+      "name": "Level 2: Advanced",
+      "short": "Advanced",
+      "objective": "Apply patterns in real code and architecture.",
+      "completion": [
+        "Refactor code towards a pattern",
+        "Combine patterns in one design",
+        "Choose simpler solutions when a pattern is too much"
+      ],
+      "modules": [
+        {
+          "id": "m06",
+          "number": 6,
+          "title": "Patterns in practice",
+          "summary": "Refactoring to patterns, patterns in frameworks and dependency injection.",
+          "topicCount": 5,
+          "projectCount": 0,
+          "plannedLessons": 5,
+          "items": [
+            {
+              "id": "m06-overview",
+              "kind": "overview",
+              "title": "Module 6: Patterns in practice",
+              "topic": "Refactoring to patterns, patterns in frameworks and dependency injection.",
+              "published": false
+            },
+            {
+              "id": "m06-refactoring-to-patterns",
+              "kind": "lesson",
+              "number": 26,
+              "title": "Refactoring to patterns",
+              "topic": "Patterns in practice",
+              "published": false
+            },
+            {
+              "id": "m06-patterns-in-frameworks",
+              "kind": "lesson",
+              "number": 27,
+              "title": "Patterns in frameworks",
+              "topic": "Patterns in practice",
+              "published": false
+            },
+            {
+              "id": "m06-dependency-injection",
+              "kind": "lesson",
+              "number": 28,
+              "title": "Dependency injection",
+              "topic": "Patterns in practice",
+              "published": false
+            },
+            {
+              "id": "m06-functional-alternatives",
+              "kind": "lesson",
+              "number": 29,
+              "title": "Functional alternatives",
+              "topic": "Patterns in practice",
+              "published": false
+            },
+            {
+              "id": "m06-testing-pattern-based-code",
+              "kind": "lesson",
+              "number": 30,
+              "title": "Testing pattern-based code",
+              "topic": "Patterns in practice",
+              "published": false
+            },
+            {
+              "id": "m06-review",
+              "kind": "review",
+              "title": "Module 6 review",
+              "topic": "Check what you learned in Module 6",
+              "published": false
+            },
+            {
+              "id": "m06-interview",
+              "kind": "interview",
+              "title": "Module 6 interview questions",
+              "topic": "Interview questions on patterns in practice",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m07",
+          "number": 7,
+          "title": "Architectural patterns overview",
+          "summary": "Layered and hexagonal, pipes and filters and event-driven.",
+          "topicCount": 5,
+          "projectCount": 0,
+          "plannedLessons": 5,
+          "items": [
+            {
+              "id": "m07-overview",
+              "kind": "overview",
+              "title": "Module 7: Architectural patterns overview",
+              "topic": "Layered and hexagonal, pipes and filters and event-driven.",
+              "published": false
+            },
+            {
+              "id": "m07-layered-and-hexagonal",
+              "kind": "lesson",
+              "number": 31,
+              "title": "Layered and hexagonal",
+              "topic": "Architectural patterns overview",
+              "published": false
+            },
+            {
+              "id": "m07-pipes-and-filters",
+              "kind": "lesson",
+              "number": 32,
+              "title": "Pipes and filters",
+              "topic": "Architectural patterns overview",
+              "published": false
+            },
+            {
+              "id": "m07-event-driven",
+              "kind": "lesson",
+              "number": 33,
+              "title": "Event-driven",
+              "topic": "Architectural patterns overview",
+              "published": false
+            },
+            {
+              "id": "m07-cqrs-idea",
+              "kind": "lesson",
+              "number": 34,
+              "title": "CQRS (idea)",
+              "topic": "Architectural patterns overview",
+              "published": false
+            },
+            {
+              "id": "m07-choosing-between-patterns",
+              "kind": "lesson",
+              "number": 35,
+              "title": "Choosing between patterns",
+              "topic": "Architectural patterns overview",
+              "published": false
+            },
+            {
+              "id": "m07-review",
+              "kind": "review",
+              "title": "Module 7 review",
+              "topic": "Check what you learned in Module 7",
+              "published": false
+            },
+            {
+              "id": "m07-interview",
+              "kind": "interview",
+              "title": "Module 7 interview questions",
+              "topic": "Interview questions on architectural patterns overview",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m08",
+          "number": 8,
+          "title": "Advanced projects",
+          "summary": "Projects that use what this level taught, small to demanding.",
+          "topicCount": 0,
+          "projectCount": 1,
+          "plannedLessons": 0,
+          "items": [
+            {
+              "id": "m08-overview",
+              "kind": "overview",
+              "title": "Module 8: Advanced projects",
+              "topic": "Projects that use what this level taught, small to demanding.",
+              "published": false
+            },
+            {
+              "id": "m08-capstone-refactor-a-legacy-module-using",
+              "kind": "project",
+              "number": 36,
+              "title": "Capstone: refactor a legacy module using three patterns, with before and after tests",
+              "topic": "refactor a legacy module using three patterns, with before and after tests",
+              "published": false
+            },
+            {
+              "id": "m08-review",
+              "kind": "review",
+              "title": "Module 8 review",
+              "topic": "Check what you learned in Module 8",
+              "published": false
+            },
+            {
+              "id": "m08-interview",
+              "kind": "interview",
+              "title": "Module 8 interview questions",
+              "topic": "Interview questions on advanced projects",
+              "published": false
+            }
+          ],
+          "projects": [
+            "Capstone: refactor a legacy module using three patterns, with before and after tests"
+          ]
+        }
+      ]
+    }
+  ],
+  "capstone": [
+    "refactor a legacy module using three patterns, with before and after tests"
+  ]
+}
