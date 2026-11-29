@@ -905,36 +905,9 @@ a.tile:hover .tile-status:not(.is-done) { color: var(--accent); }
 }
 
 /* ---------- Landing page: how you learn ---------- */
-.lp-learn-grid { display: grid; grid-template-columns: minmax(0, 0.95fr) minmax(0, 1.05fr); gap: clamp(28px, 6vw, 88px); align-items: center; }
-.lp-learn-intro { display: grid; justify-items: start; gap: 8px; }
-.lp-learn-intro h2 { font-size: clamp(1.9rem, 3.8vw, 3rem); font-weight: 800; line-height: 1.08; letter-spacing: -0.03em; }
-.lp-learn-intro > p { max-width: 50ch; margin-top: 6px; color: var(--muted); font-size: 1.04rem; }
-.lp-donut { --size: clamp(150px, 22vw, 200px); display: grid; place-items: center; width: var(--size); height: var(--size); margin-top: 18px; border-radius: 50%; background: conic-gradient(var(--amber) 0 80%, var(--navy) 80% 100%); }
-.lp-donut > div { display: grid; place-content: center; width: 68%; height: 68%; border-radius: 50%; background: var(--bg-soft); text-align: center; }
-.lp-donut b { font: 800 clamp(1.8rem, 3.4vw, 2.5rem)/1 var(--font-display); }
-.lp-donut span { color: var(--muted); font-size: 0.82rem; }
-.lp-keys { display: grid; gap: 6px; margin: 10px 0 0; padding: 0; list-style: none; color: var(--muted); font-size: 0.9rem; }
-.lp-keys li { display: flex; align-items: center; gap: 10px; }
-.lp-keys i, .lp-lesson-steps i { display: inline-block; flex: none; width: 14px; height: 14px; border-radius: 4px; }
 .is-practice { background: var(--amber); }
 .is-theory { background: var(--navy); }
 :root[data-theme="dark"] .is-theory { background: #6B7C93; }
-.lp-lesson { padding: clamp(20px, 3vw, 32px); border: 1px solid var(--line); border-radius: 20px; background: var(--surface); box-shadow: var(--shadow-md); }
-.lp-lesson-title { margin: 0 0 14px; color: var(--muted); font: 500 0.74rem var(--font-mono); letter-spacing: 0.1em; text-transform: uppercase; }
-.lp-lessonbar { display: flex; gap: 4px; height: 44px; margin-bottom: 22px; }
-.lp-lessonbar span { display: grid; place-items: center; flex-basis: 0; min-width: 0; border-radius: 8px; font: 700 0.84rem var(--font-mono); }
-.lp-lessonbar .is-practice { color: var(--navy); }
-.lp-lessonbar .is-theory { color: #FFFFFF; }
-.lp-lesson-steps { display: grid; gap: 0; margin: 0; padding: 0; list-style: none; }
-.lp-lesson-steps li { display: flex; gap: 14px; padding: 14px 0; border-top: 1px solid var(--line); }
-.lp-lesson-steps li:first-child { border-top: 0; padding-top: 0; }
-.lp-lesson-steps i { margin-top: 6px; }
-.lp-lesson-steps b { font: 700 1.05rem var(--font-display); }
-.lp-lesson-steps small { margin-left: 6px; color: var(--muted); font: 500 0.72rem var(--font-mono); letter-spacing: 0.06em; text-transform: uppercase; }
-.lp-lesson-steps p { margin-top: 2px; color: var(--muted); font-size: 0.94rem; }
-@media (max-width: 960px) {
-  .lp-learn-grid { grid-template-columns: minmax(0, 1fr); }
-}
 :root[data-theme="dark"] .lp-projects li:nth-child(even) { border-top-color: #6B7C93; }
 
 /* The strip under the numbers: tools and skills, instead of an empty band. */
@@ -1004,3 +977,37 @@ a.tile:hover .tile-status:not(.is-done) { color: var(--accent); }
 .lp-tools-section .lp-tools ul { gap: 15px 12px; }
 .lp-tools-section .lp-tools p { margin-bottom: 20px; }
 .lp-tools-section .lp-tools { gap: 24px 48px; }
+
+/* How you learn: the hour as one bar, then a card for each step. */
+.lp-hour { max-width: 980px; margin: 36px auto 0; }
+.lp-hour-labels { display: flex; gap: 6px; margin-bottom: 8px; }
+.lp-hour-labels span { min-width: 0; padding-bottom: 6px; border-bottom: 3px solid; font: 700 0.8rem var(--font-mono); letter-spacing: 0.08em; text-align: center; text-transform: uppercase; white-space: nowrap; }
+.lp-hour-labels .is-theory { border-color: var(--navy); color: var(--ink); background: none; overflow: hidden; text-overflow: ellipsis; }
+.lp-hour-labels .is-practice { border-color: var(--amber); color: #B45309; background: none; }
+.lp-hour-bar { display: flex; gap: 6px; height: 54px; }
+.lp-hour-bar span { display: grid; place-items: center; flex-basis: 0; min-width: 0; border-radius: 10px; font: 800 1.05rem var(--font-display); }
+.lp-hour-bar span small { margin-left: 3px; font: 600 0.62rem var(--font-mono); letter-spacing: 0.04em; text-transform: uppercase; }
+.lp-hour-bar { }
+.lp-hour-bar span { grid-auto-flow: column; align-items: baseline; justify-content: center; align-content: center; }
+.lp-hour-bar .is-theory { background: var(--navy); color: #FFFFFF; }
+.lp-hour-bar .is-practice { background: var(--amber); color: var(--navy); }
+
+.lp-steps { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 16px; margin: 32px 0 0; padding: 0; list-style: none; }
+.lp-steps li { display: grid; align-content: start; gap: 6px; padding: 20px 18px 22px; border: 1px solid var(--line); border-top: 5px solid var(--navy); border-radius: 16px; background: var(--surface); box-shadow: 0 8px 22px rgba(1, 18, 41, 0.07); }
+.lp-steps li.is-practice { border-top-color: var(--amber); }
+.lp-step-icon { display: grid; place-items: center; width: 44px; height: 44px; margin-bottom: 6px; border-radius: 12px; background: var(--navy); color: var(--amber); }
+.lp-steps li.is-practice .lp-step-icon { background: var(--amber); color: var(--navy); }
+.lp-step-icon svg { width: 22px; height: 22px; }
+.lp-step-meta { color: var(--muted); font: 500 0.68rem var(--font-mono); letter-spacing: 0.06em; text-transform: uppercase; }
+.lp-steps b { font: 800 1.15rem/1.2 var(--font-display); letter-spacing: -0.01em; }
+.lp-steps p { color: var(--muted); font-size: 0.92rem; line-height: 1.5; }
+.lp-learn-foot { display: flex; align-items: center; justify-content: center; gap: 10px; margin-top: 30px; color: var(--ink); font-weight: 600; }
+.lp-learn-foot svg { width: 20px; height: 20px; padding: 3px; border-radius: 50%; background: var(--amber); color: var(--navy); stroke-width: 2.6; }
+:root[data-theme="dark"] .lp-hour-labels .is-theory { border-color: #6B7C93; }
+:root[data-theme="dark"] .lp-hour-bar .is-theory { background: #1E3350; }
+@media (max-width: 1100px) { .lp-steps { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+@media (max-width: 760px) {
+  .lp-steps { grid-template-columns: minmax(0, 1fr); }
+  .lp-hour-labels span { font-size: 0.66rem; letter-spacing: 0.04em; }
+  .lp-hour-bar span small { display: none; }
+}

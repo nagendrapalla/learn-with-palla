@@ -7,11 +7,11 @@ import { useSeo } from "../lib/useSeo.js";
 
 // The rhythm of a one-hour lesson (docs/data-analyst-2027/README.md, section 3). Ten minutes of reading, fifty of doing.
 const lessonSteps = [
-  ["Understand", 5, "theory", "One idea, one picture, and why an analyst needs it."],
-  ["See it", 5, "theory", "One worked example on a business dataset."],
-  ["Do it", 25, "practice", "Guided exercises on the same dataset."],
-  ["Check with AI", 10, "practice", "Ask an AI assistant to review your own solution, then decide what to keep."],
-  ["Challenge", 15, "practice", "An independent task with checks you can run yourself."],
+  ["Understand", 5, "theory", "book", "One idea, one picture, and why an analyst needs it."],
+  ["See it", 5, "theory", "play", "One worked example on a business dataset."],
+  ["Do it", 25, "practice", "device", "Guided exercises on the same dataset."],
+  ["Check with AI", 10, "practice", "spark", "Ask an AI assistant to review your own solution, then decide what to keep."],
+  ["Challenge", 15, "practice", "target", "An independent task with checks you can run yourself."],
 ];
 const lessonMinutes = lessonSteps.reduce((sum, step) => sum + step[1], 0);
 
@@ -175,43 +175,38 @@ export default function Home() {
         </div>
       </section>
 
-      <section className="lp-section lp-soft" aria-labelledby="learn-heading">
-        <div className="container lp-learn-grid">
-          <div className="lp-learn-intro">
+      <section className="lp-section lp-soft lp-learn" aria-labelledby="learn-heading">
+        <div className="container">
+          <div className="lp-numbers-head">
             <span className="kicker">How you learn</span>
-            <h2 id="learn-heading">80% doing, <em>20% reading.</em></h2>
-            <p>
-              Every lesson follows the same one-hour rhythm: a few minutes of explanation, then the rest of the time you
-              work on real data. Each module ends in a project you keep.
-            </p>
-            <div className="lp-donut" role="img" aria-label="Eighty percent practice, twenty percent theory">
-              <div><b>80%</b><span>practice</span></div>
-            </div>
-            <ul className="lp-keys" aria-hidden="true">
-              <li><i className="is-practice" /> Practice: writing, running, checking</li>
-              <li><i className="is-theory" /> Theory: short and to the point</li>
-            </ul>
+            <h2 id="learn-heading">80% doing, <em>20% reading</em></h2>
+            <p>Every lesson follows the same one-hour rhythm: a few minutes of explanation, then the rest of the time you work on real data.</p>
           </div>
 
-          <div className="lp-lesson">
-            <p className="lp-lesson-title">A one-hour lesson</p>
-            <div className="lp-lessonbar" aria-hidden="true">
+          <div className="lp-hour" aria-hidden="true">
+            <div className="lp-hour-labels">
+              <span className="is-theory" style={{ flexGrow: 10 }}>20% theory</span>
+              <span className="is-practice" style={{ flexGrow: 50 }}>80% practice</span>
+            </div>
+            <div className="lp-hour-bar">
               {lessonSteps.map(([name, minutes, kind]) => (
-                <span className={kind === "practice" ? "is-practice" : "is-theory"} style={{ flexGrow: minutes }} key={name}>{minutes}</span>
+                <span className={kind === "practice" ? "is-practice" : "is-theory"} style={{ flexGrow: minutes }} key={name}>{minutes}<small>min</small></span>
               ))}
             </div>
-            <ol className="lp-lesson-steps">
-              {lessonSteps.map(([name, minutes, kind, text]) => (
-                <li key={name}>
-                  <i className={kind === "practice" ? "is-practice" : "is-theory"} aria-hidden="true" />
-                  <div>
-                    <b>{name} <small>{minutes} min · {kind}</small></b>
-                    <p>{text}</p>
-                  </div>
-                </li>
-              ))}
-            </ol>
           </div>
+
+          <ol className="lp-steps">
+            {lessonSteps.map(([name, minutes, kind, icon, text], index) => (
+              <li className={kind === "practice" ? "is-practice" : "is-theory"} key={name}>
+                <span className="lp-step-icon" aria-hidden="true"><Icon name={icon} /></span>
+                <span className="lp-step-meta">Step {index + 1} · {minutes} min · {kind}</span>
+                <b>{name}</b>
+                <p>{text}</p>
+              </li>
+            ))}
+          </ol>
+
+          <p className="lp-learn-foot"><Icon name="check" /> Every module ends in a project you keep.</p>
         </div>
       </section>
 
