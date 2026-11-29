@@ -274,6 +274,13 @@ zip packs), which any host can serve. Only these pieces are host-specific:
    headers, redirects, trailing-slash behaviour and the 404 for a list of addresses (including every
    Architecture address in `scripts/architecture-urls.json`). It runs against the current site now and against
    AWS during the move, so the same test proves both hosts behave the same.
+   **Built:** `npm run smoke -- <url>` (`scripts/smoke-test.mjs`). It checks the Architecture addresses and a
+   spread of course and lesson pages (every sitemap address with `--all`), that old addresses redirect with a 301
+   to a real page, that `/about/` redirects to `/about`, that unknown addresses return a real 404, that the
+   security headers equal `public/_headers`, the cache rules for hashed files and images, and `sitemap.xml`,
+   `robots.txt` and the favicon. Against the live site it makes 407 checks in about six seconds (2,563 with
+   `--all`) and passes. It also passes against a local copy served by `npx wrangler dev`, which applies `wrangler.jsonc`, `_headers` and `_redirects` the way Cloudflare does, so it can be run before a deploy. It also fails as it should: against a host with no rules it reported 146 problems. The
+   `Live site smoke test` workflow runs it every day and by hand, with a chosen address, for the move to AWS.
 3. **Keep addresses identical.** The domain, every URL and the canonical links stay the same after the move, so
    search rankings and the Search Console property are unaffected.
 
