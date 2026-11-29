@@ -1,0 +1,450 @@
+{
+  "start": {
+    "id": "start",
+    "title": "Start here",
+    "items": [
+      {
+        "id": "setup",
+        "kind": "setup",
+        "number": 0,
+        "title": "Before you start: prerequisites and tools",
+        "topic": "What you need, and how the course is organised",
+        "published": false
+      }
+    ]
+  },
+  "levels": [
+    {
+      "id": "intermediate",
+      "name": "Level 1: Intermediate",
+      "short": "Intermediate",
+      "objective": "Process and model text.",
+      "completion": [
+        "Clean and tokenise text",
+        "Use embeddings for similarity and classification",
+        "Build a text classifier"
+      ],
+      "modules": [
+        {
+          "id": "m01",
+          "number": 1,
+          "title": "Text processing",
+          "summary": "Tokenisation, normalisation and stop words and regular expressions.",
+          "topicCount": 5,
+          "projectCount": 0,
+          "plannedLessons": 5,
+          "items": [
+            {
+              "id": "m01-overview",
+              "kind": "overview",
+              "title": "Module 1: Text processing",
+              "topic": "Tokenisation, normalisation and stop words and regular expressions.",
+              "published": false
+            },
+            {
+              "id": "m01-tokenisation",
+              "kind": "lesson",
+              "number": 1,
+              "title": "Tokenisation",
+              "topic": "Text processing",
+              "published": false
+            },
+            {
+              "id": "m01-normalisation-and-stop-words",
+              "kind": "lesson",
+              "number": 2,
+              "title": "Normalisation and stop words",
+              "topic": "Text processing",
+              "published": false
+            },
+            {
+              "id": "m01-regular-expressions",
+              "kind": "lesson",
+              "number": 3,
+              "title": "Regular expressions",
+              "topic": "Text processing",
+              "published": false
+            },
+            {
+              "id": "m01-bag-of-words-and-tf-idf",
+              "kind": "lesson",
+              "number": 4,
+              "title": "Bag of words and TF-IDF",
+              "topic": "Text processing",
+              "published": false
+            },
+            {
+              "id": "m01-language-detection",
+              "kind": "lesson",
+              "number": 5,
+              "title": "Language detection",
+              "topic": "Text processing",
+              "published": false
+            },
+            {
+              "id": "m01-review",
+              "kind": "review",
+              "title": "Module 1 review",
+              "topic": "Check what you learned in Module 1",
+              "published": false
+            },
+            {
+              "id": "m01-interview",
+              "kind": "interview",
+              "title": "Module 1 interview questions",
+              "topic": "Interview questions on text processing",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m02",
+          "number": 2,
+          "title": "Representations",
+          "summary": "Word embeddings, sentence embeddings and similarity and search.",
+          "topicCount": 5,
+          "projectCount": 0,
+          "plannedLessons": 5,
+          "items": [
+            {
+              "id": "m02-overview",
+              "kind": "overview",
+              "title": "Module 2: Representations",
+              "topic": "Word embeddings, sentence embeddings and similarity and search.",
+              "published": false
+            },
+            {
+              "id": "m02-word-embeddings",
+              "kind": "lesson",
+              "number": 6,
+              "title": "Word embeddings",
+              "topic": "Representations",
+              "published": false
+            },
+            {
+              "id": "m02-sentence-embeddings",
+              "kind": "lesson",
+              "number": 7,
+              "title": "Sentence embeddings",
+              "topic": "Representations",
+              "published": false
+            },
+            {
+              "id": "m02-similarity-and-search",
+              "kind": "lesson",
+              "number": 8,
+              "title": "Similarity and search",
+              "topic": "Representations",
+              "published": false
+            },
+            {
+              "id": "m02-topic-models",
+              "kind": "lesson",
+              "number": 9,
+              "title": "Topic models",
+              "topic": "Representations",
+              "published": false
+            },
+            {
+              "id": "m02-evaluating-representations",
+              "kind": "lesson",
+              "number": 10,
+              "title": "Evaluating representations",
+              "topic": "Representations",
+              "published": false
+            },
+            {
+              "id": "m02-review",
+              "kind": "review",
+              "title": "Module 2 review",
+              "topic": "Check what you learned in Module 2",
+              "published": false
+            },
+            {
+              "id": "m02-interview",
+              "kind": "interview",
+              "title": "Module 2 interview questions",
+              "topic": "Interview questions on representations",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m03",
+          "number": 3,
+          "title": "Classic NLP tasks",
+          "summary": "Text classification, named entity recognition and part-of-speech tagging.",
+          "topicCount": 5,
+          "projectCount": 0,
+          "plannedLessons": 5,
+          "items": [
+            {
+              "id": "m03-overview",
+              "kind": "overview",
+              "title": "Module 3: Classic NLP tasks",
+              "topic": "Text classification, named entity recognition and part-of-speech tagging.",
+              "published": false
+            },
+            {
+              "id": "m03-text-classification",
+              "kind": "lesson",
+              "number": 11,
+              "title": "Text classification",
+              "topic": "Classic NLP tasks",
+              "published": false
+            },
+            {
+              "id": "m03-named-entity-recognition",
+              "kind": "lesson",
+              "number": 12,
+              "title": "Named entity recognition",
+              "topic": "Classic NLP tasks",
+              "published": false
+            },
+            {
+              "id": "m03-part-of-speech-tagging",
+              "kind": "lesson",
+              "number": 13,
+              "title": "Part-of-speech tagging",
+              "topic": "Classic NLP tasks",
+              "published": false
+            },
+            {
+              "id": "m03-sentiment-analysis",
+              "kind": "lesson",
+              "number": 14,
+              "title": "Sentiment analysis",
+              "topic": "Classic NLP tasks",
+              "published": false
+            },
+            {
+              "id": "m03-information-extraction",
+              "kind": "lesson",
+              "number": 15,
+              "title": "Information extraction",
+              "topic": "Classic NLP tasks",
+              "published": false
+            },
+            {
+              "id": "m03-review",
+              "kind": "review",
+              "title": "Module 3 review",
+              "topic": "Check what you learned in Module 3",
+              "published": false
+            },
+            {
+              "id": "m03-interview",
+              "kind": "interview",
+              "title": "Module 3 interview questions",
+              "topic": "Interview questions on classic nlp tasks",
+              "published": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "advanced",
+      "name": "Level 2: Advanced",
+      "short": "Advanced",
+      "objective": "Use transformer models for language tasks.",
+      "completion": [
+        "Fine-tune a pretrained model",
+        "Evaluate language models",
+        "Build an end-to-end NLP pipeline"
+      ],
+      "modules": [
+        {
+          "id": "m04",
+          "number": 4,
+          "title": "Transformers for NLP",
+          "summary": "Attention and transformers, pretraining and fine-tuning and tokenisers for subwords.",
+          "topicCount": 5,
+          "projectCount": 0,
+          "plannedLessons": 5,
+          "items": [
+            {
+              "id": "m04-overview",
+              "kind": "overview",
+              "title": "Module 4: Transformers for NLP",
+              "topic": "Attention and transformers, pretraining and fine-tuning and tokenisers for subwords.",
+              "published": false
+            },
+            {
+              "id": "m04-attention-and-transformers",
+              "kind": "lesson",
+              "number": 16,
+              "title": "Attention and transformers",
+              "topic": "Transformers for NLP",
+              "published": false
+            },
+            {
+              "id": "m04-pretraining-and-fine-tuning",
+              "kind": "lesson",
+              "number": 17,
+              "title": "Pretraining and fine-tuning",
+              "topic": "Transformers for NLP",
+              "published": false
+            },
+            {
+              "id": "m04-tokenisers-for-subwords",
+              "kind": "lesson",
+              "number": 18,
+              "title": "Tokenisers for subwords",
+              "topic": "Transformers for NLP",
+              "published": false
+            },
+            {
+              "id": "m04-question-answering",
+              "kind": "lesson",
+              "number": 19,
+              "title": "Question answering",
+              "topic": "Transformers for NLP",
+              "published": false
+            },
+            {
+              "id": "m04-summarisation-and-translation",
+              "kind": "lesson",
+              "number": 20,
+              "title": "Summarisation and translation",
+              "topic": "Transformers for NLP",
+              "published": false
+            },
+            {
+              "id": "m04-review",
+              "kind": "review",
+              "title": "Module 4 review",
+              "topic": "Check what you learned in Module 4",
+              "published": false
+            },
+            {
+              "id": "m04-interview",
+              "kind": "interview",
+              "title": "Module 4 interview questions",
+              "topic": "Interview questions on transformers for nlp",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m05",
+          "number": 5,
+          "title": "NLP in practice",
+          "summary": "Evaluation metrics, data labelling and multilingual NLP.",
+          "topicCount": 5,
+          "projectCount": 0,
+          "plannedLessons": 5,
+          "items": [
+            {
+              "id": "m05-overview",
+              "kind": "overview",
+              "title": "Module 5: NLP in practice",
+              "topic": "Evaluation metrics, data labelling and multilingual NLP.",
+              "published": false
+            },
+            {
+              "id": "m05-evaluation-metrics",
+              "kind": "lesson",
+              "number": 21,
+              "title": "Evaluation metrics",
+              "topic": "NLP in practice",
+              "published": false
+            },
+            {
+              "id": "m05-data-labelling",
+              "kind": "lesson",
+              "number": 22,
+              "title": "Data labelling",
+              "topic": "NLP in practice",
+              "published": false
+            },
+            {
+              "id": "m05-multilingual-nlp",
+              "kind": "lesson",
+              "number": 23,
+              "title": "Multilingual NLP",
+              "topic": "NLP in practice",
+              "published": false
+            },
+            {
+              "id": "m05-bias-in-language-models",
+              "kind": "lesson",
+              "number": 24,
+              "title": "Bias in language models",
+              "topic": "NLP in practice",
+              "published": false
+            },
+            {
+              "id": "m05-deployment",
+              "kind": "lesson",
+              "number": 25,
+              "title": "Deployment",
+              "topic": "NLP in practice",
+              "published": false
+            },
+            {
+              "id": "m05-review",
+              "kind": "review",
+              "title": "Module 5 review",
+              "topic": "Check what you learned in Module 5",
+              "published": false
+            },
+            {
+              "id": "m05-interview",
+              "kind": "interview",
+              "title": "Module 5 interview questions",
+              "topic": "Interview questions on nlp in practice",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m06",
+          "number": 6,
+          "title": "Advanced projects",
+          "summary": "Projects that use what this level taught, small to demanding.",
+          "topicCount": 0,
+          "projectCount": 1,
+          "plannedLessons": 0,
+          "items": [
+            {
+              "id": "m06-overview",
+              "kind": "overview",
+              "title": "Module 6: Advanced projects",
+              "topic": "Projects that use what this level taught, small to demanding.",
+              "published": false
+            },
+            {
+              "id": "m06-capstone-an-nlp-pipeline-from-raw-text-t",
+              "kind": "project",
+              "number": 26,
+              "title": "Capstone: an NLP pipeline from raw text to a served model",
+              "topic": "an NLP pipeline from raw text to a served model",
+              "published": false
+            },
+            {
+              "id": "m06-review",
+              "kind": "review",
+              "title": "Module 6 review",
+              "topic": "Check what you learned in Module 6",
+              "published": false
+            },
+            {
+              "id": "m06-interview",
+              "kind": "interview",
+              "title": "Module 6 interview questions",
+              "topic": "Interview questions on advanced projects",
+              "published": false
+            }
+          ],
+          "projects": [
+            "Capstone: an NLP pipeline from raw text to a served model"
+          ]
+        }
+      ]
+    }
+  ],
+  "capstone": [
+    "an NLP pipeline from raw text to a served model"
+  ]
+}

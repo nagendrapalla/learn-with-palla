@@ -1,0 +1,531 @@
+{
+  "start": {
+    "id": "start",
+    "title": "Start here",
+    "items": [
+      {
+        "id": "setup",
+        "kind": "setup",
+        "number": 0,
+        "title": "Before you start: prerequisites and tools",
+        "topic": "What you need, and how the course is organised",
+        "published": false
+      }
+    ]
+  },
+  "levels": [
+    {
+      "id": "beginner",
+      "name": "Level 1: Beginner",
+      "short": "Beginner",
+      "objective": "Build the mathematical foundation for learning algorithms.",
+      "completion": [
+        "Work with vectors and matrices",
+        "Compute derivatives and gradients",
+        "Use probability and statistics to reason about data"
+      ],
+      "modules": [
+        {
+          "id": "m01",
+          "number": 1,
+          "title": "Linear algebra",
+          "summary": "Vectors and operations, matrices and transformations and matrix multiplication.",
+          "topicCount": 5,
+          "projectCount": 0,
+          "plannedLessons": 5,
+          "items": [
+            {
+              "id": "m01-overview",
+              "kind": "overview",
+              "title": "Module 1: Linear algebra",
+              "topic": "Vectors and operations, matrices and transformations and matrix multiplication.",
+              "published": false
+            },
+            {
+              "id": "m01-vectors-and-operations",
+              "kind": "lesson",
+              "number": 1,
+              "title": "Vectors and operations",
+              "topic": "Linear algebra",
+              "published": false
+            },
+            {
+              "id": "m01-matrices-and-transformations",
+              "kind": "lesson",
+              "number": 2,
+              "title": "Matrices and transformations",
+              "topic": "Linear algebra",
+              "published": false
+            },
+            {
+              "id": "m01-matrix-multiplication",
+              "kind": "lesson",
+              "number": 3,
+              "title": "Matrix multiplication",
+              "topic": "Linear algebra",
+              "published": false
+            },
+            {
+              "id": "m01-systems-of-equations",
+              "kind": "lesson",
+              "number": 4,
+              "title": "Systems of equations",
+              "topic": "Linear algebra",
+              "published": false
+            },
+            {
+              "id": "m01-eigenvalues-and-eigenvectors",
+              "kind": "lesson",
+              "number": 5,
+              "title": "Eigenvalues and eigenvectors",
+              "topic": "Linear algebra",
+              "published": false
+            },
+            {
+              "id": "m01-review",
+              "kind": "review",
+              "title": "Module 1 review",
+              "topic": "Check what you learned in Module 1",
+              "published": false
+            },
+            {
+              "id": "m01-interview",
+              "kind": "interview",
+              "title": "Module 1 interview questions",
+              "topic": "Interview questions on linear algebra",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m02",
+          "number": 2,
+          "title": "Calculus",
+          "summary": "Functions and limits, derivatives and partial derivatives and gradients.",
+          "topicCount": 5,
+          "projectCount": 0,
+          "plannedLessons": 5,
+          "items": [
+            {
+              "id": "m02-overview",
+              "kind": "overview",
+              "title": "Module 2: Calculus",
+              "topic": "Functions and limits, derivatives and partial derivatives and gradients.",
+              "published": false
+            },
+            {
+              "id": "m02-functions-and-limits",
+              "kind": "lesson",
+              "number": 6,
+              "title": "Functions and limits",
+              "topic": "Calculus",
+              "published": false
+            },
+            {
+              "id": "m02-derivatives",
+              "kind": "lesson",
+              "number": 7,
+              "title": "Derivatives",
+              "topic": "Calculus",
+              "published": false
+            },
+            {
+              "id": "m02-partial-derivatives-and-gradients",
+              "kind": "lesson",
+              "number": 8,
+              "title": "Partial derivatives and gradients",
+              "topic": "Calculus",
+              "published": false
+            },
+            {
+              "id": "m02-the-chain-rule",
+              "kind": "lesson",
+              "number": 9,
+              "title": "The chain rule",
+              "topic": "Calculus",
+              "published": false
+            },
+            {
+              "id": "m02-optimisation-and-gradient-descent",
+              "kind": "lesson",
+              "number": 10,
+              "title": "Optimisation and gradient descent",
+              "topic": "Calculus",
+              "published": false
+            },
+            {
+              "id": "m02-review",
+              "kind": "review",
+              "title": "Module 2 review",
+              "topic": "Check what you learned in Module 2",
+              "published": false
+            },
+            {
+              "id": "m02-interview",
+              "kind": "interview",
+              "title": "Module 2 interview questions",
+              "topic": "Interview questions on calculus",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m03",
+          "number": 3,
+          "title": "Probability",
+          "summary": "Events and conditional probability, bayes' rule and random variables.",
+          "topicCount": 5,
+          "projectCount": 0,
+          "plannedLessons": 5,
+          "items": [
+            {
+              "id": "m03-overview",
+              "kind": "overview",
+              "title": "Module 3: Probability",
+              "topic": "Events and conditional probability, bayes' rule and random variables.",
+              "published": false
+            },
+            {
+              "id": "m03-events-and-conditional-probability",
+              "kind": "lesson",
+              "number": 11,
+              "title": "Events and conditional probability",
+              "topic": "Probability",
+              "published": false
+            },
+            {
+              "id": "m03-bayes-rule",
+              "kind": "lesson",
+              "number": 12,
+              "title": "Bayes' rule",
+              "topic": "Probability",
+              "published": false
+            },
+            {
+              "id": "m03-random-variables",
+              "kind": "lesson",
+              "number": 13,
+              "title": "Random variables",
+              "topic": "Probability",
+              "published": false
+            },
+            {
+              "id": "m03-common-distributions",
+              "kind": "lesson",
+              "number": 14,
+              "title": "Common distributions",
+              "topic": "Probability",
+              "published": false
+            },
+            {
+              "id": "m03-expectation-and-variance",
+              "kind": "lesson",
+              "number": 15,
+              "title": "Expectation and variance",
+              "topic": "Probability",
+              "published": false
+            },
+            {
+              "id": "m03-review",
+              "kind": "review",
+              "title": "Module 3 review",
+              "topic": "Check what you learned in Module 3",
+              "published": false
+            },
+            {
+              "id": "m03-interview",
+              "kind": "interview",
+              "title": "Module 3 interview questions",
+              "topic": "Interview questions on probability",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m04",
+          "number": 4,
+          "title": "Statistics",
+          "summary": "Descriptive statistics, sampling and estimation and maximum likelihood.",
+          "topicCount": 5,
+          "projectCount": 0,
+          "plannedLessons": 5,
+          "items": [
+            {
+              "id": "m04-overview",
+              "kind": "overview",
+              "title": "Module 4: Statistics",
+              "topic": "Descriptive statistics, sampling and estimation and maximum likelihood.",
+              "published": false
+            },
+            {
+              "id": "m04-descriptive-statistics",
+              "kind": "lesson",
+              "number": 16,
+              "title": "Descriptive statistics",
+              "topic": "Statistics",
+              "published": false
+            },
+            {
+              "id": "m04-sampling-and-estimation",
+              "kind": "lesson",
+              "number": 17,
+              "title": "Sampling and estimation",
+              "topic": "Statistics",
+              "published": false
+            },
+            {
+              "id": "m04-maximum-likelihood",
+              "kind": "lesson",
+              "number": 18,
+              "title": "Maximum likelihood",
+              "topic": "Statistics",
+              "published": false
+            },
+            {
+              "id": "m04-confidence-intervals",
+              "kind": "lesson",
+              "number": 19,
+              "title": "Confidence intervals",
+              "topic": "Statistics",
+              "published": false
+            },
+            {
+              "id": "m04-hypothesis-testing",
+              "kind": "lesson",
+              "number": 20,
+              "title": "Hypothesis testing",
+              "topic": "Statistics",
+              "published": false
+            },
+            {
+              "id": "m04-review",
+              "kind": "review",
+              "title": "Module 4 review",
+              "topic": "Check what you learned in Module 4",
+              "published": false
+            },
+            {
+              "id": "m04-interview",
+              "kind": "interview",
+              "title": "Module 4 interview questions",
+              "topic": "Interview questions on statistics",
+              "published": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "intermediate",
+      "name": "Level 2: Intermediate",
+      "short": "Intermediate",
+      "objective": "Connect the mathematics to learning algorithms.",
+      "completion": [
+        "Derive linear and logistic regression",
+        "Explain regularisation and bias-variance",
+        "Use information theory measures"
+      ],
+      "modules": [
+        {
+          "id": "m05",
+          "number": 5,
+          "title": "Mathematics of learning",
+          "summary": "Loss functions, linear regression from scratch and logistic regression.",
+          "topicCount": 5,
+          "projectCount": 0,
+          "plannedLessons": 5,
+          "items": [
+            {
+              "id": "m05-overview",
+              "kind": "overview",
+              "title": "Module 5: Mathematics of learning",
+              "topic": "Loss functions, linear regression from scratch and logistic regression.",
+              "published": false
+            },
+            {
+              "id": "m05-loss-functions",
+              "kind": "lesson",
+              "number": 21,
+              "title": "Loss functions",
+              "topic": "Mathematics of learning",
+              "published": false
+            },
+            {
+              "id": "m05-linear-regression-from-scratch",
+              "kind": "lesson",
+              "number": 22,
+              "title": "Linear regression from scratch",
+              "topic": "Mathematics of learning",
+              "published": false
+            },
+            {
+              "id": "m05-logistic-regression",
+              "kind": "lesson",
+              "number": 23,
+              "title": "Logistic regression",
+              "topic": "Mathematics of learning",
+              "published": false
+            },
+            {
+              "id": "m05-regularisation",
+              "kind": "lesson",
+              "number": 24,
+              "title": "Regularisation",
+              "topic": "Mathematics of learning",
+              "published": false
+            },
+            {
+              "id": "m05-bias-and-variance",
+              "kind": "lesson",
+              "number": 25,
+              "title": "Bias and variance",
+              "topic": "Mathematics of learning",
+              "published": false
+            },
+            {
+              "id": "m05-review",
+              "kind": "review",
+              "title": "Module 5 review",
+              "topic": "Check what you learned in Module 5",
+              "published": false
+            },
+            {
+              "id": "m05-interview",
+              "kind": "interview",
+              "title": "Module 5 interview questions",
+              "topic": "Interview questions on mathematics of learning",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m06",
+          "number": 6,
+          "title": "Information and optimisation",
+          "summary": "Entropy and cross-entropy, kL divergence and convex optimisation.",
+          "topicCount": 5,
+          "projectCount": 0,
+          "plannedLessons": 5,
+          "items": [
+            {
+              "id": "m06-overview",
+              "kind": "overview",
+              "title": "Module 6: Information and optimisation",
+              "topic": "Entropy and cross-entropy, kL divergence and convex optimisation.",
+              "published": false
+            },
+            {
+              "id": "m06-entropy-and-cross-entropy",
+              "kind": "lesson",
+              "number": 26,
+              "title": "Entropy and cross-entropy",
+              "topic": "Information and optimisation",
+              "published": false
+            },
+            {
+              "id": "m06-kl-divergence",
+              "kind": "lesson",
+              "number": 27,
+              "title": "KL divergence",
+              "topic": "Information and optimisation",
+              "published": false
+            },
+            {
+              "id": "m06-convex-optimisation",
+              "kind": "lesson",
+              "number": 28,
+              "title": "Convex optimisation",
+              "topic": "Information and optimisation",
+              "published": false
+            },
+            {
+              "id": "m06-stochastic-gradient-descent",
+              "kind": "lesson",
+              "number": 29,
+              "title": "Stochastic gradient descent",
+              "topic": "Information and optimisation",
+              "published": false
+            },
+            {
+              "id": "m06-learning-rate-schedules",
+              "kind": "lesson",
+              "number": 30,
+              "title": "Learning-rate schedules",
+              "topic": "Information and optimisation",
+              "published": false
+            },
+            {
+              "id": "m06-review",
+              "kind": "review",
+              "title": "Module 6 review",
+              "topic": "Check what you learned in Module 6",
+              "published": false
+            },
+            {
+              "id": "m06-interview",
+              "kind": "interview",
+              "title": "Module 6 interview questions",
+              "topic": "Interview questions on information and optimisation",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m07",
+          "number": 7,
+          "title": "Intermediate projects",
+          "summary": "Projects that use what this level taught, small to demanding.",
+          "topicCount": 0,
+          "projectCount": 2,
+          "plannedLessons": 0,
+          "items": [
+            {
+              "id": "m07-overview",
+              "kind": "overview",
+              "title": "Module 7: Intermediate projects",
+              "topic": "Projects that use what this level taught, small to demanding.",
+              "published": false
+            },
+            {
+              "id": "m07-gradient-descent-from-scratch",
+              "kind": "project",
+              "number": 31,
+              "title": "Project: Gradient descent from scratch",
+              "topic": "Gradient descent from scratch",
+              "published": false
+            },
+            {
+              "id": "m07-capstone-implement-and-explain-a-learnin",
+              "kind": "project",
+              "number": 32,
+              "title": "Capstone: implement and explain a learning algorithm using only NumPy",
+              "topic": "implement and explain a learning algorithm using only NumPy",
+              "published": false
+            },
+            {
+              "id": "m07-review",
+              "kind": "review",
+              "title": "Module 7 review",
+              "topic": "Check what you learned in Module 7",
+              "published": false
+            },
+            {
+              "id": "m07-interview",
+              "kind": "interview",
+              "title": "Module 7 interview questions",
+              "topic": "Interview questions on intermediate projects",
+              "published": false
+            }
+          ],
+          "projects": [
+            "Gradient descent from scratch",
+            "Capstone: implement and explain a learning algorithm using only NumPy"
+          ]
+        }
+      ]
+    }
+  ],
+  "capstone": [
+    "implement and explain a learning algorithm using only NumPy"
+  ]
+}

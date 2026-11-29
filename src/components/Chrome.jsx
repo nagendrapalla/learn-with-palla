@@ -2,9 +2,11 @@ import { useEffect, useState } from "react";
 import { Link, NavLink, useLocation } from "react-router-dom";
 import { CookieSettingsLink } from "./Consent.jsx";
 import { Icon } from "./Icons.jsx";
-import { DEFAULT_COURSE, LIVE_COURSES, newsletterUrl, upcomingCourses } from "../lib/curriculum.js";
+import { LIVE_COURSES, newsletterUrl, upcomingCourses } from "../lib/curriculum.js";
+import { TOPICS } from "../lib/topics.js";
 import { useProgress } from "../lib/progress.js";
 import { toggleTheme, useTheme } from "../lib/theme.js";
+import { useAccount } from "../lib/account.js";
 
 // The footer names only the first few upcoming courses. The Courses page lists them all.
 const FOOTER_SOON = 5;
@@ -12,8 +14,7 @@ const FOOTER_SOON = 5;
 const navigation = [
   { to: "/", label: "Home" },
   { to: "/courses", label: "Courses" },
-  { to: DEFAULT_COURSE.path, label: "Curriculum" },
-  { to: "/about", label: "About" },
+  { to: "/about", label: "About me" },
 ];
 
 export function Brand() {
@@ -43,6 +44,7 @@ export function Header() {
   const [menuOpen, setMenuOpen] = useState(false);
   const location = useLocation();
   const progress = useProgress();
+  const account = useAccount();
 
   useEffect(() => {
     setMenuOpen(false);
@@ -83,7 +85,8 @@ export function Header() {
               </NavLink>
             ))}
           </nav>
-          <Link className="btn btn-primary header-cta" to={progress.resumePath}>
+          {account.available ? <Link className="nav-link account-link" to={account.user ? "/me" : "/sign-in"}>{account.user ? "My learning" : "Sign in"}</Link> : null}
+          <Link className="btn btn-primary header-cta" to={progress.started ? progress.resumePath : "/courses"}>
             {progress.started ? "Continue learning" : "Start learning"}
           </Link>
         </div>
@@ -99,16 +102,20 @@ export function Footer() {
         <div className="footer-about">
           <Brand />
           <p>
-            Free, story-led courses for software engineers. One idea at a time, for
-            anyone who wants to learn.
+            Free courses in programming, software architecture and AI engineering. Short lessons,
+            hands-on practice and no account needed, from your first program to production systems.
           </p>
         </div>
         <nav aria-label="Explore">
           <h2>Explore</h2>
           <Link to="/">Home</Link>
           <Link to="/courses">All courses</Link>
-          <Link to={DEFAULT_COURSE.path}>Curriculum</Link>
-          <Link to="/about">About</Link>
+          {TOPICS.map((topic) => (
+            <Link to={`/courses?topic=${topic.key}`} key={topic.key}>{topic.label}</Link>
+          ))}
+          <Link to="/about">About me</Link>
+          <Link to="/about#contact">Chat on WhatsApp</Link>
+          <Link to="/about#support">Support this site</Link>
           <Link to="/privacy">Privacy</Link>
           <CookieSettingsLink className="link-button footer-cookie" />
         </nav>
@@ -134,7 +141,7 @@ export function Footer() {
         <div>
           <h2>Stay in the loop</h2>
           <p className="footer-note">
-            A weekly note that ties the week's lessons into one story.
+            A weekly newsletter on software architecture.
           </p>
           <a className="footer-link-strong" href={newsletterUrl} target="_blank" rel="noopener noreferrer">
             Architect's Notebook <Icon name="external" />
@@ -142,7 +149,7 @@ export function Footer() {
         </div>
       </div>
       <div className="container footer-base">
-        <p>Made for curious engineers · By Nagendra Palla</p>
+        <p>Made by Nagendra Palla for people who like to build</p>
         <p>Free to learn, with no account needed.</p>
       </div>
     </footer>

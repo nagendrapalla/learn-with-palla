@@ -1,0 +1,387 @@
+{
+  "start": {
+    "id": "start",
+    "title": "Start here",
+    "items": [
+      {
+        "id": "setup",
+        "kind": "setup",
+        "number": 0,
+        "title": "Before you start: prerequisites and tools",
+        "topic": "What you need, and how the course is organised",
+        "published": false
+      }
+    ]
+  },
+  "levels": [
+    {
+      "id": "beginner",
+      "name": "Level 1: Beginner",
+      "short": "Beginner",
+      "objective": "Write code other people can read.",
+      "completion": [
+        "Choose good names",
+        "Write small, focused functions",
+        "Spot common code smells"
+      ],
+      "modules": [
+        {
+          "id": "m01",
+          "number": 1,
+          "title": "Readable code",
+          "summary": "Why clean code, naming and functions that do one thing.",
+          "topicCount": 5,
+          "projectCount": 0,
+          "plannedLessons": 5,
+          "items": [
+            {
+              "id": "m01-overview",
+              "kind": "overview",
+              "title": "Module 1: Readable code",
+              "topic": "Why clean code, naming and functions that do one thing.",
+              "published": false
+            },
+            {
+              "id": "m01-why-clean-code",
+              "kind": "lesson",
+              "number": 1,
+              "title": "Why clean code",
+              "topic": "Readable code",
+              "published": false
+            },
+            {
+              "id": "m01-naming",
+              "kind": "lesson",
+              "number": 2,
+              "title": "Naming",
+              "topic": "Readable code",
+              "published": false
+            },
+            {
+              "id": "m01-functions-that-do-one-thing",
+              "kind": "lesson",
+              "number": 3,
+              "title": "Functions that do one thing",
+              "topic": "Readable code",
+              "published": false
+            },
+            {
+              "id": "m01-comments-and-when-to-avoid-them",
+              "kind": "lesson",
+              "number": 4,
+              "title": "Comments and when to avoid them",
+              "topic": "Readable code",
+              "published": false
+            },
+            {
+              "id": "m01-formatting-and-style",
+              "kind": "lesson",
+              "number": 5,
+              "title": "Formatting and style",
+              "topic": "Readable code",
+              "published": false
+            },
+            {
+              "id": "m01-review",
+              "kind": "review",
+              "title": "Module 1 review",
+              "topic": "Check what you learned in Module 1",
+              "published": false
+            },
+            {
+              "id": "m01-interview",
+              "kind": "interview",
+              "title": "Module 1 interview questions",
+              "topic": "Interview questions on readable code",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m02",
+          "number": 2,
+          "title": "Structure",
+          "summary": "Classes and responsibilities, error handling and avoiding duplication.",
+          "topicCount": 5,
+          "projectCount": 0,
+          "plannedLessons": 5,
+          "items": [
+            {
+              "id": "m02-overview",
+              "kind": "overview",
+              "title": "Module 2: Structure",
+              "topic": "Classes and responsibilities, error handling and avoiding duplication.",
+              "published": false
+            },
+            {
+              "id": "m02-classes-and-responsibilities",
+              "kind": "lesson",
+              "number": 6,
+              "title": "Classes and responsibilities",
+              "topic": "Structure",
+              "published": false
+            },
+            {
+              "id": "m02-error-handling",
+              "kind": "lesson",
+              "number": 7,
+              "title": "Error handling",
+              "topic": "Structure",
+              "published": false
+            },
+            {
+              "id": "m02-avoiding-duplication",
+              "kind": "lesson",
+              "number": 8,
+              "title": "Avoiding duplication",
+              "topic": "Structure",
+              "published": false
+            },
+            {
+              "id": "m02-simple-design",
+              "kind": "lesson",
+              "number": 9,
+              "title": "Simple design",
+              "topic": "Structure",
+              "published": false
+            },
+            {
+              "id": "m02-code-smells-catalogue",
+              "kind": "lesson",
+              "number": 10,
+              "title": "Code smells catalogue",
+              "topic": "Structure",
+              "published": false
+            },
+            {
+              "id": "m02-review",
+              "kind": "review",
+              "title": "Module 2 review",
+              "topic": "Check what you learned in Module 2",
+              "published": false
+            },
+            {
+              "id": "m02-interview",
+              "kind": "interview",
+              "title": "Module 2 interview questions",
+              "topic": "Interview questions on structure",
+              "published": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "intermediate",
+      "name": "Level 2: Intermediate",
+      "short": "Intermediate",
+      "objective": "Refactor safely.",
+      "completion": [
+        "Refactor with tests as a safety net",
+        "Apply common refactorings",
+        "Improve legacy code step by step"
+      ],
+      "modules": [
+        {
+          "id": "m03",
+          "number": 3,
+          "title": "Refactoring techniques",
+          "summary": "Refactoring and tests, extract method and variable and move and rename.",
+          "topicCount": 5,
+          "projectCount": 0,
+          "plannedLessons": 5,
+          "items": [
+            {
+              "id": "m03-overview",
+              "kind": "overview",
+              "title": "Module 3: Refactoring techniques",
+              "topic": "Refactoring and tests, extract method and variable and move and rename.",
+              "published": false
+            },
+            {
+              "id": "m03-refactoring-and-tests",
+              "kind": "lesson",
+              "number": 11,
+              "title": "Refactoring and tests",
+              "topic": "Refactoring techniques",
+              "published": false
+            },
+            {
+              "id": "m03-extract-method-and-variable",
+              "kind": "lesson",
+              "number": 12,
+              "title": "Extract method and variable",
+              "topic": "Refactoring techniques",
+              "published": false
+            },
+            {
+              "id": "m03-move-and-rename",
+              "kind": "lesson",
+              "number": 13,
+              "title": "Move and rename",
+              "topic": "Refactoring techniques",
+              "published": false
+            },
+            {
+              "id": "m03-replace-conditionals",
+              "kind": "lesson",
+              "number": 14,
+              "title": "Replace conditionals",
+              "topic": "Refactoring techniques",
+              "published": false
+            },
+            {
+              "id": "m03-introduce-parameter-objects",
+              "kind": "lesson",
+              "number": 15,
+              "title": "Introduce parameter objects",
+              "topic": "Refactoring techniques",
+              "published": false
+            },
+            {
+              "id": "m03-review",
+              "kind": "review",
+              "title": "Module 3 review",
+              "topic": "Check what you learned in Module 3",
+              "published": false
+            },
+            {
+              "id": "m03-interview",
+              "kind": "interview",
+              "title": "Module 3 interview questions",
+              "topic": "Interview questions on refactoring techniques",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m04",
+          "number": 4,
+          "title": "Legacy code",
+          "summary": "Characterisation tests, seams and breaking dependencies.",
+          "topicCount": 5,
+          "projectCount": 0,
+          "plannedLessons": 5,
+          "items": [
+            {
+              "id": "m04-overview",
+              "kind": "overview",
+              "title": "Module 4: Legacy code",
+              "topic": "Characterisation tests, seams and breaking dependencies.",
+              "published": false
+            },
+            {
+              "id": "m04-characterisation-tests",
+              "kind": "lesson",
+              "number": 16,
+              "title": "Characterisation tests",
+              "topic": "Legacy code",
+              "published": false
+            },
+            {
+              "id": "m04-seams",
+              "kind": "lesson",
+              "number": 17,
+              "title": "Seams",
+              "topic": "Legacy code",
+              "published": false
+            },
+            {
+              "id": "m04-breaking-dependencies",
+              "kind": "lesson",
+              "number": 18,
+              "title": "Breaking dependencies",
+              "topic": "Legacy code",
+              "published": false
+            },
+            {
+              "id": "m04-strangling-old-code",
+              "kind": "lesson",
+              "number": 19,
+              "title": "Strangling old code",
+              "topic": "Legacy code",
+              "published": false
+            },
+            {
+              "id": "m04-working-in-a-team",
+              "kind": "lesson",
+              "number": 20,
+              "title": "Working in a team",
+              "topic": "Legacy code",
+              "published": false
+            },
+            {
+              "id": "m04-review",
+              "kind": "review",
+              "title": "Module 4 review",
+              "topic": "Check what you learned in Module 4",
+              "published": false
+            },
+            {
+              "id": "m04-interview",
+              "kind": "interview",
+              "title": "Module 4 interview questions",
+              "topic": "Interview questions on legacy code",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m05",
+          "number": 5,
+          "title": "Intermediate projects",
+          "summary": "Projects that use what this level taught, small to demanding.",
+          "topicCount": 0,
+          "projectCount": 2,
+          "plannedLessons": 0,
+          "items": [
+            {
+              "id": "m05-overview",
+              "kind": "overview",
+              "title": "Module 5: Intermediate projects",
+              "topic": "Projects that use what this level taught, small to demanding.",
+              "published": false
+            },
+            {
+              "id": "m05-refactor-a-messy-module-with-tests",
+              "kind": "project",
+              "number": 21,
+              "title": "Project: Refactor a messy module with tests",
+              "topic": "Refactor a messy module with tests",
+              "published": false
+            },
+            {
+              "id": "m05-capstone-a-refactoring-report-with-befor",
+              "kind": "project",
+              "number": 22,
+              "title": "Capstone: a refactoring report with before and after metrics",
+              "topic": "a refactoring report with before and after metrics",
+              "published": false
+            },
+            {
+              "id": "m05-review",
+              "kind": "review",
+              "title": "Module 5 review",
+              "topic": "Check what you learned in Module 5",
+              "published": false
+            },
+            {
+              "id": "m05-interview",
+              "kind": "interview",
+              "title": "Module 5 interview questions",
+              "topic": "Interview questions on intermediate projects",
+              "published": false
+            }
+          ],
+          "projects": [
+            "Refactor a messy module with tests",
+            "Capstone: a refactoring report with before and after metrics"
+          ]
+        }
+      ]
+    }
+  ],
+  "capstone": [
+    "a refactoring report with before and after metrics"
+  ]
+}

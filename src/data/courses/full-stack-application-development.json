@@ -1,0 +1,522 @@
+{
+  "start": {
+    "id": "start",
+    "title": "Start here",
+    "items": [
+      {
+        "id": "setup",
+        "kind": "setup",
+        "number": 0,
+        "title": "Before you start: prerequisites and tools",
+        "topic": "What you need, and how the course is organised",
+        "published": false
+      }
+    ]
+  },
+  "levels": [
+    {
+      "id": "intermediate",
+      "name": "Level 1: Intermediate",
+      "short": "Intermediate",
+      "objective": "Build a full-stack application end to end.",
+      "completion": [
+        "Connect a front end to a back end",
+        "Design a database for an application",
+        "Add authentication"
+      ],
+      "modules": [
+        {
+          "id": "m01",
+          "number": 1,
+          "title": "Planning",
+          "summary": "Requirements and user stories, architecture of a full-stack app and choosing a stack.",
+          "topicCount": 5,
+          "projectCount": 0,
+          "plannedLessons": 5,
+          "items": [
+            {
+              "id": "m01-overview",
+              "kind": "overview",
+              "title": "Module 1: Planning",
+              "topic": "Requirements and user stories, architecture of a full-stack app and choosing a stack.",
+              "published": false
+            },
+            {
+              "id": "m01-requirements-and-user-stories",
+              "kind": "lesson",
+              "number": 1,
+              "title": "Requirements and user stories",
+              "topic": "Planning",
+              "published": false
+            },
+            {
+              "id": "m01-architecture-of-a-full-stack-app",
+              "kind": "lesson",
+              "number": 2,
+              "title": "Architecture of a full-stack app",
+              "topic": "Planning",
+              "published": false
+            },
+            {
+              "id": "m01-choosing-a-stack",
+              "kind": "lesson",
+              "number": 3,
+              "title": "Choosing a stack",
+              "topic": "Planning",
+              "published": false
+            },
+            {
+              "id": "m01-wireframes-and-api-design",
+              "kind": "lesson",
+              "number": 4,
+              "title": "Wireframes and API design",
+              "topic": "Planning",
+              "published": false
+            },
+            {
+              "id": "m01-project-setup",
+              "kind": "lesson",
+              "number": 5,
+              "title": "Project setup",
+              "topic": "Planning",
+              "published": false
+            },
+            {
+              "id": "m01-review",
+              "kind": "review",
+              "title": "Module 1 review",
+              "topic": "Check what you learned in Module 1",
+              "published": false
+            },
+            {
+              "id": "m01-interview",
+              "kind": "interview",
+              "title": "Module 1 interview questions",
+              "topic": "Interview questions on planning",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m02",
+          "number": 2,
+          "title": "Back end and data",
+          "summary": "Building the API, database design and migrations.",
+          "topicCount": 5,
+          "projectCount": 0,
+          "plannedLessons": 5,
+          "items": [
+            {
+              "id": "m02-overview",
+              "kind": "overview",
+              "title": "Module 2: Back end and data",
+              "topic": "Building the API, database design and migrations.",
+              "published": false
+            },
+            {
+              "id": "m02-building-the-api",
+              "kind": "lesson",
+              "number": 6,
+              "title": "Building the API",
+              "topic": "Back end and data",
+              "published": false
+            },
+            {
+              "id": "m02-database-design",
+              "kind": "lesson",
+              "number": 7,
+              "title": "Database design",
+              "topic": "Back end and data",
+              "published": false
+            },
+            {
+              "id": "m02-migrations",
+              "kind": "lesson",
+              "number": 8,
+              "title": "Migrations",
+              "topic": "Back end and data",
+              "published": false
+            },
+            {
+              "id": "m02-validation-and-errors",
+              "kind": "lesson",
+              "number": 9,
+              "title": "Validation and errors",
+              "topic": "Back end and data",
+              "published": false
+            },
+            {
+              "id": "m02-background-work",
+              "kind": "lesson",
+              "number": 10,
+              "title": "Background work",
+              "topic": "Back end and data",
+              "published": false
+            },
+            {
+              "id": "m02-review",
+              "kind": "review",
+              "title": "Module 2 review",
+              "topic": "Check what you learned in Module 2",
+              "published": false
+            },
+            {
+              "id": "m02-interview",
+              "kind": "interview",
+              "title": "Module 2 interview questions",
+              "topic": "Interview questions on back end and data",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m03",
+          "number": 3,
+          "title": "Front end",
+          "summary": "Components and routing, calling the API and state and forms.",
+          "topicCount": 5,
+          "projectCount": 0,
+          "plannedLessons": 5,
+          "items": [
+            {
+              "id": "m03-overview",
+              "kind": "overview",
+              "title": "Module 3: Front end",
+              "topic": "Components and routing, calling the API and state and forms.",
+              "published": false
+            },
+            {
+              "id": "m03-components-and-routing",
+              "kind": "lesson",
+              "number": 11,
+              "title": "Components and routing",
+              "topic": "Front end",
+              "published": false
+            },
+            {
+              "id": "m03-calling-the-api",
+              "kind": "lesson",
+              "number": 12,
+              "title": "Calling the API",
+              "topic": "Front end",
+              "published": false
+            },
+            {
+              "id": "m03-state-and-forms",
+              "kind": "lesson",
+              "number": 13,
+              "title": "State and forms",
+              "topic": "Front end",
+              "published": false
+            },
+            {
+              "id": "m03-accessibility",
+              "kind": "lesson",
+              "number": 14,
+              "title": "Accessibility",
+              "topic": "Front end",
+              "published": false
+            },
+            {
+              "id": "m03-responsive-design",
+              "kind": "lesson",
+              "number": 15,
+              "title": "Responsive design",
+              "topic": "Front end",
+              "published": false
+            },
+            {
+              "id": "m03-review",
+              "kind": "review",
+              "title": "Module 3 review",
+              "topic": "Check what you learned in Module 3",
+              "published": false
+            },
+            {
+              "id": "m03-interview",
+              "kind": "interview",
+              "title": "Module 3 interview questions",
+              "topic": "Interview questions on front end",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m04",
+          "number": 4,
+          "title": "Auth and quality",
+          "summary": "Registration and login, authorisation and testing across layers.",
+          "topicCount": 5,
+          "projectCount": 0,
+          "plannedLessons": 5,
+          "items": [
+            {
+              "id": "m04-overview",
+              "kind": "overview",
+              "title": "Module 4: Auth and quality",
+              "topic": "Registration and login, authorisation and testing across layers.",
+              "published": false
+            },
+            {
+              "id": "m04-registration-and-login",
+              "kind": "lesson",
+              "number": 16,
+              "title": "Registration and login",
+              "topic": "Auth and quality",
+              "published": false
+            },
+            {
+              "id": "m04-authorisation",
+              "kind": "lesson",
+              "number": 17,
+              "title": "Authorisation",
+              "topic": "Auth and quality",
+              "published": false
+            },
+            {
+              "id": "m04-testing-across-layers",
+              "kind": "lesson",
+              "number": 18,
+              "title": "Testing across layers",
+              "topic": "Auth and quality",
+              "published": false
+            },
+            {
+              "id": "m04-error-monitoring",
+              "kind": "lesson",
+              "number": 19,
+              "title": "Error monitoring",
+              "topic": "Auth and quality",
+              "published": false
+            },
+            {
+              "id": "m04-security-basics",
+              "kind": "lesson",
+              "number": 20,
+              "title": "Security basics",
+              "topic": "Auth and quality",
+              "published": false
+            },
+            {
+              "id": "m04-review",
+              "kind": "review",
+              "title": "Module 4 review",
+              "topic": "Check what you learned in Module 4",
+              "published": false
+            },
+            {
+              "id": "m04-interview",
+              "kind": "interview",
+              "title": "Module 4 interview questions",
+              "topic": "Interview questions on auth and quality",
+              "published": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "advanced",
+      "name": "Level 2: Advanced",
+      "short": "Advanced",
+      "objective": "Ship and operate the application.",
+      "completion": [
+        "Deploy with a pipeline",
+        "Monitor and scale",
+        "Iterate with user feedback"
+      ],
+      "modules": [
+        {
+          "id": "m05",
+          "number": 5,
+          "title": "Delivery",
+          "summary": "Environments, cI/CD and containers.",
+          "topicCount": 5,
+          "projectCount": 0,
+          "plannedLessons": 5,
+          "items": [
+            {
+              "id": "m05-overview",
+              "kind": "overview",
+              "title": "Module 5: Delivery",
+              "topic": "Environments, cI/CD and containers.",
+              "published": false
+            },
+            {
+              "id": "m05-environments",
+              "kind": "lesson",
+              "number": 21,
+              "title": "Environments",
+              "topic": "Delivery",
+              "published": false
+            },
+            {
+              "id": "m05-ci-cd",
+              "kind": "lesson",
+              "number": 22,
+              "title": "CI/CD",
+              "topic": "Delivery",
+              "published": false
+            },
+            {
+              "id": "m05-containers",
+              "kind": "lesson",
+              "number": 23,
+              "title": "Containers",
+              "topic": "Delivery",
+              "published": false
+            },
+            {
+              "id": "m05-hosting-options",
+              "kind": "lesson",
+              "number": 24,
+              "title": "Hosting options",
+              "topic": "Delivery",
+              "published": false
+            },
+            {
+              "id": "m05-database-operations",
+              "kind": "lesson",
+              "number": 25,
+              "title": "Database operations",
+              "topic": "Delivery",
+              "published": false
+            },
+            {
+              "id": "m05-review",
+              "kind": "review",
+              "title": "Module 5 review",
+              "topic": "Check what you learned in Module 5",
+              "published": false
+            },
+            {
+              "id": "m05-interview",
+              "kind": "interview",
+              "title": "Module 5 interview questions",
+              "topic": "Interview questions on delivery",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m06",
+          "number": 6,
+          "title": "Operating",
+          "summary": "Logging and monitoring, performance and caching.",
+          "topicCount": 5,
+          "projectCount": 0,
+          "plannedLessons": 5,
+          "items": [
+            {
+              "id": "m06-overview",
+              "kind": "overview",
+              "title": "Module 6: Operating",
+              "topic": "Logging and monitoring, performance and caching.",
+              "published": false
+            },
+            {
+              "id": "m06-logging-and-monitoring",
+              "kind": "lesson",
+              "number": 26,
+              "title": "Logging and monitoring",
+              "topic": "Operating",
+              "published": false
+            },
+            {
+              "id": "m06-performance",
+              "kind": "lesson",
+              "number": 27,
+              "title": "Performance",
+              "topic": "Operating",
+              "published": false
+            },
+            {
+              "id": "m06-caching",
+              "kind": "lesson",
+              "number": 28,
+              "title": "Caching",
+              "topic": "Operating",
+              "published": false
+            },
+            {
+              "id": "m06-scaling",
+              "kind": "lesson",
+              "number": 29,
+              "title": "Scaling",
+              "topic": "Operating",
+              "published": false
+            },
+            {
+              "id": "m06-feedback-and-iteration",
+              "kind": "lesson",
+              "number": 30,
+              "title": "Feedback and iteration",
+              "topic": "Operating",
+              "published": false
+            },
+            {
+              "id": "m06-review",
+              "kind": "review",
+              "title": "Module 6 review",
+              "topic": "Check what you learned in Module 6",
+              "published": false
+            },
+            {
+              "id": "m06-interview",
+              "kind": "interview",
+              "title": "Module 6 interview questions",
+              "topic": "Interview questions on operating",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m07",
+          "number": 7,
+          "title": "Advanced projects",
+          "summary": "Projects that use what this level taught, small to demanding.",
+          "topicCount": 0,
+          "projectCount": 1,
+          "plannedLessons": 0,
+          "items": [
+            {
+              "id": "m07-overview",
+              "kind": "overview",
+              "title": "Module 7: Advanced projects",
+              "topic": "Projects that use what this level taught, small to demanding.",
+              "published": false
+            },
+            {
+              "id": "m07-capstone-a-deployed-full-stack-product-w",
+              "kind": "project",
+              "number": 31,
+              "title": "Capstone: a deployed full-stack product with documentation",
+              "topic": "a deployed full-stack product with documentation",
+              "published": false
+            },
+            {
+              "id": "m07-review",
+              "kind": "review",
+              "title": "Module 7 review",
+              "topic": "Check what you learned in Module 7",
+              "published": false
+            },
+            {
+              "id": "m07-interview",
+              "kind": "interview",
+              "title": "Module 7 interview questions",
+              "topic": "Interview questions on advanced projects",
+              "published": false
+            }
+          ],
+          "projects": [
+            "Capstone: a deployed full-stack product with documentation"
+          ]
+        }
+      ]
+    }
+  ],
+  "capstone": [
+    "a deployed full-stack product with documentation"
+  ]
+}

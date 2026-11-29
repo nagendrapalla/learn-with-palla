@@ -1,0 +1,574 @@
+{
+  "start": {
+    "id": "start",
+    "title": "Start here",
+    "items": [
+      {
+        "id": "setup",
+        "kind": "setup",
+        "number": 0,
+        "title": "Before you start: prerequisites and tools",
+        "topic": "What you need, and how the course is organised",
+        "published": false
+      }
+    ]
+  },
+  "levels": [
+    {
+      "id": "intermediate",
+      "name": "Level 1: Intermediate",
+      "short": "Intermediate",
+      "objective": "Describe systems at the component and service level.",
+      "completion": [
+        "Decompose a system into components",
+        "Draw component and data-flow diagrams",
+        "Choose technologies with stated reasons"
+      ],
+      "modules": [
+        {
+          "id": "m01",
+          "number": 1,
+          "title": "What HLD is",
+          "summary": "HLD versus LLD and system design, requirements to components and architecture views.",
+          "topicCount": 5,
+          "projectCount": 0,
+          "plannedLessons": 5,
+          "items": [
+            {
+              "id": "m01-overview",
+              "kind": "overview",
+              "title": "Module 1: What HLD is",
+              "topic": "HLD versus LLD and system design, requirements to components and architecture views.",
+              "published": false
+            },
+            {
+              "id": "m01-hld-versus-lld-and-system-design",
+              "kind": "lesson",
+              "number": 1,
+              "title": "HLD versus LLD and system design",
+              "topic": "What HLD is",
+              "published": false
+            },
+            {
+              "id": "m01-requirements-to-components",
+              "kind": "lesson",
+              "number": 2,
+              "title": "Requirements to components",
+              "topic": "What HLD is",
+              "published": false
+            },
+            {
+              "id": "m01-architecture-views",
+              "kind": "lesson",
+              "number": 3,
+              "title": "Architecture views",
+              "topic": "What HLD is",
+              "published": false
+            },
+            {
+              "id": "m01-drawing-for-readers",
+              "kind": "lesson",
+              "number": 4,
+              "title": "Drawing for readers",
+              "topic": "What HLD is",
+              "published": false
+            },
+            {
+              "id": "m01-common-hld-mistakes",
+              "kind": "lesson",
+              "number": 5,
+              "title": "Common HLD mistakes",
+              "topic": "What HLD is",
+              "published": false
+            },
+            {
+              "id": "m01-review",
+              "kind": "review",
+              "title": "Module 1 review",
+              "topic": "Check what you learned in Module 1",
+              "published": false
+            },
+            {
+              "id": "m01-interview",
+              "kind": "interview",
+              "title": "Module 1 interview questions",
+              "topic": "Interview questions on what hld is",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m02",
+          "number": 2,
+          "title": "Components and services",
+          "summary": "Identifying components, defining interfaces and sync and async integration.",
+          "topicCount": 5,
+          "projectCount": 0,
+          "plannedLessons": 5,
+          "items": [
+            {
+              "id": "m02-overview",
+              "kind": "overview",
+              "title": "Module 2: Components and services",
+              "topic": "Identifying components, defining interfaces and sync and async integration.",
+              "published": false
+            },
+            {
+              "id": "m02-identifying-components",
+              "kind": "lesson",
+              "number": 6,
+              "title": "Identifying components",
+              "topic": "Components and services",
+              "published": false
+            },
+            {
+              "id": "m02-defining-interfaces",
+              "kind": "lesson",
+              "number": 7,
+              "title": "Defining interfaces",
+              "topic": "Components and services",
+              "published": false
+            },
+            {
+              "id": "m02-sync-and-async-integration",
+              "kind": "lesson",
+              "number": 8,
+              "title": "Sync and async integration",
+              "topic": "Components and services",
+              "published": false
+            },
+            {
+              "id": "m02-data-ownership",
+              "kind": "lesson",
+              "number": 9,
+              "title": "Data ownership",
+              "topic": "Components and services",
+              "published": false
+            },
+            {
+              "id": "m02-shared-services",
+              "kind": "lesson",
+              "number": 10,
+              "title": "Shared services",
+              "topic": "Components and services",
+              "published": false
+            },
+            {
+              "id": "m02-review",
+              "kind": "review",
+              "title": "Module 2 review",
+              "topic": "Check what you learned in Module 2",
+              "published": false
+            },
+            {
+              "id": "m02-interview",
+              "kind": "interview",
+              "title": "Module 2 interview questions",
+              "topic": "Interview questions on components and services",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m03",
+          "number": 3,
+          "title": "Data and integration",
+          "summary": "Data stores and flows, integration patterns and aPIs and contracts.",
+          "topicCount": 5,
+          "projectCount": 0,
+          "plannedLessons": 5,
+          "items": [
+            {
+              "id": "m03-overview",
+              "kind": "overview",
+              "title": "Module 3: Data and integration",
+              "topic": "Data stores and flows, integration patterns and aPIs and contracts.",
+              "published": false
+            },
+            {
+              "id": "m03-data-stores-and-flows",
+              "kind": "lesson",
+              "number": 11,
+              "title": "Data stores and flows",
+              "topic": "Data and integration",
+              "published": false
+            },
+            {
+              "id": "m03-integration-patterns",
+              "kind": "lesson",
+              "number": 12,
+              "title": "Integration patterns",
+              "topic": "Data and integration",
+              "published": false
+            },
+            {
+              "id": "m03-apis-and-contracts",
+              "kind": "lesson",
+              "number": 13,
+              "title": "APIs and contracts",
+              "topic": "Data and integration",
+              "published": false
+            },
+            {
+              "id": "m03-batch-and-real-time",
+              "kind": "lesson",
+              "number": 14,
+              "title": "Batch and real-time",
+              "topic": "Data and integration",
+              "published": false
+            },
+            {
+              "id": "m03-security-zones",
+              "kind": "lesson",
+              "number": 15,
+              "title": "Security zones",
+              "topic": "Data and integration",
+              "published": false
+            },
+            {
+              "id": "m03-review",
+              "kind": "review",
+              "title": "Module 3 review",
+              "topic": "Check what you learned in Module 3",
+              "published": false
+            },
+            {
+              "id": "m03-interview",
+              "kind": "interview",
+              "title": "Module 3 interview questions",
+              "topic": "Interview questions on data and integration",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m04",
+          "number": 4,
+          "title": "Infrastructure and deployment",
+          "summary": "Environments, networking and availability zones and deployment topologies.",
+          "topicCount": 5,
+          "projectCount": 0,
+          "plannedLessons": 5,
+          "items": [
+            {
+              "id": "m04-overview",
+              "kind": "overview",
+              "title": "Module 4: Infrastructure and deployment",
+              "topic": "Environments, networking and availability zones and deployment topologies.",
+              "published": false
+            },
+            {
+              "id": "m04-environments",
+              "kind": "lesson",
+              "number": 16,
+              "title": "Environments",
+              "topic": "Infrastructure and deployment",
+              "published": false
+            },
+            {
+              "id": "m04-networking-and-availability-zones",
+              "kind": "lesson",
+              "number": 17,
+              "title": "Networking and availability zones",
+              "topic": "Infrastructure and deployment",
+              "published": false
+            },
+            {
+              "id": "m04-deployment-topologies",
+              "kind": "lesson",
+              "number": 18,
+              "title": "Deployment topologies",
+              "topic": "Infrastructure and deployment",
+              "published": false
+            },
+            {
+              "id": "m04-scaling-points",
+              "kind": "lesson",
+              "number": 19,
+              "title": "Scaling points",
+              "topic": "Infrastructure and deployment",
+              "published": false
+            },
+            {
+              "id": "m04-cost-considerations",
+              "kind": "lesson",
+              "number": 20,
+              "title": "Cost considerations",
+              "topic": "Infrastructure and deployment",
+              "published": false
+            },
+            {
+              "id": "m04-review",
+              "kind": "review",
+              "title": "Module 4 review",
+              "topic": "Check what you learned in Module 4",
+              "published": false
+            },
+            {
+              "id": "m04-interview",
+              "kind": "interview",
+              "title": "Module 4 interview questions",
+              "topic": "Interview questions on infrastructure and deployment",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m05",
+          "number": 5,
+          "title": "Intermediate projects",
+          "summary": "Projects that use what this level taught, small to demanding.",
+          "topicCount": 0,
+          "projectCount": 2,
+          "plannedLessons": 0,
+          "items": [
+            {
+              "id": "m05-overview",
+              "kind": "overview",
+              "title": "Module 5: Intermediate projects",
+              "topic": "Projects that use what this level taught, small to demanding.",
+              "published": false
+            },
+            {
+              "id": "m05-hld-for-an-e-commerce-platform",
+              "kind": "project",
+              "number": 31,
+              "title": "Project: HLD for an e-commerce platform",
+              "topic": "HLD for an e-commerce platform",
+              "published": false
+            },
+            {
+              "id": "m05-hld-for-a-banking-app",
+              "kind": "project",
+              "number": 32,
+              "title": "Project: HLD for a banking app",
+              "topic": "HLD for a banking app",
+              "published": false
+            },
+            {
+              "id": "m05-review",
+              "kind": "review",
+              "title": "Module 5 review",
+              "topic": "Check what you learned in Module 5",
+              "published": false
+            },
+            {
+              "id": "m05-interview",
+              "kind": "interview",
+              "title": "Module 5 interview questions",
+              "topic": "Interview questions on intermediate projects",
+              "published": false
+            }
+          ],
+          "projects": [
+            "HLD for an e-commerce platform",
+            "HLD for a banking app"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "advanced",
+      "name": "Level 2: Advanced",
+      "short": "Advanced",
+      "objective": "Review and evolve high-level designs.",
+      "completion": [
+        "Review a design against quality attributes",
+        "Document decisions and risks",
+        "Plan a phased delivery"
+      ],
+      "modules": [
+        {
+          "id": "m06",
+          "number": 6,
+          "title": "Quality attributes in HLD",
+          "summary": "Performance and scalability, availability and security.",
+          "topicCount": 5,
+          "projectCount": 0,
+          "plannedLessons": 5,
+          "items": [
+            {
+              "id": "m06-overview",
+              "kind": "overview",
+              "title": "Module 6: Quality attributes in HLD",
+              "topic": "Performance and scalability, availability and security.",
+              "published": false
+            },
+            {
+              "id": "m06-performance-and-scalability",
+              "kind": "lesson",
+              "number": 21,
+              "title": "Performance and scalability",
+              "topic": "Quality attributes in HLD",
+              "published": false
+            },
+            {
+              "id": "m06-availability",
+              "kind": "lesson",
+              "number": 22,
+              "title": "Availability",
+              "topic": "Quality attributes in HLD",
+              "published": false
+            },
+            {
+              "id": "m06-security",
+              "kind": "lesson",
+              "number": 23,
+              "title": "Security",
+              "topic": "Quality attributes in HLD",
+              "published": false
+            },
+            {
+              "id": "m06-maintainability",
+              "kind": "lesson",
+              "number": 24,
+              "title": "Maintainability",
+              "topic": "Quality attributes in HLD",
+              "published": false
+            },
+            {
+              "id": "m06-trade-off-analysis",
+              "kind": "lesson",
+              "number": 25,
+              "title": "Trade-off analysis",
+              "topic": "Quality attributes in HLD",
+              "published": false
+            },
+            {
+              "id": "m06-review",
+              "kind": "review",
+              "title": "Module 6 review",
+              "topic": "Check what you learned in Module 6",
+              "published": false
+            },
+            {
+              "id": "m06-interview",
+              "kind": "interview",
+              "title": "Module 6 interview questions",
+              "topic": "Interview questions on quality attributes in hld",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m07",
+          "number": 7,
+          "title": "Reviewing and evolving",
+          "summary": "Architecture reviews, risk registers and migration and phasing.",
+          "topicCount": 5,
+          "projectCount": 0,
+          "plannedLessons": 5,
+          "items": [
+            {
+              "id": "m07-overview",
+              "kind": "overview",
+              "title": "Module 7: Reviewing and evolving",
+              "topic": "Architecture reviews, risk registers and migration and phasing.",
+              "published": false
+            },
+            {
+              "id": "m07-architecture-reviews",
+              "kind": "lesson",
+              "number": 26,
+              "title": "Architecture reviews",
+              "topic": "Reviewing and evolving",
+              "published": false
+            },
+            {
+              "id": "m07-risk-registers",
+              "kind": "lesson",
+              "number": 27,
+              "title": "Risk registers",
+              "topic": "Reviewing and evolving",
+              "published": false
+            },
+            {
+              "id": "m07-migration-and-phasing",
+              "kind": "lesson",
+              "number": 28,
+              "title": "Migration and phasing",
+              "topic": "Reviewing and evolving",
+              "published": false
+            },
+            {
+              "id": "m07-technical-debt",
+              "kind": "lesson",
+              "number": 29,
+              "title": "Technical debt",
+              "topic": "Reviewing and evolving",
+              "published": false
+            },
+            {
+              "id": "m07-presenting-an-hld",
+              "kind": "lesson",
+              "number": 30,
+              "title": "Presenting an HLD",
+              "topic": "Reviewing and evolving",
+              "published": false
+            },
+            {
+              "id": "m07-review",
+              "kind": "review",
+              "title": "Module 7 review",
+              "topic": "Check what you learned in Module 7",
+              "published": false
+            },
+            {
+              "id": "m07-interview",
+              "kind": "interview",
+              "title": "Module 7 interview questions",
+              "topic": "Interview questions on reviewing and evolving",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m08",
+          "number": 8,
+          "title": "Advanced projects",
+          "summary": "Projects that use what this level taught, small to demanding.",
+          "topicCount": 0,
+          "projectCount": 1,
+          "plannedLessons": 0,
+          "items": [
+            {
+              "id": "m08-overview",
+              "kind": "overview",
+              "title": "Module 8: Advanced projects",
+              "topic": "Projects that use what this level taught, small to demanding.",
+              "published": false
+            },
+            {
+              "id": "m08-capstone-an-hld-package-with-diagrams-de",
+              "kind": "project",
+              "number": 33,
+              "title": "Capstone: an HLD package with diagrams, decisions and risks",
+              "topic": "an HLD package with diagrams, decisions and risks",
+              "published": false
+            },
+            {
+              "id": "m08-review",
+              "kind": "review",
+              "title": "Module 8 review",
+              "topic": "Check what you learned in Module 8",
+              "published": false
+            },
+            {
+              "id": "m08-interview",
+              "kind": "interview",
+              "title": "Module 8 interview questions",
+              "topic": "Interview questions on advanced projects",
+              "published": false
+            }
+          ],
+          "projects": [
+            "Capstone: an HLD package with diagrams, decisions and risks"
+          ]
+        }
+      ]
+    }
+  ],
+  "capstone": [
+    "an HLD package with diagrams, decisions and risks"
+  ]
+}

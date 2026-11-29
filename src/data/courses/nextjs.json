@@ -1,0 +1,522 @@
+{
+  "start": {
+    "id": "start",
+    "title": "Start here",
+    "items": [
+      {
+        "id": "setup",
+        "kind": "setup",
+        "number": 0,
+        "title": "Before you start: prerequisites and tools",
+        "topic": "What you need, and how the course is organised",
+        "published": false
+      }
+    ]
+  },
+  "levels": [
+    {
+      "id": "intermediate",
+      "name": "Level 1: Intermediate",
+      "short": "Intermediate",
+      "objective": "Build applications with Next.js.",
+      "completion": [
+        "Use file-based routing and layouts",
+        "Choose a rendering strategy",
+        "Fetch data on the server and the client"
+      ],
+      "modules": [
+        {
+          "id": "m01",
+          "number": 1,
+          "title": "Getting started",
+          "summary": "What Next.js adds to React, project structure and routing and layouts.",
+          "topicCount": 5,
+          "projectCount": 0,
+          "plannedLessons": 5,
+          "items": [
+            {
+              "id": "m01-overview",
+              "kind": "overview",
+              "title": "Module 1: Getting started",
+              "topic": "What Next.js adds to React, project structure and routing and layouts.",
+              "published": false
+            },
+            {
+              "id": "m01-what-next-js-adds-to-react",
+              "kind": "lesson",
+              "number": 1,
+              "title": "What Next.js adds to React",
+              "topic": "Getting started",
+              "published": false
+            },
+            {
+              "id": "m01-project-structure",
+              "kind": "lesson",
+              "number": 2,
+              "title": "Project structure",
+              "topic": "Getting started",
+              "published": false
+            },
+            {
+              "id": "m01-routing-and-layouts",
+              "kind": "lesson",
+              "number": 3,
+              "title": "Routing and layouts",
+              "topic": "Getting started",
+              "published": false
+            },
+            {
+              "id": "m01-linking-and-navigation",
+              "kind": "lesson",
+              "number": 4,
+              "title": "Linking and navigation",
+              "topic": "Getting started",
+              "published": false
+            },
+            {
+              "id": "m01-styling",
+              "kind": "lesson",
+              "number": 5,
+              "title": "Styling",
+              "topic": "Getting started",
+              "published": false
+            },
+            {
+              "id": "m01-review",
+              "kind": "review",
+              "title": "Module 1 review",
+              "topic": "Check what you learned in Module 1",
+              "published": false
+            },
+            {
+              "id": "m01-interview",
+              "kind": "interview",
+              "title": "Module 1 interview questions",
+              "topic": "Interview questions on getting started",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m02",
+          "number": 2,
+          "title": "Rendering and data",
+          "summary": "Static, server and client rendering, server components and data fetching and caching.",
+          "topicCount": 5,
+          "projectCount": 0,
+          "plannedLessons": 5,
+          "items": [
+            {
+              "id": "m02-overview",
+              "kind": "overview",
+              "title": "Module 2: Rendering and data",
+              "topic": "Static, server and client rendering, server components and data fetching and caching.",
+              "published": false
+            },
+            {
+              "id": "m02-static-server-and-client-rendering",
+              "kind": "lesson",
+              "number": 6,
+              "title": "Static, server and client rendering",
+              "topic": "Rendering and data",
+              "published": false
+            },
+            {
+              "id": "m02-server-components",
+              "kind": "lesson",
+              "number": 7,
+              "title": "Server components",
+              "topic": "Rendering and data",
+              "published": false
+            },
+            {
+              "id": "m02-data-fetching-and-caching",
+              "kind": "lesson",
+              "number": 8,
+              "title": "Data fetching and caching",
+              "topic": "Rendering and data",
+              "published": false
+            },
+            {
+              "id": "m02-streaming-and-loading-states",
+              "kind": "lesson",
+              "number": 9,
+              "title": "Streaming and loading states",
+              "topic": "Rendering and data",
+              "published": false
+            },
+            {
+              "id": "m02-revalidation",
+              "kind": "lesson",
+              "number": 10,
+              "title": "Revalidation",
+              "topic": "Rendering and data",
+              "published": false
+            },
+            {
+              "id": "m02-review",
+              "kind": "review",
+              "title": "Module 2 review",
+              "topic": "Check what you learned in Module 2",
+              "published": false
+            },
+            {
+              "id": "m02-interview",
+              "kind": "interview",
+              "title": "Module 2 interview questions",
+              "topic": "Interview questions on rendering and data",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m03",
+          "number": 3,
+          "title": "Full-stack features",
+          "summary": "Route handlers and APIs, forms and server actions and authentication.",
+          "topicCount": 5,
+          "projectCount": 0,
+          "plannedLessons": 5,
+          "items": [
+            {
+              "id": "m03-overview",
+              "kind": "overview",
+              "title": "Module 3: Full-stack features",
+              "topic": "Route handlers and APIs, forms and server actions and authentication.",
+              "published": false
+            },
+            {
+              "id": "m03-route-handlers-and-apis",
+              "kind": "lesson",
+              "number": 11,
+              "title": "Route handlers and APIs",
+              "topic": "Full-stack features",
+              "published": false
+            },
+            {
+              "id": "m03-forms-and-server-actions",
+              "kind": "lesson",
+              "number": 12,
+              "title": "Forms and server actions",
+              "topic": "Full-stack features",
+              "published": false
+            },
+            {
+              "id": "m03-authentication",
+              "kind": "lesson",
+              "number": 13,
+              "title": "Authentication",
+              "topic": "Full-stack features",
+              "published": false
+            },
+            {
+              "id": "m03-databases",
+              "kind": "lesson",
+              "number": 14,
+              "title": "Databases",
+              "topic": "Full-stack features",
+              "published": false
+            },
+            {
+              "id": "m03-environment-configuration",
+              "kind": "lesson",
+              "number": 15,
+              "title": "Environment configuration",
+              "topic": "Full-stack features",
+              "published": false
+            },
+            {
+              "id": "m03-review",
+              "kind": "review",
+              "title": "Module 3 review",
+              "topic": "Check what you learned in Module 3",
+              "published": false
+            },
+            {
+              "id": "m03-interview",
+              "kind": "interview",
+              "title": "Module 3 interview questions",
+              "topic": "Interview questions on full-stack features",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m04",
+          "number": 4,
+          "title": "Quality",
+          "summary": "Testing, accessibility and sEO and metadata.",
+          "topicCount": 5,
+          "projectCount": 0,
+          "plannedLessons": 5,
+          "items": [
+            {
+              "id": "m04-overview",
+              "kind": "overview",
+              "title": "Module 4: Quality",
+              "topic": "Testing, accessibility and sEO and metadata.",
+              "published": false
+            },
+            {
+              "id": "m04-testing",
+              "kind": "lesson",
+              "number": 16,
+              "title": "Testing",
+              "topic": "Quality",
+              "published": false
+            },
+            {
+              "id": "m04-accessibility",
+              "kind": "lesson",
+              "number": 17,
+              "title": "Accessibility",
+              "topic": "Quality",
+              "published": false
+            },
+            {
+              "id": "m04-seo-and-metadata",
+              "kind": "lesson",
+              "number": 18,
+              "title": "SEO and metadata",
+              "topic": "Quality",
+              "published": false
+            },
+            {
+              "id": "m04-images-and-fonts",
+              "kind": "lesson",
+              "number": 19,
+              "title": "Images and fonts",
+              "topic": "Quality",
+              "published": false
+            },
+            {
+              "id": "m04-error-handling",
+              "kind": "lesson",
+              "number": 20,
+              "title": "Error handling",
+              "topic": "Quality",
+              "published": false
+            },
+            {
+              "id": "m04-review",
+              "kind": "review",
+              "title": "Module 4 review",
+              "topic": "Check what you learned in Module 4",
+              "published": false
+            },
+            {
+              "id": "m04-interview",
+              "kind": "interview",
+              "title": "Module 4 interview questions",
+              "topic": "Interview questions on quality",
+              "published": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "advanced",
+      "name": "Level 2: Advanced",
+      "short": "Advanced",
+      "objective": "Optimise and deploy Next.js applications.",
+      "completion": [
+        "Optimise performance",
+        "Deploy and monitor",
+        "Structure a large application"
+      ],
+      "modules": [
+        {
+          "id": "m05",
+          "number": 5,
+          "title": "Performance",
+          "summary": "Core Web Vitals, bundle analysis and caching layers.",
+          "topicCount": 5,
+          "projectCount": 0,
+          "plannedLessons": 5,
+          "items": [
+            {
+              "id": "m05-overview",
+              "kind": "overview",
+              "title": "Module 5: Performance",
+              "topic": "Core Web Vitals, bundle analysis and caching layers.",
+              "published": false
+            },
+            {
+              "id": "m05-core-web-vitals",
+              "kind": "lesson",
+              "number": 21,
+              "title": "Core Web Vitals",
+              "topic": "Performance",
+              "published": false
+            },
+            {
+              "id": "m05-bundle-analysis",
+              "kind": "lesson",
+              "number": 22,
+              "title": "Bundle analysis",
+              "topic": "Performance",
+              "published": false
+            },
+            {
+              "id": "m05-caching-layers",
+              "kind": "lesson",
+              "number": 23,
+              "title": "Caching layers",
+              "topic": "Performance",
+              "published": false
+            },
+            {
+              "id": "m05-edge-rendering",
+              "kind": "lesson",
+              "number": 24,
+              "title": "Edge rendering",
+              "topic": "Performance",
+              "published": false
+            },
+            {
+              "id": "m05-image-optimisation",
+              "kind": "lesson",
+              "number": 25,
+              "title": "Image optimisation",
+              "topic": "Performance",
+              "published": false
+            },
+            {
+              "id": "m05-review",
+              "kind": "review",
+              "title": "Module 5 review",
+              "topic": "Check what you learned in Module 5",
+              "published": false
+            },
+            {
+              "id": "m05-interview",
+              "kind": "interview",
+              "title": "Module 5 interview questions",
+              "topic": "Interview questions on performance",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m06",
+          "number": 6,
+          "title": "Production",
+          "summary": "Deployment options, self-hosting and observability.",
+          "topicCount": 5,
+          "projectCount": 0,
+          "plannedLessons": 5,
+          "items": [
+            {
+              "id": "m06-overview",
+              "kind": "overview",
+              "title": "Module 6: Production",
+              "topic": "Deployment options, self-hosting and observability.",
+              "published": false
+            },
+            {
+              "id": "m06-deployment-options",
+              "kind": "lesson",
+              "number": 26,
+              "title": "Deployment options",
+              "topic": "Production",
+              "published": false
+            },
+            {
+              "id": "m06-self-hosting",
+              "kind": "lesson",
+              "number": 27,
+              "title": "Self-hosting",
+              "topic": "Production",
+              "published": false
+            },
+            {
+              "id": "m06-observability",
+              "kind": "lesson",
+              "number": 28,
+              "title": "Observability",
+              "topic": "Production",
+              "published": false
+            },
+            {
+              "id": "m06-security",
+              "kind": "lesson",
+              "number": 29,
+              "title": "Security",
+              "topic": "Production",
+              "published": false
+            },
+            {
+              "id": "m06-upgrading",
+              "kind": "lesson",
+              "number": 30,
+              "title": "Upgrading",
+              "topic": "Production",
+              "published": false
+            },
+            {
+              "id": "m06-review",
+              "kind": "review",
+              "title": "Module 6 review",
+              "topic": "Check what you learned in Module 6",
+              "published": false
+            },
+            {
+              "id": "m06-interview",
+              "kind": "interview",
+              "title": "Module 6 interview questions",
+              "topic": "Interview questions on production",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m07",
+          "number": 7,
+          "title": "Advanced projects",
+          "summary": "Projects that use what this level taught, small to demanding.",
+          "topicCount": 0,
+          "projectCount": 1,
+          "plannedLessons": 0,
+          "items": [
+            {
+              "id": "m07-overview",
+              "kind": "overview",
+              "title": "Module 7: Advanced projects",
+              "topic": "Projects that use what this level taught, small to demanding.",
+              "published": false
+            },
+            {
+              "id": "m07-capstone-a-production-ready-next-js-appl",
+              "kind": "project",
+              "number": 31,
+              "title": "Capstone: a production-ready Next.js application with tests and a performance budget",
+              "topic": "a production-ready Next.js application with tests and a performance budget",
+              "published": false
+            },
+            {
+              "id": "m07-review",
+              "kind": "review",
+              "title": "Module 7 review",
+              "topic": "Check what you learned in Module 7",
+              "published": false
+            },
+            {
+              "id": "m07-interview",
+              "kind": "interview",
+              "title": "Module 7 interview questions",
+              "topic": "Interview questions on advanced projects",
+              "published": false
+            }
+          ],
+          "projects": [
+            "Capstone: a production-ready Next.js application with tests and a performance budget"
+          ]
+        }
+      ]
+    }
+  ],
+  "capstone": [
+    "a production-ready Next.js application with tests and a performance budget"
+  ]
+}

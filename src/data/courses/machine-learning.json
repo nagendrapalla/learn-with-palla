@@ -1,0 +1,875 @@
+{
+  "start": {
+    "id": "start",
+    "title": "Start here",
+    "items": [
+      {
+        "id": "setup",
+        "kind": "setup",
+        "number": 0,
+        "title": "Before you start: prerequisites and tools",
+        "topic": "What you need, and how the course is organised",
+        "published": false
+      }
+    ]
+  },
+  "levels": [
+    {
+      "id": "beginner",
+      "name": "Level 1: Beginner",
+      "short": "Beginner",
+      "objective": "Train and evaluate your first models.",
+      "completion": [
+        "Frame a problem as a learning task",
+        "Train regression and classification models",
+        "Evaluate a model honestly"
+      ],
+      "modules": [
+        {
+          "id": "m01",
+          "number": 1,
+          "title": "Getting started",
+          "summary": "What machine learning is, supervised and unsupervised learning and the ML workflow.",
+          "topicCount": 5,
+          "projectCount": 0,
+          "plannedLessons": 5,
+          "items": [
+            {
+              "id": "m01-overview",
+              "kind": "overview",
+              "title": "Module 1: Getting started",
+              "topic": "What machine learning is, supervised and unsupervised learning and the ML workflow.",
+              "published": false
+            },
+            {
+              "id": "m01-what-machine-learning-is",
+              "kind": "lesson",
+              "number": 1,
+              "title": "What machine learning is",
+              "topic": "Getting started",
+              "published": false
+            },
+            {
+              "id": "m01-supervised-and-unsupervised-learning",
+              "kind": "lesson",
+              "number": 2,
+              "title": "Supervised and unsupervised learning",
+              "topic": "Getting started",
+              "published": false
+            },
+            {
+              "id": "m01-the-ml-workflow",
+              "kind": "lesson",
+              "number": 3,
+              "title": "The ML workflow",
+              "topic": "Getting started",
+              "published": false
+            },
+            {
+              "id": "m01-tools-python-and-scikit-learn",
+              "kind": "lesson",
+              "number": 4,
+              "title": "Tools: Python and scikit-learn",
+              "topic": "Getting started",
+              "published": false
+            },
+            {
+              "id": "m01-train-validation-and-test-sets",
+              "kind": "lesson",
+              "number": 5,
+              "title": "Train, validation and test sets",
+              "topic": "Getting started",
+              "published": false
+            },
+            {
+              "id": "m01-review",
+              "kind": "review",
+              "title": "Module 1 review",
+              "topic": "Check what you learned in Module 1",
+              "published": false
+            },
+            {
+              "id": "m01-interview",
+              "kind": "interview",
+              "title": "Module 1 interview questions",
+              "topic": "Interview questions on getting started",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m02",
+          "number": 2,
+          "title": "Regression",
+          "summary": "Linear regression, polynomial features and regularisation.",
+          "topicCount": 5,
+          "projectCount": 0,
+          "plannedLessons": 5,
+          "items": [
+            {
+              "id": "m02-overview",
+              "kind": "overview",
+              "title": "Module 2: Regression",
+              "topic": "Linear regression, polynomial features and regularisation.",
+              "published": false
+            },
+            {
+              "id": "m02-linear-regression",
+              "kind": "lesson",
+              "number": 6,
+              "title": "Linear regression",
+              "topic": "Regression",
+              "published": false
+            },
+            {
+              "id": "m02-polynomial-features",
+              "kind": "lesson",
+              "number": 7,
+              "title": "Polynomial features",
+              "topic": "Regression",
+              "published": false
+            },
+            {
+              "id": "m02-regularisation",
+              "kind": "lesson",
+              "number": 8,
+              "title": "Regularisation",
+              "topic": "Regression",
+              "published": false
+            },
+            {
+              "id": "m02-evaluating-regression",
+              "kind": "lesson",
+              "number": 9,
+              "title": "Evaluating regression",
+              "topic": "Regression",
+              "published": false
+            },
+            {
+              "id": "m02-common-pitfalls",
+              "kind": "lesson",
+              "number": 10,
+              "title": "Common pitfalls",
+              "topic": "Regression",
+              "published": false
+            },
+            {
+              "id": "m02-review",
+              "kind": "review",
+              "title": "Module 2 review",
+              "topic": "Check what you learned in Module 2",
+              "published": false
+            },
+            {
+              "id": "m02-interview",
+              "kind": "interview",
+              "title": "Module 2 interview questions",
+              "topic": "Interview questions on regression",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m03",
+          "number": 3,
+          "title": "Classification",
+          "summary": "Logistic regression, k-nearest neighbours and decision boundaries.",
+          "topicCount": 5,
+          "projectCount": 0,
+          "plannedLessons": 5,
+          "items": [
+            {
+              "id": "m03-overview",
+              "kind": "overview",
+              "title": "Module 3: Classification",
+              "topic": "Logistic regression, k-nearest neighbours and decision boundaries.",
+              "published": false
+            },
+            {
+              "id": "m03-logistic-regression",
+              "kind": "lesson",
+              "number": 11,
+              "title": "Logistic regression",
+              "topic": "Classification",
+              "published": false
+            },
+            {
+              "id": "m03-k-nearest-neighbours",
+              "kind": "lesson",
+              "number": 12,
+              "title": "k-nearest neighbours",
+              "topic": "Classification",
+              "published": false
+            },
+            {
+              "id": "m03-decision-boundaries",
+              "kind": "lesson",
+              "number": 13,
+              "title": "Decision boundaries",
+              "topic": "Classification",
+              "published": false
+            },
+            {
+              "id": "m03-metrics-accuracy-precision-recall",
+              "kind": "lesson",
+              "number": 14,
+              "title": "Metrics: accuracy, precision, recall",
+              "topic": "Classification",
+              "published": false
+            },
+            {
+              "id": "m03-imbalanced-data",
+              "kind": "lesson",
+              "number": 15,
+              "title": "Imbalanced data",
+              "topic": "Classification",
+              "published": false
+            },
+            {
+              "id": "m03-review",
+              "kind": "review",
+              "title": "Module 3 review",
+              "topic": "Check what you learned in Module 3",
+              "published": false
+            },
+            {
+              "id": "m03-interview",
+              "kind": "interview",
+              "title": "Module 3 interview questions",
+              "topic": "Interview questions on classification",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m04",
+          "number": 4,
+          "title": "Data preparation",
+          "summary": "Cleaning and missing values, encoding categories and scaling.",
+          "topicCount": 5,
+          "projectCount": 0,
+          "plannedLessons": 5,
+          "items": [
+            {
+              "id": "m04-overview",
+              "kind": "overview",
+              "title": "Module 4: Data preparation",
+              "topic": "Cleaning and missing values, encoding categories and scaling.",
+              "published": false
+            },
+            {
+              "id": "m04-cleaning-and-missing-values",
+              "kind": "lesson",
+              "number": 16,
+              "title": "Cleaning and missing values",
+              "topic": "Data preparation",
+              "published": false
+            },
+            {
+              "id": "m04-encoding-categories",
+              "kind": "lesson",
+              "number": 17,
+              "title": "Encoding categories",
+              "topic": "Data preparation",
+              "published": false
+            },
+            {
+              "id": "m04-scaling",
+              "kind": "lesson",
+              "number": 18,
+              "title": "Scaling",
+              "topic": "Data preparation",
+              "published": false
+            },
+            {
+              "id": "m04-feature-selection",
+              "kind": "lesson",
+              "number": 19,
+              "title": "Feature selection",
+              "topic": "Data preparation",
+              "published": false
+            },
+            {
+              "id": "m04-pipelines",
+              "kind": "lesson",
+              "number": 20,
+              "title": "Pipelines",
+              "topic": "Data preparation",
+              "published": false
+            },
+            {
+              "id": "m04-review",
+              "kind": "review",
+              "title": "Module 4 review",
+              "topic": "Check what you learned in Module 4",
+              "published": false
+            },
+            {
+              "id": "m04-interview",
+              "kind": "interview",
+              "title": "Module 4 interview questions",
+              "topic": "Interview questions on data preparation",
+              "published": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "intermediate",
+      "name": "Level 2: Intermediate",
+      "short": "Intermediate",
+      "objective": "Use stronger models and evaluate them well.",
+      "completion": [
+        "Use trees and ensembles",
+        "Tune and compare models",
+        "Cluster and reduce data"
+      ],
+      "modules": [
+        {
+          "id": "m05",
+          "number": 5,
+          "title": "Trees and ensembles",
+          "summary": "Decision trees, random forests and gradient boosting.",
+          "topicCount": 5,
+          "projectCount": 0,
+          "plannedLessons": 5,
+          "items": [
+            {
+              "id": "m05-overview",
+              "kind": "overview",
+              "title": "Module 5: Trees and ensembles",
+              "topic": "Decision trees, random forests and gradient boosting.",
+              "published": false
+            },
+            {
+              "id": "m05-decision-trees",
+              "kind": "lesson",
+              "number": 21,
+              "title": "Decision trees",
+              "topic": "Trees and ensembles",
+              "published": false
+            },
+            {
+              "id": "m05-random-forests",
+              "kind": "lesson",
+              "number": 22,
+              "title": "Random forests",
+              "topic": "Trees and ensembles",
+              "published": false
+            },
+            {
+              "id": "m05-gradient-boosting",
+              "kind": "lesson",
+              "number": 23,
+              "title": "Gradient boosting",
+              "topic": "Trees and ensembles",
+              "published": false
+            },
+            {
+              "id": "m05-stacking",
+              "kind": "lesson",
+              "number": 24,
+              "title": "Stacking",
+              "topic": "Trees and ensembles",
+              "published": false
+            },
+            {
+              "id": "m05-interpreting-ensembles",
+              "kind": "lesson",
+              "number": 25,
+              "title": "Interpreting ensembles",
+              "topic": "Trees and ensembles",
+              "published": false
+            },
+            {
+              "id": "m05-review",
+              "kind": "review",
+              "title": "Module 5 review",
+              "topic": "Check what you learned in Module 5",
+              "published": false
+            },
+            {
+              "id": "m05-interview",
+              "kind": "interview",
+              "title": "Module 5 interview questions",
+              "topic": "Interview questions on trees and ensembles",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m06",
+          "number": 6,
+          "title": "Model evaluation",
+          "summary": "Cross-validation, hyperparameter search and learning curves.",
+          "topicCount": 5,
+          "projectCount": 0,
+          "plannedLessons": 5,
+          "items": [
+            {
+              "id": "m06-overview",
+              "kind": "overview",
+              "title": "Module 6: Model evaluation",
+              "topic": "Cross-validation, hyperparameter search and learning curves.",
+              "published": false
+            },
+            {
+              "id": "m06-cross-validation",
+              "kind": "lesson",
+              "number": 26,
+              "title": "Cross-validation",
+              "topic": "Model evaluation",
+              "published": false
+            },
+            {
+              "id": "m06-hyperparameter-search",
+              "kind": "lesson",
+              "number": 27,
+              "title": "Hyperparameter search",
+              "topic": "Model evaluation",
+              "published": false
+            },
+            {
+              "id": "m06-learning-curves",
+              "kind": "lesson",
+              "number": 28,
+              "title": "Learning curves",
+              "topic": "Model evaluation",
+              "published": false
+            },
+            {
+              "id": "m06-data-leakage",
+              "kind": "lesson",
+              "number": 29,
+              "title": "Data leakage",
+              "topic": "Model evaluation",
+              "published": false
+            },
+            {
+              "id": "m06-statistical-comparison-of-models",
+              "kind": "lesson",
+              "number": 30,
+              "title": "Statistical comparison of models",
+              "topic": "Model evaluation",
+              "published": false
+            },
+            {
+              "id": "m06-review",
+              "kind": "review",
+              "title": "Module 6 review",
+              "topic": "Check what you learned in Module 6",
+              "published": false
+            },
+            {
+              "id": "m06-interview",
+              "kind": "interview",
+              "title": "Module 6 interview questions",
+              "topic": "Interview questions on model evaluation",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m07",
+          "number": 7,
+          "title": "Unsupervised learning",
+          "summary": "K-means, hierarchical clustering and pCA.",
+          "topicCount": 5,
+          "projectCount": 0,
+          "plannedLessons": 5,
+          "items": [
+            {
+              "id": "m07-overview",
+              "kind": "overview",
+              "title": "Module 7: Unsupervised learning",
+              "topic": "K-means, hierarchical clustering and pCA.",
+              "published": false
+            },
+            {
+              "id": "m07-k-means",
+              "kind": "lesson",
+              "number": 31,
+              "title": "k-means",
+              "topic": "Unsupervised learning",
+              "published": false
+            },
+            {
+              "id": "m07-hierarchical-clustering",
+              "kind": "lesson",
+              "number": 32,
+              "title": "Hierarchical clustering",
+              "topic": "Unsupervised learning",
+              "published": false
+            },
+            {
+              "id": "m07-pca",
+              "kind": "lesson",
+              "number": 33,
+              "title": "PCA",
+              "topic": "Unsupervised learning",
+              "published": false
+            },
+            {
+              "id": "m07-anomaly-detection",
+              "kind": "lesson",
+              "number": 34,
+              "title": "Anomaly detection",
+              "topic": "Unsupervised learning",
+              "published": false
+            },
+            {
+              "id": "m07-evaluating-clusters",
+              "kind": "lesson",
+              "number": 35,
+              "title": "Evaluating clusters",
+              "topic": "Unsupervised learning",
+              "published": false
+            },
+            {
+              "id": "m07-review",
+              "kind": "review",
+              "title": "Module 7 review",
+              "topic": "Check what you learned in Module 7",
+              "published": false
+            },
+            {
+              "id": "m07-interview",
+              "kind": "interview",
+              "title": "Module 7 interview questions",
+              "topic": "Interview questions on unsupervised learning",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m08",
+          "number": 8,
+          "title": "Intermediate projects",
+          "summary": "Projects that use what this level taught, small to demanding.",
+          "topicCount": 0,
+          "projectCount": 2,
+          "plannedLessons": 0,
+          "items": [
+            {
+              "id": "m08-overview",
+              "kind": "overview",
+              "title": "Module 8: Intermediate projects",
+              "topic": "Projects that use what this level taught, small to demanding.",
+              "published": false
+            },
+            {
+              "id": "m08-house-price-predictor",
+              "kind": "project",
+              "number": 51,
+              "title": "Project: House price predictor",
+              "topic": "House price predictor",
+              "published": false
+            },
+            {
+              "id": "m08-customer-segmentation",
+              "kind": "project",
+              "number": 52,
+              "title": "Project: Customer segmentation",
+              "topic": "Customer segmentation",
+              "published": false
+            },
+            {
+              "id": "m08-review",
+              "kind": "review",
+              "title": "Module 8 review",
+              "topic": "Check what you learned in Module 8",
+              "published": false
+            },
+            {
+              "id": "m08-interview",
+              "kind": "interview",
+              "title": "Module 8 interview questions",
+              "topic": "Interview questions on intermediate projects",
+              "published": false
+            }
+          ],
+          "projects": [
+            "House price predictor",
+            "Customer segmentation"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "advanced",
+      "name": "Level 3: Advanced",
+      "short": "Advanced",
+      "objective": "Deliver machine learning in practice.",
+      "completion": [
+        "Engineer features thoughtfully",
+        "Explain and monitor models",
+        "Package a model for use"
+      ],
+      "modules": [
+        {
+          "id": "m09",
+          "number": 9,
+          "title": "Feature engineering",
+          "summary": "Features from text, time and location, interactions and target encoding.",
+          "topicCount": 5,
+          "projectCount": 0,
+          "plannedLessons": 5,
+          "items": [
+            {
+              "id": "m09-overview",
+              "kind": "overview",
+              "title": "Module 9: Feature engineering",
+              "topic": "Features from text, time and location, interactions and target encoding.",
+              "published": false
+            },
+            {
+              "id": "m09-features-from-text-time-and-location",
+              "kind": "lesson",
+              "number": 36,
+              "title": "Features from text, time and location",
+              "topic": "Feature engineering",
+              "published": false
+            },
+            {
+              "id": "m09-interactions",
+              "kind": "lesson",
+              "number": 37,
+              "title": "Interactions",
+              "topic": "Feature engineering",
+              "published": false
+            },
+            {
+              "id": "m09-target-encoding",
+              "kind": "lesson",
+              "number": 38,
+              "title": "Target encoding",
+              "topic": "Feature engineering",
+              "published": false
+            },
+            {
+              "id": "m09-feature-stores-idea",
+              "kind": "lesson",
+              "number": 39,
+              "title": "Feature stores (idea)",
+              "topic": "Feature engineering",
+              "published": false
+            },
+            {
+              "id": "m09-training-serving-skew",
+              "kind": "lesson",
+              "number": 40,
+              "title": "Training-serving skew",
+              "topic": "Feature engineering",
+              "published": false
+            },
+            {
+              "id": "m09-review",
+              "kind": "review",
+              "title": "Module 9 review",
+              "topic": "Check what you learned in Module 9",
+              "published": false
+            },
+            {
+              "id": "m09-interview",
+              "kind": "interview",
+              "title": "Module 9 interview questions",
+              "topic": "Interview questions on feature engineering",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m10",
+          "number": 10,
+          "title": "Explainability and fairness",
+          "summary": "Feature importance, sHAP and partial dependence and bias and fairness.",
+          "topicCount": 5,
+          "projectCount": 0,
+          "plannedLessons": 5,
+          "items": [
+            {
+              "id": "m10-overview",
+              "kind": "overview",
+              "title": "Module 10: Explainability and fairness",
+              "topic": "Feature importance, sHAP and partial dependence and bias and fairness.",
+              "published": false
+            },
+            {
+              "id": "m10-feature-importance",
+              "kind": "lesson",
+              "number": 41,
+              "title": "Feature importance",
+              "topic": "Explainability and fairness",
+              "published": false
+            },
+            {
+              "id": "m10-shap-and-partial-dependence",
+              "kind": "lesson",
+              "number": 42,
+              "title": "SHAP and partial dependence",
+              "topic": "Explainability and fairness",
+              "published": false
+            },
+            {
+              "id": "m10-bias-and-fairness",
+              "kind": "lesson",
+              "number": 43,
+              "title": "Bias and fairness",
+              "topic": "Explainability and fairness",
+              "published": false
+            },
+            {
+              "id": "m10-model-documentation",
+              "kind": "lesson",
+              "number": 44,
+              "title": "Model documentation",
+              "topic": "Explainability and fairness",
+              "published": false
+            },
+            {
+              "id": "m10-communicating-results",
+              "kind": "lesson",
+              "number": 45,
+              "title": "Communicating results",
+              "topic": "Explainability and fairness",
+              "published": false
+            },
+            {
+              "id": "m10-review",
+              "kind": "review",
+              "title": "Module 10 review",
+              "topic": "Check what you learned in Module 10",
+              "published": false
+            },
+            {
+              "id": "m10-interview",
+              "kind": "interview",
+              "title": "Module 10 interview questions",
+              "topic": "Interview questions on explainability and fairness",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m11",
+          "number": 11,
+          "title": "From notebook to product",
+          "summary": "Packaging models, serving predictions and monitoring drift.",
+          "topicCount": 5,
+          "projectCount": 0,
+          "plannedLessons": 5,
+          "items": [
+            {
+              "id": "m11-overview",
+              "kind": "overview",
+              "title": "Module 11: From notebook to product",
+              "topic": "Packaging models, serving predictions and monitoring drift.",
+              "published": false
+            },
+            {
+              "id": "m11-packaging-models",
+              "kind": "lesson",
+              "number": 46,
+              "title": "Packaging models",
+              "topic": "From notebook to product",
+              "published": false
+            },
+            {
+              "id": "m11-serving-predictions",
+              "kind": "lesson",
+              "number": 47,
+              "title": "Serving predictions",
+              "topic": "From notebook to product",
+              "published": false
+            },
+            {
+              "id": "m11-monitoring-drift",
+              "kind": "lesson",
+              "number": 48,
+              "title": "Monitoring drift",
+              "topic": "From notebook to product",
+              "published": false
+            },
+            {
+              "id": "m11-retraining",
+              "kind": "lesson",
+              "number": 49,
+              "title": "Retraining",
+              "topic": "From notebook to product",
+              "published": false
+            },
+            {
+              "id": "m11-reproducibility",
+              "kind": "lesson",
+              "number": 50,
+              "title": "Reproducibility",
+              "topic": "From notebook to product",
+              "published": false
+            },
+            {
+              "id": "m11-review",
+              "kind": "review",
+              "title": "Module 11 review",
+              "topic": "Check what you learned in Module 11",
+              "published": false
+            },
+            {
+              "id": "m11-interview",
+              "kind": "interview",
+              "title": "Module 11 interview questions",
+              "topic": "Interview questions on from notebook to product",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m12",
+          "number": 12,
+          "title": "Advanced projects",
+          "summary": "Projects that use what this level taught, small to demanding.",
+          "topicCount": 0,
+          "projectCount": 1,
+          "plannedLessons": 0,
+          "items": [
+            {
+              "id": "m12-overview",
+              "kind": "overview",
+              "title": "Module 12: Advanced projects",
+              "topic": "Projects that use what this level taught, small to demanding.",
+              "published": false
+            },
+            {
+              "id": "m12-capstone-an-end-to-end-ml-project-with-e",
+              "kind": "project",
+              "number": 53,
+              "title": "Capstone: an end-to-end ML project with evaluation, explanation and deployment",
+              "topic": "an end-to-end ML project with evaluation, explanation and deployment",
+              "published": false
+            },
+            {
+              "id": "m12-review",
+              "kind": "review",
+              "title": "Module 12 review",
+              "topic": "Check what you learned in Module 12",
+              "published": false
+            },
+            {
+              "id": "m12-interview",
+              "kind": "interview",
+              "title": "Module 12 interview questions",
+              "topic": "Interview questions on advanced projects",
+              "published": false
+            }
+          ],
+          "projects": [
+            "Capstone: an end-to-end ML project with evaluation, explanation and deployment"
+          ]
+        }
+      ]
+    }
+  ],
+  "capstone": [
+    "an end-to-end ML project with evaluation, explanation and deployment"
+  ]
+}

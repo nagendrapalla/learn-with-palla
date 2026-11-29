@@ -1,0 +1,522 @@
+{
+  "start": {
+    "id": "start",
+    "title": "Start here",
+    "items": [
+      {
+        "id": "setup",
+        "kind": "setup",
+        "number": 0,
+        "title": "Before you start: prerequisites and tools",
+        "topic": "What you need, and how the course is organised",
+        "published": false
+      }
+    ]
+  },
+  "levels": [
+    {
+      "id": "intermediate",
+      "name": "Level 1: Intermediate",
+      "short": "Intermediate",
+      "objective": "Build modular back ends with NestJS.",
+      "completion": [
+        "Use modules, controllers and providers",
+        "Validate with pipes and DTOs",
+        "Connect to a database"
+      ],
+      "modules": [
+        {
+          "id": "m01",
+          "number": 1,
+          "title": "Getting started",
+          "summary": "What NestJS is, project structure and modules and controllers.",
+          "topicCount": 5,
+          "projectCount": 0,
+          "plannedLessons": 5,
+          "items": [
+            {
+              "id": "m01-overview",
+              "kind": "overview",
+              "title": "Module 1: Getting started",
+              "topic": "What NestJS is, project structure and modules and controllers.",
+              "published": false
+            },
+            {
+              "id": "m01-what-nestjs-is",
+              "kind": "lesson",
+              "number": 1,
+              "title": "What NestJS is",
+              "topic": "Getting started",
+              "published": false
+            },
+            {
+              "id": "m01-project-structure",
+              "kind": "lesson",
+              "number": 2,
+              "title": "Project structure",
+              "topic": "Getting started",
+              "published": false
+            },
+            {
+              "id": "m01-modules-and-controllers",
+              "kind": "lesson",
+              "number": 3,
+              "title": "Modules and controllers",
+              "topic": "Getting started",
+              "published": false
+            },
+            {
+              "id": "m01-providers-and-dependency-injection",
+              "kind": "lesson",
+              "number": 4,
+              "title": "Providers and dependency injection",
+              "topic": "Getting started",
+              "published": false
+            },
+            {
+              "id": "m01-configuration",
+              "kind": "lesson",
+              "number": 5,
+              "title": "Configuration",
+              "topic": "Getting started",
+              "published": false
+            },
+            {
+              "id": "m01-review",
+              "kind": "review",
+              "title": "Module 1 review",
+              "topic": "Check what you learned in Module 1",
+              "published": false
+            },
+            {
+              "id": "m01-interview",
+              "kind": "interview",
+              "title": "Module 1 interview questions",
+              "topic": "Interview questions on getting started",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m02",
+          "number": 2,
+          "title": "Request pipeline",
+          "summary": "DTOs and validation pipes, guards and interceptors.",
+          "topicCount": 5,
+          "projectCount": 0,
+          "plannedLessons": 5,
+          "items": [
+            {
+              "id": "m02-overview",
+              "kind": "overview",
+              "title": "Module 2: Request pipeline",
+              "topic": "DTOs and validation pipes, guards and interceptors.",
+              "published": false
+            },
+            {
+              "id": "m02-dtos-and-validation-pipes",
+              "kind": "lesson",
+              "number": 6,
+              "title": "DTOs and validation pipes",
+              "topic": "Request pipeline",
+              "published": false
+            },
+            {
+              "id": "m02-guards",
+              "kind": "lesson",
+              "number": 7,
+              "title": "Guards",
+              "topic": "Request pipeline",
+              "published": false
+            },
+            {
+              "id": "m02-interceptors",
+              "kind": "lesson",
+              "number": 8,
+              "title": "Interceptors",
+              "topic": "Request pipeline",
+              "published": false
+            },
+            {
+              "id": "m02-exception-filters",
+              "kind": "lesson",
+              "number": 9,
+              "title": "Exception filters",
+              "topic": "Request pipeline",
+              "published": false
+            },
+            {
+              "id": "m02-middleware",
+              "kind": "lesson",
+              "number": 10,
+              "title": "Middleware",
+              "topic": "Request pipeline",
+              "published": false
+            },
+            {
+              "id": "m02-review",
+              "kind": "review",
+              "title": "Module 2 review",
+              "topic": "Check what you learned in Module 2",
+              "published": false
+            },
+            {
+              "id": "m02-interview",
+              "kind": "interview",
+              "title": "Module 2 interview questions",
+              "topic": "Interview questions on request pipeline",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m03",
+          "number": 3,
+          "title": "Data",
+          "summary": "TypeORM or Prisma, entities and migrations and repositories.",
+          "topicCount": 5,
+          "projectCount": 0,
+          "plannedLessons": 5,
+          "items": [
+            {
+              "id": "m03-overview",
+              "kind": "overview",
+              "title": "Module 3: Data",
+              "topic": "TypeORM or Prisma, entities and migrations and repositories.",
+              "published": false
+            },
+            {
+              "id": "m03-typeorm-or-prisma",
+              "kind": "lesson",
+              "number": 11,
+              "title": "TypeORM or Prisma",
+              "topic": "Data",
+              "published": false
+            },
+            {
+              "id": "m03-entities-and-migrations",
+              "kind": "lesson",
+              "number": 12,
+              "title": "Entities and migrations",
+              "topic": "Data",
+              "published": false
+            },
+            {
+              "id": "m03-repositories",
+              "kind": "lesson",
+              "number": 13,
+              "title": "Repositories",
+              "topic": "Data",
+              "published": false
+            },
+            {
+              "id": "m03-transactions",
+              "kind": "lesson",
+              "number": 14,
+              "title": "Transactions",
+              "topic": "Data",
+              "published": false
+            },
+            {
+              "id": "m03-testing-with-a-database",
+              "kind": "lesson",
+              "number": 15,
+              "title": "Testing with a database",
+              "topic": "Data",
+              "published": false
+            },
+            {
+              "id": "m03-review",
+              "kind": "review",
+              "title": "Module 3 review",
+              "topic": "Check what you learned in Module 3",
+              "published": false
+            },
+            {
+              "id": "m03-interview",
+              "kind": "interview",
+              "title": "Module 3 interview questions",
+              "topic": "Interview questions on data",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m04",
+          "number": 4,
+          "title": "Quality",
+          "summary": "Unit tests, end-to-end tests and authentication and authorisation.",
+          "topicCount": 5,
+          "projectCount": 0,
+          "plannedLessons": 5,
+          "items": [
+            {
+              "id": "m04-overview",
+              "kind": "overview",
+              "title": "Module 4: Quality",
+              "topic": "Unit tests, end-to-end tests and authentication and authorisation.",
+              "published": false
+            },
+            {
+              "id": "m04-unit-tests",
+              "kind": "lesson",
+              "number": 16,
+              "title": "Unit tests",
+              "topic": "Quality",
+              "published": false
+            },
+            {
+              "id": "m04-end-to-end-tests",
+              "kind": "lesson",
+              "number": 17,
+              "title": "End-to-end tests",
+              "topic": "Quality",
+              "published": false
+            },
+            {
+              "id": "m04-authentication-and-authorisation",
+              "kind": "lesson",
+              "number": 18,
+              "title": "Authentication and authorisation",
+              "topic": "Quality",
+              "published": false
+            },
+            {
+              "id": "m04-logging",
+              "kind": "lesson",
+              "number": 19,
+              "title": "Logging",
+              "topic": "Quality",
+              "published": false
+            },
+            {
+              "id": "m04-api-documentation",
+              "kind": "lesson",
+              "number": 20,
+              "title": "API documentation",
+              "topic": "Quality",
+              "published": false
+            },
+            {
+              "id": "m04-review",
+              "kind": "review",
+              "title": "Module 4 review",
+              "topic": "Check what you learned in Module 4",
+              "published": false
+            },
+            {
+              "id": "m04-interview",
+              "kind": "interview",
+              "title": "Module 4 interview questions",
+              "topic": "Interview questions on quality",
+              "published": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "advanced",
+      "name": "Level 2: Advanced",
+      "short": "Advanced",
+      "objective": "Scale NestJS systems.",
+      "completion": [
+        "Build microservices with NestJS",
+        "Use queues and events",
+        "Deploy and monitor"
+      ],
+      "modules": [
+        {
+          "id": "m05",
+          "number": 5,
+          "title": "Advanced NestJS",
+          "summary": "Custom decorators, dynamic modules and graphQL.",
+          "topicCount": 5,
+          "projectCount": 0,
+          "plannedLessons": 5,
+          "items": [
+            {
+              "id": "m05-overview",
+              "kind": "overview",
+              "title": "Module 5: Advanced NestJS",
+              "topic": "Custom decorators, dynamic modules and graphQL.",
+              "published": false
+            },
+            {
+              "id": "m05-custom-decorators",
+              "kind": "lesson",
+              "number": 21,
+              "title": "Custom decorators",
+              "topic": "Advanced NestJS",
+              "published": false
+            },
+            {
+              "id": "m05-dynamic-modules",
+              "kind": "lesson",
+              "number": 22,
+              "title": "Dynamic modules",
+              "topic": "Advanced NestJS",
+              "published": false
+            },
+            {
+              "id": "m05-graphql",
+              "kind": "lesson",
+              "number": 23,
+              "title": "GraphQL",
+              "topic": "Advanced NestJS",
+              "published": false
+            },
+            {
+              "id": "m05-websockets",
+              "kind": "lesson",
+              "number": 24,
+              "title": "WebSockets",
+              "topic": "Advanced NestJS",
+              "published": false
+            },
+            {
+              "id": "m05-microservice-transports",
+              "kind": "lesson",
+              "number": 25,
+              "title": "Microservice transports",
+              "topic": "Advanced NestJS",
+              "published": false
+            },
+            {
+              "id": "m05-review",
+              "kind": "review",
+              "title": "Module 5 review",
+              "topic": "Check what you learned in Module 5",
+              "published": false
+            },
+            {
+              "id": "m05-interview",
+              "kind": "interview",
+              "title": "Module 5 interview questions",
+              "topic": "Interview questions on advanced nestjs",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m06",
+          "number": 6,
+          "title": "Production",
+          "summary": "Queues and background jobs, caching and containers.",
+          "topicCount": 5,
+          "projectCount": 0,
+          "plannedLessons": 5,
+          "items": [
+            {
+              "id": "m06-overview",
+              "kind": "overview",
+              "title": "Module 6: Production",
+              "topic": "Queues and background jobs, caching and containers.",
+              "published": false
+            },
+            {
+              "id": "m06-queues-and-background-jobs",
+              "kind": "lesson",
+              "number": 26,
+              "title": "Queues and background jobs",
+              "topic": "Production",
+              "published": false
+            },
+            {
+              "id": "m06-caching",
+              "kind": "lesson",
+              "number": 27,
+              "title": "Caching",
+              "topic": "Production",
+              "published": false
+            },
+            {
+              "id": "m06-containers",
+              "kind": "lesson",
+              "number": 28,
+              "title": "Containers",
+              "topic": "Production",
+              "published": false
+            },
+            {
+              "id": "m06-observability",
+              "kind": "lesson",
+              "number": 29,
+              "title": "Observability",
+              "topic": "Production",
+              "published": false
+            },
+            {
+              "id": "m06-performance-tuning",
+              "kind": "lesson",
+              "number": 30,
+              "title": "Performance tuning",
+              "topic": "Production",
+              "published": false
+            },
+            {
+              "id": "m06-review",
+              "kind": "review",
+              "title": "Module 6 review",
+              "topic": "Check what you learned in Module 6",
+              "published": false
+            },
+            {
+              "id": "m06-interview",
+              "kind": "interview",
+              "title": "Module 6 interview questions",
+              "topic": "Interview questions on production",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m07",
+          "number": 7,
+          "title": "Advanced projects",
+          "summary": "Projects that use what this level taught, small to demanding.",
+          "topicCount": 0,
+          "projectCount": 1,
+          "plannedLessons": 0,
+          "items": [
+            {
+              "id": "m07-overview",
+              "kind": "overview",
+              "title": "Module 7: Advanced projects",
+              "topic": "Projects that use what this level taught, small to demanding.",
+              "published": false
+            },
+            {
+              "id": "m07-capstone-a-modular-nestjs-platform-with",
+              "kind": "project",
+              "number": 31,
+              "title": "Capstone: a modular NestJS platform with tests and CI",
+              "topic": "a modular NestJS platform with tests and CI",
+              "published": false
+            },
+            {
+              "id": "m07-review",
+              "kind": "review",
+              "title": "Module 7 review",
+              "topic": "Check what you learned in Module 7",
+              "published": false
+            },
+            {
+              "id": "m07-interview",
+              "kind": "interview",
+              "title": "Module 7 interview questions",
+              "topic": "Interview questions on advanced projects",
+              "published": false
+            }
+          ],
+          "projects": [
+            "Capstone: a modular NestJS platform with tests and CI"
+          ]
+        }
+      ]
+    }
+  ],
+  "capstone": [
+    "a modular NestJS platform with tests and CI"
+  ]
+}

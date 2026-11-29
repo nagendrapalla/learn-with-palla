@@ -1,0 +1,378 @@
+{
+  "start": {
+    "id": "start",
+    "title": "Start here",
+    "items": [
+      {
+        "id": "setup",
+        "kind": "setup",
+        "number": 0,
+        "title": "Before you start: prerequisites and tools",
+        "topic": "What you need, and how the course is organised",
+        "published": false
+      }
+    ]
+  },
+  "levels": [
+    {
+      "id": "intermediate",
+      "name": "Level 1: Intermediate",
+      "short": "Intermediate",
+      "objective": "Complete projects from problem to result.",
+      "completion": [
+        "Scope an AI project with success measures",
+        "Run a project with clear milestones",
+        "Present results to a non-technical audience"
+      ],
+      "modules": [
+        {
+          "id": "m01",
+          "number": 1,
+          "title": "Project method",
+          "summary": "Choosing a problem, defining success and data collection and labelling.",
+          "topicCount": 5,
+          "projectCount": 0,
+          "plannedLessons": 5,
+          "items": [
+            {
+              "id": "m01-overview",
+              "kind": "overview",
+              "title": "Module 1: Project method",
+              "topic": "Choosing a problem, defining success and data collection and labelling.",
+              "published": false
+            },
+            {
+              "id": "m01-choosing-a-problem",
+              "kind": "lesson",
+              "number": 1,
+              "title": "Choosing a problem",
+              "topic": "Project method",
+              "published": false
+            },
+            {
+              "id": "m01-defining-success",
+              "kind": "lesson",
+              "number": 2,
+              "title": "Defining success",
+              "topic": "Project method",
+              "published": false
+            },
+            {
+              "id": "m01-data-collection-and-labelling",
+              "kind": "lesson",
+              "number": 3,
+              "title": "Data collection and labelling",
+              "topic": "Project method",
+              "published": false
+            },
+            {
+              "id": "m01-baselines-first",
+              "kind": "lesson",
+              "number": 4,
+              "title": "Baselines first",
+              "topic": "Project method",
+              "published": false
+            },
+            {
+              "id": "m01-project-planning",
+              "kind": "lesson",
+              "number": 5,
+              "title": "Project planning",
+              "topic": "Project method",
+              "published": false
+            },
+            {
+              "id": "m01-review",
+              "kind": "review",
+              "title": "Module 1 review",
+              "topic": "Check what you learned in Module 1",
+              "published": false
+            },
+            {
+              "id": "m01-interview",
+              "kind": "interview",
+              "title": "Module 1 interview questions",
+              "topic": "Interview questions on project method",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m02",
+          "number": 2,
+          "title": "Projects: part one",
+          "summary": "Tabular prediction, text classification and image classification.",
+          "topicCount": 5,
+          "projectCount": 0,
+          "plannedLessons": 5,
+          "items": [
+            {
+              "id": "m02-overview",
+              "kind": "overview",
+              "title": "Module 2: Projects: part one",
+              "topic": "Tabular prediction, text classification and image classification.",
+              "published": false
+            },
+            {
+              "id": "m02-tabular-prediction",
+              "kind": "lesson",
+              "number": 6,
+              "title": "Tabular prediction",
+              "topic": "Projects: part one",
+              "published": false
+            },
+            {
+              "id": "m02-text-classification",
+              "kind": "lesson",
+              "number": 7,
+              "title": "Text classification",
+              "topic": "Projects: part one",
+              "published": false
+            },
+            {
+              "id": "m02-image-classification",
+              "kind": "lesson",
+              "number": 8,
+              "title": "Image classification",
+              "topic": "Projects: part one",
+              "published": false
+            },
+            {
+              "id": "m02-recommendation",
+              "kind": "lesson",
+              "number": 9,
+              "title": "Recommendation",
+              "topic": "Projects: part one",
+              "published": false
+            },
+            {
+              "id": "m02-time-series-forecasting",
+              "kind": "lesson",
+              "number": 10,
+              "title": "Time-series forecasting",
+              "topic": "Projects: part one",
+              "published": false
+            },
+            {
+              "id": "m02-review",
+              "kind": "review",
+              "title": "Module 2 review",
+              "topic": "Check what you learned in Module 2",
+              "published": false
+            },
+            {
+              "id": "m02-interview",
+              "kind": "interview",
+              "title": "Module 2 interview questions",
+              "topic": "Interview questions on projects: part one",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m03",
+          "number": 3,
+          "title": "Projects: part two",
+          "summary": "Anomaly detection, chatbot with retrieval and speech or audio task.",
+          "topicCount": 5,
+          "projectCount": 0,
+          "plannedLessons": 5,
+          "items": [
+            {
+              "id": "m03-overview",
+              "kind": "overview",
+              "title": "Module 3: Projects: part two",
+              "topic": "Anomaly detection, chatbot with retrieval and speech or audio task.",
+              "published": false
+            },
+            {
+              "id": "m03-anomaly-detection",
+              "kind": "lesson",
+              "number": 11,
+              "title": "Anomaly detection",
+              "topic": "Projects: part two",
+              "published": false
+            },
+            {
+              "id": "m03-chatbot-with-retrieval",
+              "kind": "lesson",
+              "number": 12,
+              "title": "Chatbot with retrieval",
+              "topic": "Projects: part two",
+              "published": false
+            },
+            {
+              "id": "m03-speech-or-audio-task",
+              "kind": "lesson",
+              "number": 13,
+              "title": "Speech or audio task",
+              "topic": "Projects: part two",
+              "published": false
+            },
+            {
+              "id": "m03-computer-vision-pipeline",
+              "kind": "lesson",
+              "number": 14,
+              "title": "Computer vision pipeline",
+              "topic": "Projects: part two",
+              "published": false
+            },
+            {
+              "id": "m03-capstone-selection",
+              "kind": "lesson",
+              "number": 15,
+              "title": "Capstone selection",
+              "topic": "Projects: part two",
+              "published": false
+            },
+            {
+              "id": "m03-review",
+              "kind": "review",
+              "title": "Module 3 review",
+              "topic": "Check what you learned in Module 3",
+              "published": false
+            },
+            {
+              "id": "m03-interview",
+              "kind": "interview",
+              "title": "Module 3 interview questions",
+              "topic": "Interview questions on projects: part two",
+              "published": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "advanced",
+      "name": "Level 2: Advanced",
+      "short": "Advanced",
+      "objective": "Deliver production-quality AI work.",
+      "completion": [
+        "Deploy and monitor a model",
+        "Document a project for reuse",
+        "Review a project critically"
+      ],
+      "modules": [
+        {
+          "id": "m04",
+          "number": 4,
+          "title": "Delivery",
+          "summary": "Packaging and serving, monitoring and drift and reproducibility.",
+          "topicCount": 5,
+          "projectCount": 0,
+          "plannedLessons": 5,
+          "items": [
+            {
+              "id": "m04-overview",
+              "kind": "overview",
+              "title": "Module 4: Delivery",
+              "topic": "Packaging and serving, monitoring and drift and reproducibility.",
+              "published": false
+            },
+            {
+              "id": "m04-packaging-and-serving",
+              "kind": "lesson",
+              "number": 16,
+              "title": "Packaging and serving",
+              "topic": "Delivery",
+              "published": false
+            },
+            {
+              "id": "m04-monitoring-and-drift",
+              "kind": "lesson",
+              "number": 17,
+              "title": "Monitoring and drift",
+              "topic": "Delivery",
+              "published": false
+            },
+            {
+              "id": "m04-reproducibility",
+              "kind": "lesson",
+              "number": 18,
+              "title": "Reproducibility",
+              "topic": "Delivery",
+              "published": false
+            },
+            {
+              "id": "m04-model-cards-and-documentation",
+              "kind": "lesson",
+              "number": 19,
+              "title": "Model cards and documentation",
+              "topic": "Delivery",
+              "published": false
+            },
+            {
+              "id": "m04-ethics-review",
+              "kind": "lesson",
+              "number": 20,
+              "title": "Ethics review",
+              "topic": "Delivery",
+              "published": false
+            },
+            {
+              "id": "m04-review",
+              "kind": "review",
+              "title": "Module 4 review",
+              "topic": "Check what you learned in Module 4",
+              "published": false
+            },
+            {
+              "id": "m04-interview",
+              "kind": "interview",
+              "title": "Module 4 interview questions",
+              "topic": "Interview questions on delivery",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m05",
+          "number": 5,
+          "title": "Advanced projects",
+          "summary": "Projects that use what this level taught, small to demanding.",
+          "topicCount": 0,
+          "projectCount": 1,
+          "plannedLessons": 0,
+          "items": [
+            {
+              "id": "m05-overview",
+              "kind": "overview",
+              "title": "Module 5: Advanced projects",
+              "topic": "Projects that use what this level taught, small to demanding.",
+              "published": false
+            },
+            {
+              "id": "m05-capstone-a-deployed-ai-project-with-docu",
+              "kind": "project",
+              "number": 21,
+              "title": "Capstone: a deployed AI project with documentation and a final presentation",
+              "topic": "a deployed AI project with documentation and a final presentation",
+              "published": false
+            },
+            {
+              "id": "m05-review",
+              "kind": "review",
+              "title": "Module 5 review",
+              "topic": "Check what you learned in Module 5",
+              "published": false
+            },
+            {
+              "id": "m05-interview",
+              "kind": "interview",
+              "title": "Module 5 interview questions",
+              "topic": "Interview questions on advanced projects",
+              "published": false
+            }
+          ],
+          "projects": [
+            "Capstone: a deployed AI project with documentation and a final presentation"
+          ]
+        }
+      ]
+    }
+  ],
+  "capstone": [
+    "a deployed AI project with documentation and a final presentation"
+  ]
+}

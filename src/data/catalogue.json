@@ -25,7 +25,11 @@
       "totalLessons": 60,
       "workload": "PT13M per lesson",
       "contentDir": "architecture",
-      "cards": "page"
+      "cards": "page",
+      "levelIds": [
+        "beginner",
+        "intermediate"
+      ]
     },
     {
       "slug": "python",
@@ -609,7 +613,8 @@
         "versionQuestion": "Which model or tool is it written for?",
         "versionAnswer": "None in particular. The lessons teach ideas that hold across providers, and name the version they were checked against wherever a lesson depends on one.",
         "readyNote": "This course is on the roadmap. It opens when its first level is ready."
-      }
+      },
+      "audience": "role"
     },
     {
       "slug": "ai-for-data-analysts",
@@ -620,24 +625,25 @@
       "shortTitle": "AI for Analysts",
       "category": "AI",
       "author": "Nagendra Palla",
-      "description": "Use AI for SQL, natural-language analytics, BI and reporting, and learn to validate every AI-generated number before anyone relies on it.",
-      "seoDescription": "Learn AI for data analysts: AI-assisted SQL, text-to-SQL, BI, reporting and validating AI-generated results. A free course.",
-      "lede": "Use AI for analytics you can trust.",
-      "keywords": "ai for data analysts, ai course, free",
+      "description": "A practical, job-ready path for data analysts: Excel, SQL, Python, statistics and Power BI, then AI-assisted analytics, agents and validation. Beginner to advanced, with 280 practice exercises.",
+      "seoDescription": "Learn data analytics from zero: Excel, SQL, Python, statistics and Power BI, then AI-assisted analytics and agents. A free, practice-first course.",
+      "lede": "From your first spreadsheet to AI-assisted analytics you can trust.",
+      "keywords": "data analyst course, excel, sql, python, pandas, power bi, statistics, ai for data analysts, job ready",
       "tags": [
-        "Role track",
-        "Vendor-neutral",
+        "Beginner to advanced",
+        "AI included",
         "Free"
       ],
       "status": "soon",
       "faqSet": "ai",
       "setupCta": "See what you need first",
       "runtimeCopy": {
-        "runDetail": "Nothing runs on this site. You practise with your own tools: any chat assistant, and Python on your own computer for the code lessons.",
-        "versionQuestion": "Which model or tool is it written for?",
-        "versionAnswer": "None in particular. The lessons teach ideas that hold across providers, and name the version they were checked against wherever a lesson depends on one.",
+        "runDetail": "Nothing runs on this site. You practise on your own computer with Excel or a free spreadsheet, PostgreSQL, Python and Power BI Desktop, using practice datasets.",
+        "versionQuestion": "Which tools and versions does it use?",
+        "versionAnswer": "The lessons teach ideas that hold across tool versions, and each lesson names the version it was checked against. Power BI Desktop runs on Windows, so the course gives alternatives for other systems. AI exercises use any general assistant and never depend on one product.",
         "readyNote": "This course is on the roadmap. It opens when its first level is ready."
-      }
+      },
+      "audience": "role"
     },
     {
       "slug": "ai-for-data-engineers",
@@ -665,7 +671,8 @@
         "versionQuestion": "Which model or tool is it written for?",
         "versionAnswer": "None in particular. The lessons teach ideas that hold across providers, and name the version they were checked against wherever a lesson depends on one.",
         "readyNote": "This course is on the roadmap. It opens when its first level is ready."
-      }
+      },
+      "audience": "role"
     },
     {
       "slug": "ai-for-data-scientists",
@@ -693,7 +700,1482 @@
         "versionQuestion": "Which model or tool is it written for?",
         "versionAnswer": "None in particular. The lessons teach ideas that hold across providers, and name the version they were checked against wherever a lesson depends on one.",
         "readyNote": "This course is on the roadmap. It opens when its first level is ready."
-      }
+      },
+      "audience": "role"
+    },
+    {
+      "slug": "dsa-python",
+      "path": "/dsa-python",
+      "number": "26",
+      "kind": "leveled",
+      "title": "Data Structures and Algorithms using Python",
+      "shortTitle": "DSA with Python",
+      "category": "Programming",
+      "author": "Nagendra Palla",
+      "description": "Learn the core data structures and algorithms in Python, and how to judge the cost of each.",
+      "seoDescription": "Learn the core data structures and algorithms in Python, and how to judge the cost of each. A free course with a full roadmap.",
+      "lede": "Learn the core data structures and algorithms in Python, and how to judge the cost of each.",
+      "keywords": "data structures and algorithms using python, programming course, free",
+      "tags": [
+        "Beginner to Advanced",
+        "Free"
+      ],
+      "status": "soon",
+      "faqSet": "general",
+      "motif": "tree",
+      "catalogueId": "T1-04"
+    },
+    {
+      "slug": "coding-interview-sde",
+      "path": "/coding-interview-sde",
+      "number": "27",
+      "kind": "leveled",
+      "title": "Cracking the Coding Interview for SDE Jobs",
+      "shortTitle": "SDE Interview Prep",
+      "category": "Programming",
+      "author": "Nagendra Palla",
+      "description": "Prepare for software engineer interviews: a method for problems, the patterns that recur, design rounds and behavioural answers.",
+      "seoDescription": "Prepare for software engineer interviews: a method for problems, the patterns that recur, design rounds and behavioural answers. A free course.",
+      "lede": "Prepare for software engineer interviews: a method for problems, the patterns that recur, design rounds and behavioural answers.",
+      "keywords": "cracking the coding interview for sde jobs, programming course, free",
+      "tags": [
+        "Beginner to Advanced",
+        "Free"
+      ],
+      "status": "soon",
+      "faqSet": "general",
+      "motif": "interview",
+      "catalogueId": "T1-09"
+    },
+    {
+      "slug": "sql-fundamentals",
+      "path": "/sql-fundamentals",
+      "number": "28",
+      "kind": "leveled",
+      "title": "SQL Fundamentals",
+      "shortTitle": "SQL Fundamentals",
+      "category": "Databases",
+      "author": "Nagendra Palla",
+      "description": "Learn to query relational databases: filtering, joining, grouping and designing simple tables.",
+      "seoDescription": "Learn to query relational databases: filtering, joining, grouping and designing simple tables. A free course with a full roadmap.",
+      "lede": "Learn to query relational databases: filtering, joining, grouping and designing simple tables.",
+      "keywords": "sql fundamentals, databases course, free",
+      "tags": [
+        "Beginner to Intermediate",
+        "Free"
+      ],
+      "status": "soon",
+      "faqSet": "general",
+      "motif": "database",
+      "catalogueId": "T1-06"
+    },
+    {
+      "slug": "mysql",
+      "path": "/mysql",
+      "number": "29",
+      "kind": "leveled",
+      "title": "MySQL",
+      "shortTitle": "MySQL",
+      "category": "Databases",
+      "author": "Nagendra Palla",
+      "description": "Work with MySQL in depth: storage engines, indexing, replication and tuning for real applications.",
+      "seoDescription": "Work with MySQL in depth: storage engines, indexing, replication and tuning for real applications. A free course with a full roadmap.",
+      "lede": "Work with MySQL in depth: storage engines, indexing, replication and tuning for real applications.",
+      "keywords": "mysql, databases course, free",
+      "tags": [
+        "Intermediate to Advanced",
+        "Free"
+      ],
+      "status": "soon",
+      "faqSet": "general",
+      "motif": "bars",
+      "catalogueId": "T1-07"
+    },
+    {
+      "slug": "postgresql",
+      "path": "/postgresql",
+      "number": "30",
+      "kind": "leveled",
+      "title": "PostgreSQL",
+      "shortTitle": "PostgreSQL",
+      "category": "Databases",
+      "author": "Nagendra Palla",
+      "description": "Use PostgreSQL well: advanced SQL, indexing, JSON, extensions, performance and operations.",
+      "seoDescription": "Use PostgreSQL well: advanced SQL, indexing, JSON, extensions, performance and operations. A free course with a full roadmap.",
+      "lede": "Use PostgreSQL well: advanced SQL, indexing, JSON, extensions, performance and operations.",
+      "keywords": "postgresql, databases course, free",
+      "tags": [
+        "Intermediate to Advanced",
+        "Free"
+      ],
+      "status": "soon",
+      "faqSet": "general",
+      "motif": "bars",
+      "catalogueId": "T1-08"
+    },
+    {
+      "slug": "spring-framework",
+      "path": "/spring-framework",
+      "number": "31",
+      "kind": "leveled",
+      "title": "Spring Framework",
+      "shortTitle": "Spring Framework",
+      "category": "Frameworks",
+      "author": "Nagendra Palla",
+      "description": "Learn the core of Spring: dependency injection, configuration, AOP, data access and web MVC.",
+      "seoDescription": "Learn the core of Spring: dependency injection, configuration, AOP, data access and web MVC. A free course with a full roadmap.",
+      "lede": "Learn the core of Spring: dependency injection, configuration, AOP, data access and web MVC.",
+      "keywords": "spring framework, frameworks course, free",
+      "tags": [
+        "Intermediate to Advanced",
+        "Free"
+      ],
+      "status": "soon",
+      "faqSet": "general",
+      "motif": "leaf",
+      "catalogueId": "T2-01"
+    },
+    {
+      "slug": "spring-boot",
+      "path": "/spring-boot",
+      "number": "32",
+      "kind": "leveled",
+      "title": "Spring Boot",
+      "shortTitle": "Spring Boot",
+      "category": "Frameworks",
+      "author": "Nagendra Palla",
+      "description": "Build production-ready Java services with Spring Boot: REST APIs, configuration, data, testing and deployment.",
+      "seoDescription": "Build production-ready Java services with Spring Boot: REST APIs, configuration, data, testing and deployment. A free course with a full roadmap.",
+      "lede": "Build production-ready Java services with Spring Boot: REST APIs, configuration, data, testing and deployment.",
+      "keywords": "spring boot, frameworks course, free",
+      "tags": [
+        "Beginner to Advanced",
+        "Free"
+      ],
+      "status": "soon",
+      "faqSet": "general",
+      "motif": "window",
+      "catalogueId": "T2-02"
+    },
+    {
+      "slug": "spring-security",
+      "path": "/spring-security",
+      "number": "33",
+      "kind": "leveled",
+      "title": "Spring Security",
+      "shortTitle": "Spring Security",
+      "category": "Frameworks",
+      "author": "Nagendra Palla",
+      "description": "Secure Spring applications: authentication, authorisation, tokens, OAuth 2 and common attacks.",
+      "seoDescription": "Secure Spring applications: authentication, authorisation, tokens, OAuth 2 and common attacks. A free course with a full roadmap.",
+      "lede": "Secure Spring applications: authentication, authorisation, tokens, OAuth 2 and common attacks.",
+      "keywords": "spring security, frameworks course, free",
+      "tags": [
+        "Intermediate to Advanced",
+        "Free"
+      ],
+      "status": "soon",
+      "faqSet": "general",
+      "motif": "shield",
+      "catalogueId": "T2-03"
+    },
+    {
+      "slug": "spring-data-jpa",
+      "path": "/spring-data-jpa",
+      "number": "34",
+      "kind": "leveled",
+      "title": "Spring Data JPA",
+      "shortTitle": "Spring Data JPA",
+      "category": "Frameworks",
+      "author": "Nagendra Palla",
+      "description": "Use Spring Data JPA for repositories, queries, transactions and performance.",
+      "seoDescription": "Use Spring Data JPA for repositories, queries, transactions and performance. A free course with a full roadmap.",
+      "lede": "Use Spring Data JPA for repositories, queries, transactions and performance.",
+      "keywords": "spring data jpa, frameworks course, free",
+      "tags": [
+        "Intermediate to Advanced",
+        "Free"
+      ],
+      "status": "soon",
+      "faqSet": "general",
+      "motif": "database",
+      "catalogueId": "T2-04"
+    },
+    {
+      "slug": "hibernate-jpa",
+      "path": "/hibernate-jpa",
+      "number": "35",
+      "kind": "leveled",
+      "title": "Hibernate and JPA",
+      "shortTitle": "Hibernate and JPA",
+      "category": "Frameworks",
+      "author": "Nagendra Palla",
+      "description": "Understand the object-relational mapping layer: the persistence context, mappings, caching and tuning.",
+      "seoDescription": "Understand the object-relational mapping layer: the persistence context, mappings, caching and tuning. A free course with a full roadmap.",
+      "lede": "Understand the object-relational mapping layer: the persistence context, mappings, caching and tuning.",
+      "keywords": "hibernate and jpa, frameworks course, free",
+      "tags": [
+        "Intermediate to Advanced",
+        "Free"
+      ],
+      "status": "soon",
+      "faqSet": "general",
+      "motif": "rag",
+      "catalogueId": "T2-05"
+    },
+    {
+      "slug": "microservices-spring-boot",
+      "path": "/microservices-spring-boot",
+      "number": "36",
+      "kind": "leveled",
+      "title": "Microservices using Spring Boot",
+      "shortTitle": "Microservices with Spring Boot",
+      "category": "Architecture",
+      "author": "Nagendra Palla",
+      "description": "Build and run microservices with Spring Boot: service boundaries, communication, resilience and deployment.",
+      "seoDescription": "Build and run microservices with Spring Boot: service boundaries, communication, resilience and deployment. A free course with a full roadmap.",
+      "lede": "Build and run microservices with Spring Boot: service boundaries, communication, resilience and deployment.",
+      "keywords": "microservices using spring boot, architecture course, free",
+      "tags": [
+        "Intermediate to Advanced",
+        "Free"
+      ],
+      "status": "soon",
+      "faqSet": "general",
+      "motif": "services",
+      "catalogueId": "T2-06"
+    },
+    {
+      "slug": "event-driven-architecture",
+      "path": "/event-driven-architecture",
+      "number": "37",
+      "kind": "leveled",
+      "title": "Event-Driven Architecture",
+      "shortTitle": "Event-Driven Architecture",
+      "category": "Architecture",
+      "author": "Nagendra Palla",
+      "description": "Design systems around events: messaging, streaming, event sourcing, sagas and the trade-offs.",
+      "seoDescription": "Design systems around events: messaging, streaming, event sourcing, sagas and the trade-offs. A free course with a full roadmap.",
+      "lede": "Design systems around events: messaging, streaming, event sourcing, sagas and the trade-offs.",
+      "keywords": "event-driven architecture, architecture course, free",
+      "tags": [
+        "Intermediate to Advanced",
+        "Free"
+      ],
+      "status": "soon",
+      "faqSet": "general",
+      "motif": "events",
+      "catalogueId": "T2-07"
+    },
+    {
+      "slug": "distributed-systems-engineering",
+      "path": "/distributed-systems-engineering",
+      "number": "38",
+      "kind": "leveled",
+      "title": "Distributed Systems Engineering",
+      "shortTitle": "Distributed Systems Engineering",
+      "category": "Architecture",
+      "author": "Nagendra Palla",
+      "description": "Build and operate distributed systems: consensus, replication, partitioning, failures and observability.",
+      "seoDescription": "Build and operate distributed systems: consensus, replication, partitioning, failures and observability. A free course with a full roadmap.",
+      "lede": "Build and operate distributed systems: consensus, replication, partitioning, failures and observability.",
+      "keywords": "distributed systems engineering, architecture course, free",
+      "tags": [
+        "Advanced",
+        "Free"
+      ],
+      "status": "soon",
+      "faqSet": "general",
+      "motif": "hub",
+      "catalogueId": "T2-08"
+    },
+    {
+      "slug": "system-design",
+      "path": "/system-design",
+      "number": "39",
+      "kind": "leveled",
+      "title": "System Design",
+      "shortTitle": "System Design",
+      "category": "Architecture",
+      "author": "Nagendra Palla",
+      "description": "Learn to design scalable systems: requirements, estimation, data, caching, queues and the trade-offs between them.",
+      "seoDescription": "Learn to design scalable systems: requirements, estimation, data, caching, queues and the trade-offs between them. A free course with a full roadmap.",
+      "lede": "Learn to design scalable systems: requirements, estimation, data, caching, queues and the trade-offs between them.",
+      "keywords": "system design, architecture course, free",
+      "tags": [
+        "Beginner to Advanced",
+        "Free"
+      ],
+      "status": "soon",
+      "faqSet": "general",
+      "motif": "services",
+      "catalogueId": "T3-02"
+    },
+    {
+      "slug": "high-level-design",
+      "path": "/high-level-design",
+      "number": "40",
+      "kind": "leveled",
+      "title": "High-Level Design",
+      "shortTitle": "High-Level Design (HLD)",
+      "category": "Architecture",
+      "author": "Nagendra Palla",
+      "description": "Learn to describe a system's components, services, data flow and infrastructure at the right level.",
+      "seoDescription": "Learn to describe a system's components, services, data flow and infrastructure at the right level. A free course with a full roadmap.",
+      "lede": "Learn to describe a system's components, services, data flow and infrastructure at the right level.",
+      "keywords": "high-level design, architecture course, free",
+      "tags": [
+        "Intermediate to Advanced",
+        "Free"
+      ],
+      "status": "soon",
+      "faqSet": "general",
+      "motif": "blueprint",
+      "catalogueId": "T3-03"
+    },
+    {
+      "slug": "low-level-design",
+      "path": "/low-level-design",
+      "number": "41",
+      "kind": "leveled",
+      "title": "Low-Level Design",
+      "shortTitle": "Low-Level Design (LLD)",
+      "category": "Architecture",
+      "author": "Nagendra Palla",
+      "description": "Design classes, interfaces and interactions in code: object-oriented modelling, patterns and testable designs.",
+      "seoDescription": "Design classes, interfaces and interactions in code: object-oriented modelling, patterns and testable designs. A free course with a full roadmap.",
+      "lede": "Design classes, interfaces and interactions in code: object-oriented modelling, patterns and testable designs.",
+      "keywords": "low-level design, architecture course, free",
+      "tags": [
+        "Intermediate to Advanced",
+        "Free"
+      ],
+      "status": "soon",
+      "faqSet": "general",
+      "motif": "layers",
+      "catalogueId": "T3-04"
+    },
+    {
+      "slug": "design-patterns",
+      "path": "/design-patterns",
+      "number": "42",
+      "kind": "leveled",
+      "title": "Design Patterns",
+      "shortTitle": "Design Patterns",
+      "category": "Architecture",
+      "author": "Nagendra Palla",
+      "description": "Learn the classic design patterns: what each solves, when to use it and when not to.",
+      "seoDescription": "Learn the classic design patterns: what each solves, when to use it and when not to. A free course with a full roadmap.",
+      "lede": "Learn the classic design patterns: what each solves, when to use it and when not to.",
+      "keywords": "design patterns, architecture course, free",
+      "tags": [
+        "Intermediate to Advanced",
+        "Free"
+      ],
+      "status": "soon",
+      "faqSet": "general",
+      "motif": "tokens",
+      "catalogueId": "T3-05"
+    },
+    {
+      "slug": "design-principles",
+      "path": "/design-principles",
+      "number": "43",
+      "kind": "leveled",
+      "title": "Design Principles",
+      "shortTitle": "Design Principles",
+      "category": "Architecture",
+      "author": "Nagendra Palla",
+      "description": "Learn the principles behind good design: SOLID, DRY, KISS, YAGNI, cohesion, coupling and more.",
+      "seoDescription": "Learn the principles behind good design: SOLID, DRY, KISS, YAGNI, cohesion, coupling and more. A free course with a full roadmap.",
+      "lede": "Learn the principles behind good design: SOLID, DRY, KISS, YAGNI, cohesion, coupling and more.",
+      "keywords": "design principles, architecture course, free",
+      "tags": [
+        "Beginner to Intermediate",
+        "Free"
+      ],
+      "status": "soon",
+      "faqSet": "general",
+      "motif": "harness",
+      "catalogueId": "T3-06"
+    },
+    {
+      "slug": "domain-driven-design",
+      "path": "/domain-driven-design",
+      "number": "44",
+      "kind": "leveled",
+      "title": "Domain-Driven Design",
+      "shortTitle": "Domain-Driven Design",
+      "category": "Architecture",
+      "author": "Nagendra Palla",
+      "description": "Model complex business domains: ubiquitous language, bounded contexts, aggregates and strategic design.",
+      "seoDescription": "Model complex business domains: ubiquitous language, bounded contexts, aggregates and strategic design. A free course with a full roadmap.",
+      "lede": "Model complex business domains: ubiquitous language, bounded contexts, aggregates and strategic design.",
+      "keywords": "domain-driven design, architecture course, free",
+      "tags": [
+        "Intermediate to Advanced",
+        "Free"
+      ],
+      "status": "soon",
+      "faqSet": "general",
+      "motif": "braces",
+      "catalogueId": "T3-07"
+    },
+    {
+      "slug": "distributed-systems-design",
+      "path": "/distributed-systems-design",
+      "number": "45",
+      "kind": "leveled",
+      "title": "Distributed Systems Design",
+      "shortTitle": "Distributed Systems Design",
+      "category": "Architecture",
+      "author": "Nagendra Palla",
+      "description": "Learn the concepts and design trade-offs of distributed systems, independent of any language.",
+      "seoDescription": "Learn the concepts and design trade-offs of distributed systems, independent of any language. A free course with a full roadmap.",
+      "lede": "Learn the concepts and design trade-offs of distributed systems, independent of any language.",
+      "keywords": "distributed systems design, architecture course, free",
+      "tags": [
+        "Intermediate to Advanced",
+        "Free"
+      ],
+      "status": "soon",
+      "faqSet": "general",
+      "motif": "hub",
+      "catalogueId": "T3-08"
+    },
+    {
+      "slug": "architecture-decision-records",
+      "path": "/architecture-decision-records",
+      "number": "46",
+      "kind": "leveled",
+      "title": "Architecture Decision Records",
+      "shortTitle": "ADR",
+      "category": "Architecture",
+      "author": "Nagendra Palla",
+      "description": "Learn to record architecture decisions clearly: context, options, trade-offs and consequences.",
+      "seoDescription": "Learn to record architecture decisions clearly: context, options, trade-offs and consequences. A free course with a full roadmap.",
+      "lede": "Learn to record architecture decisions clearly: context, options, trade-offs and consequences.",
+      "keywords": "architecture decision records, architecture course, free",
+      "tags": [
+        "Beginner",
+        "Free"
+      ],
+      "status": "soon",
+      "faqSet": "general",
+      "motif": "docs",
+      "catalogueId": "T3-09"
+    },
+    {
+      "slug": "solution-architect",
+      "path": "/solution-architect",
+      "number": "47",
+      "kind": "leveled",
+      "title": "Solution Architect",
+      "shortTitle": "Solution Architect",
+      "category": "Architecture",
+      "author": "Nagendra Palla",
+      "description": "Learn the solution architect role: options, constraints, integration, cost and risk, and a written solution proposal.",
+      "seoDescription": "Learn the solution architect role: options, constraints, integration, cost and risk, and a written solution proposal. A free course with a full roadmap.",
+      "lede": "Learn the solution architect role: options, constraints, integration, cost and risk, and a written solution proposal.",
+      "keywords": "solution architect, architecture course, free",
+      "tags": [
+        "Intermediate to Advanced",
+        "Free"
+      ],
+      "status": "soon",
+      "faqSet": "general",
+      "motif": "tokens",
+      "catalogueId": "T3-10"
+    },
+    {
+      "slug": "attribute-driven-design",
+      "path": "/attribute-driven-design",
+      "number": "48",
+      "kind": "leveled",
+      "title": "Attribute-Driven Design (ADD)",
+      "shortTitle": "Attribute-Driven Design",
+      "category": "Architecture",
+      "author": "Nagendra Palla",
+      "description": "Design architectures from quality attributes: scenarios, tactics, design iterations and evaluation.",
+      "seoDescription": "Design architectures from quality attributes: scenarios, tactics, design iterations and evaluation. A free course with a full roadmap.",
+      "lede": "Design architectures from quality attributes: scenarios, tactics, design iterations and evaluation.",
+      "keywords": "attribute-driven design (add), architecture course, free",
+      "tags": [
+        "Intermediate to Advanced",
+        "Free"
+      ],
+      "status": "soon",
+      "faqSet": "general",
+      "motif": "sliders",
+      "catalogueId": "T3-11"
+    },
+    {
+      "slug": "software-architecture-patterns",
+      "path": "/software-architecture-patterns",
+      "number": "49",
+      "kind": "leveled",
+      "title": "Software Architecture Patterns",
+      "shortTitle": "Architecture Patterns",
+      "category": "Architecture",
+      "author": "Nagendra Palla",
+      "description": "Compare the main architecture patterns: layered, hexagonal, event-driven, microkernel, pipeline and more.",
+      "seoDescription": "Compare the main architecture patterns: layered, hexagonal, event-driven, microkernel, pipeline and more. A free course with a full roadmap.",
+      "lede": "Compare the main architecture patterns: layered, hexagonal, event-driven, microkernel, pipeline and more.",
+      "keywords": "software architecture patterns, architecture course, free",
+      "tags": [
+        "Intermediate to Advanced",
+        "Free"
+      ],
+      "status": "soon",
+      "faqSet": "general",
+      "motif": "arch",
+      "catalogueId": "T3-12"
+    },
+    {
+      "slug": "architecting-modern-applications",
+      "path": "/architecting-modern-applications",
+      "number": "50",
+      "kind": "leveled",
+      "title": "Architecting Modern Applications",
+      "shortTitle": "Architecting Modern Apps",
+      "category": "Architecture",
+      "author": "Nagendra Palla",
+      "description": "Choose between monolith, modular monolith, microservices, serverless and cloud-native architectures, with evidence.",
+      "seoDescription": "Choose between monolith, modular monolith, microservices, serverless and cloud-native architectures, with evidence. A free course with a full roadmap.",
+      "lede": "Choose between monolith, modular monolith, microservices, serverless and cloud-native architectures, with evidence.",
+      "keywords": "architecting modern applications, architecture course, free",
+      "tags": [
+        "Intermediate to Advanced",
+        "Free"
+      ],
+      "status": "soon",
+      "faqSet": "general",
+      "motif": "cloud",
+      "catalogueId": "T3-13"
+    },
+    {
+      "slug": "security-for-software-architects",
+      "path": "/security-for-software-architects",
+      "number": "51",
+      "kind": "leveled",
+      "title": "Security Considerations for Software Architects",
+      "shortTitle": "Security for Architects",
+      "category": "Architecture",
+      "author": "Nagendra Palla",
+      "description": "Design security into architectures: threat modelling, trust boundaries, identity, data protection and compliance.",
+      "seoDescription": "Design security into architectures: threat modelling, trust boundaries, identity, data protection and compliance. A free course with a full roadmap.",
+      "lede": "Design security into architectures: threat modelling, trust boundaries, identity, data protection and compliance.",
+      "keywords": "security considerations for software architects, architecture course, free",
+      "tags": [
+        "Intermediate to Advanced",
+        "Free"
+      ],
+      "status": "soon",
+      "faqSet": "general",
+      "motif": "shield",
+      "catalogueId": "T3-14"
+    },
+    {
+      "slug": "documenting-reviewing-architectures",
+      "path": "/documenting-reviewing-architectures",
+      "number": "52",
+      "kind": "leveled",
+      "title": "Documenting and Reviewing Software Architectures",
+      "shortTitle": "Documenting and Reviewing",
+      "category": "Architecture",
+      "author": "Nagendra Palla",
+      "description": "Document architectures so people can use them, and review them so problems are found early.",
+      "seoDescription": "Document architectures so people can use them, and review them so problems are found early. A free course with a full roadmap.",
+      "lede": "Document architectures so people can use them, and review them so problems are found early.",
+      "keywords": "documenting and reviewing software architectures, architecture course, free",
+      "tags": [
+        "Intermediate to Advanced",
+        "Free"
+      ],
+      "status": "soon",
+      "faqSet": "general",
+      "motif": "rag",
+      "catalogueId": "T3-15"
+    },
+    {
+      "slug": "devops-and-software-architecture",
+      "path": "/devops-and-software-architecture",
+      "number": "53",
+      "kind": "leveled",
+      "title": "DevOps and Software Architecture",
+      "shortTitle": "DevOps and Architecture",
+      "category": "Architecture",
+      "author": "Nagendra Palla",
+      "description": "See how architecture and DevOps shape each other: deployability, observability, delivery pipelines and operability.",
+      "seoDescription": "See how architecture and DevOps shape each other: deployability, observability, delivery pipelines and operability. A free course with a full roadmap.",
+      "lede": "See how architecture and DevOps shape each other: deployability, observability, delivery pipelines and operability.",
+      "keywords": "devops and software architecture, architecture course, free",
+      "tags": [
+        "Intermediate to Advanced",
+        "Free"
+      ],
+      "status": "soon",
+      "faqSet": "general",
+      "motif": "pipeline",
+      "catalogueId": "T3-16"
+    },
+    {
+      "slug": "soft-skills-for-architects",
+      "path": "/soft-skills-for-architects",
+      "number": "54",
+      "kind": "leveled",
+      "title": "Soft Skills for Software Architects",
+      "shortTitle": "Soft Skills for Architects",
+      "category": "Architecture",
+      "author": "Nagendra Palla",
+      "description": "Build the human skills architects need: communication, influence, facilitation, negotiation and leadership.",
+      "seoDescription": "Build the human skills architects need: communication, influence, facilitation, negotiation and leadership. A free course with a full roadmap.",
+      "lede": "Build the human skills architects need: communication, influence, facilitation, negotiation and leadership.",
+      "keywords": "soft skills for software architects, architecture course, free",
+      "tags": [
+        "Beginner to Intermediate",
+        "Free"
+      ],
+      "status": "soon",
+      "faqSet": "general",
+      "motif": "people",
+      "catalogueId": "T3-17"
+    },
+    {
+      "slug": "mathematics-for-ml",
+      "path": "/mathematics-for-ml",
+      "number": "55",
+      "kind": "leveled",
+      "title": "Mathematics for Machine Learning",
+      "shortTitle": "Maths for ML",
+      "category": "Machine Learning",
+      "author": "Nagendra Palla",
+      "description": "Learn the linear algebra, calculus, probability and statistics behind machine learning, with Python.",
+      "seoDescription": "Learn the linear algebra, calculus, probability and statistics behind machine learning, with Python. A free course with a full roadmap.",
+      "lede": "Learn the linear algebra, calculus, probability and statistics behind machine learning, with Python.",
+      "keywords": "mathematics for machine learning, machine learning course, free",
+      "tags": [
+        "Beginner to Intermediate",
+        "Free"
+      ],
+      "status": "soon",
+      "faqSet": "general",
+      "motif": "math",
+      "catalogueId": "T4-01"
+    },
+    {
+      "slug": "machine-learning",
+      "path": "/machine-learning",
+      "number": "56",
+      "kind": "leveled",
+      "title": "Machine Learning",
+      "shortTitle": "Machine Learning",
+      "category": "Machine Learning",
+      "author": "Nagendra Palla",
+      "description": "Learn classical machine learning: regression, classification, trees, ensembles, clustering and model evaluation.",
+      "seoDescription": "Learn classical machine learning: regression, classification, trees, ensembles, clustering and model evaluation. A free course with a full roadmap.",
+      "lede": "Learn classical machine learning: regression, classification, trees, ensembles, clustering and model evaluation.",
+      "keywords": "machine learning, machine learning course, free",
+      "tags": [
+        "Beginner to Advanced",
+        "Free"
+      ],
+      "status": "soon",
+      "faqSet": "general",
+      "motif": "math",
+      "catalogueId": "T4-02"
+    },
+    {
+      "slug": "artificial-intelligence",
+      "path": "/artificial-intelligence",
+      "number": "57",
+      "kind": "leveled",
+      "title": "Artificial and Computational Intelligence",
+      "shortTitle": "AI and Computational Intelligence",
+      "category": "Machine Learning",
+      "author": "Nagendra Palla",
+      "description": "Learn classic AI: search, knowledge, planning, probabilistic reasoning, evolutionary and fuzzy methods.",
+      "seoDescription": "Learn classic AI: search, knowledge, planning, probabilistic reasoning, evolutionary and fuzzy methods. A free course with a full roadmap.",
+      "lede": "Learn classic AI: search, knowledge, planning, probabilistic reasoning, evolutionary and fuzzy methods.",
+      "keywords": "artificial and computational intelligence, machine learning course, free",
+      "tags": [
+        "Intermediate to Advanced",
+        "Free"
+      ],
+      "status": "soon",
+      "faqSet": "general",
+      "motif": "flow",
+      "catalogueId": "T4-03"
+    },
+    {
+      "slug": "deep-neural-networks",
+      "path": "/deep-neural-networks",
+      "number": "58",
+      "kind": "leveled",
+      "title": "Deep Neural Networks",
+      "shortTitle": "Deep Neural Networks",
+      "category": "Machine Learning",
+      "author": "Nagendra Palla",
+      "description": "Learn neural networks: backpropagation, optimisation, convolutional and recurrent models, and how to train them well.",
+      "seoDescription": "Learn neural networks: backpropagation, optimisation, convolutional and recurrent models, and how to train them well. A free course with a full roadmap.",
+      "lede": "Learn neural networks: backpropagation, optimisation, convolutional and recurrent models, and how to train them well.",
+      "keywords": "deep neural networks, machine learning course, free",
+      "tags": [
+        "Intermediate to Advanced",
+        "Free"
+      ],
+      "status": "soon",
+      "faqSet": "general",
+      "motif": "neural",
+      "catalogueId": "T4-04"
+    },
+    {
+      "slug": "nlp",
+      "path": "/nlp",
+      "number": "59",
+      "kind": "leveled",
+      "title": "Natural Language Processing",
+      "shortTitle": "NLP",
+      "category": "Machine Learning",
+      "author": "Nagendra Palla",
+      "description": "Learn NLP: text processing, embeddings, classic models, transformers and building practical text pipelines.",
+      "seoDescription": "Learn NLP: text processing, embeddings, classic models, transformers and building practical text pipelines. A free course with a full roadmap.",
+      "lede": "Learn NLP: text processing, embeddings, classic models, transformers and building practical text pipelines.",
+      "keywords": "natural language processing, machine learning course, free",
+      "tags": [
+        "Intermediate to Advanced",
+        "Free"
+      ],
+      "status": "soon",
+      "faqSet": "general",
+      "motif": "lang",
+      "catalogueId": "T4-05"
+    },
+    {
+      "slug": "deep-reinforcement-learning",
+      "path": "/deep-reinforcement-learning",
+      "number": "60",
+      "kind": "leveled",
+      "title": "Deep Reinforcement Learning",
+      "shortTitle": "Deep Reinforcement Learning",
+      "category": "Machine Learning",
+      "author": "Nagendra Palla",
+      "description": "Learn reinforcement learning from the basics to deep RL: policies, value functions, Q-learning and policy gradients.",
+      "seoDescription": "Learn reinforcement learning from the basics to deep RL: policies, value functions, Q-learning and policy gradients. A free course with a full roadmap.",
+      "lede": "Learn reinforcement learning from the basics to deep RL: policies, value functions, Q-learning and policy gradients.",
+      "keywords": "deep reinforcement learning, machine learning course, free",
+      "tags": [
+        "Advanced",
+        "Free"
+      ],
+      "status": "soon",
+      "faqSet": "general",
+      "motif": "agent",
+      "catalogueId": "T4-06"
+    },
+    {
+      "slug": "computer-vision",
+      "path": "/computer-vision",
+      "number": "61",
+      "kind": "leveled",
+      "title": "Computer Vision",
+      "shortTitle": "Computer Vision",
+      "category": "Machine Learning",
+      "author": "Nagendra Palla",
+      "description": "Learn computer vision: image processing, convolutional networks, detection, segmentation and modern vision models.",
+      "seoDescription": "Learn computer vision: image processing, convolutional networks, detection, segmentation and modern vision models. A free course with a full roadmap.",
+      "lede": "Learn computer vision: image processing, convolutional networks, detection, segmentation and modern vision models.",
+      "keywords": "computer vision, machine learning course, free",
+      "tags": [
+        "Intermediate to Advanced",
+        "Free"
+      ],
+      "status": "soon",
+      "faqSet": "general",
+      "motif": "vision",
+      "catalogueId": "T4-07"
+    },
+    {
+      "slug": "applied-ai-projects",
+      "path": "/applied-ai-projects",
+      "number": "62",
+      "kind": "leveled",
+      "title": "Applied AI Projects",
+      "shortTitle": "Applied AI Projects",
+      "category": "Machine Learning",
+      "author": "Nagendra Palla",
+      "description": "Build complete AI projects: scoping, data, modelling, evaluation, deployment and presentation.",
+      "seoDescription": "Build complete AI projects: scoping, data, modelling, evaluation, deployment and presentation. A free course with a full roadmap.",
+      "lede": "Build complete AI projects: scoping, data, modelling, evaluation, deployment and presentation.",
+      "keywords": "applied ai projects, machine learning course, free",
+      "tags": [
+        "Intermediate to Advanced",
+        "Free"
+      ],
+      "status": "soon",
+      "faqSet": "general",
+      "motif": "chart",
+      "catalogueId": "T4-08"
+    },
+    {
+      "slug": "enterprise-ai-architecture",
+      "path": "/enterprise-ai-architecture",
+      "number": "63",
+      "kind": "leveled",
+      "title": "Enterprise AI Architecture",
+      "shortTitle": "Enterprise AI Architecture",
+      "category": "AI",
+      "author": "Nagendra Palla",
+      "description": "Architect AI in an organisation: platforms, data, integration with existing systems, governance and cost.",
+      "seoDescription": "Architect AI in an organisation: platforms, data, integration with existing systems, governance and cost. A free course with a full roadmap.",
+      "lede": "Architect AI in an organisation: platforms, data, integration with existing systems, governance and cost.",
+      "keywords": "enterprise ai architecture, ai course, free",
+      "tags": [
+        "Advanced",
+        "Free"
+      ],
+      "status": "soon",
+      "faqSet": "general",
+      "motif": "stack",
+      "catalogueId": "T6-02"
+    },
+    {
+      "slug": "agentic-ai-architecture",
+      "path": "/agentic-ai-architecture",
+      "number": "64",
+      "kind": "leveled",
+      "title": "Agentic AI Architecture",
+      "shortTitle": "Agentic AI Architecture",
+      "category": "AI",
+      "author": "Nagendra Palla",
+      "description": "Architect systems of agents: autonomy levels, orchestration, state, safety and the decisions that shape them.",
+      "seoDescription": "Architect systems of agents: autonomy levels, orchestration, state, safety and the decisions that shape them. A free course with a full roadmap.",
+      "lede": "Architect systems of agents: autonomy levels, orchestration, state, safety and the decisions that shape them.",
+      "keywords": "agentic ai architecture, ai course, free",
+      "tags": [
+        "Advanced",
+        "Free"
+      ],
+      "status": "soon",
+      "faqSet": "general",
+      "motif": "agent",
+      "catalogueId": "T6-03"
+    },
+    {
+      "slug": "multi-agent-systems",
+      "path": "/multi-agent-systems",
+      "number": "65",
+      "kind": "leveled",
+      "title": "Multi-Agent Systems",
+      "shortTitle": "Multi-Agent Systems",
+      "category": "AI",
+      "author": "Nagendra Palla",
+      "description": "Design systems where several agents coordinate: communication, delegation, shared state and failure modes.",
+      "seoDescription": "Design systems where several agents coordinate: communication, delegation, shared state and failure modes. A free course with a full roadmap.",
+      "lede": "Design systems where several agents coordinate: communication, delegation, shared state and failure modes.",
+      "keywords": "multi-agent systems, ai course, free",
+      "tags": [
+        "Advanced",
+        "Free"
+      ],
+      "status": "soon",
+      "faqSet": "general",
+      "motif": "people",
+      "catalogueId": "T6-04"
+    },
+    {
+      "slug": "ai-application-design-patterns",
+      "path": "/ai-application-design-patterns",
+      "number": "66",
+      "kind": "leveled",
+      "title": "AI Application Design Patterns",
+      "shortTitle": "AI Design Patterns",
+      "category": "AI",
+      "author": "Nagendra Palla",
+      "description": "Learn recurring designs in AI applications and when each applies: gateways, chains, RAG, agents and guardrails.",
+      "seoDescription": "Learn recurring designs in AI applications and when each applies: gateways, chains, RAG, agents and guardrails. A free course with a full roadmap.",
+      "lede": "Learn recurring designs in AI applications and when each applies: gateways, chains, RAG, agents and guardrails.",
+      "keywords": "ai application design patterns, ai course, free",
+      "tags": [
+        "Intermediate",
+        "Free"
+      ],
+      "status": "soon",
+      "faqSet": "general",
+      "motif": "sparkle",
+      "catalogueId": "T6-05"
+    },
+    {
+      "slug": "ai-infrastructure-deployment",
+      "path": "/ai-infrastructure-deployment",
+      "number": "67",
+      "kind": "leveled",
+      "title": "AI Infrastructure and Deployment",
+      "shortTitle": "AI Infrastructure",
+      "category": "AI",
+      "author": "Nagendra Palla",
+      "description": "Serve models and run AI workloads: hosting choices, scaling inference, release engineering and cost.",
+      "seoDescription": "Serve models and run AI workloads: hosting choices, scaling inference, release engineering and cost. A free course with a full roadmap.",
+      "lede": "Serve models and run AI workloads: hosting choices, scaling inference, release engineering and cost.",
+      "keywords": "ai infrastructure and deployment, ai course, free",
+      "tags": [
+        "Advanced",
+        "Free"
+      ],
+      "status": "soon",
+      "faqSet": "general",
+      "motif": "server",
+      "catalogueId": "T6-06"
+    },
+    {
+      "slug": "adlc",
+      "path": "/adlc",
+      "number": "68",
+      "kind": "leveled",
+      "title": "AI Development Lifecycle (ADLC)",
+      "shortTitle": "AI Development Lifecycle",
+      "category": "AI",
+      "author": "Nagendra Palla",
+      "description": "Manage the full lifecycle of AI systems: discovery, evaluation, deployment, monitoring, governance and improvement.",
+      "seoDescription": "Manage the full lifecycle of AI systems: discovery, evaluation, deployment, monitoring, governance and improvement. A free course with a full roadmap.",
+      "lede": "Manage the full lifecycle of AI systems: discovery, evaluation, deployment, monitoring, governance and improvement.",
+      "keywords": "ai development lifecycle (adlc), ai course, free",
+      "tags": [
+        "Intermediate",
+        "Free"
+      ],
+      "status": "soon",
+      "faqSet": "general",
+      "motif": "flow",
+      "catalogueId": "T6-07"
+    },
+    {
+      "slug": "production-ai-systems",
+      "path": "/production-ai-systems",
+      "number": "69",
+      "kind": "leveled",
+      "title": "Production AI Systems",
+      "shortTitle": "Production AI Systems",
+      "category": "AI",
+      "author": "Nagendra Palla",
+      "description": "Run AI in production: reliability, incidents, quality over time, security and operating cost.",
+      "seoDescription": "Run AI in production: reliability, incidents, quality over time, security and operating cost. A free course with a full roadmap.",
+      "lede": "Run AI in production: reliability, incidents, quality over time, security and operating cost.",
+      "keywords": "production ai systems, ai course, free",
+      "tags": [
+        "Advanced",
+        "Free"
+      ],
+      "status": "soon",
+      "faqSet": "general",
+      "motif": "chart",
+      "catalogueId": "T6-08"
+    },
+    {
+      "slug": "react",
+      "path": "/react",
+      "number": "70",
+      "kind": "leveled",
+      "title": "React",
+      "shortTitle": "React",
+      "category": "Frameworks",
+      "author": "Nagendra Palla",
+      "description": "Build user interfaces with React: components, state, hooks, data fetching, routing and testing.",
+      "seoDescription": "Build user interfaces with React: components, state, hooks, data fetching, routing and testing. A free course with a full roadmap.",
+      "lede": "Build user interfaces with React: components, state, hooks, data fetching, routing and testing.",
+      "keywords": "react, frameworks course, free",
+      "tags": [
+        "Beginner to Advanced",
+        "Free"
+      ],
+      "status": "soon",
+      "faqSet": "general",
+      "motif": "web",
+      "catalogueId": "T7-01"
+    },
+    {
+      "slug": "angular",
+      "path": "/angular",
+      "number": "71",
+      "kind": "leveled",
+      "title": "Angular",
+      "shortTitle": "Angular",
+      "category": "Frameworks",
+      "author": "Nagendra Palla",
+      "description": "Build applications with Angular and TypeScript: components, services, routing, forms, RxJS and testing.",
+      "seoDescription": "Build applications with Angular and TypeScript: components, services, routing, forms, RxJS and testing. A free course with a full roadmap.",
+      "lede": "Build applications with Angular and TypeScript: components, services, routing, forms, RxJS and testing.",
+      "keywords": "angular, frameworks course, free",
+      "tags": [
+        "Beginner to Advanced",
+        "Free"
+      ],
+      "status": "soon",
+      "faqSet": "general",
+      "motif": "window",
+      "catalogueId": "T7-02"
+    },
+    {
+      "slug": "nodejs",
+      "path": "/nodejs",
+      "number": "72",
+      "kind": "leveled",
+      "title": "Node.js",
+      "shortTitle": "Node.js",
+      "category": "Frameworks",
+      "author": "Nagendra Palla",
+      "description": "Build servers and tools with Node.js: the runtime, the event loop, APIs, streams, testing and deployment.",
+      "seoDescription": "Build servers and tools with Node.js: the runtime, the event loop, APIs, streams, testing and deployment. A free course with a full roadmap.",
+      "lede": "Build servers and tools with Node.js: the runtime, the event loop, APIs, streams, testing and deployment.",
+      "keywords": "node.js, frameworks course, free",
+      "tags": [
+        "Beginner to Advanced",
+        "Free"
+      ],
+      "status": "soon",
+      "faqSet": "general",
+      "motif": "server",
+      "catalogueId": "T7-03"
+    },
+    {
+      "slug": "full-stack-application-development",
+      "path": "/full-stack-application-development",
+      "number": "73",
+      "kind": "leveled",
+      "title": "Full-Stack Application Development",
+      "shortTitle": "Full-Stack Development",
+      "category": "Frameworks",
+      "author": "Nagendra Palla",
+      "description": "Build a complete application: interface, API, database, authentication, testing and deployment.",
+      "seoDescription": "Build a complete application: interface, API, database, authentication, testing and deployment. A free course with a full roadmap.",
+      "lede": "Build a complete application: interface, API, database, authentication, testing and deployment.",
+      "keywords": "full-stack application development, frameworks course, free",
+      "tags": [
+        "Intermediate to Advanced",
+        "Free"
+      ],
+      "status": "soon",
+      "faqSet": "general",
+      "motif": "stack",
+      "catalogueId": "T7-04"
+    },
+    {
+      "slug": "frontend-architecture",
+      "path": "/frontend-architecture",
+      "number": "74",
+      "kind": "leveled",
+      "title": "Frontend Architecture",
+      "shortTitle": "Frontend Architecture",
+      "category": "Frameworks",
+      "author": "Nagendra Palla",
+      "description": "Architect large front ends: structure, state, design systems, micro-frontends, performance and testing strategy.",
+      "seoDescription": "Architect large front ends: structure, state, design systems, micro-frontends, performance and testing strategy. A free course with a full roadmap.",
+      "lede": "Architect large front ends: structure, state, design systems, micro-frontends, performance and testing strategy.",
+      "keywords": "frontend architecture, frameworks course, free",
+      "tags": [
+        "Advanced",
+        "Free"
+      ],
+      "status": "soon",
+      "faqSet": "general",
+      "motif": "window",
+      "catalogueId": "T7-05"
+    },
+    {
+      "slug": "frontend-performance",
+      "path": "/frontend-performance",
+      "number": "75",
+      "kind": "leveled",
+      "title": "Frontend Performance and Optimization",
+      "shortTitle": "Frontend Performance",
+      "category": "Frameworks",
+      "author": "Nagendra Palla",
+      "description": "Make web pages fast: Core Web Vitals, loading, rendering, images, JavaScript cost and measurement.",
+      "seoDescription": "Make web pages fast: Core Web Vitals, loading, rendering, images, JavaScript cost and measurement. A free course with a full roadmap.",
+      "lede": "Make web pages fast: Core Web Vitals, loading, rendering, images, JavaScript cost and measurement.",
+      "keywords": "frontend performance and optimization, frameworks course, free",
+      "tags": [
+        "Intermediate to Advanced",
+        "Free"
+      ],
+      "status": "soon",
+      "faqSet": "general",
+      "motif": "perf",
+      "catalogueId": "T7-06"
+    },
+    {
+      "slug": "clean-code-refactoring",
+      "path": "/clean-code-refactoring",
+      "number": "76",
+      "kind": "leveled",
+      "title": "Clean Code and Refactoring",
+      "shortTitle": "Clean Code",
+      "category": "Engineering",
+      "author": "Nagendra Palla",
+      "description": "Write readable code and change existing code safely: naming, functions, smells and refactoring techniques.",
+      "seoDescription": "Write readable code and change existing code safely: naming, functions, smells and refactoring techniques. A free course with a full roadmap.",
+      "lede": "Write readable code and change existing code safely: naming, functions, smells and refactoring techniques.",
+      "keywords": "clean code and refactoring, engineering course, free",
+      "tags": [
+        "Beginner to Intermediate",
+        "Free"
+      ],
+      "status": "soon",
+      "faqSet": "general",
+      "motif": "refactor",
+      "catalogueId": "T8-01"
+    },
+    {
+      "slug": "software-testing-automation",
+      "path": "/software-testing-automation",
+      "number": "77",
+      "kind": "leveled",
+      "title": "Software Testing and Test Automation",
+      "shortTitle": "Testing and Automation",
+      "category": "Engineering",
+      "author": "Nagendra Palla",
+      "description": "Test software well: strategy, unit, integration and end-to-end tests, automation and test design.",
+      "seoDescription": "Test software well: strategy, unit, integration and end-to-end tests, automation and test design. A free course with a full roadmap.",
+      "lede": "Test software well: strategy, unit, integration and end-to-end tests, automation and test design.",
+      "keywords": "software testing and test automation, engineering course, free",
+      "tags": [
+        "Beginner to Advanced",
+        "Free"
+      ],
+      "status": "soon",
+      "faqSet": "general",
+      "motif": "tests",
+      "catalogueId": "T8-02"
+    },
+    {
+      "slug": "cicd-devops-fundamentals",
+      "path": "/cicd-devops-fundamentals",
+      "number": "78",
+      "kind": "leveled",
+      "title": "CI/CD and DevOps Fundamentals",
+      "shortTitle": "CI/CD and DevOps",
+      "category": "Engineering",
+      "author": "Nagendra Palla",
+      "description": "Build, test and deliver software automatically: pipelines, containers, infrastructure as code and monitoring.",
+      "seoDescription": "Build, test and deliver software automatically: pipelines, containers, infrastructure as code and monitoring. A free course with a full roadmap.",
+      "lede": "Build, test and deliver software automatically: pipelines, containers, infrastructure as code and monitoring.",
+      "keywords": "ci/cd and devops fundamentals, engineering course, free",
+      "tags": [
+        "Beginner to Intermediate",
+        "Free"
+      ],
+      "status": "soon",
+      "faqSet": "general",
+      "motif": "pipeline",
+      "catalogueId": "T8-03"
+    },
+    {
+      "slug": "cloud-native-development",
+      "path": "/cloud-native-development",
+      "number": "79",
+      "kind": "leveled",
+      "title": "Cloud-Native Application Development",
+      "shortTitle": "Cloud-Native Development",
+      "category": "Engineering",
+      "author": "Nagendra Palla",
+      "description": "Design and run applications for containers and managed services: twelve-factor ideas, Kubernetes, observability and resilience.",
+      "seoDescription": "Design and run applications for containers and managed services: twelve-factor ideas, Kubernetes, observability and resilience. A free course.",
+      "lede": "Design and run applications for containers and managed services: twelve-factor ideas, Kubernetes, observability and resilience.",
+      "keywords": "cloud-native application development, engineering course, free",
+      "tags": [
+        "Intermediate to Advanced",
+        "Free"
+      ],
+      "status": "soon",
+      "faqSet": "general",
+      "motif": "cloud",
+      "catalogueId": "T8-04"
+    },
+    {
+      "slug": "application-security",
+      "path": "/application-security",
+      "number": "80",
+      "kind": "leveled",
+      "title": "Application Security",
+      "shortTitle": "Application Security",
+      "category": "Engineering",
+      "author": "Nagendra Palla",
+      "description": "Find and prevent vulnerabilities in code: the OWASP risks, secure design, testing and secure delivery.",
+      "seoDescription": "Find and prevent vulnerabilities in code: the OWASP risks, secure design, testing and secure delivery. A free course with a full roadmap.",
+      "lede": "Find and prevent vulnerabilities in code: the OWASP risks, secure design, testing and secure delivery.",
+      "keywords": "application security, engineering course, free",
+      "tags": [
+        "Intermediate to Advanced",
+        "Free"
+      ],
+      "status": "soon",
+      "faqSet": "general",
+      "motif": "shield",
+      "catalogueId": "T8-05"
+    },
+    {
+      "slug": "performance-engineering",
+      "path": "/performance-engineering",
+      "number": "81",
+      "kind": "leveled",
+      "title": "Performance Engineering",
+      "shortTitle": "Performance Engineering",
+      "category": "Engineering",
+      "author": "Nagendra Palla",
+      "description": "Measure, profile and improve the performance of running systems: load, latency, memory and capacity.",
+      "seoDescription": "Measure, profile and improve the performance of running systems: load, latency, memory and capacity. A free course with a full roadmap.",
+      "lede": "Measure, profile and improve the performance of running systems: load, latency, memory and capacity.",
+      "keywords": "performance engineering, engineering course, free",
+      "tags": [
+        "Intermediate to Advanced",
+        "Free"
+      ],
+      "status": "soon",
+      "faqSet": "general",
+      "motif": "perf",
+      "catalogueId": "T8-06"
+    },
+    {
+      "slug": "technical-leadership",
+      "path": "/technical-leadership",
+      "number": "82",
+      "kind": "leveled",
+      "title": "Technical Leadership for Engineers",
+      "shortTitle": "Technical Leadership",
+      "category": "Engineering",
+      "author": "Nagendra Palla",
+      "description": "Lead technical work without necessarily managing people: direction, decisions, mentoring and influence.",
+      "seoDescription": "Lead technical work without necessarily managing people: direction, decisions, mentoring and influence. A free course with a full roadmap.",
+      "lede": "Lead technical work without necessarily managing people: direction, decisions, mentoring and influence.",
+      "keywords": "technical leadership for engineers, engineering course, free",
+      "tags": [
+        "Intermediate to Advanced",
+        "Free"
+      ],
+      "status": "soon",
+      "faqSet": "general",
+      "motif": "people",
+      "catalogueId": "T8-07"
+    },
+    {
+      "slug": "git-and-github",
+      "path": "/git-and-github",
+      "number": "83",
+      "kind": "leveled",
+      "title": "Git and GitHub for Developers",
+      "shortTitle": "Git and GitHub",
+      "category": "Engineering",
+      "author": "Nagendra Palla",
+      "description": "Use Git and GitHub with confidence: commits, branches, merging, pull requests, collaboration and recovering from mistakes.",
+      "seoDescription": "Use Git and GitHub with confidence: commits, branches, merging, pull requests, collaboration and recovering from mistakes. A free course with a full roadmap.",
+      "lede": "Use Git and GitHub with confidence: commits, branches, merging, pull requests, collaboration and recovering from mistakes.",
+      "keywords": "git and github for developers, engineering course, free",
+      "tags": [
+        "Beginner to Intermediate",
+        "Free"
+      ],
+      "status": "soon",
+      "faqSet": "general",
+      "motif": "git",
+      "catalogueId": "T8-08"
+    },
+    {
+      "slug": "cloud-fundamentals",
+      "path": "/cloud-fundamentals",
+      "number": "84",
+      "kind": "leveled",
+      "title": "Cloud Fundamentals",
+      "shortTitle": "Cloud Fundamentals",
+      "category": "Engineering",
+      "author": "Nagendra Palla",
+      "description": "Learn cloud computing: compute, storage, networking, databases, identity, cost and the main service models.",
+      "seoDescription": "Learn cloud computing: compute, storage, networking, databases, identity, cost and the main service models. A free course with a full roadmap.",
+      "lede": "Learn cloud computing: compute, storage, networking, databases, identity, cost and the main service models.",
+      "keywords": "cloud fundamentals, engineering course, free",
+      "tags": [
+        "Beginner to Intermediate",
+        "Free"
+      ],
+      "status": "soon",
+      "faqSet": "general",
+      "motif": "cloud",
+      "catalogueId": "T8-09"
+    },
+    {
+      "slug": "test-driven-development",
+      "path": "/test-driven-development",
+      "number": "85",
+      "kind": "leveled",
+      "title": "Test-Driven Development",
+      "shortTitle": "Test-Driven Development",
+      "category": "Engineering",
+      "author": "Nagendra Palla",
+      "description": "Learn TDD: the red-green-refactor cycle, designing through tests, and applying TDD to real code.",
+      "seoDescription": "Learn TDD: the red-green-refactor cycle, designing through tests, and applying TDD to real code. A free course with a full roadmap.",
+      "lede": "Learn TDD: the red-green-refactor cycle, designing through tests, and applying TDD to real code.",
+      "keywords": "test-driven development, engineering course, free",
+      "tags": [
+        "Beginner to Intermediate",
+        "Free"
+      ],
+      "status": "soon",
+      "faqSet": "general",
+      "motif": "tests",
+      "catalogueId": "T8-10"
+    },
+    {
+      "slug": "sdlc-methodologies",
+      "path": "/sdlc-methodologies",
+      "number": "86",
+      "kind": "leveled",
+      "title": "Software Development Life Cycle (SDLC) and Methodologies",
+      "shortTitle": "SDLC and Methodologies",
+      "category": "Engineering",
+      "author": "Nagendra Palla",
+      "description": "Learn how software is planned, built, tested and released: SDLC phases, Agile, Scrum, Kanban and DevOps.",
+      "seoDescription": "Learn how software is planned, built, tested and released: SDLC phases, Agile, Scrum, Kanban and DevOps. A free course with a full roadmap.",
+      "lede": "Learn how software is planned, built, tested and released: SDLC phases, Agile, Scrum, Kanban and DevOps.",
+      "keywords": "software development life cycle (sdlc) and methodologies, engineering course, free",
+      "tags": [
+        "Beginner to Intermediate",
+        "Free"
+      ],
+      "status": "soon",
+      "faqSet": "general",
+      "motif": "flow",
+      "catalogueId": "T8-11"
+    },
+    {
+      "slug": "django",
+      "path": "/django",
+      "number": "87",
+      "kind": "leveled",
+      "title": "Django",
+      "shortTitle": "Django",
+      "category": "Frameworks",
+      "author": "Nagendra Palla",
+      "description": "Build web applications with Django: models, views, templates, forms, the admin, REST APIs and deployment.",
+      "seoDescription": "Build web applications with Django: models, views, templates, forms, the admin, REST APIs and deployment. A free course with a full roadmap.",
+      "lede": "Build web applications with Django: models, views, templates, forms, the admin, REST APIs and deployment.",
+      "keywords": "django, frameworks course, free",
+      "tags": [
+        "Beginner to Advanced",
+        "Free"
+      ],
+      "status": "soon",
+      "faqSet": "general",
+      "motif": "server",
+      "catalogueId": "T10-01"
+    },
+    {
+      "slug": "fastapi",
+      "path": "/fastapi",
+      "number": "88",
+      "kind": "leveled",
+      "title": "FastAPI",
+      "shortTitle": "FastAPI",
+      "category": "Frameworks",
+      "author": "Nagendra Palla",
+      "description": "Build fast Python APIs with FastAPI: type hints, validation, async, dependency injection, databases and testing.",
+      "seoDescription": "Build fast Python APIs with FastAPI: type hints, validation, async, dependency injection, databases and testing. A free course with a full roadmap.",
+      "lede": "Build fast Python APIs with FastAPI: type hints, validation, async, dependency injection, databases and testing.",
+      "keywords": "fastapi, frameworks course, free",
+      "tags": [
+        "Beginner to Advanced",
+        "Free"
+      ],
+      "status": "soon",
+      "faqSet": "general",
+      "motif": "api",
+      "catalogueId": "T10-02"
+    },
+    {
+      "slug": "flask",
+      "path": "/flask",
+      "number": "89",
+      "kind": "leveled",
+      "title": "Flask",
+      "shortTitle": "Flask",
+      "category": "Frameworks",
+      "author": "Nagendra Palla",
+      "description": "Build web applications and APIs with Flask: routing, templates, extensions, testing and deployment.",
+      "seoDescription": "Build web applications and APIs with Flask: routing, templates, extensions, testing and deployment. A free course with a full roadmap.",
+      "lede": "Build web applications and APIs with Flask: routing, templates, extensions, testing and deployment.",
+      "keywords": "flask, frameworks course, free",
+      "tags": [
+        "Beginner to Intermediate",
+        "Free"
+      ],
+      "status": "soon",
+      "faqSet": "general",
+      "motif": "tokens",
+      "catalogueId": "T10-03"
+    },
+    {
+      "slug": "expressjs",
+      "path": "/expressjs",
+      "number": "90",
+      "kind": "leveled",
+      "title": "Express.js",
+      "shortTitle": "Express.js",
+      "category": "Frameworks",
+      "author": "Nagendra Palla",
+      "description": "Build web servers and APIs with Express: routing, middleware, validation, authentication and testing.",
+      "seoDescription": "Build web servers and APIs with Express: routing, middleware, validation, authentication and testing. A free course with a full roadmap.",
+      "lede": "Build web servers and APIs with Express: routing, middleware, validation, authentication and testing.",
+      "keywords": "express.js, frameworks course, free",
+      "tags": [
+        "Beginner to Intermediate",
+        "Free"
+      ],
+      "status": "soon",
+      "faqSet": "general",
+      "motif": "api",
+      "catalogueId": "T10-04"
+    },
+    {
+      "slug": "nestjs",
+      "path": "/nestjs",
+      "number": "91",
+      "kind": "leveled",
+      "title": "NestJS",
+      "shortTitle": "NestJS",
+      "category": "Frameworks",
+      "author": "Nagendra Palla",
+      "description": "Build structured back ends with NestJS and TypeScript: modules, providers, controllers, pipes, guards and testing.",
+      "seoDescription": "Build structured back ends with NestJS and TypeScript: modules, providers, controllers, pipes, guards and testing. A free course with a full roadmap.",
+      "lede": "Build structured back ends with NestJS and TypeScript: modules, providers, controllers, pipes, guards and testing.",
+      "keywords": "nestjs, frameworks course, free",
+      "tags": [
+        "Intermediate to Advanced",
+        "Free"
+      ],
+      "status": "soon",
+      "faqSet": "general",
+      "motif": "stack",
+      "catalogueId": "T10-05"
+    },
+    {
+      "slug": "nextjs",
+      "path": "/nextjs",
+      "number": "92",
+      "kind": "leveled",
+      "title": "Next.js",
+      "shortTitle": "Next.js",
+      "category": "Frameworks",
+      "author": "Nagendra Palla",
+      "description": "Build full-stack React applications with Next.js: routing, rendering strategies, data fetching, APIs and deployment.",
+      "seoDescription": "Build full-stack React applications with Next.js: routing, rendering strategies, data fetching, APIs and deployment. A free course with a full roadmap.",
+      "lede": "Build full-stack React applications with Next.js: routing, rendering strategies, data fetching, APIs and deployment.",
+      "keywords": "next.js, frameworks course, free",
+      "tags": [
+        "Intermediate to Advanced",
+        "Free"
+      ],
+      "status": "soon",
+      "faqSet": "general",
+      "motif": "web",
+      "catalogueId": "T10-06"
     }
   ],
   "faqSets": {
@@ -738,7 +2220,59 @@
           "a": "It is free and there is no account. Your progress is saved in your own browser."
         }
       ],
-      "howTitle": "Learn by doing, with your own tools"
+      "howTitle": "Learn by doing, with your own tools",
+      "levelsTail": "from the first steps to advanced practice"
+    },
+    "general": {
+      "howTitle": "Learn by doing, with your own tools",
+      "levelsTail": "from the first steps to advanced practice",
+      "setupCta": "See what you need first",
+      "runtimeCopy": {
+        "runDetail": "Nothing runs on this site. You practise with your own tools, as you will at work.",
+        "versionQuestion": "Which versions does it use?",
+        "versionAnswer": "The lessons teach ideas that hold across versions, and each lesson names the version it was checked against.",
+        "readyNote": "This course is on the roadmap. It opens when its first level is ready."
+      },
+      "how": [
+        [
+          "book",
+          "Read a short lesson",
+          "Plain explanations, diagrams and worked examples."
+        ],
+        [
+          "device",
+          "Practise with your own tools",
+          "{runDetail}"
+        ],
+        [
+          "target",
+          "Work through exercises",
+          "Build, fix or design something small, with a way to judge your own answer."
+        ],
+        [
+          "check",
+          "Check and build",
+          "Each module ends with a review, a project and interview questions."
+        ]
+      ],
+      "faq": [
+        {
+          "q": "Do I need prior knowledge?",
+          "a": "Each course says what it assumes. Beginner levels start from the basics, and later levels build on them, so you can start at the level that fits you."
+        },
+        {
+          "q": "What do I need?",
+          "a": "A computer with a browser and, for lessons with code, the free tools the course names."
+        },
+        {
+          "q": "Why is this course marked coming soon?",
+          "a": "The roadmap is public so you can see where the course is going. Each lesson is written, its examples are checked, and then it opens, a level at a time."
+        },
+        {
+          "q": "Is it free? Do I need an account?",
+          "a": "It is free and there is no account. Your progress is saved in your own browser."
+        }
+      ]
     }
   }
 }

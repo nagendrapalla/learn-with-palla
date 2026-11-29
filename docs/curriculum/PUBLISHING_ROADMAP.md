@@ -164,10 +164,37 @@ is only fully followable once they are Published.
 Phase gate: a learner who has finished the Foundation can finish one track's capstone for their role. The four
 tracks publish one at a time. The recommended first is T9-01.
 
+### Phase 10: Extended catalogue
+
+Courses added after the first phase plan. Each follows the phase of the course it extends, and the order below is a suggestion.
+
+| Course | ID | Status | Fits after |
+| --- | --- | --- | --- |
+| Git and GitHub for Developers | T8-08 | In progress (roadmap) | Any course: Git is useful from the first project |
+| Cracking the Coding Interview for SDE Jobs | T1-09 | In progress (roadmap) | T1-04 DSA using Python |
+| Django | T10-01 | In progress (roadmap) | T1-03 Python |
+| FastAPI | T10-02 | In progress (roadmap) | T1-03 Python |
+| Flask | T10-03 | In progress (roadmap) | T1-03 Python |
+| Express.js | T10-04 | In progress (roadmap) | T1-05 JavaScript |
+| NestJS | T10-05 | In progress (roadmap) | T10-04 Express.js |
+| Next.js | T10-06 | In progress (roadmap) | T7-01 React |
+| Cloud Fundamentals | T8-09 | In progress (roadmap) | Phase 2 |
+| Test-Driven Development | T8-10 | In progress (roadmap) | T8-02 Testing |
+| Software Development Life Cycle (SDLC) and Methodologies | T8-11 | In progress (roadmap) | Phase 2 |
+| Software Architecture Patterns | T3-12 | In progress (roadmap) | T3-01 |
+| Architecting Modern Applications | T3-13 | In progress (roadmap) | T3-12 |
+| Attribute-Driven Design (ADD) | T3-11 | In progress (roadmap) | T3-09 |
+| Security Considerations for Software Architects | T3-14 | In progress (roadmap) | T3-01 |
+| Documenting and Reviewing Software Architectures | T3-15 | In progress (roadmap) | T3-09 |
+| DevOps and Software Architecture | T3-16 | In progress (roadmap) | T8-03 |
+| Soft Skills for Software Architects | T3-17 | In progress (roadmap) | T3-10 |
+
+Phase gate: each course in this phase is Published only after its prerequisites in the table above exist.
+
 ## Check: every catalogue course has exactly one phase
 
-All 74 active catalogue courses appear in exactly one phase (T1-02 is retired and is in none): Phase 1 has 5, Phase 2 has 9, Phase 3 has 11,
-Phase 4 has 5, Phase 5 has 11, Phase 6 has 8, Phase 7 has 8, Phase 8 has 13 and Phase 9 has 4. Phase 4 lists five items and five courses.
+All 92 active catalogue courses appear in exactly one phase (T1-02 is retired and is in none): Phase 1 has 5, Phase 2 has 9, Phase 3 has 11,
+Phase 4 has 5, Phase 5 has 11, Phase 6 has 8, Phase 7 has 8, Phase 8 has 13, Phase 9 has 4 and Phase 10 has 18. Phase 4 lists five items and five courses.
 Update these counts when a course is added.
 
 ## Open decisions

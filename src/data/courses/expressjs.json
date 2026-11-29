@@ -1,0 +1,502 @@
+{
+  "start": {
+    "id": "start",
+    "title": "Start here",
+    "items": [
+      {
+        "id": "setup",
+        "kind": "setup",
+        "number": 0,
+        "title": "Before you start: prerequisites and tools",
+        "topic": "What you need, and how the course is organised",
+        "published": false
+      }
+    ]
+  },
+  "levels": [
+    {
+      "id": "beginner",
+      "name": "Level 1: Beginner",
+      "short": "Beginner",
+      "objective": "Build a first Express server.",
+      "completion": [
+        "Define routes and middleware",
+        "Build a JSON API",
+        "Handle errors"
+      ],
+      "modules": [
+        {
+          "id": "m01",
+          "number": 1,
+          "title": "Getting started",
+          "summary": "What Express is, routes and handlers and middleware.",
+          "topicCount": 5,
+          "projectCount": 0,
+          "plannedLessons": 5,
+          "items": [
+            {
+              "id": "m01-overview",
+              "kind": "overview",
+              "title": "Module 1: Getting started",
+              "topic": "What Express is, routes and handlers and middleware.",
+              "published": false
+            },
+            {
+              "id": "m01-what-express-is",
+              "kind": "lesson",
+              "number": 1,
+              "title": "What Express is",
+              "topic": "Getting started",
+              "published": false
+            },
+            {
+              "id": "m01-routes-and-handlers",
+              "kind": "lesson",
+              "number": 2,
+              "title": "Routes and handlers",
+              "topic": "Getting started",
+              "published": false
+            },
+            {
+              "id": "m01-middleware",
+              "kind": "lesson",
+              "number": 3,
+              "title": "Middleware",
+              "topic": "Getting started",
+              "published": false
+            },
+            {
+              "id": "m01-request-and-response",
+              "kind": "lesson",
+              "number": 4,
+              "title": "Request and response",
+              "topic": "Getting started",
+              "published": false
+            },
+            {
+              "id": "m01-static-files",
+              "kind": "lesson",
+              "number": 5,
+              "title": "Static files",
+              "topic": "Getting started",
+              "published": false
+            },
+            {
+              "id": "m01-review",
+              "kind": "review",
+              "title": "Module 1 review",
+              "topic": "Check what you learned in Module 1",
+              "published": false
+            },
+            {
+              "id": "m01-interview",
+              "kind": "interview",
+              "title": "Module 1 interview questions",
+              "topic": "Interview questions on getting started",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m02",
+          "number": 2,
+          "title": "Building APIs",
+          "summary": "REST design, validation and error handling.",
+          "topicCount": 5,
+          "projectCount": 0,
+          "plannedLessons": 5,
+          "items": [
+            {
+              "id": "m02-overview",
+              "kind": "overview",
+              "title": "Module 2: Building APIs",
+              "topic": "REST design, validation and error handling.",
+              "published": false
+            },
+            {
+              "id": "m02-rest-design",
+              "kind": "lesson",
+              "number": 6,
+              "title": "REST design",
+              "topic": "Building APIs",
+              "published": false
+            },
+            {
+              "id": "m02-validation",
+              "kind": "lesson",
+              "number": 7,
+              "title": "Validation",
+              "topic": "Building APIs",
+              "published": false
+            },
+            {
+              "id": "m02-error-handling",
+              "kind": "lesson",
+              "number": 8,
+              "title": "Error handling",
+              "topic": "Building APIs",
+              "published": false
+            },
+            {
+              "id": "m02-databases-from-express",
+              "kind": "lesson",
+              "number": 9,
+              "title": "Databases from Express",
+              "topic": "Building APIs",
+              "published": false
+            },
+            {
+              "id": "m02-environment-configuration",
+              "kind": "lesson",
+              "number": 10,
+              "title": "Environment configuration",
+              "topic": "Building APIs",
+              "published": false
+            },
+            {
+              "id": "m02-review",
+              "kind": "review",
+              "title": "Module 2 review",
+              "topic": "Check what you learned in Module 2",
+              "published": false
+            },
+            {
+              "id": "m02-interview",
+              "kind": "interview",
+              "title": "Module 2 interview questions",
+              "topic": "Interview questions on building apis",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m03",
+          "number": 3,
+          "title": "Beginner projects",
+          "summary": "Projects that use what this level taught, small to demanding.",
+          "topicCount": 0,
+          "projectCount": 2,
+          "plannedLessons": 0,
+          "items": [
+            {
+              "id": "m03-overview",
+              "kind": "overview",
+              "title": "Module 3: Beginner projects",
+              "topic": "Projects that use what this level taught, small to demanding.",
+              "published": false
+            },
+            {
+              "id": "m03-bookmarks-api",
+              "kind": "project",
+              "number": 26,
+              "title": "Project: Bookmarks API",
+              "topic": "Bookmarks API",
+              "published": false
+            },
+            {
+              "id": "m03-todo-api",
+              "kind": "project",
+              "number": 27,
+              "title": "Project: Todo API",
+              "topic": "Todo API",
+              "published": false
+            },
+            {
+              "id": "m03-review",
+              "kind": "review",
+              "title": "Module 3 review",
+              "topic": "Check what you learned in Module 3",
+              "published": false
+            },
+            {
+              "id": "m03-interview",
+              "kind": "interview",
+              "title": "Module 3 interview questions",
+              "topic": "Interview questions on beginner projects",
+              "published": false
+            }
+          ],
+          "projects": [
+            "Bookmarks API",
+            "Todo API"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "intermediate",
+      "name": "Level 2: Intermediate",
+      "short": "Intermediate",
+      "objective": "Secure, test and structure Express applications.",
+      "completion": [
+        "Add authentication",
+        "Structure a larger application",
+        "Test and deploy"
+      ],
+      "modules": [
+        {
+          "id": "m04",
+          "number": 4,
+          "title": "Security",
+          "summary": "Sessions and tokens, password hashing and helmet and security headers.",
+          "topicCount": 5,
+          "projectCount": 0,
+          "plannedLessons": 5,
+          "items": [
+            {
+              "id": "m04-overview",
+              "kind": "overview",
+              "title": "Module 4: Security",
+              "topic": "Sessions and tokens, password hashing and helmet and security headers.",
+              "published": false
+            },
+            {
+              "id": "m04-sessions-and-tokens",
+              "kind": "lesson",
+              "number": 11,
+              "title": "Sessions and tokens",
+              "topic": "Security",
+              "published": false
+            },
+            {
+              "id": "m04-password-hashing",
+              "kind": "lesson",
+              "number": 12,
+              "title": "Password hashing",
+              "topic": "Security",
+              "published": false
+            },
+            {
+              "id": "m04-helmet-and-security-headers",
+              "kind": "lesson",
+              "number": 13,
+              "title": "Helmet and security headers",
+              "topic": "Security",
+              "published": false
+            },
+            {
+              "id": "m04-rate-limiting",
+              "kind": "lesson",
+              "number": 14,
+              "title": "Rate limiting",
+              "topic": "Security",
+              "published": false
+            },
+            {
+              "id": "m04-input-sanitisation",
+              "kind": "lesson",
+              "number": 15,
+              "title": "Input sanitisation",
+              "topic": "Security",
+              "published": false
+            },
+            {
+              "id": "m04-review",
+              "kind": "review",
+              "title": "Module 4 review",
+              "topic": "Check what you learned in Module 4",
+              "published": false
+            },
+            {
+              "id": "m04-interview",
+              "kind": "interview",
+              "title": "Module 4 interview questions",
+              "topic": "Interview questions on security",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m05",
+          "number": 5,
+          "title": "Structure and quality",
+          "summary": "Project layout, dependency injection patterns and testing with Supertest.",
+          "topicCount": 5,
+          "projectCount": 0,
+          "plannedLessons": 5,
+          "items": [
+            {
+              "id": "m05-overview",
+              "kind": "overview",
+              "title": "Module 5: Structure and quality",
+              "topic": "Project layout, dependency injection patterns and testing with Supertest.",
+              "published": false
+            },
+            {
+              "id": "m05-project-layout",
+              "kind": "lesson",
+              "number": 16,
+              "title": "Project layout",
+              "topic": "Structure and quality",
+              "published": false
+            },
+            {
+              "id": "m05-dependency-injection-patterns",
+              "kind": "lesson",
+              "number": 17,
+              "title": "Dependency injection patterns",
+              "topic": "Structure and quality",
+              "published": false
+            },
+            {
+              "id": "m05-testing-with-supertest",
+              "kind": "lesson",
+              "number": 18,
+              "title": "Testing with Supertest",
+              "topic": "Structure and quality",
+              "published": false
+            },
+            {
+              "id": "m05-logging",
+              "kind": "lesson",
+              "number": 19,
+              "title": "Logging",
+              "topic": "Structure and quality",
+              "published": false
+            },
+            {
+              "id": "m05-documentation",
+              "kind": "lesson",
+              "number": 20,
+              "title": "Documentation",
+              "topic": "Structure and quality",
+              "published": false
+            },
+            {
+              "id": "m05-review",
+              "kind": "review",
+              "title": "Module 5 review",
+              "topic": "Check what you learned in Module 5",
+              "published": false
+            },
+            {
+              "id": "m05-interview",
+              "kind": "interview",
+              "title": "Module 5 interview questions",
+              "topic": "Interview questions on structure and quality",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m06",
+          "number": 6,
+          "title": "Production",
+          "summary": "Process management, containers and caching.",
+          "topicCount": 5,
+          "projectCount": 0,
+          "plannedLessons": 5,
+          "items": [
+            {
+              "id": "m06-overview",
+              "kind": "overview",
+              "title": "Module 6: Production",
+              "topic": "Process management, containers and caching.",
+              "published": false
+            },
+            {
+              "id": "m06-process-management",
+              "kind": "lesson",
+              "number": 21,
+              "title": "Process management",
+              "topic": "Production",
+              "published": false
+            },
+            {
+              "id": "m06-containers",
+              "kind": "lesson",
+              "number": 22,
+              "title": "Containers",
+              "topic": "Production",
+              "published": false
+            },
+            {
+              "id": "m06-caching",
+              "kind": "lesson",
+              "number": 23,
+              "title": "Caching",
+              "topic": "Production",
+              "published": false
+            },
+            {
+              "id": "m06-graceful-shutdown",
+              "kind": "lesson",
+              "number": 24,
+              "title": "Graceful shutdown",
+              "topic": "Production",
+              "published": false
+            },
+            {
+              "id": "m06-monitoring",
+              "kind": "lesson",
+              "number": 25,
+              "title": "Monitoring",
+              "topic": "Production",
+              "published": false
+            },
+            {
+              "id": "m06-review",
+              "kind": "review",
+              "title": "Module 6 review",
+              "topic": "Check what you learned in Module 6",
+              "published": false
+            },
+            {
+              "id": "m06-interview",
+              "kind": "interview",
+              "title": "Module 6 interview questions",
+              "topic": "Interview questions on production",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m07",
+          "number": 7,
+          "title": "Intermediate projects",
+          "summary": "Projects that use what this level taught, small to demanding.",
+          "topicCount": 0,
+          "projectCount": 1,
+          "plannedLessons": 0,
+          "items": [
+            {
+              "id": "m07-overview",
+              "kind": "overview",
+              "title": "Module 7: Intermediate projects",
+              "topic": "Projects that use what this level taught, small to demanding.",
+              "published": false
+            },
+            {
+              "id": "m07-capstone-a-deployed-express-api-with-tes",
+              "kind": "project",
+              "number": 28,
+              "title": "Capstone: a deployed Express API with tests and CI",
+              "topic": "a deployed Express API with tests and CI",
+              "published": false
+            },
+            {
+              "id": "m07-review",
+              "kind": "review",
+              "title": "Module 7 review",
+              "topic": "Check what you learned in Module 7",
+              "published": false
+            },
+            {
+              "id": "m07-interview",
+              "kind": "interview",
+              "title": "Module 7 interview questions",
+              "topic": "Interview questions on intermediate projects",
+              "published": false
+            }
+          ],
+          "projects": [
+            "Capstone: a deployed Express API with tests and CI"
+          ]
+        }
+      ]
+    }
+  ],
+  "capstone": [
+    "a deployed Express API with tests and CI"
+  ]
+}

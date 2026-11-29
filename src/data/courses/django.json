@@ -1,0 +1,731 @@
+{
+  "start": {
+    "id": "start",
+    "title": "Start here",
+    "items": [
+      {
+        "id": "setup",
+        "kind": "setup",
+        "number": 0,
+        "title": "Before you start: prerequisites and tools",
+        "topic": "What you need, and how the course is organised",
+        "published": false
+      }
+    ]
+  },
+  "levels": [
+    {
+      "id": "beginner",
+      "name": "Level 1: Beginner",
+      "short": "Beginner",
+      "objective": "Build a first Django application.",
+      "completion": [
+        "Create models and views",
+        "Render pages with templates",
+        "Use the admin and forms"
+      ],
+      "modules": [
+        {
+          "id": "m01",
+          "number": 1,
+          "title": "Getting started",
+          "summary": "What Django is, project and apps and uRLs and views.",
+          "topicCount": 5,
+          "projectCount": 0,
+          "plannedLessons": 5,
+          "items": [
+            {
+              "id": "m01-overview",
+              "kind": "overview",
+              "title": "Module 1: Getting started",
+              "topic": "What Django is, project and apps and uRLs and views.",
+              "published": false
+            },
+            {
+              "id": "m01-what-django-is",
+              "kind": "lesson",
+              "number": 1,
+              "title": "What Django is",
+              "topic": "Getting started",
+              "published": false
+            },
+            {
+              "id": "m01-project-and-apps",
+              "kind": "lesson",
+              "number": 2,
+              "title": "Project and apps",
+              "topic": "Getting started",
+              "published": false
+            },
+            {
+              "id": "m01-urls-and-views",
+              "kind": "lesson",
+              "number": 3,
+              "title": "URLs and views",
+              "topic": "Getting started",
+              "published": false
+            },
+            {
+              "id": "m01-templates",
+              "kind": "lesson",
+              "number": 4,
+              "title": "Templates",
+              "topic": "Getting started",
+              "published": false
+            },
+            {
+              "id": "m01-static-files",
+              "kind": "lesson",
+              "number": 5,
+              "title": "Static files",
+              "topic": "Getting started",
+              "published": false
+            },
+            {
+              "id": "m01-review",
+              "kind": "review",
+              "title": "Module 1 review",
+              "topic": "Check what you learned in Module 1",
+              "published": false
+            },
+            {
+              "id": "m01-interview",
+              "kind": "interview",
+              "title": "Module 1 interview questions",
+              "topic": "Interview questions on getting started",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m02",
+          "number": 2,
+          "title": "Models and the ORM",
+          "summary": "Models and migrations, querying with the ORM and relationships.",
+          "topicCount": 5,
+          "projectCount": 0,
+          "plannedLessons": 5,
+          "items": [
+            {
+              "id": "m02-overview",
+              "kind": "overview",
+              "title": "Module 2: Models and the ORM",
+              "topic": "Models and migrations, querying with the ORM and relationships.",
+              "published": false
+            },
+            {
+              "id": "m02-models-and-migrations",
+              "kind": "lesson",
+              "number": 6,
+              "title": "Models and migrations",
+              "topic": "Models and the ORM",
+              "published": false
+            },
+            {
+              "id": "m02-querying-with-the-orm",
+              "kind": "lesson",
+              "number": 7,
+              "title": "Querying with the ORM",
+              "topic": "Models and the ORM",
+              "published": false
+            },
+            {
+              "id": "m02-relationships",
+              "kind": "lesson",
+              "number": 8,
+              "title": "Relationships",
+              "topic": "Models and the ORM",
+              "published": false
+            },
+            {
+              "id": "m02-the-admin-site",
+              "kind": "lesson",
+              "number": 9,
+              "title": "The admin site",
+              "topic": "Models and the ORM",
+              "published": false
+            },
+            {
+              "id": "m02-fixtures",
+              "kind": "lesson",
+              "number": 10,
+              "title": "Fixtures",
+              "topic": "Models and the ORM",
+              "published": false
+            },
+            {
+              "id": "m02-review",
+              "kind": "review",
+              "title": "Module 2 review",
+              "topic": "Check what you learned in Module 2",
+              "published": false
+            },
+            {
+              "id": "m02-interview",
+              "kind": "interview",
+              "title": "Module 2 interview questions",
+              "topic": "Interview questions on models and the orm",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m03",
+          "number": 3,
+          "title": "Forms and users",
+          "summary": "Forms and validation, authentication and permissions.",
+          "topicCount": 5,
+          "projectCount": 0,
+          "plannedLessons": 5,
+          "items": [
+            {
+              "id": "m03-overview",
+              "kind": "overview",
+              "title": "Module 3: Forms and users",
+              "topic": "Forms and validation, authentication and permissions.",
+              "published": false
+            },
+            {
+              "id": "m03-forms-and-validation",
+              "kind": "lesson",
+              "number": 11,
+              "title": "Forms and validation",
+              "topic": "Forms and users",
+              "published": false
+            },
+            {
+              "id": "m03-authentication",
+              "kind": "lesson",
+              "number": 12,
+              "title": "Authentication",
+              "topic": "Forms and users",
+              "published": false
+            },
+            {
+              "id": "m03-permissions",
+              "kind": "lesson",
+              "number": 13,
+              "title": "Permissions",
+              "topic": "Forms and users",
+              "published": false
+            },
+            {
+              "id": "m03-sessions",
+              "kind": "lesson",
+              "number": 14,
+              "title": "Sessions",
+              "topic": "Forms and users",
+              "published": false
+            },
+            {
+              "id": "m03-messages",
+              "kind": "lesson",
+              "number": 15,
+              "title": "Messages",
+              "topic": "Forms and users",
+              "published": false
+            },
+            {
+              "id": "m03-review",
+              "kind": "review",
+              "title": "Module 3 review",
+              "topic": "Check what you learned in Module 3",
+              "published": false
+            },
+            {
+              "id": "m03-interview",
+              "kind": "interview",
+              "title": "Module 3 interview questions",
+              "topic": "Interview questions on forms and users",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m04",
+          "number": 4,
+          "title": "Beginner projects",
+          "summary": "Projects that use what this level taught, small to demanding.",
+          "topicCount": 0,
+          "projectCount": 2,
+          "plannedLessons": 0,
+          "items": [
+            {
+              "id": "m04-overview",
+              "kind": "overview",
+              "title": "Module 4: Beginner projects",
+              "topic": "Projects that use what this level taught, small to demanding.",
+              "published": false
+            },
+            {
+              "id": "m04-blog",
+              "kind": "project",
+              "number": 41,
+              "title": "Project: Blog",
+              "topic": "Blog",
+              "published": false
+            },
+            {
+              "id": "m04-task-tracker",
+              "kind": "project",
+              "number": 42,
+              "title": "Project: Task tracker",
+              "topic": "Task tracker",
+              "published": false
+            },
+            {
+              "id": "m04-review",
+              "kind": "review",
+              "title": "Module 4 review",
+              "topic": "Check what you learned in Module 4",
+              "published": false
+            },
+            {
+              "id": "m04-interview",
+              "kind": "interview",
+              "title": "Module 4 interview questions",
+              "topic": "Interview questions on beginner projects",
+              "published": false
+            }
+          ],
+          "projects": [
+            "Blog",
+            "Task tracker"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "intermediate",
+      "name": "Level 2: Intermediate",
+      "short": "Intermediate",
+      "objective": "Build APIs and test Django applications.",
+      "completion": [
+        "Build a REST API",
+        "Test and secure an application",
+        "Handle background work"
+      ],
+      "modules": [
+        {
+          "id": "m05",
+          "number": 5,
+          "title": "REST with Django",
+          "summary": "Django REST Framework, serializers and viewsets and authentication for APIs.",
+          "topicCount": 5,
+          "projectCount": 0,
+          "plannedLessons": 5,
+          "items": [
+            {
+              "id": "m05-overview",
+              "kind": "overview",
+              "title": "Module 5: REST with Django",
+              "topic": "Django REST Framework, serializers and viewsets and authentication for APIs.",
+              "published": false
+            },
+            {
+              "id": "m05-django-rest-framework",
+              "kind": "lesson",
+              "number": 16,
+              "title": "Django REST Framework",
+              "topic": "REST with Django",
+              "published": false
+            },
+            {
+              "id": "m05-serializers-and-viewsets",
+              "kind": "lesson",
+              "number": 17,
+              "title": "Serializers and viewsets",
+              "topic": "REST with Django",
+              "published": false
+            },
+            {
+              "id": "m05-authentication-for-apis",
+              "kind": "lesson",
+              "number": 18,
+              "title": "Authentication for APIs",
+              "topic": "REST with Django",
+              "published": false
+            },
+            {
+              "id": "m05-filtering-and-pagination",
+              "kind": "lesson",
+              "number": 19,
+              "title": "Filtering and pagination",
+              "topic": "REST with Django",
+              "published": false
+            },
+            {
+              "id": "m05-api-documentation",
+              "kind": "lesson",
+              "number": 20,
+              "title": "API documentation",
+              "topic": "REST with Django",
+              "published": false
+            },
+            {
+              "id": "m05-review",
+              "kind": "review",
+              "title": "Module 5 review",
+              "topic": "Check what you learned in Module 5",
+              "published": false
+            },
+            {
+              "id": "m05-interview",
+              "kind": "interview",
+              "title": "Module 5 interview questions",
+              "topic": "Interview questions on rest with django",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m06",
+          "number": 6,
+          "title": "Quality and security",
+          "summary": "Testing, security features and performance and the N+1 problem.",
+          "topicCount": 5,
+          "projectCount": 0,
+          "plannedLessons": 5,
+          "items": [
+            {
+              "id": "m06-overview",
+              "kind": "overview",
+              "title": "Module 6: Quality and security",
+              "topic": "Testing, security features and performance and the N+1 problem.",
+              "published": false
+            },
+            {
+              "id": "m06-testing",
+              "kind": "lesson",
+              "number": 21,
+              "title": "Testing",
+              "topic": "Quality and security",
+              "published": false
+            },
+            {
+              "id": "m06-security-features",
+              "kind": "lesson",
+              "number": 22,
+              "title": "Security features",
+              "topic": "Quality and security",
+              "published": false
+            },
+            {
+              "id": "m06-performance-and-the-n-1-problem",
+              "kind": "lesson",
+              "number": 23,
+              "title": "Performance and the N+1 problem",
+              "topic": "Quality and security",
+              "published": false
+            },
+            {
+              "id": "m06-caching",
+              "kind": "lesson",
+              "number": 24,
+              "title": "Caching",
+              "topic": "Quality and security",
+              "published": false
+            },
+            {
+              "id": "m06-logging",
+              "kind": "lesson",
+              "number": 25,
+              "title": "Logging",
+              "topic": "Quality and security",
+              "published": false
+            },
+            {
+              "id": "m06-review",
+              "kind": "review",
+              "title": "Module 6 review",
+              "topic": "Check what you learned in Module 6",
+              "published": false
+            },
+            {
+              "id": "m06-interview",
+              "kind": "interview",
+              "title": "Module 6 interview questions",
+              "topic": "Interview questions on quality and security",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m07",
+          "number": 7,
+          "title": "Beyond requests",
+          "summary": "Background tasks, signals and custom management commands.",
+          "topicCount": 5,
+          "projectCount": 0,
+          "plannedLessons": 5,
+          "items": [
+            {
+              "id": "m07-overview",
+              "kind": "overview",
+              "title": "Module 7: Beyond requests",
+              "topic": "Background tasks, signals and custom management commands.",
+              "published": false
+            },
+            {
+              "id": "m07-background-tasks",
+              "kind": "lesson",
+              "number": 26,
+              "title": "Background tasks",
+              "topic": "Beyond requests",
+              "published": false
+            },
+            {
+              "id": "m07-signals",
+              "kind": "lesson",
+              "number": 27,
+              "title": "Signals",
+              "topic": "Beyond requests",
+              "published": false
+            },
+            {
+              "id": "m07-custom-management-commands",
+              "kind": "lesson",
+              "number": 28,
+              "title": "Custom management commands",
+              "topic": "Beyond requests",
+              "published": false
+            },
+            {
+              "id": "m07-email",
+              "kind": "lesson",
+              "number": 29,
+              "title": "Email",
+              "topic": "Beyond requests",
+              "published": false
+            },
+            {
+              "id": "m07-file-storage",
+              "kind": "lesson",
+              "number": 30,
+              "title": "File storage",
+              "topic": "Beyond requests",
+              "published": false
+            },
+            {
+              "id": "m07-review",
+              "kind": "review",
+              "title": "Module 7 review",
+              "topic": "Check what you learned in Module 7",
+              "published": false
+            },
+            {
+              "id": "m07-interview",
+              "kind": "interview",
+              "title": "Module 7 interview questions",
+              "topic": "Interview questions on beyond requests",
+              "published": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "advanced",
+      "name": "Level 3: Advanced",
+      "short": "Advanced",
+      "objective": "Deploy and scale Django.",
+      "completion": [
+        "Deploy with a proper stack",
+        "Optimise queries and caching",
+        "Structure a large Django project"
+      ],
+      "modules": [
+        {
+          "id": "m08",
+          "number": 8,
+          "title": "Production",
+          "summary": "Settings per environment, gunicorn and a web server and containers.",
+          "topicCount": 5,
+          "projectCount": 0,
+          "plannedLessons": 5,
+          "items": [
+            {
+              "id": "m08-overview",
+              "kind": "overview",
+              "title": "Module 8: Production",
+              "topic": "Settings per environment, gunicorn and a web server and containers.",
+              "published": false
+            },
+            {
+              "id": "m08-settings-per-environment",
+              "kind": "lesson",
+              "number": 31,
+              "title": "Settings per environment",
+              "topic": "Production",
+              "published": false
+            },
+            {
+              "id": "m08-gunicorn-and-a-web-server",
+              "kind": "lesson",
+              "number": 32,
+              "title": "Gunicorn and a web server",
+              "topic": "Production",
+              "published": false
+            },
+            {
+              "id": "m08-containers",
+              "kind": "lesson",
+              "number": 33,
+              "title": "Containers",
+              "topic": "Production",
+              "published": false
+            },
+            {
+              "id": "m08-static-and-media-in-production",
+              "kind": "lesson",
+              "number": 34,
+              "title": "Static and media in production",
+              "topic": "Production",
+              "published": false
+            },
+            {
+              "id": "m08-monitoring",
+              "kind": "lesson",
+              "number": 35,
+              "title": "Monitoring",
+              "topic": "Production",
+              "published": false
+            },
+            {
+              "id": "m08-review",
+              "kind": "review",
+              "title": "Module 8 review",
+              "topic": "Check what you learned in Module 8",
+              "published": false
+            },
+            {
+              "id": "m08-interview",
+              "kind": "interview",
+              "title": "Module 8 interview questions",
+              "topic": "Interview questions on production",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m09",
+          "number": 9,
+          "title": "Scaling",
+          "summary": "Database tuning, caching layers and async views and channels.",
+          "topicCount": 5,
+          "projectCount": 0,
+          "plannedLessons": 5,
+          "items": [
+            {
+              "id": "m09-overview",
+              "kind": "overview",
+              "title": "Module 9: Scaling",
+              "topic": "Database tuning, caching layers and async views and channels.",
+              "published": false
+            },
+            {
+              "id": "m09-database-tuning",
+              "kind": "lesson",
+              "number": 36,
+              "title": "Database tuning",
+              "topic": "Scaling",
+              "published": false
+            },
+            {
+              "id": "m09-caching-layers",
+              "kind": "lesson",
+              "number": 37,
+              "title": "Caching layers",
+              "topic": "Scaling",
+              "published": false
+            },
+            {
+              "id": "m09-async-views-and-channels",
+              "kind": "lesson",
+              "number": 38,
+              "title": "Async views and channels",
+              "topic": "Scaling",
+              "published": false
+            },
+            {
+              "id": "m09-multi-tenancy",
+              "kind": "lesson",
+              "number": 39,
+              "title": "Multi-tenancy",
+              "topic": "Scaling",
+              "published": false
+            },
+            {
+              "id": "m09-project-structure-at-scale",
+              "kind": "lesson",
+              "number": 40,
+              "title": "Project structure at scale",
+              "topic": "Scaling",
+              "published": false
+            },
+            {
+              "id": "m09-review",
+              "kind": "review",
+              "title": "Module 9 review",
+              "topic": "Check what you learned in Module 9",
+              "published": false
+            },
+            {
+              "id": "m09-interview",
+              "kind": "interview",
+              "title": "Module 9 interview questions",
+              "topic": "Interview questions on scaling",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m10",
+          "number": 10,
+          "title": "Advanced projects",
+          "summary": "Projects that use what this level taught, small to demanding.",
+          "topicCount": 0,
+          "projectCount": 1,
+          "plannedLessons": 0,
+          "items": [
+            {
+              "id": "m10-overview",
+              "kind": "overview",
+              "title": "Module 10: Advanced projects",
+              "topic": "Projects that use what this level taught, small to demanding.",
+              "published": false
+            },
+            {
+              "id": "m10-capstone-a-production-ready-django-appli",
+              "kind": "project",
+              "number": 43,
+              "title": "Capstone: a production-ready Django application with an API and CI",
+              "topic": "a production-ready Django application with an API and CI",
+              "published": false
+            },
+            {
+              "id": "m10-review",
+              "kind": "review",
+              "title": "Module 10 review",
+              "topic": "Check what you learned in Module 10",
+              "published": false
+            },
+            {
+              "id": "m10-interview",
+              "kind": "interview",
+              "title": "Module 10 interview questions",
+              "topic": "Interview questions on advanced projects",
+              "published": false
+            }
+          ],
+          "projects": [
+            "Capstone: a production-ready Django application with an API and CI"
+          ]
+        }
+      ]
+    }
+  ],
+  "capstone": [
+    "a production-ready Django application with an API and CI"
+  ]
+}

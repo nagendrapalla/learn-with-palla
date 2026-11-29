@@ -1,0 +1,603 @@
+{
+  "start": {
+    "id": "start",
+    "title": "Start here",
+    "items": [
+      {
+        "id": "setup",
+        "kind": "setup",
+        "number": 0,
+        "title": "Before you start: prerequisites and tools",
+        "topic": "What you need, and how the course is organised",
+        "published": false
+      }
+    ]
+  },
+  "levels": [
+    {
+      "id": "beginner",
+      "name": "Level 1: Beginner",
+      "short": "Beginner",
+      "objective": "Learn the core principles with small examples.",
+      "completion": [
+        "Explain each SOLID principle",
+        "Spot violations in code",
+        "Fix a violation with a small refactoring"
+      ],
+      "modules": [
+        {
+          "id": "m01",
+          "number": 1,
+          "title": "Why principles matter",
+          "summary": "What good design means, cost of change and principles versus rules.",
+          "topicCount": 5,
+          "projectCount": 0,
+          "plannedLessons": 5,
+          "items": [
+            {
+              "id": "m01-overview",
+              "kind": "overview",
+              "title": "Module 1: Why principles matter",
+              "topic": "What good design means, cost of change and principles versus rules.",
+              "published": false
+            },
+            {
+              "id": "m01-what-good-design-means",
+              "kind": "lesson",
+              "number": 1,
+              "title": "What good design means",
+              "topic": "Why principles matter",
+              "published": false
+            },
+            {
+              "id": "m01-cost-of-change",
+              "kind": "lesson",
+              "number": 2,
+              "title": "Cost of change",
+              "topic": "Why principles matter",
+              "published": false
+            },
+            {
+              "id": "m01-principles-versus-rules",
+              "kind": "lesson",
+              "number": 3,
+              "title": "Principles versus rules",
+              "topic": "Why principles matter",
+              "published": false
+            },
+            {
+              "id": "m01-smells-that-point-to-a-problem",
+              "kind": "lesson",
+              "number": 4,
+              "title": "Smells that point to a problem",
+              "topic": "Why principles matter",
+              "published": false
+            },
+            {
+              "id": "m01-reading-design-critically",
+              "kind": "lesson",
+              "number": 5,
+              "title": "Reading design critically",
+              "topic": "Why principles matter",
+              "published": false
+            },
+            {
+              "id": "m01-review",
+              "kind": "review",
+              "title": "Module 1 review",
+              "topic": "Check what you learned in Module 1",
+              "published": false
+            },
+            {
+              "id": "m01-interview",
+              "kind": "interview",
+              "title": "Module 1 interview questions",
+              "topic": "Interview questions on why principles matter",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m02",
+          "number": 2,
+          "title": "SOLID: part one",
+          "summary": "Single Responsibility, open/Closed and violations of SRP and OCP in real code.",
+          "topicCount": 5,
+          "projectCount": 0,
+          "plannedLessons": 5,
+          "items": [
+            {
+              "id": "m02-overview",
+              "kind": "overview",
+              "title": "Module 2: SOLID: part one",
+              "topic": "Single Responsibility, open/Closed and violations of SRP and OCP in real code.",
+              "published": false
+            },
+            {
+              "id": "m02-single-responsibility",
+              "kind": "lesson",
+              "number": 6,
+              "title": "Single Responsibility",
+              "topic": "SOLID: part one",
+              "published": false
+            },
+            {
+              "id": "m02-open-closed",
+              "kind": "lesson",
+              "number": 7,
+              "title": "Open/Closed",
+              "topic": "SOLID: part one",
+              "published": false
+            },
+            {
+              "id": "m02-violations-of-srp-and-ocp-in-real-code",
+              "kind": "lesson",
+              "number": 8,
+              "title": "Violations of SRP and OCP in real code",
+              "topic": "SOLID: part one",
+              "published": false
+            },
+            {
+              "id": "m02-refactoring-toward-srp-and-ocp",
+              "kind": "lesson",
+              "number": 9,
+              "title": "Refactoring toward SRP and OCP",
+              "topic": "SOLID: part one",
+              "published": false
+            },
+            {
+              "id": "m02-common-misreadings",
+              "kind": "lesson",
+              "number": 10,
+              "title": "Common misreadings",
+              "topic": "SOLID: part one",
+              "published": false
+            },
+            {
+              "id": "m02-review",
+              "kind": "review",
+              "title": "Module 2 review",
+              "topic": "Check what you learned in Module 2",
+              "published": false
+            },
+            {
+              "id": "m02-interview",
+              "kind": "interview",
+              "title": "Module 2 interview questions",
+              "topic": "Interview questions on solid: part one",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m03",
+          "number": 3,
+          "title": "SOLID: part two",
+          "summary": "Liskov Substitution, interface Segregation and dependency Inversion.",
+          "topicCount": 5,
+          "projectCount": 0,
+          "plannedLessons": 5,
+          "items": [
+            {
+              "id": "m03-overview",
+              "kind": "overview",
+              "title": "Module 3: SOLID: part two",
+              "topic": "Liskov Substitution, interface Segregation and dependency Inversion.",
+              "published": false
+            },
+            {
+              "id": "m03-liskov-substitution",
+              "kind": "lesson",
+              "number": 11,
+              "title": "Liskov Substitution",
+              "topic": "SOLID: part two",
+              "published": false
+            },
+            {
+              "id": "m03-interface-segregation",
+              "kind": "lesson",
+              "number": 12,
+              "title": "Interface Segregation",
+              "topic": "SOLID: part two",
+              "published": false
+            },
+            {
+              "id": "m03-dependency-inversion",
+              "kind": "lesson",
+              "number": 13,
+              "title": "Dependency Inversion",
+              "topic": "SOLID: part two",
+              "published": false
+            },
+            {
+              "id": "m03-violations-of-lsp-isp-and-dip-in-real-co",
+              "kind": "lesson",
+              "number": 14,
+              "title": "Violations of LSP, ISP and DIP in real code",
+              "topic": "SOLID: part two",
+              "published": false
+            },
+            {
+              "id": "m03-refactoring-toward-lsp-isp-and-dip",
+              "kind": "lesson",
+              "number": 15,
+              "title": "Refactoring toward LSP, ISP and DIP",
+              "topic": "SOLID: part two",
+              "published": false
+            },
+            {
+              "id": "m03-review",
+              "kind": "review",
+              "title": "Module 3 review",
+              "topic": "Check what you learned in Module 3",
+              "published": false
+            },
+            {
+              "id": "m03-interview",
+              "kind": "interview",
+              "title": "Module 3 interview questions",
+              "topic": "Interview questions on solid: part two",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m04",
+          "number": 4,
+          "title": "More principles",
+          "summary": "DRY, kISS and yAGNI.",
+          "topicCount": 5,
+          "projectCount": 0,
+          "plannedLessons": 5,
+          "items": [
+            {
+              "id": "m04-overview",
+              "kind": "overview",
+              "title": "Module 4: More principles",
+              "topic": "DRY, kISS and yAGNI.",
+              "published": false
+            },
+            {
+              "id": "m04-dry",
+              "kind": "lesson",
+              "number": 16,
+              "title": "DRY",
+              "topic": "More principles",
+              "published": false
+            },
+            {
+              "id": "m04-kiss",
+              "kind": "lesson",
+              "number": 17,
+              "title": "KISS",
+              "topic": "More principles",
+              "published": false
+            },
+            {
+              "id": "m04-yagni",
+              "kind": "lesson",
+              "number": 18,
+              "title": "YAGNI",
+              "topic": "More principles",
+              "published": false
+            },
+            {
+              "id": "m04-law-of-demeter",
+              "kind": "lesson",
+              "number": 19,
+              "title": "Law of Demeter",
+              "topic": "More principles",
+              "published": false
+            },
+            {
+              "id": "m04-composition-over-inheritance",
+              "kind": "lesson",
+              "number": 20,
+              "title": "Composition over inheritance",
+              "topic": "More principles",
+              "published": false
+            },
+            {
+              "id": "m04-review",
+              "kind": "review",
+              "title": "Module 4 review",
+              "topic": "Check what you learned in Module 4",
+              "published": false
+            },
+            {
+              "id": "m04-interview",
+              "kind": "interview",
+              "title": "Module 4 interview questions",
+              "topic": "Interview questions on more principles",
+              "published": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "intermediate",
+      "name": "Level 2: Intermediate",
+      "short": "Intermediate",
+      "objective": "Apply principles at module and system level.",
+      "completion": [
+        "Measure coupling and cohesion",
+        "Apply principles to module design",
+        "Balance competing principles"
+      ],
+      "modules": [
+        {
+          "id": "m05",
+          "number": 5,
+          "title": "Coupling and cohesion",
+          "summary": "Types of coupling, types of cohesion and package principles.",
+          "topicCount": 5,
+          "projectCount": 0,
+          "plannedLessons": 5,
+          "items": [
+            {
+              "id": "m05-overview",
+              "kind": "overview",
+              "title": "Module 5: Coupling and cohesion",
+              "topic": "Types of coupling, types of cohesion and package principles.",
+              "published": false
+            },
+            {
+              "id": "m05-types-of-coupling",
+              "kind": "lesson",
+              "number": 21,
+              "title": "Types of coupling",
+              "topic": "Coupling and cohesion",
+              "published": false
+            },
+            {
+              "id": "m05-types-of-cohesion",
+              "kind": "lesson",
+              "number": 22,
+              "title": "Types of cohesion",
+              "topic": "Coupling and cohesion",
+              "published": false
+            },
+            {
+              "id": "m05-package-principles",
+              "kind": "lesson",
+              "number": 23,
+              "title": "Package principles",
+              "topic": "Coupling and cohesion",
+              "published": false
+            },
+            {
+              "id": "m05-stable-dependencies",
+              "kind": "lesson",
+              "number": 24,
+              "title": "Stable dependencies",
+              "topic": "Coupling and cohesion",
+              "published": false
+            },
+            {
+              "id": "m05-measuring-and-improving",
+              "kind": "lesson",
+              "number": 25,
+              "title": "Measuring and improving",
+              "topic": "Coupling and cohesion",
+              "published": false
+            },
+            {
+              "id": "m05-review",
+              "kind": "review",
+              "title": "Module 5 review",
+              "topic": "Check what you learned in Module 5",
+              "published": false
+            },
+            {
+              "id": "m05-interview",
+              "kind": "interview",
+              "title": "Module 5 interview questions",
+              "topic": "Interview questions on coupling and cohesion",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m06",
+          "number": 6,
+          "title": "Principles in architecture",
+          "summary": "Separation of concerns, information hiding and abstraction levels.",
+          "topicCount": 5,
+          "projectCount": 0,
+          "plannedLessons": 5,
+          "items": [
+            {
+              "id": "m06-overview",
+              "kind": "overview",
+              "title": "Module 6: Principles in architecture",
+              "topic": "Separation of concerns, information hiding and abstraction levels.",
+              "published": false
+            },
+            {
+              "id": "m06-separation-of-concerns",
+              "kind": "lesson",
+              "number": 26,
+              "title": "Separation of concerns",
+              "topic": "Principles in architecture",
+              "published": false
+            },
+            {
+              "id": "m06-information-hiding",
+              "kind": "lesson",
+              "number": 27,
+              "title": "Information hiding",
+              "topic": "Principles in architecture",
+              "published": false
+            },
+            {
+              "id": "m06-abstraction-levels",
+              "kind": "lesson",
+              "number": 28,
+              "title": "Abstraction levels",
+              "topic": "Principles in architecture",
+              "published": false
+            },
+            {
+              "id": "m06-modularity",
+              "kind": "lesson",
+              "number": 29,
+              "title": "Modularity",
+              "topic": "Principles in architecture",
+              "published": false
+            },
+            {
+              "id": "m06-layers-and-boundaries",
+              "kind": "lesson",
+              "number": 30,
+              "title": "Layers and boundaries",
+              "topic": "Principles in architecture",
+              "published": false
+            },
+            {
+              "id": "m06-review",
+              "kind": "review",
+              "title": "Module 6 review",
+              "topic": "Check what you learned in Module 6",
+              "published": false
+            },
+            {
+              "id": "m06-interview",
+              "kind": "interview",
+              "title": "Module 6 interview questions",
+              "topic": "Interview questions on principles in architecture",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m07",
+          "number": 7,
+          "title": "Judgement",
+          "summary": "When to break a principle, over-engineering and principles and performance.",
+          "topicCount": 5,
+          "projectCount": 0,
+          "plannedLessons": 5,
+          "items": [
+            {
+              "id": "m07-overview",
+              "kind": "overview",
+              "title": "Module 7: Judgement",
+              "topic": "When to break a principle, over-engineering and principles and performance.",
+              "published": false
+            },
+            {
+              "id": "m07-when-to-break-a-principle",
+              "kind": "lesson",
+              "number": 31,
+              "title": "When to break a principle",
+              "topic": "Judgement",
+              "published": false
+            },
+            {
+              "id": "m07-over-engineering",
+              "kind": "lesson",
+              "number": 32,
+              "title": "Over-engineering",
+              "topic": "Judgement",
+              "published": false
+            },
+            {
+              "id": "m07-principles-and-performance",
+              "kind": "lesson",
+              "number": 33,
+              "title": "Principles and performance",
+              "topic": "Judgement",
+              "published": false
+            },
+            {
+              "id": "m07-principles-in-legacy-code",
+              "kind": "lesson",
+              "number": 34,
+              "title": "Principles in legacy code",
+              "topic": "Judgement",
+              "published": false
+            },
+            {
+              "id": "m07-code-review-with-principles",
+              "kind": "lesson",
+              "number": 35,
+              "title": "Code review with principles",
+              "topic": "Judgement",
+              "published": false
+            },
+            {
+              "id": "m07-review",
+              "kind": "review",
+              "title": "Module 7 review",
+              "topic": "Check what you learned in Module 7",
+              "published": false
+            },
+            {
+              "id": "m07-interview",
+              "kind": "interview",
+              "title": "Module 7 interview questions",
+              "topic": "Interview questions on judgement",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m08",
+          "number": 8,
+          "title": "Intermediate projects",
+          "summary": "Projects that use what this level taught, small to demanding.",
+          "topicCount": 0,
+          "projectCount": 2,
+          "plannedLessons": 0,
+          "items": [
+            {
+              "id": "m08-overview",
+              "kind": "overview",
+              "title": "Module 8: Intermediate projects",
+              "topic": "Projects that use what this level taught, small to demanding.",
+              "published": false
+            },
+            {
+              "id": "m08-refactor-a-small-application-applying-fi",
+              "kind": "project",
+              "number": 36,
+              "title": "Project: Refactor a small application applying five principles",
+              "topic": "Refactor a small application applying five principles",
+              "published": false
+            },
+            {
+              "id": "m08-capstone-a-design-review-report-with-bef",
+              "kind": "project",
+              "number": 37,
+              "title": "Capstone: a design review report with before and after",
+              "topic": "a design review report with before and after",
+              "published": false
+            },
+            {
+              "id": "m08-review",
+              "kind": "review",
+              "title": "Module 8 review",
+              "topic": "Check what you learned in Module 8",
+              "published": false
+            },
+            {
+              "id": "m08-interview",
+              "kind": "interview",
+              "title": "Module 8 interview questions",
+              "topic": "Interview questions on intermediate projects",
+              "published": false
+            }
+          ],
+          "projects": [
+            "Refactor a small application applying five principles",
+            "Capstone: a design review report with before and after"
+          ]
+        }
+      ]
+    }
+  ],
+  "capstone": [
+    "a design review report with before and after"
+  ]
+}

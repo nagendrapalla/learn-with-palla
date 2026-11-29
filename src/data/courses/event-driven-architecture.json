@@ -1,0 +1,594 @@
+{
+  "start": {
+    "id": "start",
+    "title": "Start here",
+    "items": [
+      {
+        "id": "setup",
+        "kind": "setup",
+        "number": 0,
+        "title": "Before you start: prerequisites and tools",
+        "topic": "What you need, and how the course is organised",
+        "published": false
+      }
+    ]
+  },
+  "levels": [
+    {
+      "id": "intermediate",
+      "name": "Level 1: Intermediate",
+      "short": "Intermediate",
+      "objective": "Design systems that communicate with events.",
+      "completion": [
+        "Choose between commands, events and queries",
+        "Use a message broker well",
+        "Handle duplicates and ordering"
+      ],
+      "modules": [
+        {
+          "id": "m01",
+          "number": 1,
+          "title": "Events and messaging",
+          "summary": "What an event is, commands, events and queries and queues versus topics.",
+          "topicCount": 5,
+          "projectCount": 0,
+          "plannedLessons": 5,
+          "items": [
+            {
+              "id": "m01-overview",
+              "kind": "overview",
+              "title": "Module 1: Events and messaging",
+              "topic": "What an event is, commands, events and queries and queues versus topics.",
+              "published": false
+            },
+            {
+              "id": "m01-what-an-event-is",
+              "kind": "lesson",
+              "number": 1,
+              "title": "What an event is",
+              "topic": "Events and messaging",
+              "published": false
+            },
+            {
+              "id": "m01-commands-events-and-queries",
+              "kind": "lesson",
+              "number": 2,
+              "title": "Commands, events and queries",
+              "topic": "Events and messaging",
+              "published": false
+            },
+            {
+              "id": "m01-queues-versus-topics",
+              "kind": "lesson",
+              "number": 3,
+              "title": "Queues versus topics",
+              "topic": "Events and messaging",
+              "published": false
+            },
+            {
+              "id": "m01-brokers-and-streams",
+              "kind": "lesson",
+              "number": 4,
+              "title": "Brokers and streams",
+              "topic": "Events and messaging",
+              "published": false
+            },
+            {
+              "id": "m01-delivery-guarantees",
+              "kind": "lesson",
+              "number": 5,
+              "title": "Delivery guarantees",
+              "topic": "Events and messaging",
+              "published": false
+            },
+            {
+              "id": "m01-review",
+              "kind": "review",
+              "title": "Module 1 review",
+              "topic": "Check what you learned in Module 1",
+              "published": false
+            },
+            {
+              "id": "m01-interview",
+              "kind": "interview",
+              "title": "Module 1 interview questions",
+              "topic": "Interview questions on events and messaging",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m02",
+          "number": 2,
+          "title": "Designing event flows",
+          "summary": "Event design and naming, schemas and versioning and choreography versus orchestration.",
+          "topicCount": 5,
+          "projectCount": 0,
+          "plannedLessons": 5,
+          "items": [
+            {
+              "id": "m02-overview",
+              "kind": "overview",
+              "title": "Module 2: Designing event flows",
+              "topic": "Event design and naming, schemas and versioning and choreography versus orchestration.",
+              "published": false
+            },
+            {
+              "id": "m02-event-design-and-naming",
+              "kind": "lesson",
+              "number": 6,
+              "title": "Event design and naming",
+              "topic": "Designing event flows",
+              "published": false
+            },
+            {
+              "id": "m02-schemas-and-versioning",
+              "kind": "lesson",
+              "number": 7,
+              "title": "Schemas and versioning",
+              "topic": "Designing event flows",
+              "published": false
+            },
+            {
+              "id": "m02-choreography-versus-orchestration",
+              "kind": "lesson",
+              "number": 8,
+              "title": "Choreography versus orchestration",
+              "topic": "Designing event flows",
+              "published": false
+            },
+            {
+              "id": "m02-idempotent-consumers",
+              "kind": "lesson",
+              "number": 9,
+              "title": "Idempotent consumers",
+              "topic": "Designing event flows",
+              "published": false
+            },
+            {
+              "id": "m02-dead-letter-queues",
+              "kind": "lesson",
+              "number": 10,
+              "title": "Dead-letter queues",
+              "topic": "Designing event flows",
+              "published": false
+            },
+            {
+              "id": "m02-review",
+              "kind": "review",
+              "title": "Module 2 review",
+              "topic": "Check what you learned in Module 2",
+              "published": false
+            },
+            {
+              "id": "m02-interview",
+              "kind": "interview",
+              "title": "Module 2 interview questions",
+              "topic": "Interview questions on designing event flows",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m03",
+          "number": 3,
+          "title": "Streaming",
+          "summary": "Logs and partitions, consumer groups and ordering.",
+          "topicCount": 5,
+          "projectCount": 0,
+          "plannedLessons": 5,
+          "items": [
+            {
+              "id": "m03-overview",
+              "kind": "overview",
+              "title": "Module 3: Streaming",
+              "topic": "Logs and partitions, consumer groups and ordering.",
+              "published": false
+            },
+            {
+              "id": "m03-logs-and-partitions",
+              "kind": "lesson",
+              "number": 11,
+              "title": "Logs and partitions",
+              "topic": "Streaming",
+              "published": false
+            },
+            {
+              "id": "m03-consumer-groups",
+              "kind": "lesson",
+              "number": 12,
+              "title": "Consumer groups",
+              "topic": "Streaming",
+              "published": false
+            },
+            {
+              "id": "m03-ordering",
+              "kind": "lesson",
+              "number": 13,
+              "title": "Ordering",
+              "topic": "Streaming",
+              "published": false
+            },
+            {
+              "id": "m03-windowing",
+              "kind": "lesson",
+              "number": 14,
+              "title": "Windowing",
+              "topic": "Streaming",
+              "published": false
+            },
+            {
+              "id": "m03-stream-processing-idea",
+              "kind": "lesson",
+              "number": 15,
+              "title": "Stream processing (idea)",
+              "topic": "Streaming",
+              "published": false
+            },
+            {
+              "id": "m03-review",
+              "kind": "review",
+              "title": "Module 3 review",
+              "topic": "Check what you learned in Module 3",
+              "published": false
+            },
+            {
+              "id": "m03-interview",
+              "kind": "interview",
+              "title": "Module 3 interview questions",
+              "topic": "Interview questions on streaming",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m04",
+          "number": 4,
+          "title": "Reliability",
+          "summary": "At-least-once delivery, outbox and inbox patterns and retries and backoff.",
+          "topicCount": 5,
+          "projectCount": 0,
+          "plannedLessons": 5,
+          "items": [
+            {
+              "id": "m04-overview",
+              "kind": "overview",
+              "title": "Module 4: Reliability",
+              "topic": "At-least-once delivery, outbox and inbox patterns and retries and backoff.",
+              "published": false
+            },
+            {
+              "id": "m04-at-least-once-delivery",
+              "kind": "lesson",
+              "number": 16,
+              "title": "At-least-once delivery",
+              "topic": "Reliability",
+              "published": false
+            },
+            {
+              "id": "m04-outbox-and-inbox-patterns",
+              "kind": "lesson",
+              "number": 17,
+              "title": "Outbox and inbox patterns",
+              "topic": "Reliability",
+              "published": false
+            },
+            {
+              "id": "m04-retries-and-backoff",
+              "kind": "lesson",
+              "number": 18,
+              "title": "Retries and backoff",
+              "topic": "Reliability",
+              "published": false
+            },
+            {
+              "id": "m04-poison-messages",
+              "kind": "lesson",
+              "number": 19,
+              "title": "Poison messages",
+              "topic": "Reliability",
+              "published": false
+            },
+            {
+              "id": "m04-testing-event-systems",
+              "kind": "lesson",
+              "number": 20,
+              "title": "Testing event systems",
+              "topic": "Reliability",
+              "published": false
+            },
+            {
+              "id": "m04-review",
+              "kind": "review",
+              "title": "Module 4 review",
+              "topic": "Check what you learned in Module 4",
+              "published": false
+            },
+            {
+              "id": "m04-interview",
+              "kind": "interview",
+              "title": "Module 4 interview questions",
+              "topic": "Interview questions on reliability",
+              "published": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "advanced",
+      "name": "Level 2: Advanced",
+      "short": "Advanced",
+      "objective": "Apply event sourcing and sagas.",
+      "completion": [
+        "Model state as events",
+        "Coordinate long-running processes with sagas",
+        "Operate an event-driven platform"
+      ],
+      "modules": [
+        {
+          "id": "m05",
+          "number": 5,
+          "title": "Event sourcing and CQRS",
+          "summary": "Event sourcing, projections and read models and cQRS.",
+          "topicCount": 5,
+          "projectCount": 0,
+          "plannedLessons": 5,
+          "items": [
+            {
+              "id": "m05-overview",
+              "kind": "overview",
+              "title": "Module 5: Event sourcing and CQRS",
+              "topic": "Event sourcing, projections and read models and cQRS.",
+              "published": false
+            },
+            {
+              "id": "m05-event-sourcing",
+              "kind": "lesson",
+              "number": 21,
+              "title": "Event sourcing",
+              "topic": "Event sourcing and CQRS",
+              "published": false
+            },
+            {
+              "id": "m05-projections-and-read-models",
+              "kind": "lesson",
+              "number": 22,
+              "title": "Projections and read models",
+              "topic": "Event sourcing and CQRS",
+              "published": false
+            },
+            {
+              "id": "m05-cqrs",
+              "kind": "lesson",
+              "number": 23,
+              "title": "CQRS",
+              "topic": "Event sourcing and CQRS",
+              "published": false
+            },
+            {
+              "id": "m05-snapshots",
+              "kind": "lesson",
+              "number": 24,
+              "title": "Snapshots",
+              "topic": "Event sourcing and CQRS",
+              "published": false
+            },
+            {
+              "id": "m05-evolving-events",
+              "kind": "lesson",
+              "number": 25,
+              "title": "Evolving events",
+              "topic": "Event sourcing and CQRS",
+              "published": false
+            },
+            {
+              "id": "m05-review",
+              "kind": "review",
+              "title": "Module 5 review",
+              "topic": "Check what you learned in Module 5",
+              "published": false
+            },
+            {
+              "id": "m05-interview",
+              "kind": "interview",
+              "title": "Module 5 interview questions",
+              "topic": "Interview questions on event sourcing and cqrs",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m06",
+          "number": 6,
+          "title": "Sagas and process managers",
+          "summary": "Distributed transactions, saga patterns and compensation.",
+          "topicCount": 5,
+          "projectCount": 0,
+          "plannedLessons": 5,
+          "items": [
+            {
+              "id": "m06-overview",
+              "kind": "overview",
+              "title": "Module 6: Sagas and process managers",
+              "topic": "Distributed transactions, saga patterns and compensation.",
+              "published": false
+            },
+            {
+              "id": "m06-distributed-transactions",
+              "kind": "lesson",
+              "number": 26,
+              "title": "Distributed transactions",
+              "topic": "Sagas and process managers",
+              "published": false
+            },
+            {
+              "id": "m06-saga-patterns",
+              "kind": "lesson",
+              "number": 27,
+              "title": "Saga patterns",
+              "topic": "Sagas and process managers",
+              "published": false
+            },
+            {
+              "id": "m06-compensation",
+              "kind": "lesson",
+              "number": 28,
+              "title": "Compensation",
+              "topic": "Sagas and process managers",
+              "published": false
+            },
+            {
+              "id": "m06-timeouts",
+              "kind": "lesson",
+              "number": 29,
+              "title": "Timeouts",
+              "topic": "Sagas and process managers",
+              "published": false
+            },
+            {
+              "id": "m06-observability-of-flows",
+              "kind": "lesson",
+              "number": 30,
+              "title": "Observability of flows",
+              "topic": "Sagas and process managers",
+              "published": false
+            },
+            {
+              "id": "m06-review",
+              "kind": "review",
+              "title": "Module 6 review",
+              "topic": "Check what you learned in Module 6",
+              "published": false
+            },
+            {
+              "id": "m06-interview",
+              "kind": "interview",
+              "title": "Module 6 interview questions",
+              "topic": "Interview questions on sagas and process managers",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m07",
+          "number": 7,
+          "title": "Operating event platforms",
+          "summary": "Capacity planning, monitoring lag and schema governance.",
+          "topicCount": 5,
+          "projectCount": 0,
+          "plannedLessons": 5,
+          "items": [
+            {
+              "id": "m07-overview",
+              "kind": "overview",
+              "title": "Module 7: Operating event platforms",
+              "topic": "Capacity planning, monitoring lag and schema governance.",
+              "published": false
+            },
+            {
+              "id": "m07-capacity-planning",
+              "kind": "lesson",
+              "number": 31,
+              "title": "Capacity planning",
+              "topic": "Operating event platforms",
+              "published": false
+            },
+            {
+              "id": "m07-monitoring-lag",
+              "kind": "lesson",
+              "number": 32,
+              "title": "Monitoring lag",
+              "topic": "Operating event platforms",
+              "published": false
+            },
+            {
+              "id": "m07-schema-governance",
+              "kind": "lesson",
+              "number": 33,
+              "title": "Schema governance",
+              "topic": "Operating event platforms",
+              "published": false
+            },
+            {
+              "id": "m07-security",
+              "kind": "lesson",
+              "number": 34,
+              "title": "Security",
+              "topic": "Operating event platforms",
+              "published": false
+            },
+            {
+              "id": "m07-cost",
+              "kind": "lesson",
+              "number": 35,
+              "title": "Cost",
+              "topic": "Operating event platforms",
+              "published": false
+            },
+            {
+              "id": "m07-review",
+              "kind": "review",
+              "title": "Module 7 review",
+              "topic": "Check what you learned in Module 7",
+              "published": false
+            },
+            {
+              "id": "m07-interview",
+              "kind": "interview",
+              "title": "Module 7 interview questions",
+              "topic": "Interview questions on operating event platforms",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m08",
+          "number": 8,
+          "title": "Advanced projects",
+          "summary": "Projects that use what this level taught, small to demanding.",
+          "topicCount": 0,
+          "projectCount": 1,
+          "plannedLessons": 0,
+          "items": [
+            {
+              "id": "m08-overview",
+              "kind": "overview",
+              "title": "Module 8: Advanced projects",
+              "topic": "Projects that use what this level taught, small to demanding.",
+              "published": false
+            },
+            {
+              "id": "m08-capstone-an-order-to-cash-flow-built-wit",
+              "kind": "project",
+              "number": 36,
+              "title": "Capstone: an order-to-cash flow built with events and a saga",
+              "topic": "an order-to-cash flow built with events and a saga",
+              "published": false
+            },
+            {
+              "id": "m08-review",
+              "kind": "review",
+              "title": "Module 8 review",
+              "topic": "Check what you learned in Module 8",
+              "published": false
+            },
+            {
+              "id": "m08-interview",
+              "kind": "interview",
+              "title": "Module 8 interview questions",
+              "topic": "Interview questions on advanced projects",
+              "published": false
+            }
+          ],
+          "projects": [
+            "Capstone: an order-to-cash flow built with events and a saga"
+          ]
+        }
+      ]
+    }
+  ],
+  "capstone": [
+    "an order-to-cash flow built with events and a saga"
+  ]
+}

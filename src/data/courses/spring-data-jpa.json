@@ -1,0 +1,522 @@
+{
+  "start": {
+    "id": "start",
+    "title": "Start here",
+    "items": [
+      {
+        "id": "setup",
+        "kind": "setup",
+        "number": 0,
+        "title": "Before you start: prerequisites and tools",
+        "topic": "What you need, and how the course is organised",
+        "published": false
+      }
+    ]
+  },
+  "levels": [
+    {
+      "id": "intermediate",
+      "name": "Level 1: Intermediate",
+      "short": "Intermediate",
+      "objective": "Build data access with repositories.",
+      "completion": [
+        "Map entities and relationships",
+        "Write derived and custom queries",
+        "Manage transactions and paging"
+      ],
+      "modules": [
+        {
+          "id": "m01",
+          "number": 1,
+          "title": "Repositories and entities",
+          "summary": "Entities and ids, repository interfaces and cRUD operations.",
+          "topicCount": 5,
+          "projectCount": 0,
+          "plannedLessons": 5,
+          "items": [
+            {
+              "id": "m01-overview",
+              "kind": "overview",
+              "title": "Module 1: Repositories and entities",
+              "topic": "Entities and ids, repository interfaces and cRUD operations.",
+              "published": false
+            },
+            {
+              "id": "m01-entities-and-ids",
+              "kind": "lesson",
+              "number": 1,
+              "title": "Entities and ids",
+              "topic": "Repositories and entities",
+              "published": false
+            },
+            {
+              "id": "m01-repository-interfaces",
+              "kind": "lesson",
+              "number": 2,
+              "title": "Repository interfaces",
+              "topic": "Repositories and entities",
+              "published": false
+            },
+            {
+              "id": "m01-crud-operations",
+              "kind": "lesson",
+              "number": 3,
+              "title": "CRUD operations",
+              "topic": "Repositories and entities",
+              "published": false
+            },
+            {
+              "id": "m01-derived-queries",
+              "kind": "lesson",
+              "number": 4,
+              "title": "Derived queries",
+              "topic": "Repositories and entities",
+              "published": false
+            },
+            {
+              "id": "m01-auditing-fields",
+              "kind": "lesson",
+              "number": 5,
+              "title": "Auditing fields",
+              "topic": "Repositories and entities",
+              "published": false
+            },
+            {
+              "id": "m01-review",
+              "kind": "review",
+              "title": "Module 1 review",
+              "topic": "Check what you learned in Module 1",
+              "published": false
+            },
+            {
+              "id": "m01-interview",
+              "kind": "interview",
+              "title": "Module 1 interview questions",
+              "topic": "Interview questions on repositories and entities",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m02",
+          "number": 2,
+          "title": "Relationships",
+          "summary": "One-to-many and many-to-one, many-to-many and cascades and orphans.",
+          "topicCount": 5,
+          "projectCount": 0,
+          "plannedLessons": 5,
+          "items": [
+            {
+              "id": "m02-overview",
+              "kind": "overview",
+              "title": "Module 2: Relationships",
+              "topic": "One-to-many and many-to-one, many-to-many and cascades and orphans.",
+              "published": false
+            },
+            {
+              "id": "m02-one-to-many-and-many-to-one",
+              "kind": "lesson",
+              "number": 6,
+              "title": "One-to-many and many-to-one",
+              "topic": "Relationships",
+              "published": false
+            },
+            {
+              "id": "m02-many-to-many",
+              "kind": "lesson",
+              "number": 7,
+              "title": "Many-to-many",
+              "topic": "Relationships",
+              "published": false
+            },
+            {
+              "id": "m02-cascades-and-orphans",
+              "kind": "lesson",
+              "number": 8,
+              "title": "Cascades and orphans",
+              "topic": "Relationships",
+              "published": false
+            },
+            {
+              "id": "m02-fetch-types",
+              "kind": "lesson",
+              "number": 9,
+              "title": "Fetch types",
+              "topic": "Relationships",
+              "published": false
+            },
+            {
+              "id": "m02-embedded-types",
+              "kind": "lesson",
+              "number": 10,
+              "title": "Embedded types",
+              "topic": "Relationships",
+              "published": false
+            },
+            {
+              "id": "m02-review",
+              "kind": "review",
+              "title": "Module 2 review",
+              "topic": "Check what you learned in Module 2",
+              "published": false
+            },
+            {
+              "id": "m02-interview",
+              "kind": "interview",
+              "title": "Module 2 interview questions",
+              "topic": "Interview questions on relationships",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m03",
+          "number": 3,
+          "title": "Queries",
+          "summary": "@Query and JPQL, native queries and projections.",
+          "topicCount": 5,
+          "projectCount": 0,
+          "plannedLessons": 5,
+          "items": [
+            {
+              "id": "m03-overview",
+              "kind": "overview",
+              "title": "Module 3: Queries",
+              "topic": "@Query and JPQL, native queries and projections.",
+              "published": false
+            },
+            {
+              "id": "m03-query-and-jpql",
+              "kind": "lesson",
+              "number": 11,
+              "title": "@Query and JPQL",
+              "topic": "Queries",
+              "published": false
+            },
+            {
+              "id": "m03-native-queries",
+              "kind": "lesson",
+              "number": 12,
+              "title": "Native queries",
+              "topic": "Queries",
+              "published": false
+            },
+            {
+              "id": "m03-projections",
+              "kind": "lesson",
+              "number": 13,
+              "title": "Projections",
+              "topic": "Queries",
+              "published": false
+            },
+            {
+              "id": "m03-specifications",
+              "kind": "lesson",
+              "number": 14,
+              "title": "Specifications",
+              "topic": "Queries",
+              "published": false
+            },
+            {
+              "id": "m03-paging-and-sorting",
+              "kind": "lesson",
+              "number": 15,
+              "title": "Paging and sorting",
+              "topic": "Queries",
+              "published": false
+            },
+            {
+              "id": "m03-review",
+              "kind": "review",
+              "title": "Module 3 review",
+              "topic": "Check what you learned in Module 3",
+              "published": false
+            },
+            {
+              "id": "m03-interview",
+              "kind": "interview",
+              "title": "Module 3 interview questions",
+              "topic": "Interview questions on queries",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m04",
+          "number": 4,
+          "title": "Transactions and consistency",
+          "summary": "@Transactional, propagation and isolation and optimistic locking.",
+          "topicCount": 5,
+          "projectCount": 0,
+          "plannedLessons": 5,
+          "items": [
+            {
+              "id": "m04-overview",
+              "kind": "overview",
+              "title": "Module 4: Transactions and consistency",
+              "topic": "@Transactional, propagation and isolation and optimistic locking.",
+              "published": false
+            },
+            {
+              "id": "m04-transactional",
+              "kind": "lesson",
+              "number": 16,
+              "title": "@Transactional",
+              "topic": "Transactions and consistency",
+              "published": false
+            },
+            {
+              "id": "m04-propagation-and-isolation",
+              "kind": "lesson",
+              "number": 17,
+              "title": "Propagation and isolation",
+              "topic": "Transactions and consistency",
+              "published": false
+            },
+            {
+              "id": "m04-optimistic-locking",
+              "kind": "lesson",
+              "number": 18,
+              "title": "Optimistic locking",
+              "topic": "Transactions and consistency",
+              "published": false
+            },
+            {
+              "id": "m04-bulk-operations",
+              "kind": "lesson",
+              "number": 19,
+              "title": "Bulk operations",
+              "topic": "Transactions and consistency",
+              "published": false
+            },
+            {
+              "id": "m04-testing-with-a-real-database",
+              "kind": "lesson",
+              "number": 20,
+              "title": "Testing with a real database",
+              "topic": "Transactions and consistency",
+              "published": false
+            },
+            {
+              "id": "m04-review",
+              "kind": "review",
+              "title": "Module 4 review",
+              "topic": "Check what you learned in Module 4",
+              "published": false
+            },
+            {
+              "id": "m04-interview",
+              "kind": "interview",
+              "title": "Module 4 interview questions",
+              "topic": "Interview questions on transactions and consistency",
+              "published": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "advanced",
+      "name": "Level 2: Advanced",
+      "short": "Advanced",
+      "objective": "Make data access fast and correct.",
+      "completion": [
+        "Eliminate N+1 problems",
+        "Tune queries and fetching",
+        "Design repositories for a large domain"
+      ],
+      "modules": [
+        {
+          "id": "m05",
+          "number": 5,
+          "title": "Performance",
+          "summary": "The N+1 problem, entity graphs and batch fetching.",
+          "topicCount": 5,
+          "projectCount": 0,
+          "plannedLessons": 5,
+          "items": [
+            {
+              "id": "m05-overview",
+              "kind": "overview",
+              "title": "Module 5: Performance",
+              "topic": "The N+1 problem, entity graphs and batch fetching.",
+              "published": false
+            },
+            {
+              "id": "m05-the-n-1-problem",
+              "kind": "lesson",
+              "number": 21,
+              "title": "The N+1 problem",
+              "topic": "Performance",
+              "published": false
+            },
+            {
+              "id": "m05-entity-graphs",
+              "kind": "lesson",
+              "number": 22,
+              "title": "Entity graphs",
+              "topic": "Performance",
+              "published": false
+            },
+            {
+              "id": "m05-batch-fetching",
+              "kind": "lesson",
+              "number": 23,
+              "title": "Batch fetching",
+              "topic": "Performance",
+              "published": false
+            },
+            {
+              "id": "m05-caching",
+              "kind": "lesson",
+              "number": 24,
+              "title": "Caching",
+              "topic": "Performance",
+              "published": false
+            },
+            {
+              "id": "m05-reading-the-sql-hibernate-generates",
+              "kind": "lesson",
+              "number": 25,
+              "title": "Reading the SQL Hibernate generates",
+              "topic": "Performance",
+              "published": false
+            },
+            {
+              "id": "m05-review",
+              "kind": "review",
+              "title": "Module 5 review",
+              "topic": "Check what you learned in Module 5",
+              "published": false
+            },
+            {
+              "id": "m05-interview",
+              "kind": "interview",
+              "title": "Module 5 interview questions",
+              "topic": "Interview questions on performance",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m06",
+          "number": 6,
+          "title": "Advanced patterns",
+          "summary": "Soft deletes, multi-tenancy and custom repository fragments.",
+          "topicCount": 5,
+          "projectCount": 0,
+          "plannedLessons": 5,
+          "items": [
+            {
+              "id": "m06-overview",
+              "kind": "overview",
+              "title": "Module 6: Advanced patterns",
+              "topic": "Soft deletes, multi-tenancy and custom repository fragments.",
+              "published": false
+            },
+            {
+              "id": "m06-soft-deletes",
+              "kind": "lesson",
+              "number": 26,
+              "title": "Soft deletes",
+              "topic": "Advanced patterns",
+              "published": false
+            },
+            {
+              "id": "m06-multi-tenancy",
+              "kind": "lesson",
+              "number": 27,
+              "title": "Multi-tenancy",
+              "topic": "Advanced patterns",
+              "published": false
+            },
+            {
+              "id": "m06-custom-repository-fragments",
+              "kind": "lesson",
+              "number": 28,
+              "title": "Custom repository fragments",
+              "topic": "Advanced patterns",
+              "published": false
+            },
+            {
+              "id": "m06-event-publication",
+              "kind": "lesson",
+              "number": 29,
+              "title": "Event publication",
+              "topic": "Advanced patterns",
+              "published": false
+            },
+            {
+              "id": "m06-read-models",
+              "kind": "lesson",
+              "number": 30,
+              "title": "Read models",
+              "topic": "Advanced patterns",
+              "published": false
+            },
+            {
+              "id": "m06-review",
+              "kind": "review",
+              "title": "Module 6 review",
+              "topic": "Check what you learned in Module 6",
+              "published": false
+            },
+            {
+              "id": "m06-interview",
+              "kind": "interview",
+              "title": "Module 6 interview questions",
+              "topic": "Interview questions on advanced patterns",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m07",
+          "number": 7,
+          "title": "Advanced projects",
+          "summary": "Projects that use what this level taught, small to demanding.",
+          "topicCount": 0,
+          "projectCount": 1,
+          "plannedLessons": 0,
+          "items": [
+            {
+              "id": "m07-overview",
+              "kind": "overview",
+              "title": "Module 7: Advanced projects",
+              "topic": "Projects that use what this level taught, small to demanding.",
+              "published": false
+            },
+            {
+              "id": "m07-capstone-a-high-volume-order-system-with",
+              "kind": "project",
+              "number": 31,
+              "title": "Capstone: a high-volume order system with measured query performance",
+              "topic": "a high-volume order system with measured query performance",
+              "published": false
+            },
+            {
+              "id": "m07-review",
+              "kind": "review",
+              "title": "Module 7 review",
+              "topic": "Check what you learned in Module 7",
+              "published": false
+            },
+            {
+              "id": "m07-interview",
+              "kind": "interview",
+              "title": "Module 7 interview questions",
+              "topic": "Interview questions on advanced projects",
+              "published": false
+            }
+          ],
+          "projects": [
+            "Capstone: a high-volume order system with measured query performance"
+          ]
+        }
+      ]
+    }
+  ],
+  "capstone": [
+    "a high-volume order system with measured query performance"
+  ]
+}

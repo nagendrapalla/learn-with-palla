@@ -1,0 +1,459 @@
+{
+  "start": {
+    "id": "start",
+    "title": "Start here",
+    "items": [
+      {
+        "id": "setup",
+        "kind": "setup",
+        "number": 0,
+        "title": "Before you start: prerequisites and tools",
+        "topic": "What you need, and how the course is organised",
+        "published": false
+      }
+    ]
+  },
+  "levels": [
+    {
+      "id": "beginner",
+      "name": "Level 1: Beginner",
+      "short": "Beginner",
+      "objective": "Communicate clearly with technical and non-technical people.",
+      "completion": [
+        "Explain architecture to different audiences",
+        "Run effective technical discussions",
+        "Listen and ask better questions"
+      ],
+      "modules": [
+        {
+          "id": "m01",
+          "number": 1,
+          "title": "Communication",
+          "summary": "Know your audience, explaining complex ideas simply and writing for decisions.",
+          "topicCount": 5,
+          "projectCount": 0,
+          "plannedLessons": 5,
+          "items": [
+            {
+              "id": "m01-overview",
+              "kind": "overview",
+              "title": "Module 1: Communication",
+              "topic": "Know your audience, explaining complex ideas simply and writing for decisions.",
+              "published": false
+            },
+            {
+              "id": "m01-know-your-audience",
+              "kind": "lesson",
+              "number": 1,
+              "title": "Know your audience",
+              "topic": "Communication",
+              "published": false
+            },
+            {
+              "id": "m01-explaining-complex-ideas-simply",
+              "kind": "lesson",
+              "number": 2,
+              "title": "Explaining complex ideas simply",
+              "topic": "Communication",
+              "published": false
+            },
+            {
+              "id": "m01-writing-for-decisions",
+              "kind": "lesson",
+              "number": 3,
+              "title": "Writing for decisions",
+              "topic": "Communication",
+              "published": false
+            },
+            {
+              "id": "m01-presenting-architecture",
+              "kind": "lesson",
+              "number": 4,
+              "title": "Presenting architecture",
+              "topic": "Communication",
+              "published": false
+            },
+            {
+              "id": "m01-diagrams-as-conversation",
+              "kind": "lesson",
+              "number": 5,
+              "title": "Diagrams as conversation",
+              "topic": "Communication",
+              "published": false
+            },
+            {
+              "id": "m01-review",
+              "kind": "review",
+              "title": "Module 1 review",
+              "topic": "Check what you learned in Module 1",
+              "published": false
+            },
+            {
+              "id": "m01-interview",
+              "kind": "interview",
+              "title": "Module 1 interview questions",
+              "topic": "Interview questions on communication",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m02",
+          "number": 2,
+          "title": "Working with people",
+          "summary": "Listening and questions, giving and receiving feedback and collaboration with developers.",
+          "topicCount": 5,
+          "projectCount": 0,
+          "plannedLessons": 5,
+          "items": [
+            {
+              "id": "m02-overview",
+              "kind": "overview",
+              "title": "Module 2: Working with people",
+              "topic": "Listening and questions, giving and receiving feedback and collaboration with developers.",
+              "published": false
+            },
+            {
+              "id": "m02-listening-and-questions",
+              "kind": "lesson",
+              "number": 6,
+              "title": "Listening and questions",
+              "topic": "Working with people",
+              "published": false
+            },
+            {
+              "id": "m02-giving-and-receiving-feedback",
+              "kind": "lesson",
+              "number": 7,
+              "title": "Giving and receiving feedback",
+              "topic": "Working with people",
+              "published": false
+            },
+            {
+              "id": "m02-collaboration-with-developers",
+              "kind": "lesson",
+              "number": 8,
+              "title": "Collaboration with developers",
+              "topic": "Working with people",
+              "published": false
+            },
+            {
+              "id": "m02-working-with-product-and-business",
+              "kind": "lesson",
+              "number": 9,
+              "title": "Working with product and business",
+              "topic": "Working with people",
+              "published": false
+            },
+            {
+              "id": "m02-remote-and-hybrid-communication",
+              "kind": "lesson",
+              "number": 10,
+              "title": "Remote and hybrid communication",
+              "topic": "Working with people",
+              "published": false
+            },
+            {
+              "id": "m02-review",
+              "kind": "review",
+              "title": "Module 2 review",
+              "topic": "Check what you learned in Module 2",
+              "published": false
+            },
+            {
+              "id": "m02-interview",
+              "kind": "interview",
+              "title": "Module 2 interview questions",
+              "topic": "Interview questions on working with people",
+              "published": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "intermediate",
+      "name": "Level 2: Intermediate",
+      "short": "Intermediate",
+      "objective": "Influence decisions and lead without authority.",
+      "completion": [
+        "Build consensus on a technical decision",
+        "Facilitate workshops",
+        "Handle conflict and negotiation"
+      ],
+      "modules": [
+        {
+          "id": "m03",
+          "number": 3,
+          "title": "Influence and leadership",
+          "summary": "Leading without authority, building trust and stakeholder mapping.",
+          "topicCount": 5,
+          "projectCount": 0,
+          "plannedLessons": 5,
+          "items": [
+            {
+              "id": "m03-overview",
+              "kind": "overview",
+              "title": "Module 3: Influence and leadership",
+              "topic": "Leading without authority, building trust and stakeholder mapping.",
+              "published": false
+            },
+            {
+              "id": "m03-leading-without-authority",
+              "kind": "lesson",
+              "number": 11,
+              "title": "Leading without authority",
+              "topic": "Influence and leadership",
+              "published": false
+            },
+            {
+              "id": "m03-building-trust",
+              "kind": "lesson",
+              "number": 12,
+              "title": "Building trust",
+              "topic": "Influence and leadership",
+              "published": false
+            },
+            {
+              "id": "m03-stakeholder-mapping",
+              "kind": "lesson",
+              "number": 13,
+              "title": "Stakeholder mapping",
+              "topic": "Influence and leadership",
+              "published": false
+            },
+            {
+              "id": "m03-persuasion-with-evidence",
+              "kind": "lesson",
+              "number": 14,
+              "title": "Persuasion with evidence",
+              "topic": "Influence and leadership",
+              "published": false
+            },
+            {
+              "id": "m03-mentoring",
+              "kind": "lesson",
+              "number": 15,
+              "title": "Mentoring",
+              "topic": "Influence and leadership",
+              "published": false
+            },
+            {
+              "id": "m03-review",
+              "kind": "review",
+              "title": "Module 3 review",
+              "topic": "Check what you learned in Module 3",
+              "published": false
+            },
+            {
+              "id": "m03-interview",
+              "kind": "interview",
+              "title": "Module 3 interview questions",
+              "topic": "Interview questions on influence and leadership",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m04",
+          "number": 4,
+          "title": "Facilitation and negotiation",
+          "summary": "Running workshops, making decisions in groups and handling disagreement.",
+          "topicCount": 5,
+          "projectCount": 0,
+          "plannedLessons": 5,
+          "items": [
+            {
+              "id": "m04-overview",
+              "kind": "overview",
+              "title": "Module 4: Facilitation and negotiation",
+              "topic": "Running workshops, making decisions in groups and handling disagreement.",
+              "published": false
+            },
+            {
+              "id": "m04-running-workshops",
+              "kind": "lesson",
+              "number": 16,
+              "title": "Running workshops",
+              "topic": "Facilitation and negotiation",
+              "published": false
+            },
+            {
+              "id": "m04-making-decisions-in-groups",
+              "kind": "lesson",
+              "number": 17,
+              "title": "Making decisions in groups",
+              "topic": "Facilitation and negotiation",
+              "published": false
+            },
+            {
+              "id": "m04-handling-disagreement",
+              "kind": "lesson",
+              "number": 18,
+              "title": "Handling disagreement",
+              "topic": "Facilitation and negotiation",
+              "published": false
+            },
+            {
+              "id": "m04-negotiating-scope-and-trade-offs",
+              "kind": "lesson",
+              "number": 19,
+              "title": "Negotiating scope and trade-offs",
+              "topic": "Facilitation and negotiation",
+              "published": false
+            },
+            {
+              "id": "m04-managing-expectations",
+              "kind": "lesson",
+              "number": 20,
+              "title": "Managing expectations",
+              "topic": "Facilitation and negotiation",
+              "published": false
+            },
+            {
+              "id": "m04-review",
+              "kind": "review",
+              "title": "Module 4 review",
+              "topic": "Check what you learned in Module 4",
+              "published": false
+            },
+            {
+              "id": "m04-interview",
+              "kind": "interview",
+              "title": "Module 4 interview questions",
+              "topic": "Interview questions on facilitation and negotiation",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m05",
+          "number": 5,
+          "title": "The architect's career",
+          "summary": "Role evolution, balancing hands-on work and leadership and managing your time.",
+          "topicCount": 5,
+          "projectCount": 0,
+          "plannedLessons": 5,
+          "items": [
+            {
+              "id": "m05-overview",
+              "kind": "overview",
+              "title": "Module 5: The architect's career",
+              "topic": "Role evolution, balancing hands-on work and leadership and managing your time.",
+              "published": false
+            },
+            {
+              "id": "m05-role-evolution",
+              "kind": "lesson",
+              "number": 21,
+              "title": "Role evolution",
+              "topic": "The architect's career",
+              "published": false
+            },
+            {
+              "id": "m05-balancing-hands-on-work-and-leadership",
+              "kind": "lesson",
+              "number": 22,
+              "title": "Balancing hands-on work and leadership",
+              "topic": "The architect's career",
+              "published": false
+            },
+            {
+              "id": "m05-managing-your-time",
+              "kind": "lesson",
+              "number": 23,
+              "title": "Managing your time",
+              "topic": "The architect's career",
+              "published": false
+            },
+            {
+              "id": "m05-continuous-learning",
+              "kind": "lesson",
+              "number": 24,
+              "title": "Continuous learning",
+              "topic": "The architect's career",
+              "published": false
+            },
+            {
+              "id": "m05-building-a-reputation",
+              "kind": "lesson",
+              "number": 25,
+              "title": "Building a reputation",
+              "topic": "The architect's career",
+              "published": false
+            },
+            {
+              "id": "m05-review",
+              "kind": "review",
+              "title": "Module 5 review",
+              "topic": "Check what you learned in Module 5",
+              "published": false
+            },
+            {
+              "id": "m05-interview",
+              "kind": "interview",
+              "title": "Module 5 interview questions",
+              "topic": "Interview questions on the architect's career",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m06",
+          "number": 6,
+          "title": "Intermediate projects",
+          "summary": "Projects that use what this level taught, small to demanding.",
+          "topicCount": 0,
+          "projectCount": 2,
+          "plannedLessons": 0,
+          "items": [
+            {
+              "id": "m06-overview",
+              "kind": "overview",
+              "title": "Module 6: Intermediate projects",
+              "topic": "Projects that use what this level taught, small to demanding.",
+              "published": false
+            },
+            {
+              "id": "m06-run-a-decision-workshop-and-write-the-ou",
+              "kind": "project",
+              "number": 26,
+              "title": "Project: Run a decision workshop and write the outcome",
+              "topic": "Run a decision workshop and write the outcome",
+              "published": false
+            },
+            {
+              "id": "m06-capstone-a-communication-plan-for-an-arc",
+              "kind": "project",
+              "number": 27,
+              "title": "Capstone: a communication plan for an architecture change",
+              "topic": "a communication plan for an architecture change",
+              "published": false
+            },
+            {
+              "id": "m06-review",
+              "kind": "review",
+              "title": "Module 6 review",
+              "topic": "Check what you learned in Module 6",
+              "published": false
+            },
+            {
+              "id": "m06-interview",
+              "kind": "interview",
+              "title": "Module 6 interview questions",
+              "topic": "Interview questions on intermediate projects",
+              "published": false
+            }
+          ],
+          "projects": [
+            "Run a decision workshop and write the outcome",
+            "Capstone: a communication plan for an architecture change"
+          ]
+        }
+      ]
+    }
+  ],
+  "capstone": [
+    "a communication plan for an architecture change"
+  ]
+}

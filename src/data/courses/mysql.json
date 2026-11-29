@@ -1,0 +1,718 @@
+{
+  "start": {
+    "id": "start",
+    "title": "Start here",
+    "items": [
+      {
+        "id": "setup",
+        "kind": "setup",
+        "number": 0,
+        "title": "Before you start: prerequisites and tools",
+        "topic": "What you need, and how the course is organised",
+        "published": false
+      }
+    ]
+  },
+  "levels": [
+    {
+      "id": "intermediate",
+      "name": "Level 1: Intermediate",
+      "short": "Intermediate",
+      "objective": "Use MySQL features and write efficient queries.",
+      "completion": [
+        "Create and manage MySQL databases",
+        "Design indexes that speed up queries",
+        "Use transactions and locking correctly"
+      ],
+      "modules": [
+        {
+          "id": "m01",
+          "number": 1,
+          "title": "Working with MySQL",
+          "summary": "Installing and connecting, data types in MySQL and users and privileges.",
+          "topicCount": 5,
+          "projectCount": 0,
+          "plannedLessons": 5,
+          "items": [
+            {
+              "id": "m01-overview",
+              "kind": "overview",
+              "title": "Module 1: Working with MySQL",
+              "topic": "Installing and connecting, data types in MySQL and users and privileges.",
+              "published": false
+            },
+            {
+              "id": "m01-installing-and-connecting",
+              "kind": "lesson",
+              "number": 1,
+              "title": "Installing and connecting",
+              "topic": "Working with MySQL",
+              "published": false
+            },
+            {
+              "id": "m01-data-types-in-mysql",
+              "kind": "lesson",
+              "number": 2,
+              "title": "Data types in MySQL",
+              "topic": "Working with MySQL",
+              "published": false
+            },
+            {
+              "id": "m01-users-and-privileges",
+              "kind": "lesson",
+              "number": 3,
+              "title": "Users and privileges",
+              "topic": "Working with MySQL",
+              "published": false
+            },
+            {
+              "id": "m01-import-and-export",
+              "kind": "lesson",
+              "number": 4,
+              "title": "Import and export",
+              "topic": "Working with MySQL",
+              "published": false
+            },
+            {
+              "id": "m01-command-line-and-gui-tools",
+              "kind": "lesson",
+              "number": 5,
+              "title": "Command-line and GUI tools",
+              "topic": "Working with MySQL",
+              "published": false
+            },
+            {
+              "id": "m01-review",
+              "kind": "review",
+              "title": "Module 1 review",
+              "topic": "Check what you learned in Module 1",
+              "published": false
+            },
+            {
+              "id": "m01-interview",
+              "kind": "interview",
+              "title": "Module 1 interview questions",
+              "topic": "Interview questions on working with mysql",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m02",
+          "number": 2,
+          "title": "Storage engines and transactions",
+          "summary": "InnoDB basics, transactions and isolation levels and locks and deadlocks.",
+          "topicCount": 5,
+          "projectCount": 0,
+          "plannedLessons": 5,
+          "items": [
+            {
+              "id": "m02-overview",
+              "kind": "overview",
+              "title": "Module 2: Storage engines and transactions",
+              "topic": "InnoDB basics, transactions and isolation levels and locks and deadlocks.",
+              "published": false
+            },
+            {
+              "id": "m02-innodb-basics",
+              "kind": "lesson",
+              "number": 6,
+              "title": "InnoDB basics",
+              "topic": "Storage engines and transactions",
+              "published": false
+            },
+            {
+              "id": "m02-transactions-and-isolation-levels",
+              "kind": "lesson",
+              "number": 7,
+              "title": "Transactions and isolation levels",
+              "topic": "Storage engines and transactions",
+              "published": false
+            },
+            {
+              "id": "m02-locks-and-deadlocks",
+              "kind": "lesson",
+              "number": 8,
+              "title": "Locks and deadlocks",
+              "topic": "Storage engines and transactions",
+              "published": false
+            },
+            {
+              "id": "m02-mvcc-idea",
+              "kind": "lesson",
+              "number": 9,
+              "title": "MVCC (idea)",
+              "topic": "Storage engines and transactions",
+              "published": false
+            },
+            {
+              "id": "m02-foreign-keys-and-constraints",
+              "kind": "lesson",
+              "number": 10,
+              "title": "Foreign keys and constraints",
+              "topic": "Storage engines and transactions",
+              "published": false
+            },
+            {
+              "id": "m02-review",
+              "kind": "review",
+              "title": "Module 2 review",
+              "topic": "Check what you learned in Module 2",
+              "published": false
+            },
+            {
+              "id": "m02-interview",
+              "kind": "interview",
+              "title": "Module 2 interview questions",
+              "topic": "Interview questions on storage engines and transactions",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m03",
+          "number": 3,
+          "title": "Indexes and query performance",
+          "summary": "B-tree indexes, composite and covering indexes and eXPLAIN.",
+          "topicCount": 5,
+          "projectCount": 0,
+          "plannedLessons": 5,
+          "items": [
+            {
+              "id": "m03-overview",
+              "kind": "overview",
+              "title": "Module 3: Indexes and query performance",
+              "topic": "B-tree indexes, composite and covering indexes and eXPLAIN.",
+              "published": false
+            },
+            {
+              "id": "m03-b-tree-indexes",
+              "kind": "lesson",
+              "number": 11,
+              "title": "B-tree indexes",
+              "topic": "Indexes and query performance",
+              "published": false
+            },
+            {
+              "id": "m03-composite-and-covering-indexes",
+              "kind": "lesson",
+              "number": 12,
+              "title": "Composite and covering indexes",
+              "topic": "Indexes and query performance",
+              "published": false
+            },
+            {
+              "id": "m03-explain",
+              "kind": "lesson",
+              "number": 13,
+              "title": "EXPLAIN",
+              "topic": "Indexes and query performance",
+              "published": false
+            },
+            {
+              "id": "m03-slow-query-log",
+              "kind": "lesson",
+              "number": 14,
+              "title": "Slow query log",
+              "topic": "Indexes and query performance",
+              "published": false
+            },
+            {
+              "id": "m03-query-rewrites",
+              "kind": "lesson",
+              "number": 15,
+              "title": "Query rewrites",
+              "topic": "Indexes and query performance",
+              "published": false
+            },
+            {
+              "id": "m03-review",
+              "kind": "review",
+              "title": "Module 3 review",
+              "topic": "Check what you learned in Module 3",
+              "published": false
+            },
+            {
+              "id": "m03-interview",
+              "kind": "interview",
+              "title": "Module 3 interview questions",
+              "topic": "Interview questions on indexes and query performance",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m04",
+          "number": 4,
+          "title": "Stored logic",
+          "summary": "Views, stored procedures and functions and triggers.",
+          "topicCount": 5,
+          "projectCount": 0,
+          "plannedLessons": 5,
+          "items": [
+            {
+              "id": "m04-overview",
+              "kind": "overview",
+              "title": "Module 4: Stored logic",
+              "topic": "Views, stored procedures and functions and triggers.",
+              "published": false
+            },
+            {
+              "id": "m04-views",
+              "kind": "lesson",
+              "number": 16,
+              "title": "Views",
+              "topic": "Stored logic",
+              "published": false
+            },
+            {
+              "id": "m04-stored-procedures-and-functions",
+              "kind": "lesson",
+              "number": 17,
+              "title": "Stored procedures and functions",
+              "topic": "Stored logic",
+              "published": false
+            },
+            {
+              "id": "m04-triggers",
+              "kind": "lesson",
+              "number": 18,
+              "title": "Triggers",
+              "topic": "Stored logic",
+              "published": false
+            },
+            {
+              "id": "m04-events",
+              "kind": "lesson",
+              "number": 19,
+              "title": "Events",
+              "topic": "Stored logic",
+              "published": false
+            },
+            {
+              "id": "m04-when-not-to-use-stored-logic",
+              "kind": "lesson",
+              "number": 20,
+              "title": "When not to use stored logic",
+              "topic": "Stored logic",
+              "published": false
+            },
+            {
+              "id": "m04-review",
+              "kind": "review",
+              "title": "Module 4 review",
+              "topic": "Check what you learned in Module 4",
+              "published": false
+            },
+            {
+              "id": "m04-interview",
+              "kind": "interview",
+              "title": "Module 4 interview questions",
+              "topic": "Interview questions on stored logic",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m05",
+          "number": 5,
+          "title": "Intermediate projects",
+          "summary": "Projects that use what this level taught, small to demanding.",
+          "topicCount": 0,
+          "projectCount": 2,
+          "plannedLessons": 0,
+          "items": [
+            {
+              "id": "m05-overview",
+              "kind": "overview",
+              "title": "Module 5: Intermediate projects",
+              "topic": "Projects that use what this level taught, small to demanding.",
+              "published": false
+            },
+            {
+              "id": "m05-indexing-an-orders-table",
+              "kind": "project",
+              "number": 41,
+              "title": "Project: Indexing an orders table",
+              "topic": "Indexing an orders table",
+              "published": false
+            },
+            {
+              "id": "m05-transactional-money-transfer",
+              "kind": "project",
+              "number": 42,
+              "title": "Project: Transactional money transfer",
+              "topic": "Transactional money transfer",
+              "published": false
+            },
+            {
+              "id": "m05-review",
+              "kind": "review",
+              "title": "Module 5 review",
+              "topic": "Check what you learned in Module 5",
+              "published": false
+            },
+            {
+              "id": "m05-interview",
+              "kind": "interview",
+              "title": "Module 5 interview questions",
+              "topic": "Interview questions on intermediate projects",
+              "published": false
+            }
+          ],
+          "projects": [
+            "Indexing an orders table",
+            "Transactional money transfer"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "advanced",
+      "name": "Level 2: Advanced",
+      "short": "Advanced",
+      "objective": "Run MySQL reliably at scale.",
+      "completion": [
+        "Set up replication",
+        "Back up and recover a database",
+        "Tune a slow MySQL server"
+      ],
+      "modules": [
+        {
+          "id": "m06",
+          "number": 6,
+          "title": "Replication and high availability",
+          "summary": "Binary logs, source-replica replication and failover.",
+          "topicCount": 5,
+          "projectCount": 0,
+          "plannedLessons": 5,
+          "items": [
+            {
+              "id": "m06-overview",
+              "kind": "overview",
+              "title": "Module 6: Replication and high availability",
+              "topic": "Binary logs, source-replica replication and failover.",
+              "published": false
+            },
+            {
+              "id": "m06-binary-logs",
+              "kind": "lesson",
+              "number": 21,
+              "title": "Binary logs",
+              "topic": "Replication and high availability",
+              "published": false
+            },
+            {
+              "id": "m06-source-replica-replication",
+              "kind": "lesson",
+              "number": 22,
+              "title": "Source-replica replication",
+              "topic": "Replication and high availability",
+              "published": false
+            },
+            {
+              "id": "m06-failover",
+              "kind": "lesson",
+              "number": 23,
+              "title": "Failover",
+              "topic": "Replication and high availability",
+              "published": false
+            },
+            {
+              "id": "m06-group-replication-idea",
+              "kind": "lesson",
+              "number": 24,
+              "title": "Group replication (idea)",
+              "topic": "Replication and high availability",
+              "published": false
+            },
+            {
+              "id": "m06-read-scaling",
+              "kind": "lesson",
+              "number": 25,
+              "title": "Read scaling",
+              "topic": "Replication and high availability",
+              "published": false
+            },
+            {
+              "id": "m06-review",
+              "kind": "review",
+              "title": "Module 6 review",
+              "topic": "Check what you learned in Module 6",
+              "published": false
+            },
+            {
+              "id": "m06-interview",
+              "kind": "interview",
+              "title": "Module 6 interview questions",
+              "topic": "Interview questions on replication and high availability",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m07",
+          "number": 7,
+          "title": "Backup and recovery",
+          "summary": "Logical and physical backups, point-in-time recovery and testing restores.",
+          "topicCount": 5,
+          "projectCount": 0,
+          "plannedLessons": 5,
+          "items": [
+            {
+              "id": "m07-overview",
+              "kind": "overview",
+              "title": "Module 7: Backup and recovery",
+              "topic": "Logical and physical backups, point-in-time recovery and testing restores.",
+              "published": false
+            },
+            {
+              "id": "m07-logical-and-physical-backups",
+              "kind": "lesson",
+              "number": 26,
+              "title": "Logical and physical backups",
+              "topic": "Backup and recovery",
+              "published": false
+            },
+            {
+              "id": "m07-point-in-time-recovery",
+              "kind": "lesson",
+              "number": 27,
+              "title": "Point-in-time recovery",
+              "topic": "Backup and recovery",
+              "published": false
+            },
+            {
+              "id": "m07-testing-restores",
+              "kind": "lesson",
+              "number": 28,
+              "title": "Testing restores",
+              "topic": "Backup and recovery",
+              "published": false
+            },
+            {
+              "id": "m07-online-schema-changes",
+              "kind": "lesson",
+              "number": 29,
+              "title": "Online schema changes",
+              "topic": "Backup and recovery",
+              "published": false
+            },
+            {
+              "id": "m07-disaster-recovery",
+              "kind": "lesson",
+              "number": 30,
+              "title": "Disaster recovery",
+              "topic": "Backup and recovery",
+              "published": false
+            },
+            {
+              "id": "m07-review",
+              "kind": "review",
+              "title": "Module 7 review",
+              "topic": "Check what you learned in Module 7",
+              "published": false
+            },
+            {
+              "id": "m07-interview",
+              "kind": "interview",
+              "title": "Module 7 interview questions",
+              "topic": "Interview questions on backup and recovery",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m08",
+          "number": 8,
+          "title": "Performance tuning",
+          "summary": "Server variables, buffer pool and memory and partitioning.",
+          "topicCount": 5,
+          "projectCount": 0,
+          "plannedLessons": 5,
+          "items": [
+            {
+              "id": "m08-overview",
+              "kind": "overview",
+              "title": "Module 8: Performance tuning",
+              "topic": "Server variables, buffer pool and memory and partitioning.",
+              "published": false
+            },
+            {
+              "id": "m08-server-variables",
+              "kind": "lesson",
+              "number": 31,
+              "title": "Server variables",
+              "topic": "Performance tuning",
+              "published": false
+            },
+            {
+              "id": "m08-buffer-pool-and-memory",
+              "kind": "lesson",
+              "number": 32,
+              "title": "Buffer pool and memory",
+              "topic": "Performance tuning",
+              "published": false
+            },
+            {
+              "id": "m08-partitioning",
+              "kind": "lesson",
+              "number": 33,
+              "title": "Partitioning",
+              "topic": "Performance tuning",
+              "published": false
+            },
+            {
+              "id": "m08-monitoring",
+              "kind": "lesson",
+              "number": 34,
+              "title": "Monitoring",
+              "topic": "Performance tuning",
+              "published": false
+            },
+            {
+              "id": "m08-capacity-planning",
+              "kind": "lesson",
+              "number": 35,
+              "title": "Capacity planning",
+              "topic": "Performance tuning",
+              "published": false
+            },
+            {
+              "id": "m08-review",
+              "kind": "review",
+              "title": "Module 8 review",
+              "topic": "Check what you learned in Module 8",
+              "published": false
+            },
+            {
+              "id": "m08-interview",
+              "kind": "interview",
+              "title": "Module 8 interview questions",
+              "topic": "Interview questions on performance tuning",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m09",
+          "number": 9,
+          "title": "MySQL in applications",
+          "summary": "Connection pooling, oRMs and MySQL and jSON columns.",
+          "topicCount": 5,
+          "projectCount": 0,
+          "plannedLessons": 5,
+          "items": [
+            {
+              "id": "m09-overview",
+              "kind": "overview",
+              "title": "Module 9: MySQL in applications",
+              "topic": "Connection pooling, oRMs and MySQL and jSON columns.",
+              "published": false
+            },
+            {
+              "id": "m09-connection-pooling",
+              "kind": "lesson",
+              "number": 36,
+              "title": "Connection pooling",
+              "topic": "MySQL in applications",
+              "published": false
+            },
+            {
+              "id": "m09-orms-and-mysql",
+              "kind": "lesson",
+              "number": 37,
+              "title": "ORMs and MySQL",
+              "topic": "MySQL in applications",
+              "published": false
+            },
+            {
+              "id": "m09-json-columns",
+              "kind": "lesson",
+              "number": 38,
+              "title": "JSON columns",
+              "topic": "MySQL in applications",
+              "published": false
+            },
+            {
+              "id": "m09-full-text-search",
+              "kind": "lesson",
+              "number": 39,
+              "title": "Full-text search",
+              "topic": "MySQL in applications",
+              "published": false
+            },
+            {
+              "id": "m09-security-hardening",
+              "kind": "lesson",
+              "number": 40,
+              "title": "Security hardening",
+              "topic": "MySQL in applications",
+              "published": false
+            },
+            {
+              "id": "m09-review",
+              "kind": "review",
+              "title": "Module 9 review",
+              "topic": "Check what you learned in Module 9",
+              "published": false
+            },
+            {
+              "id": "m09-interview",
+              "kind": "interview",
+              "title": "Module 9 interview questions",
+              "topic": "Interview questions on mysql in applications",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m10",
+          "number": 10,
+          "title": "Advanced projects",
+          "summary": "Projects that use what this level taught, small to demanding.",
+          "topicCount": 0,
+          "projectCount": 1,
+          "plannedLessons": 0,
+          "items": [
+            {
+              "id": "m10-overview",
+              "kind": "overview",
+              "title": "Module 10: Advanced projects",
+              "topic": "Projects that use what this level taught, small to demanding.",
+              "published": false
+            },
+            {
+              "id": "m10-capstone-a-replicated-mysql-setup-with-b",
+              "kind": "project",
+              "number": 43,
+              "title": "Capstone: a replicated MySQL setup with backups and a recovery drill",
+              "topic": "a replicated MySQL setup with backups and a recovery drill",
+              "published": false
+            },
+            {
+              "id": "m10-review",
+              "kind": "review",
+              "title": "Module 10 review",
+              "topic": "Check what you learned in Module 10",
+              "published": false
+            },
+            {
+              "id": "m10-interview",
+              "kind": "interview",
+              "title": "Module 10 interview questions",
+              "topic": "Interview questions on advanced projects",
+              "published": false
+            }
+          ],
+          "projects": [
+            "Capstone: a replicated MySQL setup with backups and a recovery drill"
+          ]
+        }
+      ]
+    }
+  ],
+  "capstone": [
+    "a replicated MySQL setup with backups and a recovery drill"
+  ]
+}

@@ -1,0 +1,450 @@
+{
+  "start": {
+    "id": "start",
+    "title": "Start here",
+    "items": [
+      {
+        "id": "setup",
+        "kind": "setup",
+        "number": 0,
+        "title": "Before you start: prerequisites and tools",
+        "topic": "What you need, and how the course is organised",
+        "published": false
+      }
+    ]
+  },
+  "levels": [
+    {
+      "id": "intermediate",
+      "name": "Level 1: Intermediate",
+      "short": "Intermediate",
+      "objective": "Prevent the common vulnerabilities.",
+      "completion": [
+        "Explain and prevent injection and XSS",
+        "Handle authentication and sessions safely",
+        "Manage secrets and dependencies"
+      ],
+      "modules": [
+        {
+          "id": "m01",
+          "number": 1,
+          "title": "Foundations",
+          "summary": "Security mindset, threats and attackers and the OWASP Top 10.",
+          "topicCount": 5,
+          "projectCount": 0,
+          "plannedLessons": 5,
+          "items": [
+            {
+              "id": "m01-overview",
+              "kind": "overview",
+              "title": "Module 1: Foundations",
+              "topic": "Security mindset, threats and attackers and the OWASP Top 10.",
+              "published": false
+            },
+            {
+              "id": "m01-security-mindset",
+              "kind": "lesson",
+              "number": 1,
+              "title": "Security mindset",
+              "topic": "Foundations",
+              "published": false
+            },
+            {
+              "id": "m01-threats-and-attackers",
+              "kind": "lesson",
+              "number": 2,
+              "title": "Threats and attackers",
+              "topic": "Foundations",
+              "published": false
+            },
+            {
+              "id": "m01-the-owasp-top-10",
+              "kind": "lesson",
+              "number": 3,
+              "title": "The OWASP Top 10",
+              "topic": "Foundations",
+              "published": false
+            },
+            {
+              "id": "m01-secure-coding-principles",
+              "kind": "lesson",
+              "number": 4,
+              "title": "Secure coding principles",
+              "topic": "Foundations",
+              "published": false
+            },
+            {
+              "id": "m01-security-in-the-lifecycle",
+              "kind": "lesson",
+              "number": 5,
+              "title": "Security in the lifecycle",
+              "topic": "Foundations",
+              "published": false
+            },
+            {
+              "id": "m01-review",
+              "kind": "review",
+              "title": "Module 1 review",
+              "topic": "Check what you learned in Module 1",
+              "published": false
+            },
+            {
+              "id": "m01-interview",
+              "kind": "interview",
+              "title": "Module 1 interview questions",
+              "topic": "Interview questions on foundations",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m02",
+          "number": 2,
+          "title": "Common vulnerabilities",
+          "summary": "Injection, cross-site scripting and broken authentication.",
+          "topicCount": 5,
+          "projectCount": 0,
+          "plannedLessons": 5,
+          "items": [
+            {
+              "id": "m02-overview",
+              "kind": "overview",
+              "title": "Module 2: Common vulnerabilities",
+              "topic": "Injection, cross-site scripting and broken authentication.",
+              "published": false
+            },
+            {
+              "id": "m02-injection",
+              "kind": "lesson",
+              "number": 6,
+              "title": "Injection",
+              "topic": "Common vulnerabilities",
+              "published": false
+            },
+            {
+              "id": "m02-cross-site-scripting",
+              "kind": "lesson",
+              "number": 7,
+              "title": "Cross-site scripting",
+              "topic": "Common vulnerabilities",
+              "published": false
+            },
+            {
+              "id": "m02-broken-authentication",
+              "kind": "lesson",
+              "number": 8,
+              "title": "Broken authentication",
+              "topic": "Common vulnerabilities",
+              "published": false
+            },
+            {
+              "id": "m02-access-control-flaws",
+              "kind": "lesson",
+              "number": 9,
+              "title": "Access control flaws",
+              "topic": "Common vulnerabilities",
+              "published": false
+            },
+            {
+              "id": "m02-security-misconfiguration",
+              "kind": "lesson",
+              "number": 10,
+              "title": "Security misconfiguration",
+              "topic": "Common vulnerabilities",
+              "published": false
+            },
+            {
+              "id": "m02-review",
+              "kind": "review",
+              "title": "Module 2 review",
+              "topic": "Check what you learned in Module 2",
+              "published": false
+            },
+            {
+              "id": "m02-interview",
+              "kind": "interview",
+              "title": "Module 2 interview questions",
+              "topic": "Interview questions on common vulnerabilities",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m03",
+          "number": 3,
+          "title": "Data and dependencies",
+          "summary": "Cryptography basics, secrets management and dependency risks.",
+          "topicCount": 5,
+          "projectCount": 0,
+          "plannedLessons": 5,
+          "items": [
+            {
+              "id": "m03-overview",
+              "kind": "overview",
+              "title": "Module 3: Data and dependencies",
+              "topic": "Cryptography basics, secrets management and dependency risks.",
+              "published": false
+            },
+            {
+              "id": "m03-cryptography-basics",
+              "kind": "lesson",
+              "number": 11,
+              "title": "Cryptography basics",
+              "topic": "Data and dependencies",
+              "published": false
+            },
+            {
+              "id": "m03-secrets-management",
+              "kind": "lesson",
+              "number": 12,
+              "title": "Secrets management",
+              "topic": "Data and dependencies",
+              "published": false
+            },
+            {
+              "id": "m03-dependency-risks",
+              "kind": "lesson",
+              "number": 13,
+              "title": "Dependency risks",
+              "topic": "Data and dependencies",
+              "published": false
+            },
+            {
+              "id": "m03-input-validation",
+              "kind": "lesson",
+              "number": 14,
+              "title": "Input validation",
+              "topic": "Data and dependencies",
+              "published": false
+            },
+            {
+              "id": "m03-logging-and-privacy",
+              "kind": "lesson",
+              "number": 15,
+              "title": "Logging and privacy",
+              "topic": "Data and dependencies",
+              "published": false
+            },
+            {
+              "id": "m03-review",
+              "kind": "review",
+              "title": "Module 3 review",
+              "topic": "Check what you learned in Module 3",
+              "published": false
+            },
+            {
+              "id": "m03-interview",
+              "kind": "interview",
+              "title": "Module 3 interview questions",
+              "topic": "Interview questions on data and dependencies",
+              "published": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "advanced",
+      "name": "Level 2: Advanced",
+      "short": "Advanced",
+      "objective": "Build security into delivery.",
+      "completion": [
+        "Run security testing",
+        "Threat-model a feature",
+        "Respond to vulnerabilities"
+      ],
+      "modules": [
+        {
+          "id": "m04",
+          "number": 4,
+          "title": "Testing and review",
+          "summary": "Static and dynamic analysis, dependency scanning and penetration testing basics.",
+          "topicCount": 5,
+          "projectCount": 0,
+          "plannedLessons": 5,
+          "items": [
+            {
+              "id": "m04-overview",
+              "kind": "overview",
+              "title": "Module 4: Testing and review",
+              "topic": "Static and dynamic analysis, dependency scanning and penetration testing basics.",
+              "published": false
+            },
+            {
+              "id": "m04-static-and-dynamic-analysis",
+              "kind": "lesson",
+              "number": 16,
+              "title": "Static and dynamic analysis",
+              "topic": "Testing and review",
+              "published": false
+            },
+            {
+              "id": "m04-dependency-scanning",
+              "kind": "lesson",
+              "number": 17,
+              "title": "Dependency scanning",
+              "topic": "Testing and review",
+              "published": false
+            },
+            {
+              "id": "m04-penetration-testing-basics",
+              "kind": "lesson",
+              "number": 18,
+              "title": "Penetration testing basics",
+              "topic": "Testing and review",
+              "published": false
+            },
+            {
+              "id": "m04-security-code-review",
+              "kind": "lesson",
+              "number": 19,
+              "title": "Security code review",
+              "topic": "Testing and review",
+              "published": false
+            },
+            {
+              "id": "m04-bug-bounty-and-disclosure",
+              "kind": "lesson",
+              "number": 20,
+              "title": "Bug bounty and disclosure",
+              "topic": "Testing and review",
+              "published": false
+            },
+            {
+              "id": "m04-review",
+              "kind": "review",
+              "title": "Module 4 review",
+              "topic": "Check what you learned in Module 4",
+              "published": false
+            },
+            {
+              "id": "m04-interview",
+              "kind": "interview",
+              "title": "Module 4 interview questions",
+              "topic": "Interview questions on testing and review",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m05",
+          "number": 5,
+          "title": "Secure delivery",
+          "summary": "Threat modelling in teams, security in CI/CD and incident response.",
+          "topicCount": 5,
+          "projectCount": 0,
+          "plannedLessons": 5,
+          "items": [
+            {
+              "id": "m05-overview",
+              "kind": "overview",
+              "title": "Module 5: Secure delivery",
+              "topic": "Threat modelling in teams, security in CI/CD and incident response.",
+              "published": false
+            },
+            {
+              "id": "m05-threat-modelling-in-teams",
+              "kind": "lesson",
+              "number": 21,
+              "title": "Threat modelling in teams",
+              "topic": "Secure delivery",
+              "published": false
+            },
+            {
+              "id": "m05-security-in-ci-cd",
+              "kind": "lesson",
+              "number": 22,
+              "title": "Security in CI/CD",
+              "topic": "Secure delivery",
+              "published": false
+            },
+            {
+              "id": "m05-incident-response",
+              "kind": "lesson",
+              "number": 23,
+              "title": "Incident response",
+              "topic": "Secure delivery",
+              "published": false
+            },
+            {
+              "id": "m05-vulnerability-management",
+              "kind": "lesson",
+              "number": 24,
+              "title": "Vulnerability management",
+              "topic": "Secure delivery",
+              "published": false
+            },
+            {
+              "id": "m05-security-culture",
+              "kind": "lesson",
+              "number": 25,
+              "title": "Security culture",
+              "topic": "Secure delivery",
+              "published": false
+            },
+            {
+              "id": "m05-review",
+              "kind": "review",
+              "title": "Module 5 review",
+              "topic": "Check what you learned in Module 5",
+              "published": false
+            },
+            {
+              "id": "m05-interview",
+              "kind": "interview",
+              "title": "Module 5 interview questions",
+              "topic": "Interview questions on secure delivery",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m06",
+          "number": 6,
+          "title": "Advanced projects",
+          "summary": "Projects that use what this level taught, small to demanding.",
+          "topicCount": 0,
+          "projectCount": 1,
+          "plannedLessons": 0,
+          "items": [
+            {
+              "id": "m06-overview",
+              "kind": "overview",
+              "title": "Module 6: Advanced projects",
+              "topic": "Projects that use what this level taught, small to demanding.",
+              "published": false
+            },
+            {
+              "id": "m06-capstone-secure-a-vulnerable-sample-appl",
+              "kind": "project",
+              "number": 26,
+              "title": "Capstone: secure a vulnerable sample application and report the fixes",
+              "topic": "secure a vulnerable sample application and report the fixes",
+              "published": false
+            },
+            {
+              "id": "m06-review",
+              "kind": "review",
+              "title": "Module 6 review",
+              "topic": "Check what you learned in Module 6",
+              "published": false
+            },
+            {
+              "id": "m06-interview",
+              "kind": "interview",
+              "title": "Module 6 interview questions",
+              "topic": "Interview questions on advanced projects",
+              "published": false
+            }
+          ],
+          "projects": [
+            "Capstone: secure a vulnerable sample application and report the fixes"
+          ]
+        }
+      ]
+    }
+  ],
+  "capstone": [
+    "secure a vulnerable sample application and report the fixes"
+  ]
+}

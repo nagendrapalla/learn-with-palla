@@ -1,0 +1,302 @@
+{
+  "start": {
+    "id": "start",
+    "title": "Start here",
+    "items": [
+      {
+        "id": "setup",
+        "kind": "setup",
+        "number": 0,
+        "title": "Before you start: prerequisites and tools",
+        "topic": "What you need, and how the course is organised",
+        "published": false
+      }
+    ]
+  },
+  "levels": [
+    {
+      "id": "beginner",
+      "name": "Level 1: Beginner",
+      "short": "Beginner",
+      "objective": "Write useful decision records.",
+      "completion": [
+        "Explain why decisions need recording",
+        "Write an ADR with options and consequences",
+        "Keep a decision log current"
+      ],
+      "modules": [
+        {
+          "id": "m01",
+          "number": 1,
+          "title": "Why record decisions",
+          "summary": "The cost of lost decisions, what counts as architecturally significant and decisions versus designs.",
+          "topicCount": 5,
+          "projectCount": 0,
+          "plannedLessons": 5,
+          "items": [
+            {
+              "id": "m01-overview",
+              "kind": "overview",
+              "title": "Module 1: Why record decisions",
+              "topic": "The cost of lost decisions, what counts as architecturally significant and decisions versus designs.",
+              "published": false
+            },
+            {
+              "id": "m01-the-cost-of-lost-decisions",
+              "kind": "lesson",
+              "number": 1,
+              "title": "The cost of lost decisions",
+              "topic": "Why record decisions",
+              "published": false
+            },
+            {
+              "id": "m01-what-counts-as-architecturally-significa",
+              "kind": "lesson",
+              "number": 2,
+              "title": "What counts as architecturally significant",
+              "topic": "Why record decisions",
+              "published": false
+            },
+            {
+              "id": "m01-decisions-versus-designs",
+              "kind": "lesson",
+              "number": 3,
+              "title": "Decisions versus designs",
+              "topic": "Why record decisions",
+              "published": false
+            },
+            {
+              "id": "m01-adr-formats",
+              "kind": "lesson",
+              "number": 4,
+              "title": "ADR formats",
+              "topic": "Why record decisions",
+              "published": false
+            },
+            {
+              "id": "m01-where-adrs-live",
+              "kind": "lesson",
+              "number": 5,
+              "title": "Where ADRs live",
+              "topic": "Why record decisions",
+              "published": false
+            },
+            {
+              "id": "m01-review",
+              "kind": "review",
+              "title": "Module 1 review",
+              "topic": "Check what you learned in Module 1",
+              "published": false
+            },
+            {
+              "id": "m01-interview",
+              "kind": "interview",
+              "title": "Module 1 interview questions",
+              "topic": "Interview questions on why record decisions",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m02",
+          "number": 2,
+          "title": "Writing an ADR",
+          "summary": "Context and forces, options considered and the decision.",
+          "topicCount": 5,
+          "projectCount": 0,
+          "plannedLessons": 5,
+          "items": [
+            {
+              "id": "m02-overview",
+              "kind": "overview",
+              "title": "Module 2: Writing an ADR",
+              "topic": "Context and forces, options considered and the decision.",
+              "published": false
+            },
+            {
+              "id": "m02-context-and-forces",
+              "kind": "lesson",
+              "number": 6,
+              "title": "Context and forces",
+              "topic": "Writing an ADR",
+              "published": false
+            },
+            {
+              "id": "m02-options-considered",
+              "kind": "lesson",
+              "number": 7,
+              "title": "Options considered",
+              "topic": "Writing an ADR",
+              "published": false
+            },
+            {
+              "id": "m02-the-decision",
+              "kind": "lesson",
+              "number": 8,
+              "title": "The decision",
+              "topic": "Writing an ADR",
+              "published": false
+            },
+            {
+              "id": "m02-consequences-and-trade-offs",
+              "kind": "lesson",
+              "number": 9,
+              "title": "Consequences and trade-offs",
+              "topic": "Writing an ADR",
+              "published": false
+            },
+            {
+              "id": "m02-status-and-supersession",
+              "kind": "lesson",
+              "number": 10,
+              "title": "Status and supersession",
+              "topic": "Writing an ADR",
+              "published": false
+            },
+            {
+              "id": "m02-review",
+              "kind": "review",
+              "title": "Module 2 review",
+              "topic": "Check what you learned in Module 2",
+              "published": false
+            },
+            {
+              "id": "m02-interview",
+              "kind": "interview",
+              "title": "Module 2 interview questions",
+              "topic": "Interview questions on writing an adr",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m03",
+          "number": 3,
+          "title": "ADRs in teams",
+          "summary": "Review and approval, linking ADRs to code and tooling and templates.",
+          "topicCount": 5,
+          "projectCount": 0,
+          "plannedLessons": 5,
+          "items": [
+            {
+              "id": "m03-overview",
+              "kind": "overview",
+              "title": "Module 3: ADRs in teams",
+              "topic": "Review and approval, linking ADRs to code and tooling and templates.",
+              "published": false
+            },
+            {
+              "id": "m03-review-and-approval",
+              "kind": "lesson",
+              "number": 11,
+              "title": "Review and approval",
+              "topic": "ADRs in teams",
+              "published": false
+            },
+            {
+              "id": "m03-linking-adrs-to-code",
+              "kind": "lesson",
+              "number": 12,
+              "title": "Linking ADRs to code",
+              "topic": "ADRs in teams",
+              "published": false
+            },
+            {
+              "id": "m03-tooling-and-templates",
+              "kind": "lesson",
+              "number": 13,
+              "title": "Tooling and templates",
+              "topic": "ADRs in teams",
+              "published": false
+            },
+            {
+              "id": "m03-decision-logs-at-scale",
+              "kind": "lesson",
+              "number": 14,
+              "title": "Decision logs at scale",
+              "topic": "ADRs in teams",
+              "published": false
+            },
+            {
+              "id": "m03-common-mistakes",
+              "kind": "lesson",
+              "number": 15,
+              "title": "Common mistakes",
+              "topic": "ADRs in teams",
+              "published": false
+            },
+            {
+              "id": "m03-review",
+              "kind": "review",
+              "title": "Module 3 review",
+              "topic": "Check what you learned in Module 3",
+              "published": false
+            },
+            {
+              "id": "m03-interview",
+              "kind": "interview",
+              "title": "Module 3 interview questions",
+              "topic": "Interview questions on adrs in teams",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m04",
+          "number": 4,
+          "title": "Beginner projects",
+          "summary": "Projects that use what this level taught, small to demanding.",
+          "topicCount": 0,
+          "projectCount": 2,
+          "plannedLessons": 0,
+          "items": [
+            {
+              "id": "m04-overview",
+              "kind": "overview",
+              "title": "Module 4: Beginner projects",
+              "topic": "Projects that use what this level taught, small to demanding.",
+              "published": false
+            },
+            {
+              "id": "m04-write-five-adrs-for-a-sample-system",
+              "kind": "project",
+              "number": 16,
+              "title": "Project: Write five ADRs for a sample system",
+              "topic": "Write five ADRs for a sample system",
+              "published": false
+            },
+            {
+              "id": "m04-capstone-a-decision-log-with-review-hist",
+              "kind": "project",
+              "number": 17,
+              "title": "Capstone: a decision log with review history",
+              "topic": "a decision log with review history",
+              "published": false
+            },
+            {
+              "id": "m04-review",
+              "kind": "review",
+              "title": "Module 4 review",
+              "topic": "Check what you learned in Module 4",
+              "published": false
+            },
+            {
+              "id": "m04-interview",
+              "kind": "interview",
+              "title": "Module 4 interview questions",
+              "topic": "Interview questions on beginner projects",
+              "published": false
+            }
+          ],
+          "projects": [
+            "Write five ADRs for a sample system",
+            "Capstone: a decision log with review history"
+          ]
+        }
+      ]
+    }
+  ],
+  "capstone": [
+    "a decision log with review history"
+  ]
+}

@@ -1,0 +1,522 @@
+{
+  "start": {
+    "id": "start",
+    "title": "Start here",
+    "items": [
+      {
+        "id": "setup",
+        "kind": "setup",
+        "number": 0,
+        "title": "Before you start: prerequisites and tools",
+        "topic": "What you need, and how the course is organised",
+        "published": false
+      }
+    ]
+  },
+  "levels": [
+    {
+      "id": "intermediate",
+      "name": "Level 1: Intermediate",
+      "short": "Intermediate",
+      "objective": "Design for delivery and operations.",
+      "completion": [
+        "Design for deployability and testability",
+        "Plan observability into the architecture",
+        "Connect architecture to delivery pipelines"
+      ],
+      "modules": [
+        {
+          "id": "m01",
+          "number": 1,
+          "title": "Architecture meets DevOps",
+          "summary": "DevOps goals, architecture and delivery speed and continuous delivery architecture.",
+          "topicCount": 5,
+          "projectCount": 0,
+          "plannedLessons": 5,
+          "items": [
+            {
+              "id": "m01-overview",
+              "kind": "overview",
+              "title": "Module 1: Architecture meets DevOps",
+              "topic": "DevOps goals, architecture and delivery speed and continuous delivery architecture.",
+              "published": false
+            },
+            {
+              "id": "m01-devops-goals",
+              "kind": "lesson",
+              "number": 1,
+              "title": "DevOps goals",
+              "topic": "Architecture meets DevOps",
+              "published": false
+            },
+            {
+              "id": "m01-architecture-and-delivery-speed",
+              "kind": "lesson",
+              "number": 2,
+              "title": "Architecture and delivery speed",
+              "topic": "Architecture meets DevOps",
+              "published": false
+            },
+            {
+              "id": "m01-continuous-delivery-architecture",
+              "kind": "lesson",
+              "number": 3,
+              "title": "Continuous delivery architecture",
+              "topic": "Architecture meets DevOps",
+              "published": false
+            },
+            {
+              "id": "m01-trunk-based-development",
+              "kind": "lesson",
+              "number": 4,
+              "title": "Trunk-based development",
+              "topic": "Architecture meets DevOps",
+              "published": false
+            },
+            {
+              "id": "m01-team-topologies",
+              "kind": "lesson",
+              "number": 5,
+              "title": "Team topologies",
+              "topic": "Architecture meets DevOps",
+              "published": false
+            },
+            {
+              "id": "m01-review",
+              "kind": "review",
+              "title": "Module 1 review",
+              "topic": "Check what you learned in Module 1",
+              "published": false
+            },
+            {
+              "id": "m01-interview",
+              "kind": "interview",
+              "title": "Module 1 interview questions",
+              "topic": "Interview questions on architecture meets devops",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m02",
+          "number": 2,
+          "title": "Designing for deployability",
+          "summary": "Independent deployability, feature flags and backward-compatible changes.",
+          "topicCount": 5,
+          "projectCount": 0,
+          "plannedLessons": 5,
+          "items": [
+            {
+              "id": "m02-overview",
+              "kind": "overview",
+              "title": "Module 2: Designing for deployability",
+              "topic": "Independent deployability, feature flags and backward-compatible changes.",
+              "published": false
+            },
+            {
+              "id": "m02-independent-deployability",
+              "kind": "lesson",
+              "number": 6,
+              "title": "Independent deployability",
+              "topic": "Designing for deployability",
+              "published": false
+            },
+            {
+              "id": "m02-feature-flags",
+              "kind": "lesson",
+              "number": 7,
+              "title": "Feature flags",
+              "topic": "Designing for deployability",
+              "published": false
+            },
+            {
+              "id": "m02-backward-compatible-changes",
+              "kind": "lesson",
+              "number": 8,
+              "title": "Backward-compatible changes",
+              "topic": "Designing for deployability",
+              "published": false
+            },
+            {
+              "id": "m02-database-migrations",
+              "kind": "lesson",
+              "number": 9,
+              "title": "Database migrations",
+              "topic": "Designing for deployability",
+              "published": false
+            },
+            {
+              "id": "m02-release-strategies",
+              "kind": "lesson",
+              "number": 10,
+              "title": "Release strategies",
+              "topic": "Designing for deployability",
+              "published": false
+            },
+            {
+              "id": "m02-review",
+              "kind": "review",
+              "title": "Module 2 review",
+              "topic": "Check what you learned in Module 2",
+              "published": false
+            },
+            {
+              "id": "m02-interview",
+              "kind": "interview",
+              "title": "Module 2 interview questions",
+              "topic": "Interview questions on designing for deployability",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m03",
+          "number": 3,
+          "title": "Operability",
+          "summary": "Observability by design, health and readiness and configuration and secrets.",
+          "topicCount": 5,
+          "projectCount": 0,
+          "plannedLessons": 5,
+          "items": [
+            {
+              "id": "m03-overview",
+              "kind": "overview",
+              "title": "Module 3: Operability",
+              "topic": "Observability by design, health and readiness and configuration and secrets.",
+              "published": false
+            },
+            {
+              "id": "m03-observability-by-design",
+              "kind": "lesson",
+              "number": 11,
+              "title": "Observability by design",
+              "topic": "Operability",
+              "published": false
+            },
+            {
+              "id": "m03-health-and-readiness",
+              "kind": "lesson",
+              "number": 12,
+              "title": "Health and readiness",
+              "topic": "Operability",
+              "published": false
+            },
+            {
+              "id": "m03-configuration-and-secrets",
+              "kind": "lesson",
+              "number": 13,
+              "title": "Configuration and secrets",
+              "topic": "Operability",
+              "published": false
+            },
+            {
+              "id": "m03-runbooks-and-on-call",
+              "kind": "lesson",
+              "number": 14,
+              "title": "Runbooks and on-call",
+              "topic": "Operability",
+              "published": false
+            },
+            {
+              "id": "m03-cost-visibility",
+              "kind": "lesson",
+              "number": 15,
+              "title": "Cost visibility",
+              "topic": "Operability",
+              "published": false
+            },
+            {
+              "id": "m03-review",
+              "kind": "review",
+              "title": "Module 3 review",
+              "topic": "Check what you learned in Module 3",
+              "published": false
+            },
+            {
+              "id": "m03-interview",
+              "kind": "interview",
+              "title": "Module 3 interview questions",
+              "topic": "Interview questions on operability",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m04",
+          "number": 4,
+          "title": "Infrastructure and platforms",
+          "summary": "Infrastructure as code, containers and orchestration and platform engineering.",
+          "topicCount": 5,
+          "projectCount": 0,
+          "plannedLessons": 5,
+          "items": [
+            {
+              "id": "m04-overview",
+              "kind": "overview",
+              "title": "Module 4: Infrastructure and platforms",
+              "topic": "Infrastructure as code, containers and orchestration and platform engineering.",
+              "published": false
+            },
+            {
+              "id": "m04-infrastructure-as-code",
+              "kind": "lesson",
+              "number": 16,
+              "title": "Infrastructure as code",
+              "topic": "Infrastructure and platforms",
+              "published": false
+            },
+            {
+              "id": "m04-containers-and-orchestration",
+              "kind": "lesson",
+              "number": 17,
+              "title": "Containers and orchestration",
+              "topic": "Infrastructure and platforms",
+              "published": false
+            },
+            {
+              "id": "m04-platform-engineering",
+              "kind": "lesson",
+              "number": 18,
+              "title": "Platform engineering",
+              "topic": "Infrastructure and platforms",
+              "published": false
+            },
+            {
+              "id": "m04-environments",
+              "kind": "lesson",
+              "number": 19,
+              "title": "Environments",
+              "topic": "Infrastructure and platforms",
+              "published": false
+            },
+            {
+              "id": "m04-security-in-the-pipeline",
+              "kind": "lesson",
+              "number": 20,
+              "title": "Security in the pipeline",
+              "topic": "Infrastructure and platforms",
+              "published": false
+            },
+            {
+              "id": "m04-review",
+              "kind": "review",
+              "title": "Module 4 review",
+              "topic": "Check what you learned in Module 4",
+              "published": false
+            },
+            {
+              "id": "m04-interview",
+              "kind": "interview",
+              "title": "Module 4 interview questions",
+              "topic": "Interview questions on infrastructure and platforms",
+              "published": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "advanced",
+      "name": "Level 2: Advanced",
+      "short": "Advanced",
+      "objective": "Measure and improve architecture through delivery.",
+      "completion": [
+        "Use delivery metrics to guide architecture",
+        "Apply fitness functions in pipelines",
+        "Improve reliability with SRE practices"
+      ],
+      "modules": [
+        {
+          "id": "m05",
+          "number": 5,
+          "title": "Metrics and feedback",
+          "summary": "DORA metrics, architecture fitness functions and technical debt tracking.",
+          "topicCount": 5,
+          "projectCount": 0,
+          "plannedLessons": 5,
+          "items": [
+            {
+              "id": "m05-overview",
+              "kind": "overview",
+              "title": "Module 5: Metrics and feedback",
+              "topic": "DORA metrics, architecture fitness functions and technical debt tracking.",
+              "published": false
+            },
+            {
+              "id": "m05-dora-metrics",
+              "kind": "lesson",
+              "number": 21,
+              "title": "DORA metrics",
+              "topic": "Metrics and feedback",
+              "published": false
+            },
+            {
+              "id": "m05-architecture-fitness-functions",
+              "kind": "lesson",
+              "number": 22,
+              "title": "Architecture fitness functions",
+              "topic": "Metrics and feedback",
+              "published": false
+            },
+            {
+              "id": "m05-technical-debt-tracking",
+              "kind": "lesson",
+              "number": 23,
+              "title": "Technical debt tracking",
+              "topic": "Metrics and feedback",
+              "published": false
+            },
+            {
+              "id": "m05-experimentation",
+              "kind": "lesson",
+              "number": 24,
+              "title": "Experimentation",
+              "topic": "Metrics and feedback",
+              "published": false
+            },
+            {
+              "id": "m05-feedback-loops",
+              "kind": "lesson",
+              "number": 25,
+              "title": "Feedback loops",
+              "topic": "Metrics and feedback",
+              "published": false
+            },
+            {
+              "id": "m05-review",
+              "kind": "review",
+              "title": "Module 5 review",
+              "topic": "Check what you learned in Module 5",
+              "published": false
+            },
+            {
+              "id": "m05-interview",
+              "kind": "interview",
+              "title": "Module 5 interview questions",
+              "topic": "Interview questions on metrics and feedback",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m06",
+          "number": 6,
+          "title": "Reliability engineering",
+          "summary": "SLOs and error budgets, incident management and chaos engineering.",
+          "topicCount": 5,
+          "projectCount": 0,
+          "plannedLessons": 5,
+          "items": [
+            {
+              "id": "m06-overview",
+              "kind": "overview",
+              "title": "Module 6: Reliability engineering",
+              "topic": "SLOs and error budgets, incident management and chaos engineering.",
+              "published": false
+            },
+            {
+              "id": "m06-slos-and-error-budgets",
+              "kind": "lesson",
+              "number": 26,
+              "title": "SLOs and error budgets",
+              "topic": "Reliability engineering",
+              "published": false
+            },
+            {
+              "id": "m06-incident-management",
+              "kind": "lesson",
+              "number": 27,
+              "title": "Incident management",
+              "topic": "Reliability engineering",
+              "published": false
+            },
+            {
+              "id": "m06-chaos-engineering",
+              "kind": "lesson",
+              "number": 28,
+              "title": "Chaos engineering",
+              "topic": "Reliability engineering",
+              "published": false
+            },
+            {
+              "id": "m06-capacity-planning",
+              "kind": "lesson",
+              "number": 29,
+              "title": "Capacity planning",
+              "topic": "Reliability engineering",
+              "published": false
+            },
+            {
+              "id": "m06-postmortems",
+              "kind": "lesson",
+              "number": 30,
+              "title": "Postmortems",
+              "topic": "Reliability engineering",
+              "published": false
+            },
+            {
+              "id": "m06-review",
+              "kind": "review",
+              "title": "Module 6 review",
+              "topic": "Check what you learned in Module 6",
+              "published": false
+            },
+            {
+              "id": "m06-interview",
+              "kind": "interview",
+              "title": "Module 6 interview questions",
+              "topic": "Interview questions on reliability engineering",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m07",
+          "number": 7,
+          "title": "Advanced projects",
+          "summary": "Projects that use what this level taught, small to demanding.",
+          "topicCount": 0,
+          "projectCount": 1,
+          "plannedLessons": 0,
+          "items": [
+            {
+              "id": "m07-overview",
+              "kind": "overview",
+              "title": "Module 7: Advanced projects",
+              "topic": "Projects that use what this level taught, small to demanding.",
+              "published": false
+            },
+            {
+              "id": "m07-capstone-an-architecture-and-pipeline-de",
+              "kind": "project",
+              "number": 31,
+              "title": "Capstone: an architecture and pipeline design for a deployable system",
+              "topic": "an architecture and pipeline design for a deployable system",
+              "published": false
+            },
+            {
+              "id": "m07-review",
+              "kind": "review",
+              "title": "Module 7 review",
+              "topic": "Check what you learned in Module 7",
+              "published": false
+            },
+            {
+              "id": "m07-interview",
+              "kind": "interview",
+              "title": "Module 7 interview questions",
+              "topic": "Interview questions on advanced projects",
+              "published": false
+            }
+          ],
+          "projects": [
+            "Capstone: an architecture and pipeline design for a deployable system"
+          ]
+        }
+      ]
+    }
+  ],
+  "capstone": [
+    "an architecture and pipeline design for a deployable system"
+  ]
+}

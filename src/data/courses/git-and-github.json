@@ -1,0 +1,574 @@
+{
+  "start": {
+    "id": "start",
+    "title": "Start here",
+    "items": [
+      {
+        "id": "setup",
+        "kind": "setup",
+        "number": 0,
+        "title": "Before you start: prerequisites and tools",
+        "topic": "What you need, and how the course is organised",
+        "published": false
+      }
+    ]
+  },
+  "levels": [
+    {
+      "id": "beginner",
+      "name": "Level 1: Beginner",
+      "short": "Beginner",
+      "objective": "Use Git for your own work and simple collaboration.",
+      "completion": [
+        "Commit, branch and merge",
+        "Work with a remote repository",
+        "Open and review a pull request"
+      ],
+      "modules": [
+        {
+          "id": "m01",
+          "number": 1,
+          "title": "Git basics",
+          "summary": "Version control ideas, installing and configuring Git and commits and the staging area.",
+          "topicCount": 5,
+          "projectCount": 0,
+          "plannedLessons": 5,
+          "items": [
+            {
+              "id": "m01-overview",
+              "kind": "overview",
+              "title": "Module 1: Git basics",
+              "topic": "Version control ideas, installing and configuring Git and commits and the staging area.",
+              "published": false
+            },
+            {
+              "id": "m01-version-control-ideas",
+              "kind": "lesson",
+              "number": 1,
+              "title": "Version control ideas",
+              "topic": "Git basics",
+              "published": false
+            },
+            {
+              "id": "m01-installing-and-configuring-git",
+              "kind": "lesson",
+              "number": 2,
+              "title": "Installing and configuring Git",
+              "topic": "Git basics",
+              "published": false
+            },
+            {
+              "id": "m01-commits-and-the-staging-area",
+              "kind": "lesson",
+              "number": 3,
+              "title": "Commits and the staging area",
+              "topic": "Git basics",
+              "published": false
+            },
+            {
+              "id": "m01-viewing-history",
+              "kind": "lesson",
+              "number": 4,
+              "title": "Viewing history",
+              "topic": "Git basics",
+              "published": false
+            },
+            {
+              "id": "m01-ignoring-files",
+              "kind": "lesson",
+              "number": 5,
+              "title": "Ignoring files",
+              "topic": "Git basics",
+              "published": false
+            },
+            {
+              "id": "m01-review",
+              "kind": "review",
+              "title": "Module 1 review",
+              "topic": "Check what you learned in Module 1",
+              "published": false
+            },
+            {
+              "id": "m01-interview",
+              "kind": "interview",
+              "title": "Module 1 interview questions",
+              "topic": "Interview questions on git basics",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m02",
+          "number": 2,
+          "title": "Branches and merging",
+          "summary": "Branches, merging and resolving conflicts.",
+          "topicCount": 5,
+          "projectCount": 0,
+          "plannedLessons": 5,
+          "items": [
+            {
+              "id": "m02-overview",
+              "kind": "overview",
+              "title": "Module 2: Branches and merging",
+              "topic": "Branches, merging and resolving conflicts.",
+              "published": false
+            },
+            {
+              "id": "m02-branches",
+              "kind": "lesson",
+              "number": 6,
+              "title": "Branches",
+              "topic": "Branches and merging",
+              "published": false
+            },
+            {
+              "id": "m02-merging",
+              "kind": "lesson",
+              "number": 7,
+              "title": "Merging",
+              "topic": "Branches and merging",
+              "published": false
+            },
+            {
+              "id": "m02-resolving-conflicts",
+              "kind": "lesson",
+              "number": 8,
+              "title": "Resolving conflicts",
+              "topic": "Branches and merging",
+              "published": false
+            },
+            {
+              "id": "m02-tags",
+              "kind": "lesson",
+              "number": 9,
+              "title": "Tags",
+              "topic": "Branches and merging",
+              "published": false
+            },
+            {
+              "id": "m02-good-commit-messages",
+              "kind": "lesson",
+              "number": 10,
+              "title": "Good commit messages",
+              "topic": "Branches and merging",
+              "published": false
+            },
+            {
+              "id": "m02-review",
+              "kind": "review",
+              "title": "Module 2 review",
+              "topic": "Check what you learned in Module 2",
+              "published": false
+            },
+            {
+              "id": "m02-interview",
+              "kind": "interview",
+              "title": "Module 2 interview questions",
+              "topic": "Interview questions on branches and merging",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m03",
+          "number": 3,
+          "title": "GitHub",
+          "summary": "Remotes, clone, push and pull, forks and issues.",
+          "topicCount": 5,
+          "projectCount": 0,
+          "plannedLessons": 5,
+          "items": [
+            {
+              "id": "m03-overview",
+              "kind": "overview",
+              "title": "Module 3: GitHub",
+              "topic": "Remotes, clone, push and pull, forks and issues.",
+              "published": false
+            },
+            {
+              "id": "m03-remotes-clone-push-and-pull",
+              "kind": "lesson",
+              "number": 11,
+              "title": "Remotes, clone, push and pull",
+              "topic": "GitHub",
+              "published": false
+            },
+            {
+              "id": "m03-forks",
+              "kind": "lesson",
+              "number": 12,
+              "title": "Forks",
+              "topic": "GitHub",
+              "published": false
+            },
+            {
+              "id": "m03-issues",
+              "kind": "lesson",
+              "number": 13,
+              "title": "Issues",
+              "topic": "GitHub",
+              "published": false
+            },
+            {
+              "id": "m03-pull-requests-and-reviews",
+              "kind": "lesson",
+              "number": 14,
+              "title": "Pull requests and reviews",
+              "topic": "GitHub",
+              "published": false
+            },
+            {
+              "id": "m03-collaboration-etiquette",
+              "kind": "lesson",
+              "number": 15,
+              "title": "Collaboration etiquette",
+              "topic": "GitHub",
+              "published": false
+            },
+            {
+              "id": "m03-review",
+              "kind": "review",
+              "title": "Module 3 review",
+              "topic": "Check what you learned in Module 3",
+              "published": false
+            },
+            {
+              "id": "m03-interview",
+              "kind": "interview",
+              "title": "Module 3 interview questions",
+              "topic": "Interview questions on github",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m04",
+          "number": 4,
+          "title": "Beginner projects",
+          "summary": "Projects that use what this level taught, small to demanding.",
+          "topicCount": 0,
+          "projectCount": 2,
+          "plannedLessons": 0,
+          "items": [
+            {
+              "id": "m04-overview",
+              "kind": "overview",
+              "title": "Module 4: Beginner projects",
+              "topic": "Projects that use what this level taught, small to demanding.",
+              "published": false
+            },
+            {
+              "id": "m04-publish-a-project-on-github",
+              "kind": "project",
+              "number": 31,
+              "title": "Project: Publish a project on GitHub",
+              "topic": "Publish a project on GitHub",
+              "published": false
+            },
+            {
+              "id": "m04-contribute-a-pull-request-to-a-practice",
+              "kind": "project",
+              "number": 32,
+              "title": "Project: Contribute a pull request to a practice repository",
+              "topic": "Contribute a pull request to a practice repository",
+              "published": false
+            },
+            {
+              "id": "m04-review",
+              "kind": "review",
+              "title": "Module 4 review",
+              "topic": "Check what you learned in Module 4",
+              "published": false
+            },
+            {
+              "id": "m04-interview",
+              "kind": "interview",
+              "title": "Module 4 interview questions",
+              "topic": "Interview questions on beginner projects",
+              "published": false
+            }
+          ],
+          "projects": [
+            "Publish a project on GitHub",
+            "Contribute a pull request to a practice repository"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "intermediate",
+      "name": "Level 2: Intermediate",
+      "short": "Intermediate",
+      "objective": "Work well in a team and fix mistakes.",
+      "completion": [
+        "Choose a branching workflow",
+        "Rewrite and recover history safely",
+        "Automate checks with GitHub Actions"
+      ],
+      "modules": [
+        {
+          "id": "m05",
+          "number": 5,
+          "title": "Team workflows",
+          "summary": "Feature branches and trunk-based development, code review practice and protected branches.",
+          "topicCount": 5,
+          "projectCount": 0,
+          "plannedLessons": 5,
+          "items": [
+            {
+              "id": "m05-overview",
+              "kind": "overview",
+              "title": "Module 5: Team workflows",
+              "topic": "Feature branches and trunk-based development, code review practice and protected branches.",
+              "published": false
+            },
+            {
+              "id": "m05-feature-branches-and-trunk-based-develop",
+              "kind": "lesson",
+              "number": 16,
+              "title": "Feature branches and trunk-based development",
+              "topic": "Team workflows",
+              "published": false
+            },
+            {
+              "id": "m05-code-review-practice",
+              "kind": "lesson",
+              "number": 17,
+              "title": "Code review practice",
+              "topic": "Team workflows",
+              "published": false
+            },
+            {
+              "id": "m05-protected-branches",
+              "kind": "lesson",
+              "number": 18,
+              "title": "Protected branches",
+              "topic": "Team workflows",
+              "published": false
+            },
+            {
+              "id": "m05-release-management",
+              "kind": "lesson",
+              "number": 19,
+              "title": "Release management",
+              "topic": "Team workflows",
+              "published": false
+            },
+            {
+              "id": "m05-monorepos",
+              "kind": "lesson",
+              "number": 20,
+              "title": "Monorepos",
+              "topic": "Team workflows",
+              "published": false
+            },
+            {
+              "id": "m05-review",
+              "kind": "review",
+              "title": "Module 5 review",
+              "topic": "Check what you learned in Module 5",
+              "published": false
+            },
+            {
+              "id": "m05-interview",
+              "kind": "interview",
+              "title": "Module 5 interview questions",
+              "topic": "Interview questions on team workflows",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m06",
+          "number": 6,
+          "title": "Advanced Git",
+          "summary": "Rebase, interactive rebase and cherry-pick.",
+          "topicCount": 5,
+          "projectCount": 0,
+          "plannedLessons": 5,
+          "items": [
+            {
+              "id": "m06-overview",
+              "kind": "overview",
+              "title": "Module 6: Advanced Git",
+              "topic": "Rebase, interactive rebase and cherry-pick.",
+              "published": false
+            },
+            {
+              "id": "m06-rebase",
+              "kind": "lesson",
+              "number": 21,
+              "title": "Rebase",
+              "topic": "Advanced Git",
+              "published": false
+            },
+            {
+              "id": "m06-interactive-rebase",
+              "kind": "lesson",
+              "number": 22,
+              "title": "Interactive rebase",
+              "topic": "Advanced Git",
+              "published": false
+            },
+            {
+              "id": "m06-cherry-pick",
+              "kind": "lesson",
+              "number": 23,
+              "title": "Cherry-pick",
+              "topic": "Advanced Git",
+              "published": false
+            },
+            {
+              "id": "m06-reflog-and-recovery",
+              "kind": "lesson",
+              "number": 24,
+              "title": "Reflog and recovery",
+              "topic": "Advanced Git",
+              "published": false
+            },
+            {
+              "id": "m06-bisect-and-blame",
+              "kind": "lesson",
+              "number": 25,
+              "title": "Bisect and blame",
+              "topic": "Advanced Git",
+              "published": false
+            },
+            {
+              "id": "m06-review",
+              "kind": "review",
+              "title": "Module 6 review",
+              "topic": "Check what you learned in Module 6",
+              "published": false
+            },
+            {
+              "id": "m06-interview",
+              "kind": "interview",
+              "title": "Module 6 interview questions",
+              "topic": "Interview questions on advanced git",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m07",
+          "number": 7,
+          "title": "Automation",
+          "summary": "Hooks, gitHub Actions basics and status checks.",
+          "topicCount": 5,
+          "projectCount": 0,
+          "plannedLessons": 5,
+          "items": [
+            {
+              "id": "m07-overview",
+              "kind": "overview",
+              "title": "Module 7: Automation",
+              "topic": "Hooks, gitHub Actions basics and status checks.",
+              "published": false
+            },
+            {
+              "id": "m07-hooks",
+              "kind": "lesson",
+              "number": 26,
+              "title": "Hooks",
+              "topic": "Automation",
+              "published": false
+            },
+            {
+              "id": "m07-github-actions-basics",
+              "kind": "lesson",
+              "number": 27,
+              "title": "GitHub Actions basics",
+              "topic": "Automation",
+              "published": false
+            },
+            {
+              "id": "m07-status-checks",
+              "kind": "lesson",
+              "number": 28,
+              "title": "Status checks",
+              "topic": "Automation",
+              "published": false
+            },
+            {
+              "id": "m07-dependabot-and-security-features",
+              "kind": "lesson",
+              "number": 29,
+              "title": "Dependabot and security features",
+              "topic": "Automation",
+              "published": false
+            },
+            {
+              "id": "m07-repository-hygiene",
+              "kind": "lesson",
+              "number": 30,
+              "title": "Repository hygiene",
+              "topic": "Automation",
+              "published": false
+            },
+            {
+              "id": "m07-review",
+              "kind": "review",
+              "title": "Module 7 review",
+              "topic": "Check what you learned in Module 7",
+              "published": false
+            },
+            {
+              "id": "m07-interview",
+              "kind": "interview",
+              "title": "Module 7 interview questions",
+              "topic": "Interview questions on automation",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m08",
+          "number": 8,
+          "title": "Intermediate projects",
+          "summary": "Projects that use what this level taught, small to demanding.",
+          "topicCount": 0,
+          "projectCount": 1,
+          "plannedLessons": 0,
+          "items": [
+            {
+              "id": "m08-overview",
+              "kind": "overview",
+              "title": "Module 8: Intermediate projects",
+              "topic": "Projects that use what this level taught, small to demanding.",
+              "published": false
+            },
+            {
+              "id": "m08-capstone-set-up-a-repository-with-branch",
+              "kind": "project",
+              "number": 33,
+              "title": "Capstone: set up a repository with branch protection and CI",
+              "topic": "set up a repository with branch protection and CI",
+              "published": false
+            },
+            {
+              "id": "m08-review",
+              "kind": "review",
+              "title": "Module 8 review",
+              "topic": "Check what you learned in Module 8",
+              "published": false
+            },
+            {
+              "id": "m08-interview",
+              "kind": "interview",
+              "title": "Module 8 interview questions",
+              "topic": "Interview questions on intermediate projects",
+              "published": false
+            }
+          ],
+          "projects": [
+            "Capstone: set up a repository with branch protection and CI"
+          ]
+        }
+      ]
+    }
+  ],
+  "capstone": [
+    "set up a repository with branch protection and CI"
+  ]
+}

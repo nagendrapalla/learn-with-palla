@@ -1,0 +1,378 @@
+{
+  "start": {
+    "id": "start",
+    "title": "Start here",
+    "items": [
+      {
+        "id": "setup",
+        "kind": "setup",
+        "number": 0,
+        "title": "Before you start: prerequisites and tools",
+        "topic": "What you need, and how the course is organised",
+        "published": false
+      }
+    ]
+  },
+  "levels": [
+    {
+      "id": "intermediate",
+      "name": "Level 1: Intermediate",
+      "short": "Intermediate",
+      "objective": "Lead technical work with others.",
+      "completion": [
+        "Set technical direction for a team",
+        "Run design reviews and decisions",
+        "Mentor and give feedback"
+      ],
+      "modules": [
+        {
+          "id": "m01",
+          "number": 1,
+          "title": "Leading technically",
+          "summary": "What technical leadership is, setting direction and decision-making.",
+          "topicCount": 5,
+          "projectCount": 0,
+          "plannedLessons": 5,
+          "items": [
+            {
+              "id": "m01-overview",
+              "kind": "overview",
+              "title": "Module 1: Leading technically",
+              "topic": "What technical leadership is, setting direction and decision-making.",
+              "published": false
+            },
+            {
+              "id": "m01-what-technical-leadership-is",
+              "kind": "lesson",
+              "number": 1,
+              "title": "What technical leadership is",
+              "topic": "Leading technically",
+              "published": false
+            },
+            {
+              "id": "m01-setting-direction",
+              "kind": "lesson",
+              "number": 2,
+              "title": "Setting direction",
+              "topic": "Leading technically",
+              "published": false
+            },
+            {
+              "id": "m01-decision-making",
+              "kind": "lesson",
+              "number": 3,
+              "title": "Decision-making",
+              "topic": "Leading technically",
+              "published": false
+            },
+            {
+              "id": "m01-design-reviews",
+              "kind": "lesson",
+              "number": 4,
+              "title": "Design reviews",
+              "topic": "Leading technically",
+              "published": false
+            },
+            {
+              "id": "m01-technical-strategy",
+              "kind": "lesson",
+              "number": 5,
+              "title": "Technical strategy",
+              "topic": "Leading technically",
+              "published": false
+            },
+            {
+              "id": "m01-review",
+              "kind": "review",
+              "title": "Module 1 review",
+              "topic": "Check what you learned in Module 1",
+              "published": false
+            },
+            {
+              "id": "m01-interview",
+              "kind": "interview",
+              "title": "Module 1 interview questions",
+              "topic": "Interview questions on leading technically",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m02",
+          "number": 2,
+          "title": "Working with people",
+          "summary": "Communication, mentoring and coaching and feedback.",
+          "topicCount": 5,
+          "projectCount": 0,
+          "plannedLessons": 5,
+          "items": [
+            {
+              "id": "m02-overview",
+              "kind": "overview",
+              "title": "Module 2: Working with people",
+              "topic": "Communication, mentoring and coaching and feedback.",
+              "published": false
+            },
+            {
+              "id": "m02-communication",
+              "kind": "lesson",
+              "number": 6,
+              "title": "Communication",
+              "topic": "Working with people",
+              "published": false
+            },
+            {
+              "id": "m02-mentoring-and-coaching",
+              "kind": "lesson",
+              "number": 7,
+              "title": "Mentoring and coaching",
+              "topic": "Working with people",
+              "published": false
+            },
+            {
+              "id": "m02-feedback",
+              "kind": "lesson",
+              "number": 8,
+              "title": "Feedback",
+              "topic": "Working with people",
+              "published": false
+            },
+            {
+              "id": "m02-conflict",
+              "kind": "lesson",
+              "number": 9,
+              "title": "Conflict",
+              "topic": "Working with people",
+              "published": false
+            },
+            {
+              "id": "m02-working-across-teams",
+              "kind": "lesson",
+              "number": 10,
+              "title": "Working across teams",
+              "topic": "Working with people",
+              "published": false
+            },
+            {
+              "id": "m02-review",
+              "kind": "review",
+              "title": "Module 2 review",
+              "topic": "Check what you learned in Module 2",
+              "published": false
+            },
+            {
+              "id": "m02-interview",
+              "kind": "interview",
+              "title": "Module 2 interview questions",
+              "topic": "Interview questions on working with people",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m03",
+          "number": 3,
+          "title": "Delivery and growth",
+          "summary": "Planning and estimation, managing technical debt and quality culture.",
+          "topicCount": 5,
+          "projectCount": 0,
+          "plannedLessons": 5,
+          "items": [
+            {
+              "id": "m03-overview",
+              "kind": "overview",
+              "title": "Module 3: Delivery and growth",
+              "topic": "Planning and estimation, managing technical debt and quality culture.",
+              "published": false
+            },
+            {
+              "id": "m03-planning-and-estimation",
+              "kind": "lesson",
+              "number": 11,
+              "title": "Planning and estimation",
+              "topic": "Delivery and growth",
+              "published": false
+            },
+            {
+              "id": "m03-managing-technical-debt",
+              "kind": "lesson",
+              "number": 12,
+              "title": "Managing technical debt",
+              "topic": "Delivery and growth",
+              "published": false
+            },
+            {
+              "id": "m03-quality-culture",
+              "kind": "lesson",
+              "number": 13,
+              "title": "Quality culture",
+              "topic": "Delivery and growth",
+              "published": false
+            },
+            {
+              "id": "m03-hiring-and-interviewing",
+              "kind": "lesson",
+              "number": 14,
+              "title": "Hiring and interviewing",
+              "topic": "Delivery and growth",
+              "published": false
+            },
+            {
+              "id": "m03-your-own-growth",
+              "kind": "lesson",
+              "number": 15,
+              "title": "Your own growth",
+              "topic": "Delivery and growth",
+              "published": false
+            },
+            {
+              "id": "m03-review",
+              "kind": "review",
+              "title": "Module 3 review",
+              "topic": "Check what you learned in Module 3",
+              "published": false
+            },
+            {
+              "id": "m03-interview",
+              "kind": "interview",
+              "title": "Module 3 interview questions",
+              "topic": "Interview questions on delivery and growth",
+              "published": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "advanced",
+      "name": "Level 2: Advanced",
+      "short": "Advanced",
+      "objective": "Lead across teams and the organisation.",
+      "completion": [
+        "Influence without authority",
+        "Shape engineering practices",
+        "Communicate with executives"
+      ],
+      "modules": [
+        {
+          "id": "m04",
+          "number": 4,
+          "title": "Organisational impact",
+          "summary": "Influence and sponsorship, engineering practices and technology adoption.",
+          "topicCount": 5,
+          "projectCount": 0,
+          "plannedLessons": 5,
+          "items": [
+            {
+              "id": "m04-overview",
+              "kind": "overview",
+              "title": "Module 4: Organisational impact",
+              "topic": "Influence and sponsorship, engineering practices and technology adoption.",
+              "published": false
+            },
+            {
+              "id": "m04-influence-and-sponsorship",
+              "kind": "lesson",
+              "number": 16,
+              "title": "Influence and sponsorship",
+              "topic": "Organisational impact",
+              "published": false
+            },
+            {
+              "id": "m04-engineering-practices",
+              "kind": "lesson",
+              "number": 17,
+              "title": "Engineering practices",
+              "topic": "Organisational impact",
+              "published": false
+            },
+            {
+              "id": "m04-technology-adoption",
+              "kind": "lesson",
+              "number": 18,
+              "title": "Technology adoption",
+              "topic": "Organisational impact",
+              "published": false
+            },
+            {
+              "id": "m04-roadmaps-and-priorities",
+              "kind": "lesson",
+              "number": 19,
+              "title": "Roadmaps and priorities",
+              "topic": "Organisational impact",
+              "published": false
+            },
+            {
+              "id": "m04-executive-communication",
+              "kind": "lesson",
+              "number": 20,
+              "title": "Executive communication",
+              "topic": "Organisational impact",
+              "published": false
+            },
+            {
+              "id": "m04-review",
+              "kind": "review",
+              "title": "Module 4 review",
+              "topic": "Check what you learned in Module 4",
+              "published": false
+            },
+            {
+              "id": "m04-interview",
+              "kind": "interview",
+              "title": "Module 4 interview questions",
+              "topic": "Interview questions on organisational impact",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m05",
+          "number": 5,
+          "title": "Advanced projects",
+          "summary": "Projects that use what this level taught, small to demanding.",
+          "topicCount": 0,
+          "projectCount": 1,
+          "plannedLessons": 0,
+          "items": [
+            {
+              "id": "m05-overview",
+              "kind": "overview",
+              "title": "Module 5: Advanced projects",
+              "topic": "Projects that use what this level taught, small to demanding.",
+              "published": false
+            },
+            {
+              "id": "m05-capstone-a-technical-strategy-document-w",
+              "kind": "project",
+              "number": 21,
+              "title": "Capstone: a technical strategy document with a rollout plan",
+              "topic": "a technical strategy document with a rollout plan",
+              "published": false
+            },
+            {
+              "id": "m05-review",
+              "kind": "review",
+              "title": "Module 5 review",
+              "topic": "Check what you learned in Module 5",
+              "published": false
+            },
+            {
+              "id": "m05-interview",
+              "kind": "interview",
+              "title": "Module 5 interview questions",
+              "topic": "Interview questions on advanced projects",
+              "published": false
+            }
+          ],
+          "projects": [
+            "Capstone: a technical strategy document with a rollout plan"
+          ]
+        }
+      ]
+    }
+  ],
+  "capstone": [
+    "a technical strategy document with a rollout plan"
+  ]
+}

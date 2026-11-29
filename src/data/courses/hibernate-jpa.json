@@ -1,0 +1,522 @@
+{
+  "start": {
+    "id": "start",
+    "title": "Start here",
+    "items": [
+      {
+        "id": "setup",
+        "kind": "setup",
+        "number": 0,
+        "title": "Before you start: prerequisites and tools",
+        "topic": "What you need, and how the course is organised",
+        "published": false
+      }
+    ]
+  },
+  "levels": [
+    {
+      "id": "intermediate",
+      "name": "Level 1: Intermediate",
+      "short": "Intermediate",
+      "objective": "Map objects to tables with confidence.",
+      "completion": [
+        "Explain the persistence context",
+        "Map inheritance and relationships",
+        "Use JPQL and the Criteria API"
+      ],
+      "modules": [
+        {
+          "id": "m01",
+          "number": 1,
+          "title": "ORM fundamentals",
+          "summary": "Why ORM, the impedance mismatch and entities and the persistence context.",
+          "topicCount": 5,
+          "projectCount": 0,
+          "plannedLessons": 5,
+          "items": [
+            {
+              "id": "m01-overview",
+              "kind": "overview",
+              "title": "Module 1: ORM fundamentals",
+              "topic": "Why ORM, the impedance mismatch and entities and the persistence context.",
+              "published": false
+            },
+            {
+              "id": "m01-why-orm",
+              "kind": "lesson",
+              "number": 1,
+              "title": "Why ORM",
+              "topic": "ORM fundamentals",
+              "published": false
+            },
+            {
+              "id": "m01-the-impedance-mismatch",
+              "kind": "lesson",
+              "number": 2,
+              "title": "The impedance mismatch",
+              "topic": "ORM fundamentals",
+              "published": false
+            },
+            {
+              "id": "m01-entities-and-the-persistence-context",
+              "kind": "lesson",
+              "number": 3,
+              "title": "Entities and the persistence context",
+              "topic": "ORM fundamentals",
+              "published": false
+            },
+            {
+              "id": "m01-entity-states",
+              "kind": "lesson",
+              "number": 4,
+              "title": "Entity states",
+              "topic": "ORM fundamentals",
+              "published": false
+            },
+            {
+              "id": "m01-flush-and-dirty-checking",
+              "kind": "lesson",
+              "number": 5,
+              "title": "Flush and dirty checking",
+              "topic": "ORM fundamentals",
+              "published": false
+            },
+            {
+              "id": "m01-review",
+              "kind": "review",
+              "title": "Module 1 review",
+              "topic": "Check what you learned in Module 1",
+              "published": false
+            },
+            {
+              "id": "m01-interview",
+              "kind": "interview",
+              "title": "Module 1 interview questions",
+              "topic": "Interview questions on orm fundamentals",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m02",
+          "number": 2,
+          "title": "Mapping",
+          "summary": "Basic mappings, relationships and inheritance strategies.",
+          "topicCount": 5,
+          "projectCount": 0,
+          "plannedLessons": 5,
+          "items": [
+            {
+              "id": "m02-overview",
+              "kind": "overview",
+              "title": "Module 2: Mapping",
+              "topic": "Basic mappings, relationships and inheritance strategies.",
+              "published": false
+            },
+            {
+              "id": "m02-basic-mappings",
+              "kind": "lesson",
+              "number": 6,
+              "title": "Basic mappings",
+              "topic": "Mapping",
+              "published": false
+            },
+            {
+              "id": "m02-relationships",
+              "kind": "lesson",
+              "number": 7,
+              "title": "Relationships",
+              "topic": "Mapping",
+              "published": false
+            },
+            {
+              "id": "m02-inheritance-strategies",
+              "kind": "lesson",
+              "number": 8,
+              "title": "Inheritance strategies",
+              "topic": "Mapping",
+              "published": false
+            },
+            {
+              "id": "m02-composite-keys",
+              "kind": "lesson",
+              "number": 9,
+              "title": "Composite keys",
+              "topic": "Mapping",
+              "published": false
+            },
+            {
+              "id": "m02-converters-and-custom-types",
+              "kind": "lesson",
+              "number": 10,
+              "title": "Converters and custom types",
+              "topic": "Mapping",
+              "published": false
+            },
+            {
+              "id": "m02-review",
+              "kind": "review",
+              "title": "Module 2 review",
+              "topic": "Check what you learned in Module 2",
+              "published": false
+            },
+            {
+              "id": "m02-interview",
+              "kind": "interview",
+              "title": "Module 2 interview questions",
+              "topic": "Interview questions on mapping",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m03",
+          "number": 3,
+          "title": "Querying",
+          "summary": "JPQL, criteria API and native queries.",
+          "topicCount": 5,
+          "projectCount": 0,
+          "plannedLessons": 5,
+          "items": [
+            {
+              "id": "m03-overview",
+              "kind": "overview",
+              "title": "Module 3: Querying",
+              "topic": "JPQL, criteria API and native queries.",
+              "published": false
+            },
+            {
+              "id": "m03-jpql",
+              "kind": "lesson",
+              "number": 11,
+              "title": "JPQL",
+              "topic": "Querying",
+              "published": false
+            },
+            {
+              "id": "m03-criteria-api",
+              "kind": "lesson",
+              "number": 12,
+              "title": "Criteria API",
+              "topic": "Querying",
+              "published": false
+            },
+            {
+              "id": "m03-native-queries",
+              "kind": "lesson",
+              "number": 13,
+              "title": "Native queries",
+              "topic": "Querying",
+              "published": false
+            },
+            {
+              "id": "m03-pagination",
+              "kind": "lesson",
+              "number": 14,
+              "title": "Pagination",
+              "topic": "Querying",
+              "published": false
+            },
+            {
+              "id": "m03-result-mapping",
+              "kind": "lesson",
+              "number": 15,
+              "title": "Result mapping",
+              "topic": "Querying",
+              "published": false
+            },
+            {
+              "id": "m03-review",
+              "kind": "review",
+              "title": "Module 3 review",
+              "topic": "Check what you learned in Module 3",
+              "published": false
+            },
+            {
+              "id": "m03-interview",
+              "kind": "interview",
+              "title": "Module 3 interview questions",
+              "topic": "Interview questions on querying",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m04",
+          "number": 4,
+          "title": "Transactions and locking",
+          "summary": "Sessions and transactions, optimistic and pessimistic locking and isolation.",
+          "topicCount": 5,
+          "projectCount": 0,
+          "plannedLessons": 5,
+          "items": [
+            {
+              "id": "m04-overview",
+              "kind": "overview",
+              "title": "Module 4: Transactions and locking",
+              "topic": "Sessions and transactions, optimistic and pessimistic locking and isolation.",
+              "published": false
+            },
+            {
+              "id": "m04-sessions-and-transactions",
+              "kind": "lesson",
+              "number": 16,
+              "title": "Sessions and transactions",
+              "topic": "Transactions and locking",
+              "published": false
+            },
+            {
+              "id": "m04-optimistic-and-pessimistic-locking",
+              "kind": "lesson",
+              "number": 17,
+              "title": "Optimistic and pessimistic locking",
+              "topic": "Transactions and locking",
+              "published": false
+            },
+            {
+              "id": "m04-isolation",
+              "kind": "lesson",
+              "number": 18,
+              "title": "Isolation",
+              "topic": "Transactions and locking",
+              "published": false
+            },
+            {
+              "id": "m04-lazy-loading-pitfalls",
+              "kind": "lesson",
+              "number": 19,
+              "title": "Lazy loading pitfalls",
+              "topic": "Transactions and locking",
+              "published": false
+            },
+            {
+              "id": "m04-detached-entities",
+              "kind": "lesson",
+              "number": 20,
+              "title": "Detached entities",
+              "topic": "Transactions and locking",
+              "published": false
+            },
+            {
+              "id": "m04-review",
+              "kind": "review",
+              "title": "Module 4 review",
+              "topic": "Check what you learned in Module 4",
+              "published": false
+            },
+            {
+              "id": "m04-interview",
+              "kind": "interview",
+              "title": "Module 4 interview questions",
+              "topic": "Interview questions on transactions and locking",
+              "published": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "advanced",
+      "name": "Level 2: Advanced",
+      "short": "Advanced",
+      "objective": "Tune Hibernate for real workloads.",
+      "completion": [
+        "Use first- and second-level caches",
+        "Diagnose and fix performance problems",
+        "Handle concurrency in a busy system"
+      ],
+      "modules": [
+        {
+          "id": "m05",
+          "number": 5,
+          "title": "Caching",
+          "summary": "First-level cache, second-level cache and query cache.",
+          "topicCount": 5,
+          "projectCount": 0,
+          "plannedLessons": 5,
+          "items": [
+            {
+              "id": "m05-overview",
+              "kind": "overview",
+              "title": "Module 5: Caching",
+              "topic": "First-level cache, second-level cache and query cache.",
+              "published": false
+            },
+            {
+              "id": "m05-first-level-cache",
+              "kind": "lesson",
+              "number": 21,
+              "title": "First-level cache",
+              "topic": "Caching",
+              "published": false
+            },
+            {
+              "id": "m05-second-level-cache",
+              "kind": "lesson",
+              "number": 22,
+              "title": "Second-level cache",
+              "topic": "Caching",
+              "published": false
+            },
+            {
+              "id": "m05-query-cache",
+              "kind": "lesson",
+              "number": 23,
+              "title": "Query cache",
+              "topic": "Caching",
+              "published": false
+            },
+            {
+              "id": "m05-cache-invalidation",
+              "kind": "lesson",
+              "number": 24,
+              "title": "Cache invalidation",
+              "topic": "Caching",
+              "published": false
+            },
+            {
+              "id": "m05-when-not-to-cache",
+              "kind": "lesson",
+              "number": 25,
+              "title": "When not to cache",
+              "topic": "Caching",
+              "published": false
+            },
+            {
+              "id": "m05-review",
+              "kind": "review",
+              "title": "Module 5 review",
+              "topic": "Check what you learned in Module 5",
+              "published": false
+            },
+            {
+              "id": "m05-interview",
+              "kind": "interview",
+              "title": "Module 5 interview questions",
+              "topic": "Interview questions on caching",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m06",
+          "number": 6,
+          "title": "Performance and diagnostics",
+          "summary": "Statistics and logging, batching and fetch strategies.",
+          "topicCount": 5,
+          "projectCount": 0,
+          "plannedLessons": 5,
+          "items": [
+            {
+              "id": "m06-overview",
+              "kind": "overview",
+              "title": "Module 6: Performance and diagnostics",
+              "topic": "Statistics and logging, batching and fetch strategies.",
+              "published": false
+            },
+            {
+              "id": "m06-statistics-and-logging",
+              "kind": "lesson",
+              "number": 26,
+              "title": "Statistics and logging",
+              "topic": "Performance and diagnostics",
+              "published": false
+            },
+            {
+              "id": "m06-batching",
+              "kind": "lesson",
+              "number": 27,
+              "title": "Batching",
+              "topic": "Performance and diagnostics",
+              "published": false
+            },
+            {
+              "id": "m06-fetch-strategies",
+              "kind": "lesson",
+              "number": 28,
+              "title": "Fetch strategies",
+              "topic": "Performance and diagnostics",
+              "published": false
+            },
+            {
+              "id": "m06-schema-generation-and-migration",
+              "kind": "lesson",
+              "number": 29,
+              "title": "Schema generation and migration",
+              "topic": "Performance and diagnostics",
+              "published": false
+            },
+            {
+              "id": "m06-common-anti-patterns",
+              "kind": "lesson",
+              "number": 30,
+              "title": "Common anti-patterns",
+              "topic": "Performance and diagnostics",
+              "published": false
+            },
+            {
+              "id": "m06-review",
+              "kind": "review",
+              "title": "Module 6 review",
+              "topic": "Check what you learned in Module 6",
+              "published": false
+            },
+            {
+              "id": "m06-interview",
+              "kind": "interview",
+              "title": "Module 6 interview questions",
+              "topic": "Interview questions on performance and diagnostics",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m07",
+          "number": 7,
+          "title": "Advanced projects",
+          "summary": "Projects that use what this level taught, small to demanding.",
+          "topicCount": 0,
+          "projectCount": 1,
+          "plannedLessons": 0,
+          "items": [
+            {
+              "id": "m07-overview",
+              "kind": "overview",
+              "title": "Module 7: Advanced projects",
+              "topic": "Projects that use what this level taught, small to demanding.",
+              "published": false
+            },
+            {
+              "id": "m07-capstone-profile-and-fix-a-slow-hibernat",
+              "kind": "project",
+              "number": 31,
+              "title": "Capstone: profile and fix a slow Hibernate application",
+              "topic": "profile and fix a slow Hibernate application",
+              "published": false
+            },
+            {
+              "id": "m07-review",
+              "kind": "review",
+              "title": "Module 7 review",
+              "topic": "Check what you learned in Module 7",
+              "published": false
+            },
+            {
+              "id": "m07-interview",
+              "kind": "interview",
+              "title": "Module 7 interview questions",
+              "topic": "Interview questions on advanced projects",
+              "published": false
+            }
+          ],
+          "projects": [
+            "Capstone: profile and fix a slow Hibernate application"
+          ]
+        }
+      ]
+    }
+  ],
+  "capstone": [
+    "profile and fix a slow Hibernate application"
+  ]
+}

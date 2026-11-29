@@ -1,20 +1,15 @@
-import { useState } from "react";
 import { Link, useSearchParams } from "react-router-dom";
+import { CourseArt } from "../components/CourseArt.jsx";
 import { Icon } from "../components/Icons.jsx";
 import { ShareMenu } from "../components/Share.jsx";
-import { CourseCard, LessonLink, ProgressBar, UpcomingCard } from "../components/Course.jsx";
+import { LessonLink, ProgressBar } from "../components/Course.jsx";
+import { CourseTile } from "../components/CourseTile.jsx";
 import { Roadmap } from "../components/Roadmap.jsx";
-import {
-  DEFAULT_COURSE,
-  lessonPath,
-  matchingCourses,
-  newsletterUrl,
-  searchLessons,
-  searchUpcoming,
-} from "../lib/curriculum.js";
+import { PATHS, searchCourses, searchLessons } from "../lib/curriculum.js";
+import { coursesIn, topicByKey } from "../lib/topics.js";
 import { useProgress } from "../lib/progress.js";
-import { useAllCourses, useCourse } from "../lib/useCourse.js";
-import { aboutSeo, courseSeo, coursesSeo, notFoundSeo, searchSeo } from "../lib/seo.js";
+import { useAllCourses } from "../lib/useCourse.js";
+import { courseSeo, coursesSeo, notFoundSeo, searchSeo } from "../lib/seo.js";
 import { useSeo } from "../lib/useSeo.js";
 
 function PageHero({ kicker, title, children }) {
@@ -29,61 +24,72 @@ function PageHero({ kicker, title, children }) {
   );
 }
 
+const ROLE_PATHS = PATHS.filter((path) => path.role);
+const sizeOf = (path) => ({ courses: path.steps.length, lessons: path.steps.reduce((sum, step) => sum + ((step.choose?.[0] || step).totalLessons || 0), 0) });
+
+// One role as a card: a picture from its first course, the goal, and the size of the route.
+function RoleCard({ path }) {
+  const size = sizeOf(path);
+  const first = path.coverCourse || path.steps[0].choose?.[0] || path.steps[0];
+  return (
+    <Link className="role-card" to={`/courses?role=${path.id}`}>
+      <span className="role-card-art" aria-hidden="true"><CourseArt course={first} /></span>
+      <span className="role-card-body">
+        <b>{path.role}</b>
+        <span>{path.goal}</span>
+        <em>{size.courses} courses · ~{size.lessons} lessons <Icon name="arrow" /></em>
+      </span>
+    </Link>
+  );
+}
+
+// One course of a route as a card, in the same style as the role cards.
+function StepCard({ course, step, pick }) {
+  const live = course.status === "live";
+  const progress = useProgress(course.slug);
+  const state = live ? (progress.started ? `${progress.percent}% done` : "Open now") : "Coming soon";
+  return (
+    <Link className="role-card" to={live && progress.started ? progress.resumePath : course.path}>
+      <span className="role-card-art" aria-hidden="true"><CourseArt course={course} /></span>
+      <span className="role-card-body">
+        <b>{course.title}</b>
+        <span>{course.description}</span>
+        <em>{step ? `Step ${step}${pick ? ", pick one" : ""} · ` : ""}{state} <Icon name="arrow" /></em>
+      </span>
+    </Link>
+  );
+}
+
 export function Courses() {
   useSeo(coursesSeo());
-  const [query, setQuery] = useState("");
-  const live = query.trim() ? matchingCourses(query) : matchingCourses("");
-  const showMain = live.length > 0;
-  const soon = searchUpcoming(query);
-  const total = live.length + soon.length;
+  const [params] = useSearchParams();
+  const path = PATHS.find((item) => item.id === params.get("role")) || null;
+  const topic = path ? null : topicByKey(params.get("topic"));
+  const list = topic ? coursesIn(topic) : [];
+  const size = path ? sizeOf(path) : null;
+  const open = path ? path.steps.filter((step) => (step.choose ? step.choose.some((c) => c.status === "live") : step.status === "live")).length : 0;
 
   return (
     <main>
-      <PageHero kicker="Free for everyone" title="Explore courses">
-        <p>Practical, story-led learning for building better software. No account, no cost.</p>
-        <label className="page-search">
-          <Icon name="search" />
-          <span className="sr-only">Search courses</span>
-          <input
-            type="search"
-            value={query}
-            onChange={(event) => setQuery(event.target.value)}
-            placeholder="Search courses, for example “java”"
-          />
-        </label>
-      </PageHero>
+      <section className="page-hero mini-hero">
+        <div className="container">
+          {path || topic ? <Link className="back-link light" to="/courses">← All roles</Link> : <span className="kicker kicker-light">Free, with a clear route</span>}
+          <h1>{path ? path.role || path.title : topic ? topic.label : "What do you want to become?"}</h1>
+          <p>{path ? path.goal : topic ? topic.blurb : "Pick a role and follow the courses in order, from the first step to job-ready."}</p>
+          {path ? <ul className="chip-row"><li>{size.courses} courses</li><li>~{size.lessons} lessons</li><li>{open ? `${open} open now` : "Opens soon"}</li><li>Free</li></ul> : null}
+        </div>
+      </section>
       <section className="band">
         <div className="container">
-          <p className="result-count" aria-live="polite">
-            {total === 0 ? "No courses match your search" : `Showing ${total} ${total === 1 ? "course" : "courses"}`}
-          </p>
-          {showMain ? (
-            <>
-              <h2 className="result-heading">Available now</h2>
-              {live.map((course) => (
-                <CourseCard course={course} key={course.slug} />
-              ))}
-            </>
-          ) : null}
-          {soon.length ? (
-            <>
-              <h2 className="result-heading">Coming soon</h2>
-              <div className="upcoming-grid">
-                {soon.map((course) => (
-                  <UpcomingCard course={course} key={course.slug} />
-                ))}
-              </div>
-            </>
-          ) : null}
-          {total === 0 ? (
-            <div className="empty-state">
-              <h2>No courses match “{query.trim()}”</h2>
-              <p>Try a different word, or browse every lesson from the curriculum.</p>
-              <button className="btn btn-outline" type="button" onClick={() => setQuery("")}>
-                Clear search
-              </button>
+          {path ? (
+            <div className="role-cards">
+              {path.steps.flatMap((step, index) => (step.choose || [step]).map((course) => <StepCard course={course} step={index + 1} pick={Boolean(step.choose)} key={course.slug} />))}
             </div>
-          ) : null}
+          ) : topic ? (
+            <div className="role-cards">{list.map((course) => <StepCard course={course} key={course.slug} />)}</div>
+          ) : (
+            <div className="role-cards">{ROLE_PATHS.map((item) => <RoleCard path={item} key={item.id} />)}</div>
+          )}
         </div>
       </section>
     </main>
@@ -91,7 +97,7 @@ export function Courses() {
 }
 
 const includes = [
-  ["book", "Story-led lessons, one idea at a time"],
+  ["book", "Short lessons, one idea at a time"],
   ["play", "Animated step-by-step walkthroughs"],
   ["target", "A clear takeaway to remember in every lesson"],
   ["trend", "Progress saved in your browser"],
@@ -182,10 +188,8 @@ export function SearchPage() {
   // Searching lessons needs every course's outline, which loads when someone first searches.
   const allCourses = useAllCourses(Boolean(query));
   const results = allCourses ? searchLessons(query, allCourses) : [];
-  const courseMatches = query ? matchingCourses(query) : [];
-  const courseMatch = courseMatches.length > 0;
-  const soonMatches = query ? searchUpcoming(query) : [];
-  const courseCount = courseMatches.length + soonMatches.length;
+  const courseMatches = query ? searchCourses(query) : [];
+  const courseCount = courseMatches.length;
 
   return (
     <main>
@@ -211,20 +215,12 @@ export function SearchPage() {
               <p className="result-count" aria-live="polite">
                 {!allCourses ? "Searching…" : results.length + courseCount === 1 ? "1 result" : `${results.length + courseCount} results`}
               </p>
-              {courseMatch ? (
+              {courseCount ? (
                 <>
                   <h2 className="result-heading">Courses</h2>
-                  {courseMatches.map((course) => (
-                    <CourseCard course={course} key={course.slug} />
-                  ))}
-                </>
-              ) : null}
-              {soonMatches.length ? (
-                <>
-                  {!courseMatch ? <h2 className="result-heading">Courses</h2> : null}
-                  <div className="upcoming-grid">
-                    {soonMatches.map((course) => (
-                      <UpcomingCard course={course} key={course.slug} />
+                  <div className="tile-grid">
+                    {courseMatches.map((course) => (
+                      <CourseTile course={course} key={course.slug} />
                     ))}
                   </div>
                 </>
@@ -242,62 +238,18 @@ export function SearchPage() {
               {allCourses && !results.length && !courseCount ? (
                 <div className="empty-state">
                   <h2>Nothing matched “{query}”</h2>
-                  <p>Try a broader word such as “testing”, “events” or “database”.</p>
-                  <Link className="btn btn-outline" to={DEFAULT_COURSE.path}>Browse the curriculum</Link>
+                  <p>Try a broader word such as “testing”, “agents” or “database”.</p>
+                  <Link className="btn btn-outline" to="/courses">Browse all courses</Link>
                 </div>
               ) : null}
             </>
           ) : (
             <div className="empty-state">
-              <h2>Try “caching”, “saga” or “microservices”</h2>
-              <p>Or browse every lesson in the curriculum.</p>
-              <Link className="btn btn-primary" to={DEFAULT_COURSE.path}>Browse the curriculum</Link>
+              <h2>Try “closure”, “vector” or “microservices”</h2>
+              <p>Or browse every course.</p>
+              <Link className="btn btn-primary" to="/courses">Browse all courses</Link>
             </div>
           )}
-        </div>
-      </section>
-    </main>
-  );
-}
-
-export function About() {
-  useSeo(aboutSeo());
-  const firstLesson = useCourse(DEFAULT_COURSE.slug)?.byNumber.get(1);
-  return (
-    <main>
-      <PageHero kicker="About Learn With Palla" title="Software engineering, made more human.">
-        <p>
-          Learn With Palla turns hard-won engineering lessons into clear, practical learning
-          you can carry into your next design conversation.
-        </p>
-      </PageHero>
-      <section className="band">
-        <div className="container about-grid">
-          <div className="about-copy">
-            <span className="kicker">The idea behind every lesson</span>
-            <h2>Understand the trade-off, not just the terminology.</h2>
-            <p>
-              Good engineering is full of decisions with no one-size-fits-all answer. These
-              courses use relatable stories, practical examples and interactive walkthroughs
-              to help you reason through the choices.
-            </p>
-            <p>
-              It is free, it needs no account, and you can learn at whatever pace suits you.
-            </p>
-            <div className="card-actions">
-              <Link className="btn btn-primary" to={firstLesson ? lessonPath(firstLesson) : DEFAULT_COURSE.path}>
-                Start learning free <Icon name="arrow" />
-              </Link>
-              <a className="btn btn-outline" href={newsletterUrl} target="_blank" rel="noopener noreferrer">
-                Get the Architect's Notebook <Icon name="external" />
-              </a>
-            </div>
-          </div>
-          <ul className="principles">
-            <li><Icon name="gift" /><div><h3>Free for everyone</h3><p>Anyone can come and learn. Nothing to buy and nothing to unlock.</p></div></li>
-            <li><Icon name="book" /><div><h3>Stories first</h3><p>Every idea starts with a situation you will recognise from real teams.</p></div></li>
-            <li><Icon name="play" /><div><h3>See it move</h3><p>Animated walkthroughs show what breaks and how the fix works.</p></div></li>
-          </ul>
         </div>
       </section>
     </main>

@@ -1,0 +1,731 @@
+{
+  "start": {
+    "id": "start",
+    "title": "Start here",
+    "items": [
+      {
+        "id": "setup",
+        "kind": "setup",
+        "number": 0,
+        "title": "Before you start: prerequisites and tools",
+        "topic": "What you need, and how the course is organised",
+        "published": false
+      }
+    ]
+  },
+  "levels": [
+    {
+      "id": "beginner",
+      "name": "Level 1: Beginner",
+      "short": "Beginner",
+      "objective": "Learn the Node.js runtime and build a simple API.",
+      "completion": [
+        "Explain the event loop",
+        "Build an HTTP API",
+        "Work with files and streams"
+      ],
+      "modules": [
+        {
+          "id": "m01",
+          "number": 1,
+          "title": "The runtime",
+          "summary": "What Node.js is, modules and npm and package.json.",
+          "topicCount": 5,
+          "projectCount": 0,
+          "plannedLessons": 5,
+          "items": [
+            {
+              "id": "m01-overview",
+              "kind": "overview",
+              "title": "Module 1: The runtime",
+              "topic": "What Node.js is, modules and npm and package.json.",
+              "published": false
+            },
+            {
+              "id": "m01-what-node-js-is",
+              "kind": "lesson",
+              "number": 1,
+              "title": "What Node.js is",
+              "topic": "The runtime",
+              "published": false
+            },
+            {
+              "id": "m01-modules",
+              "kind": "lesson",
+              "number": 2,
+              "title": "Modules",
+              "topic": "The runtime",
+              "published": false
+            },
+            {
+              "id": "m01-npm-and-package-json",
+              "kind": "lesson",
+              "number": 3,
+              "title": "npm and package.json",
+              "topic": "The runtime",
+              "published": false
+            },
+            {
+              "id": "m01-the-event-loop",
+              "kind": "lesson",
+              "number": 4,
+              "title": "The event loop",
+              "topic": "The runtime",
+              "published": false
+            },
+            {
+              "id": "m01-asynchronous-code-with-promises",
+              "kind": "lesson",
+              "number": 5,
+              "title": "Asynchronous code with promises",
+              "topic": "The runtime",
+              "published": false
+            },
+            {
+              "id": "m01-review",
+              "kind": "review",
+              "title": "Module 1 review",
+              "topic": "Check what you learned in Module 1",
+              "published": false
+            },
+            {
+              "id": "m01-interview",
+              "kind": "interview",
+              "title": "Module 1 interview questions",
+              "topic": "Interview questions on the runtime",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m02",
+          "number": 2,
+          "title": "Building services",
+          "summary": "HTTP servers, routing and middleware and jSON APIs.",
+          "topicCount": 5,
+          "projectCount": 0,
+          "plannedLessons": 5,
+          "items": [
+            {
+              "id": "m02-overview",
+              "kind": "overview",
+              "title": "Module 2: Building services",
+              "topic": "HTTP servers, routing and middleware and jSON APIs.",
+              "published": false
+            },
+            {
+              "id": "m02-http-servers",
+              "kind": "lesson",
+              "number": 6,
+              "title": "HTTP servers",
+              "topic": "Building services",
+              "published": false
+            },
+            {
+              "id": "m02-routing-and-middleware",
+              "kind": "lesson",
+              "number": 7,
+              "title": "Routing and middleware",
+              "topic": "Building services",
+              "published": false
+            },
+            {
+              "id": "m02-json-apis",
+              "kind": "lesson",
+              "number": 8,
+              "title": "JSON APIs",
+              "topic": "Building services",
+              "published": false
+            },
+            {
+              "id": "m02-validation",
+              "kind": "lesson",
+              "number": 9,
+              "title": "Validation",
+              "topic": "Building services",
+              "published": false
+            },
+            {
+              "id": "m02-error-handling",
+              "kind": "lesson",
+              "number": 10,
+              "title": "Error handling",
+              "topic": "Building services",
+              "published": false
+            },
+            {
+              "id": "m02-review",
+              "kind": "review",
+              "title": "Module 2 review",
+              "topic": "Check what you learned in Module 2",
+              "published": false
+            },
+            {
+              "id": "m02-interview",
+              "kind": "interview",
+              "title": "Module 2 interview questions",
+              "topic": "Interview questions on building services",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m03",
+          "number": 3,
+          "title": "Files and data",
+          "summary": "Files and paths, streams and environment configuration.",
+          "topicCount": 5,
+          "projectCount": 0,
+          "plannedLessons": 5,
+          "items": [
+            {
+              "id": "m03-overview",
+              "kind": "overview",
+              "title": "Module 3: Files and data",
+              "topic": "Files and paths, streams and environment configuration.",
+              "published": false
+            },
+            {
+              "id": "m03-files-and-paths",
+              "kind": "lesson",
+              "number": 11,
+              "title": "Files and paths",
+              "topic": "Files and data",
+              "published": false
+            },
+            {
+              "id": "m03-streams",
+              "kind": "lesson",
+              "number": 12,
+              "title": "Streams",
+              "topic": "Files and data",
+              "published": false
+            },
+            {
+              "id": "m03-environment-configuration",
+              "kind": "lesson",
+              "number": 13,
+              "title": "Environment configuration",
+              "topic": "Files and data",
+              "published": false
+            },
+            {
+              "id": "m03-databases-from-node",
+              "kind": "lesson",
+              "number": 14,
+              "title": "Databases from Node",
+              "topic": "Files and data",
+              "published": false
+            },
+            {
+              "id": "m03-logging",
+              "kind": "lesson",
+              "number": 15,
+              "title": "Logging",
+              "topic": "Files and data",
+              "published": false
+            },
+            {
+              "id": "m03-review",
+              "kind": "review",
+              "title": "Module 3 review",
+              "topic": "Check what you learned in Module 3",
+              "published": false
+            },
+            {
+              "id": "m03-interview",
+              "kind": "interview",
+              "title": "Module 3 interview questions",
+              "topic": "Interview questions on files and data",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m04",
+          "number": 4,
+          "title": "Beginner projects",
+          "summary": "Projects that use what this level taught, small to demanding.",
+          "topicCount": 0,
+          "projectCount": 2,
+          "plannedLessons": 0,
+          "items": [
+            {
+              "id": "m04-overview",
+              "kind": "overview",
+              "title": "Module 4: Beginner projects",
+              "topic": "Projects that use what this level taught, small to demanding.",
+              "published": false
+            },
+            {
+              "id": "m04-url-shortener-api",
+              "kind": "project",
+              "number": 41,
+              "title": "Project: URL shortener API",
+              "topic": "URL shortener API",
+              "published": false
+            },
+            {
+              "id": "m04-command-line-tool",
+              "kind": "project",
+              "number": 42,
+              "title": "Project: Command-line tool",
+              "topic": "Command-line tool",
+              "published": false
+            },
+            {
+              "id": "m04-review",
+              "kind": "review",
+              "title": "Module 4 review",
+              "topic": "Check what you learned in Module 4",
+              "published": false
+            },
+            {
+              "id": "m04-interview",
+              "kind": "interview",
+              "title": "Module 4 interview questions",
+              "topic": "Interview questions on beginner projects",
+              "published": false
+            }
+          ],
+          "projects": [
+            "URL shortener API",
+            "Command-line tool"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "intermediate",
+      "name": "Level 2: Intermediate",
+      "short": "Intermediate",
+      "objective": "Build reliable Node.js services.",
+      "completion": [
+        "Test Node services",
+        "Handle authentication and security",
+        "Use queues and background jobs"
+      ],
+      "modules": [
+        {
+          "id": "m05",
+          "number": 5,
+          "title": "Quality",
+          "summary": "Unit and integration testing, mocking and linting and types.",
+          "topicCount": 5,
+          "projectCount": 0,
+          "plannedLessons": 5,
+          "items": [
+            {
+              "id": "m05-overview",
+              "kind": "overview",
+              "title": "Module 5: Quality",
+              "topic": "Unit and integration testing, mocking and linting and types.",
+              "published": false
+            },
+            {
+              "id": "m05-unit-and-integration-testing",
+              "kind": "lesson",
+              "number": 16,
+              "title": "Unit and integration testing",
+              "topic": "Quality",
+              "published": false
+            },
+            {
+              "id": "m05-mocking",
+              "kind": "lesson",
+              "number": 17,
+              "title": "Mocking",
+              "topic": "Quality",
+              "published": false
+            },
+            {
+              "id": "m05-linting-and-types",
+              "kind": "lesson",
+              "number": 18,
+              "title": "Linting and types",
+              "topic": "Quality",
+              "published": false
+            },
+            {
+              "id": "m05-debugging",
+              "kind": "lesson",
+              "number": 19,
+              "title": "Debugging",
+              "topic": "Quality",
+              "published": false
+            },
+            {
+              "id": "m05-code-structure",
+              "kind": "lesson",
+              "number": 20,
+              "title": "Code structure",
+              "topic": "Quality",
+              "published": false
+            },
+            {
+              "id": "m05-review",
+              "kind": "review",
+              "title": "Module 5 review",
+              "topic": "Check what you learned in Module 5",
+              "published": false
+            },
+            {
+              "id": "m05-interview",
+              "kind": "interview",
+              "title": "Module 5 interview questions",
+              "topic": "Interview questions on quality",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m06",
+          "number": 6,
+          "title": "Security and auth",
+          "summary": "Sessions and tokens, password hashing and common vulnerabilities.",
+          "topicCount": 5,
+          "projectCount": 0,
+          "plannedLessons": 5,
+          "items": [
+            {
+              "id": "m06-overview",
+              "kind": "overview",
+              "title": "Module 6: Security and auth",
+              "topic": "Sessions and tokens, password hashing and common vulnerabilities.",
+              "published": false
+            },
+            {
+              "id": "m06-sessions-and-tokens",
+              "kind": "lesson",
+              "number": 21,
+              "title": "Sessions and tokens",
+              "topic": "Security and auth",
+              "published": false
+            },
+            {
+              "id": "m06-password-hashing",
+              "kind": "lesson",
+              "number": 22,
+              "title": "Password hashing",
+              "topic": "Security and auth",
+              "published": false
+            },
+            {
+              "id": "m06-common-vulnerabilities",
+              "kind": "lesson",
+              "number": 23,
+              "title": "Common vulnerabilities",
+              "topic": "Security and auth",
+              "published": false
+            },
+            {
+              "id": "m06-rate-limiting",
+              "kind": "lesson",
+              "number": 24,
+              "title": "Rate limiting",
+              "topic": "Security and auth",
+              "published": false
+            },
+            {
+              "id": "m06-dependencies-and-supply-chain",
+              "kind": "lesson",
+              "number": 25,
+              "title": "Dependencies and supply chain",
+              "topic": "Security and auth",
+              "published": false
+            },
+            {
+              "id": "m06-review",
+              "kind": "review",
+              "title": "Module 6 review",
+              "topic": "Check what you learned in Module 6",
+              "published": false
+            },
+            {
+              "id": "m06-interview",
+              "kind": "interview",
+              "title": "Module 6 interview questions",
+              "topic": "Interview questions on security and auth",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m07",
+          "number": 7,
+          "title": "Beyond requests",
+          "summary": "Background jobs, queues and webSockets.",
+          "topicCount": 5,
+          "projectCount": 0,
+          "plannedLessons": 5,
+          "items": [
+            {
+              "id": "m07-overview",
+              "kind": "overview",
+              "title": "Module 7: Beyond requests",
+              "topic": "Background jobs, queues and webSockets.",
+              "published": false
+            },
+            {
+              "id": "m07-background-jobs",
+              "kind": "lesson",
+              "number": 26,
+              "title": "Background jobs",
+              "topic": "Beyond requests",
+              "published": false
+            },
+            {
+              "id": "m07-queues",
+              "kind": "lesson",
+              "number": 27,
+              "title": "Queues",
+              "topic": "Beyond requests",
+              "published": false
+            },
+            {
+              "id": "m07-websockets",
+              "kind": "lesson",
+              "number": 28,
+              "title": "WebSockets",
+              "topic": "Beyond requests",
+              "published": false
+            },
+            {
+              "id": "m07-scheduling",
+              "kind": "lesson",
+              "number": 29,
+              "title": "Scheduling",
+              "topic": "Beyond requests",
+              "published": false
+            },
+            {
+              "id": "m07-caching",
+              "kind": "lesson",
+              "number": 30,
+              "title": "Caching",
+              "topic": "Beyond requests",
+              "published": false
+            },
+            {
+              "id": "m07-review",
+              "kind": "review",
+              "title": "Module 7 review",
+              "topic": "Check what you learned in Module 7",
+              "published": false
+            },
+            {
+              "id": "m07-interview",
+              "kind": "interview",
+              "title": "Module 7 interview questions",
+              "topic": "Interview questions on beyond requests",
+              "published": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "advanced",
+      "name": "Level 3: Advanced",
+      "short": "Advanced",
+      "objective": "Run Node.js in production.",
+      "completion": [
+        "Profile and scale a Node service",
+        "Use worker threads and clusters",
+        "Deploy and monitor"
+      ],
+      "modules": [
+        {
+          "id": "m08",
+          "number": 8,
+          "title": "Performance",
+          "summary": "Profiling, memory leaks and worker threads.",
+          "topicCount": 5,
+          "projectCount": 0,
+          "plannedLessons": 5,
+          "items": [
+            {
+              "id": "m08-overview",
+              "kind": "overview",
+              "title": "Module 8: Performance",
+              "topic": "Profiling, memory leaks and worker threads.",
+              "published": false
+            },
+            {
+              "id": "m08-profiling",
+              "kind": "lesson",
+              "number": 31,
+              "title": "Profiling",
+              "topic": "Performance",
+              "published": false
+            },
+            {
+              "id": "m08-memory-leaks",
+              "kind": "lesson",
+              "number": 32,
+              "title": "Memory leaks",
+              "topic": "Performance",
+              "published": false
+            },
+            {
+              "id": "m08-worker-threads",
+              "kind": "lesson",
+              "number": 33,
+              "title": "Worker threads",
+              "topic": "Performance",
+              "published": false
+            },
+            {
+              "id": "m08-clustering",
+              "kind": "lesson",
+              "number": 34,
+              "title": "Clustering",
+              "topic": "Performance",
+              "published": false
+            },
+            {
+              "id": "m08-load-testing",
+              "kind": "lesson",
+              "number": 35,
+              "title": "Load testing",
+              "topic": "Performance",
+              "published": false
+            },
+            {
+              "id": "m08-review",
+              "kind": "review",
+              "title": "Module 8 review",
+              "topic": "Check what you learned in Module 8",
+              "published": false
+            },
+            {
+              "id": "m08-interview",
+              "kind": "interview",
+              "title": "Module 8 interview questions",
+              "topic": "Interview questions on performance",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m09",
+          "number": 9,
+          "title": "Production",
+          "summary": "Containers, graceful shutdown and observability.",
+          "topicCount": 5,
+          "projectCount": 0,
+          "plannedLessons": 5,
+          "items": [
+            {
+              "id": "m09-overview",
+              "kind": "overview",
+              "title": "Module 9: Production",
+              "topic": "Containers, graceful shutdown and observability.",
+              "published": false
+            },
+            {
+              "id": "m09-containers",
+              "kind": "lesson",
+              "number": 36,
+              "title": "Containers",
+              "topic": "Production",
+              "published": false
+            },
+            {
+              "id": "m09-graceful-shutdown",
+              "kind": "lesson",
+              "number": 37,
+              "title": "Graceful shutdown",
+              "topic": "Production",
+              "published": false
+            },
+            {
+              "id": "m09-observability",
+              "kind": "lesson",
+              "number": 38,
+              "title": "Observability",
+              "topic": "Production",
+              "published": false
+            },
+            {
+              "id": "m09-zero-downtime-deploys",
+              "kind": "lesson",
+              "number": 39,
+              "title": "Zero-downtime deploys",
+              "topic": "Production",
+              "published": false
+            },
+            {
+              "id": "m09-upgrading-node",
+              "kind": "lesson",
+              "number": 40,
+              "title": "Upgrading Node",
+              "topic": "Production",
+              "published": false
+            },
+            {
+              "id": "m09-review",
+              "kind": "review",
+              "title": "Module 9 review",
+              "topic": "Check what you learned in Module 9",
+              "published": false
+            },
+            {
+              "id": "m09-interview",
+              "kind": "interview",
+              "title": "Module 9 interview questions",
+              "topic": "Interview questions on production",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m10",
+          "number": 10,
+          "title": "Advanced projects",
+          "summary": "Projects that use what this level taught, small to demanding.",
+          "topicCount": 0,
+          "projectCount": 1,
+          "plannedLessons": 0,
+          "items": [
+            {
+              "id": "m10-overview",
+              "kind": "overview",
+              "title": "Module 10: Advanced projects",
+              "topic": "Projects that use what this level taught, small to demanding.",
+              "published": false
+            },
+            {
+              "id": "m10-capstone-a-production-ready-node-js-serv",
+              "kind": "project",
+              "number": 43,
+              "title": "Capstone: a production-ready Node.js service with tests, monitoring and CI",
+              "topic": "a production-ready Node.js service with tests, monitoring and CI",
+              "published": false
+            },
+            {
+              "id": "m10-review",
+              "kind": "review",
+              "title": "Module 10 review",
+              "topic": "Check what you learned in Module 10",
+              "published": false
+            },
+            {
+              "id": "m10-interview",
+              "kind": "interview",
+              "title": "Module 10 interview questions",
+              "topic": "Interview questions on advanced projects",
+              "published": false
+            }
+          ],
+          "projects": [
+            "Capstone: a production-ready Node.js service with tests, monitoring and CI"
+          ]
+        }
+      ]
+    }
+  ],
+  "capstone": [
+    "a production-ready Node.js service with tests, monitoring and CI"
+  ]
+}

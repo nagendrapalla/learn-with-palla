@@ -1,0 +1,1143 @@
+{
+  "start": {
+    "id": "start",
+    "title": "Start here",
+    "items": [
+      {
+        "id": "setup",
+        "kind": "setup",
+        "number": 0,
+        "title": "Before you start: prerequisites and tools",
+        "topic": "What you need, and how the course is organised",
+        "published": false
+      }
+    ]
+  },
+  "levels": [
+    {
+      "id": "beginner",
+      "name": "Level 1: Beginner",
+      "short": "Beginner",
+      "objective": "Learn how interviews work and a method that solves problems calmly.",
+      "completion": [
+        "Describe the stages of an SDE hiring process",
+        "Solve a problem with a clear method",
+        "Explain time and space cost out loud"
+      ],
+      "modules": [
+        {
+          "id": "m01",
+          "number": 1,
+          "title": "How SDE interviews work",
+          "summary": "The hiring process from application to offer, rounds: screen, coding, design, behavioural and what interviewers look for.",
+          "topicCount": 5,
+          "projectCount": 0,
+          "plannedLessons": 5,
+          "items": [
+            {
+              "id": "m01-overview",
+              "kind": "overview",
+              "title": "Module 1: How SDE interviews work",
+              "topic": "The hiring process from application to offer, rounds: screen, coding, design, behavioural and what interviewers look for.",
+              "published": false
+            },
+            {
+              "id": "m01-the-hiring-process-from-application-to-o",
+              "kind": "lesson",
+              "number": 1,
+              "title": "The hiring process from application to offer",
+              "topic": "How SDE interviews work",
+              "published": false
+            },
+            {
+              "id": "m01-rounds-screen-coding-design-behavioural",
+              "kind": "lesson",
+              "number": 2,
+              "title": "Rounds: screen, coding, design, behavioural",
+              "topic": "How SDE interviews work",
+              "published": false
+            },
+            {
+              "id": "m01-what-interviewers-look-for",
+              "kind": "lesson",
+              "number": 3,
+              "title": "What interviewers look for",
+              "topic": "How SDE interviews work",
+              "published": false
+            },
+            {
+              "id": "m01-common-mistakes",
+              "kind": "lesson",
+              "number": 4,
+              "title": "Common mistakes",
+              "topic": "How SDE interviews work",
+              "published": false
+            },
+            {
+              "id": "m01-building-a-preparation-plan",
+              "kind": "lesson",
+              "number": 5,
+              "title": "Building a preparation plan",
+              "topic": "How SDE interviews work",
+              "published": false
+            },
+            {
+              "id": "m01-review",
+              "kind": "review",
+              "title": "Module 1 review",
+              "topic": "Check what you learned in Module 1",
+              "published": false
+            },
+            {
+              "id": "m01-interview",
+              "kind": "interview",
+              "title": "Module 1 interview questions",
+              "topic": "Interview questions on how sde interviews work",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m02",
+          "number": 2,
+          "title": "A method for any problem",
+          "summary": "Clarify the question, work through examples and brute force first.",
+          "topicCount": 5,
+          "projectCount": 0,
+          "plannedLessons": 5,
+          "items": [
+            {
+              "id": "m02-overview",
+              "kind": "overview",
+              "title": "Module 2: A method for any problem",
+              "topic": "Clarify the question, work through examples and brute force first.",
+              "published": false
+            },
+            {
+              "id": "m02-clarify-the-question",
+              "kind": "lesson",
+              "number": 6,
+              "title": "Clarify the question",
+              "topic": "A method for any problem",
+              "published": false
+            },
+            {
+              "id": "m02-work-through-examples",
+              "kind": "lesson",
+              "number": 7,
+              "title": "Work through examples",
+              "topic": "A method for any problem",
+              "published": false
+            },
+            {
+              "id": "m02-brute-force-first",
+              "kind": "lesson",
+              "number": 8,
+              "title": "Brute force first",
+              "topic": "A method for any problem",
+              "published": false
+            },
+            {
+              "id": "m02-optimise-with-a-pattern",
+              "kind": "lesson",
+              "number": 9,
+              "title": "Optimise with a pattern",
+              "topic": "A method for any problem",
+              "published": false
+            },
+            {
+              "id": "m02-test-your-code-before-you-say-you-are-do",
+              "kind": "lesson",
+              "number": 10,
+              "title": "Test your code before you say you are done",
+              "topic": "A method for any problem",
+              "published": false
+            },
+            {
+              "id": "m02-review",
+              "kind": "review",
+              "title": "Module 2 review",
+              "topic": "Check what you learned in Module 2",
+              "published": false
+            },
+            {
+              "id": "m02-interview",
+              "kind": "interview",
+              "title": "Module 2 interview questions",
+              "topic": "Interview questions on a method for any problem",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m03",
+          "number": 3,
+          "title": "Arrays and strings",
+          "summary": "Sliding window, two pointers and prefix sums and difference arrays.",
+          "topicCount": 5,
+          "projectCount": 0,
+          "plannedLessons": 5,
+          "items": [
+            {
+              "id": "m03-overview",
+              "kind": "overview",
+              "title": "Module 3: Arrays and strings",
+              "topic": "Sliding window, two pointers and prefix sums and difference arrays.",
+              "published": false
+            },
+            {
+              "id": "m03-sliding-window",
+              "kind": "lesson",
+              "number": 11,
+              "title": "Sliding window",
+              "topic": "Arrays and strings",
+              "published": false
+            },
+            {
+              "id": "m03-two-pointers",
+              "kind": "lesson",
+              "number": 12,
+              "title": "Two pointers",
+              "topic": "Arrays and strings",
+              "published": false
+            },
+            {
+              "id": "m03-prefix-sums-and-difference-arrays",
+              "kind": "lesson",
+              "number": 13,
+              "title": "Prefix sums and difference arrays",
+              "topic": "Arrays and strings",
+              "published": false
+            },
+            {
+              "id": "m03-string-manipulation",
+              "kind": "lesson",
+              "number": 14,
+              "title": "String manipulation",
+              "topic": "Arrays and strings",
+              "published": false
+            },
+            {
+              "id": "m03-sorting-based-solutions",
+              "kind": "lesson",
+              "number": 15,
+              "title": "Sorting-based solutions",
+              "topic": "Arrays and strings",
+              "published": false
+            },
+            {
+              "id": "m03-review",
+              "kind": "review",
+              "title": "Module 3 review",
+              "topic": "Check what you learned in Module 3",
+              "published": false
+            },
+            {
+              "id": "m03-interview",
+              "kind": "interview",
+              "title": "Module 3 interview questions",
+              "topic": "Interview questions on arrays and strings",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m04",
+          "number": 4,
+          "title": "Hash maps and sets",
+          "summary": "Frequency counting, grouping and anagrams and two-sum patterns.",
+          "topicCount": 5,
+          "projectCount": 0,
+          "plannedLessons": 5,
+          "items": [
+            {
+              "id": "m04-overview",
+              "kind": "overview",
+              "title": "Module 4: Hash maps and sets",
+              "topic": "Frequency counting, grouping and anagrams and two-sum patterns.",
+              "published": false
+            },
+            {
+              "id": "m04-frequency-counting",
+              "kind": "lesson",
+              "number": 16,
+              "title": "Frequency counting",
+              "topic": "Hash maps and sets",
+              "published": false
+            },
+            {
+              "id": "m04-grouping-and-anagrams",
+              "kind": "lesson",
+              "number": 17,
+              "title": "Grouping and anagrams",
+              "topic": "Hash maps and sets",
+              "published": false
+            },
+            {
+              "id": "m04-two-sum-patterns",
+              "kind": "lesson",
+              "number": 18,
+              "title": "Two-sum patterns",
+              "topic": "Hash maps and sets",
+              "published": false
+            },
+            {
+              "id": "m04-caching-results",
+              "kind": "lesson",
+              "number": 19,
+              "title": "Caching results",
+              "topic": "Hash maps and sets",
+              "published": false
+            },
+            {
+              "id": "m04-hash-map-pitfalls",
+              "kind": "lesson",
+              "number": 20,
+              "title": "Hash map pitfalls",
+              "topic": "Hash maps and sets",
+              "published": false
+            },
+            {
+              "id": "m04-review",
+              "kind": "review",
+              "title": "Module 4 review",
+              "topic": "Check what you learned in Module 4",
+              "published": false
+            },
+            {
+              "id": "m04-interview",
+              "kind": "interview",
+              "title": "Module 4 interview questions",
+              "topic": "Interview questions on hash maps and sets",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m05",
+          "number": 5,
+          "title": "Beginner practice",
+          "summary": "Projects that use what this level taught, small to demanding.",
+          "topicCount": 0,
+          "projectCount": 2,
+          "plannedLessons": 0,
+          "items": [
+            {
+              "id": "m05-overview",
+              "kind": "overview",
+              "title": "Module 5: Beginner practice",
+              "topic": "Projects that use what this level taught, small to demanding.",
+              "published": false
+            },
+            {
+              "id": "m05-solve-30-array-and-string-problems-with",
+              "kind": "project",
+              "number": 66,
+              "title": "Project: Solve 30 array and string problems with a timer",
+              "topic": "Solve 30 array and string problems with a timer",
+              "published": false
+            },
+            {
+              "id": "m05-run-two-mock-interviews-with-a-friend",
+              "kind": "project",
+              "number": 67,
+              "title": "Project: Run two mock interviews with a friend",
+              "topic": "Run two mock interviews with a friend",
+              "published": false
+            },
+            {
+              "id": "m05-review",
+              "kind": "review",
+              "title": "Module 5 review",
+              "topic": "Check what you learned in Module 5",
+              "published": false
+            },
+            {
+              "id": "m05-interview",
+              "kind": "interview",
+              "title": "Module 5 interview questions",
+              "topic": "Interview questions on beginner practice",
+              "published": false
+            }
+          ],
+          "projects": [
+            "Solve 30 array and string problems with a timer",
+            "Run two mock interviews with a friend"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "intermediate",
+      "name": "Level 2: Intermediate",
+      "short": "Intermediate",
+      "objective": "Master the recurring patterns for linked lists, trees, graphs and search.",
+      "completion": [
+        "Solve linked list, stack and queue problems",
+        "Traverse trees and graphs confidently",
+        "Use recursion, backtracking and binary search"
+      ],
+      "modules": [
+        {
+          "id": "m06",
+          "number": 6,
+          "title": "Linked lists, stacks and queues",
+          "summary": "Reverse and merge lists, fast and slow pointers and stack patterns.",
+          "topicCount": 5,
+          "projectCount": 0,
+          "plannedLessons": 5,
+          "items": [
+            {
+              "id": "m06-overview",
+              "kind": "overview",
+              "title": "Module 6: Linked lists, stacks and queues",
+              "topic": "Reverse and merge lists, fast and slow pointers and stack patterns.",
+              "published": false
+            },
+            {
+              "id": "m06-reverse-and-merge-lists",
+              "kind": "lesson",
+              "number": 21,
+              "title": "Reverse and merge lists",
+              "topic": "Linked lists, stacks and queues",
+              "published": false
+            },
+            {
+              "id": "m06-fast-and-slow-pointers",
+              "kind": "lesson",
+              "number": 22,
+              "title": "Fast and slow pointers",
+              "topic": "Linked lists, stacks and queues",
+              "published": false
+            },
+            {
+              "id": "m06-stack-patterns",
+              "kind": "lesson",
+              "number": 23,
+              "title": "Stack patterns",
+              "topic": "Linked lists, stacks and queues",
+              "published": false
+            },
+            {
+              "id": "m06-monotonic-stack",
+              "kind": "lesson",
+              "number": 24,
+              "title": "Monotonic stack",
+              "topic": "Linked lists, stacks and queues",
+              "published": false
+            },
+            {
+              "id": "m06-queue-and-deque-patterns",
+              "kind": "lesson",
+              "number": 25,
+              "title": "Queue and deque patterns",
+              "topic": "Linked lists, stacks and queues",
+              "published": false
+            },
+            {
+              "id": "m06-review",
+              "kind": "review",
+              "title": "Module 6 review",
+              "topic": "Check what you learned in Module 6",
+              "published": false
+            },
+            {
+              "id": "m06-interview",
+              "kind": "interview",
+              "title": "Module 6 interview questions",
+              "topic": "Interview questions on linked lists, stacks and queues",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m07",
+          "number": 7,
+          "title": "Trees and graphs",
+          "summary": "Tree traversals, binary search tree problems and bFS and DFS.",
+          "topicCount": 5,
+          "projectCount": 0,
+          "plannedLessons": 5,
+          "items": [
+            {
+              "id": "m07-overview",
+              "kind": "overview",
+              "title": "Module 7: Trees and graphs",
+              "topic": "Tree traversals, binary search tree problems and bFS and DFS.",
+              "published": false
+            },
+            {
+              "id": "m07-tree-traversals",
+              "kind": "lesson",
+              "number": 26,
+              "title": "Tree traversals",
+              "topic": "Trees and graphs",
+              "published": false
+            },
+            {
+              "id": "m07-binary-search-tree-problems",
+              "kind": "lesson",
+              "number": 27,
+              "title": "Binary search tree problems",
+              "topic": "Trees and graphs",
+              "published": false
+            },
+            {
+              "id": "m07-bfs-and-dfs",
+              "kind": "lesson",
+              "number": 28,
+              "title": "BFS and DFS",
+              "topic": "Trees and graphs",
+              "published": false
+            },
+            {
+              "id": "m07-shortest-path-in-an-unweighted-graph",
+              "kind": "lesson",
+              "number": 29,
+              "title": "Shortest path in an unweighted graph",
+              "topic": "Trees and graphs",
+              "published": false
+            },
+            {
+              "id": "m07-topological-sort",
+              "kind": "lesson",
+              "number": 30,
+              "title": "Topological sort",
+              "topic": "Trees and graphs",
+              "published": false
+            },
+            {
+              "id": "m07-review",
+              "kind": "review",
+              "title": "Module 7 review",
+              "topic": "Check what you learned in Module 7",
+              "published": false
+            },
+            {
+              "id": "m07-interview",
+              "kind": "interview",
+              "title": "Module 7 interview questions",
+              "topic": "Interview questions on trees and graphs",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m08",
+          "number": 8,
+          "title": "Recursion and backtracking",
+          "summary": "Subsets and permutations, combination sum and grid and board search.",
+          "topicCount": 5,
+          "projectCount": 0,
+          "plannedLessons": 5,
+          "items": [
+            {
+              "id": "m08-overview",
+              "kind": "overview",
+              "title": "Module 8: Recursion and backtracking",
+              "topic": "Subsets and permutations, combination sum and grid and board search.",
+              "published": false
+            },
+            {
+              "id": "m08-subsets-and-permutations",
+              "kind": "lesson",
+              "number": 31,
+              "title": "Subsets and permutations",
+              "topic": "Recursion and backtracking",
+              "published": false
+            },
+            {
+              "id": "m08-combination-sum",
+              "kind": "lesson",
+              "number": 32,
+              "title": "Combination sum",
+              "topic": "Recursion and backtracking",
+              "published": false
+            },
+            {
+              "id": "m08-grid-and-board-search",
+              "kind": "lesson",
+              "number": 33,
+              "title": "Grid and board search",
+              "topic": "Recursion and backtracking",
+              "published": false
+            },
+            {
+              "id": "m08-pruning",
+              "kind": "lesson",
+              "number": 34,
+              "title": "Pruning",
+              "topic": "Recursion and backtracking",
+              "published": false
+            },
+            {
+              "id": "m08-recursion-to-memoization",
+              "kind": "lesson",
+              "number": 35,
+              "title": "Recursion to memoization",
+              "topic": "Recursion and backtracking",
+              "published": false
+            },
+            {
+              "id": "m08-review",
+              "kind": "review",
+              "title": "Module 8 review",
+              "topic": "Check what you learned in Module 8",
+              "published": false
+            },
+            {
+              "id": "m08-interview",
+              "kind": "interview",
+              "title": "Module 8 interview questions",
+              "topic": "Interview questions on recursion and backtracking",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m09",
+          "number": 9,
+          "title": "Binary search and heaps",
+          "summary": "Binary search on the answer, search in rotated arrays and top-k with heaps.",
+          "topicCount": 5,
+          "projectCount": 0,
+          "plannedLessons": 5,
+          "items": [
+            {
+              "id": "m09-overview",
+              "kind": "overview",
+              "title": "Module 9: Binary search and heaps",
+              "topic": "Binary search on the answer, search in rotated arrays and top-k with heaps.",
+              "published": false
+            },
+            {
+              "id": "m09-binary-search-on-the-answer",
+              "kind": "lesson",
+              "number": 36,
+              "title": "Binary search on the answer",
+              "topic": "Binary search and heaps",
+              "published": false
+            },
+            {
+              "id": "m09-search-in-rotated-arrays",
+              "kind": "lesson",
+              "number": 37,
+              "title": "Search in rotated arrays",
+              "topic": "Binary search and heaps",
+              "published": false
+            },
+            {
+              "id": "m09-top-k-with-heaps",
+              "kind": "lesson",
+              "number": 38,
+              "title": "Top-k with heaps",
+              "topic": "Binary search and heaps",
+              "published": false
+            },
+            {
+              "id": "m09-merge-k-sorted-lists",
+              "kind": "lesson",
+              "number": 39,
+              "title": "Merge k sorted lists",
+              "topic": "Binary search and heaps",
+              "published": false
+            },
+            {
+              "id": "m09-median-of-a-stream",
+              "kind": "lesson",
+              "number": 40,
+              "title": "Median of a stream",
+              "topic": "Binary search and heaps",
+              "published": false
+            },
+            {
+              "id": "m09-review",
+              "kind": "review",
+              "title": "Module 9 review",
+              "topic": "Check what you learned in Module 9",
+              "published": false
+            },
+            {
+              "id": "m09-interview",
+              "kind": "interview",
+              "title": "Module 9 interview questions",
+              "topic": "Interview questions on binary search and heaps",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m10",
+          "number": 10,
+          "title": "Dynamic programming patterns",
+          "summary": "One-dimensional DP, two-dimensional DP and knapsack patterns.",
+          "topicCount": 5,
+          "projectCount": 0,
+          "plannedLessons": 5,
+          "items": [
+            {
+              "id": "m10-overview",
+              "kind": "overview",
+              "title": "Module 10: Dynamic programming patterns",
+              "topic": "One-dimensional DP, two-dimensional DP and knapsack patterns.",
+              "published": false
+            },
+            {
+              "id": "m10-one-dimensional-dp",
+              "kind": "lesson",
+              "number": 41,
+              "title": "One-dimensional DP",
+              "topic": "Dynamic programming patterns",
+              "published": false
+            },
+            {
+              "id": "m10-two-dimensional-dp",
+              "kind": "lesson",
+              "number": 42,
+              "title": "Two-dimensional DP",
+              "topic": "Dynamic programming patterns",
+              "published": false
+            },
+            {
+              "id": "m10-knapsack-patterns",
+              "kind": "lesson",
+              "number": 43,
+              "title": "Knapsack patterns",
+              "topic": "Dynamic programming patterns",
+              "published": false
+            },
+            {
+              "id": "m10-string-dp",
+              "kind": "lesson",
+              "number": 44,
+              "title": "String DP",
+              "topic": "Dynamic programming patterns",
+              "published": false
+            },
+            {
+              "id": "m10-recognising-a-dp-problem",
+              "kind": "lesson",
+              "number": 45,
+              "title": "Recognising a DP problem",
+              "topic": "Dynamic programming patterns",
+              "published": false
+            },
+            {
+              "id": "m10-review",
+              "kind": "review",
+              "title": "Module 10 review",
+              "topic": "Check what you learned in Module 10",
+              "published": false
+            },
+            {
+              "id": "m10-interview",
+              "kind": "interview",
+              "title": "Module 10 interview questions",
+              "topic": "Interview questions on dynamic programming patterns",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m11",
+          "number": 11,
+          "title": "Intermediate practice",
+          "summary": "Projects that use what this level taught, small to demanding.",
+          "topicCount": 0,
+          "projectCount": 2,
+          "plannedLessons": 0,
+          "items": [
+            {
+              "id": "m11-overview",
+              "kind": "overview",
+              "title": "Module 11: Intermediate practice",
+              "topic": "Projects that use what this level taught, small to demanding.",
+              "published": false
+            },
+            {
+              "id": "m11-solve-60-pattern-based-problems",
+              "kind": "project",
+              "number": 68,
+              "title": "Project: Solve 60 pattern-based problems",
+              "topic": "Solve 60 pattern-based problems",
+              "published": false
+            },
+            {
+              "id": "m11-run-four-timed-mock-interviews",
+              "kind": "project",
+              "number": 69,
+              "title": "Project: Run four timed mock interviews",
+              "topic": "Run four timed mock interviews",
+              "published": false
+            },
+            {
+              "id": "m11-review",
+              "kind": "review",
+              "title": "Module 11 review",
+              "topic": "Check what you learned in Module 11",
+              "published": false
+            },
+            {
+              "id": "m11-interview",
+              "kind": "interview",
+              "title": "Module 11 interview questions",
+              "topic": "Interview questions on intermediate practice",
+              "published": false
+            }
+          ],
+          "projects": [
+            "Solve 60 pattern-based problems",
+            "Run four timed mock interviews"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "advanced",
+      "name": "Level 3: Advanced",
+      "short": "Advanced",
+      "objective": "Handle design rounds, behavioural questions and the offer.",
+      "completion": [
+        "Answer an object-oriented design question",
+        "Outline a system design for a common product",
+        "Tell structured stories about your work and negotiate an offer"
+      ],
+      "modules": [
+        {
+          "id": "m12",
+          "number": 12,
+          "title": "Object-oriented design rounds",
+          "summary": "Clarifying requirements, classes, interfaces and relationships and parking lot and library examples.",
+          "topicCount": 5,
+          "projectCount": 0,
+          "plannedLessons": 5,
+          "items": [
+            {
+              "id": "m12-overview",
+              "kind": "overview",
+              "title": "Module 12: Object-oriented design rounds",
+              "topic": "Clarifying requirements, classes, interfaces and relationships and parking lot and library examples.",
+              "published": false
+            },
+            {
+              "id": "m12-clarifying-requirements",
+              "kind": "lesson",
+              "number": 46,
+              "title": "Clarifying requirements",
+              "topic": "Object-oriented design rounds",
+              "published": false
+            },
+            {
+              "id": "m12-classes-interfaces-and-relationships",
+              "kind": "lesson",
+              "number": 47,
+              "title": "Classes, interfaces and relationships",
+              "topic": "Object-oriented design rounds",
+              "published": false
+            },
+            {
+              "id": "m12-parking-lot-and-library-examples",
+              "kind": "lesson",
+              "number": 48,
+              "title": "Parking lot and library examples",
+              "topic": "Object-oriented design rounds",
+              "published": false
+            },
+            {
+              "id": "m12-applying-design-principles",
+              "kind": "lesson",
+              "number": 49,
+              "title": "Applying design principles",
+              "topic": "Object-oriented design rounds",
+              "published": false
+            },
+            {
+              "id": "m12-testing-your-design",
+              "kind": "lesson",
+              "number": 50,
+              "title": "Testing your design",
+              "topic": "Object-oriented design rounds",
+              "published": false
+            },
+            {
+              "id": "m12-review",
+              "kind": "review",
+              "title": "Module 12 review",
+              "topic": "Check what you learned in Module 12",
+              "published": false
+            },
+            {
+              "id": "m12-interview",
+              "kind": "interview",
+              "title": "Module 12 interview questions",
+              "topic": "Interview questions on object-oriented design rounds",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m13",
+          "number": 13,
+          "title": "System design for interviews",
+          "summary": "A framework for design questions, estimating scale and uRL shortener and rate limiter.",
+          "topicCount": 5,
+          "projectCount": 0,
+          "plannedLessons": 5,
+          "items": [
+            {
+              "id": "m13-overview",
+              "kind": "overview",
+              "title": "Module 13: System design for interviews",
+              "topic": "A framework for design questions, estimating scale and uRL shortener and rate limiter.",
+              "published": false
+            },
+            {
+              "id": "m13-a-framework-for-design-questions",
+              "kind": "lesson",
+              "number": 51,
+              "title": "A framework for design questions",
+              "topic": "System design for interviews",
+              "published": false
+            },
+            {
+              "id": "m13-estimating-scale",
+              "kind": "lesson",
+              "number": 52,
+              "title": "Estimating scale",
+              "topic": "System design for interviews",
+              "published": false
+            },
+            {
+              "id": "m13-url-shortener-and-rate-limiter",
+              "kind": "lesson",
+              "number": 53,
+              "title": "URL shortener and rate limiter",
+              "topic": "System design for interviews",
+              "published": false
+            },
+            {
+              "id": "m13-news-feed-and-chat",
+              "kind": "lesson",
+              "number": 54,
+              "title": "News feed and chat",
+              "topic": "System design for interviews",
+              "published": false
+            },
+            {
+              "id": "m13-trade-offs-and-bottlenecks",
+              "kind": "lesson",
+              "number": 55,
+              "title": "Trade-offs and bottlenecks",
+              "topic": "System design for interviews",
+              "published": false
+            },
+            {
+              "id": "m13-review",
+              "kind": "review",
+              "title": "Module 13 review",
+              "topic": "Check what you learned in Module 13",
+              "published": false
+            },
+            {
+              "id": "m13-interview",
+              "kind": "interview",
+              "title": "Module 13 interview questions",
+              "topic": "Interview questions on system design for interviews",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m14",
+          "number": 14,
+          "title": "Behavioural interviews",
+          "summary": "Stories with the STAR method, conflict and failure and leadership and ownership.",
+          "topicCount": 5,
+          "projectCount": 0,
+          "plannedLessons": 5,
+          "items": [
+            {
+              "id": "m14-overview",
+              "kind": "overview",
+              "title": "Module 14: Behavioural interviews",
+              "topic": "Stories with the STAR method, conflict and failure and leadership and ownership.",
+              "published": false
+            },
+            {
+              "id": "m14-stories-with-the-star-method",
+              "kind": "lesson",
+              "number": 56,
+              "title": "Stories with the STAR method",
+              "topic": "Behavioural interviews",
+              "published": false
+            },
+            {
+              "id": "m14-conflict-and-failure",
+              "kind": "lesson",
+              "number": 57,
+              "title": "Conflict and failure",
+              "topic": "Behavioural interviews",
+              "published": false
+            },
+            {
+              "id": "m14-leadership-and-ownership",
+              "kind": "lesson",
+              "number": 58,
+              "title": "Leadership and ownership",
+              "topic": "Behavioural interviews",
+              "published": false
+            },
+            {
+              "id": "m14-questions-about-your-resume",
+              "kind": "lesson",
+              "number": 59,
+              "title": "Questions about your resume",
+              "topic": "Behavioural interviews",
+              "published": false
+            },
+            {
+              "id": "m14-asking-good-questions",
+              "kind": "lesson",
+              "number": 60,
+              "title": "Asking good questions",
+              "topic": "Behavioural interviews",
+              "published": false
+            },
+            {
+              "id": "m14-review",
+              "kind": "review",
+              "title": "Module 14 review",
+              "topic": "Check what you learned in Module 14",
+              "published": false
+            },
+            {
+              "id": "m14-interview",
+              "kind": "interview",
+              "title": "Module 14 interview questions",
+              "topic": "Interview questions on behavioural interviews",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m15",
+          "number": 15,
+          "title": "Applications and offers",
+          "summary": "Resume and portfolio, referrals and outreach and online assessments.",
+          "topicCount": 5,
+          "projectCount": 0,
+          "plannedLessons": 5,
+          "items": [
+            {
+              "id": "m15-overview",
+              "kind": "overview",
+              "title": "Module 15: Applications and offers",
+              "topic": "Resume and portfolio, referrals and outreach and online assessments.",
+              "published": false
+            },
+            {
+              "id": "m15-resume-and-portfolio",
+              "kind": "lesson",
+              "number": 61,
+              "title": "Resume and portfolio",
+              "topic": "Applications and offers",
+              "published": false
+            },
+            {
+              "id": "m15-referrals-and-outreach",
+              "kind": "lesson",
+              "number": 62,
+              "title": "Referrals and outreach",
+              "topic": "Applications and offers",
+              "published": false
+            },
+            {
+              "id": "m15-online-assessments",
+              "kind": "lesson",
+              "number": 63,
+              "title": "Online assessments",
+              "topic": "Applications and offers",
+              "published": false
+            },
+            {
+              "id": "m15-comparing-offers",
+              "kind": "lesson",
+              "number": 64,
+              "title": "Comparing offers",
+              "topic": "Applications and offers",
+              "published": false
+            },
+            {
+              "id": "m15-negotiation",
+              "kind": "lesson",
+              "number": 65,
+              "title": "Negotiation",
+              "topic": "Applications and offers",
+              "published": false
+            },
+            {
+              "id": "m15-review",
+              "kind": "review",
+              "title": "Module 15 review",
+              "topic": "Check what you learned in Module 15",
+              "published": false
+            },
+            {
+              "id": "m15-interview",
+              "kind": "interview",
+              "title": "Module 15 interview questions",
+              "topic": "Interview questions on applications and offers",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m16",
+          "number": 16,
+          "title": "Advanced practice",
+          "summary": "Projects that use what this level taught, small to demanding.",
+          "topicCount": 0,
+          "projectCount": 1,
+          "plannedLessons": 0,
+          "items": [
+            {
+              "id": "m16-overview",
+              "kind": "overview",
+              "title": "Module 16: Advanced practice",
+              "topic": "Projects that use what this level taught, small to demanding.",
+              "published": false
+            },
+            {
+              "id": "m16-capstone-a-complete-8-week-preparation-p",
+              "kind": "project",
+              "number": 70,
+              "title": "Capstone: a complete 8-week preparation plan with mock interview results",
+              "topic": "a complete 8-week preparation plan with mock interview results",
+              "published": false
+            },
+            {
+              "id": "m16-review",
+              "kind": "review",
+              "title": "Module 16 review",
+              "topic": "Check what you learned in Module 16",
+              "published": false
+            },
+            {
+              "id": "m16-interview",
+              "kind": "interview",
+              "title": "Module 16 interview questions",
+              "topic": "Interview questions on advanced practice",
+              "published": false
+            }
+          ],
+          "projects": [
+            "Capstone: a complete 8-week preparation plan with mock interview results"
+          ]
+        }
+      ]
+    }
+  ],
+  "capstone": [
+    "a complete 8-week preparation plan with mock interview results"
+  ]
+}

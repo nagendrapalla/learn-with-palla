@@ -1,0 +1,450 @@
+{
+  "start": {
+    "id": "start",
+    "title": "Start here",
+    "items": [
+      {
+        "id": "setup",
+        "kind": "setup",
+        "number": 0,
+        "title": "Before you start: prerequisites and tools",
+        "topic": "What you need, and how the course is organised",
+        "published": false
+      }
+    ]
+  },
+  "levels": [
+    {
+      "id": "intermediate",
+      "name": "Level 1: Intermediate",
+      "short": "Intermediate",
+      "objective": "Build applications that suit the cloud.",
+      "completion": [
+        "Apply twelve-factor principles",
+        "Run applications on Kubernetes",
+        "Use managed services wisely"
+      ],
+      "modules": [
+        {
+          "id": "m01",
+          "number": 1,
+          "title": "Cloud-native principles",
+          "summary": "What cloud-native means, twelve-factor app and stateless services.",
+          "topicCount": 5,
+          "projectCount": 0,
+          "plannedLessons": 5,
+          "items": [
+            {
+              "id": "m01-overview",
+              "kind": "overview",
+              "title": "Module 1: Cloud-native principles",
+              "topic": "What cloud-native means, twelve-factor app and stateless services.",
+              "published": false
+            },
+            {
+              "id": "m01-what-cloud-native-means",
+              "kind": "lesson",
+              "number": 1,
+              "title": "What cloud-native means",
+              "topic": "Cloud-native principles",
+              "published": false
+            },
+            {
+              "id": "m01-twelve-factor-app",
+              "kind": "lesson",
+              "number": 2,
+              "title": "Twelve-factor app",
+              "topic": "Cloud-native principles",
+              "published": false
+            },
+            {
+              "id": "m01-stateless-services",
+              "kind": "lesson",
+              "number": 3,
+              "title": "Stateless services",
+              "topic": "Cloud-native principles",
+              "published": false
+            },
+            {
+              "id": "m01-configuration-and-secrets",
+              "kind": "lesson",
+              "number": 4,
+              "title": "Configuration and secrets",
+              "topic": "Cloud-native principles",
+              "published": false
+            },
+            {
+              "id": "m01-managed-services",
+              "kind": "lesson",
+              "number": 5,
+              "title": "Managed services",
+              "topic": "Cloud-native principles",
+              "published": false
+            },
+            {
+              "id": "m01-review",
+              "kind": "review",
+              "title": "Module 1 review",
+              "topic": "Check what you learned in Module 1",
+              "published": false
+            },
+            {
+              "id": "m01-interview",
+              "kind": "interview",
+              "title": "Module 1 interview questions",
+              "topic": "Interview questions on cloud-native principles",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m02",
+          "number": 2,
+          "title": "Containers and Kubernetes",
+          "summary": "Container best practices, kubernetes concepts and deployments and services.",
+          "topicCount": 5,
+          "projectCount": 0,
+          "plannedLessons": 5,
+          "items": [
+            {
+              "id": "m02-overview",
+              "kind": "overview",
+              "title": "Module 2: Containers and Kubernetes",
+              "topic": "Container best practices, kubernetes concepts and deployments and services.",
+              "published": false
+            },
+            {
+              "id": "m02-container-best-practices",
+              "kind": "lesson",
+              "number": 6,
+              "title": "Container best practices",
+              "topic": "Containers and Kubernetes",
+              "published": false
+            },
+            {
+              "id": "m02-kubernetes-concepts",
+              "kind": "lesson",
+              "number": 7,
+              "title": "Kubernetes concepts",
+              "topic": "Containers and Kubernetes",
+              "published": false
+            },
+            {
+              "id": "m02-deployments-and-services",
+              "kind": "lesson",
+              "number": 8,
+              "title": "Deployments and services",
+              "topic": "Containers and Kubernetes",
+              "published": false
+            },
+            {
+              "id": "m02-config-and-storage",
+              "kind": "lesson",
+              "number": 9,
+              "title": "Config and storage",
+              "topic": "Containers and Kubernetes",
+              "published": false
+            },
+            {
+              "id": "m02-autoscaling",
+              "kind": "lesson",
+              "number": 10,
+              "title": "Autoscaling",
+              "topic": "Containers and Kubernetes",
+              "published": false
+            },
+            {
+              "id": "m02-review",
+              "kind": "review",
+              "title": "Module 2 review",
+              "topic": "Check what you learned in Module 2",
+              "published": false
+            },
+            {
+              "id": "m02-interview",
+              "kind": "interview",
+              "title": "Module 2 interview questions",
+              "topic": "Interview questions on containers and kubernetes",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m03",
+          "number": 3,
+          "title": "Resilience and observability",
+          "summary": "Health checks, retries and timeouts and logs, metrics and traces.",
+          "topicCount": 5,
+          "projectCount": 0,
+          "plannedLessons": 5,
+          "items": [
+            {
+              "id": "m03-overview",
+              "kind": "overview",
+              "title": "Module 3: Resilience and observability",
+              "topic": "Health checks, retries and timeouts and logs, metrics and traces.",
+              "published": false
+            },
+            {
+              "id": "m03-health-checks",
+              "kind": "lesson",
+              "number": 11,
+              "title": "Health checks",
+              "topic": "Resilience and observability",
+              "published": false
+            },
+            {
+              "id": "m03-retries-and-timeouts",
+              "kind": "lesson",
+              "number": 12,
+              "title": "Retries and timeouts",
+              "topic": "Resilience and observability",
+              "published": false
+            },
+            {
+              "id": "m03-logs-metrics-and-traces",
+              "kind": "lesson",
+              "number": 13,
+              "title": "Logs, metrics and traces",
+              "topic": "Resilience and observability",
+              "published": false
+            },
+            {
+              "id": "m03-alerting",
+              "kind": "lesson",
+              "number": 14,
+              "title": "Alerting",
+              "topic": "Resilience and observability",
+              "published": false
+            },
+            {
+              "id": "m03-chaos-experiments",
+              "kind": "lesson",
+              "number": 15,
+              "title": "Chaos experiments",
+              "topic": "Resilience and observability",
+              "published": false
+            },
+            {
+              "id": "m03-review",
+              "kind": "review",
+              "title": "Module 3 review",
+              "topic": "Check what you learned in Module 3",
+              "published": false
+            },
+            {
+              "id": "m03-interview",
+              "kind": "interview",
+              "title": "Module 3 interview questions",
+              "topic": "Interview questions on resilience and observability",
+              "published": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "advanced",
+      "name": "Level 2: Advanced",
+      "short": "Advanced",
+      "objective": "Operate cloud-native platforms.",
+      "completion": [
+        "Secure and govern cloud workloads",
+        "Design for cost and multi-region",
+        "Use service mesh and serverless where they fit"
+      ],
+      "modules": [
+        {
+          "id": "m04",
+          "number": 4,
+          "title": "Advanced cloud-native",
+          "summary": "Service mesh (idea), serverless and event-driven and gitOps.",
+          "topicCount": 5,
+          "projectCount": 0,
+          "plannedLessons": 5,
+          "items": [
+            {
+              "id": "m04-overview",
+              "kind": "overview",
+              "title": "Module 4: Advanced cloud-native",
+              "topic": "Service mesh (idea), serverless and event-driven and gitOps.",
+              "published": false
+            },
+            {
+              "id": "m04-service-mesh-idea",
+              "kind": "lesson",
+              "number": 16,
+              "title": "Service mesh (idea)",
+              "topic": "Advanced cloud-native",
+              "published": false
+            },
+            {
+              "id": "m04-serverless-and-event-driven",
+              "kind": "lesson",
+              "number": 17,
+              "title": "Serverless and event-driven",
+              "topic": "Advanced cloud-native",
+              "published": false
+            },
+            {
+              "id": "m04-gitops",
+              "kind": "lesson",
+              "number": 18,
+              "title": "GitOps",
+              "topic": "Advanced cloud-native",
+              "published": false
+            },
+            {
+              "id": "m04-multi-region-design",
+              "kind": "lesson",
+              "number": 19,
+              "title": "Multi-region design",
+              "topic": "Advanced cloud-native",
+              "published": false
+            },
+            {
+              "id": "m04-cost-optimisation",
+              "kind": "lesson",
+              "number": 20,
+              "title": "Cost optimisation",
+              "topic": "Advanced cloud-native",
+              "published": false
+            },
+            {
+              "id": "m04-review",
+              "kind": "review",
+              "title": "Module 4 review",
+              "topic": "Check what you learned in Module 4",
+              "published": false
+            },
+            {
+              "id": "m04-interview",
+              "kind": "interview",
+              "title": "Module 4 interview questions",
+              "topic": "Interview questions on advanced cloud-native",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m05",
+          "number": 5,
+          "title": "Security and governance",
+          "summary": "Cloud security basics, identity and access and policy as code.",
+          "topicCount": 5,
+          "projectCount": 0,
+          "plannedLessons": 5,
+          "items": [
+            {
+              "id": "m05-overview",
+              "kind": "overview",
+              "title": "Module 5: Security and governance",
+              "topic": "Cloud security basics, identity and access and policy as code.",
+              "published": false
+            },
+            {
+              "id": "m05-cloud-security-basics",
+              "kind": "lesson",
+              "number": 21,
+              "title": "Cloud security basics",
+              "topic": "Security and governance",
+              "published": false
+            },
+            {
+              "id": "m05-identity-and-access",
+              "kind": "lesson",
+              "number": 22,
+              "title": "Identity and access",
+              "topic": "Security and governance",
+              "published": false
+            },
+            {
+              "id": "m05-policy-as-code",
+              "kind": "lesson",
+              "number": 23,
+              "title": "Policy as code",
+              "topic": "Security and governance",
+              "published": false
+            },
+            {
+              "id": "m05-supply-chain-security",
+              "kind": "lesson",
+              "number": 24,
+              "title": "Supply-chain security",
+              "topic": "Security and governance",
+              "published": false
+            },
+            {
+              "id": "m05-compliance",
+              "kind": "lesson",
+              "number": 25,
+              "title": "Compliance",
+              "topic": "Security and governance",
+              "published": false
+            },
+            {
+              "id": "m05-review",
+              "kind": "review",
+              "title": "Module 5 review",
+              "topic": "Check what you learned in Module 5",
+              "published": false
+            },
+            {
+              "id": "m05-interview",
+              "kind": "interview",
+              "title": "Module 5 interview questions",
+              "topic": "Interview questions on security and governance",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m06",
+          "number": 6,
+          "title": "Advanced projects",
+          "summary": "Projects that use what this level taught, small to demanding.",
+          "topicCount": 0,
+          "projectCount": 1,
+          "plannedLessons": 0,
+          "items": [
+            {
+              "id": "m06-overview",
+              "kind": "overview",
+              "title": "Module 6: Advanced projects",
+              "topic": "Projects that use what this level taught, small to demanding.",
+              "published": false
+            },
+            {
+              "id": "m06-capstone-a-cloud-native-application-with",
+              "kind": "project",
+              "number": 26,
+              "title": "Capstone: a cloud-native application with GitOps delivery and monitoring",
+              "topic": "a cloud-native application with GitOps delivery and monitoring",
+              "published": false
+            },
+            {
+              "id": "m06-review",
+              "kind": "review",
+              "title": "Module 6 review",
+              "topic": "Check what you learned in Module 6",
+              "published": false
+            },
+            {
+              "id": "m06-interview",
+              "kind": "interview",
+              "title": "Module 6 interview questions",
+              "topic": "Interview questions on advanced projects",
+              "published": false
+            }
+          ],
+          "projects": [
+            "Capstone: a cloud-native application with GitOps delivery and monitoring"
+          ]
+        }
+      ]
+    }
+  ],
+  "capstone": [
+    "a cloud-native application with GitOps delivery and monitoring"
+  ]
+}

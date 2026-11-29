@@ -1,0 +1,522 @@
+{
+  "start": {
+    "id": "start",
+    "title": "Start here",
+    "items": [
+      {
+        "id": "setup",
+        "kind": "setup",
+        "number": 0,
+        "title": "Before you start: prerequisites and tools",
+        "topic": "What you need, and how the course is organised",
+        "published": false
+      }
+    ]
+  },
+  "levels": [
+    {
+      "id": "intermediate",
+      "name": "Level 1: Intermediate",
+      "short": "Intermediate",
+      "objective": "Model a problem as classes and interactions.",
+      "completion": [
+        "Identify classes, responsibilities and relationships",
+        "Draw class and sequence diagrams",
+        "Apply SOLID principles to a design"
+      ],
+      "modules": [
+        {
+          "id": "m01",
+          "number": 1,
+          "title": "Object-oriented modelling",
+          "summary": "From requirements to classes, responsibilities and collaboration and relationships: association, composition, inheritance.",
+          "topicCount": 5,
+          "projectCount": 0,
+          "plannedLessons": 5,
+          "items": [
+            {
+              "id": "m01-overview",
+              "kind": "overview",
+              "title": "Module 1: Object-oriented modelling",
+              "topic": "From requirements to classes, responsibilities and collaboration and relationships: association, composition, inheritance.",
+              "published": false
+            },
+            {
+              "id": "m01-from-requirements-to-classes",
+              "kind": "lesson",
+              "number": 1,
+              "title": "From requirements to classes",
+              "topic": "Object-oriented modelling",
+              "published": false
+            },
+            {
+              "id": "m01-responsibilities-and-collaboration",
+              "kind": "lesson",
+              "number": 2,
+              "title": "Responsibilities and collaboration",
+              "topic": "Object-oriented modelling",
+              "published": false
+            },
+            {
+              "id": "m01-relationships-association-composition-in",
+              "kind": "lesson",
+              "number": 3,
+              "title": "Relationships: association, composition, inheritance",
+              "topic": "Object-oriented modelling",
+              "published": false
+            },
+            {
+              "id": "m01-class-diagrams",
+              "kind": "lesson",
+              "number": 4,
+              "title": "Class diagrams",
+              "topic": "Object-oriented modelling",
+              "published": false
+            },
+            {
+              "id": "m01-sequence-diagrams",
+              "kind": "lesson",
+              "number": 5,
+              "title": "Sequence diagrams",
+              "topic": "Object-oriented modelling",
+              "published": false
+            },
+            {
+              "id": "m01-review",
+              "kind": "review",
+              "title": "Module 1 review",
+              "topic": "Check what you learned in Module 1",
+              "published": false
+            },
+            {
+              "id": "m01-interview",
+              "kind": "interview",
+              "title": "Module 1 interview questions",
+              "topic": "Interview questions on object-oriented modelling",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m02",
+          "number": 2,
+          "title": "Applying design principles",
+          "summary": "SOLID in practice, cohesion and coupling and composition over inheritance.",
+          "topicCount": 5,
+          "projectCount": 0,
+          "plannedLessons": 5,
+          "items": [
+            {
+              "id": "m02-overview",
+              "kind": "overview",
+              "title": "Module 2: Applying design principles",
+              "topic": "SOLID in practice, cohesion and coupling and composition over inheritance.",
+              "published": false
+            },
+            {
+              "id": "m02-solid-in-practice",
+              "kind": "lesson",
+              "number": 6,
+              "title": "SOLID in practice",
+              "topic": "Applying design principles",
+              "published": false
+            },
+            {
+              "id": "m02-cohesion-and-coupling",
+              "kind": "lesson",
+              "number": 7,
+              "title": "Cohesion and coupling",
+              "topic": "Applying design principles",
+              "published": false
+            },
+            {
+              "id": "m02-composition-over-inheritance",
+              "kind": "lesson",
+              "number": 8,
+              "title": "Composition over inheritance",
+              "topic": "Applying design principles",
+              "published": false
+            },
+            {
+              "id": "m02-dependency-inversion",
+              "kind": "lesson",
+              "number": 9,
+              "title": "Dependency inversion",
+              "topic": "Applying design principles",
+              "published": false
+            },
+            {
+              "id": "m02-designing-for-tests",
+              "kind": "lesson",
+              "number": 10,
+              "title": "Designing for tests",
+              "topic": "Applying design principles",
+              "published": false
+            },
+            {
+              "id": "m02-review",
+              "kind": "review",
+              "title": "Module 2 review",
+              "topic": "Check what you learned in Module 2",
+              "published": false
+            },
+            {
+              "id": "m02-interview",
+              "kind": "interview",
+              "title": "Module 2 interview questions",
+              "topic": "Interview questions on applying design principles",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m03",
+          "number": 3,
+          "title": "Common design problems",
+          "summary": "Parking lot, library management and elevator.",
+          "topicCount": 5,
+          "projectCount": 0,
+          "plannedLessons": 5,
+          "items": [
+            {
+              "id": "m03-overview",
+              "kind": "overview",
+              "title": "Module 3: Common design problems",
+              "topic": "Parking lot, library management and elevator.",
+              "published": false
+            },
+            {
+              "id": "m03-parking-lot",
+              "kind": "lesson",
+              "number": 11,
+              "title": "Parking lot",
+              "topic": "Common design problems",
+              "published": false
+            },
+            {
+              "id": "m03-library-management",
+              "kind": "lesson",
+              "number": 12,
+              "title": "Library management",
+              "topic": "Common design problems",
+              "published": false
+            },
+            {
+              "id": "m03-elevator",
+              "kind": "lesson",
+              "number": 13,
+              "title": "Elevator",
+              "topic": "Common design problems",
+              "published": false
+            },
+            {
+              "id": "m03-atm",
+              "kind": "lesson",
+              "number": 14,
+              "title": "ATM",
+              "topic": "Common design problems",
+              "published": false
+            },
+            {
+              "id": "m03-chess",
+              "kind": "lesson",
+              "number": 15,
+              "title": "Chess",
+              "topic": "Common design problems",
+              "published": false
+            },
+            {
+              "id": "m03-review",
+              "kind": "review",
+              "title": "Module 3 review",
+              "topic": "Check what you learned in Module 3",
+              "published": false
+            },
+            {
+              "id": "m03-interview",
+              "kind": "interview",
+              "title": "Module 3 interview questions",
+              "topic": "Interview questions on common design problems",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m04",
+          "number": 4,
+          "title": "Design patterns in LLD",
+          "summary": "Strategy and State, observer and factory and Builder.",
+          "topicCount": 5,
+          "projectCount": 0,
+          "plannedLessons": 5,
+          "items": [
+            {
+              "id": "m04-overview",
+              "kind": "overview",
+              "title": "Module 4: Design patterns in LLD",
+              "topic": "Strategy and State, observer and factory and Builder.",
+              "published": false
+            },
+            {
+              "id": "m04-strategy-and-state",
+              "kind": "lesson",
+              "number": 16,
+              "title": "Strategy and State",
+              "topic": "Design patterns in LLD",
+              "published": false
+            },
+            {
+              "id": "m04-observer",
+              "kind": "lesson",
+              "number": 17,
+              "title": "Observer",
+              "topic": "Design patterns in LLD",
+              "published": false
+            },
+            {
+              "id": "m04-factory-and-builder",
+              "kind": "lesson",
+              "number": 18,
+              "title": "Factory and Builder",
+              "topic": "Design patterns in LLD",
+              "published": false
+            },
+            {
+              "id": "m04-decorator-and-adapter",
+              "kind": "lesson",
+              "number": 19,
+              "title": "Decorator and Adapter",
+              "topic": "Design patterns in LLD",
+              "published": false
+            },
+            {
+              "id": "m04-choosing-a-pattern",
+              "kind": "lesson",
+              "number": 20,
+              "title": "Choosing a pattern",
+              "topic": "Design patterns in LLD",
+              "published": false
+            },
+            {
+              "id": "m04-review",
+              "kind": "review",
+              "title": "Module 4 review",
+              "topic": "Check what you learned in Module 4",
+              "published": false
+            },
+            {
+              "id": "m04-interview",
+              "kind": "interview",
+              "title": "Module 4 interview questions",
+              "topic": "Interview questions on design patterns in lld",
+              "published": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "advanced",
+      "name": "Level 2: Advanced",
+      "short": "Advanced",
+      "objective": "Design larger, extensible components.",
+      "completion": [
+        "Design concurrent components",
+        "Design clean APIs",
+        "Review and refactor a design"
+      ],
+      "modules": [
+        {
+          "id": "m05",
+          "number": 5,
+          "title": "Concurrency in design",
+          "summary": "Thread safety, producer and consumer and rate limiter.",
+          "topicCount": 5,
+          "projectCount": 0,
+          "plannedLessons": 5,
+          "items": [
+            {
+              "id": "m05-overview",
+              "kind": "overview",
+              "title": "Module 5: Concurrency in design",
+              "topic": "Thread safety, producer and consumer and rate limiter.",
+              "published": false
+            },
+            {
+              "id": "m05-thread-safety",
+              "kind": "lesson",
+              "number": 21,
+              "title": "Thread safety",
+              "topic": "Concurrency in design",
+              "published": false
+            },
+            {
+              "id": "m05-producer-and-consumer",
+              "kind": "lesson",
+              "number": 22,
+              "title": "Producer and consumer",
+              "topic": "Concurrency in design",
+              "published": false
+            },
+            {
+              "id": "m05-rate-limiter",
+              "kind": "lesson",
+              "number": 23,
+              "title": "Rate limiter",
+              "topic": "Concurrency in design",
+              "published": false
+            },
+            {
+              "id": "m05-cache-with-eviction",
+              "kind": "lesson",
+              "number": 24,
+              "title": "Cache with eviction",
+              "topic": "Concurrency in design",
+              "published": false
+            },
+            {
+              "id": "m05-scheduler",
+              "kind": "lesson",
+              "number": 25,
+              "title": "Scheduler",
+              "topic": "Concurrency in design",
+              "published": false
+            },
+            {
+              "id": "m05-review",
+              "kind": "review",
+              "title": "Module 5 review",
+              "topic": "Check what you learned in Module 5",
+              "published": false
+            },
+            {
+              "id": "m05-interview",
+              "kind": "interview",
+              "title": "Module 5 interview questions",
+              "topic": "Interview questions on concurrency in design",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m06",
+          "number": 6,
+          "title": "API and library design",
+          "summary": "Designing public APIs, error design and versioning.",
+          "topicCount": 5,
+          "projectCount": 0,
+          "plannedLessons": 5,
+          "items": [
+            {
+              "id": "m06-overview",
+              "kind": "overview",
+              "title": "Module 6: API and library design",
+              "topic": "Designing public APIs, error design and versioning.",
+              "published": false
+            },
+            {
+              "id": "m06-designing-public-apis",
+              "kind": "lesson",
+              "number": 26,
+              "title": "Designing public APIs",
+              "topic": "API and library design",
+              "published": false
+            },
+            {
+              "id": "m06-error-design",
+              "kind": "lesson",
+              "number": 27,
+              "title": "Error design",
+              "topic": "API and library design",
+              "published": false
+            },
+            {
+              "id": "m06-versioning",
+              "kind": "lesson",
+              "number": 28,
+              "title": "Versioning",
+              "topic": "API and library design",
+              "published": false
+            },
+            {
+              "id": "m06-extensibility",
+              "kind": "lesson",
+              "number": 29,
+              "title": "Extensibility",
+              "topic": "API and library design",
+              "published": false
+            },
+            {
+              "id": "m06-documentation",
+              "kind": "lesson",
+              "number": 30,
+              "title": "Documentation",
+              "topic": "API and library design",
+              "published": false
+            },
+            {
+              "id": "m06-review",
+              "kind": "review",
+              "title": "Module 6 review",
+              "topic": "Check what you learned in Module 6",
+              "published": false
+            },
+            {
+              "id": "m06-interview",
+              "kind": "interview",
+              "title": "Module 6 interview questions",
+              "topic": "Interview questions on api and library design",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m07",
+          "number": 7,
+          "title": "Advanced projects",
+          "summary": "Projects that use what this level taught, small to demanding.",
+          "topicCount": 0,
+          "projectCount": 1,
+          "plannedLessons": 0,
+          "items": [
+            {
+              "id": "m07-overview",
+              "kind": "overview",
+              "title": "Module 7: Advanced projects",
+              "topic": "Projects that use what this level taught, small to demanding.",
+              "published": false
+            },
+            {
+              "id": "m07-capstone-design-and-implement-a-testable",
+              "kind": "project",
+              "number": 31,
+              "title": "Capstone: design and implement a testable in-memory file system",
+              "topic": "design and implement a testable in-memory file system",
+              "published": false
+            },
+            {
+              "id": "m07-review",
+              "kind": "review",
+              "title": "Module 7 review",
+              "topic": "Check what you learned in Module 7",
+              "published": false
+            },
+            {
+              "id": "m07-interview",
+              "kind": "interview",
+              "title": "Module 7 interview questions",
+              "topic": "Interview questions on advanced projects",
+              "published": false
+            }
+          ],
+          "projects": [
+            "Capstone: design and implement a testable in-memory file system"
+          ]
+        }
+      ]
+    }
+  ],
+  "capstone": [
+    "design and implement a testable in-memory file system"
+  ]
+}

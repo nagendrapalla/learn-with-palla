@@ -1,0 +1,594 @@
+{
+  "start": {
+    "id": "start",
+    "title": "Start here",
+    "items": [
+      {
+        "id": "setup",
+        "kind": "setup",
+        "number": 0,
+        "title": "Before you start: prerequisites and tools",
+        "topic": "What you need, and how the course is organised",
+        "published": false
+      }
+    ]
+  },
+  "levels": [
+    {
+      "id": "intermediate",
+      "name": "Level 1: Intermediate",
+      "short": "Intermediate",
+      "objective": "Understand each style and what it costs.",
+      "completion": [
+        "Describe the main application architecture styles",
+        "Compare them on cost, speed and risk",
+        "Choose a style for a given product"
+      ],
+      "modules": [
+        {
+          "id": "m01",
+          "number": 1,
+          "title": "Monolith and modular monolith",
+          "summary": "The case for a monolith, modular boundaries and enforcing modularity.",
+          "topicCount": 5,
+          "projectCount": 0,
+          "plannedLessons": 5,
+          "items": [
+            {
+              "id": "m01-overview",
+              "kind": "overview",
+              "title": "Module 1: Monolith and modular monolith",
+              "topic": "The case for a monolith, modular boundaries and enforcing modularity.",
+              "published": false
+            },
+            {
+              "id": "m01-the-case-for-a-monolith",
+              "kind": "lesson",
+              "number": 1,
+              "title": "The case for a monolith",
+              "topic": "Monolith and modular monolith",
+              "published": false
+            },
+            {
+              "id": "m01-modular-boundaries",
+              "kind": "lesson",
+              "number": 2,
+              "title": "Modular boundaries",
+              "topic": "Monolith and modular monolith",
+              "published": false
+            },
+            {
+              "id": "m01-enforcing-modularity",
+              "kind": "lesson",
+              "number": 3,
+              "title": "Enforcing modularity",
+              "topic": "Monolith and modular monolith",
+              "published": false
+            },
+            {
+              "id": "m01-scaling-a-monolith",
+              "kind": "lesson",
+              "number": 4,
+              "title": "Scaling a monolith",
+              "topic": "Monolith and modular monolith",
+              "published": false
+            },
+            {
+              "id": "m01-when-to-split",
+              "kind": "lesson",
+              "number": 5,
+              "title": "When to split",
+              "topic": "Monolith and modular monolith",
+              "published": false
+            },
+            {
+              "id": "m01-review",
+              "kind": "review",
+              "title": "Module 1 review",
+              "topic": "Check what you learned in Module 1",
+              "published": false
+            },
+            {
+              "id": "m01-interview",
+              "kind": "interview",
+              "title": "Module 1 interview questions",
+              "topic": "Interview questions on monolith and modular monolith",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m02",
+          "number": 2,
+          "title": "Microservices",
+          "summary": "Service boundaries, data and communication and operational cost.",
+          "topicCount": 5,
+          "projectCount": 0,
+          "plannedLessons": 5,
+          "items": [
+            {
+              "id": "m02-overview",
+              "kind": "overview",
+              "title": "Module 2: Microservices",
+              "topic": "Service boundaries, data and communication and operational cost.",
+              "published": false
+            },
+            {
+              "id": "m02-service-boundaries",
+              "kind": "lesson",
+              "number": 6,
+              "title": "Service boundaries",
+              "topic": "Microservices",
+              "published": false
+            },
+            {
+              "id": "m02-data-and-communication",
+              "kind": "lesson",
+              "number": 7,
+              "title": "Data and communication",
+              "topic": "Microservices",
+              "published": false
+            },
+            {
+              "id": "m02-operational-cost",
+              "kind": "lesson",
+              "number": 8,
+              "title": "Operational cost",
+              "topic": "Microservices",
+              "published": false
+            },
+            {
+              "id": "m02-team-structure",
+              "kind": "lesson",
+              "number": 9,
+              "title": "Team structure",
+              "topic": "Microservices",
+              "published": false
+            },
+            {
+              "id": "m02-common-failures",
+              "kind": "lesson",
+              "number": 10,
+              "title": "Common failures",
+              "topic": "Microservices",
+              "published": false
+            },
+            {
+              "id": "m02-review",
+              "kind": "review",
+              "title": "Module 2 review",
+              "topic": "Check what you learned in Module 2",
+              "published": false
+            },
+            {
+              "id": "m02-interview",
+              "kind": "interview",
+              "title": "Module 2 interview questions",
+              "topic": "Interview questions on microservices",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m03",
+          "number": 3,
+          "title": "Serverless",
+          "summary": "Functions and managed services, event triggers and cold starts and limits.",
+          "topicCount": 5,
+          "projectCount": 0,
+          "plannedLessons": 5,
+          "items": [
+            {
+              "id": "m03-overview",
+              "kind": "overview",
+              "title": "Module 3: Serverless",
+              "topic": "Functions and managed services, event triggers and cold starts and limits.",
+              "published": false
+            },
+            {
+              "id": "m03-functions-and-managed-services",
+              "kind": "lesson",
+              "number": 11,
+              "title": "Functions and managed services",
+              "topic": "Serverless",
+              "published": false
+            },
+            {
+              "id": "m03-event-triggers",
+              "kind": "lesson",
+              "number": 12,
+              "title": "Event triggers",
+              "topic": "Serverless",
+              "published": false
+            },
+            {
+              "id": "m03-cold-starts-and-limits",
+              "kind": "lesson",
+              "number": 13,
+              "title": "Cold starts and limits",
+              "topic": "Serverless",
+              "published": false
+            },
+            {
+              "id": "m03-cost-model",
+              "kind": "lesson",
+              "number": 14,
+              "title": "Cost model",
+              "topic": "Serverless",
+              "published": false
+            },
+            {
+              "id": "m03-state-and-workflows",
+              "kind": "lesson",
+              "number": 15,
+              "title": "State and workflows",
+              "topic": "Serverless",
+              "published": false
+            },
+            {
+              "id": "m03-review",
+              "kind": "review",
+              "title": "Module 3 review",
+              "topic": "Check what you learned in Module 3",
+              "published": false
+            },
+            {
+              "id": "m03-interview",
+              "kind": "interview",
+              "title": "Module 3 interview questions",
+              "topic": "Interview questions on serverless",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m04",
+          "number": 4,
+          "title": "Cloud-native",
+          "summary": "Containers and orchestration, twelve-factor ideas and managed services.",
+          "topicCount": 5,
+          "projectCount": 0,
+          "plannedLessons": 5,
+          "items": [
+            {
+              "id": "m04-overview",
+              "kind": "overview",
+              "title": "Module 4: Cloud-native",
+              "topic": "Containers and orchestration, twelve-factor ideas and managed services.",
+              "published": false
+            },
+            {
+              "id": "m04-containers-and-orchestration",
+              "kind": "lesson",
+              "number": 16,
+              "title": "Containers and orchestration",
+              "topic": "Cloud-native",
+              "published": false
+            },
+            {
+              "id": "m04-twelve-factor-ideas",
+              "kind": "lesson",
+              "number": 17,
+              "title": "Twelve-factor ideas",
+              "topic": "Cloud-native",
+              "published": false
+            },
+            {
+              "id": "m04-managed-services",
+              "kind": "lesson",
+              "number": 18,
+              "title": "Managed services",
+              "topic": "Cloud-native",
+              "published": false
+            },
+            {
+              "id": "m04-observability",
+              "kind": "lesson",
+              "number": 19,
+              "title": "Observability",
+              "topic": "Cloud-native",
+              "published": false
+            },
+            {
+              "id": "m04-infrastructure-as-code",
+              "kind": "lesson",
+              "number": 20,
+              "title": "Infrastructure as code",
+              "topic": "Cloud-native",
+              "published": false
+            },
+            {
+              "id": "m04-review",
+              "kind": "review",
+              "title": "Module 4 review",
+              "topic": "Check what you learned in Module 4",
+              "published": false
+            },
+            {
+              "id": "m04-interview",
+              "kind": "interview",
+              "title": "Module 4 interview questions",
+              "topic": "Interview questions on cloud-native",
+              "published": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "advanced",
+      "name": "Level 2: Advanced",
+      "short": "Advanced",
+      "objective": "Decide, migrate and evolve.",
+      "completion": [
+        "Run a decision process with evidence",
+        "Plan a migration between styles",
+        "Combine styles in one platform"
+      ],
+      "modules": [
+        {
+          "id": "m05",
+          "number": 5,
+          "title": "Choosing a style",
+          "summary": "Decision criteria, quality attributes and team size and proofs of concept.",
+          "topicCount": 5,
+          "projectCount": 0,
+          "plannedLessons": 5,
+          "items": [
+            {
+              "id": "m05-overview",
+              "kind": "overview",
+              "title": "Module 5: Choosing a style",
+              "topic": "Decision criteria, quality attributes and team size and proofs of concept.",
+              "published": false
+            },
+            {
+              "id": "m05-decision-criteria",
+              "kind": "lesson",
+              "number": 21,
+              "title": "Decision criteria",
+              "topic": "Choosing a style",
+              "published": false
+            },
+            {
+              "id": "m05-quality-attributes-and-team-size",
+              "kind": "lesson",
+              "number": 22,
+              "title": "Quality attributes and team size",
+              "topic": "Choosing a style",
+              "published": false
+            },
+            {
+              "id": "m05-proofs-of-concept",
+              "kind": "lesson",
+              "number": 23,
+              "title": "Proofs of concept",
+              "topic": "Choosing a style",
+              "published": false
+            },
+            {
+              "id": "m05-fitness-functions",
+              "kind": "lesson",
+              "number": 24,
+              "title": "Fitness functions",
+              "topic": "Choosing a style",
+              "published": false
+            },
+            {
+              "id": "m05-recording-the-decision",
+              "kind": "lesson",
+              "number": 25,
+              "title": "Recording the decision",
+              "topic": "Choosing a style",
+              "published": false
+            },
+            {
+              "id": "m05-review",
+              "kind": "review",
+              "title": "Module 5 review",
+              "topic": "Check what you learned in Module 5",
+              "published": false
+            },
+            {
+              "id": "m05-interview",
+              "kind": "interview",
+              "title": "Module 5 interview questions",
+              "topic": "Interview questions on choosing a style",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m06",
+          "number": 6,
+          "title": "Migration and evolution",
+          "summary": "Strangler and modularisation, data migration and dual running.",
+          "topicCount": 5,
+          "projectCount": 0,
+          "plannedLessons": 5,
+          "items": [
+            {
+              "id": "m06-overview",
+              "kind": "overview",
+              "title": "Module 6: Migration and evolution",
+              "topic": "Strangler and modularisation, data migration and dual running.",
+              "published": false
+            },
+            {
+              "id": "m06-strangler-and-modularisation",
+              "kind": "lesson",
+              "number": 26,
+              "title": "Strangler and modularisation",
+              "topic": "Migration and evolution",
+              "published": false
+            },
+            {
+              "id": "m06-data-migration",
+              "kind": "lesson",
+              "number": 27,
+              "title": "Data migration",
+              "topic": "Migration and evolution",
+              "published": false
+            },
+            {
+              "id": "m06-dual-running",
+              "kind": "lesson",
+              "number": 28,
+              "title": "Dual running",
+              "topic": "Migration and evolution",
+              "published": false
+            },
+            {
+              "id": "m06-rolling-back",
+              "kind": "lesson",
+              "number": 29,
+              "title": "Rolling back",
+              "topic": "Migration and evolution",
+              "published": false
+            },
+            {
+              "id": "m06-measuring-success",
+              "kind": "lesson",
+              "number": 30,
+              "title": "Measuring success",
+              "topic": "Migration and evolution",
+              "published": false
+            },
+            {
+              "id": "m06-review",
+              "kind": "review",
+              "title": "Module 6 review",
+              "topic": "Check what you learned in Module 6",
+              "published": false
+            },
+            {
+              "id": "m06-interview",
+              "kind": "interview",
+              "title": "Module 6 interview questions",
+              "topic": "Interview questions on migration and evolution",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m07",
+          "number": 7,
+          "title": "Case studies",
+          "summary": "Start-up growth, enterprise modernisation and event-heavy platform.",
+          "topicCount": 5,
+          "projectCount": 0,
+          "plannedLessons": 5,
+          "items": [
+            {
+              "id": "m07-overview",
+              "kind": "overview",
+              "title": "Module 7: Case studies",
+              "topic": "Start-up growth, enterprise modernisation and event-heavy platform.",
+              "published": false
+            },
+            {
+              "id": "m07-start-up-growth",
+              "kind": "lesson",
+              "number": 31,
+              "title": "Start-up growth",
+              "topic": "Case studies",
+              "published": false
+            },
+            {
+              "id": "m07-enterprise-modernisation",
+              "kind": "lesson",
+              "number": 32,
+              "title": "Enterprise modernisation",
+              "topic": "Case studies",
+              "published": false
+            },
+            {
+              "id": "m07-event-heavy-platform",
+              "kind": "lesson",
+              "number": 33,
+              "title": "Event-heavy platform",
+              "topic": "Case studies",
+              "published": false
+            },
+            {
+              "id": "m07-cost-sensitive-workloads",
+              "kind": "lesson",
+              "number": 34,
+              "title": "Cost-sensitive workloads",
+              "topic": "Case studies",
+              "published": false
+            },
+            {
+              "id": "m07-lessons-learned",
+              "kind": "lesson",
+              "number": 35,
+              "title": "Lessons learned",
+              "topic": "Case studies",
+              "published": false
+            },
+            {
+              "id": "m07-review",
+              "kind": "review",
+              "title": "Module 7 review",
+              "topic": "Check what you learned in Module 7",
+              "published": false
+            },
+            {
+              "id": "m07-interview",
+              "kind": "interview",
+              "title": "Module 7 interview questions",
+              "topic": "Interview questions on case studies",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m08",
+          "number": 8,
+          "title": "Advanced projects",
+          "summary": "Projects that use what this level taught, small to demanding.",
+          "topicCount": 0,
+          "projectCount": 1,
+          "plannedLessons": 0,
+          "items": [
+            {
+              "id": "m08-overview",
+              "kind": "overview",
+              "title": "Module 8: Advanced projects",
+              "topic": "Projects that use what this level taught, small to demanding.",
+              "published": false
+            },
+            {
+              "id": "m08-capstone-a-decision-document-comparing-f",
+              "kind": "project",
+              "number": 36,
+              "title": "Capstone: a decision document comparing four styles for one product",
+              "topic": "a decision document comparing four styles for one product",
+              "published": false
+            },
+            {
+              "id": "m08-review",
+              "kind": "review",
+              "title": "Module 8 review",
+              "topic": "Check what you learned in Module 8",
+              "published": false
+            },
+            {
+              "id": "m08-interview",
+              "kind": "interview",
+              "title": "Module 8 interview questions",
+              "topic": "Interview questions on advanced projects",
+              "published": false
+            }
+          ],
+          "projects": [
+            "Capstone: a decision document comparing four styles for one product"
+          ]
+        }
+      ]
+    }
+  ],
+  "capstone": [
+    "a decision document comparing four styles for one product"
+  ]
+}

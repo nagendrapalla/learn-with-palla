@@ -1,0 +1,999 @@
+{
+  "start": {
+    "id": "start",
+    "title": "Start here",
+    "items": [
+      {
+        "id": "setup",
+        "kind": "setup",
+        "number": 0,
+        "title": "Before you start: prerequisites and tools",
+        "topic": "What you need, and how the course is organised",
+        "published": false
+      }
+    ]
+  },
+  "levels": [
+    {
+      "id": "beginner",
+      "name": "Level 1: Beginner",
+      "short": "Beginner",
+      "objective": "Build and run a first Spring Boot service.",
+      "completion": [
+        "Create a Spring Boot project",
+        "Expose a REST API",
+        "Connect it to a database"
+      ],
+      "modules": [
+        {
+          "id": "m01",
+          "number": 1,
+          "title": "Getting started",
+          "summary": "What Spring Boot adds, creating a project and project structure.",
+          "topicCount": 5,
+          "projectCount": 0,
+          "plannedLessons": 5,
+          "items": [
+            {
+              "id": "m01-overview",
+              "kind": "overview",
+              "title": "Module 1: Getting started",
+              "topic": "What Spring Boot adds, creating a project and project structure.",
+              "published": false
+            },
+            {
+              "id": "m01-what-spring-boot-adds",
+              "kind": "lesson",
+              "number": 1,
+              "title": "What Spring Boot adds",
+              "topic": "Getting started",
+              "published": false
+            },
+            {
+              "id": "m01-creating-a-project",
+              "kind": "lesson",
+              "number": 2,
+              "title": "Creating a project",
+              "topic": "Getting started",
+              "published": false
+            },
+            {
+              "id": "m01-project-structure",
+              "kind": "lesson",
+              "number": 3,
+              "title": "Project structure",
+              "topic": "Getting started",
+              "published": false
+            },
+            {
+              "id": "m01-running-and-packaging",
+              "kind": "lesson",
+              "number": 4,
+              "title": "Running and packaging",
+              "topic": "Getting started",
+              "published": false
+            },
+            {
+              "id": "m01-auto-configuration-in-plain-words",
+              "kind": "lesson",
+              "number": 5,
+              "title": "Auto-configuration in plain words",
+              "topic": "Getting started",
+              "published": false
+            },
+            {
+              "id": "m01-review",
+              "kind": "review",
+              "title": "Module 1 review",
+              "topic": "Check what you learned in Module 1",
+              "published": false
+            },
+            {
+              "id": "m01-interview",
+              "kind": "interview",
+              "title": "Module 1 interview questions",
+              "topic": "Interview questions on getting started",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m02",
+          "number": 2,
+          "title": "REST APIs",
+          "summary": "Controllers and routes, request and response bodies and validation.",
+          "topicCount": 5,
+          "projectCount": 0,
+          "plannedLessons": 5,
+          "items": [
+            {
+              "id": "m02-overview",
+              "kind": "overview",
+              "title": "Module 2: REST APIs",
+              "topic": "Controllers and routes, request and response bodies and validation.",
+              "published": false
+            },
+            {
+              "id": "m02-controllers-and-routes",
+              "kind": "lesson",
+              "number": 6,
+              "title": "Controllers and routes",
+              "topic": "REST APIs",
+              "published": false
+            },
+            {
+              "id": "m02-request-and-response-bodies",
+              "kind": "lesson",
+              "number": 7,
+              "title": "Request and response bodies",
+              "topic": "REST APIs",
+              "published": false
+            },
+            {
+              "id": "m02-validation",
+              "kind": "lesson",
+              "number": 8,
+              "title": "Validation",
+              "topic": "REST APIs",
+              "published": false
+            },
+            {
+              "id": "m02-error-handling",
+              "kind": "lesson",
+              "number": 9,
+              "title": "Error handling",
+              "topic": "REST APIs",
+              "published": false
+            },
+            {
+              "id": "m02-documenting-the-api",
+              "kind": "lesson",
+              "number": 10,
+              "title": "Documenting the API",
+              "topic": "REST APIs",
+              "published": false
+            },
+            {
+              "id": "m02-review",
+              "kind": "review",
+              "title": "Module 2 review",
+              "topic": "Check what you learned in Module 2",
+              "published": false
+            },
+            {
+              "id": "m02-interview",
+              "kind": "interview",
+              "title": "Module 2 interview questions",
+              "topic": "Interview questions on rest apis",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m03",
+          "number": 3,
+          "title": "Data with Spring Data",
+          "summary": "Connecting to a database, repositories and entities and mappings.",
+          "topicCount": 5,
+          "projectCount": 0,
+          "plannedLessons": 5,
+          "items": [
+            {
+              "id": "m03-overview",
+              "kind": "overview",
+              "title": "Module 3: Data with Spring Data",
+              "topic": "Connecting to a database, repositories and entities and mappings.",
+              "published": false
+            },
+            {
+              "id": "m03-connecting-to-a-database",
+              "kind": "lesson",
+              "number": 11,
+              "title": "Connecting to a database",
+              "topic": "Data with Spring Data",
+              "published": false
+            },
+            {
+              "id": "m03-repositories",
+              "kind": "lesson",
+              "number": 12,
+              "title": "Repositories",
+              "topic": "Data with Spring Data",
+              "published": false
+            },
+            {
+              "id": "m03-entities-and-mappings",
+              "kind": "lesson",
+              "number": 13,
+              "title": "Entities and mappings",
+              "topic": "Data with Spring Data",
+              "published": false
+            },
+            {
+              "id": "m03-queries",
+              "kind": "lesson",
+              "number": 14,
+              "title": "Queries",
+              "topic": "Data with Spring Data",
+              "published": false
+            },
+            {
+              "id": "m03-migrations-with-flyway-or-liquibase",
+              "kind": "lesson",
+              "number": 15,
+              "title": "Migrations with Flyway or Liquibase",
+              "topic": "Data with Spring Data",
+              "published": false
+            },
+            {
+              "id": "m03-review",
+              "kind": "review",
+              "title": "Module 3 review",
+              "topic": "Check what you learned in Module 3",
+              "published": false
+            },
+            {
+              "id": "m03-interview",
+              "kind": "interview",
+              "title": "Module 3 interview questions",
+              "topic": "Interview questions on data with spring data",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m04",
+          "number": 4,
+          "title": "Configuration",
+          "summary": "Application.properties and YAML, profiles and externalised settings.",
+          "topicCount": 5,
+          "projectCount": 0,
+          "plannedLessons": 5,
+          "items": [
+            {
+              "id": "m04-overview",
+              "kind": "overview",
+              "title": "Module 4: Configuration",
+              "topic": "Application.properties and YAML, profiles and externalised settings.",
+              "published": false
+            },
+            {
+              "id": "m04-application-properties-and-yaml",
+              "kind": "lesson",
+              "number": 16,
+              "title": "application.properties and YAML",
+              "topic": "Configuration",
+              "published": false
+            },
+            {
+              "id": "m04-profiles",
+              "kind": "lesson",
+              "number": 17,
+              "title": "Profiles",
+              "topic": "Configuration",
+              "published": false
+            },
+            {
+              "id": "m04-externalised-settings",
+              "kind": "lesson",
+              "number": 18,
+              "title": "Externalised settings",
+              "topic": "Configuration",
+              "published": false
+            },
+            {
+              "id": "m04-secrets-handling",
+              "kind": "lesson",
+              "number": 19,
+              "title": "Secrets handling",
+              "topic": "Configuration",
+              "published": false
+            },
+            {
+              "id": "m04-logging",
+              "kind": "lesson",
+              "number": 20,
+              "title": "Logging",
+              "topic": "Configuration",
+              "published": false
+            },
+            {
+              "id": "m04-review",
+              "kind": "review",
+              "title": "Module 4 review",
+              "topic": "Check what you learned in Module 4",
+              "published": false
+            },
+            {
+              "id": "m04-interview",
+              "kind": "interview",
+              "title": "Module 4 interview questions",
+              "topic": "Interview questions on configuration",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m05",
+          "number": 5,
+          "title": "Beginner projects",
+          "summary": "Projects that use what this level taught, small to demanding.",
+          "topicCount": 0,
+          "projectCount": 2,
+          "plannedLessons": 0,
+          "items": [
+            {
+              "id": "m05-overview",
+              "kind": "overview",
+              "title": "Module 5: Beginner projects",
+              "topic": "Projects that use what this level taught, small to demanding.",
+              "published": false
+            },
+            {
+              "id": "m05-task-manager-api",
+              "kind": "project",
+              "number": 56,
+              "title": "Project: Task manager API",
+              "topic": "Task manager API",
+              "published": false
+            },
+            {
+              "id": "m05-bookstore-service",
+              "kind": "project",
+              "number": 57,
+              "title": "Project: Bookstore service",
+              "topic": "Bookstore service",
+              "published": false
+            },
+            {
+              "id": "m05-review",
+              "kind": "review",
+              "title": "Module 5 review",
+              "topic": "Check what you learned in Module 5",
+              "published": false
+            },
+            {
+              "id": "m05-interview",
+              "kind": "interview",
+              "title": "Module 5 interview questions",
+              "topic": "Interview questions on beginner projects",
+              "published": false
+            }
+          ],
+          "projects": [
+            "Task manager API",
+            "Bookstore service"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "intermediate",
+      "name": "Level 2: Intermediate",
+      "short": "Intermediate",
+      "objective": "Make a service reliable and observable.",
+      "completion": [
+        "Write meaningful tests",
+        "Add caching, scheduling and messaging",
+        "Monitor a running service"
+      ],
+      "modules": [
+        {
+          "id": "m06",
+          "number": 6,
+          "title": "Testing",
+          "summary": "Unit tests, @WebMvcTest and @DataJpaTest and integration tests with containers.",
+          "topicCount": 5,
+          "projectCount": 0,
+          "plannedLessons": 5,
+          "items": [
+            {
+              "id": "m06-overview",
+              "kind": "overview",
+              "title": "Module 6: Testing",
+              "topic": "Unit tests, @WebMvcTest and @DataJpaTest and integration tests with containers.",
+              "published": false
+            },
+            {
+              "id": "m06-unit-tests",
+              "kind": "lesson",
+              "number": 21,
+              "title": "Unit tests",
+              "topic": "Testing",
+              "published": false
+            },
+            {
+              "id": "m06-webmvctest-and-datajpatest",
+              "kind": "lesson",
+              "number": 22,
+              "title": "@WebMvcTest and @DataJpaTest",
+              "topic": "Testing",
+              "published": false
+            },
+            {
+              "id": "m06-integration-tests-with-containers",
+              "kind": "lesson",
+              "number": 23,
+              "title": "Integration tests with containers",
+              "topic": "Testing",
+              "published": false
+            },
+            {
+              "id": "m06-contract-tests",
+              "kind": "lesson",
+              "number": 24,
+              "title": "Contract tests",
+              "topic": "Testing",
+              "published": false
+            },
+            {
+              "id": "m06-test-data",
+              "kind": "lesson",
+              "number": 25,
+              "title": "Test data",
+              "topic": "Testing",
+              "published": false
+            },
+            {
+              "id": "m06-review",
+              "kind": "review",
+              "title": "Module 6 review",
+              "topic": "Check what you learned in Module 6",
+              "published": false
+            },
+            {
+              "id": "m06-interview",
+              "kind": "interview",
+              "title": "Module 6 interview questions",
+              "topic": "Interview questions on testing",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m07",
+          "number": 7,
+          "title": "Beyond request and response",
+          "summary": "Caching, scheduled jobs and async processing.",
+          "topicCount": 5,
+          "projectCount": 0,
+          "plannedLessons": 5,
+          "items": [
+            {
+              "id": "m07-overview",
+              "kind": "overview",
+              "title": "Module 7: Beyond request and response",
+              "topic": "Caching, scheduled jobs and async processing.",
+              "published": false
+            },
+            {
+              "id": "m07-caching",
+              "kind": "lesson",
+              "number": 26,
+              "title": "Caching",
+              "topic": "Beyond request and response",
+              "published": false
+            },
+            {
+              "id": "m07-scheduled-jobs",
+              "kind": "lesson",
+              "number": 27,
+              "title": "Scheduled jobs",
+              "topic": "Beyond request and response",
+              "published": false
+            },
+            {
+              "id": "m07-async-processing",
+              "kind": "lesson",
+              "number": 28,
+              "title": "Async processing",
+              "topic": "Beyond request and response",
+              "published": false
+            },
+            {
+              "id": "m07-messaging-with-a-broker",
+              "kind": "lesson",
+              "number": 29,
+              "title": "Messaging with a broker",
+              "topic": "Beyond request and response",
+              "published": false
+            },
+            {
+              "id": "m07-file-upload-and-download",
+              "kind": "lesson",
+              "number": 30,
+              "title": "File upload and download",
+              "topic": "Beyond request and response",
+              "published": false
+            },
+            {
+              "id": "m07-review",
+              "kind": "review",
+              "title": "Module 7 review",
+              "topic": "Check what you learned in Module 7",
+              "published": false
+            },
+            {
+              "id": "m07-interview",
+              "kind": "interview",
+              "title": "Module 7 interview questions",
+              "topic": "Interview questions on beyond request and response",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m08",
+          "number": 8,
+          "title": "Actuator and observability",
+          "summary": "Health checks, metrics and tracing.",
+          "topicCount": 5,
+          "projectCount": 0,
+          "plannedLessons": 5,
+          "items": [
+            {
+              "id": "m08-overview",
+              "kind": "overview",
+              "title": "Module 8: Actuator and observability",
+              "topic": "Health checks, metrics and tracing.",
+              "published": false
+            },
+            {
+              "id": "m08-health-checks",
+              "kind": "lesson",
+              "number": 31,
+              "title": "Health checks",
+              "topic": "Actuator and observability",
+              "published": false
+            },
+            {
+              "id": "m08-metrics",
+              "kind": "lesson",
+              "number": 32,
+              "title": "Metrics",
+              "topic": "Actuator and observability",
+              "published": false
+            },
+            {
+              "id": "m08-tracing",
+              "kind": "lesson",
+              "number": 33,
+              "title": "Tracing",
+              "topic": "Actuator and observability",
+              "published": false
+            },
+            {
+              "id": "m08-structured-logs",
+              "kind": "lesson",
+              "number": 34,
+              "title": "Structured logs",
+              "topic": "Actuator and observability",
+              "published": false
+            },
+            {
+              "id": "m08-dashboards",
+              "kind": "lesson",
+              "number": 35,
+              "title": "Dashboards",
+              "topic": "Actuator and observability",
+              "published": false
+            },
+            {
+              "id": "m08-review",
+              "kind": "review",
+              "title": "Module 8 review",
+              "topic": "Check what you learned in Module 8",
+              "published": false
+            },
+            {
+              "id": "m08-interview",
+              "kind": "interview",
+              "title": "Module 8 interview questions",
+              "topic": "Interview questions on actuator and observability",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m09",
+          "number": 9,
+          "title": "Security basics",
+          "summary": "Authentication and authorisation, password storage and tokens.",
+          "topicCount": 5,
+          "projectCount": 0,
+          "plannedLessons": 5,
+          "items": [
+            {
+              "id": "m09-overview",
+              "kind": "overview",
+              "title": "Module 9: Security basics",
+              "topic": "Authentication and authorisation, password storage and tokens.",
+              "published": false
+            },
+            {
+              "id": "m09-authentication-and-authorisation",
+              "kind": "lesson",
+              "number": 36,
+              "title": "Authentication and authorisation",
+              "topic": "Security basics",
+              "published": false
+            },
+            {
+              "id": "m09-password-storage",
+              "kind": "lesson",
+              "number": 37,
+              "title": "Password storage",
+              "topic": "Security basics",
+              "published": false
+            },
+            {
+              "id": "m09-tokens",
+              "kind": "lesson",
+              "number": 38,
+              "title": "Tokens",
+              "topic": "Security basics",
+              "published": false
+            },
+            {
+              "id": "m09-cors-and-csrf",
+              "kind": "lesson",
+              "number": 39,
+              "title": "CORS and CSRF",
+              "topic": "Security basics",
+              "published": false
+            },
+            {
+              "id": "m09-securing-endpoints",
+              "kind": "lesson",
+              "number": 40,
+              "title": "Securing endpoints",
+              "topic": "Security basics",
+              "published": false
+            },
+            {
+              "id": "m09-review",
+              "kind": "review",
+              "title": "Module 9 review",
+              "topic": "Check what you learned in Module 9",
+              "published": false
+            },
+            {
+              "id": "m09-interview",
+              "kind": "interview",
+              "title": "Module 9 interview questions",
+              "topic": "Interview questions on security basics",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m10",
+          "number": 10,
+          "title": "Intermediate projects",
+          "summary": "Projects that use what this level taught, small to demanding.",
+          "topicCount": 0,
+          "projectCount": 2,
+          "plannedLessons": 0,
+          "items": [
+            {
+              "id": "m10-overview",
+              "kind": "overview",
+              "title": "Module 10: Intermediate projects",
+              "topic": "Projects that use what this level taught, small to demanding.",
+              "published": false
+            },
+            {
+              "id": "m10-monitored-order-service",
+              "kind": "project",
+              "number": 58,
+              "title": "Project: Monitored order service",
+              "topic": "Monitored order service",
+              "published": false
+            },
+            {
+              "id": "m10-notification-service-with-messaging",
+              "kind": "project",
+              "number": 59,
+              "title": "Project: Notification service with messaging",
+              "topic": "Notification service with messaging",
+              "published": false
+            },
+            {
+              "id": "m10-review",
+              "kind": "review",
+              "title": "Module 10 review",
+              "topic": "Check what you learned in Module 10",
+              "published": false
+            },
+            {
+              "id": "m10-interview",
+              "kind": "interview",
+              "title": "Module 10 interview questions",
+              "topic": "Interview questions on intermediate projects",
+              "published": false
+            }
+          ],
+          "projects": [
+            "Monitored order service",
+            "Notification service with messaging"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "advanced",
+      "name": "Level 3: Advanced",
+      "short": "Advanced",
+      "objective": "Ship and run Spring Boot services in production.",
+      "completion": [
+        "Containerise and deploy a service",
+        "Tune startup and memory",
+        "Structure a larger application"
+      ],
+      "modules": [
+        {
+          "id": "m11",
+          "number": 11,
+          "title": "Packaging and deployment",
+          "summary": "Fat jars and layered images, docker and Kubernetes basics and configuration in the cloud.",
+          "topicCount": 5,
+          "projectCount": 0,
+          "plannedLessons": 5,
+          "items": [
+            {
+              "id": "m11-overview",
+              "kind": "overview",
+              "title": "Module 11: Packaging and deployment",
+              "topic": "Fat jars and layered images, docker and Kubernetes basics and configuration in the cloud.",
+              "published": false
+            },
+            {
+              "id": "m11-fat-jars-and-layered-images",
+              "kind": "lesson",
+              "number": 41,
+              "title": "Fat jars and layered images",
+              "topic": "Packaging and deployment",
+              "published": false
+            },
+            {
+              "id": "m11-docker-and-kubernetes-basics",
+              "kind": "lesson",
+              "number": 42,
+              "title": "Docker and Kubernetes basics",
+              "topic": "Packaging and deployment",
+              "published": false
+            },
+            {
+              "id": "m11-configuration-in-the-cloud",
+              "kind": "lesson",
+              "number": 43,
+              "title": "Configuration in the cloud",
+              "topic": "Packaging and deployment",
+              "published": false
+            },
+            {
+              "id": "m11-zero-downtime-deploys",
+              "kind": "lesson",
+              "number": 44,
+              "title": "Zero-downtime deploys",
+              "topic": "Packaging and deployment",
+              "published": false
+            },
+            {
+              "id": "m11-native-images-idea",
+              "kind": "lesson",
+              "number": 45,
+              "title": "Native images (idea)",
+              "topic": "Packaging and deployment",
+              "published": false
+            },
+            {
+              "id": "m11-review",
+              "kind": "review",
+              "title": "Module 11 review",
+              "topic": "Check what you learned in Module 11",
+              "published": false
+            },
+            {
+              "id": "m11-interview",
+              "kind": "interview",
+              "title": "Module 11 interview questions",
+              "topic": "Interview questions on packaging and deployment",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m12",
+          "number": 12,
+          "title": "Performance",
+          "summary": "Startup time, memory and garbage collection and connection pools.",
+          "topicCount": 5,
+          "projectCount": 0,
+          "plannedLessons": 5,
+          "items": [
+            {
+              "id": "m12-overview",
+              "kind": "overview",
+              "title": "Module 12: Performance",
+              "topic": "Startup time, memory and garbage collection and connection pools.",
+              "published": false
+            },
+            {
+              "id": "m12-startup-time",
+              "kind": "lesson",
+              "number": 46,
+              "title": "Startup time",
+              "topic": "Performance",
+              "published": false
+            },
+            {
+              "id": "m12-memory-and-garbage-collection",
+              "kind": "lesson",
+              "number": 47,
+              "title": "Memory and garbage collection",
+              "topic": "Performance",
+              "published": false
+            },
+            {
+              "id": "m12-connection-pools",
+              "kind": "lesson",
+              "number": 48,
+              "title": "Connection pools",
+              "topic": "Performance",
+              "published": false
+            },
+            {
+              "id": "m12-profiling",
+              "kind": "lesson",
+              "number": 49,
+              "title": "Profiling",
+              "topic": "Performance",
+              "published": false
+            },
+            {
+              "id": "m12-load-testing",
+              "kind": "lesson",
+              "number": 50,
+              "title": "Load testing",
+              "topic": "Performance",
+              "published": false
+            },
+            {
+              "id": "m12-review",
+              "kind": "review",
+              "title": "Module 12 review",
+              "topic": "Check what you learned in Module 12",
+              "published": false
+            },
+            {
+              "id": "m12-interview",
+              "kind": "interview",
+              "title": "Module 12 interview questions",
+              "topic": "Interview questions on performance",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m13",
+          "number": 13,
+          "title": "Application structure",
+          "summary": "Package by feature, hexagonal architecture in Boot and modular monolith.",
+          "topicCount": 5,
+          "projectCount": 0,
+          "plannedLessons": 5,
+          "items": [
+            {
+              "id": "m13-overview",
+              "kind": "overview",
+              "title": "Module 13: Application structure",
+              "topic": "Package by feature, hexagonal architecture in Boot and modular monolith.",
+              "published": false
+            },
+            {
+              "id": "m13-package-by-feature",
+              "kind": "lesson",
+              "number": 51,
+              "title": "Package by feature",
+              "topic": "Application structure",
+              "published": false
+            },
+            {
+              "id": "m13-hexagonal-architecture-in-boot",
+              "kind": "lesson",
+              "number": 52,
+              "title": "Hexagonal architecture in Boot",
+              "topic": "Application structure",
+              "published": false
+            },
+            {
+              "id": "m13-modular-monolith",
+              "kind": "lesson",
+              "number": 53,
+              "title": "Modular monolith",
+              "topic": "Application structure",
+              "published": false
+            },
+            {
+              "id": "m13-shared-libraries-and-starters",
+              "kind": "lesson",
+              "number": 54,
+              "title": "Shared libraries and starters",
+              "topic": "Application structure",
+              "published": false
+            },
+            {
+              "id": "m13-upgrading-boot-versions",
+              "kind": "lesson",
+              "number": 55,
+              "title": "Upgrading Boot versions",
+              "topic": "Application structure",
+              "published": false
+            },
+            {
+              "id": "m13-review",
+              "kind": "review",
+              "title": "Module 13 review",
+              "topic": "Check what you learned in Module 13",
+              "published": false
+            },
+            {
+              "id": "m13-interview",
+              "kind": "interview",
+              "title": "Module 13 interview questions",
+              "topic": "Interview questions on application structure",
+              "published": false
+            }
+          ]
+        },
+        {
+          "id": "m14",
+          "number": 14,
+          "title": "Advanced projects",
+          "summary": "Projects that use what this level taught, small to demanding.",
+          "topicCount": 0,
+          "projectCount": 1,
+          "plannedLessons": 0,
+          "items": [
+            {
+              "id": "m14-overview",
+              "kind": "overview",
+              "title": "Module 14: Advanced projects",
+              "topic": "Projects that use what this level taught, small to demanding.",
+              "published": false
+            },
+            {
+              "id": "m14-capstone-a-production-ready-service-with",
+              "kind": "project",
+              "number": 60,
+              "title": "Capstone: a production-ready service with CI, container image and dashboards",
+              "topic": "a production-ready service with CI, container image and dashboards",
+              "published": false
+            },
+            {
+              "id": "m14-review",
+              "kind": "review",
+              "title": "Module 14 review",
+              "topic": "Check what you learned in Module 14",
+              "published": false
+            },
+            {
+              "id": "m14-interview",
+              "kind": "interview",
+              "title": "Module 14 interview questions",
+              "topic": "Interview questions on advanced projects",
+              "published": false
+            }
+          ],
+          "projects": [
+            "Capstone: a production-ready service with CI, container image and dashboards"
+          ]
+        }
+      ]
+    }
+  ],
+  "capstone": [
+    "a production-ready service with CI, container image and dashboards"
+  ]
+}
