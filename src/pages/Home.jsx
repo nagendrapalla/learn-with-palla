@@ -109,23 +109,29 @@ export default function Home() {
             <h2 id="route-heading">{totals.courses} courses, five stages.</h2>
             <p>Take them in order. Each one builds on the last, and nothing is taught twice. The Courses page has the details of every course.</p>
           </div>
-          <ol className="lp-plain">
+          <ol className="lp-road">
             {stages.map((stage, index) => {
               const start = stages.slice(0, index).reduce((sum, item) => sum + item.steps.length, 0);
               return (
-                <li key={stage.title}>
-                  <span className="lp-step">{index + 1}</span>
-                  <div>
+                <li data-tone={index + 1} key={stage.title}>
+                  <span className="lp-node" aria-hidden="true">{index + 1}</span>
+                  <div className="lp-road-head">
                     <h3>{stage.title}</h3>
-                    <ul>
-                      {stage.steps.map((course, position) => (
-                        <li key={course.slug}><b>{String(start + position + 1).padStart(2, "0")}</b> {course.title}</li>
-                      ))}
-                    </ul>
+                    <span>{stage.steps.length} {stage.steps.length === 1 ? "course" : "courses"}</span>
+                  </div>
+                  <div className="lp-road-cards">
+                    {stage.steps.map((course, position) => (
+                      <div className={`lp-road-card${course.status === "live" ? " is-open" : ""}`} key={course.slug}>
+                        <b>{String(start + position + 1).padStart(2, "0")}</b>
+                        <strong>{course.title}</strong>
+                        <span>{course.status === "live" ? "Open now" : "Coming soon"}</span>
+                      </div>
+                    ))}
                   </div>
                 </li>
               );
             })}
+            <li className="lp-road-end" aria-hidden="true"><span className="lp-node">&#10003;</span><b>Job-ready data analyst</b></li>
           </ol>
           <p className="lp-more">
             <Link className="btn btn-primary btn-lg" to="/courses">See course details <Icon name="arrow" /></Link>

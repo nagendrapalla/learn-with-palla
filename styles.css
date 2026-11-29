@@ -922,11 +922,34 @@ a.tile:hover .tile-status:not(.is-done) { color: var(--accent); }
 /* ---------- Landing page: the route as cards ---------- */
 
 /* ---------- Landing page: the route as plain text ---------- */
-.lp-plain { display: grid; gap: 0; margin: 0; padding: 0; list-style: none; border-top: 1px solid var(--line); }
-.lp-plain > li { display: grid; grid-template-columns: 44px minmax(0, 1fr); gap: 18px; padding: 22px 0; border-bottom: 1px solid var(--line); }
-.lp-plain .lp-step { border-color: var(--amber); background: color-mix(in srgb, var(--amber) 16%, var(--surface)); color: var(--accent); }
-.lp-plain h3 { margin-bottom: 8px; font-size: 1.35rem; }
-.lp-plain ul { display: grid; gap: 4px; margin: 0; padding: 0; list-style: none; color: var(--muted); }
-.lp-plain ul li { font-size: 1.02rem; }
-.lp-plain ul b { margin-right: 8px; color: var(--accent); font: 600 0.8rem var(--font-mono); }
 .lp-more { margin-top: 28px; }
+
+/* ---------- Landing page: the route as a road ---------- */
+.lp-road { --tone: var(--amber); position: relative; margin: 0; padding: 0; list-style: none; }
+.lp-road > li { --tone: var(--amber); position: relative; padding: 0 0 40px 76px; }
+.lp-road > li[data-tone="2"] { --tone: #2F7CF6; }
+.lp-road > li[data-tone="3"] { --tone: #8B5CF6; }
+.lp-road > li[data-tone="4"] { --tone: #14B8A6; }
+.lp-road > li[data-tone="5"] { --tone: #22C55E; }
+.lp-road > li::before { content: ""; position: absolute; left: 22px; top: 48px; bottom: 4px; width: 0; border-left: 3px dashed var(--line-strong); }
+.lp-road > li:last-child::before { display: none; }
+.lp-node { position: absolute; left: 0; top: 0; display: grid; place-items: center; width: 48px; height: 48px; border: 3px solid var(--tone); border-radius: 50%; background: var(--surface); color: var(--tone); font: 800 1.15rem var(--font-display); box-shadow: 0 0 0 6px color-mix(in srgb, var(--tone) 16%, transparent); }
+.lp-road-head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 14px; min-height: 48px; padding-top: 8px; margin-bottom: 14px; }
+.lp-road-head h3 { font-size: 1.5rem; }
+.lp-road-head span { color: var(--muted); font: 500 0.78rem var(--font-mono); letter-spacing: 0.08em; text-transform: uppercase; }
+.lp-road-cards { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 18px; }
+.lp-road-card { position: relative; display: grid; align-content: start; gap: 6px; padding: 16px 18px 18px; border: 1px solid var(--line); border-top: 4px solid var(--tone); border-radius: 14px; background: var(--surface); }
+.lp-road-card:not(:last-child)::after { content: ""; position: absolute; top: 50%; right: -19px; width: 18px; border-top: 3px dashed var(--tone); }
+.lp-road-card b { color: var(--tone); font: 700 0.8rem var(--font-mono); letter-spacing: 0.06em; }
+.lp-road-card strong { font: 700 1.08rem/1.3 var(--font-display); letter-spacing: -0.01em; }
+.lp-road-card span { justify-self: start; margin-top: 4px; padding: 2px 9px; border-radius: 99px; background: color-mix(in srgb, var(--amber) 20%, var(--surface)); color: var(--accent); font: 600 0.66rem var(--font-mono); letter-spacing: 0.06em; text-transform: uppercase; }
+.lp-road-card.is-open span { background: color-mix(in srgb, var(--good) 16%, var(--surface)); color: var(--good); }
+.lp-road-end { padding-bottom: 0 !important; display: flex; align-items: center; min-height: 48px; }
+.lp-road-end::before { display: none !important; }
+.lp-road-end .lp-node { --tone: #22C55E; background: #22C55E; color: #FFFFFF; border-color: #22C55E; }
+.lp-road-end b { font: 700 1.2rem var(--font-display); }
+@media (max-width: 860px) {
+  .lp-road-cards { grid-template-columns: minmax(0, 1fr); gap: 14px; }
+  .lp-road-card:not(:last-child)::after { display: none; }
+  .lp-road > li { padding-left: 64px; }
+}
