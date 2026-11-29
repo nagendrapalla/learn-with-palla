@@ -94,11 +94,6 @@ export default function Home() {
               </Link>
               <Link className="btn btn-outline-light btn-lg" to="/courses">See all courses</Link>
             </div>
-            <ul className="lp-checks">
-              <li><Icon name="check" /> {totals.courses} courses, in the order to learn them</li>
-              <li><Icon name="check" /> Projects on realistic data in every module</li>
-              <li><Icon name="check" /> AI used the way a careful analyst uses it</li>
-            </ul>
           </div>
 
           <aside className="lp-route-card" aria-label="The route at a glance">
