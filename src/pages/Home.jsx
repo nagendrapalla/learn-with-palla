@@ -119,7 +119,7 @@ export default function Home() {
         </div>
       </section>
 
-      <section className="lp-section lp-tools-section" aria-label="Tools and skills">
+      <section className="lp-section lp-tools-section lp-geo lp-geo-dots" aria-label="Tools and skills">
         <div className="container">
           <div className="lp-tools">
             <div>
@@ -150,7 +150,7 @@ export default function Home() {
         </div>
       </section>
 
-      <section className="lp-section lp-white lp-numbers-section" aria-labelledby="numbers-heading">
+      <section className="lp-section lp-white lp-numbers-section lp-geo lp-geo-rings" aria-labelledby="numbers-heading">
         <div className="container">
           <div className="lp-numbers-head">
             <span className="kicker">Our numbers</span>
@@ -175,7 +175,7 @@ export default function Home() {
         </div>
       </section>
 
-      <section className="lp-section lp-soft lp-learn" aria-labelledby="learn-heading">
+      <section className="lp-section lp-soft lp-learn lp-geo lp-geo-stripes" aria-labelledby="learn-heading">
         <div className="container">
           <div className="lp-numbers-head">
             <span className="kicker">How you learn</span>
@@ -210,7 +210,7 @@ export default function Home() {
         </div>
       </section>
 
-      <section className="lp-section" aria-labelledby="build-heading">
+      <section className="lp-section lp-geo lp-geo-squares" aria-labelledby="build-heading">
         <div className="container">
           <div className="lp-head">
             <span className="kicker">What you will build</span>
@@ -228,7 +228,7 @@ export default function Home() {
         </div>
       </section>
 
-      <section className="lp-section lp-soft" aria-labelledby="faq-heading">
+      <section className="lp-section lp-soft lp-geo lp-geo-triangles" aria-labelledby="faq-heading">
         <div className="container lp-split">
           <div className="lp-head">
             <span className="kicker">Questions</span>

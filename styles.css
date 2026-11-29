@@ -1016,3 +1016,47 @@ a.tile:hover .tile-status:not(.is-done) { color: var(--accent); }
 .lp-h-theory { color: var(--navy); }
 .lp-h-practice { color: var(--amber); }
 :root[data-theme="dark"] .lp-h-theory { color: #FFFFFF; }
+
+/* ---------- Geometric backgrounds: one pattern for each section of the landing page ---------- */
+:root { --geo: rgba(1, 18, 41, 0.06); --geo-strong: rgba(1, 18, 41, 0.17); --geo-amber: rgba(248, 161, 8, 0.24); }
+:root[data-theme="dark"] { --geo: rgba(255, 255, 255, 0.06); --geo-strong: rgba(255, 255, 255, 0.16); --geo-amber: rgba(248, 161, 8, 0.22); }
+.lp-geo { position: relative; isolation: isolate; overflow: hidden; }
+.lp-geo::before { content: ""; position: absolute; inset: 0; z-index: -1; pointer-events: none; }
+/* Hero: big rings and a rotated square, over the grid it already has. */
+.lp-hero::after { content: ""; position: absolute; inset: 0; pointer-events: none;
+  background:
+    radial-gradient(circle at 82% 12%, transparent 0 180px, rgba(248, 161, 8, 0.22) 181px 183px, transparent 184px 214px, rgba(248, 161, 8, 0.12) 215px 217px, transparent 218px),
+    radial-gradient(circle at 6% 108%, transparent 0 120px, rgba(59, 130, 246, 0.3) 121px 123px, transparent 124px 160px, rgba(59, 130, 246, 0.16) 161px 163px, transparent 164px); }
+/* Tools and skills: a field of dots. */
+.lp-geo-dots::before { background: radial-gradient(var(--geo-strong) 1.4px, transparent 1.7px) 0 0 / 26px 26px; -webkit-mask-image: linear-gradient(to bottom, #000, transparent 90%); mask-image: linear-gradient(to bottom, #000, transparent 90%); }
+/* Numbers: rings spreading from two opposite corners. */
+.lp-geo-rings::before { background:
+    repeating-radial-gradient(circle at 100% 0, transparent 0 30px, var(--geo-amber) 30px 32px),
+    repeating-radial-gradient(circle at 0 100%, transparent 0 30px, var(--geo) 30px 32px);
+  -webkit-mask-image: radial-gradient(circle at 100% 0, #000 0 240px, transparent 380px), radial-gradient(circle at 0 100%, #000 0 240px, transparent 380px);
+  mask-image: radial-gradient(circle at 100% 0, #000 0 240px, transparent 380px), radial-gradient(circle at 0 100%, #000 0 240px, transparent 380px); }
+/* How you learn: diagonal stripes and a corner triangle. */
+.lp-geo-stripes::before { background:
+    linear-gradient(135deg, var(--geo-amber) 0 50%, transparent 50%) 0 0 / 240px 240px no-repeat,
+    linear-gradient(315deg, var(--geo) 0 50%, transparent 50%) 100% 100% / 320px 320px no-repeat,
+    repeating-linear-gradient(135deg, var(--geo) 0 2px, transparent 2px 22px); }
+/* What you will build: a square grid that fades down the page. */
+.lp-geo-squares::before { background:
+    linear-gradient(var(--geo-strong) 1px, transparent 1px) 0 0 / 48px 48px,
+    linear-gradient(90deg, var(--geo-strong) 1px, transparent 1px) 0 0 / 48px 48px;
+  -webkit-mask-image: linear-gradient(to bottom, #000, transparent 75%); mask-image: linear-gradient(to bottom, #000, transparent 75%); }
+/* Questions: a field of small triangles. */
+.lp-geo-triangles::before { background:
+    linear-gradient(135deg, var(--geo) 25%, transparent 25%) -24px 0 / 48px 48px,
+    linear-gradient(225deg, var(--geo) 25%, transparent 25%) -24px 0 / 48px 48px,
+    linear-gradient(315deg, var(--geo) 25%, transparent 25%) 0 0 / 48px 48px,
+    linear-gradient(45deg, var(--geo) 25%, transparent 25%) 0 0 / 48px 48px;
+  -webkit-mask-image: linear-gradient(to bottom, transparent, #000 60%); mask-image: linear-gradient(to bottom, transparent, #000 60%); }
+
+/* Keep every pattern behind the content, and keep the busier ones quiet. */
+.lp-hero::after { z-index: 0; }
+.lp-hero-grid { z-index: 1; }
+.lp-geo-triangles { --geo: rgba(1, 18, 41, 0.035); }
+:root[data-theme="dark"] .lp-geo-triangles { --geo: rgba(255, 255, 255, 0.035); }
+.lp-geo-squares { --geo-strong: rgba(1, 18, 41, 0.10); }
+:root[data-theme="dark"] .lp-geo-squares { --geo-strong: rgba(255, 255, 255, 0.10); }
