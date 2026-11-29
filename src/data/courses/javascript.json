@@ -3034,7 +3034,7 @@
           "summary": "ES3/ES5 foundations, var-only scope, pre-module patterns, callback async and the jQuery era.",
           "topicCount": 14,
           "projectCount": 0,
-          "plannedLessons": 4,
+          "plannedLessons": 3,
           "items": [
             {
               "id": "m45-overview",
@@ -3093,7 +3093,7 @@
           "summary": "The ES2015 turning point: all major features that redefined how JavaScript is written.",
           "topicCount": 20,
           "projectCount": 0,
-          "plannedLessons": 6,
+          "plannedLessons": 5,
           "items": [
             {
               "id": "m46-overview",
@@ -3168,7 +3168,7 @@
           "summary": "Array.includes, **, async/await, SharedArrayBuffer, object rest/spread and async iteration.",
           "topicCount": 15,
           "projectCount": 0,
-          "plannedLessons": 4,
+          "plannedLessons": 3,
           "items": [
             {
               "id": "m47-overview",
@@ -3227,7 +3227,7 @@
           "summary": "flat/flatMap, fromEntries, optional catch, BigInt, ??, ?., globalThis and dynamic import.",
           "topicCount": 15,
           "projectCount": 0,
-          "plannedLessons": 4,
+          "plannedLessons": 3,
           "items": [
             {
               "id": "m48-overview",
