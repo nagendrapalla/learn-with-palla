@@ -48,7 +48,7 @@ print(average([2, 4, 6]))`, `n=2 total=2
 n=4 total=6
 n=6 total=12
 4.0`, { filename: "print_debug.py", note: "Seeing the values at each step shows at once whether the loop does what you meant." }),
-      p("An assert is a print that stops the program when something is wrong. Put assertions at the places where you are sure of a fact, and a failure points straight to the first place where the fact is false, as Module 17 showed."),
+      p("An assert is a print that stops the program when something is wrong. Put assertions at the places where you are sure of a fact, and a failure points straight to the first place where the fact is false."),
     ),
     part("pdb", "pdb: stopping a program and looking inside", 4,
       p("The built-in function breakpoint() stops the program at that line and opens the Python debugger, pdb. You get a (Pdb) prompt, where you can look at variables and step through the code one line at a time. Here is a session at a breakpoint put inside a loop. The lines that you type follow the (Pdb) prompt."),
@@ -154,7 +154,7 @@ os.environ["PYTHONBREAKPOINT"] = "0"
 x = 2 * 3
 breakpoint()
 print(x)`, "breakpoint() normally stops here. Setting PYTHONBREAKPOINT to 0 turns it off, which is how you leave the calls in while working without being stopped.", { filename: "e4.py" }),
-    ex("build-trace", "build", "Trace what a function does", "Write traced(func) that returns a function which prints a line such as calling add(2, 3) and then returns what func returns. Keep the name with wraps. It is a debugging decorator made from Module 15.",
+    ex("build-trace", "build", "Trace what a function does", "Write traced(func) that returns a function which prints a line such as calling add(2, 3) and then returns what func returns. Keep the name with wraps. Wrap the function so that every call is announced before it runs.",
       `from functools import wraps
 
 def traced(func):

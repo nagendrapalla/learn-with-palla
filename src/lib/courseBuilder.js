@@ -1,6 +1,7 @@
 // Turns a course's catalogue entry (src/data/catalogue.json) and its outline (src/data/courses/<slug>.json)
-// into the course object the site works with. Pure code with no imports, so the app, the prerender step and
+// into the course object the site works with. Pure code, so the app, the prerender step and
 // the catalogue script (scripts/catalogue-index.mjs) all build courses the same way.
+import { makeRenumberer } from "./renumber.js";
 //
 // A course has groups (a week of daily lessons, or a module of a longer course) and each group has items
 // (lessons, and for some courses setup, overview, review, interview and project pages). Addresses follow
@@ -97,21 +98,30 @@ function buildLeveled(meta, data) {
     const projects = items.filter((item) => item.kind === "project").map((item) => item.topic || item.title);
     return { ...module, items, plannedLessons: count("lesson"), projectCount: count("project"), projects };
   };
+  // Numbers follow what is shown: with hidden modules, lessons and projects left out, the rest count 1, 2, 3 in order.
+  const shownModules = shown.flatMap((level) => level.modules.map(visible));
+  const renumber = makeRenumberer(data.levels.flatMap((level) => level.modules), shownModules);
   const modules = shown.flatMap((level) =>
     level.modules.map(visible).map((module) => ({
       id: module.id,
-      name: `Module ${module.number}`,
+      name: `Module ${renumber.moduleNo.get(module.number) ?? module.number}`,
       range: module.projectCount
         ? `${module.projectCount} ${module.projectCount === 1 ? "project" : "projects"}`
         : `${module.plannedLessons} ${module.plannedLessons === 1 ? "lesson" : "lessons"}${(module.items || []).some((item) => item.published) ? "" : " planned"}`,
       title: module.title,
       level: level.short,
-      summary: module.summary,
+      summary: renumber.text(module.summary, module.number),
       topicCount: module.topicCount,
       projectCount: module.projectCount,
       plannedLessons: module.plannedLessons,
-      projects: module.projects || [],
-      items: module.items,
+      projects: (module.projects || []).map((name) => renumber.text(name, module.number)),
+      items: (module.items || []).map((item) => ({
+        ...item,
+        originalNumber: item.number,
+        number: renumber.itemNo.get(item.number) ?? item.number,
+        title: renumber.text(item.title, module.number),
+        topic: renumber.text(item.topic, module.number),
+      })),
     })),
   );
 
@@ -136,6 +146,9 @@ function buildLeveled(meta, data) {
     },
     [{ id: data.start.id, name: "Start", range: "Set up", title: data.start.title, items: data.start.items }, ...modules],
   );
+  // The addresses used by "next lesson" links still use the numbers written in the outline.
+  course.byNumber = new Map(course.lessons.map((item) => [item.originalNumber ?? item.number, item]));
+  course.renumber = renumber;
   course.levelOf = (group) => course.levels.find((level) => level.moduleIds.includes(group.id)) || null;
   return course;
 }

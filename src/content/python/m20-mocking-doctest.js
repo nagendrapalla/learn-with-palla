@@ -9,7 +9,7 @@ export default lesson({
   objectives: ["Replace a dependency with a Mock, and check how it was called", "Make a mock raise errors or return a series of values with side_effect", "Use patch to replace a name for the length of a test", "Write and run doctest examples in a docstring", "Read a coverage report, and say what coverage does and does not tell you"],
   parts: [
     part("mock", "Mock objects", 4,
-      p("A Mock accepts any call and any attribute, returns what you tell it to, and remembers every call. You pass it in place of the real dependency, which is easiest when the function takes its dependency as an argument, as in the composition lesson of Module 12."),
+      p("A Mock accepts any call and any attribute, returns what you tell it to, and remembers every call. You pass it in place of the real dependency, which is easiest when the function takes its dependency as an argument."),
       code(`from unittest.mock import Mock
 
 fetch = Mock(return_value={"temp": 21})
