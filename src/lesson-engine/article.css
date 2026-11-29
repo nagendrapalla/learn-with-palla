@@ -179,3 +179,15 @@
 @media (max-width: 560px) { .art-case { padding: 20px 18px; } }
 .art .art-next .art-prev { margin-top: 10px; color: var(--muted); font: 500 0.9rem var(--font-body); text-decoration: none; }
 .art .art-next .art-prev:hover { color: var(--ink); text-decoration: underline; text-underline-offset: 3px; }
+
+/* Practice popup: one tab per question. */
+.art-dialog.is-practice { width: min(860px, calc(100vw - 32px)); }
+.art-tabs { display: flex; gap: 4px; padding: 10px 22px 0; border-bottom: 1px solid var(--line); overflow-x: auto; scrollbar-width: thin; }
+.art-tab { flex: none; padding: 9px 16px; border: 0; border-bottom: 3px solid transparent; background: none; color: var(--muted); font: 600 0.88rem var(--font-body); cursor: pointer; }
+.art-tab:hover { color: var(--ink); }
+.art-tab[aria-selected="true"] { border-bottom-color: var(--amber); color: var(--ink); }
+.art-tab.is-solved span { color: var(--good, #1f9d62); }
+.art-dialog.is-practice .art-dialog-body { padding-top: 18px; }
+.art-dialog.is-practice .py-ex { margin: 0; border: 0; padding: 0; background: none; box-shadow: none; }
+.art-practice { margin-top: 8px; }
+@media (max-width: 560px) { .art-tabs { padding-inline: 16px; } }
