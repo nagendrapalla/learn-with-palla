@@ -1,8 +1,7 @@
 import { Link } from "react-router-dom";
 import { Icon } from "../components/Icons.jsx";
 import { CourseArt } from "../components/CourseArt.jsx";
-import { ProgressBar } from "../components/Course.jsx";
-import { LIVE_COURSES, PATHS, lessonPath } from "../lib/curriculum.js";
+import { LIVE_COURSES, PATHS } from "../lib/curriculum.js";
 import { useProgress } from "../lib/progress.js";
 import { homeSeo } from "../lib/seo.js";
 import { useSeo } from "../lib/useSeo.js";
@@ -47,9 +46,8 @@ const faqs = [
 function CourseCard({ course }) {
   const live = course.status === "live";
   const progress = useProgress(course.slug);
-  const to = live && progress.started ? progress.resumePath : course.path;
   return (
-    <Link className={`lp-course${live ? " is-open" : ""}`} to={to}>
+    <Link className={`lp-course${live ? " is-open" : ""}`} to={course.path}>
       <span className="lp-course-art" aria-hidden="true"><CourseArt course={course} label={false} /></span>
       <span className="lp-course-body">
         <span className={`lp-tag ${live ? "is-open" : ""}`}>{live ? (progress.started ? `${progress.percent}% done` : "Open now") : "Coming soon"}</span>
@@ -63,8 +61,6 @@ function CourseCard({ course }) {
 
 export default function Home() {
   useSeo(homeSeo());
-  const progress = useProgress();
-  const resume = progress.resume;
   const analyst = PATHS.find((path) => path.id === "data-analyst");
   const route = analyst?.steps || [];
   const stages = analyst?.stages || [];
@@ -132,17 +128,6 @@ export default function Home() {
           </ul>
         </div>
       </section>
-
-      {progress.started && resume ? (
-        <section className="container lp-resume" aria-label="Continue learning">
-          <div>
-            <span className="kicker">Pick up where you left off · {progress.course.title}</span>
-            <strong>{resume.title}</strong>
-          </div>
-          <ProgressBar percent={progress.percent} label={`${progress.done} of ${progress.total} lessons complete`} />
-          <Link className="btn btn-primary" to={lessonPath(resume)}>Resume <Icon name="arrow" /></Link>
-        </section>
-      ) : null}
 
       <section className="lp-section" id="route" aria-labelledby="route-heading">
         <div className="container">

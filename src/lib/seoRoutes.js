@@ -5,7 +5,7 @@
 import { DEFAULT_COURSE, cardKey, lessonPath, newsletterUrl, upcomingCourses } from "./curriculum.js";
 import { COURSES, LIVE_FULL as LIVE_COURSES } from "./allCourses.js";
 import rolesData from "../data/roles.json";
-import { aboutSeo, courseSeo, coursesSeo, homeSeo, lessonSeo, privacySeo, rolesSeo, searchSeo } from "./seo.js";
+import { aboutSeo, courseSeo, coursesSeo, homeSeo, lessonSeo, loginSeo, privacySeo, rolesSeo, searchSeo } from "./seo.js";
 
 const content = import.meta.glob("../content/*/*.js", { eager: true });
 const contentFor = (course, item) => content[`../content/${course.contentDir}/${course.contentFile(item)}.js`]?.default;
@@ -81,6 +81,7 @@ export function duplicateSlugs() {
 export function utilityRoutes() {
   return [
     { path: "/search", seo: searchSeo(), body: `<h1>Search lessons</h1><p>${esc(searchSeo().description)}</p>${nav()}` },
+    { path: "/login", seo: loginSeo(), body: `<h1>Log in</h1>${nav()}` },
     { path: "/privacy", seo: privacySeo(), body: `<h1>Privacy and cookies</h1><p>${esc(privacySeo().description)}</p>${nav()}` },
     ...COURSES.filter((course) => course.status !== "live").flatMap((course) => [courseRoute(course), ...course.pages.map((lesson) => lessonRoute(course, lesson))]),
   ];

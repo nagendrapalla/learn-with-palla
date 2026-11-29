@@ -108,6 +108,7 @@ The domain stays registered at Hostinger (renewals are paid there). Only its DNS
 | Name | Required | Purpose |
 | --- | --- | --- |
 | `VITE_SITE_URL` | Yes, for SEO | The public address with no trailing slash. Used for canonical links, social tags, structured data and `sitemap.xml`. Without it the build still passes and prints `VITE_SITE_URL is not set`. |
+| `VITE_GOOGLE_CLIENT_ID` | No, until you want log-in | A Google OAuth **Web application** client ID. When it is set, lessons need a learner who has logged in with Google, and the curriculum stays open. Without it nothing is locked. In Google Cloud (APIs and Services > Credentials) add the site address as an **Authorised JavaScript origin**. The ID is public by design. This is a gate on the page, not protection for the lesson files, because the site has no server. |
 
 Anything starting with `VITE_` is copied into the public JavaScript, so it is visible to every visitor. **Never put a password, API key or token in a `VITE_` variable.** This site needs no secrets. A `.env` file is ignored by git, and only `.env.example` is committed.
 
@@ -144,9 +145,10 @@ The policy was written for how this site actually works. It has no workers, WebA
 | `style-src` | `'self'`, `fonts.googleapis.com` | Our stylesheet and Google Fonts. |
 | `style-src-attr` | `'unsafe-inline'` | React sets a few `style="..."` attributes (diagram sizes). Inline `<style>` blocks stay forbidden. |
 | `font-src` | `'self'`, `fonts.gstatic.com` | Google Fonts files. |
-| `img-src` | `'self'`, `data:` | Images. |
-| `connect-src` | `'self'` | The site makes no outside requests. |
-| `worker-src`, `frame-src`, `object-src` | `'none'` | Not used. |
+| `img-src` | `'self'`, `data:`, `*.googleusercontent.com` | Images, and the learner's Google profile photo. |
+| `connect-src` | `'self'`, `accounts.google.com/gsi/` | Google's log-in requests. |
+| `frame-src` | `accounts.google.com/gsi/` | Google draws its log-in button in a frame. |
+| `worker-src`, `object-src` | `'none'` | Not used. |
 | `base-uri`, `form-action` | `'self'` | Blocks injected base tags and form hijacking. |
 | `upgrade-insecure-requests` | n/a | Upgrades any `http://` request to `https://`. |
 

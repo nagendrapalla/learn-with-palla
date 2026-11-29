@@ -11,21 +11,22 @@
 //   AWS (for the move)  `npm run hosting:aws` writes the CloudFront pieces. See docs/archive/PLATFORM_PLAN.md, W10.
 // scripts/smoke-test.mjs checks a running host against this file, so any host can be proved to match.
 //
-// The site is static: no workers, WebAssembly, iframes or eval. The only third party is Google Fonts.
+// The site is static: no workers, WebAssembly or eval. The third parties are Google Fonts and Google sign-in
+// (accounts.google.com, which draws its button in a frame and returns the signed-in learner's profile picture).
 // See docs/CLOUDFLARE_DEPLOYMENT.md before changing the policy.
 
 // Content-Security-Policy, one directive per line. A directive with no sources is written by name only.
 const contentSecurityPolicy = {
   "default-src": ["'self'"],
-  "script-src": ["'self'"],
-  "style-src": ["'self'", "https://fonts.googleapis.com"],
+  "script-src": ["'self'", "https://accounts.google.com/gsi/client"],
+  "style-src": ["'self'", "https://fonts.googleapis.com", "https://accounts.google.com/gsi/style"],
   "style-src-attr": ["'unsafe-inline'"],
   "font-src": ["'self'", "https://fonts.gstatic.com"],
-  "img-src": ["'self'", "data:"],
-  "connect-src": ["'self'"],
+  "img-src": ["'self'", "data:", "https://*.googleusercontent.com"],
+  "connect-src": ["'self'", "https://accounts.google.com/gsi/"],
   "manifest-src": ["'self'"],
   "worker-src": ["'none'"],
-  "frame-src": ["'none'"],
+  "frame-src": ["https://accounts.google.com/gsi/"],
   "object-src": ["'none'"],
   "base-uri": ["'self'"],
   "form-action": ["'self'"],

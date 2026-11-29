@@ -23,6 +23,14 @@ export default function Privacy() {
             cannot see them, and clearing the site's data in your browser removes them.
           </p>
 
+          <h2>If you log in with Google</h2>
+          <p>
+            Lessons need you to log in with your Google account. Google tells this site your name, email address and
+            profile photo, and we keep them in your browser's local storage for 30 days, to show who is logged in. They are not
+            sent to any server of ours, and we cannot see them. <b>Log out</b> removes them. Google handles the log-in itself,
+            under its own privacy policy.
+          </p>
+
           <h2>Hosting and other services</h2>
           <ul>
             <li>
@@ -34,7 +42,7 @@ export default function Privacy() {
               This happens on every visit.
             </li>
             <li>
-              There is no analytics and the site sets no cookies. The share buttons are plain links. WhatsApp, LinkedIn, X or Facebook are contacted only if you click one.
+              There is no analytics. Google sets its own cookies when you log in. The share buttons are plain links. WhatsApp, LinkedIn, X or Facebook are contacted only if you click one.
             </li>
           </ul>
 

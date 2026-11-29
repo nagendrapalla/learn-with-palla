@@ -1,7 +1,7 @@
 import { useEffect, useState } from "react";
 import { Link, NavLink, useLocation } from "react-router-dom";
 import { Icon } from "./Icons.jsx";
-import { useProgress } from "../lib/progress.js";
+import { signOut, useAuth } from "../lib/auth.js";
 import { toggleTheme, useTheme } from "../lib/theme.js";
 
 const navigation = [
@@ -37,7 +37,7 @@ export function ThemeToggle() {
 export function Header() {
   const [menuOpen, setMenuOpen] = useState(false);
   const location = useLocation();
-  const progress = useProgress();
+  const { user } = useAuth();
 
   useEffect(() => {
     setMenuOpen(false);
@@ -78,9 +78,15 @@ export function Header() {
               </NavLink>
             ))}
           </nav>
-          <Link className="btn btn-primary header-cta" to={progress.started ? progress.resumePath : "/courses"}>
-            {progress.started ? "Continue learning" : "Start learning"}
-          </Link>
+          {user ? (
+            <div className="user-chip header-cta">
+              {user.picture ? <img src={user.picture} alt="" width="32" height="32" referrerPolicy="no-referrer" /> : <span className="user-initial" aria-hidden="true">{user.name.slice(0, 1)}</span>}
+              <span>{user.name.split(" ")[0]}</span>
+              <button type="button" onClick={signOut}>Log out</button>
+            </div>
+          ) : (
+            <Link className="btn btn-primary header-cta" to="/login">Log in</Link>
+          )}
         </div>
       </div>
     </header>

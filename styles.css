@@ -850,10 +850,6 @@ a.tile:hover .tile-status:not(.is-done) { color: var(--accent); }
 .lp-stats b { font: 800 clamp(1.7rem, 3vw, 2.3rem)/1.1 var(--font-display); color: var(--ink); }
 .lp-stats li:nth-child(1) b { color: var(--accent); }
 .lp-stats span { color: var(--muted); font-size: 0.9rem; }
-.lp-resume { display: flex; align-items: center; gap: 24px; margin-top: 24px; padding: 16px 22px; border: 1px solid color-mix(in srgb, var(--amber) 55%, var(--line)); border-radius: 14px; background: color-mix(in srgb, var(--amber) 9%, var(--surface)); }
-.lp-resume > div { display: grid; flex: 1.2; min-width: 0; }
-.lp-resume .kicker { margin: 0; }
-.lp-resume .progress { flex: 1; min-width: 120px; }
 
 .lp-section { padding-block: clamp(48px, 7vw, 96px); }
 .lp-soft { background: var(--bg-soft); }
@@ -919,8 +915,6 @@ a.tile:hover .tile-status:not(.is-done) { color: var(--accent); }
 @media (max-width: 560px) {
   .lp-actions { flex-direction: column; align-items: stretch; }
   .lp-course { grid-template-columns: 96px minmax(0, 1fr); }
-  .lp-resume { flex-wrap: wrap; gap: 12px; }
-  .lp-resume > div, .lp-resume .progress { flex: 1 1 100%; }
 }
 
 /* ---------- Footer: one ask, one row of links ---------- */
@@ -932,3 +926,19 @@ a.tile:hover .tile-status:not(.is-done) { color: var(--accent); }
 .footer-base nav { display: flex; flex-wrap: wrap; gap: 6px 22px; }
 .footer-base nav a { color: #C5D0E0; font-size: 0.9rem; text-decoration: none; }
 .footer-base nav a:hover { color: var(--amber-soft); }
+
+/* ---------- Log in ---------- */
+.login { padding-block: clamp(40px, 8vw, 110px); }
+.login-inner { display: grid; justify-items: center; gap: 18px; max-width: 640px; text-align: center; }
+.login h1 { font-size: clamp(1.8rem, 3.6vw, 2.6rem); font-weight: 800; letter-spacing: -0.03em; }
+.login-lede { color: var(--muted); font-size: 1.06rem; max-width: 52ch; }
+.login-button { min-height: 44px; display: grid; place-items: center; }
+.login-note { color: var(--muted); font-size: 0.88rem; max-width: 52ch; }
+.form-error { color: var(--bad); font-size: 0.92rem; }
+.user-chip { display: inline-flex; align-items: center; gap: 10px; color: #E3EAF4; font-size: 0.9rem; }
+.user-chip img, .user-initial { width: 32px; height: 32px; border-radius: 50%; object-fit: cover; }
+.user-initial { display: grid; place-items: center; background: var(--amber); color: var(--navy); font-weight: 700; text-transform: uppercase; }
+.user-chip button { padding: 6px 12px; border: 1px solid rgba(255, 255, 255, 0.28); border-radius: 8px; background: none; color: #FFFFFF; font: 600 0.84rem var(--font-body); cursor: pointer; }
+.user-chip button:hover { border-color: var(--amber); color: var(--amber-soft); }
+.link-button { padding: 0; border: 0; background: none; color: inherit; font: inherit; text-align: left; text-decoration: underline; text-underline-offset: 3px; cursor: pointer; }
+.sidebar-legal .link-button:hover { color: #FFFFFF; }

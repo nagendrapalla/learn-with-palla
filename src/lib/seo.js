@@ -216,6 +216,13 @@ export const rolesSeo = () => ({
   jsonLd: [],
 });
 
+export const loginSeo = () => ({
+  title: titled("Log in"),
+  description: "Log in with Google to open the lessons and start practising.",
+  path: "/login",
+  noindex: true,
+});
+
 export const aboutSeo = () => ({
   title: titled("About me"),
   description: "Meet Nagendra Palla, the author of Learn With Palla: free courses for the data analyst role, how they are made, and how to chat on WhatsApp.",
