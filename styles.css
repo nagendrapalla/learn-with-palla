@@ -847,13 +847,6 @@ a.tile:hover .tile-status:not(.is-done) { color: var(--accent); }
 .lp-split .lp-head { margin-bottom: 0; }
 
 /*gone*/
-
-.lp-projects { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 260px), 1fr)); gap: 14px; margin: 0; padding: 0; list-style: none; }
-.lp-projects li { display: grid; align-content: start; gap: 4px; padding: 18px 20px; border: 1px solid var(--line); border-top: 3px solid var(--amber); border-radius: 12px; background: var(--surface); }
-.lp-projects li:nth-child(even) { border-top-color: var(--navy); }
-.lp-projects li > span { color: var(--muted); font: 500 0.72rem var(--font-mono); letter-spacing: 0.08em; }
-.lp-projects b { font: 650 1.02rem/1.3 var(--font-display); }
-.lp-projects small { color: var(--muted); font-size: 0.82rem; }
 .lp-by { margin-top: 10px; }
 .lp-by a { color: var(--ink); font-weight: 600; }
 
@@ -908,7 +901,6 @@ a.tile:hover .tile-status:not(.is-done) { color: var(--accent); }
 .is-practice { background: var(--amber); }
 .is-theory { background: var(--navy); }
 :root[data-theme="dark"] .is-theory { background: #6B7C93; }
-:root[data-theme="dark"] .lp-projects li:nth-child(even) { border-top-color: #6B7C93; }
 
 /* The strip under the numbers: tools and skills, instead of an empty band. */
 .lp-tools { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 20px 40px; padding: 28px 4px 4px; }
@@ -1067,3 +1059,24 @@ a.tile:hover .tile-status:not(.is-done) { color: var(--accent); }
 
 /* A lighter touch behind How you learn only. */
 .lp-geo-diamonds::before { opacity: 0.5; }
+
+/* What you will build: a bento grid of project cards, with the capstone as a wide card at the end. */
+.lp-proj-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 18px; max-width: 1040px; margin: 34px auto 0; padding: 0; list-style: none; }
+.lp-proj { display: grid; align-content: start; gap: 10px; padding: 20px 22px 22px; border: 1px solid var(--line); border-top: 5px solid var(--amber); border-radius: 16px; background: var(--surface); box-shadow: 0 8px 22px rgba(1, 18, 41, 0.07); transition: transform 0.15s, box-shadow 0.15s; }
+.lp-proj:hover { transform: translateY(-3px); box-shadow: 0 14px 30px rgba(1, 18, 41, 0.12); }
+.lp-proj-top { display: flex; align-items: center; justify-content: space-between; gap: 10px; }
+.lp-proj-no { display: grid; place-items: center; min-width: 38px; height: 38px; padding-inline: 8px; border-radius: 10px; background: var(--navy); color: var(--amber); font: 800 0.95rem var(--font-mono); letter-spacing: 0.04em; }
+.lp-proj-kind { display: inline-flex; align-items: center; gap: 6px; color: #B45309; font: 700 0.72rem var(--font-mono); letter-spacing: 0.08em; text-transform: uppercase; }
+.lp-proj-kind svg { width: 16px; height: 16px; }
+.lp-proj b { margin-top: 6px; font: 800 1.22rem/1.25 var(--font-display); letter-spacing: -0.015em; }
+.lp-proj small { align-self: end; margin-top: 4px; color: var(--muted); font-size: 0.86rem; font-weight: 500; }
+.lp-proj.is-capstone { grid-column: span 2; border: 0; background: linear-gradient(135deg, #0E2742, var(--navy)); color: #FFFFFF; box-shadow: 0 16px 36px rgba(1, 18, 41, 0.28), inset 0 0 0 2px var(--amber); }
+.lp-proj.is-capstone .lp-proj-no { background: var(--amber); color: var(--navy); }
+.lp-proj.is-capstone .lp-proj-kind { color: var(--amber); }
+.lp-proj.is-capstone b { font-size: clamp(1.4rem, 2.4vw, 1.8rem); }
+.lp-proj.is-capstone p { max-width: 52ch; color: #C5D0E0; font-size: 1rem; line-height: 1.55; }
+.lp-proj.is-capstone small { color: #A9B7CB; }
+:root[data-theme="dark"] .lp-proj-kind { color: var(--amber); }
+:root[data-theme="dark"] .lp-proj-no { background: var(--amber); color: var(--navy); }
+@media (max-width: 900px) { .lp-proj-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } .lp-proj.is-capstone { grid-column: span 2; } }
+@media (max-width: 600px) { .lp-proj-grid { grid-template-columns: minmax(0, 1fr); } .lp-proj.is-capstone { grid-column: auto; } }

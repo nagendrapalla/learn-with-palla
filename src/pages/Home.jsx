@@ -15,15 +15,15 @@ const lessonSteps = [
 ];
 const lessonMinutes = lessonSteps.reduce((sum, step) => sum + step[1], 0);
 
+// What the learner builds. The last one, the capstone, ties the others together.
 const projects = [
-  ["KPI tree and measurement plan", "Analytics Foundations"],
-  ["Sales performance workbook with a dashboard", "Analytics Foundations"],
-  ["Cohort and retention analysis", "SQL for Data Analysts"],
-  ["A/B test report", "Analytics Foundations"],
-  ["Executive dashboard with row-level security", "Power BI and Storytelling"],
-  ["A churn prediction model and a retention playbook", "Advanced Analytics"],
-  ["A safe text-to-SQL assistant", "AI-Powered Analytics"],
-  ["An end-to-end analytics capstone", "Portfolio and Job Prep"],
+  ["KPI tree and measurement plan", "Analytics Foundations", "Plan", "layers"],
+  ["Sales performance workbook with a dashboard", "Analytics Foundations", "Dashboard", "device"],
+  ["Cohort and retention analysis", "SQL for Data Analysts", "Analysis", "trend"],
+  ["A/B test report", "Analytics Foundations", "Report", "book"],
+  ["Executive dashboard with row-level security", "Power BI and Storytelling", "Dashboard", "device"],
+  ["A churn prediction model and a retention playbook", "Advanced Analytics", "Model", "spark"],
+  ["A safe text-to-SQL assistant", "AI-Powered Analytics", "AI tool", "link"],
 ];
 
 // Shown as a strip under the numbers, in place of an empty band. Tools carry their own logo in the logo's own colours.
@@ -212,18 +212,31 @@ export default function Home() {
 
       <section className="lp-section lp-geo lp-geo-squares" aria-labelledby="build-heading">
         <div className="container">
-          <div className="lp-head">
+          <div className="lp-numbers-head">
             <span className="kicker">What you will build</span>
-            <h2 id="build-heading">Work you can <em>show an employer.</em></h2>
+            <h2 id="build-heading">Eight projects. <em>One portfolio that speaks for you.</em></h2>
+            <p>Every module ends in a project on realistic data. Seven stand on their own, and the capstone ties them together.</p>
           </div>
-          <ul className="lp-projects">
-            {projects.map(([name, course], index) => (
-              <li key={name}>
-                <span>{String(index + 1).padStart(2, "0")}</span>
+          <ul className="lp-proj-grid">
+            {projects.map(([name, course, kind, icon], index) => (
+              <li className="lp-proj" key={name}>
+                <span className="lp-proj-top">
+                  <span className="lp-proj-no">{String(index + 1).padStart(2, "0")}</span>
+                  <span className="lp-proj-kind"><Icon name={icon} /> {kind}</span>
+                </span>
                 <b>{name}</b>
                 <small>{course}</small>
               </li>
             ))}
+            <li className="lp-proj is-capstone">
+              <span className="lp-proj-top">
+                <span className="lp-proj-no">08</span>
+                <span className="lp-proj-kind"><Icon name="check" /> Capstone</span>
+              </span>
+              <b>An end-to-end analytics capstone</b>
+              <p>A business question, cleaned data, SQL, an analysis, a dashboard, validated AI use and a recommendation, from start to finish.</p>
+              <small>Portfolio and Job Prep</small>
+            </li>
           </ul>
         </div>
       </section>
