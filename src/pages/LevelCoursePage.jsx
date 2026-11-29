@@ -17,11 +17,11 @@ const makeHow = (course) => [
   ["check", "Check and build", "Each module ends with a quiz, a mini project and interview questions."],
 ];
 
-const makeFaq = (course) => [
+const makeFaq = (course, allOpen) => [
   { q: "Do I need to know programming already?", a: `No. The setup page starts from installing ${course.shortTitle || course.title}, and Module 1 assumes nothing. If you already program in another language, you can move through the early modules quickly.` },
   { q: "What do I need?", a: `A computer running Windows, macOS or Linux, an internet connection for the install, and a text editor. ${course.shortTitle || course.title} and every tool the course uses are free.` },
   ...(course.runtimeCopy?.versionQuestion ? [{ q: course.runtimeCopy.versionQuestion, a: course.runtimeCopy.versionAnswer }] : []),
-  { q: "Why are some modules not open yet?", a: "Each lesson is written, and every example in it is run and verified, before it is published. So modules open in order, a level at a time." },
+  ...(!allOpen ? [{ q: "Why are some modules not open yet?", a: "Each lesson is written, and every example in it is run and verified, before it is published. So modules open in order, a level at a time." }] : []),
   { q: "Is it free? Do I need an account?", a: "It is free and there is no account. Your progress and your ticked exercises are saved in your own browser." },
 ];
 
@@ -120,15 +120,18 @@ export default function LevelCoursePage({ course }) {
   const startPath = continuing ? progress.resumePath : firstPage ? lessonPath(firstPage) : setup ? lessonPath(setup) : `${course.path}#curriculum-heading`;
   const startLabel = continuing ? "Continue learning" : firstPage ? "Start Module 1" : setup ? (course.setupCta || "Start setup") : "See the curriculum";
   const openModules = levels.reduce((total, level) => total + level.openModules, 0);
+  const allOpen = openModules === course.groups.length - 1;
   const how = makeHow(course);
-  const faq = makeFaq(course);
+  const faq = makeFaq(course, allOpen);
   const openLevelNames = levels.filter((level) => level.openModules === level.modules.length).map((level) => level.short);
   const joinNames = (names) => (names.length > 1 ? `${names.slice(0, -1).join(", ")} and ${names[names.length - 1]}` : names[0]);
-  const readyLine = !openLevelNames.length
-    ? "Ready? Module 1 takes about an afternoon."
-    : openLevelNames.length === levels.length
-      ? "Ready? Every level is open, and Module 1 takes about an afternoon."
-      : `Ready? The ${joinNames(openLevelNames)} ${openLevelNames.length > 1 ? "levels are" : "level is"} open, and Module 1 takes about an afternoon.`;
+  const readyLine = course.runtimeCopy?.readyNote || (
+    !openLevelNames.length
+      ? "Ready? Module 1 takes about an afternoon."
+      : openLevelNames.length === levels.length
+        ? "Ready? Every level is open, and Module 1 takes about an afternoon."
+        : `Ready? The ${joinNames(openLevelNames)} ${openLevelNames.length > 1 ? "levels are" : "level is"} open, and Module 1 takes about an afternoon.`
+  );
 
   return (
     <main className="lvl">
@@ -187,9 +190,9 @@ export default function LevelCoursePage({ course }) {
                 <small>{progress.done} of {progress.total} open lessons complete</small>
               </div>
             ) : null}
-            <p className="lvl-note">{hasOpenContent ? "More modules open one at a time, in order." : "Modules open one at a time, starting with setup and Module 1."}</p>
+            <p className="lvl-note">{allOpen ? "Every module is open—start from setup or pick any module below." : hasOpenContent ? "More modules open one at a time, in order." : "Modules open one at a time, starting with setup and Module 1."}</p>
             <a className="text-link" href={newsletterUrl} target="_blank" rel="noopener noreferrer">
-              Hear when the next one opens <Icon name="external" />
+              {allOpen ? "Follow for new courses" : "Hear when the next one opens"} <Icon name="external" />
             </a>
           </aside>
         </div>
@@ -221,7 +224,7 @@ export default function LevelCoursePage({ course }) {
           <div className="band-head">
             <div>
               <span className="kicker">Your path</span>
-              <h2 id="path-heading">Three levels, from first program to internals</h2>
+              <h2 id="path-heading">{({ 2: "Two", 3: "Three", 4: "Four", 5: "Five" }[levels.length] || levels.length)} {levels.length === 1 ? "level" : "levels"}, from first program to internals</h2>
             </div>
           </div>
           <ol className="lvl-path">

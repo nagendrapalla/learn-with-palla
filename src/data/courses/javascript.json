@@ -833,6 +833,16 @@
           "topicCount": 0,
           "projectCount": 8,
           "plannedLessons": 8,
+          "projects": [
+            "Interactive tip calculator",
+            "Number guessing game with score tracking",
+            "Student grade book",
+            "Contact manager",
+            "To-do list with priorities",
+            "Expense tracker with category summary",
+            "Text-based word-count analyzer",
+            "Rock-paper-scissors with statistics"
+          ],
           "items": [
             {
               "id": "m13-overview",
@@ -1964,6 +1974,16 @@
           "topicCount": 0,
           "projectCount": 8,
           "plannedLessons": 8,
+          "projects": [
+            "DOM to-do app with localStorage persistence",
+            "Weather dashboard with Fetch and DOM",
+            "Infinite scroll image gallery",
+            "Debounced live-search UI",
+            "Drag-and-drop task board",
+            "Custom Promise-based async queue",
+            "Modular event-emitter library",
+            "ES module utility library with unit tests"
+          ],
           "items": [
             {
               "id": "m30-overview",
@@ -2920,6 +2940,18 @@
           "topicCount": 0,
           "projectCount": 10,
           "plannedLessons": 10,
+          "projects": [
+            "Reactive state management library (Proxy)",
+            "Custom Promise/A+ implementation",
+            "Virtual DOM diffing engine",
+            "Observable stream library with async generators",
+            "In-memory key-value store with TTL",
+            "Browser-based Markdown renderer",
+            "Web Worker image processing pipeline",
+            "Plugin-extensible event system",
+            "Secure password manager UI (SubtleCrypto)",
+            "Lazy-loaded module registry"
+          ],
           "items": [
             {
               "id": "m44-overview",
@@ -3510,17 +3542,14 @@
       ]
     }
   ],
-  "capstone": {
-    "title": "JavaScript Capstone Projects",
-    "projects": [
-      "Interactive DOM calculator",
-      "Modular contact manager (ES modules)",
-      "Async weather dashboard (Fetch)",
-      "Custom Promise/A+ implementation",
-      "Reactive state library (Proxy)",
-      "In-memory key-value store with TTL",
-      "Web Worker image pipeline",
-      "Secure password manager UI (SubtleCrypto)"
-    ]
-  }
+  "capstone": [
+    "Interactive DOM calculator",
+    "Modular contact manager (ES modules)",
+    "Async weather dashboard (Fetch)",
+    "Custom Promise/A+ implementation",
+    "Reactive state library (Proxy)",
+    "In-memory key-value store with TTL",
+    "Web Worker image pipeline",
+    "Secure password manager UI (SubtleCrypto)"
+  ]
 }
