@@ -241,11 +241,77 @@ export function copyableText(code, language = "python") {
   return code;
 }
 
+const JS_KEYWORDS = new Set([
+  "await", "break", "case", "catch", "class", "const", "continue", "debugger", "default", "delete",
+  "do", "else", "export", "extends", "false", "finally", "for", "function", "if", "import", "in",
+  "instanceof", "let", "new", "null", "of", "return", "static", "super", "switch", "this", "throw",
+  "true", "try", "typeof", "undefined", "using", "var", "void", "while", "with", "yield", "async",
+]);
+
+const JS_BUILTINS = new Set([
+  "Array", "ArrayBuffer", "Atomics", "BigInt", "Boolean", "console", "DataView", "Date", "Error",
+  "EvalError", "FinalizationRegistry", "Float64Array", "Function", "globalThis", "Int8Array", "Intl",
+  "Iterator", "JSON", "Map", "Math", "Number", "Object", "Promise", "Proxy", "RangeError",
+  "ReferenceError", "Reflect", "RegExp", "Set", "SharedArrayBuffer", "String", "Symbol",
+  "SyntaxError", "TypeError", "URIError", "WeakMap", "WeakRef", "WeakSet", "window", "document",
+  "fetch", "AbortController", "AbortSignal", "setTimeout", "clearTimeout", "setInterval",
+  "queueMicrotask", "structuredClone", "parseInt", "parseFloat", "isNaN", "isFinite",
+]);
+
+const JS_RULES = [
+  ["comment", /\/\/[^\n]*/y],
+  ["comment", /\/\*[\s\S]*?(?:\*\/|$)/y],
+  ["string", /`(?:\\.|[^`\\])*`/y],
+  ["string", /"(?:\\.|[^"\\\n])*(?:"|$)/y],
+  ["string", /'(?:\\.|[^'\\\n])*(?:'|$)/y],
+  ["number", /0[xX][0-9a-fA-F_]+n?|0[bB][01_]+n?|0[oO][0-7_]+n?|(?:\d[\d_]*\.?[\d_]*|\.\d[\d_]*)(?:[eE][+-]?\d+)?n?/y],
+  ["decorator", /@[A-Za-z_][\w.]*/y],
+  ["word", /#?[A-Za-z_$][\w$]*/y],
+  ["op", /[-+*/%=<>!&|^~?:.,;()[\]{}]+/y],
+  ["space", /\s+/y],
+];
+
+function jsTokens(code) {
+  const tokens = [];
+  let i = 0;
+  let previousWord = "";
+  while (i < code.length) {
+    let matched = false;
+    for (const [type, rule] of JS_RULES) {
+      rule.lastIndex = i;
+      const m = rule.exec(code);
+      if (!m) continue;
+      let kind = type;
+      const text = m[0];
+      if (type === "word") {
+        if (JS_KEYWORDS.has(text)) kind = "keyword";
+        else if (previousWord === "class" || previousWord === "extends") kind = "class";
+        else if (JS_BUILTINS.has(text)) kind = "builtin";
+        else if (code[i + text.length] === "(") kind = "function";
+        else kind = "plain";
+        previousWord = text;
+      } else if (type !== "space") {
+        previousWord = "";
+      }
+      tokens.push({ type: kind, text });
+      i += text.length;
+      matched = true;
+      break;
+    }
+    if (!matched) {
+      tokens.push({ type: "plain", text: code[i] });
+      i += 1;
+    }
+  }
+  return tokens;
+}
+
 export function highlight(code, language = "python") {
   if (language === "python") return pythonTokens(code);
   if (language === "repl") return replTokens(code);
   if (language === "java") return javaTokens(code);
   if (language === "jshell") return jshellTokens(code);
+  if (language === "javascript" || language === "js") return jsTokens(code);
   if (language === "bash" || language === "shell" || language === "powershell" || language === "cmd") return bashTokens(code);
   return [{ type: "plain", text: code }];
 }

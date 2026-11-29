@@ -1,0 +1,147 @@
+// JavaScript course, Module 1, Lesson 2: Node.js and the browser environment.
+import { lesson, p, h3, ul, t, note, table, code, html, sh, ex } from "./_kit.js";
+
+export default lesson({
+  id: "m01-node-and-browser",
+  n: 2,
+  module: 1,
+  title: "Node.js and the browser environment",
+  subtitle: "Installing Node.js, running scripts, globalThis, module vs classic scripts",
+  intro:
+    "JavaScript runs inside web browsers and on your machine via Node.js. Both share the same ECMAScript core, yet each exposes different host APIs and script loading rules. This lesson shows you how both environments work and introduces `globalThis`.",
+  objectives: [
+    "Explain how browsers load scripts with `<script>`, `defer` and `type=\"module\"`",
+    "Run JavaScript scripts from the terminal with `node`",
+    "Use `globalThis` to reference the global object portably across environments",
+    "Contrast classic scripts and ES module scripts",
+  ],
+  parts: [
+    {
+      id: "browser-scripts",
+      short: "In the browser",
+      title: "How browsers load JavaScript",
+      minutes: 3,
+      blocks: [
+        p("In an HTML document, JavaScript is loaded with a `<script>` element. How you load it changes when it downloads and runs:"),
+        html('<script src="app.js" defer></script>\n<script type="module" src="main.mjs"></script>'),
+        ul(
+          t("Inline or blocking `<script>`", "Stops HTML parsing immediately while the script downloads and executes."),
+          t("`<script defer>`", "Downloads in parallel with HTML parsing and runs in order once the document is parsed."),
+          t("`<script type=\"module\">`", "Deferred by default, runs in strict mode automatically, and supports `import`/`export`."),
+        ),
+        note("Prefer type=\"module\"", "Modern browser code uses `<script type=\"module\">` because it avoids polluting the global scope and enables ES modules natively."),
+      ],
+    },
+    {
+      id: "node-scripts",
+      short: "In Node.js",
+      title: "Running scripts with Node.js",
+      minutes: 2,
+      blocks: [
+        p("Node.js embeds V8 outside the browser so you can run `.mjs` files from a terminal without HTML:"),
+        sh("node app.mjs", "Runs app.mjs in Node.js."),
+        p("Inside Node.js you have access to `process` (command-line arguments, environment variables, Node version) and built-in modules like `node:os` or `node:fs`—none of which exist in a browser."),
+        code('console.log("Node major:", process.versions.node.split(".")[0]);\nconsole.log("Platform:", process.platform);', undefined, { run: true, filename: "env-check.mjs", note: "Output varies by OS and Node version." }),
+      ],
+    },
+    {
+      id: "globalthis",
+      short: "globalThis",
+      title: "The portable global object: globalThis",
+      minutes: 2,
+      blocks: [
+        p("Historically, browsers called the global object `window`, Web Workers called it `self`, and Node.js called it `global`. ES2020 standardized **`globalThis`** so portable code can inspect the global object anywhere:"),
+        code('console.log(typeof globalThis);\nconsole.log(globalThis.Math === Math);\nconsole.log(globalThis.console === console);', "object\ntrue\ntrue", { since: "2020", filename: "global-this.mjs" }),
+        table(
+          ["Feature", "Browser", "Node.js"],
+          ["Core ECMAScript (Array, Map, Promise)", "Yes", "Yes"],
+          ["DOM (`document`, `window`)", "Yes", "No"],
+          ["Filesystem & OS (`node:fs`, `process`)", "No", "Yes"],
+          ["`globalThis`", "Yes (`=== window`)", "Yes (`=== global`)"],
+        ),
+      ],
+    },
+  ],
+  mistakes: [
+    t("Forgetting `.mjs` or `\"type\": \"module\"` in Node.js", "Without `.mjs` (or `\"type\": \"module\"` in `package.json`), Node treats `.js` files as legacy CommonJS rather than ES modules."),
+    t("Putting `<script>` in `<head>` without `defer` or `type=\"module\"`", "The script runs before the `<body>` elements exist, so `document.querySelector` returns `null`."),
+  ],
+  exercises: [
+    ex(
+      "predict-globalthis", "predict", "Portable built-ins",
+      "Decide what this prints before running it.",
+      'console.log(typeof globalThis.JSON);\nconsole.log(globalThis.Number.isInteger(42));',
+      "object\ntrue",
+      ["`JSON` and `Number` live on `globalThis` in every JavaScript runtime."],
+      'console.log(typeof globalThis.JSON);\nconsole.log(globalThis.Number.isInteger(42));',
+      "Built-in globals like `JSON` and `Number` are properties of `globalThis`.",
+    ),
+    ex(
+      "predict-module-scope", "predict", "Module top-level variables",
+      "In an ES module (`.mjs`), does a top-level `const` attach itself to `globalThis`?",
+      'const secret = 123;\nconsole.log("secret" in globalThis);',
+      "false",
+      ["Module scope is isolated from the global object."],
+      'const secret = 123;\nconsole.log("secret" in globalThis);',
+      "Unlike `var` in classic browser scripts, top-level bindings in ES modules stay private to the module.",
+    ),
+    ex(
+      "fix-has-global", "fix", "Check for a browser global safely",
+      "This script crashes in Node.js because `window` is not declared. Fix it using `typeof` so it safely prints `no window` in Node.js.",
+      'console.log(window ? "browser" : "no window");',
+      "no window",
+      ["`typeof undeclaredVar` returns `\"undefined\"` without throwing a `ReferenceError`."],
+      'console.log(typeof window !== "undefined" ? "browser" : "no window");',
+      "`typeof` is the safe way to test whether an environment-specific global exists.",
+      { verify: false, reason: "Starter code throws ReferenceError in Node.js on purpose." },
+    ),
+    ex(
+      "complete-env", "complete", "Detect the runtime",
+      "Replace `___` so `hasProcess` is `true` in Node.js and `false` in a browser.",
+      'const hasProcess = typeof ___ !== "undefined";\nconsole.log(hasProcess);',
+      "true",
+      ["Check for `process` using `typeof process`."],
+      'const hasProcess = typeof process !== "undefined";\nconsole.log(hasProcess);',
+      "Node.js defines `process` globally; browsers do not.",
+      { verify: false, reason: "Placeholder ___ is not defined on purpose." },
+    ),
+    ex(
+      "build-runtime-label", "build", "Runtime label helper",
+      "Write `runtimeName()` that returns `\"node\"` when `typeof process !== \"undefined\"` and `\"browser\"` otherwise.",
+      'function runtimeName() {\n  return "";\n}\n\nconsole.log(runtimeName());',
+      "node",
+      ["Use a ternary: `typeof process !== \"undefined\" ? \"node\" : \"browser\"`."],
+      'function runtimeName() {\n  return typeof process !== "undefined" ? "node" : "browser";\n}\n\nconsole.log(runtimeName());',
+      "Feature-checking `typeof process` lets code adapt cleanly between Node.js and browsers.",
+      {
+        starter: 'export function runtimeName() {\n  return "";\n}',
+        packCode: 'export function runtimeName() {\n  return typeof process !== "undefined" ? "node" : "browser";\n}',
+        tests: 'assert.equal(ex.runtimeName(), "node");',
+      },
+    ),
+    ex(
+      "challenge-global-check", "challenge", "Check built-in availability",
+      "Write `hasBuiltin(name)` that returns `true` if `name` is a property on `globalThis`, and `false` otherwise.",
+      'function hasBuiltin(name) {\n  return false;\n}\n\nconsole.log(hasBuiltin("Math"), hasBuiltin("madeUpGlobal"));',
+      "true false",
+      ["Use `Object.hasOwn(globalThis, name)` or `name in globalThis`."],
+      'function hasBuiltin(name) {\n  return Object.hasOwn(globalThis, name);\n}\n\nconsole.log(hasBuiltin("Math"), hasBuiltin("madeUpGlobal"));',
+      "`Object.hasOwn(globalThis, name)` checks whether a global property is defined on `globalThis`.",
+      {
+        starter: 'export function hasBuiltin(name) {\n  return false;\n}',
+        packCode: 'export function hasBuiltin(name) {\n  return Object.hasOwn(globalThis, name);\n}',
+        tests: 'assert.equal(ex.hasBuiltin("Math"), true);\nassert.equal(ex.hasBuiltin("madeUpGlobal"), false);',
+      },
+    ),
+  ],
+  takeaways: [
+    "Browsers use `<script type=\"module\">` for deferred, strict-mode ES modules; Node.js uses `.mjs` files.",
+    "`globalThis` provides a single, standard reference to the global object across browsers, Workers and Node.js.",
+    "Module top-level variables stay scoped to the module and do not leak onto `globalThis`.",
+  ],
+  next: { id: "m01-devtools-and-strict", connection: "Next, learn how DevTools, strict mode, and semicolons (ASI) shape how you write and debug code." },
+  references: [
+    { title: "MDN: globalThis", author: "MDN Web Docs", url: "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/globalThis", note: "Portable global object across environments." },
+    { title: "MDN: JavaScript modules", author: "MDN Web Docs", url: "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Modules", note: "ES modules in browsers and `<script type=\"module\">`." },
+  ],
+});

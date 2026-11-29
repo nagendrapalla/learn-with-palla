@@ -1,0 +1,136 @@
+// JavaScript course, Module 3, Lesson 11: Primitive types: undefined, null, boolean and symbol.
+import { lesson, p, ul, t, table, warn, code, ex } from "./_kit.js";
+
+export default lesson({
+  id: "m03-primitives",
+  n: 11,
+  module: 3,
+  title: "Primitive types: undefined, null, boolean and symbol",
+  subtitle: "typeof, null vs undefined, truthy/falsy, Symbol basics",
+  intro:
+    "JavaScript has seven primitive types: `undefined`, `null`, `boolean`, `number`, `bigint`, `string`, and `symbol`. Every primitive value is immutable and compared by value.",
+  objectives: [
+    "Name all seven JavaScript primitive types",
+    "Explain the difference between `undefined` (missing/uninitialized) and `null` (intentional emptiness)",
+    "Recall the famous `typeof null === \"object\"` quirk and the seven falsy values",
+    "Create unique identifiers with `Symbol()`",
+  ],
+  parts: [
+    {
+      id: "seven-primitives",
+      short: "Seven primitives",
+      title: "The seven primitive types and typeof",
+      minutes: 3,
+      blocks: [
+        p("Everything in JavaScript is either one of the **seven primitives** or an **object** (including arrays and functions):"),
+        table(
+          ["Type", "Example", "`typeof` result"],
+          ["`undefined`", "`undefined`", "`\"undefined\"`"],
+          ["`null`", "`null`", "`\"object\"` (historical bug!)"],
+          ["`boolean`", "`true`, `false`", "`\"boolean\"`"],
+          ["`number`", "`42`, `3.14`, `NaN`", "`\"number\"`"],
+          ["`bigint`", "`9007199254740993n`", "`\"bigint\"`"],
+          ["`string`", "`\"hello\"`", "`\"string\"`"],
+          ["`symbol`", "`Symbol(\"id\")`", "`\"symbol\"`"],
+        ),
+        code('console.log(typeof undefined, typeof null);\nconsole.log(typeof true, typeof Symbol("k"));', "undefined object\nboolean symbol", { filename: "typeof-quirks.mjs" }),
+        warn("typeof null === \"object\"", "This is a famous 1995 bug kept for backward compatibility. Always check `value === null` explicitly rather than relying on `typeof`."),
+      ],
+    },
+    {
+      id: "null-undefined-falsy",
+      short: "null, undefined & falsy",
+      title: "null vs undefined and truthy/falsy values",
+      minutes: 3,
+      blocks: [
+        p("Both `undefined` and `null` represent the absence of a value, with different conventions: **`undefined`** means a variable was declared without a value or a property/parameter is missing; **`null`** is an intentional \"no object / empty\" value assigned by the programmer."),
+        p("In boolean contexts (`if`, `while`, `!`), JavaScript coerces any value to `true` or `false`. Only **seven values are falsy** (plus `document.all` in browsers)—everything else is truthy:"),
+        ul(
+          t("Falsy values", "`false`, `0`, `-0`, `0n`, `\"\"` (empty string), `null`, `undefined`, and `NaN`."),
+          t("Truthy surprises", "`\"0\"`, `\"false\"`, `[]` (empty array), and `{}` (empty object) are all **truthy**!"),
+        ),
+        code('console.log(Boolean(""), Boolean("0"));\nconsole.log(Boolean([]), Boolean({}));\nconst s1 = Symbol("id");\nconst s2 = Symbol("id");\nconsole.log(s1 === s2);', "false true\ntrue true\nfalse", { filename: "falsy-and-symbol.mjs" }),
+      ],
+    },
+  ],
+  mistakes: [
+    t("Testing `typeof x === \"object\"` without checking `x !== null`", "Because `typeof null === \"object\"`, `null` passes that check unless you guard `x !== null`."),
+    t("Assuming `if (arr)` checks if an array is non-empty", "`[]` is truthy; check `arr.length > 0` instead."),
+  ],
+  exercises: [
+    ex(
+      "predict-typeof", "predict", "typeof quirks",
+      "Decide what this script prints before running it.",
+      'console.log(typeof null);\nconsole.log(typeof NaN);\nconsole.log(typeof (() => {}));',
+      "object\nnumber\nfunction",
+      ["`null` reports `object`, `NaN` is a `number`, and functions report `function`."],
+      'console.log(typeof null);\nconsole.log(typeof NaN);\nconsole.log(typeof (() => {}));',
+      "`typeof` has two famous special cases: `null` returns `\"object\"`, and callable objects return `\"function\"`.",
+    ),
+    ex(
+      "predict-truthy", "predict", "Truthy vs falsy",
+      "Which of these are truthy?",
+      'console.log(Boolean(0), Boolean("0"), Boolean(null), Boolean([]));',
+      "false true false true",
+      ["`\"0\"` is a non-empty string (truthy), and `[]` is an object (truthy)."],
+      'console.log(Boolean(0), Boolean("0"), Boolean(null), Boolean([]));',
+      "Only empty string `\"\"`, `0`/`-0`/`0n`, `NaN`, `null`, `undefined`, and `false` are falsy.",
+    ),
+    ex(
+      "fix-null-check", "fix", "Fix the object check",
+      "`isPlainObject(null)` currently returns `true` because `typeof null === \"object\"`. Fix it so it returns `false` for `null` and arrays.",
+      'function isPlainObject(v) {\n  return typeof v === "object";\n}\nconsole.log(isPlainObject(null), isPlainObject({ a: 1 }));',
+      "false true",
+      ["Check `v !== null && typeof v === \"object\" && !Array.isArray(v)`."],
+      'function isPlainObject(v) {\n  return v !== null && typeof v === "object" && !Array.isArray(v);\n}\nconsole.log(isPlainObject(null), isPlainObject({ a: 1 }));',
+      "Guarding `v !== null` and `!Array.isArray(v)` prevents `null` and arrays from slipping through.",
+    ),
+    ex(
+      "complete-symbol", "complete", "Unique Symbol keys",
+      "Replace `___` so `s1 === s2` is `false` even with the same description.",
+      'const s1 = ___("token");\nconst s2 = ___("token");\nconsole.log(s1 === s2);',
+      "false",
+      ["Call `Symbol(\"token\")`."],
+      'const s1 = Symbol("token");\nconst s2 = Symbol("token");\nconsole.log(s1 === s2);',
+      "Every `Symbol()` call creates a guaranteed unique primitive value.",
+      { verify: false, reason: "Placeholder ___ is not defined on purpose." },
+    ),
+    ex(
+      "build-is-nullish", "build", "Check null or undefined",
+      "Write `isNullish(value)` that returns `true` if `value` is `null` or `undefined`, and `false` for everything else (including `0` and `\"\"`).",
+      'function isNullish(value) {\n  return false;\n}\n\nconsole.log(isNullish(null), isNullish(undefined), isNullish(0), isNullish(""));',
+      "true true false false",
+      ["Use `value === null || value === undefined` (or `value == null`)."],
+      'function isNullish(value) {\n  return value === null || value === undefined;\n}\n\nconsole.log(isNullish(null), isNullish(undefined), isNullish(0), isNullish(""));',
+      "Checking `=== null || === undefined` avoids accidentally treating `0`, `false`, or `\"\"` as missing.",
+      {
+        starter: 'export function isNullish(value) {\n  return false;\n}',
+        packCode: 'export function isNullish(value) {\n  return value === null || value === undefined;\n}',
+        tests: 'assert.equal(ex.isNullish(null), true);\nassert.equal(ex.isNullish(undefined), true);\nassert.equal(ex.isNullish(0), false);\nassert.equal(ex.isNullish(""), false);',
+      },
+    ),
+    ex(
+      "challenge-type-label", "challenge", "Accurate type label",
+      "Write `typeOfValue(v)` that returns `\"null\"` for `null`, `\"array\"` for arrays, and `typeof v` otherwise.",
+      'function typeOfValue(v) {\n  return "";\n}\n\nconsole.log(typeOfValue(null), typeOfValue([1, 2]), typeOfValue(42));',
+      "null array number",
+      ["Check `if (v === null) return \"null\";`, `if (Array.isArray(v)) return \"array\";`, then `return typeof v;`."],
+      'function typeOfValue(v) {\n  if (v === null) return "null";\n  if (Array.isArray(v)) return "array";\n  return typeof v;\n}\n\nconsole.log(typeOfValue(null), typeOfValue([1, 2]), typeOfValue(42));',
+      "This three-line helper fixes `typeof`'s two biggest surprises (`null` and arrays).",
+      {
+        starter: 'export function typeOfValue(v) {\n  return "";\n}',
+        packCode: 'export function typeOfValue(v) {\n  if (v === null) return "null";\n  if (Array.isArray(v)) return "array";\n  return typeof v;\n}',
+        tests: 'assert.equal(ex.typeOfValue(null), "null");\nassert.equal(ex.typeOfValue([]), "array");\nassert.equal(ex.typeOfValue({}), "object");\nassert.equal(ex.typeOfValue("hi"), "string");',
+      },
+    ),
+  ],
+  takeaways: [
+    "JavaScript has 7 primitives: `undefined`, `null`, `boolean`, `number`, `bigint`, `string`, `symbol`.",
+    "`typeof null` is `\"object\"`; always check `v === null` explicitly.",
+    "Only `false`, `0`, `-0`, `0n`, `\"\"`, `null`, `undefined`, and `NaN` are falsy.",
+  ],
+  next: { id: "m03-numbers-and-strings", connection: "Next, dive deeper into IEEE 754 numbers, BigInt, and string literals." },
+  references: [
+    { title: "MDN: JavaScript data types and data structures", author: "MDN Web Docs", url: "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Data_structures", note: "All seven primitives and object types." },
+  ],
+});
