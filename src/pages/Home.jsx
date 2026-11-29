@@ -25,7 +25,9 @@ const projects = [
   ["An end-to-end analytics capstone", "Portfolio and Job Prep"],
 ];
 
-const skills = ["Excel", "SQL", "Python", "Pandas", "Power BI", "Statistics", "A/B testing", "Forecasting", "Causal inference", "scikit-learn", "dbt", "Prompting", "Validation", "AI agents", "Git and GitHub", "Storytelling"];
+// Shown as a strip under the numbers, in place of an empty band.
+const tools = ["Excel", "SQL", "Python", "Pandas", "Power BI", "dbt", "scikit-learn", "Git and GitHub"];
+const skills = ["Statistics", "A/B testing", "Forecasting", "Causal inference", "Prompting", "Validation", "AI agents", "Storytelling"];
 
 const faqs = [
   { q: "Is everything really free?", a: "Yes. Every lesson, exercise and project is free. There is nothing to buy and nothing to unlock." },
@@ -103,6 +105,17 @@ export default function Home() {
             <li><b>{totals.projects}</b><span>projects to keep</span></li>
             <li><b>80%</b><span>hands-on practice</span></li>
           </ul>
+
+          <div className="lp-tools">
+            <div>
+              <p>Tools you will use</p>
+              <ul>{tools.map((tool) => <li key={tool}>{tool}</li>)}</ul>
+            </div>
+            <div>
+              <p>Skills you finish with</p>
+              <ul>{skills.map((skill) => <li key={skill}>{skill}</li>)}</ul>
+            </div>
+          </div>
         </div>
       </section>
 
@@ -160,9 +173,6 @@ export default function Home() {
                 <small>{course}</small>
               </li>
             ))}
-          </ul>
-          <ul className="lp-skills" aria-label="Skills you finish with">
-            {skills.map((skill) => <li key={skill}>{skill}</li>)}
           </ul>
         </div>
       </section>
