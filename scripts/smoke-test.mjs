@@ -12,11 +12,12 @@
 //     and a canonical link to the same path, and the old addresses redirect (301) to a page that exists
 //   - course pages and a spread of lessons from sitemap.xml (all of them with --all)
 //   - /about/ redirects to /about, and unknown addresses give a real 404 status with the 404 page
-//   - the security headers equal the ones in public/_headers, and hashed files and images have the right cache rules
+//   - the security headers equal the ones in hosting/rules.mjs, and hashed files and images have the right cache rules
 //   - sitemap.xml, robots.txt, the favicon and the web manifest are served
 
 import fs from "node:fs";
 import path from "node:path";
+import { cacheRules, securityHeaders } from "../hosting/rules.mjs";
 
 const args = process.argv.slice(2);
 const all = args.includes("--all");
@@ -52,24 +53,12 @@ async function inParallel(items, task, width = 8) {
   }));
 }
 
-// ---------- The headers the host must send, read from public/_headers ----------
+// ---------- The headers the host must send, from hosting/rules.mjs ----------
 
-function expectedHeaders() {
-  const rules = new Map();
-  let current = null;
-  for (const raw of fs.readFileSync(path.resolve("public/_headers"), "utf8").split("\n")) {
-    if (!raw.trim() || raw.trim().startsWith("#")) continue;
-    if (!/^\s/.test(raw)) {
-      current = raw.trim();
-      rules.set(current, {});
-    } else {
-      const at = raw.indexOf(":");
-      rules.get(current)[raw.slice(0, at).trim().toLowerCase()] = raw.slice(at + 1).trim();
-    }
-  }
-  return rules;
-}
-const rules = expectedHeaders();
+const cacheHeaders = (pathname) => {
+  const rule = cacheRules.find((candidate) => candidate.path === pathname || (candidate.path.endsWith("/*") && pathname.startsWith(candidate.path.slice(0, -1))));
+  return rule ? { "Cache-Control": rule.cacheControl } : {};
+};
 
 function checkHeaders(where, headers, expected) {
   for (const [name, value] of Object.entries(expected)) {
@@ -156,17 +145,17 @@ for (const missing of ["/this-page-does-not-exist", "/python/this-lesson-does-no
 // Headers on a page, and cache rules for hashed files and images.
 {
   const { headers, text } = await get("/");
-  checkHeaders("/ headers", headers, rules.get("/*") || {});
+  checkHeaders("/ headers", headers, securityHeaders);
   const asset = (await text()).match(/\/assets\/[A-Za-z0-9_.-]+\.js/)?.[0];
   if (check(asset, "/", "the home page does not load a script from /assets/")) {
     const file = await get(asset);
     check(file.status === 200, asset, `status ${file.status}, expected 200`);
-    checkHeaders(asset, file.headers, rules.get("/assets/*") || {});
+    checkHeaders(asset, file.headers, cacheHeaders(asset));
     check(/javascript/.test(file.headers.get("content-type") || ""), asset, `content type is ${file.headers.get("content-type")}`);
   }
   const card = await get("/og/home.jpg");
   check(card.status === 200 && card.headers.get("content-type") === "image/jpeg", "/og/home.jpg", `status ${card.status}, type ${card.headers.get("content-type")}`);
-  checkHeaders("/og/home.jpg", card.headers, rules.get("/og/*") || {});
+  checkHeaders("/og/home.jpg", card.headers, cacheHeaders("/og/home.jpg"));
 }
 
 // Files crawlers and browsers ask for.

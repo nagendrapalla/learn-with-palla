@@ -9,3 +9,4 @@ public/practice/
 .env.*
 !.env.example
 .wrangler/
+hosting-out/

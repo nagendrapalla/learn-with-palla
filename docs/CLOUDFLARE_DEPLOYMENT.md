@@ -128,7 +128,7 @@ There is deliberately **no** `/* /index.html 200` rule and no `single-page-appli
 
 ## 8. Security headers
 
-`public/_headers` is copied to `dist/_headers` and applied by Cloudflare to every response.
+The headers are written once in `hosting/rules.mjs`, which does not depend on any host. The build turns that file into `dist/_headers` (`scripts/hosting.mjs`), and Cloudflare applies it to every response.
 
 | Header | Why |
 | --- | --- |
@@ -235,8 +235,8 @@ Or fix it in git: `git revert <bad commit>` on `main` and push, which deploys th
 | Unknown addresses return 200 instead of 404 | `not_found_handling` is `single-page-application` or a catch-all redirect was added. Use `404-page` and remove the rule. |
 | `/about` redirects to `/about/` | `html_handling` is the default. Set `drop-trailing-slash`. |
 | A page returns 404 | The page is not in `src/lib/seoRoutes.js`, so no file was built for it. Add it and redeploy. |
-| Blank page or missing fonts or analytics | A Content Security Policy violation. Read the console message, then change `public/_headers`. |
-| Headers are not applied | `_headers` must be at the root of the output (`dist/_headers`), so it must be in `public/`. It may have at most 100 rules and 2000 characters per line. |
+| Blank page or missing fonts or analytics | A Content Security Policy violation. Read the console message, then change `hosting/rules.mjs`. |
+| Headers are not applied | `dist/_headers` is written by the build from `hosting/rules.mjs`. Check it exists after `npm run build`. It may have at most 100 rules and 2000 characters per line. |
 | Old content after deploying | HTML is always revalidated. Hard refresh, and check that the build you expect is the production one. |
 | Analytics shows nothing | Tracking starts only after a visitor clicks **Accept** on the cookie banner, and never runs on `localhost` or in development. Click Accept first, then browse. Ad blockers also hide it. |
 
@@ -252,7 +252,8 @@ The same files work on Pages: set the build command to `npm run build` and the o
 | `.node-version` | Selects Node 22 on Cloudflare. |
 | `package.json` | `build` runs Vite and then the prerender step. `engines` states the Node range. |
 | `vite.config.js` | Puts React and the router in a separate cached `vendor` file. |
-| `public/_headers` | Security headers and caching rules (copied to `dist/`). |
+| `hosting/rules.mjs` | The security headers, cache lifetimes and address rules, written once for any host. |
+| `scripts/hosting.mjs` | Writes `dist/_headers` from the rules on every build. `npm run hosting:aws` writes the CloudFront equivalents for a move to AWS. |
 | `scripts/prerender.mjs` | Writes the page files, `404.html`, `sitemap.xml`, `robots.txt` and `dist/_redirects` (301 redirects for the old addresses). |
 | `public/theme-init.js` | The theme script, as a file so inline scripts can be forbidden. |
 | `.gitignore` | Keeps `.env` files out of git. |

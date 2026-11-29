@@ -260,7 +260,7 @@ zip packs), which any host can serve. Only these pieces are host-specific:
 
 | Piece | Where | What it controls |
 | --- | --- | --- |
-| Response headers | `public/_headers` | The security headers, the content security policy, the cache lifetimes |
+| Response headers | `hosting/rules.mjs`, written into `dist/_headers` by the build | The security headers, the content security policy, the cache lifetimes |
 | Redirects | `_redirects`, written by `scripts/prerender.mjs` and checked by `scripts/check-site.mjs` | The old addresses that redirect to the current ones |
 | Clean URLs and 404 | `wrangler.jsonc` | `/about/` redirecting to `/about`, and a real 404 status for unknown addresses |
 | Deployment | Cloudflare's GitHub build, `docs/CLOUDFLARE_DEPLOYMENT.md` | Build and deploy on push to `main`, previews, rollback |
@@ -270,6 +270,18 @@ zip packs), which any host can serve. Only these pieces are host-specific:
 1. **Make the rules host-neutral.** Describe headers, redirects, the trailing-slash rule and the 404 rule once,
    in a host-independent file. The build turns it into `_headers` and `_redirects` for Cloudflare today, and
    into the equivalent for AWS later. Nothing changes for Cloudflare.
+   **Built:** `hosting/rules.mjs` holds the security headers (including the content security policy, one
+   directive per line), the cache lifetimes and the trailing-slash and 404 rules. `scripts/hosting.mjs` writes
+   `dist/_headers` from it at the end of every build, replacing the hand-written `public/_headers`. The result
+   is identical to the old file, and the smoke test passes against it in a local Cloudflare runtime (2,563
+   checks). The smoke test and `npm run check` read or check the same rules. `npm run hosting:aws` writes the
+   CloudFront side to `hosting-out/aws/`: a viewer-request function (old-address redirects from a
+   KeyValueStore, trailing slash, `/about` to `/about/index.html`), the redirect data, and response headers
+   policies. The function's logic was run against sample requests in Node. The AWS files have **not** been run
+   on AWS: the smoke test against a staging distribution is what proves them. Redirects stay in
+   `dist/_redirects`, written by the prerender step, and are the one input the AWS side reads from the build.
+   Still true: Cloudflare redirects `/about/` with a 307, not a 301 (its trailing-slash handling), which the
+   AWS function does as a 301.
 2. **Test the live site, not only the build folder.** A smoke test takes a base URL and checks status codes,
    headers, redirects, trailing-slash behaviour and the 404 for a list of addresses (including every
    Architecture address in `scripts/architecture-urls.json`). It runs against the current site now and against
