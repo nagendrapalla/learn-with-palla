@@ -2,7 +2,7 @@ import { interview, a, code } from "./_kit.js";
 
 export default interview({
   id: "m19-interview", module: 19,
-  title: "Module 19 interview questions: Type Hints and Modern Python",
+  title: "Interview questions: Type Hints and Modern Python",
   about: "type hints and modern Python",
   basic: [
     a("What are type hints, and does Python enforce them?", "basic", ["Optional annotations that say what types parameters, results and variables should have. Python stores them and does not check them while the program runs. Static checkers such as mypy and Pyright read them, and editors use them to help."], code("def add(a: int, b: int) -> int:\n    return a + b\n\nprint(add('x', 'y'))", "xy")),

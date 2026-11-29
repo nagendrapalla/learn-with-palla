@@ -2,7 +2,7 @@ import { interview, a, code } from "./_kit.js";
 
 export default interview({
   id: "m10-interview", module: 10,
-  title: "Module 10 interview questions: Beginner Python Projects",
+  title: "Interview questions: Beginner Python Projects",
   about: "beginner Python and small programs",
   basic: [
     a("Reverse a string.", "basic", ["Slice it with a step of -1. In an interview, mention that strings are immutable, so you are making a new one."], code("print(\"python\"[::-1])", "nohtyp")),

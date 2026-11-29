@@ -2,7 +2,7 @@ import { interview, a, code } from "./_kit.js";
 
 export default interview({
   id: "m08-interview", module: 8,
-  title: "Module 8 interview questions: Modules and Packages",
+  title: "Interview questions: Modules and Packages",
   about: "modules, packages and environments",
   basic: [
     a("What is a module in Python?", "basic", ["A single .py file. Importing it runs the file once and gives you access to its names, such as functions and variables, under the module’s name."]),

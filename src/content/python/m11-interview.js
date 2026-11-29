@@ -2,7 +2,7 @@ import { interview, a, code } from "./_kit.js";
 
 export default interview({
   id: "m11-interview", module: 11,
-  title: "Module 11 interview questions: Advanced Functions",
+  title: "Interview questions: Advanced Functions",
   about: "advanced functions",
   basic: [
     a("What do *args and **kwargs do in a function definition?", "basic", ["*args collects the extra positional arguments into a tuple, and **kwargs collects the extra named arguments into a dictionary. The names are only a convention. The stars are what matter."], code("def f(*args, **kwargs):\n    return args, kwargs\n\nprint(f(1, 2, x=3))", "((1, 2), {'x': 3})")),

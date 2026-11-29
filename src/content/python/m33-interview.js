@@ -2,7 +2,7 @@ import { interview, a, code } from "./_kit.js";
 
 export default interview({
   id: "m33-interview", module: 33,
-  title: "Module 33 interview questions: Python Version Evolution",
+  title: "Interview questions: Python Version Evolution",
   about: "Python versions and their history",
   basic: [
     a("What was the biggest change from Python 2 to Python 3?", "basic", ["Text. In Python 3, str is Unicode text and bytes is a separate type, so the two cannot be mixed by accident. Others: print became a function, / became true division, and range, zip and map became lazy."]),

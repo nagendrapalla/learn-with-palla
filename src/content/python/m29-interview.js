@@ -2,7 +2,7 @@ import { interview, a, code } from "./_kit.js";
 
 export default interview({
   id: "m29-interview", module: 29,
-  title: "Module 29 interview questions: Networking and System Programming",
+  title: "Interview questions: Networking and System Programming",
   about: "networking and system programming",
   basic: [
     a("What is the difference between TCP and UDP?", "basic", ["TCP is a connection with a reliable, ordered stream of bytes. UDP sends separate datagrams with no connection, no ordering and no guarantee of delivery, and keeps message boundaries."]),

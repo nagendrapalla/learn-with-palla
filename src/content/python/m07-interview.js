@@ -2,7 +2,7 @@ import { interview, a, code } from "./_kit.js";
 
 export default interview({
   id: "m07-interview", module: 7,
-  title: "Module 7 interview questions: Exception Handling Basics",
+  title: "Interview questions: Exception Handling Basics",
   about: "exceptions",
   basic: [
     a("What is an exception?", "basic", ["An event that interrupts the normal flow of a program because something went wrong while it was running, such as dividing by zero. If nothing handles it, the program stops and Python prints a traceback."]),

@@ -7,7 +7,7 @@ export default makePythonPage({
   module: 1,
   kind: "interview",
   eyebrow: "Module 1 · Interview questions",
-  title: "Module 1 interview questions: Introduction to Python",
+  title: "Interview questions: Introduction to Python",
   subtitle: "Questions asked about Python basics, with answers",
   introduction:
     "These are the questions people are asked about the ideas in Module 1, in job interviews and in everyday conversations with colleagues. Cover each answer, say yours out loud, and then open it to compare.",

@@ -2,7 +2,7 @@ import { interview, a, code } from "./_kit.js";
 
 export default interview({
   id: "m20-interview", module: 20,
-  title: "Module 20 interview questions: Testing and Debugging",
+  title: "Interview questions: Testing and Debugging",
   about: "testing and debugging",
   basic: [
     a("Why write automated tests?", "basic", ["They check in seconds that code still works after a change, so you can change code with confidence, they catch regressions early, they document what the code is meant to do, and they make a bug fix permanent when it begins with a failing test."]),

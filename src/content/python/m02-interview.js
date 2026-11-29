@@ -2,7 +2,7 @@ import { interview, a, code } from "./_kit.js";
 
 export default interview({
   id: "m02-interview", module: 2,
-  title: "Module 2 interview questions: Variables and Data Types",
+  title: "Interview questions: Variables and Data Types",
   about: "variables, types and conversion",
   basic: [
     a("What is a variable in Python?", "basic", ["A name that points at an object. Assigning with = creates the name, if needed, and makes it point at the value on the right. There is no declaration step, and the same name can later point at a value of a different type."]),

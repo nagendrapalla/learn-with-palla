@@ -20,7 +20,7 @@ const defaultHow = (course) => [
   ["book", "Read a short lesson", "Plain explanations with small examples you can copy."],
   ["device", "Run it on your computer", course.runtimeCopy?.runDetail || "Nothing runs on this site. You use your own tools, as you will at work."],
   ["target", "Practise with six exercises", "Predict, fix, complete, build and take on a challenge, with hints and solutions."],
-  ["check", "Check and build", "Each module ends with a quiz, a mini project and interview questions."],
+  ["check", "Check and build", "Each module ends with a quiz and a mini project, and one last module collects the interview questions."],
 ];
 
 const makeFaq = (course, allOpen) => {

@@ -2,7 +2,7 @@ import { interview, a, code } from "./_kit.js";
 
 export default interview({
   id: "m30-interview", module: 30,
-  title: "Module 30 interview questions: Advanced Security",
+  title: "Interview questions: Advanced Security",
   about: "security in Python",
   basic: [
     a("What is a hash?", "basic", ["A fixed-size fingerprint of data: the same input always gives the same output, a small change gives a very different one, and you cannot go back from the hash to the data."]),

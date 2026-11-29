@@ -2,7 +2,7 @@ import { interview, a, code } from "./_kit.js";
 
 export default interview({
   id: "m03-interview", module: 3,
-  title: "Module 3 interview questions: Operators and Expressions",
+  title: "Interview questions: Operators and Expressions",
   about: "operators and expressions",
   basic: [
     a("What is the difference between / and // in Python 3?", "basic", ["/ is true division and always returns a float. // is floor division: it divides and rounds down toward negative infinity, and returns an int when both operands are ints."], code("print(7 / 2, 7 // 2, -7 // 2)", "3.5 3 -4")),

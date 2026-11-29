@@ -140,20 +140,54 @@ function splitIntro(text) {
   return match ? [match[1], match[2]] : [text, ""];
 }
 
-// A lesson: an introduction, parts, common mistakes and six exercises.
+// Every lesson follows the site's rule: about 20% theory and 80% practice. Theory is the introduction and the
+// first parts, up to a short word budget (about three minutes). Whatever is left of the explanation, and the
+// common mistakes, sit in one optional "Go deeper" block. Practice is five questions, about twelve minutes.
+const THEORY_WORDS = 330;
+const wordsOf = (value) => (typeof value === "string" ? value.split(/\s+/).filter(Boolean).length : Array.isArray(value) ? value.reduce((sum, item) => sum + wordsOf(item), 0) : value && typeof value === "object" ? Object.entries(value).reduce((sum, [key, item]) => sum + (["code", "output", "lang", "filename", "type"].includes(key) ? 0 : wordsOf(item)), 0) : 0);
+
+function shape(c) {
+  const theory = [];
+  const deeper = [];
+  let used = 0;
+  for (const part of c.parts) {
+    const size = wordsOf(part.blocks);
+    if (theory.length === 0 || used + size <= THEORY_WORDS) {
+      theory.push(part);
+      used += size;
+    } else deeper.push(part);
+  }
+  const total = used || 1;
+  const timed = theory.map((part) => ({ ...part, minutes: Math.max(1, Math.round((3 * wordsOf(part.blocks)) / total)) }));
+  const moreBlocks = [
+    ...deeper.flatMap((part) => [h3(part.title), ...part.blocks]),
+    ...(c.mistakes ? [h3("Common mistakes at this stage"), { type: "list", items: c.mistakes }] : []),
+  ];
+  // Five questions, in the order predict, fix, complete, build, challenge. A sixth is dropped from the kind that repeats.
+  let exercises = [...c.exercises];
+  if (exercises.length > 5) {
+    const seen = new Set();
+    const repeat = exercises.findIndex((exercise) => (seen.has(exercise.kind) ? true : (seen.add(exercise.kind), false)));
+    exercises.splice(repeat >= 0 ? repeat : exercises.length - 1, 1);
+  }
+  return { theory: timed, moreBlocks, exercises };
+}
+
+// A lesson: a short introduction, the essential idea, an optional deeper read and five practice questions.
 export function lesson(c) {
   const [dek, rest] = splitIntro(c.intro);
+  const { theory, moreBlocks, exercises } = shape(c);
   const sections = [
     { id: "introduction", short: "Introduction", title: c.introTitle || "Where this fits", blocks: [lead(rest || c.intro), ...(c.introExtra || [])] },
-    ...c.parts,
-    ...(c.mistakes ? [{ id: "mistakes", short: "Common mistakes", title: "Common mistakes at this stage", minutes: 1, blocks: [{ type: "list", items: c.mistakes }] }] : []),
-    { id: "practice", short: "Practice", title: "Practice", minutes: c.practiceMinutes || 4, blocks: [...(c.practiceIntro ? [p(c.practiceIntro)] : []), ...c.exercises] },
+    ...theory,
+    ...(moreBlocks.length ? [{ id: "deeper", short: "Go deeper", title: "Go deeper, if you want it", minutes: 0, blocks: [{ type: "more", title: "The rest of the explanation and the common mistakes", blocks: moreBlocks }] }] : []),
+    { id: "practice", short: "Practice", title: "Practice", minutes: c.practiceMinutes || 12, blocks: [p(c.practiceIntro || "This is the part that teaches. Open the practice and work through the five questions, one tab each. Run every answer on your own computer before you open the solution."), ...exercises] },
   ];
   return makePythonPage({
     id: c.id, number: c.n, module: c.module,
     eyebrow: `Lesson ${c.n} · Module ${c.module}`,
     packSlug: c.packSlug || `m${String(c.module).padStart(2, "0")}`, packTitle: c.packTitle,
-    title: c.title, subtitle: c.subtitle, introduction: c.intro, dek, minutes: c.minutes || 11,
+    title: c.title, subtitle: c.subtitle, introduction: c.intro, dek, minutes: 15,
     objectives: c.objectives, sections, takeaways: c.takeaways, next: c.next, references: c.references,
   });
 }
@@ -199,7 +233,7 @@ export function interview(c) {
   return makePythonPage({
     id: c.id, number: 0, module: c.module, kind: "interview", eyebrow: `Module ${c.module} · Interview questions`,
     title: c.title, subtitle: "Questions asked about " + c.about + ", with answers",
-    introduction: "These are the questions people are asked about the ideas in this module, in job interviews and in everyday conversations with colleagues. Cover each answer, say yours out loud, and then open it to compare.",
+    introduction: "These are the questions people are asked about the ideas in this module, in job interviews and in everyday conversations with colleagues. Say your own answer out loud first, then read the answer here to compare.",
     minutes: 15,
     objectives: ["Explain the ideas of the module in plain words, out loud", "Give a short example with each answer", "Answer the follow-up question as well as the first"],
     sections: [

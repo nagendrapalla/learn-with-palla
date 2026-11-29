@@ -107,6 +107,8 @@ function buildLeveled(meta, data) {
       name: `Module ${renumber.moduleNo.get(module.number) ?? module.number}`,
       range: module.projectCount
         ? `${module.projectCount} ${module.projectCount === 1 ? "project" : "projects"}`
+        : !module.plannedLessons && (module.items || []).length
+          ? `${module.items.length} ${module.items.length === 1 ? "page" : "pages"}`
         : `${module.plannedLessons} ${module.plannedLessons === 1 ? "lesson" : "lessons"}${(module.items || []).some((item) => item.published) ? "" : " planned"}`,
       title: module.title,
       level: level.short,

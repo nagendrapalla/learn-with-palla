@@ -2,7 +2,7 @@ import { interview, a, code } from "./_kit.js";
 
 export default interview({
   id: "m32-interview", module: 32,
-  title: "Module 32 interview questions: Advanced Python Language Features",
+  title: "Interview questions: Advanced Python Language Features",
   about: "advanced language features",
   basic: [
     a("Does Python enforce type hints?", "basic", ["No. Annotations are stored on the function or class, and the interpreter does not check them. A tool such as mypy or pyright checks them statically, and a validation library can use them at run time."], code("def add(a: int, b: int) -> int:\n    return a + b\n\nprint(add('x', 'y'))", "xy")),

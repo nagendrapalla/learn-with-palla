@@ -257,21 +257,22 @@ export function InternalsBlock({ block, Blocks }) {
 const LEVELS = { basic: "Basic", intermediate: "Intermediate", advanced: "Advanced" };
 
 export function QaBlock({ block, Blocks }) {
+  // Every answer stays open: there is nothing to expand or collapse.
   return (
     <div className="py-qa">
       {block.items.map((item, i) => (
-        <details key={item.q} className="py-qa-item">
-          <summary>
+        <article key={item.q} className="py-qa-item">
+          <h4 className="py-qa-q">
             <span className="py-qa-n">{i + 1}</span>
             <span>{item.q}</span>
             {item.level ? <small>{LEVELS[item.level] || item.level}</small> : null}
-          </summary>
+          </h4>
           <div className="py-qa-body">
             {(Array.isArray(item.a) ? item.a : [item.a]).map((text) => <p key={text}><Rich text={text} /></p>)}
             {item.code ? <CodeBlock block={item.code} /> : null}
             {item.blocks ? <Blocks blocks={item.blocks} /> : null}
           </div>
-        </details>
+        </article>
       ))}
     </div>
   );

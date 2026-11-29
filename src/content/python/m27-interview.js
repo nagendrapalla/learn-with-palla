@@ -2,7 +2,7 @@ import { interview, a, code } from "./_kit.js";
 
 export default interview({
   id: "m27-interview", module: 27,
-  title: "Module 27 interview questions: Asynchronous Programming",
+  title: "Interview questions: Asynchronous Programming",
   about: "asyncio and asynchronous programming",
   basic: [
     a("What is a coroutine?", "basic", ["A function defined with async def. Calling it returns a coroutine object, a paused computation, and nothing runs until it is awaited or scheduled as a task."]),

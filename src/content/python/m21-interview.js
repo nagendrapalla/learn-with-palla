@@ -2,7 +2,7 @@ import { interview, a, code } from "./_kit.js";
 
 export default interview({
   id: "m21-interview", module: 21,
-  title: "Module 21 interview questions: Level 2 in review",
+  title: "Interview questions: Level 2 in review",
   about: "intermediate Python",
   basic: [
     a("What is the difference between a class and an instance, and what does __init__ do?", "basic", ["A class is the definition and an instance is one object made from it. __init__ runs when an object is created, and sets up its attributes. Each instance has its own data, and the methods are shared."]),

@@ -2,7 +2,7 @@ import { interview, a, code } from "./_kit.js";
 
 export default interview({
   id: "m04-interview", module: 4,
-  title: "Module 4 interview questions: Conditional Statements and Loops",
+  title: "Interview questions: Conditional Statements and Loops",
   about: "conditions and loops",
   basic: [
     a("How does Python know which statements belong to an if block?", "basic", ["By indentation. The if line ends with a colon, and the lines indented beneath it form the block. Four spaces per level is the convention."]),
