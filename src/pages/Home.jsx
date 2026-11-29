@@ -4,11 +4,15 @@ import { LIVE_COURSES, PATHS } from "../lib/curriculum.js";
 import { homeSeo } from "../lib/seo.js";
 import { useSeo } from "../lib/useSeo.js";
 
-const learn = [
-  ["A little theory", "About 20% of each lesson: one idea in plain words, then straight to the task."],
-  ["A lot of practice", "About 80%: you write the query, run the code and clean the data on your own computer."],
-  ["Proof you keep", "Every module ends with a project on realistic data, ready for your portfolio."],
+// The rhythm of a one-hour lesson (docs/data-analyst-2027/README.md, section 3). Ten minutes of reading, fifty of doing.
+const lessonSteps = [
+  ["Understand", 5, "theory", "One idea, one picture, and why an analyst needs it."],
+  ["See it", 5, "theory", "One worked example on a business dataset."],
+  ["Do it", 25, "practice", "Guided exercises on the same dataset."],
+  ["Check with AI", 10, "practice", "Ask an AI assistant to review your own solution, then decide what to keep."],
+  ["Challenge", 15, "practice", "An independent task with checks you can run yourself."],
 ];
+const lessonMinutes = lessonSteps.reduce((sum, step) => sum + step[1], 0);
 
 const projects = [
   ["KPI tree and measurement plan", "Analytics Foundations"],
@@ -112,16 +116,16 @@ export default function Home() {
 
           <div className="lp-map">
             <svg className="lp-map-lines" viewBox="0 0 1120 660" preserveAspectRatio="none" aria-hidden="true">
-              <path d="M380 85 C 430 85, 410 205, 452 228" stroke="#5B4FE0" />
-              <path d="M740 85 C 690 85, 710 205, 668 228" stroke="#2F7CF6" />
-              <path d="M740 395 C 690 395, 710 275, 668 262" stroke="#F2A900" />
-              <path d="M380 395 C 430 395, 410 275, 452 262" stroke="#14A36F" />
-              <path d="M560 335 L560 505" stroke="#5B4FE0" strokeDasharray="7 7" />
-              <circle cx="380" cy="85" r="6" fill="#5B4FE0" />
-              <circle cx="740" cy="85" r="6" fill="#2F7CF6" />
-              <circle cx="740" cy="395" r="6" fill="#F2A900" />
-              <circle cx="380" cy="395" r="6" fill="#14A36F" />
-              <circle cx="560" cy="505" r="6" fill="#F0506E" />
+              <path d="M380 85 C 430 85, 410 205, 452 228" />
+              <path d="M740 85 C 690 85, 710 205, 668 228" />
+              <path d="M740 395 C 690 395, 710 275, 668 262" />
+              <path d="M380 395 C 430 395, 410 275, 452 262" />
+              <path d="M560 335 L560 505" strokeDasharray="7 7" />
+              <circle cx="380" cy="85" r="6" />
+              <circle cx="740" cy="85" r="6" />
+              <circle cx="740" cy="395" r="6" />
+              <circle cx="380" cy="395" r="6" />
+              <circle cx="560" cy="505" r="6" />
             </svg>
             <div className="lp-hub">
               <svg viewBox="0 0 48 48" width="52" height="52" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
@@ -153,20 +157,42 @@ export default function Home() {
       </section>
 
       <section className="lp-section lp-soft" aria-labelledby="learn-heading">
-        <div className="container lp-split">
-          <div className="lp-head">
+        <div className="container lp-learn-grid">
+          <div className="lp-learn-intro">
             <span className="kicker">How you learn</span>
-            <h2 id="learn-heading">80% doing, 20% reading.</h2>
-            <div className="lp-bar" role="img" aria-label="80 percent practice, 20 percent theory">
-              <span style={{ width: "80%" }}>Practice 80%</span>
-              <span style={{ width: "20%" }}>Theory</span>
+            <h2 id="learn-heading">80% doing, <em>20% reading.</em></h2>
+            <p>
+              Every lesson follows the same one-hour rhythm: a few minutes of explanation, then the rest of the time you
+              work on real data. Each module ends in a project you keep.
+            </p>
+            <div className="lp-donut" role="img" aria-label="Eighty percent practice, twenty percent theory">
+              <div><b>80%</b><span>practice</span></div>
             </div>
+            <ul className="lp-keys" aria-hidden="true">
+              <li><i className="is-practice" /> Practice: writing, running, checking</li>
+              <li><i className="is-theory" /> Theory: short and to the point</li>
+            </ul>
           </div>
-          <ol className="lp-learn">
-            {learn.map(([title, text], index) => (
-              <li key={title}><span>{index + 1}</span><div><b>{title}</b><p>{text}</p></div></li>
-            ))}
-          </ol>
+
+          <div className="lp-lesson">
+            <p className="lp-lesson-title">A one-hour lesson</p>
+            <div className="lp-lessonbar" aria-hidden="true">
+              {lessonSteps.map(([name, minutes, kind]) => (
+                <span className={kind === "practice" ? "is-practice" : "is-theory"} style={{ flexGrow: minutes }} key={name}>{minutes}</span>
+              ))}
+            </div>
+            <ol className="lp-lesson-steps">
+              {lessonSteps.map(([name, minutes, kind, text]) => (
+                <li key={name}>
+                  <i className={kind === "practice" ? "is-practice" : "is-theory"} aria-hidden="true" />
+                  <div>
+                    <b>{name} <small>{minutes} min · {kind}</small></b>
+                    <p>{text}</p>
+                  </div>
+                </li>
+              ))}
+            </ol>
+          </div>
         </div>
       </section>
 
