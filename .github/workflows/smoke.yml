@@ -1,0 +1,36 @@
+name: Live site smoke test
+
+# Checks the real site over HTTP (pages, redirects, 404s, headers, cache rules). It does not run on pull
+# requests, because it tests what is deployed. Run it by hand after a deploy, or against another host
+# during a move (docs/PLATFORM_PLAN.md, W10). It also runs every day to catch a broken deploy or host change.
+on:
+  workflow_dispatch:
+    inputs:
+      url:
+        description: Site address to test
+        default: https://learnwithpalla.in
+      all:
+        description: Check every address in the sitemap (about 600 requests)
+        type: boolean
+        default: false
+  schedule:
+    - cron: "17 3 * * *"
+
+permissions:
+  contents: read
+
+jobs:
+  smoke:
+    name: Smoke test
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Run the smoke test
+        env:
+          SMOKE_URL: ${{ inputs.url || 'https://learnwithpalla.in' }}
+          SMOKE_ALL: ${{ inputs.all && '--all' || '' }}
+        run: node scripts/smoke-test.mjs "$SMOKE_URL" $SMOKE_ALL

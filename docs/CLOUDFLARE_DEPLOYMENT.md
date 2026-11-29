@@ -256,3 +256,5 @@ The same files work on Pages: set the build command to `npm run build` and the o
 | `scripts/prerender.mjs` | Writes the page files, `404.html`, `sitemap.xml`, `robots.txt` and `dist/_redirects` (301 redirects for the old addresses). |
 | `public/theme-init.js` | The theme script, as a file so inline scripts can be forbidden. |
 | `.gitignore` | Keeps `.env` files out of git. |
+| `scripts/smoke-test.mjs` | `npm run smoke -- <url>` checks a running site: pages, redirects, 404s, headers and cache rules. Use it after a deploy. |
+| `.github/workflows/smoke.yml` | Runs the smoke test every day and on demand (Actions, **Live site smoke test**, with the address to test). |
