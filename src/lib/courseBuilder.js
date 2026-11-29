@@ -87,9 +87,10 @@ function buildLeveled(meta, data) {
   const shown = data.levels
     .map((level) => ({ ...level, modules: level.modules.filter((module) => !module.hidden) }))
     .filter((level) => level.modules.length);
-  // An item marked "hidden" (a lesson or project) is left out the same way. The module's counts follow what is left.
+  // An item marked "hidden" (a lesson or project) is left out the same way, and so is every module overview page:
+  // the course page already summarises each module. The module's counts follow what is left.
   const visible = (module) => {
-    const items = (module.items || []).filter((item) => !item.hidden);
+    const items = (module.items || []).filter((item) => !item.hidden && item.kind !== "overview");
     if (items.length === (module.items || []).length) return module;
     const count = (kind) => items.filter((item) => item.kind === kind).length;
     // The projects named on the course page follow what is left too.

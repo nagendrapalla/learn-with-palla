@@ -33,7 +33,7 @@
     },
     "javascript": {
       "publishedCount": 202,
-      "totalLessons": 202,
+      "totalLessons": 176,
       "totalProjects": 26,
       "firstPath": "/javascript/what-javascript-is-and-how-it-runs",
       "levelIds": [
@@ -240,8 +240,8 @@
     },
     "ai-for-backend-engineers": {
       "publishedCount": 0,
-      "totalLessons": 111,
-      "totalProjects": 1,
+      "totalLessons": 100,
+      "totalProjects": 12,
       "firstPath": "/ai-for-backend-engineers",
       "levelIds": [
         "track"
@@ -263,8 +263,8 @@
     },
     "ai-for-data-engineers": {
       "publishedCount": 0,
-      "totalLessons": 116,
-      "totalProjects": 1,
+      "totalLessons": 105,
+      "totalProjects": 12,
       "firstPath": "/ai-for-data-engineers",
       "levelIds": [
         "track"
@@ -273,8 +273,8 @@
     },
     "ai-for-data-scientists": {
       "publishedCount": 0,
-      "totalLessons": 133,
-      "totalProjects": 1,
+      "totalLessons": 122,
+      "totalProjects": 12,
       "firstPath": "/ai-for-data-scientists",
       "levelIds": [
         "track"
@@ -1144,9 +1144,7 @@
     "Module 28 interview questions",
     "Module 29 interview questions",
     "Module 3 interview questions",
-    "Module 3: Operators and Expressions",
     "Module 4 interview questions",
-    "Module 4: Conditional Statements and Loops",
     "Module 5 interview questions",
     "Module 6 interview questions",
     "Module 7 interview questions",
