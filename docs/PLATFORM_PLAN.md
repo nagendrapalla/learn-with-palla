@@ -14,12 +14,12 @@ Measured from a production build of `main` once Java was added (three Published 
 | Fact | Today |
 | --- | --- |
 | Pages | 595: Python 288, Java 264, and the Architecture course and site pages |
-| Files in the deployed folder | 1,424: 637 HTML, 596 JavaScript chunks, 112 social-card images, 58 practice packs, and a few others. It was 1,901 before the cards moved to one per module |
-| Files per page | about 2.4 (it was 3.2 with a card for every page) |
+| Files in the deployed folder | 939: 637 HTML, 118 JavaScript files, 112 social-card images, 58 practice packs, and a few others. It was 1,901 before cards moved to one per module and lesson code to one file per module |
+| Files per page | about 1.6 (it was 3.2) |
 | Size | 26 MB deployed, of which 7.9 MB is the social cards (it was 65 MB with 47 MB of cards). The repository's history grew by 18 MB when the Java cards were committed, and that stays in the history |
 | Build time | about 3 seconds for the full build, prerender and SEO audit |
 | Main JavaScript bundle | 229 KB (60 KB compressed). It was 154 KB before Java. It was 229 KB while every course outline shipped inside it. Since W2 (first part) it is 83 KB (25 KB compressed) and each outline loads only on that course's pages |
-| Lesson content | Loaded on demand, one chunk per lesson. Python's lesson source is 3.5 MB |
+| Lesson content | Loaded on demand, one file per module (Python and Java: 66 files, about 23 KB compressed each on average, the largest 66 KB). Python's lesson source is 3.5 MB |
 | Learner progress | Saved in the browser only. No accounts, no server |
 | Verification | The Python verifier runs 6,514 checks on three Python versions, and the Java verifier 1,407 checks. CI runs the build, the site check and the Python verifier (on one version) on every pull request, and the Java verifier on JDK 21 and 25 when Java content changes |
 | Hosting | Cloudflare Workers static assets. The limits are 20,000 files per version on the free plan and 100,000 on the paid plan, and 25 MiB per file ([Cloudflare limits](https://developers.cloudflare.com/workers/platform/limits)) |
@@ -87,7 +87,7 @@ Published or in progress stays under it.
   1,424 files and from 65 MB to 26 MB. A lesson shared on a social network now shows its module's card.
 - The file budget check: built. `npm run check` prints the file count and the largest file, warns at 12,000
   files and fails at 18,000 files or any file over 20 MiB.
-- JavaScript chunks per module: not built yet. It is the next W1 step (596 chunks are now the largest group).
+- JavaScript chunks per module: built. `vite.config.js` puts the pages of a module (`src/content/<course>/mNN-*.js`) in one file, so a new course that follows the naming needs no setup. The JavaScript files went from 603 to 118 and the deployed folder from 1,424 to 939 files. Opening a lesson loads its whole module (23 KB compressed on average), and the other lessons of that module then open with no download. The largest is Java module 31 at 66 KB compressed. Software Architecture lessons (`day-NN.js`) stay one file each.
 
 ### W2. A data-driven course registry
 
