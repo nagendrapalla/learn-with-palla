@@ -1142,3 +1142,8 @@ a.tile:hover .tile-status:not(.is-done) { color: var(--accent); }
 /* Sidebar: one line per lesson name, with an ellipsis when it is longer. The full title shows on hover. */
 .sidebar .lesson-row-text > span { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
 .sidebar .lesson-row-text small { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+
+/* Sidebar: only the lesson title, no "Lesson 01" or kind label above it. */
+.sidebar .lesson-row-text small { display: none; }
+.sidebar .lesson-row { align-items: center; padding: 8px 16px; }
+.sidebar .status-icon { margin-top: 0; }
