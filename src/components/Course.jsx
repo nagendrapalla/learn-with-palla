@@ -33,6 +33,7 @@ function LessonRow({ course, lesson, current, done }) {
       className={`lesson-row${current ? " is-current" : ""}${done ? " is-done" : ""}`}
       to={lessonPath(lesson)}
       aria-current={current ? "page" : undefined}
+      title={lesson.title}
     >
       <StatusIcon done={done} current={current} />
       <span className="lesson-row-text">
