@@ -35,10 +35,12 @@ const tools = [
   { label: "Power BI", logos: ["Power BI"] },
   { label: "dbt", logos: ["dbt"] },
   { label: "scikit-learn", logos: ["scikit-learn"] },
-  { label: "Git and GitHub", logos: ["Git", "GitHub"] },
+  { label: "Git", logos: ["Git"] },
+  { label: "GitHub", logos: ["GitHub"] },
 ];
 
-// Skills have no logo, so each gets a simple drawing in the site's navy.
+// Skills have no logo, so each gets a simple drawing, in a colour of its own (picked once, not at random on every visit).
+const SKILL_COLORS = { Statistics: "#2563EB", "A/B testing": "#DB2777", Forecasting: "#059669", "Causal inference": "#7C3AED", Prompting: "#D97706", Validation: "#0891B2", "AI agents": "#E11D48", Storytelling: "#65A30D" };
 const SKILL_ICONS = {
   Statistics: <><rect x="3" y="12" width="4.5" height="8" rx="1" /><rect x="9.8" y="4" width="4.5" height="16" rx="1" /><rect x="16.5" y="9" width="4.5" height="11" rx="1" /></>,
   "A/B testing": <><rect x="2.5" y="5" width="8.5" height="14" rx="2" /><rect x="13" y="5" width="8.5" height="14" rx="2" /><path d="M5 15l1.7-6 1.7 6M5.6 13.2h2.2M15.6 9v6M15.6 9h1.6a1.4 1.4 0 0 1 0 2.8h-1.6M15.6 11.8h1.9a1.5 1.5 0 0 1 0 3h-1.9" /></>,
@@ -131,7 +133,7 @@ export default function Home() {
           <div className="lp-tools">
             <div>
               <p>Tools you will use</p>
-              <ul>
+              <ul className="lp-tools-brand">
                 {tools.map((tool) => (
                   <li key={tool.label}>
                     {tool.logos.map((logo) => (
@@ -147,7 +149,7 @@ export default function Home() {
               <ul>
                 {skills.map((skill) => (
                   <li key={skill}>
-                    <svg className="lp-skill-icon" viewBox="0 0 24 24" aria-hidden="true">{SKILL_ICONS[skill]}</svg>
+                    <svg className="lp-skill-icon" viewBox="0 0 24 24" aria-hidden="true" style={{ stroke: SKILL_COLORS[skill] }}>{SKILL_ICONS[skill]}</svg>
                     {skill}
                   </li>
                 ))}

@@ -956,7 +956,10 @@ a.tile:hover .tile-status:not(.is-done) { color: var(--accent); }
 .lp-tools ul { display: flex; flex-wrap: wrap; gap: 8px; margin: 0; padding: 0; list-style: none; }
 :root[data-theme="dark"] .lp-stats-wrap + .lp-soft { padding-top: 24px; }
 @media (max-width: 760px) { .lp-tools { grid-template-columns: minmax(0, 1fr); } }
-.lp-tools li { display: inline-flex; align-items: center; gap: 9px; padding: 7px 14px 7px 10px; border: 1px solid #DFE5ED; border-radius: 10px; background: #FFFFFF; color: #0E1B2E; font-size: 0.9rem; font-weight: 600; }
-.lp-logo { flex: none; width: 20px; height: 20px; }
+.lp-tools li { display: inline-flex; align-items: center; gap: 9px; padding: 6px 8px; color: var(--ink); font-size: 0.95rem; font-weight: 600; }
+.lp-logo { flex: none; width: 22px; height: 22px; }
 .lp-logo + .lp-logo { margin-left: -2px; }
-.lp-skill-icon { flex: none; width: 20px; height: 20px; fill: none; stroke: #011229; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
+.lp-skill-icon { flex: none; width: 22px; height: 22px; fill: none; stroke: #011229; stroke-width: 1.9; stroke-linecap: round; stroke-linejoin: round; }
+.lp-tools ul { gap: 6px 14px; }
+/* On a dark page the logos sit on a light chip, so their own colours (GitHub is black) stay visible. */
+:root[data-theme="dark"] .lp-tools-brand li { border-radius: 10px; background: #FFFFFF; color: #0E1B2E; }
