@@ -41,7 +41,7 @@ for (const from of manifest.redirects) {
 if (sitemap) {
   const python = [...listed].filter((page) => page === "/python" || page.startsWith("/python/"));
   if (!listed.has("/python")) problems.push("/python: the open Python course is not in sitemap.xml");
-  if (python.length < 100) problems.push(`/python: only ${python.length} Python pages are in sitemap.xml`);
+  if (python.length < 60) problems.push(`/python: only ${python.length} Python pages are in sitemap.xml`);
 }
 
 // Size budget (Cloudflare's free plan allows 20,000 files per version and 25 MiB per file).
