@@ -1065,15 +1065,29 @@ a.tile:hover .tile-status:not(.is-done) { color: var(--accent); }
 /* What you will build, kept as simple as the numbers: text cells divided by thin lines that fade at their ends. */
 
 /* What you will build as an index: numbered rows with thin underlines, running down two columns. */
-.lp-index { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); grid-template-rows: repeat(4, auto); grid-auto-flow: column; gap: 0 56px; max-width: 1040px; margin: 34px auto 0; padding: 0; list-style: none; }
-.lp-index li { display: grid; grid-template-columns: 46px minmax(0, 1fr) auto; align-items: center; gap: 16px; padding: 20px 4px; border-bottom: 1px solid var(--line-strong); }
-.lp-index-no { color: #D97706; font: 800 1.5rem var(--font-display); letter-spacing: -0.02em; }
-.lp-index-text { display: grid; gap: 2px; min-width: 0; }
-.lp-index-text b { color: var(--ink); font: 700 1.1rem/1.3 var(--font-display); letter-spacing: -0.01em; }
-.lp-index-text small { color: var(--muted); font-size: 0.9rem; }
-.lp-index-kind { color: #B45309; font: 700 0.72rem var(--font-mono); letter-spacing: 0.1em; text-transform: uppercase; white-space: nowrap; }
-.lp-index li.is-capstone .lp-index-no, .lp-index li.is-capstone .lp-index-kind { color: var(--ink); }
-:root[data-theme="dark"] .lp-index-no, :root[data-theme="dark"] .lp-index-kind { color: var(--amber); }
-:root[data-theme="dark"] .lp-index li.is-capstone .lp-index-no, :root[data-theme="dark"] .lp-index li.is-capstone .lp-index-kind { color: #FFFFFF; }
-@media (max-width: 860px) { .lp-index { grid-template-columns: minmax(0, 1fr); grid-template-rows: none; grid-auto-flow: row; } }
-@media (max-width: 480px) { .lp-index li { grid-template-columns: 38px minmax(0, 1fr); } .lp-index-kind { grid-column: 2; } }
+
+/* What you will build as a timeline: seven projects either side of a line, ending in a highlighted capstone. */
+.lp-path { position: relative; max-width: 900px; margin: 36px auto 0; padding: 0; list-style: none; }
+.lp-path::before { content: ""; position: absolute; left: 50%; top: 0; bottom: -30px; width: 3px; margin-left: -1.5px; background: linear-gradient(to bottom, transparent, var(--navy) 8%, var(--amber) 100%); }
+.lp-path li { position: relative; width: 50%; padding: 0 44px 16px 0; text-align: right; }
+.lp-path li[data-side="right"] { margin-left: 50%; padding: 0 0 16px 44px; text-align: left; margin-top: -28px; }
+.lp-path-dot { position: absolute; top: 2px; right: -19px; display: grid; place-items: center; width: 38px; height: 38px; border: 3px solid var(--amber); border-radius: 50%; background: var(--navy); color: var(--amber); font: 800 0.95rem var(--font-display); }
+.lp-path li[data-side="right"] .lp-path-dot { right: auto; left: -19px; }
+.lp-path-text { display: grid; gap: 3px; }
+.lp-path-kind { color: #B45309; font: 700 0.72rem var(--font-mono); letter-spacing: 0.1em; text-transform: uppercase; }
+.lp-path-text b { color: var(--ink); font: 800 1.2rem/1.25 var(--font-display); letter-spacing: -0.015em; }
+.lp-path-text small { color: var(--muted); font-size: 0.92rem; }
+:root[data-theme="dark"] .lp-path-kind { color: var(--amber); }
+:root[data-theme="dark"] .lp-path-dot { background: #0E2742; }
+.lp-capstone { position: relative; display: grid; justify-items: center; gap: 10px; max-width: 760px; margin: 0 auto; padding: 34px 36px 32px; border-radius: 22px; background: linear-gradient(135deg, #0E2742, var(--navy)); color: #FFFFFF; text-align: center; box-shadow: 0 22px 50px rgba(1, 18, 41, 0.32), inset 0 0 0 2px var(--amber), 0 0 0 8px color-mix(in srgb, var(--amber) 20%, transparent); }
+.lp-capstone-badge { display: inline-flex; align-items: center; gap: 8px; padding: 5px 14px; border-radius: 99px; background: var(--amber); color: var(--navy); font: 800 0.74rem var(--font-mono); letter-spacing: 0.1em; text-transform: uppercase; }
+.lp-capstone-badge svg { width: 16px; height: 16px; stroke-width: 2.8; }
+.lp-capstone h3 { color: #FFFFFF; font: 800 clamp(1.5rem, 3vw, 2.2rem)/1.15 var(--font-display); letter-spacing: -0.025em; }
+.lp-capstone p { max-width: 56ch; color: #C5D0E0; font-size: 1.04rem; line-height: 1.6; }
+.lp-capstone small { color: var(--amber); font: 600 0.82rem var(--font-mono); letter-spacing: 0.08em; text-transform: uppercase; }
+@media (max-width: 760px) {
+  .lp-path::before { left: 19px; margin-left: -1.5px; }
+  .lp-path li, .lp-path li[data-side="right"] { width: auto; margin-left: 0; padding: 0 0 26px 56px; text-align: left; }
+  .lp-path-dot, .lp-path li[data-side="right"] .lp-path-dot { right: auto; left: 0; }
+  .lp-capstone { padding: 26px 20px; }
+}

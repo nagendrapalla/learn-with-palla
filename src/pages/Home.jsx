@@ -217,15 +217,24 @@ export default function Home() {
             <h2 id="build-heading">Eight projects. <em>One portfolio that speaks for you.</em></h2>
             <p>Every module ends in a project on realistic data. Seven stand on their own, and the capstone ties them together.</p>
           </div>
-          <ol className="lp-index">
-            {[...projects, ["An end-to-end analytics capstone", "Portfolio and Job Prep", "Capstone"]].map(([name, course, kind], index) => (
-              <li className={kind === "Capstone" ? "is-capstone" : undefined} key={name}>
-                <span className="lp-index-no">{String(index + 1).padStart(2, "0")}</span>
-                <span className="lp-index-text"><b>{name}</b><small>{course}</small></span>
-                <span className="lp-index-kind">{kind}</span>
+          <ol className="lp-path">
+            {projects.map(([name, course, kind], index) => (
+              <li data-side={index % 2 === 0 ? "left" : "right"} key={name}>
+                <span className="lp-path-dot" aria-hidden="true">{index + 1}</span>
+                <div className="lp-path-text">
+                  <span className="lp-path-kind">{kind}</span>
+                  <b>{name}</b>
+                  <small>{course}</small>
+                </div>
               </li>
             ))}
           </ol>
+          <div className="lp-capstone">
+            <span className="lp-capstone-badge"><Icon name="check" /> Project 8 · Capstone</span>
+            <h3>An end-to-end analytics capstone</h3>
+            <p>A business question, cleaned data, SQL, an analysis, a dashboard, validated AI use and a recommendation. Every earlier project feeds into it.</p>
+            <small>Portfolio and Job Prep</small>
+          </div>
         </div>
       </section>
 
