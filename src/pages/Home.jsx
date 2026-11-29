@@ -1,8 +1,6 @@
 import { Link } from "react-router-dom";
 import { Icon } from "../components/Icons.jsx";
-import { CourseArt } from "../components/CourseArt.jsx";
 import { LIVE_COURSES, PATHS } from "../lib/curriculum.js";
-import { useProgress } from "../lib/progress.js";
 import { homeSeo } from "../lib/seo.js";
 import { useSeo } from "../lib/useSeo.js";
 
@@ -33,27 +31,6 @@ const faqs = [
   { q: "What does Coming soon mean?", a: "The roadmap of the course is public, so you can see where it is going. Lessons open one level at a time, after they are written and checked." },
   { q: "What about other roles?", a: "The whole site is focused on the data analyst role for now. The Roles page lists the roles that may follow." },
 ];
-
-// One course as a card: its picture, where it sits in the route, what it covers, and whether it is open.
-function CourseCard({ course, number, stage, tone }) {
-  const live = course.status === "live";
-  const progress = useProgress(course.slug);
-  const facts = [course.totalLessons ? `${course.totalLessons} lessons` : null, course.totalProjects ? `${course.totalProjects} ${course.totalProjects === 1 ? "project" : "projects"}` : null].filter(Boolean).join(" · ");
-  return (
-    <Link className={`lp-card${live ? " is-open" : ""}`} data-tone={tone} to={course.path}>
-      <span className="lp-card-art" aria-hidden="true"><CourseArt course={course} label={false} /></span>
-      <span className="lp-card-body">
-        <span className="lp-card-step"><b>{String(number).padStart(2, "0")}</b> {stage}</span>
-        <strong>{course.title}</strong>
-        <span className="lp-card-lede">{course.lede || course.description}</span>
-        <span className="lp-card-foot">
-          <small>{facts}</small>
-          <span className={`lp-tag ${live ? "is-open" : ""}`}>{live ? (progress.started ? `${progress.percent}% done` : "Open now") : "Coming soon"}</span>
-        </span>
-      </span>
-    </Link>
-  );
-}
 
 export default function Home() {
   useSeo(homeSeo());
@@ -130,14 +107,29 @@ export default function Home() {
           <div className="lp-head">
             <span className="kicker">The route</span>
             <h2 id="route-heading">{totals.courses} courses, five stages.</h2>
-            <p>Take them in order. Each one builds on the last, and nothing is taught twice.</p>
+            <p>Take them in order. Each one builds on the last, and nothing is taught twice. The Courses page has the details of every course.</p>
           </div>
-          <div className="lp-cards">
-            {stages.flatMap((stage, stageIndex) => stage.steps.map((course) => ({ course, stage: stage.title, tone: stageIndex + 1 }))).map(({ course, stage, tone }, index) => (
-              <CourseCard course={course} number={index + 1} stage={stage} tone={tone} key={course.slug} />
-            ))}
-          </div>
-          <p className="lp-more"><Link className="section-link" to="/courses">Course details <Icon name="arrow" /></Link></p>
+          <ol className="lp-plain">
+            {stages.map((stage, index) => {
+              const start = stages.slice(0, index).reduce((sum, item) => sum + item.steps.length, 0);
+              return (
+                <li key={stage.title}>
+                  <span className="lp-step">{index + 1}</span>
+                  <div>
+                    <h3>{stage.title}</h3>
+                    <ul>
+                      {stage.steps.map((course, position) => (
+                        <li key={course.slug}><b>{String(start + position + 1).padStart(2, "0")}</b> {course.title}</li>
+                      ))}
+                    </ul>
+                  </div>
+                </li>
+              );
+            })}
+          </ol>
+          <p className="lp-more">
+            <Link className="btn btn-primary btn-lg" to="/courses">See course details <Icon name="arrow" /></Link>
+          </p>
         </div>
       </section>
 
