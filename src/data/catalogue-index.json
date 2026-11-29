@@ -1,0 +1,26 @@
+{
+  "courses": {
+    "software-architecture": {
+      "publishedCount": 38,
+      "totalLessons": 60,
+      "totalProjects": 0,
+      "firstPath": "/software-architecture/think-like-a-software-architect"
+    },
+    "python": {
+      "publishedCount": 188,
+      "totalLessons": 162,
+      "totalProjects": 26,
+      "firstPath": "/python/what-python-is-and-why-so-many-people-use-it"
+    },
+    "java": {
+      "publishedCount": 169,
+      "totalLessons": 143,
+      "totalProjects": 26,
+      "firstPath": "/java/what-java-is-and-why-so-many-systems-run-on-it"
+    }
+  },
+  "sharedTitles": [
+    "Module 3: Operators and Expressions",
+    "Module 4: Conditional Statements and Loops"
+  ]
+}

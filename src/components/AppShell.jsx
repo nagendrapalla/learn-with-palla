@@ -4,7 +4,7 @@ import { Brand, ThemeToggle } from "./Chrome.jsx";
 import { CourseOutline, ProgressBar } from "./Course.jsx";
 import { CookieSettingsLink } from "./Consent.jsx";
 import { Icon } from "./Icons.jsx";
-import { getCourse, lessonFromPath } from "../lib/curriculum.js";
+import { getCourse } from "../lib/curriculum.js";
 import { useProgress } from "../lib/progress.js";
 
 function LessonSidebar({ lesson }) {
@@ -36,9 +36,8 @@ function LessonSidebar({ lesson }) {
 }
 
 // Sidebar (course outline) + content window, used on lesson pages.
-export function AppShell({ children }) {
+export function AppShell({ lesson: lessonMatch, children }) {
   const { pathname } = useLocation();
-  const lessonMatch = lessonFromPath(pathname);
   const [open, setOpen] = useState(false);
 
   useEffect(() => {

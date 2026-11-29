@@ -24,6 +24,8 @@ jobs:
           node-version: 22
           cache: npm
       - run: npm ci
+      # The course catalogue is valid and its generated index (counts, shared titles) is up to date.
+      - run: npm run catalogue -- --check
       # The site address makes the build write canonical links and sitemap.xml, which the checks need.
       - run: npm run build
         env:

@@ -18,7 +18,7 @@ Measured from a production build of `main` once Java was added (three Published 
 | Files per page | about 3.2 (it was 3.3 with two courses, so the ratio is stable) |
 | Size | 65 MB deployed, of which 47 MB is the social cards. The repository's history was 29 MB before the Java cards were committed |
 | Build time | about 3 seconds for the full build, prerender and SEO audit |
-| Main JavaScript bundle | 229 KB (60 KB compressed). It was 154 KB before Java. Each course outline is imported directly into it (Python 109 KB, Java 85 KB of data), so every course added makes the first visit heavier. This is W2 |
+| Main JavaScript bundle | 229 KB (60 KB compressed). It was 154 KB before Java. It was 229 KB while every course outline shipped inside it. Since W2 (first part) it is 83 KB (25 KB compressed) and each outline loads only on that course's pages |
 | Lesson content | Loaded on demand, one chunk per lesson. Python's lesson source is 3.5 MB |
 | Learner progress | Saved in the browser only. No accounts, no server |
 | Verification | The Python verifier runs 6,514 checks on three Python versions, and the Java verifier 1,407 checks. CI runs the build, the site check and the Python verifier (on one version) on every pull request, and the Java verifier on JDK 21 and 25 when Java content changes |
@@ -100,6 +100,25 @@ outline alone is 109 KB uncompressed, and 63 of them would be several megabytes 
 
 Done: a new course can be added and made live by adding data and content only, and the main bundle does not
 grow with the number of courses.
+
+**Status.** The first part is built: the catalogue and outlines are split, the "announced" list is gone, status
+lives in one file, and `npm run new-course` scaffolds a course.
+
+- `src/data/catalogue.json` lists every course with its status (`live`, `soon` or `announced`). It is the one
+  place the site, the sitemap, the roadmap pages and the "Coming soon" list read.
+- `src/data/catalogue-index.json` holds the counts the site shows before an outline has loaded, and the lesson
+  titles two courses share. `npm run catalogue` writes it, `npm run build` rewrites it, and CI runs
+  `npm run catalogue -- --check`, so a stale copy fails the build.
+- `src/lib/courseBuilder.js` builds a course from its entry and outline. `src/lib/curriculum.js` is the
+  catalogue plus on-demand loading (`loadCourse`, and the `useCourse` hook in `src/lib/useCourse.js`).
+  `src/lib/allCourses.js` loads every outline at build time for prerender and the social cards.
+- The home page loads only the Software Architecture outline, the courses page none, a course page its own, and
+  search all of them (when someone searches). A learner with progress in a course loads that course's outline to
+  find where they stopped.
+- Content globs are generic (`src/content/*/*.js`), so a new course needs no code change.
+
+Not built yet: tracks, prerequisites, paths and phases as data (this part of W2 waits for W3), and the check that
+the docs and the data agree on course IDs and status.
 
 ### W3. Discovery and navigation for 60+ courses
 

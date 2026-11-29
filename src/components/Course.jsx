@@ -59,8 +59,8 @@ export function CourseCard({ course }) {
         </div>
         <div className="course-card-side">
           <ul className="fact-list">
-            <li><Icon name="book" /> {course.lessons.length} lessons published</li>
-            <li><Icon name="layers" /> {course.totalLessons}-{course.unit.toLowerCase()} roadmap</li>
+            <li><Icon name="book" /> {course.publishedCount} lessons published</li>
+            <li><Icon name="layers" /> {course.totalPlanned}-{course.unit.toLowerCase()} roadmap</li>
             <li><Icon name="target" /> Self-paced</li>
           </ul>
           {progress.started ? (
