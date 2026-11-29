@@ -997,10 +997,10 @@ a.tile:hover .tile-status:not(.is-done) { color: var(--accent); }
 
 /* Tools and skills come straight after the hero; the numbers follow. */
 .lp-numbers-section + .lp-white { padding-top: clamp(36px, 5vw, 64px); }
-.lp-hero + .lp-tools-section { padding-block: clamp(48px, 5.5vw, 76px); background: var(--bg-soft); }
+.lp-hero + .lp-tools-section { padding-block: clamp(42px, 4.8vw, 66px); background: var(--bg-soft); }
 .lp-tools-section + .lp-numbers-section { padding-top: clamp(40px, 5vw, 64px); }
 
 /* More room inside the tools and skills section. */
-.lp-tools-section .lp-tools ul { gap: 18px 12px; }
-.lp-tools-section .lp-tools p { margin-bottom: 22px; }
+.lp-tools-section .lp-tools ul { gap: 15px 12px; }
+.lp-tools-section .lp-tools p { margin-bottom: 20px; }
 .lp-tools-section .lp-tools { gap: 24px 48px; }
