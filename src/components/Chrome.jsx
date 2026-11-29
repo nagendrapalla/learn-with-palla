@@ -1,12 +1,8 @@
 import { useEffect, useState } from "react";
 import { Link, NavLink, useLocation } from "react-router-dom";
 import { Icon } from "./Icons.jsx";
-import { LIVE_COURSES, upcomingCourses } from "../lib/curriculum.js";
 import { useProgress } from "../lib/progress.js";
 import { toggleTheme, useTheme } from "../lib/theme.js";
-
-// The footer names only the first few upcoming courses. The Courses page lists them all.
-const FOOTER_SOON = 5;
 
 const navigation = [
   { to: "/", label: "Home" },
@@ -94,47 +90,25 @@ export function Header() {
 export function Footer() {
   return (
     <footer className="site-footer">
-      <div className="container footer-grid">
-        <div className="footer-about">
+      <div className="container footer-ask">
+        <div className="footer-pitch">
           <Brand />
           <p>
-            Free, hands-on courses for the data analyst role: Excel, SQL, Python, Power BI and AI-assisted analytics.
-            About 80% practice, 20% theory, and no account needed.
+            <b>Free for life.</b> Every course stays free, with no fees and no sign-up, ever.
+            If it helped you, please consider supporting the site.
           </p>
         </div>
-        <nav aria-label="Explore">
-          <h2>Explore</h2>
-          <Link to="/">Home</Link>
-          <Link to="/courses">All courses</Link>
-          <Link to="/roles">Roles</Link>
-          <Link to="/about">About me</Link>
-          <Link to="/about#contact">Chat on WhatsApp</Link>
-          <Link to="/about#support">Support this site</Link>
-          <Link to="/privacy">Privacy</Link>
-        </nav>
-        <nav aria-label="Courses">
-          <h2>Courses</h2>
-          {LIVE_COURSES.map((course) => (
-            <Link to={course.path} key={course.slug}>{course.title}</Link>
-          ))}
-          {upcomingCourses.slice(0, FOOTER_SOON).map((course) =>
-            course.href ? (
-              <Link className="footer-soon" to={course.href} key={course.slug}>
-                {course.title} <em>Soon</em>
-              </Link>
-            ) : (
-              <span className="footer-soon" key={course.slug}>
-                {course.title} <em>Soon</em>
-              </span>
-            ),
-          )}
-          {upcomingCourses.length > FOOTER_SOON ? <Link className="footer-soon" to="/courses">{upcomingCourses.length - FOOTER_SOON} more coming soon</Link> : null}
-          <Link to="/search">Search lessons</Link>
-        </nav>
+        <Link className="btn btn-primary" to="/about#support">Support the site</Link>
       </div>
       <div className="container footer-base">
-        <p>Made by Nagendra Palla for people who like to build</p>
-        <p>Free to learn, with no account needed.</p>
+        <nav aria-label="Footer">
+          <Link to="/courses">Courses</Link>
+          <Link to="/roles">Roles</Link>
+          <Link to="/about">About</Link>
+          <Link to="/about#contact">Contact</Link>
+          <Link to="/privacy">Privacy</Link>
+        </nav>
+        <p>Made by Nagendra Palla</p>
       </div>
     </footer>
   );

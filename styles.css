@@ -529,14 +529,10 @@ a.tile:hover .tile-status:not(.is-done) { color: var(--accent); }
 
 /* ---------- Footer ---------- */
 .site-footer { margin-top: auto; background: var(--navy); color: #C5D0E0; }
-.footer-grid { display: grid; grid-template-columns: minmax(0, 1.4fr) repeat(2, minmax(0, 1fr)); gap: 32px 48px; padding-block: 36px 24px; }
-.footer-about p { max-width: 36ch; margin-top: 14px; font-size: 0.92rem; }
 .site-footer h2 { margin-bottom: 14px; color: #FFFFFF; font-family: var(--font-mono); font-size: 0.74rem; font-weight: 500; letter-spacing: 0.12em; text-transform: uppercase; }
 .site-footer nav { display: grid; align-content: start; gap: 9px; }
 .site-footer nav h2 { margin-bottom: 5px; }
 .site-footer nav a { color: #C5D0E0; font-size: 0.92rem; text-decoration: none; }
-.footer-soon { color: #8FA0B6; font-size: 0.92rem; }
-.footer-soon em { margin-left: 6px; padding: 1px 7px; border-radius: 99px; background: rgba(248, 161, 8, 0.16); color: var(--amber-soft); font-size: 0.7rem; font-style: normal; font-weight: 600; }
 .site-footer nav a:hover { color: var(--amber-soft); }
 .footer-base { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 8px 24px; padding-block: 14px 18px; border-top: 1px solid rgba(255, 255, 255, 0.1); color: #8FA0B6; font-size: 0.82rem; }
 
@@ -612,7 +608,6 @@ a.tile:hover .tile-status:not(.is-done) { color: var(--accent); }
   .course-hero-grid { grid-template-columns: minmax(0, 1fr); }
   .enroll-card { max-width: 360px; }
   .creator, .faq, .about-grid { grid-template-columns: minmax(0, 1fr); }
-  .footer-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }
 @media (max-width: 960px) {
   .include-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
@@ -638,7 +633,6 @@ a.tile:hover .tile-status:not(.is-done) { color: var(--accent); }
   .card-actions .btn { width: 100%; }
   .lesson-toolbar { align-items: flex-start; flex-direction: column; }
   .lesson-toolbar .btn { width: 100%; }
-  .footer-grid { grid-template-columns: minmax(0, 1fr); gap: 28px; padding-block: 40px 28px; }
   .caption { min-height: 9em; }
 }
 @media (prefers-reduced-motion: reduce) {
@@ -928,3 +922,13 @@ a.tile:hover .tile-status:not(.is-done) { color: var(--accent); }
   .lp-resume { flex-wrap: wrap; gap: 12px; }
   .lp-resume > div, .lp-resume .progress { flex: 1 1 100%; }
 }
+
+/* ---------- Footer: one ask, one row of links ---------- */
+.footer-ask { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 20px 40px; padding-block: 36px 24px; }
+.footer-pitch { display: grid; gap: 12px; max-width: 60ch; }
+.footer-pitch p { color: #C5D0E0; font-size: 0.98rem; }
+.footer-pitch b { color: var(--amber-soft); }
+.footer-base { align-items: center; padding-block: 16px 22px; }
+.footer-base nav { display: flex; flex-wrap: wrap; gap: 6px 22px; }
+.footer-base nav a { color: #C5D0E0; font-size: 0.9rem; text-decoration: none; }
+.footer-base nav a:hover { color: var(--amber-soft); }
