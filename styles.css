@@ -1123,3 +1123,7 @@ a.tile:hover .tile-status:not(.is-done) { color: var(--accent); }
 .sidebar .status-icon svg { width: 11px; height: 11px; }
 .sidebar .lesson-row.is-current { background: rgba(248, 161, 8, 0.2); }
 .sidebar-back { font-size: 0.82rem; }
+
+/* Sidebar: only the Course content block keeps a background. Modules and lessons sit directly on the sidebar. */
+.sidebar .week-panel, .sidebar .week-head { background: none; }
+.sidebar .week-panel { border-color: rgba(255, 255, 255, 0.1); }
