@@ -26,6 +26,13 @@ function numberExercises(sections) {
   return found.map((block, index) => ({ ...block, n: index + 1, total: found.length }));
 }
 
+// Pages the analyst course does not show (interpreter internals, match, packages, hashing, deque, mocks, closures,
+// recursion and the like). Questions and recap lines about them are left out of the review and interview pages.
+const NOT_IN_COURSE = /bytecode|\.pyc|__pycache__|CPython|PyPy|Jython|IronPython|MicroPython|\bimplementations?\b|match-case|\bcase _|\bmatch\b[^."]{0,50}\b(case|pattern)|__main__|__name__|__init__\.py|relative import|\bseek\(|\btell\(|binary file|\bhash\b|__hash__|\bdeque\b|ChainMap|OrderedDict|unittest\.mock|\bmocks?\b|doctest|\bcoverage\b|\*args|\*\*kwargs|closure|nonlocal|\brecurs|functools|lru_cache|nested loops?|pyramid/i;
+const keep = (items = []) => items.filter((item) => !NOT_IN_COURSE.test(JSON.stringify(item)));
+// The modules the course shows. The pages of the hidden modules are kept as they were.
+const SHOWN_MODULES = new Set([1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 13, 18, 20]);
+
 export function makePythonPage(c) {
   const exercises = numberExercises(c.sections);
   const byId = new Map(exercises.map((exercise) => [exercise.id, exercise]));
@@ -50,6 +57,24 @@ export function makePythonPage(c) {
   });
   if (c.references) sections[sections.length - 1].references = c.references;
 
+  // Review and interview pages only ask about what the course shows: questions, recap lines and takeaways about
+  // pages the course does not have are left out.
+  const trim = SHOWN_MODULES.has(c.module) && (c.kind === "review" || c.kind === "interview");
+  // A quiz question counts as being about a hidden page when its question, right answer or explanation is.
+  const aboutHidden = (item) => NOT_IN_COURSE.test([item.scenario, item.prompt, item.options?.[item.correct], item.explanation].filter(Boolean).join(" "));
+  const quiz = trim && c.kind === "review" ? (c.quiz || []).filter((item) => !aboutHidden(item)) : c.quiz || [];
+  if (trim) {
+    const fix = (text) => (typeof text === "string" ? text.replace(/\b\d+-question quiz/, `${quiz.length}-question quiz`).replace(/^(Fifteen|\d+) questions across/, `${quiz.length} questions across`) : text);
+    sections.forEach((section) => {
+      section.blocks = section.blocks.map((block) => {
+        if (block.type === "qa" || block.type === "list" || block.type === "takeaways") return { ...block, items: keep(block.items) };
+        if (block.type === "p" && c.kind === "review") return { ...block, text: fix(block.text) };
+        return block;
+      });
+    });
+    if (c.kind === "review") c = { ...c, objectives: c.objectives.map(fix) };
+  }
+
   return {
     format: "python",
     layout: "article",
@@ -66,7 +91,7 @@ export function makePythonPage(c) {
     estimatedDuration: `${c.minutes} minutes`,
     learningObjectives: c.objectives.map((text, i) => ({ id: `o${i + 1}`, text })),
     sections,
-    quizQuestions: (c.quiz || []).map((item, i) => ({ id: `q${i + 1}`, ...item })),
+    quizQuestions: quiz.map((item, i) => ({ id: `q${i + 1}`, ...item })),
     packSlug: c.packSlug,
     packTitle: c.packTitle,
     nextDayPreview: c.next,
@@ -211,6 +236,7 @@ export function overview(c) {
     takeaways: c.takeaways, next: c.next,
   });
 }
+
 
 // A module review: recap, mini project, a real-world case and a quiz.
 export function review(c) {
