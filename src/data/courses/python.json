@@ -746,7 +746,7 @@
               "number": 182,
               "title": "Project 9: clean a messy sales CSV with the standard library",
               "topic": "Clean a messy sales CSV",
-              "published": false
+              "published": true
             },
             {
               "id": "m10-survey-summary",
@@ -754,7 +754,7 @@
               "number": 183,
               "title": "Project 10: summarise survey results with the statistics module",
               "topic": "Summarise survey results",
-              "published": false
+              "published": true
             },
             {
               "id": "m10-daily-kpi-report",
@@ -762,7 +762,7 @@
               "number": 184,
               "title": "Project 11: a daily KPI report built from a log file",
               "topic": "A daily KPI report from a log file",
-              "published": false
+              "published": true
             },
             {
               "id": "m10-reconcile-exports",
@@ -770,7 +770,7 @@
               "number": 185,
               "title": "Project 12: reconcile two exports and list the mismatches",
               "topic": "Reconcile two exports",
-              "published": false
+              "published": true
             }
           ],
           "projects": [
