@@ -376,7 +376,7 @@ export default function LevelCoursePage({ course }) {
           {levels.map((level, levelIndex) => (
             <section className="pc-level" id={`level-${level.id}`} key={level.id} aria-labelledby={`h-${level.id}`}>
               <header>
-                <h3 id={`h-${level.id}`}><span>Level {levelIndex + 1}</span> {level.name.replace(/^Level \d+:\s*/, "")}</h3>
+                <h3 id={`h-${level.id}`}><span>{level.badge || `Level ${levelIndex + 1}`}</span> {level.name.replace(/^(Level \d+|Practice):\s*/, "")}</h3>
                 <p>{level.objective}</p>
               </header>
               <ol className="pc-mods">

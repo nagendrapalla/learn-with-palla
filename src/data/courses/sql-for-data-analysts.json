@@ -262,147 +262,6 @@
               "published": true
             }
           ]
-        },
-        {
-          "id": "m05",
-          "number": 5,
-          "title": "Beginner SQL Projects",
-          "summary": "Eight standalone reporting and data-cleaning projects on the ShopNova dataset.",
-          "topicCount": 0,
-          "projectCount": 8,
-          "plannedLessons": 8,
-          "projects": [
-            "Regional customer mailing list",
-            "Top-10 premium product catalogue",
-            "Quarterly shipped-orders audit",
-            "Clean order-status summary",
-            "Monthly revenue and order KPIs",
-            "Category and subcategory revenue breakdown",
-            "Order-size segmentation report",
-            "Win-back list of customers with zero orders"
-          ],
-          "items": [
-            {
-              "id": "m05-overview",
-              "kind": "overview",
-              "number": 0,
-              "title": "Module 5: Beginner SQL Projects",
-              "topic": "Eight standalone reporting and data-cleaning projects",
-              "published": true
-            },
-            {
-              "id": "m05-p01",
-              "kind": "project",
-              "number": 17,
-              "title": "Project 1: Regional customer mailing list",
-              "topic": "Clean, sorted mailing list for California customers",
-              "published": true,
-              "difficulty": 1,
-              "minutes": 15,
-              "tags": [
-                "Starter",
-                "ShopNova"
-              ]
-            },
-            {
-              "id": "m05-p02",
-              "kind": "project",
-              "number": 18,
-              "title": "Project 2: Top-10 premium product catalogue",
-              "topic": "Top 10 products by list_price with tie-breaking",
-              "published": true,
-              "difficulty": 1,
-              "minutes": 15,
-              "tags": [
-                "Starter",
-                "ShopNova"
-              ]
-            },
-            {
-              "id": "m05-p03",
-              "kind": "project",
-              "number": 19,
-              "title": "Project 3: Quarterly shipped-orders audit",
-              "topic": "Q1 2025 shipped orders using half-open date ranges",
-              "published": true,
-              "difficulty": 1,
-              "minutes": 15,
-              "tags": [
-                "Starter",
-                "ShopNova"
-              ]
-            },
-            {
-              "id": "m05-p04",
-              "kind": "project",
-              "number": 20,
-              "title": "Project 4: Clean order-status summary",
-              "topic": "Normalise status labels and summarise orders and revenue",
-              "published": true,
-              "difficulty": 1,
-              "minutes": 15,
-              "tags": [
-                "Starter",
-                "ShopNova"
-              ]
-            },
-            {
-              "id": "m05-p05",
-              "kind": "project",
-              "number": 21,
-              "title": "Project 5: Monthly revenue and order KPIs",
-              "topic": "Monthly orders, unique customers, revenue, and AOV",
-              "published": true,
-              "difficulty": 1,
-              "minutes": 15,
-              "tags": [
-                "Starter",
-                "ShopNova"
-              ]
-            },
-            {
-              "id": "m05-p06",
-              "kind": "project",
-              "number": 22,
-              "title": "Project 6: Category and subcategory revenue breakdown",
-              "topic": "Join order_items and products and reconcile totals",
-              "published": true,
-              "difficulty": 1,
-              "minutes": 15,
-              "tags": [
-                "Starter",
-                "ShopNova"
-              ]
-            },
-            {
-              "id": "m05-p07",
-              "kind": "project",
-              "number": 23,
-              "title": "Project 7: Order-size segmentation report",
-              "topic": "Segment orders into Small, Medium, and Large",
-              "published": true,
-              "difficulty": 1,
-              "minutes": 15,
-              "tags": [
-                "Starter",
-                "ShopNova"
-              ]
-            },
-            {
-              "id": "m05-p08",
-              "kind": "project",
-              "number": 24,
-              "title": "Project 8: Win-back list of customers with zero orders",
-              "topic": "Find customers with no orders using LEFT JOIN",
-              "published": true,
-              "difficulty": 1,
-              "minutes": 15,
-              "tags": [
-                "Starter",
-                "ShopNova"
-              ]
-            }
-          ]
         }
       ]
     },
@@ -713,147 +572,6 @@
               "published": true
             }
           ]
-        },
-        {
-          "id": "m11",
-          "number": 11,
-          "title": "Intermediate SQL Projects",
-          "summary": "Eight business-reporting and window-function projects across ShopNova, LeadForge, and PeopleOps.",
-          "topicCount": 0,
-          "projectCount": 8,
-          "plannedLessons": 8,
-          "projects": [
-            "Net revenue by category (gross minus refunds)",
-            "Orphaned orders and items reconciliation",
-            "Org-chart depth with loop protection",
-            "Latest order per customer",
-            "Top 3 products per category with tie handling",
-            "Cumulative daily revenue and 7-day moving average",
-            "Month-over-month revenue growth report",
-            "Customer deciles and Pareto 80/20 analysis"
-          ],
-          "items": [
-            {
-              "id": "m11-overview",
-              "kind": "overview",
-              "number": 0,
-              "title": "Module 11: Intermediate SQL Projects",
-              "topic": "Eight business-reporting and window-function projects",
-              "published": true
-            },
-            {
-              "id": "m11-p01",
-              "kind": "project",
-              "number": 45,
-              "title": "Project 9: Net revenue by category",
-              "topic": "Gross minus refunds without fan-out",
-              "published": true,
-              "difficulty": 2,
-              "minutes": 15,
-              "tags": [
-                "Intermediate",
-                "CTEs & Windows"
-              ]
-            },
-            {
-              "id": "m11-p02",
-              "kind": "project",
-              "number": 46,
-              "title": "Project 10: Orphaned orders and items reconciliation",
-              "topic": "Two-sided orphan audit",
-              "published": true,
-              "difficulty": 2,
-              "minutes": 15,
-              "tags": [
-                "Intermediate",
-                "CTEs & Windows"
-              ]
-            },
-            {
-              "id": "m11-p03",
-              "kind": "project",
-              "number": 47,
-              "title": "Project 11: Org-chart depth with loop protection",
-              "topic": "Recursive CTE with depth guard",
-              "published": true,
-              "difficulty": 2,
-              "minutes": 15,
-              "tags": [
-                "Intermediate",
-                "CTEs & Windows"
-              ]
-            },
-            {
-              "id": "m11-p04",
-              "kind": "project",
-              "number": 48,
-              "title": "Project 12: Latest order per customer",
-              "topic": "ROW_NUMBER() latest-per-group",
-              "published": true,
-              "difficulty": 2,
-              "minutes": 15,
-              "tags": [
-                "Intermediate",
-                "CTEs & Windows"
-              ]
-            },
-            {
-              "id": "m11-p05",
-              "kind": "project",
-              "number": 49,
-              "title": "Project 13: Top 3 products per category with tie handling",
-              "topic": "DENSE_RANK() Top-3 per category",
-              "published": true,
-              "difficulty": 2,
-              "minutes": 15,
-              "tags": [
-                "Intermediate",
-                "CTEs & Windows"
-              ]
-            },
-            {
-              "id": "m11-p06",
-              "kind": "project",
-              "number": 50,
-              "title": "Project 14: Cumulative daily revenue and 7-day moving average",
-              "topic": "Running sum and 7-day MA",
-              "published": true,
-              "difficulty": 2,
-              "minutes": 15,
-              "tags": [
-                "Intermediate",
-                "CTEs & Windows"
-              ]
-            },
-            {
-              "id": "m11-p07",
-              "kind": "project",
-              "number": 51,
-              "title": "Project 15: Month-over-month revenue growth report",
-              "topic": "LAG() MoM growth",
-              "published": true,
-              "difficulty": 2,
-              "minutes": 15,
-              "tags": [
-                "Intermediate",
-                "CTEs & Windows"
-              ]
-            },
-            {
-              "id": "m11-p08",
-              "kind": "project",
-              "number": 52,
-              "title": "Project 16: Customer deciles and Pareto 80/20 analysis",
-              "topic": "NTILE(10) customer deciles",
-              "published": true,
-              "difficulty": 2,
-              "minutes": 15,
-              "tags": [
-                "Intermediate",
-                "CTEs & Windows"
-              ]
-            }
-          ]
         }
       ]
     },
@@ -1043,6 +761,301 @@
               "title": "Module 14 review",
               "topic": "Recap and 15-question quiz",
               "published": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "practice",
+      "badge": "Practice",
+      "name": "Practice: Projects & Interview Questions",
+      "short": "Practice",
+      "objective": "Apply everything across 26 hands-on SQL projects (Beginner to Advanced) and prepare for interviews with module-by-module Q&A.",
+      "completion": [
+        "Solve 26 end-to-end SQL analytics projects across ShopNova, TrustBank, LeadForge, PeopleOps, and AdPulse",
+        "Explain every SQL concept, edge case, and tuning trade-off in technical interviews"
+      ],
+      "modules": [
+        {
+          "id": "m05",
+          "number": 5,
+          "title": "Beginner SQL Projects",
+          "summary": "Eight standalone reporting and data-cleaning projects on the ShopNova dataset.",
+          "topicCount": 0,
+          "projectCount": 8,
+          "plannedLessons": 8,
+          "projects": [
+            "Regional customer mailing list",
+            "Top-10 premium product catalogue",
+            "Quarterly shipped-orders audit",
+            "Clean order-status summary",
+            "Monthly revenue and order KPIs",
+            "Category and subcategory revenue breakdown",
+            "Order-size segmentation report",
+            "Win-back list of customers with zero orders"
+          ],
+          "items": [
+            {
+              "id": "m05-overview",
+              "kind": "overview",
+              "number": 0,
+              "title": "Module 5: Beginner SQL Projects",
+              "topic": "Eight standalone reporting and data-cleaning projects",
+              "published": true
+            },
+            {
+              "id": "m05-p01",
+              "kind": "project",
+              "number": 17,
+              "title": "Project 1: Regional customer mailing list",
+              "topic": "Clean, sorted mailing list for California customers",
+              "published": true,
+              "difficulty": 1,
+              "minutes": 15,
+              "tags": [
+                "Starter",
+                "ShopNova"
+              ]
+            },
+            {
+              "id": "m05-p02",
+              "kind": "project",
+              "number": 18,
+              "title": "Project 2: Top-10 premium product catalogue",
+              "topic": "Top 10 products by list_price with tie-breaking",
+              "published": true,
+              "difficulty": 1,
+              "minutes": 15,
+              "tags": [
+                "Starter",
+                "ShopNova"
+              ]
+            },
+            {
+              "id": "m05-p03",
+              "kind": "project",
+              "number": 19,
+              "title": "Project 3: Quarterly shipped-orders audit",
+              "topic": "Q1 2025 shipped orders using half-open date ranges",
+              "published": true,
+              "difficulty": 1,
+              "minutes": 15,
+              "tags": [
+                "Starter",
+                "ShopNova"
+              ]
+            },
+            {
+              "id": "m05-p04",
+              "kind": "project",
+              "number": 20,
+              "title": "Project 4: Clean order-status summary",
+              "topic": "Normalise status labels and summarise orders and revenue",
+              "published": true,
+              "difficulty": 1,
+              "minutes": 15,
+              "tags": [
+                "Starter",
+                "ShopNova"
+              ]
+            },
+            {
+              "id": "m05-p05",
+              "kind": "project",
+              "number": 21,
+              "title": "Project 5: Monthly revenue and order KPIs",
+              "topic": "Monthly orders, unique customers, revenue, and AOV",
+              "published": true,
+              "difficulty": 1,
+              "minutes": 15,
+              "tags": [
+                "Starter",
+                "ShopNova"
+              ]
+            },
+            {
+              "id": "m05-p06",
+              "kind": "project",
+              "number": 22,
+              "title": "Project 6: Category and subcategory revenue breakdown",
+              "topic": "Join order_items and products and reconcile totals",
+              "published": true,
+              "difficulty": 1,
+              "minutes": 15,
+              "tags": [
+                "Starter",
+                "ShopNova"
+              ]
+            },
+            {
+              "id": "m05-p07",
+              "kind": "project",
+              "number": 23,
+              "title": "Project 7: Order-size segmentation report",
+              "topic": "Segment orders into Small, Medium, and Large",
+              "published": true,
+              "difficulty": 1,
+              "minutes": 15,
+              "tags": [
+                "Starter",
+                "ShopNova"
+              ]
+            },
+            {
+              "id": "m05-p08",
+              "kind": "project",
+              "number": 24,
+              "title": "Project 8: Win-back list of customers with zero orders",
+              "topic": "Find customers with no orders using LEFT JOIN",
+              "published": true,
+              "difficulty": 1,
+              "minutes": 15,
+              "tags": [
+                "Starter",
+                "ShopNova"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "m11",
+          "number": 11,
+          "title": "Intermediate SQL Projects",
+          "summary": "Eight business-reporting and window-function projects across ShopNova, LeadForge, and PeopleOps.",
+          "topicCount": 0,
+          "projectCount": 8,
+          "plannedLessons": 8,
+          "projects": [
+            "Net revenue by category (gross minus refunds)",
+            "Orphaned orders and items reconciliation",
+            "Org-chart depth with loop protection",
+            "Latest order per customer",
+            "Top 3 products per category with tie handling",
+            "Cumulative daily revenue and 7-day moving average",
+            "Month-over-month revenue growth report",
+            "Customer deciles and Pareto 80/20 analysis"
+          ],
+          "items": [
+            {
+              "id": "m11-overview",
+              "kind": "overview",
+              "number": 0,
+              "title": "Module 11: Intermediate SQL Projects",
+              "topic": "Eight business-reporting and window-function projects",
+              "published": true
+            },
+            {
+              "id": "m11-p01",
+              "kind": "project",
+              "number": 45,
+              "title": "Project 9: Net revenue by category",
+              "topic": "Gross minus refunds without fan-out",
+              "published": true,
+              "difficulty": 2,
+              "minutes": 15,
+              "tags": [
+                "Intermediate",
+                "CTEs & Windows"
+              ]
+            },
+            {
+              "id": "m11-p02",
+              "kind": "project",
+              "number": 46,
+              "title": "Project 10: Orphaned orders and items reconciliation",
+              "topic": "Two-sided orphan audit",
+              "published": true,
+              "difficulty": 2,
+              "minutes": 15,
+              "tags": [
+                "Intermediate",
+                "CTEs & Windows"
+              ]
+            },
+            {
+              "id": "m11-p03",
+              "kind": "project",
+              "number": 47,
+              "title": "Project 11: Org-chart depth with loop protection",
+              "topic": "Recursive CTE with depth guard",
+              "published": true,
+              "difficulty": 2,
+              "minutes": 15,
+              "tags": [
+                "Intermediate",
+                "CTEs & Windows"
+              ]
+            },
+            {
+              "id": "m11-p04",
+              "kind": "project",
+              "number": 48,
+              "title": "Project 12: Latest order per customer",
+              "topic": "ROW_NUMBER() latest-per-group",
+              "published": true,
+              "difficulty": 2,
+              "minutes": 15,
+              "tags": [
+                "Intermediate",
+                "CTEs & Windows"
+              ]
+            },
+            {
+              "id": "m11-p05",
+              "kind": "project",
+              "number": 49,
+              "title": "Project 13: Top 3 products per category with tie handling",
+              "topic": "DENSE_RANK() Top-3 per category",
+              "published": true,
+              "difficulty": 2,
+              "minutes": 15,
+              "tags": [
+                "Intermediate",
+                "CTEs & Windows"
+              ]
+            },
+            {
+              "id": "m11-p06",
+              "kind": "project",
+              "number": 50,
+              "title": "Project 14: Cumulative daily revenue and 7-day moving average",
+              "topic": "Running sum and 7-day MA",
+              "published": true,
+              "difficulty": 2,
+              "minutes": 15,
+              "tags": [
+                "Intermediate",
+                "CTEs & Windows"
+              ]
+            },
+            {
+              "id": "m11-p07",
+              "kind": "project",
+              "number": 51,
+              "title": "Project 15: Month-over-month revenue growth report",
+              "topic": "LAG() MoM growth",
+              "published": true,
+              "difficulty": 2,
+              "minutes": 15,
+              "tags": [
+                "Intermediate",
+                "CTEs & Windows"
+              ]
+            },
+            {
+              "id": "m11-p08",
+              "kind": "project",
+              "number": 52,
+              "title": "Project 16: Customer deciles and Pareto 80/20 analysis",
+              "topic": "NTILE(10) customer deciles",
+              "published": true,
+              "difficulty": 2,
+              "minutes": 15,
+              "tags": [
+                "Intermediate",
+                "CTEs & Windows"
+              ]
             }
           ]
         },

@@ -1036,7 +1036,8 @@
       "levelIds": [
         "beginner",
         "intermediate",
-        "advanced"
+        "advanced",
+        "practice"
       ],
       "moduleCount": 16
     },
@@ -1128,7 +1129,6 @@
     "Module 10 interview questions",
     "Module 11 interview questions",
     "Module 12 interview questions",
-    "Module 13 interview questions",
     "Module 14 interview questions",
     "Module 15 interview questions",
     "Module 16 interview questions",
