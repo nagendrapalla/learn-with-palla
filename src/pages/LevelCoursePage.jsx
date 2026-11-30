@@ -306,10 +306,6 @@ export default function LevelCoursePage({ course }) {
             <h2 id="how-heading">20% reading, <em>80% doing</em></h2>
             <p className="pc-sub">Every lesson follows the same rhythm: a short idea first, then most of the time working on real data.</p>
             <HowArt />
-            <div className="pc-ratio" role="img" aria-label="A lesson is about 20 percent reading and 80 percent practice">
-              <span style={{ flex: 2 }}>20% idea</span>
-              <span style={{ flex: 8 }}>80% practice</span>
-            </div>
           </div>
           <ol className="pc-how">
             {how.map(([icon, title, text], index) => (

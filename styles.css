@@ -1085,11 +1085,6 @@ a.tile:hover .tile-status:not(.is-done) { color: var(--accent); }
 .pc-snap li:nth-child(1) { --tone: var(--t0); } .pc-snap li:nth-child(2) { --tone: var(--t1); } .pc-snap li:nth-child(3) { --tone: var(--t2); } .pc-snap li:nth-child(4) { --tone: var(--t3); }
 .pc-snap b { color: var(--tone); font: 800 clamp(2rem, 3.6vw, 2.9rem)/1 var(--font-display); letter-spacing: -0.04em; }
 .pc-snap span { color: #D5DEEA; font-size: 0.92rem; }
-
-.pc-ratio { display: flex; gap: 6px; max-width: 760px; margin: 20px 0 28px; }
-.pc-ratio span { padding: 9px 14px; border-radius: 10px; font: 700 0.78rem var(--font-mono); letter-spacing: 0.08em; text-transform: uppercase; white-space: nowrap; }
-.pc-ratio span:first-child { background: var(--navy); color: #FFFFFF; }
-.pc-ratio span:last-child { background: var(--amber); color: var(--navy); }
 .pc-how { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 16px; margin: 0; padding: 0; list-style: none; }
 .pc-how li { display: grid; gap: 8px; align-content: start; padding: 22px; border-radius: 18px; background: color-mix(in srgb, var(--tone) 10%, var(--surface)); }
 .pc-how h3 { margin: 6px 0 0; font-size: 1.12rem; }
@@ -1131,7 +1126,6 @@ a.tile:hover .tile-status:not(.is-done) { color: var(--accent); }
 }
 @media (max-width: 560px) {
   .pc-how { grid-template-columns: minmax(0, 1fr); }
-  .pc-ratio span { padding-inline: 10px; font-size: 0.7rem; }
 }
 
 .pc-facts { margin: 18px 0 0; color: #AFC0D6; font: 500 0.82rem var(--font-mono); letter-spacing: 0.04em; }
@@ -1187,7 +1181,6 @@ a.tile:hover .tile-status:not(.is-done) { color: var(--accent); }
 
 .pc-how-wrap { display: grid; grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.3fr); gap: clamp(28px, 5vw, 72px); align-items: start; }
 .pc-how-wrap .pc-sub { margin-bottom: 20px; }
-.pc-ratio { margin: 0; }
 .pc-how { display: grid; grid-template-columns: minmax(0, 1fr); gap: 0; margin: 0; padding: 0; list-style: none; }
 .pc-how li { display: grid; grid-template-columns: 3rem minmax(0, 1fr); gap: 12px; align-items: baseline; padding: 18px 0; border-top: 1px solid var(--line); border-radius: 0; background: none; }
 .pc-how li:last-child { border-bottom: 1px solid var(--line); }
@@ -1323,10 +1316,8 @@ a.tile:hover .tile-status:not(.is-done) { color: var(--accent); }
 
 /* How you learn, in colour: a picture on the left and a coloured icon for each step. */
 .pc-how-art { display: block; width: min(100%, 360px); margin: 4px 0 20px; border-radius: 22px; box-shadow: 0 14px 30px rgba(59, 130, 246, 0.28); }
-.pc-ratio span:first-child { background: #14B8A6; color: #FFFFFF; }
 .pc-how li { grid-template-columns: 52px minmax(0, 1fr); gap: 18px; align-items: center; padding: 18px 0; }
 .pc-how-icon { display: grid; place-items: center; width: 48px; height: 48px; border-radius: 15px; background: var(--tone); color: #FFFFFF; box-shadow: 0 8px 18px color-mix(in srgb, var(--tone) 35%, transparent); }
 .pc-how-icon svg { width: 23px; height: 23px; }
 .pc-how li[data-tone="1"] { --tone: #14B8A6; } .pc-how li[data-tone="2"] { --tone: #7C5CFC; } .pc-how li[data-tone="3"] { --tone: #F2557A; } .pc-how li[data-tone="4"] { --tone: #3B82F6; }
 .pc-how li h3 { font-size: 1.12rem; }
-.pc-how-wrap .pc-ratio { max-width: 360px; }
