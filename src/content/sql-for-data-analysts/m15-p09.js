@@ -2,11 +2,11 @@ import { makeSqlPage, part, ul, sql } from "./_kit.js";
 
 export default makeSqlPage({
   id: "m15-p09",
-  number: 9,
+  number: 25,
   module: 15,
   kind: "project",
-  eyebrow: "Module 15 · Project 9",
-  title: "Project 9: Account running balance and overdraft detector",
+  eyebrow: "Module 15 · Project 25",
+  title: "Project 25: Account running balance and overdraft detector",
   subtitle: "Compute running balance per account and list accounts that went negative.",
   minutes: 15,
   introduction: "Risk wants to know which TrustBank accounts ever went negative and on what date.",

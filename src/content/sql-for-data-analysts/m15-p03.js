@@ -2,11 +2,11 @@ import { makeSqlPage, part, ul, sqlTabs } from "./_kit.js";
 
 export default makeSqlPage({
   id: "m15-p03",
-  number: 3,
+  number: 19,
   module: 15,
   kind: "project",
-  eyebrow: "Module 15 · Project 3",
-  title: "Project 3: ShopNova cohort retention matrix",
+  eyebrow: "Module 15 · Project 19",
+  title: "Project 19: ShopNova cohort retention matrix",
   subtitle: "Build a Month-0 to Month-N cohort retention table.",
   minutes: 15,
   introduction: "Product wants to see monthly retention rates by first-order cohort.",

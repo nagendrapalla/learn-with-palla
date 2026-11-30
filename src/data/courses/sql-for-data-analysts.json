@@ -696,64 +696,64 @@
             {
               "id": "m11-p01",
               "kind": "project",
-              "number": 1,
-              "title": "Project 1: Net revenue by category",
+              "number": 9,
+              "title": "Project 9: Net revenue by category",
               "topic": "Gross minus refunds without fan-out",
               "published": true
             },
             {
               "id": "m11-p02",
               "kind": "project",
-              "number": 2,
-              "title": "Project 2: Orphaned orders and items reconciliation",
+              "number": 10,
+              "title": "Project 10: Orphaned orders and items reconciliation",
               "topic": "Two-sided orphan audit",
               "published": true
             },
             {
               "id": "m11-p03",
               "kind": "project",
-              "number": 3,
-              "title": "Project 3: Org-chart depth with loop protection",
+              "number": 11,
+              "title": "Project 11: Org-chart depth with loop protection",
               "topic": "Recursive CTE with depth guard",
               "published": true
             },
             {
               "id": "m11-p04",
               "kind": "project",
-              "number": 4,
-              "title": "Project 4: Latest order per customer",
+              "number": 12,
+              "title": "Project 12: Latest order per customer",
               "topic": "ROW_NUMBER() latest-per-group",
               "published": true
             },
             {
               "id": "m11-p05",
               "kind": "project",
-              "number": 5,
-              "title": "Project 5: Top 3 products per category with tie handling",
+              "number": 13,
+              "title": "Project 13: Top 3 products per category with tie handling",
               "topic": "DENSE_RANK() Top-3 per category",
               "published": true
             },
             {
               "id": "m11-p06",
               "kind": "project",
-              "number": 6,
-              "title": "Project 6: Cumulative daily revenue and 7-day moving average",
+              "number": 14,
+              "title": "Project 14: Cumulative daily revenue and 7-day moving average",
               "topic": "Running sum and 7-day MA",
               "published": true
             },
             {
               "id": "m11-p07",
               "kind": "project",
-              "number": 7,
-              "title": "Project 7: Month-over-month revenue growth report",
+              "number": 15,
+              "title": "Project 15: Month-over-month revenue growth report",
               "topic": "LAG() MoM growth",
               "published": true
             },
             {
               "id": "m11-p08",
               "kind": "project",
-              "number": 8,
-              "title": "Project 8: Customer deciles and Pareto 80/20 analysis",
+              "number": 16,
+              "title": "Project 16: Customer deciles and Pareto 80/20 analysis",
               "topic": "NTILE(10) customer deciles",
               "published": true
             }
@@ -982,80 +982,80 @@
             {
               "id": "m15-p01",
               "kind": "project",
-              "number": 1,
-              "title": "Project 1: Multi-stage lead conversion funnel",
+              "number": 17,
+              "title": "Project 17: Multi-stage lead conversion funnel",
               "topic": "Lead to opportunity to won funnel",
               "published": true
             },
             {
               "id": "m15-p02",
               "kind": "project",
-              "number": 2,
-              "title": "Project 2: Channel attribution funnel",
+              "number": 18,
+              "title": "Project 18: Channel attribution funnel",
               "topic": "Sessions, signups, and subscribers by channel",
               "published": true
             },
             {
               "id": "m15-p03",
               "kind": "project",
-              "number": 3,
-              "title": "Project 3: ShopNova cohort retention matrix",
+              "number": 19,
+              "title": "Project 19: ShopNova cohort retention matrix",
               "topic": "Month-0 to Month-N cohort retention",
               "published": true
             },
             {
               "id": "m15-p04",
               "kind": "project",
-              "number": 4,
-              "title": "Project 4: Repeat-purchase rate by acquisition channel",
+              "number": 20,
+              "title": "Project 20: Repeat-purchase rate by acquisition channel",
               "topic": "2+ order repeat rate by channel",
               "published": true
             },
             {
               "id": "m15-p05",
               "kind": "project",
-              "number": 5,
-              "title": "Project 5: RFM customer segmentation table",
+              "number": 21,
+              "title": "Project 21: RFM customer segmentation table",
               "topic": "NTILE(5) R, F, M scoring",
               "published": true
             },
             {
               "id": "m15-p06",
               "kind": "project",
-              "number": 6,
-              "title": "Project 6: AdPulse clickstream sessionisation",
+              "number": 22,
+              "title": "Project 22: AdPulse clickstream sessionisation",
               "topic": "LAG + running SUM sessionisation",
               "published": true
             },
             {
               "id": "m15-p07",
               "kind": "project",
-              "number": 7,
-              "title": "Project 7: Customer order streak analysis",
+              "number": 23,
+              "title": "Project 23: Customer order streak analysis",
               "topic": "date - ROW_NUMBER() streaks",
               "published": true
             },
             {
               "id": "m15-p08",
               "kind": "project",
-              "number": 8,
-              "title": "Project 8: TrustBank duplicate transaction cleanup",
+              "number": 24,
+              "title": "Project 24: TrustBank duplicate transaction cleanup",
               "topic": "ROW_NUMBER() deduplication",
               "published": true
             },
             {
               "id": "m15-p09",
               "kind": "project",
-              "number": 9,
-              "title": "Project 9: Account running balance and overdraft detector",
+              "number": 25,
+              "title": "Project 25: Account running balance and overdraft detector",
               "topic": "Signed running balance and overdrafts",
               "published": true
             },
             {
               "id": "m15-p10",
               "kind": "project",
-              "number": 10,
-              "title": "Project 10: Execution-plan audit and index tuning",
+              "number": 26,
+              "title": "Project 26: Execution-plan audit and index tuning",
               "topic": "Sargable rewrite and composite index",
               "published": true
             }

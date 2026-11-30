@@ -2,11 +2,11 @@ import { makeSqlPage, part, ul, sql } from "./_kit.js";
 
 export default makeSqlPage({
   id: "m15-p05",
-  number: 5,
+  number: 21,
   module: 15,
   kind: "project",
-  eyebrow: "Module 15 · Project 5",
-  title: "Project 5: RFM customer segmentation table",
+  eyebrow: "Module 15 · Project 21",
+  title: "Project 21: RFM customer segmentation table",
   subtitle: "Score every customer 1–5 on R, F, M and assign a segment.",
   minutes: 15,
   introduction: "CRM wants an RFM table for targeted email campaigns.",

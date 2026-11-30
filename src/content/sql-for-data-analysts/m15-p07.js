@@ -2,11 +2,11 @@ import { makeSqlPage, part, ul, sqlTabs } from "./_kit.js";
 
 export default makeSqlPage({
   id: "m15-p07",
-  number: 7,
+  number: 23,
   module: 15,
   kind: "project",
-  eyebrow: "Module 15 · Project 7",
-  title: "Project 7: Customer order streak analysis",
+  eyebrow: "Module 15 · Project 23",
+  title: "Project 23: Customer order streak analysis",
   subtitle: "Find each customer's longest run of consecutive order days.",
   minutes: 15,
   introduction: "Engagement wants to know the longest consecutive-day ordering streak per customer.",

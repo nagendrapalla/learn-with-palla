@@ -2,11 +2,11 @@ import { makeSqlPage, part, ul, sql } from "./_kit.js";
 
 export default makeSqlPage({
   id: "m11-p08",
-  number: 8,
+  number: 16,
   module: 11,
   kind: "project",
-  eyebrow: "Module 11 · Project 8",
-  title: "Project 8: Customer deciles and Pareto 80/20 analysis",
+  eyebrow: "Module 11 · Project 16",
+  title: "Project 16: Customer deciles and Pareto 80/20 analysis",
   subtitle: "Bucket customers into 10 deciles and compute each decile's share of revenue.",
   minutes: 15,
   introduction: "Strategy wants to see how much revenue comes from the top 10% of customers.",

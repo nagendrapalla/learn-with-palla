@@ -2,11 +2,11 @@ import { makeSqlPage, part, ul, sql } from "./_kit.js";
 
 export default makeSqlPage({
   id: "m11-p06",
-  number: 6,
+  number: 14,
   module: 11,
   kind: "project",
-  eyebrow: "Module 11 · Project 6",
-  title: "Project 6: Cumulative daily revenue and 7-day moving average",
+  eyebrow: "Module 11 · Project 14",
+  title: "Project 14: Cumulative daily revenue and 7-day moving average",
   subtitle: "Compute running revenue and a 7-day moving average in one query.",
   minutes: 15,
   introduction: "Leadership wants daily revenue alongside cumulative revenue and a 7-day moving average.",

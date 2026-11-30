@@ -2,11 +2,11 @@ import { makeSqlPage, part, ul, sql } from "./_kit.js";
 
 export default makeSqlPage({
   id: "m15-p10",
-  number: 10,
+  number: 26,
   module: 15,
   kind: "project",
-  eyebrow: "Module 15 · Project 10",
-  title: "Project 10: Execution-plan audit and sargable rewrite",
+  eyebrow: "Module 15 · Project 26",
+  title: "Project 26: Execution-plan audit and sargable rewrite",
   subtitle: "Fix a non-sargable date filter and verify the improved plan.",
   minutes: 15,
   introduction: "A slow dashboard query wraps order_date in YEAR(order_date) = 2025. Rewrite it to be sargable so it can use the date index.",

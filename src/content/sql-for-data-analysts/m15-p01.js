@@ -2,11 +2,11 @@ import { makeSqlPage, part, ul, sql } from "./_kit.js";
 
 export default makeSqlPage({
   id: "m15-p01",
-  number: 1,
+  number: 17,
   module: 15,
   kind: "project",
-  eyebrow: "Module 15 · Project 1",
-  title: "Project 1: Multi-stage lead conversion funnel",
+  eyebrow: "Module 15 · Project 17",
+  title: "Project 17: Multi-stage lead conversion funnel",
   subtitle: "Track LeadForge leads through opportunity and won stages.",
   minutes: 15,
   introduction: "Sales ops wants counts and stage-to-stage conversion rates from lead -> opportunity -> won.",

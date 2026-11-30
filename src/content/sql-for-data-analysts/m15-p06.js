@@ -2,11 +2,11 @@ import { makeSqlPage, part, ul, sqlTabs } from "./_kit.js";
 
 export default makeSqlPage({
   id: "m15-p06",
-  number: 6,
+  number: 22,
   module: 15,
   kind: "project",
-  eyebrow: "Module 15 · Project 6",
-  title: "Project 6: AdPulse clickstream sessionisation",
+  eyebrow: "Module 15 · Project 22",
+  title: "Project 22: AdPulse clickstream sessionisation",
   subtitle: "Group AdPulse web events into 30-minute sessions.",
   minutes: 15,
   introduction: "Product analytics needs session IDs assigned to raw web_events whenever a gap exceeds 30 minutes.",

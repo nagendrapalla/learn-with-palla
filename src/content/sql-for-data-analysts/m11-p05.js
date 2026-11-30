@@ -2,11 +2,11 @@ import { makeSqlPage, part, ul, sql } from "./_kit.js";
 
 export default makeSqlPage({
   id: "m11-p05",
-  number: 5,
+  number: 13,
   module: 11,
   kind: "project",
-  eyebrow: "Module 11 · Project 5",
-  title: "Project 5: Top 3 products per category with tie handling",
+  eyebrow: "Module 11 · Project 13",
+  title: "Project 13: Top 3 products per category with tie handling",
   subtitle: "Rank products within each category using DENSE_RANK.",
   minutes: 15,
   introduction: "Merchandising wants the top 3 revenue-generating products per category, including ties.",

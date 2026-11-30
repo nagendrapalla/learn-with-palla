@@ -2,11 +2,11 @@ import { makeSqlPage, part, ul, sqlTabs } from "./_kit.js";
 
 export default makeSqlPage({
   id: "m11-p07",
-  number: 7,
+  number: 15,
   module: 11,
   kind: "project",
-  eyebrow: "Module 11 · Project 7",
-  title: "Project 7: Month-over-month revenue growth report",
+  eyebrow: "Module 11 · Project 15",
+  title: "Project 15: Month-over-month revenue growth report",
   subtitle: "Compute monthly revenue and MoM percentage change with LAG.",
   minutes: 15,
   introduction: "Finance wants monthly revenue and month-over-month growth %.",

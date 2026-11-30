@@ -174,7 +174,7 @@ function HowArt() {
 }
 
 // A module is a card. The lessons open underneath it, so the page stays short.
-function ModuleCard({ course, module, completed, open }) {
+function ModuleCard({ course, module, completed, open, projectNumbers }) {
   const pages = module.published;
   const lessons = pages.filter((page) => page.kind === "lesson" || page.kind === "project");
   const done = pages.filter((page) => course.lessons.includes(page) && completed.has(page.id)).length;
@@ -203,7 +203,7 @@ function ModuleCard({ course, module, completed, open }) {
             {pages.map((page) => (
               <li key={page.id} className={completed.has(page.id) ? "is-done" : undefined}>
                 <Link to={lessonPath(page)}>
-                  <span>{page.kind === "lesson" ? `Lesson ${page.number}` : page.kind === "project" ? "Project" : { review: "Review", interview: "Interview", setup: "Setup" }[page.kind] || ""}</span>
+                  <span>{page.kind === "lesson" ? `Lesson ${page.number}` : page.kind === "project" ? `Project ${projectNumbers.get(page.id) ?? page.number}` : { review: "Review", interview: "Interview", setup: "Setup" }[page.kind] || ""}</span>
                   {projectName(page.title)}
                   {completed.has(page.id) ? <Icon name="check" /> : null}
                 </Link>
@@ -212,7 +212,7 @@ function ModuleCard({ course, module, completed, open }) {
             {module.upcoming.map((page) => (
               <li key={page.id} className="is-soon">
                 <span className="pc-soon">
-                  <span>{page.kind === "lesson" ? `Lesson ${page.number}` : "Project"}</span>
+                  <span>{page.kind === "lesson" ? `Lesson ${page.number}` : `Project ${projectNumbers.get(page.id) ?? page.number}`}</span>
                   {projectName(page.title)}
                   <em>Coming soon</em>
                 </span>
@@ -250,6 +250,9 @@ export default function LevelCoursePage({ course }) {
 
   // What the course holds, counted from the pages that exist.
   const lessonPages = course.pages.filter((page) => page.kind === "lesson");
+  const projectNumbers = new Map(
+    course.items.filter((item) => item.kind === "project").map((item, idx) => [item.id, idx + 1]),
+  );
   const projectPages = course.pages.filter((page) => page.kind === "project");
   const interviewPages = course.pages.filter((page) => page.kind === "interview");
   const projectModule = modules.find((m) => m.published.some((page) => page.kind === "project"));
@@ -341,7 +344,7 @@ export default function LevelCoursePage({ course }) {
               </header>
               <ol className="pc-mods">
                 {level.modules.map((module) => (
-                  <ModuleCard key={module.id} course={course} module={module} completed={progress.completed} open={module === firstModule && !continuing} />
+                  <ModuleCard key={module.id} course={course} module={module} completed={progress.completed} open={module === firstModule && !continuing} projectNumbers={projectNumbers} />
                 ))}
               </ol>
             </section>
@@ -365,7 +368,7 @@ export default function LevelCoursePage({ course }) {
               </ul>
             </div>
             <ol className="pc-proj">
-              {projectModule.published.filter((page) => page.kind === "project").map((page, index) => (
+              {projectPages.map((page, index) => (
                 <li key={page.id}>
                   <Link to={lessonPath(page)}>
                     <span className="pc-proj-art">

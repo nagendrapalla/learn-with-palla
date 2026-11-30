@@ -2,11 +2,11 @@ import { makeSqlPage, part, ul, sql } from "./_kit.js";
 
 export default makeSqlPage({
   id: "m15-p08",
-  number: 8,
+  number: 24,
   module: 15,
   kind: "project",
-  eyebrow: "Module 15 · Project 8",
-  title: "Project 8: TrustBank duplicate transaction cleanup",
+  eyebrow: "Module 15 · Project 24",
+  title: "Project 24: TrustBank duplicate transaction cleanup",
   subtitle: "Deduplicate retry transactions keeping the latest row per txn_id.",
   minutes: 15,
   introduction: "TrustBank has duplicate txn_id rows from network retries. Produce a clean, unique transaction set.",
