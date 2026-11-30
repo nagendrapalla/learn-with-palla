@@ -2,7 +2,7 @@ import { lesson, part, p, sqlTabs, warn, ex } from "./_kit.js";
 
 export default lesson({
   id: "m12-cohort-retention",
-  number: 39,
+  number: 55,
   module: 12,
   title: "Cohort retention tables and rates",
   subtitle: "Computing active customers and retention % by months since first order.",

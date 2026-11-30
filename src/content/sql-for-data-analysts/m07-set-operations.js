@@ -2,7 +2,7 @@ import { lesson, part, p, sqlTabs, warn, ex } from "./_kit.js";
 
 export default lesson({
   id: "m07-set-operations",
-  number: 24,
+  number: 32,
   module: 7,
   title: "UNION, INTERSECT, and EXCEPT (MINUS)",
   subtitle: "Stacking and diffing query results across PostgreSQL, MySQL, and Oracle.",

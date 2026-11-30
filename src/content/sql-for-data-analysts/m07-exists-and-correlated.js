@@ -2,7 +2,7 @@ import { lesson, part, p, sql, warn, ex } from "./_kit.js";
 
 export default lesson({
   id: "m07-exists-and-correlated",
-  number: 22,
+  number: 30,
   module: 7,
   title: "Correlated subqueries and EXISTS",
   subtitle: "Checking per-row existence and finding the latest record per group.",

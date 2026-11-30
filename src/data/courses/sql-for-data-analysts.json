@@ -293,7 +293,7 @@
             {
               "id": "m05-p01",
               "kind": "project",
-              "number": 1,
+              "number": 17,
               "title": "Project 1: Regional customer mailing list",
               "topic": "Clean, sorted mailing list for California customers",
               "published": true,
@@ -307,7 +307,7 @@
             {
               "id": "m05-p02",
               "kind": "project",
-              "number": 2,
+              "number": 18,
               "title": "Project 2: Top-10 premium product catalogue",
               "topic": "Top 10 products by list_price with tie-breaking",
               "published": true,
@@ -321,7 +321,7 @@
             {
               "id": "m05-p03",
               "kind": "project",
-              "number": 3,
+              "number": 19,
               "title": "Project 3: Quarterly shipped-orders audit",
               "topic": "Q1 2025 shipped orders using half-open date ranges",
               "published": true,
@@ -335,7 +335,7 @@
             {
               "id": "m05-p04",
               "kind": "project",
-              "number": 4,
+              "number": 20,
               "title": "Project 4: Clean order-status summary",
               "topic": "Normalise status labels and summarise orders and revenue",
               "published": true,
@@ -349,7 +349,7 @@
             {
               "id": "m05-p05",
               "kind": "project",
-              "number": 5,
+              "number": 21,
               "title": "Project 5: Monthly revenue and order KPIs",
               "topic": "Monthly orders, unique customers, revenue, and AOV",
               "published": true,
@@ -363,7 +363,7 @@
             {
               "id": "m05-p06",
               "kind": "project",
-              "number": 6,
+              "number": 22,
               "title": "Project 6: Category and subcategory revenue breakdown",
               "topic": "Join order_items and products and reconcile totals",
               "published": true,
@@ -377,7 +377,7 @@
             {
               "id": "m05-p07",
               "kind": "project",
-              "number": 7,
+              "number": 23,
               "title": "Project 7: Order-size segmentation report",
               "topic": "Segment orders into Small, Medium, and Large",
               "published": true,
@@ -391,7 +391,7 @@
             {
               "id": "m05-p08",
               "kind": "project",
-              "number": 8,
+              "number": 24,
               "title": "Project 8: Win-back list of customers with zero orders",
               "topic": "Find customers with no orders using LEFT JOIN",
               "published": true,
@@ -439,7 +439,7 @@
             {
               "id": "m06-full-join-orphans",
               "kind": "lesson",
-              "number": 17,
+              "number": 25,
               "title": "FULL JOIN and two-sided orphans",
               "topic": "Finding unmatched rows in both directions across dialects",
               "published": true
@@ -447,7 +447,7 @@
             {
               "id": "m06-self-joins",
               "kind": "lesson",
-              "number": 18,
+              "number": 26,
               "title": "Self-joins for hierarchies",
               "topic": "Joining a table to itself for rep-manager pairs",
               "published": true
@@ -455,7 +455,7 @@
             {
               "id": "m06-anti-joins-not-exists",
               "kind": "lesson",
-              "number": 19,
+              "number": 27,
               "title": "Anti-joins with NOT EXISTS",
               "topic": "Safe NULL-proof anti-joins",
               "published": true
@@ -463,7 +463,7 @@
             {
               "id": "m06-calendar-series-fanout",
               "kind": "lesson",
-              "number": 20,
+              "number": 28,
               "title": "Calendar series and fixing join fan-out",
               "topic": "Zero-order days and pre-aggregation",
               "published": true
@@ -498,7 +498,7 @@
             {
               "id": "m07-scalar-and-in-subqueries",
               "kind": "lesson",
-              "number": 21,
+              "number": 29,
               "title": "Scalar and IN subqueries",
               "topic": "Filtering rows against an aggregate or list",
               "published": true
@@ -506,7 +506,7 @@
             {
               "id": "m07-exists-and-correlated",
               "kind": "lesson",
-              "number": 22,
+              "number": 30,
               "title": "Correlated subqueries and EXISTS",
               "topic": "Per-row existence checks",
               "published": true
@@ -514,7 +514,7 @@
             {
               "id": "m07-derived-tables",
               "kind": "lesson",
-              "number": 23,
+              "number": 31,
               "title": "Derived tables in FROM",
               "topic": "Two-step aggregations",
               "published": true
@@ -522,7 +522,7 @@
             {
               "id": "m07-set-operations",
               "kind": "lesson",
-              "number": 24,
+              "number": 32,
               "title": "UNION, INTERSECT, and EXCEPT (MINUS)",
               "topic": "Stacking and diffing results across dialects",
               "published": true
@@ -557,7 +557,7 @@
             {
               "id": "m08-cte-pipelines",
               "kind": "lesson",
-              "number": 25,
+              "number": 33,
               "title": "Readable CTE pipelines",
               "topic": "Using WITH to name intermediate steps cleanly",
               "published": true
@@ -565,7 +565,7 @@
             {
               "id": "m08-multi-cte-reconciliation",
               "kind": "lesson",
-              "number": 26,
+              "number": 34,
               "title": "Chaining CTEs for LTV and net revenue",
               "topic": "Building multi-step pipelines",
               "published": true
@@ -573,7 +573,7 @@
             {
               "id": "m08-refactoring-nested",
               "kind": "lesson",
-              "number": 27,
+              "number": 35,
               "title": "Refactoring nested subqueries",
               "topic": "Unnesting subqueries and verifying equivalence",
               "published": true
@@ -581,7 +581,7 @@
             {
               "id": "m08-recursive-ctes",
               "kind": "lesson",
-              "number": 28,
+              "number": 36,
               "title": "Recursive CTEs and loop protection",
               "topic": "Walking hierarchies across dialects",
               "published": true
@@ -616,7 +616,7 @@
             {
               "id": "m09-over-partition-by",
               "kind": "lesson",
-              "number": 29,
+              "number": 37,
               "title": "OVER (PARTITION BY ...) and share of total",
               "topic": "Computing group totals alongside individual rows",
               "published": true
@@ -624,7 +624,7 @@
             {
               "id": "m09-row-number-dedupe",
               "kind": "lesson",
-              "number": 30,
+              "number": 38,
               "title": "ROW_NUMBER() and deduplication",
               "topic": "Latest order per customer and removing duplicates",
               "published": true
@@ -632,7 +632,7 @@
             {
               "id": "m09-rank-dense-rank",
               "kind": "lesson",
-              "number": 31,
+              "number": 39,
               "title": "RANK vs DENSE_RANK (Top-N per group)",
               "topic": "Handling ties in Top-N per group reports",
               "published": true
@@ -640,7 +640,7 @@
             {
               "id": "m09-ntile-deciles",
               "kind": "lesson",
-              "number": 32,
+              "number": 40,
               "title": "NTILE and customer deciles",
               "topic": "Bucketing customers into quartiles and deciles",
               "published": true
@@ -675,7 +675,7 @@
             {
               "id": "m10-running-totals",
               "kind": "lesson",
-              "number": 33,
+              "number": 41,
               "title": "Running totals and cumulative revenue",
               "topic": "Using SUM() OVER (ORDER BY ...) for cumulative metrics",
               "published": true
@@ -683,7 +683,7 @@
             {
               "id": "m10-lag-lead-growth",
               "kind": "lesson",
-              "number": 34,
+              "number": 42,
               "title": "LAG, LEAD, and period-over-period growth",
               "topic": "Comparing each row to the previous or next row",
               "published": true
@@ -691,7 +691,7 @@
             {
               "id": "m10-moving-averages-frames",
               "kind": "lesson",
-              "number": 35,
+              "number": 43,
               "title": "Moving averages and ROWS vs RANGE",
               "topic": "7-day moving averages and frame clauses",
               "published": true
@@ -699,7 +699,7 @@
             {
               "id": "m10-last-value-trap",
               "kind": "lesson",
-              "number": 36,
+              "number": 44,
               "title": "FIRST_VALUE and the LAST_VALUE trap",
               "topic": "Fixing LAST_VALUE with UNBOUNDED FOLLOWING",
               "published": true
@@ -744,7 +744,7 @@
             {
               "id": "m11-p01",
               "kind": "project",
-              "number": 9,
+              "number": 45,
               "title": "Project 9: Net revenue by category",
               "topic": "Gross minus refunds without fan-out",
               "published": true,
@@ -758,7 +758,7 @@
             {
               "id": "m11-p02",
               "kind": "project",
-              "number": 10,
+              "number": 46,
               "title": "Project 10: Orphaned orders and items reconciliation",
               "topic": "Two-sided orphan audit",
               "published": true,
@@ -772,7 +772,7 @@
             {
               "id": "m11-p03",
               "kind": "project",
-              "number": 11,
+              "number": 47,
               "title": "Project 11: Org-chart depth with loop protection",
               "topic": "Recursive CTE with depth guard",
               "published": true,
@@ -786,7 +786,7 @@
             {
               "id": "m11-p04",
               "kind": "project",
-              "number": 12,
+              "number": 48,
               "title": "Project 12: Latest order per customer",
               "topic": "ROW_NUMBER() latest-per-group",
               "published": true,
@@ -800,7 +800,7 @@
             {
               "id": "m11-p05",
               "kind": "project",
-              "number": 13,
+              "number": 49,
               "title": "Project 13: Top 3 products per category with tie handling",
               "topic": "DENSE_RANK() Top-3 per category",
               "published": true,
@@ -814,7 +814,7 @@
             {
               "id": "m11-p06",
               "kind": "project",
-              "number": 14,
+              "number": 50,
               "title": "Project 14: Cumulative daily revenue and 7-day moving average",
               "topic": "Running sum and 7-day MA",
               "published": true,
@@ -828,7 +828,7 @@
             {
               "id": "m11-p07",
               "kind": "project",
-              "number": 15,
+              "number": 51,
               "title": "Project 15: Month-over-month revenue growth report",
               "topic": "LAG() MoM growth",
               "published": true,
@@ -842,7 +842,7 @@
             {
               "id": "m11-p08",
               "kind": "project",
-              "number": 16,
+              "number": 52,
               "title": "Project 16: Customer deciles and Pareto 80/20 analysis",
               "topic": "NTILE(10) customer deciles",
               "published": true,
@@ -889,7 +889,7 @@
             {
               "id": "m12-conversion-funnels",
               "kind": "lesson",
-              "number": 37,
+              "number": 53,
               "title": "Lead and channel conversion funnels",
               "topic": "Stage-to-stage drop-off and conversion rates",
               "published": true
@@ -897,7 +897,7 @@
             {
               "id": "m12-cohort-assignment",
               "kind": "lesson",
-              "number": 38,
+              "number": 54,
               "title": "Cohort assignment",
               "topic": "First-order month per customer",
               "published": true
@@ -905,7 +905,7 @@
             {
               "id": "m12-cohort-retention",
               "kind": "lesson",
-              "number": 39,
+              "number": 55,
               "title": "Cohort retention tables and rates",
               "topic": "Active customers and retention % by month_n",
               "published": true
@@ -913,7 +913,7 @@
             {
               "id": "m12-stickiness-wau-mau",
               "kind": "lesson",
-              "number": 40,
+              "number": 56,
               "title": "Repeat rate and WAU/MAU stickiness",
               "topic": "Repeat-purchase rate and WAU/MAU ratio",
               "published": true
@@ -948,7 +948,7 @@
             {
               "id": "m13-rfm-scoring",
               "kind": "lesson",
-              "number": 41,
+              "number": 57,
               "title": "RFM customer scoring",
               "topic": "Scoring Recency, Frequency, Monetary 1-5 with NTILE",
               "published": true
@@ -956,7 +956,7 @@
             {
               "id": "m13-sessionisation",
               "kind": "lesson",
-              "number": 42,
+              "number": 58,
               "title": "30-minute web sessionisation",
               "topic": "Grouping events into sessions with LAG + running SUM",
               "published": true
@@ -964,7 +964,7 @@
             {
               "id": "m13-gaps-and-islands",
               "kind": "lesson",
-              "number": 43,
+              "number": 59,
               "title": "Consecutive-day streaks (Gaps & Islands)",
               "topic": "Finding streaks with date - ROW_NUMBER()",
               "published": true
@@ -972,7 +972,7 @@
             {
               "id": "m13-dedupe-and-running-balance",
               "kind": "lesson",
-              "number": 44,
+              "number": 60,
               "title": "Transaction deduplication and running balance",
               "topic": "Cleaning retries and detecting overdrafts",
               "published": true
@@ -1007,7 +1007,7 @@
             {
               "id": "m14-reading-explain-plans",
               "kind": "lesson",
-              "number": 45,
+              "number": 61,
               "title": "Reading execution plans",
               "topic": "EXPLAIN ANALYZE and EXPLAIN PLAN across dialects",
               "published": true
@@ -1015,7 +1015,7 @@
             {
               "id": "m14-indexes-and-sargability",
               "kind": "lesson",
-              "number": 46,
+              "number": 62,
               "title": "Indexes and sargability",
               "topic": "B-tree indexes and sargable range filters",
               "published": true
@@ -1023,7 +1023,7 @@
             {
               "id": "m14-reducing-rows-early",
               "kind": "lesson",
-              "number": 47,
+              "number": 63,
               "title": "Reducing rows early",
               "topic": "Filtering before joining large fact tables",
               "published": true
@@ -1031,7 +1031,7 @@
             {
               "id": "m14-rewriting-slow-queries",
               "kind": "lesson",
-              "number": 48,
+              "number": 64,
               "title": "Rewriting slow correlated subqueries",
               "topic": "Single-pass window-function rewrites",
               "published": true
@@ -1078,7 +1078,7 @@
             {
               "id": "m15-p01",
               "kind": "project",
-              "number": 17,
+              "number": 65,
               "title": "Project 17: Multi-stage lead conversion funnel",
               "topic": "Lead to opportunity to won funnel",
               "published": true,
@@ -1092,7 +1092,7 @@
             {
               "id": "m15-p02",
               "kind": "project",
-              "number": 18,
+              "number": 66,
               "title": "Project 18: Channel attribution funnel",
               "topic": "Sessions, signups, and subscribers by channel",
               "published": true,
@@ -1106,7 +1106,7 @@
             {
               "id": "m15-p03",
               "kind": "project",
-              "number": 19,
+              "number": 67,
               "title": "Project 19: ShopNova cohort retention matrix",
               "topic": "Month-0 to Month-N cohort retention",
               "published": true,
@@ -1120,7 +1120,7 @@
             {
               "id": "m15-p04",
               "kind": "project",
-              "number": 20,
+              "number": 68,
               "title": "Project 20: Repeat-purchase rate by acquisition channel",
               "topic": "2+ order repeat rate by channel",
               "published": true,
@@ -1134,7 +1134,7 @@
             {
               "id": "m15-p05",
               "kind": "project",
-              "number": 21,
+              "number": 69,
               "title": "Project 21: RFM customer segmentation table",
               "topic": "NTILE(5) R, F, M scoring",
               "published": true,
@@ -1148,7 +1148,7 @@
             {
               "id": "m15-p06",
               "kind": "project",
-              "number": 22,
+              "number": 70,
               "title": "Project 22: AdPulse clickstream sessionisation",
               "topic": "LAG + running SUM sessionisation",
               "published": true,
@@ -1162,7 +1162,7 @@
             {
               "id": "m15-p07",
               "kind": "project",
-              "number": 23,
+              "number": 71,
               "title": "Project 23: Customer order streak analysis",
               "topic": "date - ROW_NUMBER() streaks",
               "published": true,
@@ -1176,7 +1176,7 @@
             {
               "id": "m15-p08",
               "kind": "project",
-              "number": 24,
+              "number": 72,
               "title": "Project 24: TrustBank duplicate transaction cleanup",
               "topic": "ROW_NUMBER() deduplication",
               "published": true,
@@ -1190,7 +1190,7 @@
             {
               "id": "m15-p09",
               "kind": "project",
-              "number": 25,
+              "number": 73,
               "title": "Project 25: Account running balance and overdraft detector",
               "topic": "Signed running balance and overdrafts",
               "published": true,
@@ -1204,7 +1204,7 @@
             {
               "id": "m15-p10",
               "kind": "project",
-              "number": 26,
+              "number": 74,
               "title": "Project 26: Execution-plan audit and index tuning",
               "topic": "Sargable rewrite and composite index",
               "published": true,

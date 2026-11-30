@@ -2,7 +2,7 @@ import { lesson, part, p, sql, warn, ex } from "./_kit.js";
 
 export default lesson({
   id: "m07-scalar-and-in-subqueries",
-  number: 21,
+  number: 29,
   module: 7,
   title: "Scalar and IN subqueries",
   subtitle: "Filtering rows against an aggregate or a list of IDs.",

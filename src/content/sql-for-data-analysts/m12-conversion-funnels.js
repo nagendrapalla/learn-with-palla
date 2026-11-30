@@ -2,7 +2,7 @@ import { lesson, part, p, sql, warn, ex } from "./_kit.js";
 
 export default lesson({
   id: "m12-conversion-funnels",
-  number: 37,
+  number: 53,
   module: 12,
   title: "Lead and channel conversion funnels",
   subtitle: "Measuring stage-to-stage drop-off and channel conversion rates.",

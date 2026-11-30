@@ -2,7 +2,7 @@ import { lesson, part, p, sqlTabs, warn, ex } from "./_kit.js";
 
 export default lesson({
   id: "m13-rfm-scoring",
-  number: 41,
+  number: 57,
   module: 13,
   title: "RFM customer scoring",
   subtitle: "Scoring Recency, Frequency, and Monetary value from 1 to 5 with NTILE(5).",

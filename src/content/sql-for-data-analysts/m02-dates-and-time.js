@@ -2,7 +2,7 @@ import { lesson, part, p, sqlTabs, warn, ex } from "./_kit.js";
 
 export default lesson({
   id: "m02-dates-and-time",
-  number: 3,
+  number: 7,
   module: 2,
   title: "Dates, truncation, and date arithmetic",
   subtitle: "Bucketing by month/week and calculating shipping delays across dialects.",

@@ -2,7 +2,7 @@ import { lesson, part, p, sqlTabs, warn, ex } from "./_kit.js";
 
 export default lesson({
   id: "m08-recursive-ctes",
-  number: 28,
+  number: 36,
   module: 8,
   title: "Recursive CTEs and loop protection",
   subtitle: "Walking hierarchies with WITH RECURSIVE (PostgreSQL/MySQL) and Oracle recursive WITH.",

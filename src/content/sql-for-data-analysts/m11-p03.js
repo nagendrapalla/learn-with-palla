@@ -2,7 +2,7 @@ import { makeSqlPage, part, ul, sqlTabs } from "./_kit.js";
 
 export default makeSqlPage({
   id: "m11-p03",
-  number: 11,
+  number: 47,
   module: 11,
   kind: "project",
   eyebrow: "Module 11 · Project 11",

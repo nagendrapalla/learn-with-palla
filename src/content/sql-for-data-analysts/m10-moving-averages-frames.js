@@ -2,7 +2,7 @@ import { lesson, part, p, sql, warn, ex } from "./_kit.js";
 
 export default lesson({
   id: "m10-moving-averages-frames",
-  number: 35,
+  number: 43,
   module: 10,
   title: "Moving averages and ROWS vs RANGE",
   subtitle: "7-day moving averages and understanding frame clauses.",

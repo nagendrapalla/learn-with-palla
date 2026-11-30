@@ -2,7 +2,7 @@ import { lesson, part, p, sqlTabs, warn, ex } from "./_kit.js";
 
 export default lesson({
   id: "m14-reading-explain-plans",
-  number: 45,
+  number: 61,
   module: 14,
   title: "Reading execution plans",
   subtitle: "EXPLAIN ANALYZE in PostgreSQL/MySQL and EXPLAIN PLAN in Oracle.",

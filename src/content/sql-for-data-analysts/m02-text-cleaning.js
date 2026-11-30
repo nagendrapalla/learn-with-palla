@@ -2,7 +2,7 @@ import { lesson, part, p, sql, sqlTabs, warn, ex } from "./_kit.js";
 
 export default lesson({
   id: "m02-text-cleaning",
-  number: 2,
+  number: 6,
   module: 2,
   title: "Cleaning text and extracting domains",
   subtitle: "TRIM, LOWER, UPPER, and splitting strings in PostgreSQL, MySQL, and Oracle.",

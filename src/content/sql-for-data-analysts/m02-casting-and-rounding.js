@@ -2,7 +2,7 @@ import { lesson, part, p, sql, sqlTabs, warn, ex } from "./_kit.js";
 
 export default lesson({
   id: "m02-casting-and-rounding",
-  number: 4,
+  number: 8,
   module: 2,
   title: "Casting, rounding, and safe division",
   subtitle: "Preventing integer division truncation and division-by-zero crashes.",

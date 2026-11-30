@@ -2,7 +2,7 @@ import { lesson, part, p, sql, sqlTabs, warn, ex } from "./_kit.js";
 
 export default lesson({
   id: "m06-calendar-series-fanout",
-  number: 20,
+  number: 28,
   module: 6,
   title: "Calendar series and fixing join fan-out",
   subtitle: "Showing days with zero orders and pre-aggregating before joining.",

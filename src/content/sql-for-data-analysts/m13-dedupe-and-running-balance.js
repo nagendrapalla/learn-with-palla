@@ -2,7 +2,7 @@ import { lesson, part, p, sql, warn, ex } from "./_kit.js";
 
 export default lesson({
   id: "m13-dedupe-and-running-balance",
-  number: 44,
+  number: 60,
   module: 13,
   title: "Transaction deduplication and running balance",
   subtitle: "Cleaning retry duplicates and detecting account overdrafts.",

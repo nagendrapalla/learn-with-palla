@@ -2,7 +2,7 @@ import { lesson, part, p, sql, warn, ex } from "./_kit.js";
 
 export default lesson({
   id: "m02-case-coalesce-nullif",
-  number: 1,
+  number: 5,
   module: 2,
   title: "CASE, COALESCE, and NULLIF",
   subtitle: "Segmenting rows and normalising missing or sentinel values.",

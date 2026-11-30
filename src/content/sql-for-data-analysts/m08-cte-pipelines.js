@@ -2,7 +2,7 @@ import { lesson, part, p, sql, warn, ex } from "./_kit.js";
 
 export default lesson({
   id: "m08-cte-pipelines",
-  number: 25,
+  number: 33,
   module: 8,
   title: "Readable CTE pipelines",
   subtitle: "Using WITH to name intermediate steps cleanly.",

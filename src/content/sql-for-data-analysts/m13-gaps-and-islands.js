@@ -2,7 +2,7 @@ import { lesson, part, p, sqlTabs, warn, ex } from "./_kit.js";
 
 export default lesson({
   id: "m13-gaps-and-islands",
-  number: 43,
+  number: 59,
   module: 13,
   title: "Consecutive-day streaks (Gaps & Islands)",
   subtitle: "Finding longest consecutive-day runs using date - ROW_NUMBER().",

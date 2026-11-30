@@ -2,7 +2,7 @@ import { lesson, part, p, sql, warn, ex } from "./_kit.js";
 
 export default lesson({
   id: "m10-running-totals",
-  number: 33,
+  number: 41,
   module: 10,
   title: "Running totals and cumulative revenue",
   subtitle: "Using SUM() OVER (ORDER BY ...) for cumulative metrics.",

@@ -2,7 +2,7 @@ import { lesson, part, p, sql, warn, ex } from "./_kit.js";
 
 export default lesson({
   id: "m09-ntile-deciles",
-  number: 32,
+  number: 40,
   module: 9,
   title: "NTILE and customer deciles",
   subtitle: "Bucketing customers into quartiles, quintiles, and deciles.",

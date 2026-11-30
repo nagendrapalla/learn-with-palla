@@ -2,7 +2,7 @@ import { lesson, part, p, sql, warn, ex } from "./_kit.js";
 
 export default lesson({
   id: "m14-reducing-rows-early",
-  number: 47,
+  number: 63,
   module: 14,
   title: "Reducing rows early",
   subtitle: "Filtering and aggregating before joining large fact tables.",

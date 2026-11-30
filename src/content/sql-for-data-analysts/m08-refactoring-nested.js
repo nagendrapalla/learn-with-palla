@@ -2,7 +2,7 @@ import { lesson, part, p, sql, warn, ex } from "./_kit.js";
 
 export default lesson({
   id: "m08-refactoring-nested",
-  number: 27,
+  number: 35,
   module: 8,
   title: "Refactoring nested subqueries",
   subtitle: "Replacing inside-out subqueries with top-to-bottom CTEs and verifying equivalence.",

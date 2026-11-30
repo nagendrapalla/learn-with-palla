@@ -2,7 +2,7 @@ import { lesson, part, p, sql, warn, ex } from "./_kit.js";
 
 export default lesson({
   id: "m06-anti-joins-not-exists",
-  number: 19,
+  number: 27,
   module: 6,
   title: "Anti-joins with NOT EXISTS",
   subtitle: "Finding unmatched rows safely without the NOT IN (NULL) trap.",
