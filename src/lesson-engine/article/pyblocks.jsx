@@ -322,18 +322,16 @@ export function ProjectBlock({ block }) {
 export function PagesBlock({ block }) {
   const { lesson } = useContext(LessonContext);
   const course = getCourse(lesson.courseSlug);
+  // A page that is hidden from the course is not listed, with its note.
+  const rows = block.ids.map((id, index) => ({ id, page: course?.byId.get(id), note: block.notes?.[index] })).filter((row) => row.page);
   return (
     <ol className="py-pages">
-      {block.ids.map((id, index) => {
-        const page = course?.byId.get(id);
-        const note = block.notes?.[index];
-        return (
-          <li key={id}>
-            {page ? <Link to={lessonPath(page)}>{page.title}</Link> : <span>{id}</span>}
-            {note || page?.topic ? <small>{note || page.topic}</small> : null}
-          </li>
-        );
-      })}
+      {rows.map(({ id, page, note }) => (
+        <li key={id}>
+          <Link to={lessonPath(page)}>{page.title}</Link>
+          {note || page.topic ? <small>{note || page.topic}</small> : null}
+        </li>
+      ))}
     </ol>
   );
 }

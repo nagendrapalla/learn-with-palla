@@ -63,7 +63,6 @@ for letter, words in sorted(by_first_letter(TEXT).items()):
   references: [
     { title: "What’s New In Python 3.6: new dict implementation", author: "Python Software Foundation", url: "https://docs.python.org/3/whatsnew/3.6.html", note: "The order-preserving aspect, described as an implementation detail at that time." },
     { title: "What’s New In Python 3.7: release highlights", author: "Python Software Foundation", url: "https://docs.python.org/3/whatsnew/3.7.html", note: "Insertion order declared an official part of the language." },
-    { title: "collections: OrderedDict objects", author: "Python Software Foundation", url: "https://docs.python.org/3/library/collections.html#ordereddict-objects", note: "How OrderedDict differs from a dictionary." },
   ],
   quiz: [
     q("concept", "What does [n * 2 for n in range(3) if n > 0] produce?", ["[0, 2, 4]", "[2, 4]", "[1, 2]", "[0, 1, 2]"], 1, "The filter keeps 1 and 2, and each is doubled."),

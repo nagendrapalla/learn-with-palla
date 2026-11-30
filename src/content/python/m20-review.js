@@ -3,42 +3,27 @@ import { review, q, qs } from "./_kit.js";
 export default review({
   id: "m20-review", module: 20,
   title: "Module 20 review: check yourself and test a small toolkit",
-  intro: "You have finished the five lessons of Module 20. This page pulls them together: a recap, a small function with unit tests, a mock and a doctest, a real-world case about what happened when software was deployed without enough testing and checking, and a quiz.",
-  objectives: ["Recall the main ideas of Module 20 without looking back", "Write unit tests, a test with a mock, and a doctest for a small program", "See what the investigators found when untested code reached a live trading system", "Find the gaps in your understanding with a 15-question quiz"],
+  intro: "You have finished the five lessons of Module 20. This page pulls them together: a recap, a small function with unit tests, a real-world case about what happened when software was deployed without enough testing and checking, and a quiz.",
+  objectives: ["Recall the main ideas of Module 20 without looking back", "Write unit tests for a small program", "See what the investigators found when untested code reached a live trading system", "Find the gaps in your understanding with a 15-question quiz"],
   ids: ["m20-debugging", "m20-logging-config", "m20-unittest", "m20-mocking-doctest", "m20-debug-issues"],
   notes: ["Debug with a method: reproduce, narrow down, guess, test. Read tracebacks from the bottom, and use print, assert and pdb.", "Loggers form a tree. Levels apply to loggers and to handlers, handlers choose the place, and dictConfig sets it up from data.", "A TestCase has test methods and assertions. Fixtures give each test a fresh start, and tests must be independent.", "A Mock stands in for a dependency, and patch replaces a name where it is looked up. doctest checks examples, and coverage shows the gaps.", "Learn the common causes of bugs, check where modules come from, and measure with timeit and cProfile."],
   project: {
     short: "a tested slug maker", block: {
       title: "Tested slug maker",
-      goal: "Write a small function that turns a title into a web-friendly slug, with unit tests, a doctest, and a second function whose test uses a mock for the clock. Run all of them from the program, and report the results.",
-      requirements: ["Starts with a docstring, and each function has one", "slugify(text) lower-cases the text and joins its letters and digits with dashes, using re.findall", "slugify has a docstring with two doctest examples", "SlugTests has at least three tests, including an empty string, punctuation and digits", "greeting(name) uses time.localtime(), and GreetingTests uses mock.patch to test the morning and the afternoon", "The program runs both test classes with a runner that writes to memory, prints the count of tests and of failures and errors, and then prints the result of doctest.testmod()"],
-      steps: ["Write slugify, and try it at the prompt.", "Add the doctest examples to its docstring.", "Write SlugTests, with one test for each kind of input.", "Write greeting, and a test class that patches time.localtime for two hours.", "Build a suite from both classes, run it, and print the counts and the doctest result."],
-      starter: { filename: "toolkit.py", code: `"""..."""\nimport doctest\nimport io\nimport re\nimport time\nimport unittest\nfrom unittest import mock\n\n\ndef slugify(text):\n    ...\n\n\ndef greeting(name):\n    ...\n` },
-      stretch: ["Add a test for text that is only punctuation.", "Run coverage on the file, and look at the missing lines.", "Use subTest to run several inputs in one test."],
-      solution: { filename: "toolkit.py", output: "tests run: 5 failures and errors: 0\nTestResults(failed=0, attempted=2)", code: `"""A small function with unit tests, a mock and a doctest."""
-import doctest
+      goal: "Write a small function that turns a title into a web-friendly slug, with unit tests. Run them from the program, and report the results.",
+      requirements: ["Starts with a docstring, and each function has one", "slugify(text) lower-cases the text and joins its letters and digits with dashes, using re.findall", "SlugTests has at least three tests, including an empty string, punctuation and digits", "The program runs the test class with a runner that writes to memory, and prints the count of tests and of failures and errors"],
+      steps: ["Write slugify, and try it at the prompt.", "Write SlugTests, with one test for each kind of input.", "Build a suite from the class, run it, and print the counts."],
+      starter: { filename: "toolkit.py", code: `"""..."""\nimport io\nimport re\nimport unittest\n\n\ndef slugify(text):\n    ...\n` },
+      stretch: ["Add a test for text that is only punctuation.", "Use subTest to run several inputs in one test."],
+      solution: { filename: "toolkit.py", output: "tests run: 3 failures and errors: 0", code: `"""A small function with unit tests."""
 import io
 import re
-import time
 import unittest
-from unittest import mock
 
 
 def slugify(text):
-    """Turn text into a lower-case, dash-separated slug.
-
-    >>> slugify("Hello, World!")
-    'hello-world'
-    >>> slugify("  Many   spaces ")
-    'many-spaces'
-    """
+    """Turn text into a lower-case, dash-separated slug."""
     return "-".join(re.findall(r"[a-z0-9]+", text.lower()))
-
-
-def greeting(name):
-    """Greet by the time of day."""
-    part = "morning" if time.localtime().tm_hour < 12 else "afternoon"
-    return f"Good {part}, {name}"
 
 
 class SlugTests(unittest.TestCase):
@@ -52,27 +37,11 @@ class SlugTests(unittest.TestCase):
         self.assertEqual(slugify("Python 3.12"), "python-3-12")
 
 
-class GreetingTests(unittest.TestCase):
-    def test_morning(self):
-        with mock.patch("time.localtime") as fake:
-            fake.return_value.tm_hour = 9
-            self.assertEqual(greeting("Asha"), "Good morning, Asha")
-
-    def test_afternoon(self):
-        with mock.patch("time.localtime") as fake:
-            fake.return_value.tm_hour = 15
-            self.assertEqual(greeting("Asha"), "Good afternoon, Asha")
-
-
-loader = unittest.defaultTestLoader
-suite = unittest.TestSuite()
-suite.addTests(loader.loadTestsFromTestCase(SlugTests))
-suite.addTests(loader.loadTestsFromTestCase(GreetingTests))
+suite = unittest.defaultTestLoader.loadTestsFromTestCase(SlugTests)
 result = unittest.TextTestRunner(stream=io.StringIO()).run(suite)
 
-print("tests run:", result.testsRun, "failures and errors:", len(result.failures) + len(result.errors))
-print(doctest.testmod())` },
-      solutionNote: "The unit tests, the doctest and the mock each check something different. The mock takes the clock out of the greeting test, so it gives the same result at any time of day. There are many correct answers.",
+print("tests run:", result.testsRun, "failures and errors:", len(result.failures) + len(result.errors))` },
+      solutionNote: "Each test checks one kind of input and has a name that says which. Running the tests from the program means the result is a number you can read, not just a screen of dots. There are many correct answers.",
     },
   },
   real: {

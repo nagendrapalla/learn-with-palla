@@ -10,6 +10,8 @@ import { useProgress } from "../lib/progress.js";
 function LessonSidebar({ lesson }) {
   const course = getCourse(lesson.courseSlug);
   const progress = useProgress(course.slug);
+  // Projects count towards progress too, so say so: "62 lessons and projects", not "62 lessons".
+  const unit = course.lessons.some((page) => page.kind === "project") ? "lessons and projects" : "lessons";
   return (
     <>
       <Link className="sidebar-back" to={course.path}>
@@ -22,9 +24,9 @@ function LessonSidebar({ lesson }) {
           <>
             <ProgressBar
               percent={progress.percent}
-              label={`${progress.done} of ${progress.total} lessons complete`}
+              label={`${progress.done} of ${progress.total} ${unit} complete`}
             />
-            <small>{progress.done} of {progress.total} lessons complete</small>
+            <small>{progress.done} of {progress.total} {unit} complete</small>
           </>
         ) : (
           <small>Lessons are published module by module.</small>

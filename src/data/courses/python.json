@@ -1762,7 +1762,7 @@
               "title": "Interview questions: Introduction to Python",
               "topic": "Questions asked about Python basics, with answers",
               "published": true,
-              "questions": 18
+              "questions": 10
             },
             {
               "id": "m02-interview",
@@ -1770,7 +1770,7 @@
               "title": "Interview questions: Variables and Data Types",
               "topic": "Questions asked about variables, types and conversion, with answers",
               "published": true,
-              "questions": 16
+              "questions": 13
             },
             {
               "id": "m03-interview",
@@ -1778,7 +1778,7 @@
               "title": "Interview questions: Operators and Expressions",
               "topic": "Questions asked about operators and expressions, with answers",
               "published": true,
-              "questions": 16
+              "questions": 15
             },
             {
               "id": "m04-interview",
@@ -1786,7 +1786,7 @@
               "title": "Interview questions: Conditional Statements and Loops",
               "topic": "Questions asked about conditions and loops, with answers",
               "published": true,
-              "questions": 16
+              "questions": 13
             },
             {
               "id": "m05-interview",
@@ -1794,7 +1794,7 @@
               "title": "Interview questions: Python Data Structures",
               "topic": "Questions asked about strings, lists, tuples, sets and dictionaries, with answers",
               "published": true,
-              "questions": 19
+              "questions": 15
             },
             {
               "id": "m06-interview",
@@ -1802,7 +1802,7 @@
               "title": "Interview questions: Functions Fundamentals",
               "topic": "Questions asked about functions, with answers",
               "published": true,
-              "questions": 16
+              "questions": 14
             },
             {
               "id": "m07-interview",
@@ -1818,7 +1818,7 @@
               "title": "Interview questions: Modules and Packages",
               "topic": "Questions asked about modules, packages and environments, with answers",
               "published": true,
-              "questions": 16
+              "questions": 12
             },
             {
               "id": "m09-interview",
@@ -1826,7 +1826,7 @@
               "title": "Interview questions: File Handling",
               "topic": "Questions asked about files, with answers",
               "published": true,
-              "questions": 16
+              "questions": 15
             },
             {
               "id": "m13-interview",
@@ -1834,7 +1834,7 @@
               "title": "Interview questions: Advanced Collections and Comprehensions",
               "topic": "Questions asked about collections and comprehensions, with answers",
               "published": true,
-              "questions": 16
+              "questions": 9
             },
             {
               "id": "m18-interview",
@@ -1850,7 +1850,7 @@
               "title": "Interview questions: Testing and Debugging",
               "topic": "Questions asked about testing and debugging, with answers",
               "published": true,
-              "questions": 16
+              "questions": 9
             },
             {
               "id": "m10-interview",
@@ -1858,7 +1858,7 @@
               "title": "Interview questions: Python Projects",
               "topic": "Questions interviewers ask about Python projects, with answers",
               "published": true,
-              "questions": 16
+              "questions": 15
             }
           ]
         }
