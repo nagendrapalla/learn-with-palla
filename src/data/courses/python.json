@@ -653,136 +653,6 @@
               "published": true
             }
           ]
-        },
-        {
-          "id": "m10",
-          "number": 10,
-          "title": "Beginner Python Projects",
-          "summary": "Small programs that read, clean and summarise data, using everything in Level 1.",
-          "topicCount": 0,
-          "projectCount": 6,
-          "plannedLessons": 0,
-          "items": [
-            {
-              "id": "m10-overview",
-              "kind": "overview",
-              "title": "Module 10: Beginner Python Projects",
-              "topic": "Small programs that read, clean and summarise data, using everything in Level 1.",
-              "published": true
-            },
-            {
-              "id": "m10-calculator",
-              "kind": "project",
-              "number": 50,
-              "title": "Project 1: a calculator that never crashes",
-              "topic": "Calculator application",
-              "published": true,
-              "hidden": true
-            },
-            {
-              "id": "m10-guessing-game",
-              "kind": "project",
-              "number": 51,
-              "title": "Project 2: a number guessing game",
-              "topic": "Number guessing game",
-              "published": true,
-              "hidden": true
-            },
-            {
-              "id": "m10-student-manager",
-              "kind": "project",
-              "number": 52,
-              "title": "Project 3: a student management system",
-              "topic": "Student management system",
-              "published": true,
-              "hidden": true
-            },
-            {
-              "id": "m10-contact-book",
-              "kind": "project",
-              "number": 53,
-              "title": "Project 4: a contact book that remembers",
-              "topic": "Contact book application",
-              "published": true,
-              "hidden": true
-            },
-            {
-              "id": "m10-todo-list",
-              "kind": "project",
-              "number": 54,
-              "title": "Project 5: a to-do list that saves itself",
-              "topic": "To-do list application",
-              "published": true,
-              "hidden": true
-            },
-            {
-              "id": "m10-expense-tracker",
-              "kind": "project",
-              "number": 55,
-              "title": "Project 6: an expense tracker that spreadsheets can read",
-              "topic": "Expense tracker",
-              "published": true
-            },
-            {
-              "id": "m10-file-organizer",
-              "kind": "project",
-              "number": 56,
-              "title": "Project 7: a file organizer that asks before it moves",
-              "topic": "File organizer",
-              "published": true
-            },
-            {
-              "id": "m10-quiz-app",
-              "kind": "project",
-              "number": 57,
-              "title": "Project 8: a quiz that marks itself",
-              "topic": "Basic quiz application",
-              "published": true,
-              "hidden": true
-            },
-            {
-              "id": "m10-clean-sales-csv",
-              "kind": "project",
-              "number": 182,
-              "title": "Project 9: clean a messy sales CSV with the standard library",
-              "topic": "Clean a messy sales CSV",
-              "published": true
-            },
-            {
-              "id": "m10-survey-summary",
-              "kind": "project",
-              "number": 183,
-              "title": "Project 10: summarise survey results with the statistics module",
-              "topic": "Summarise survey results",
-              "published": true
-            },
-            {
-              "id": "m10-daily-kpi-report",
-              "kind": "project",
-              "number": 184,
-              "title": "Project 11: a daily KPI report built from a log file",
-              "topic": "A daily KPI report from a log file",
-              "published": true
-            },
-            {
-              "id": "m10-reconcile-exports",
-              "kind": "project",
-              "number": 185,
-              "title": "Project 12: reconcile two exports and list the mismatches",
-              "topic": "Reconcile two exports",
-              "published": true
-            }
-          ],
-          "projects": [
-            "Calculator application",
-            "Number guessing game",
-            "Student management system",
-            "Contact book application",
-            "To-do list application",
-            "Expense tracker",
-            "File organizer",
-            "Basic quiz application"
-          ]
         }
       ]
     },
@@ -1651,6 +1521,160 @@
           "hidden": true
         },
         {
+          "id": "m10",
+          "number": 10,
+          "title": "Python Projects",
+          "summary": "Programs that read, clean and summarise real data, using what the earlier modules taught.",
+          "topicCount": 0,
+          "projectCount": 6,
+          "plannedLessons": 0,
+          "items": [
+            {
+              "id": "m10-overview",
+              "kind": "overview",
+              "title": "Module 10: Python Projects",
+              "topic": "Small programs that read, clean and summarise data, using everything in Level 1.",
+              "published": true
+            },
+            {
+              "id": "m10-calculator",
+              "kind": "project",
+              "number": 50,
+              "title": "Project 1: a calculator that never crashes",
+              "topic": "Calculator application",
+              "published": true,
+              "hidden": true
+            },
+            {
+              "id": "m10-guessing-game",
+              "kind": "project",
+              "number": 51,
+              "title": "Project 2: a number guessing game",
+              "topic": "Number guessing game",
+              "published": true,
+              "hidden": true
+            },
+            {
+              "id": "m10-student-manager",
+              "kind": "project",
+              "number": 52,
+              "title": "Project 3: a student management system",
+              "topic": "Student management system",
+              "published": true,
+              "hidden": true
+            },
+            {
+              "id": "m10-contact-book",
+              "kind": "project",
+              "number": 53,
+              "title": "Project 4: a contact book that remembers",
+              "topic": "Contact book application",
+              "published": true,
+              "hidden": true
+            },
+            {
+              "id": "m10-todo-list",
+              "kind": "project",
+              "number": 54,
+              "title": "Project 5: a to-do list that saves itself",
+              "topic": "To-do list application",
+              "published": true,
+              "hidden": true
+            },
+            {
+              "id": "m10-expense-tracker",
+              "kind": "project",
+              "number": 55,
+              "title": "Project 6: an expense tracker that spreadsheets can read",
+              "topic": "Expense tracker",
+              "published": true
+            },
+            {
+              "id": "m10-file-organizer",
+              "kind": "project",
+              "number": 56,
+              "title": "Project 7: a file organizer that asks before it moves",
+              "topic": "File organizer",
+              "published": true
+            },
+            {
+              "id": "m10-quiz-app",
+              "kind": "project",
+              "number": 57,
+              "title": "Project 8: a quiz that marks itself",
+              "topic": "Basic quiz application",
+              "published": true,
+              "hidden": true
+            },
+            {
+              "id": "m10-clean-sales-csv",
+              "kind": "project",
+              "number": 182,
+              "title": "Project 9: clean a messy sales CSV with the standard library",
+              "topic": "Clean a messy sales CSV",
+              "published": true
+            },
+            {
+              "id": "m10-survey-summary",
+              "kind": "project",
+              "number": 183,
+              "title": "Project 10: summarise survey results with the statistics module",
+              "topic": "Summarise survey results",
+              "published": true
+            },
+            {
+              "id": "m10-daily-kpi-report",
+              "kind": "project",
+              "number": 184,
+              "title": "Project 11: a daily KPI report built from a log file",
+              "topic": "A daily KPI report from a log file",
+              "published": true
+            },
+            {
+              "id": "m10-reconcile-exports",
+              "kind": "project",
+              "number": 185,
+              "title": "Project 12: reconcile two exports and list the mismatches",
+              "topic": "Reconcile two exports",
+              "published": true
+            },
+            {
+              "id": "m10-order-insights",
+              "kind": "project",
+              "number": 186,
+              "title": "Project 13: find the top products and best customers with Counter and comprehensions",
+              "topic": "Order insights",
+              "published": true
+            },
+            {
+              "id": "m10-sample-and-schedule",
+              "kind": "project",
+              "number": 187,
+              "title": "Project 14: draw a reproducible survey sample and plan the follow-up calls",
+              "topic": "Sample and schedule",
+              "published": true
+            },
+            {
+              "id": "m10-trust-the-cleaner",
+              "kind": "project",
+              "number": 188,
+              "title": "Project 15: make a price-cleaning function trustworthy with tests and logging",
+              "topic": "Trust the cleaner",
+              "published": true
+            }
+          ],
+          "projects": [
+            "Calculator application",
+            "Number guessing game",
+            "Student management system",
+            "Contact book application",
+            "To-do list application",
+            "Expense tracker",
+            "File organizer",
+            "Basic quiz application"
+          ]
+        },
+        {
           "id": "m35",
           "number": 35,
           "title": "Interview Questions",
@@ -1723,13 +1747,6 @@
               "published": true
             },
             {
-              "id": "m10-interview",
-              "kind": "interview",
-              "title": "Interview questions: Beginner Python Projects",
-              "topic": "Questions interviewers ask beginners, with answers",
-              "published": true
-            },
-            {
               "id": "m13-interview",
               "kind": "interview",
               "title": "Interview questions: Advanced Collections and Comprehensions",
@@ -1748,6 +1765,13 @@
               "kind": "interview",
               "title": "Interview questions: Testing and Debugging",
               "topic": "Questions asked about testing and debugging, with answers",
+              "published": true
+            },
+            {
+              "id": "m10-interview",
+              "kind": "interview",
+              "title": "Interview questions: Python Projects",
+              "topic": "Questions interviewers ask about Python projects, with answers",
               "published": true
             }
           ]
