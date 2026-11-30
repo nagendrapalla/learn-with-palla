@@ -114,14 +114,12 @@ function ModuleCard({ course, module, completed, open }) {
       <details open={open}>
         <summary>
           <span className="pc-mod-no" aria-hidden="true">{number.padStart(2, "0")}</span>
-          <span className="pc-mod-text">
-            <strong>{module.title}</strong>
-            <span>{module.summary}</span>
-            <small>{meta}{countable && done ? ` · ${done}/${countable} done` : ""}</small>
-          </span>
+          <strong className="pc-mod-title">{module.title}</strong>
+          <small className="pc-mod-meta">{meta}{countable && done ? ` · ${done}/${countable} done` : ""}</small>
           <Icon name="chevron" />
         </summary>
         <div className="pc-mod-body">
+          <p className="pc-mod-about">{module.summary}</p>
           <ol>
             {pages.map((page) => (
               <li key={page.id} className={completed.has(page.id) ? "is-done" : undefined}>
@@ -252,26 +250,18 @@ export default function LevelCoursePage({ course }) {
           <h2 id="curriculum-heading">{modules.length} modules, <em>in the right order</em></h2>
           {setup ? (
             <Link className="pc-start" to={lessonPath(setup)}>
-              <span className="pc-start-icon"><Icon name="play" /></span>
-              <span>
-                <strong>Start here: {setup.title}</strong>
-                <small>About 15 minutes</small>
-              </span>
+              <span>Start here</span>
+              <strong>{setup.title}</strong>
+              <small>15 min</small>
               <Icon name="arrow" />
             </Link>
           ) : null}
           {levels.map((level, levelIndex) => (
             <section className="pc-level" id={`level-${level.id}`} key={level.id} aria-labelledby={`h-${level.id}`}>
               <header>
-                <span className="pc-level-no">{levelIndex + 1}</span>
-                <div>
-                  <h3 id={`h-${level.id}`}>{level.name}</h3>
-                  <p>{level.objective}</p>
-                </div>
+                <h3 id={`h-${level.id}`}><span>Level {levelIndex + 1}</span> {level.name.replace(/^Level \d+:\s*/, "")}</h3>
+                <p>{level.objective}</p>
               </header>
-              <ul className="pc-outcomes">
-                {level.completion.map((item) => <li key={item}><Icon name="check" />{item}</li>)}
-              </ul>
               <ol className="pc-mods">
                 {level.modules.map((module) => (
                   <ModuleCard key={module.id} course={course} module={module} completed={progress.completed} open={module === firstModule && !continuing} />
