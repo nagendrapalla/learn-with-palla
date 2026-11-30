@@ -273,17 +273,34 @@ export default function LevelCoursePage({ course }) {
       </section>
 
       {projectModule ? (
-        <section className="pc-sec" aria-labelledby="build-heading">
+        <section className="pc-build" aria-labelledby="build-heading">
           <div className="container">
-            <span className="kicker">What you will build</span>
-            <h2 id="build-heading">{projectPages.length} projects, <em>small to demanding</em></h2>
-            <ol className="pc-projects">
+            <div className="pc-build-head">
+              <div>
+                <span className="kicker kicker-light">What you will build</span>
+                <h2 id="build-heading">{projectPages.length} projects, <em>small to demanding</em></h2>
+                <p>Each one starts from data that looks like the real thing and ends with a program you can show.</p>
+              </div>
+              <ul className="pc-legend" aria-label="Difficulty">
+                {["Starter", "Intermediate", "Advanced"].map((name, index) => (
+                  <li key={name}><span className="pc-dots" data-level={index + 1} aria-hidden="true"><i /><i /><i /></span>{name}</li>
+                ))}
+              </ul>
+            </div>
+            <ol className="pc-proj">
               {projectModule.published.filter((page) => page.kind === "project").map((page, index) => (
-                <li key={page.id} data-tone={index % 6}>
+                <li key={page.id}>
                   <Link to={lessonPath(page)}>
-                    <span className="pc-proj-no">{String(index + 1).padStart(2, "0")}</span>
+                    <span className="pc-proj-top">
+                      <b>{String(index + 1).padStart(2, "0")}</b>
+                      <span className="pc-dots" data-level={page.difficulty || 2} aria-label={["Starter", "Intermediate", "Advanced"][(page.difficulty || 2) - 1]}><i /><i /><i /></span>
+                    </span>
                     <strong>{projectName(page.title)}</strong>
-                    <small>Open the project <Icon name="arrow" /></small>
+                    {page.tags?.length ? <span className="pc-tags">{page.tags.map((tag) => <em key={tag}>{tag}</em>)}</span> : null}
+                    <span className="pc-proj-foot">
+                      <span>{page.minutes ? `${page.minutes} min` : "Project"}</span>
+                      <span>Open <Icon name="arrow" /></span>
+                    </span>
                   </Link>
                 </li>
               ))}
