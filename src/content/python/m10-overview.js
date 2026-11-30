@@ -2,7 +2,7 @@ import { overview } from "./_kit.js";
 
 export default overview({
   id: "m10-overview", module: 10,
-  title: "Module 10: Beginner Python Projects",
+  title: "Module 10: Python Projects",
   subtitle: "Eight small programs that use everything in Level 1",
   intro: "This is where Level 1 comes together. You will build eight complete programs, from a calculator to a quiz, each of which uses ideas from several modules. By the end you will have written real, finished, working programs, and you will know how to approach a new one.",
   objectives: ["Plan a program before writing it: data, steps and what can go wrong", "Break a program into small functions", "Combine loops, collections, files and exceptions in one program", "Test with prepared input, and make programs easy to test", "Finish a program, and extend it on your own"],

@@ -2,8 +2,8 @@ import { interview, a, code } from "./_kit.js";
 
 export default interview({
   id: "m10-interview", module: 10,
-  title: "Interview questions: Beginner Python Projects",
-  about: "beginner Python and small programs",
+  title: "Interview questions: Python Projects",
+  about: "Python projects and small programs",
   basic: [
     a("Reverse a string.", "basic", ["Slice it with a step of -1. In an interview, mention that strings are immutable, so you are making a new one."], code("print(\"python\"[::-1])", "nohtyp")),
     a("Check whether a word is a palindrome.", "basic", ["Compare the word with its reverse. Normalise first if case or spaces should not matter."], code("def is_palindrome(word):\n    word = word.lower()\n    return word == word[::-1]\n\nprint(is_palindrome(\"Level\"), is_palindrome(\"Python\"))", "True False")),
@@ -27,5 +27,5 @@ export default interview({
     a("How would you go about debugging a program that gives the wrong answer?", "advanced", ["Reproduce it with the smallest input that fails. Read the traceback or the output, and form a guess. Check it by printing values, or by stepping through with the debugger (Module 20), and fix one thing at a time. Then add a test, so that it cannot come back."]),
   ],
   takeaways: ["Know the classic small problems: reverse, palindrome, FizzBuzz, counting, maximum, duplicates.", "Plan data, steps and failures before writing code.", "Keep data, logic and input and output apart, and put the logic in functions.", "Protect real files with plans, confirmations and no overwriting.", "Make programs testable, and explain your choices."],
-  references: [{ title: "The Python tutorial", author: "Python Software Foundation", url: "https://docs.python.org/3/tutorial/", note: "The whole Beginner level, from the official source." }],
+  references: [{ title: "The Python tutorial", author: "Python Software Foundation", url: "https://docs.python.org/3/tutorial/", note: "The whole tutorial, from the official source." }],
 });
