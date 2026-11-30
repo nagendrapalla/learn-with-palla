@@ -140,7 +140,50 @@ const ART = {
   ),
 };
 
+const SQL_PALETTE = [
+  ["#A9CCFF", "#3B82F6", "#2F6FE0"],
+  ["#7FE6D6", "#14B8A6", "#0F8F83"],
+  ["#FFD27A", "#FF9F43", "#D97706"],
+  ["#C3B5FF", "#7C5CFC", "#5B21B6"],
+  ["#FFB3C6", "#F2557A", "#C2185B"],
+  ["#9BE7BE", "#22A06B", "#15803D"],
+];
+
+function SqlProjectArt({ id }) {
+  let hash = 0;
+  for (let i = 0; i < id.length; i++) hash = (hash * 31 + id.charCodeAt(i)) >>> 0;
+  const [from, to, accent] = SQL_PALETTE[hash % SQL_PALETTE.length];
+  const variant = hash % 4;
+  return (
+    <Frame id={id} from={from} to={to}>
+      <rect x="26" y="20" width="268" height="110" rx="12" fill={W} />
+      <rect x="40" y="34" width="76" height="8" rx="4" fill={accent} opacity="0.85" />
+      <rect x="40" y="48" width="52" height="6" rx="3" fill={from} />
+      {variant === 0 ? (
+        [0, 1, 2, 3, 4].map((i) => (
+          <rect key={i} x={142 + i * 26} y={114 - [34, 58, 44, 72, 62][i]} width="18" height={[34, 58, 44, 72, 62][i]} rx="4" fill={i === 3 ? accent : from} />
+        ))
+      ) : variant === 1 ? (
+        <>
+          <path d="M138 108 L168 84 L198 94 L232 54 L274 42 V114 H138 Z" fill={from} opacity="0.55" />
+          <path d="M138 108 L168 84 L198 94 L232 54 L274 42" stroke={accent} strokeWidth="3.5" fill="none" strokeLinecap="round" strokeLinejoin="round" />
+        </>
+      ) : variant === 2 ? (
+        [0, 1, 2].map((r) => [0, 1, 2].map((c) => (
+          <rect key={`${r}-${c}`} x={138 + c * 46} y={36 + r * 26} width="38" height="18" rx="4" fill={(r + c) % 2 === 0 ? from : accent} opacity={(r + c) % 2 === 0 ? 0.65 : 0.85} />
+        )))
+      ) : (
+        [0, 1, 2, 3].map((i) => (
+          <rect key={i} x="138" y={36 + i * 21} width={[136, 108, 82, 54][i]} height="13" rx="6.5" fill={i === 0 ? accent : from} opacity={1 - i * 0.14} />
+        ))
+      )}
+    </Frame>
+  );
+}
+
 export function ProjectArt({ id }) {
   const Picture = ART[id];
-  return Picture ? <Picture /> : null;
+  if (Picture) return <Picture />;
+  if (/^m(05|11|15)-p\d+/.test(id)) return <SqlProjectArt id={id} />;
+  return null;
 }

@@ -95,6 +95,43 @@ function PythonArt() {
   );
 }
 
+const SQL_CODE = [
+  [<><b className="k">SELECT</b> p.category,</>, 18],
+  [<>       <b className="f">COUNT</b>(<b className="k">DISTINCT</b> o.order_id) <b className="k">AS</b> orders,</>, 42],
+  [<>       <b className="f">ROUND</b>(<b className="f">SUM</b>(oi.line_total), <u>2</u>) <b className="k">AS</b> rev</>, 40],
+  [<><b className="k">FROM</b> orders o</>, 13],
+  [<><b className="k">JOIN</b> order_items oi <b className="k">ON</b> oi.order_id = o.order_id</>, 48],
+  [<><b className="k">GROUP BY</b> p.category <b className="k">ORDER BY</b> rev <b className="k">DESC</b>;</>, 41],
+];
+
+function SqlArt() {
+  return (
+    <div className="pc-art" aria-hidden="true">
+      <div className="pc-term">
+        <div className="pc-term-bar"><i /><i /><i /><span>analyst.sql</span></div>
+        <pre>
+          {SQL_CODE.map(([line, width], index) => (
+            <span className="pc-line" style={{ "--i": index, "--n": width }} key={index}>{line}</span>
+          ))}
+          <span className="pc-out" style={{ "--i": SQL_CODE.length }}><em>sql&gt; \i analyst.sql</em></span>
+          <span className="pc-out" style={{ "--i": SQL_CODE.length + 1 }}>Electronics  | 412 | 48200.50</span>
+          <span className="pc-out" style={{ "--i": SQL_CODE.length + 2 }}>Home         | 295 | 31940.00<i className="pc-cursor" /></span>
+        </pre>
+      </div>
+      <div className="pc-logo">
+        <svg viewBox="0 0 24 24" role="img" aria-label="SQL" fill="none" stroke="#38BDF8" strokeWidth="1.9" strokeLinecap="round" strokeLinejoin="round">
+          <ellipse cx="12" cy="5.5" rx="8" ry="3" />
+          <path d="M4 5.5v6.5c0 1.66 3.58 3 8 3s8-1.34 8-3V5.5" />
+          <path d="M4 12v6.5c0 1.66 3.58 3 8 3s8-1.34 8-3V12" />
+        </svg>
+      </div>
+      <div className="pc-bars">
+        {[54, 86, 68, 94, 72].map((height, index) => <span key={index} data-tone={index} style={{ "--h": `${height}%`, "--d": `${index * 0.18}s` }} />)}
+      </div>
+    </div>
+  );
+}
+
 // A colourful scene of questions and answers: four speech bubbles, a lightbulb and a tick.
 function InterviewArt() {
   return (
@@ -298,7 +335,7 @@ export default function LevelCoursePage({ course }) {
             ) : null}
             <p className="pc-facts">{snapshot.map(([value, label]) => `${value} ${label}`).join(" · ")}</p>
           </div>
-          {course.slug === "python" ? <PythonArt /> : <Snapshot items={snapshot} />}
+          {course.slug === "python" ? <PythonArt /> : course.slug === "sql-for-data-analysts" ? <SqlArt /> : <Snapshot items={snapshot} />}
         </div>
       </section>
 

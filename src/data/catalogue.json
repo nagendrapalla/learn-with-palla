@@ -2318,7 +2318,7 @@
       "category": "Data Analytics",
       "author": "Nagendra Palla",
       "description": "Query data like an analyst across PostgreSQL, MySQL, and Oracle: joins, CTEs, window functions, funnels, cohorts, and query tuning. 80% hands-on.",
-      "seoDescription": "Learn SQL for data analysis across PostgreSQL, MySQL, and Oracle: joins, window functions, funnels, cohorts and tuning. A free, hands-on course, about 80% practice.",
+      "seoDescription": "Learn SQL for data analysts across PostgreSQL, MySQL, and Oracle: joins, window functions, cohorts, and tuning. Free and hands-on.",
       "lede": "From your first SELECT to cohort analysis and query tuning, with separate runnable queries for PostgreSQL, MySQL, and Oracle.",
       "keywords": "sql for data analysts, sql course, postgresql, mysql, oracle sql, window functions, cohort analysis",
       "tags": [
@@ -2336,7 +2336,17 @@
         "versionAnswer": "PostgreSQL 16+, MySQL 8.0+, and Oracle 19c/23ai. Every lesson shows standard SQL where it is identical, and separate dialect tabs whenever syntax or functions differ.",
         "readyNote": "All 15 modules across Beginner, Intermediate, and Advanced SQL are open—start from setup or pick any module below."
       },
-      "levelsTail": "from your first SELECT to cohort analysis and query tuning"
+      "levelsTail": "from your first SELECT to cohort analysis and query tuning",
+      "faqExtra": [
+        {
+          "q": "How long is a lesson?",
+          "a": "About 15 minutes: roughly 3 minutes of explanation and 12 minutes of practice. Each lesson ends with six exercises with hints and worked solutions."
+        },
+        {
+          "q": "Where are the interview questions?",
+          "a": "In the last module. Each module has its own page of questions, grouped by module, and every answer is open so you can read straight down."
+        }
+      ]
     },
     {
       "slug": "data-analysis-with-pandas",

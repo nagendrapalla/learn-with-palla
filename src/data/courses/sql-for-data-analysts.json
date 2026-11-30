@@ -296,7 +296,13 @@
               "number": 1,
               "title": "Project 1: Regional customer mailing list",
               "topic": "Clean, sorted mailing list for California customers",
-              "published": true
+              "published": true,
+              "difficulty": 1,
+              "minutes": 15,
+              "tags": [
+                "Starter",
+                "ShopNova"
+              ]
             },
             {
               "id": "m05-p02",
@@ -304,7 +310,13 @@
               "number": 2,
               "title": "Project 2: Top-10 premium product catalogue",
               "topic": "Top 10 products by list_price with tie-breaking",
-              "published": true
+              "published": true,
+              "difficulty": 1,
+              "minutes": 15,
+              "tags": [
+                "Starter",
+                "ShopNova"
+              ]
             },
             {
               "id": "m05-p03",
@@ -312,7 +324,13 @@
               "number": 3,
               "title": "Project 3: Quarterly shipped-orders audit",
               "topic": "Q1 2025 shipped orders using half-open date ranges",
-              "published": true
+              "published": true,
+              "difficulty": 1,
+              "minutes": 15,
+              "tags": [
+                "Starter",
+                "ShopNova"
+              ]
             },
             {
               "id": "m05-p04",
@@ -320,7 +338,13 @@
               "number": 4,
               "title": "Project 4: Clean order-status summary",
               "topic": "Normalise status labels and summarise orders and revenue",
-              "published": true
+              "published": true,
+              "difficulty": 1,
+              "minutes": 15,
+              "tags": [
+                "Starter",
+                "ShopNova"
+              ]
             },
             {
               "id": "m05-p05",
@@ -328,7 +352,13 @@
               "number": 5,
               "title": "Project 5: Monthly revenue and order KPIs",
               "topic": "Monthly orders, unique customers, revenue, and AOV",
-              "published": true
+              "published": true,
+              "difficulty": 1,
+              "minutes": 15,
+              "tags": [
+                "Starter",
+                "ShopNova"
+              ]
             },
             {
               "id": "m05-p06",
@@ -336,7 +366,13 @@
               "number": 6,
               "title": "Project 6: Category and subcategory revenue breakdown",
               "topic": "Join order_items and products and reconcile totals",
-              "published": true
+              "published": true,
+              "difficulty": 1,
+              "minutes": 15,
+              "tags": [
+                "Starter",
+                "ShopNova"
+              ]
             },
             {
               "id": "m05-p07",
@@ -344,7 +380,13 @@
               "number": 7,
               "title": "Project 7: Order-size segmentation report",
               "topic": "Segment orders into Small, Medium, and Large",
-              "published": true
+              "published": true,
+              "difficulty": 1,
+              "minutes": 15,
+              "tags": [
+                "Starter",
+                "ShopNova"
+              ]
             },
             {
               "id": "m05-p08",
@@ -352,7 +394,13 @@
               "number": 8,
               "title": "Project 8: Win-back list of customers with zero orders",
               "topic": "Find customers with no orders using LEFT JOIN",
-              "published": true
+              "published": true,
+              "difficulty": 1,
+              "minutes": 15,
+              "tags": [
+                "Starter",
+                "ShopNova"
+              ]
             }
           ]
         }
@@ -699,7 +747,13 @@
               "number": 9,
               "title": "Project 9: Net revenue by category",
               "topic": "Gross minus refunds without fan-out",
-              "published": true
+              "published": true,
+              "difficulty": 2,
+              "minutes": 15,
+              "tags": [
+                "Intermediate",
+                "CTEs & Windows"
+              ]
             },
             {
               "id": "m11-p02",
@@ -707,7 +761,13 @@
               "number": 10,
               "title": "Project 10: Orphaned orders and items reconciliation",
               "topic": "Two-sided orphan audit",
-              "published": true
+              "published": true,
+              "difficulty": 2,
+              "minutes": 15,
+              "tags": [
+                "Intermediate",
+                "CTEs & Windows"
+              ]
             },
             {
               "id": "m11-p03",
@@ -715,7 +775,13 @@
               "number": 11,
               "title": "Project 11: Org-chart depth with loop protection",
               "topic": "Recursive CTE with depth guard",
-              "published": true
+              "published": true,
+              "difficulty": 2,
+              "minutes": 15,
+              "tags": [
+                "Intermediate",
+                "CTEs & Windows"
+              ]
             },
             {
               "id": "m11-p04",
@@ -723,7 +789,13 @@
               "number": 12,
               "title": "Project 12: Latest order per customer",
               "topic": "ROW_NUMBER() latest-per-group",
-              "published": true
+              "published": true,
+              "difficulty": 2,
+              "minutes": 15,
+              "tags": [
+                "Intermediate",
+                "CTEs & Windows"
+              ]
             },
             {
               "id": "m11-p05",
@@ -731,7 +803,13 @@
               "number": 13,
               "title": "Project 13: Top 3 products per category with tie handling",
               "topic": "DENSE_RANK() Top-3 per category",
-              "published": true
+              "published": true,
+              "difficulty": 2,
+              "minutes": 15,
+              "tags": [
+                "Intermediate",
+                "CTEs & Windows"
+              ]
             },
             {
               "id": "m11-p06",
@@ -739,7 +817,13 @@
               "number": 14,
               "title": "Project 14: Cumulative daily revenue and 7-day moving average",
               "topic": "Running sum and 7-day MA",
-              "published": true
+              "published": true,
+              "difficulty": 2,
+              "minutes": 15,
+              "tags": [
+                "Intermediate",
+                "CTEs & Windows"
+              ]
             },
             {
               "id": "m11-p07",
@@ -747,7 +831,13 @@
               "number": 15,
               "title": "Project 15: Month-over-month revenue growth report",
               "topic": "LAG() MoM growth",
-              "published": true
+              "published": true,
+              "difficulty": 2,
+              "minutes": 15,
+              "tags": [
+                "Intermediate",
+                "CTEs & Windows"
+              ]
             },
             {
               "id": "m11-p08",
@@ -755,7 +845,13 @@
               "number": 16,
               "title": "Project 16: Customer deciles and Pareto 80/20 analysis",
               "topic": "NTILE(10) customer deciles",
-              "published": true
+              "published": true,
+              "difficulty": 2,
+              "minutes": 15,
+              "tags": [
+                "Intermediate",
+                "CTEs & Windows"
+              ]
             }
           ]
         }
@@ -985,7 +1081,13 @@
               "number": 17,
               "title": "Project 17: Multi-stage lead conversion funnel",
               "topic": "Lead to opportunity to won funnel",
-              "published": true
+              "published": true,
+              "difficulty": 3,
+              "minutes": 15,
+              "tags": [
+                "Advanced",
+                "Analytics & Tuning"
+              ]
             },
             {
               "id": "m15-p02",
@@ -993,7 +1095,13 @@
               "number": 18,
               "title": "Project 18: Channel attribution funnel",
               "topic": "Sessions, signups, and subscribers by channel",
-              "published": true
+              "published": true,
+              "difficulty": 3,
+              "minutes": 15,
+              "tags": [
+                "Advanced",
+                "Analytics & Tuning"
+              ]
             },
             {
               "id": "m15-p03",
@@ -1001,7 +1109,13 @@
               "number": 19,
               "title": "Project 19: ShopNova cohort retention matrix",
               "topic": "Month-0 to Month-N cohort retention",
-              "published": true
+              "published": true,
+              "difficulty": 3,
+              "minutes": 15,
+              "tags": [
+                "Advanced",
+                "Analytics & Tuning"
+              ]
             },
             {
               "id": "m15-p04",
@@ -1009,7 +1123,13 @@
               "number": 20,
               "title": "Project 20: Repeat-purchase rate by acquisition channel",
               "topic": "2+ order repeat rate by channel",
-              "published": true
+              "published": true,
+              "difficulty": 3,
+              "minutes": 15,
+              "tags": [
+                "Advanced",
+                "Analytics & Tuning"
+              ]
             },
             {
               "id": "m15-p05",
@@ -1017,7 +1137,13 @@
               "number": 21,
               "title": "Project 21: RFM customer segmentation table",
               "topic": "NTILE(5) R, F, M scoring",
-              "published": true
+              "published": true,
+              "difficulty": 3,
+              "minutes": 15,
+              "tags": [
+                "Advanced",
+                "Analytics & Tuning"
+              ]
             },
             {
               "id": "m15-p06",
@@ -1025,7 +1151,13 @@
               "number": 22,
               "title": "Project 22: AdPulse clickstream sessionisation",
               "topic": "LAG + running SUM sessionisation",
-              "published": true
+              "published": true,
+              "difficulty": 3,
+              "minutes": 15,
+              "tags": [
+                "Advanced",
+                "Analytics & Tuning"
+              ]
             },
             {
               "id": "m15-p07",
@@ -1033,7 +1165,13 @@
               "number": 23,
               "title": "Project 23: Customer order streak analysis",
               "topic": "date - ROW_NUMBER() streaks",
-              "published": true
+              "published": true,
+              "difficulty": 3,
+              "minutes": 15,
+              "tags": [
+                "Advanced",
+                "Analytics & Tuning"
+              ]
             },
             {
               "id": "m15-p08",
@@ -1041,7 +1179,13 @@
               "number": 24,
               "title": "Project 24: TrustBank duplicate transaction cleanup",
               "topic": "ROW_NUMBER() deduplication",
-              "published": true
+              "published": true,
+              "difficulty": 3,
+              "minutes": 15,
+              "tags": [
+                "Advanced",
+                "Analytics & Tuning"
+              ]
             },
             {
               "id": "m15-p09",
@@ -1049,7 +1193,13 @@
               "number": 25,
               "title": "Project 25: Account running balance and overdraft detector",
               "topic": "Signed running balance and overdrafts",
-              "published": true
+              "published": true,
+              "difficulty": 3,
+              "minutes": 15,
+              "tags": [
+                "Advanced",
+                "Analytics & Tuning"
+              ]
             },
             {
               "id": "m15-p10",
@@ -1057,7 +1207,13 @@
               "number": 26,
               "title": "Project 26: Execution-plan audit and index tuning",
               "topic": "Sargable rewrite and composite index",
-              "published": true
+              "published": true,
+              "difficulty": 3,
+              "minutes": 15,
+              "tags": [
+                "Advanced",
+                "Analytics & Tuning"
+              ]
             }
           ]
         },
@@ -1076,7 +1232,8 @@
               "number": 0,
               "title": "Module 1 interview questions",
               "topic": "Q&A on filtering, NULLs, and dialect differences",
-              "published": true
+              "published": true,
+              "questions": 4
             },
             {
               "id": "m02-interview",
@@ -1084,7 +1241,8 @@
               "number": 0,
               "title": "Module 2 interview questions",
               "topic": "Q&A on data cleaning, NULLIF, dates, and safe division",
-              "published": true
+              "published": true,
+              "questions": 3
             },
             {
               "id": "m03-interview",
@@ -1092,7 +1250,8 @@
               "number": 0,
               "title": "Module 3 interview questions",
               "topic": "Q&A on COUNT, WHERE vs HAVING, and conditional aggregation",
-              "published": true
+              "published": true,
+              "questions": 3
             },
             {
               "id": "m04-interview",
@@ -1100,7 +1259,8 @@
               "number": 0,
               "title": "Module 4 interview questions",
               "topic": "Q&A on INNER vs LEFT JOIN, unmatched rows, and join fan-out",
-              "published": true
+              "published": true,
+              "questions": 3
             },
             {
               "id": "m06-interview",
@@ -1108,7 +1268,8 @@
               "number": 0,
               "title": "Module 6 interview questions",
               "topic": "Q&A on FULL JOIN, self-joins, and fan-out",
-              "published": true
+              "published": true,
+              "questions": 2
             },
             {
               "id": "m07-interview",
@@ -1116,7 +1277,8 @@
               "number": 0,
               "title": "Module 7 interview questions",
               "topic": "Q&A on subqueries and set operations",
-              "published": true
+              "published": true,
+              "questions": 2
             },
             {
               "id": "m08-interview",
@@ -1124,7 +1286,8 @@
               "number": 0,
               "title": "Module 8 interview questions",
               "topic": "Q&A on CTEs and recursive queries",
-              "published": true
+              "published": true,
+              "questions": 2
             },
             {
               "id": "m09-interview",
@@ -1132,7 +1295,8 @@
               "number": 0,
               "title": "Module 9 interview questions",
               "topic": "Q&A on ranking and deduplication",
-              "published": true
+              "published": true,
+              "questions": 2
             },
             {
               "id": "m10-interview",
@@ -1140,7 +1304,8 @@
               "number": 0,
               "title": "Module 10 interview questions",
               "topic": "Q&A on LAG/LEAD, ROWS vs RANGE, and LAST_VALUE",
-              "published": true
+              "published": true,
+              "questions": 2
             },
             {
               "id": "m12-interview",
@@ -1148,7 +1313,8 @@
               "number": 0,
               "title": "Module 12 interview questions",
               "topic": "Q&A on cohorts, funnels, and stickiness",
-              "published": true
+              "published": true,
+              "questions": 1
             },
             {
               "id": "m13-interview",
@@ -1156,7 +1322,8 @@
               "number": 0,
               "title": "Module 13 interview questions",
               "topic": "Q&A on Gaps & Islands, sessionisation, and RFM",
-              "published": true
+              "published": true,
+              "questions": 2
             },
             {
               "id": "m14-interview",
@@ -1164,7 +1331,8 @@
               "number": 0,
               "title": "Module 14 interview questions",
               "topic": "Q&A on execution plans, sargability, and tuning",
-              "published": true
+              "published": true,
+              "questions": 2
             }
           ]
         }
