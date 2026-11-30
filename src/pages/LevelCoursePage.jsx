@@ -1,6 +1,7 @@
 import { Link } from "react-router-dom";
 import { Icon } from "../components/Icons.jsx";
 import { BRANDS } from "../lib/brandIcons.js";
+import { ProjectArt } from "../components/ProjectArt.jsx";
 import { ProgressBar } from "../components/Course.jsx";
 import { ShareMenu } from "../components/Share.jsx";
 import { faqSets, lessonPath } from "../lib/curriculum.js";
@@ -277,7 +278,7 @@ export default function LevelCoursePage({ course }) {
           <div className="container">
             <div className="pc-build-head">
               <div>
-                <span className="kicker kicker-light">What you will build</span>
+                <span className="kicker">What you will build</span>
                 <h2 id="build-heading">{projectPages.length} projects, <em>small to demanding</em></h2>
                 <p>Each one starts from data that looks like the real thing and ends with a program you can show.</p>
               </div>
@@ -291,15 +292,18 @@ export default function LevelCoursePage({ course }) {
               {projectModule.published.filter((page) => page.kind === "project").map((page, index) => (
                 <li key={page.id}>
                   <Link to={lessonPath(page)}>
-                    <span className="pc-proj-top">
+                    <span className="pc-proj-art">
+                      <ProjectArt id={page.id} />
                       <b>{String(index + 1).padStart(2, "0")}</b>
-                      <span className="pc-dots" data-level={page.difficulty || 2} aria-label={["Starter", "Intermediate", "Advanced"][(page.difficulty || 2) - 1]}><i /><i /><i /></span>
                     </span>
-                    <strong>{projectName(page.title)}</strong>
-                    {page.tags?.length ? <span className="pc-tags">{page.tags.map((tag) => <em key={tag}>{tag}</em>)}</span> : null}
-                    <span className="pc-proj-foot">
-                      <span>{page.minutes ? `${page.minutes} min` : "Project"}</span>
-                      <span>Open <Icon name="arrow" /></span>
+                    <span className="pc-proj-body">
+                      <span className="pc-dots" data-level={page.difficulty || 2} aria-label={["Starter", "Intermediate", "Advanced"][(page.difficulty || 2) - 1]}><i /><i /><i /></span>
+                      <strong>{projectName(page.title)}</strong>
+                      {page.tags?.length ? <span className="pc-tags">{page.tags.map((tag) => <em key={tag}>{tag}</em>)}</span> : null}
+                      <span className="pc-proj-foot">
+                        <span>{page.minutes ? `${page.minutes} min` : "Project"}</span>
+                        <span>Open <Icon name="arrow" /></span>
+                      </span>
                     </span>
                   </Link>
                 </li>
