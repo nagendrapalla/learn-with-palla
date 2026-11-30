@@ -6,18 +6,16 @@ export default makeSqlPage({
   module: 15,
   kind: "project",
   eyebrow: "Module 15 · Project 10",
-  title: "Project 10: Execution-plan audit and index tuning",
-  subtitle: "Fix a non-sargable date filter and add a composite index.",
+  title: "Project 10: Execution-plan audit and sargable rewrite",
+  subtitle: "Fix a non-sargable date filter and verify the improved plan.",
   minutes: 15,
-  introduction: "A slow dashboard query wraps order_date in YEAR(order_date) = 2025. Make it sargable and add the right composite index.",
-  objectives: ["Rewrite to a half-open date range", "Create a composite index (customer_id, order_date)"],
+  introduction: "A slow dashboard query wraps order_date in YEAR(order_date) = 2025. Rewrite it to be sargable so it can use the date index.",
+  objectives: ["Rewrite to a half-open date range", "Verify with EXPLAIN"],
   sections: [
-    part("brief", "Brief", "1. Requirements", [ul(["Rewrite YEAR(order_date) = 2025 to be sargable", "Create index (customer_id, order_date)"])]),
+    part("brief", "Brief", "1. Requirements", [ul(["Rewrite YEAR(order_date) = 2025 to be sargable", "Keep customer_id = 104 bare"])]),
     part("solution", "Solution", "2. Worked solution", [
       sql(
-`CREATE INDEX idx_orders_cust_date ON orders (customer_id, order_date);
-
-SELECT order_id, order_total
+`SELECT order_id, order_total
 FROM orders
 WHERE customer_id = 104
   AND order_date >= DATE '2025-01-01'

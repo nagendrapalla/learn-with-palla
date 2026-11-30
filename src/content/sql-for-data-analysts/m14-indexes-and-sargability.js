@@ -4,21 +4,19 @@ export default lesson({
   id: "m14-indexes-and-sargability",
   number: 46,
   module: 14,
-  title: "Indexes and sargability",
-  subtitle: "Creating B-tree indexes and avoiding non-sargable function-wrapped filters.",
+  title: "Sargability and index-friendly filters",
+  subtitle: "Writing WHERE clauses that use existing indexes instead of forcing full table scans.",
   minutes: 15,
-  introduction: "SARGable means 'Search ARGument-able'. Wrapping an indexed column in a function (like EXTRACT(YEAR FROM order_date) = 2025) forces a full table scan. Rewrite it as a range filter!",
-  objectives: ["Create a B-tree index", "Rewrite non-sargable predicates into sargable range filters"],
+  introduction: "SARGable means 'Search ARGument-able'. Even when a table already has an index on order_date, wrapping that column in a function (like EXTRACT(YEAR FROM order_date) = 2025) forces a full table scan. Rewrite it as a range filter!",
+  objectives: ["Spot non-sargable predicates in WHERE", "Rewrite function-wrapped filters into sargable range filters"],
   parts: [
     part("sargable", "Sargability", "1. Never wrap indexed columns in functions", [
-      p("Create an index and keep the indexed column bare on one side of the comparison:"),
+      p("Keep the filtered column bare on one side of the comparison so the database can use its index:"),
       sql(
-`CREATE INDEX idx_orders_date ON orders (order_date);
-
--- NON-SARGABLE (forces full table scan):
+`-- NON-SARGABLE (forces full table scan):
 SELECT order_id FROM orders WHERE EXTRACT(YEAR FROM order_date) = 2025;
 
--- SARGABLE (uses idx_orders_date):
+-- SARGABLE (uses index on order_date):
 SELECT order_id FROM orders
 WHERE order_date >= DATE '2025-01-01'
   AND order_date < DATE '2026-01-01';`,

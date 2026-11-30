@@ -83,14 +83,6 @@
               "title": "Module 1 review",
               "topic": "Recap, mini project, real-world case, and 15-question quiz",
               "published": true
-            },
-            {
-              "id": "m01-interview",
-              "kind": "interview",
-              "number": 0,
-              "title": "Module 1 interview questions",
-              "topic": "Q&A on filtering, NULLs, and dialect differences",
-              "published": true
             }
           ]
         },
@@ -149,14 +141,6 @@
               "number": 0,
               "title": "Module 2 review",
               "topic": "Recap, mini project, and 15-question quiz",
-              "published": true
-            },
-            {
-              "id": "m02-interview",
-              "kind": "interview",
-              "number": 0,
-              "title": "Module 2 interview questions",
-              "topic": "Q&A on data cleaning, NULLIF, dates, and safe division",
               "published": true
             }
           ]
@@ -217,14 +201,6 @@
               "title": "Module 3 review",
               "topic": "Recap, mini project, and 15-question quiz",
               "published": true
-            },
-            {
-              "id": "m03-interview",
-              "kind": "interview",
-              "number": 0,
-              "title": "Module 3 interview questions",
-              "topic": "Q&A on COUNT, WHERE vs HAVING, and conditional aggregation",
-              "published": true
             }
           ]
         },
@@ -283,14 +259,6 @@
               "number": 0,
               "title": "Module 4 review",
               "topic": "Recap, mini project, and 15-question quiz",
-              "published": true
-            },
-            {
-              "id": "m04-interview",
-              "kind": "interview",
-              "number": 0,
-              "title": "Module 4 interview questions",
-              "topic": "Q&A on INNER vs LEFT JOIN, unmatched rows, and join fan-out",
               "published": true
             }
           ]
@@ -459,14 +427,6 @@
               "title": "Module 6 review",
               "topic": "Recap and 15-question quiz",
               "published": true
-            },
-            {
-              "id": "m06-interview",
-              "kind": "interview",
-              "number": 0,
-              "title": "Module 6 interview questions",
-              "topic": "Q&A on FULL JOIN, self-joins, and fan-out",
-              "published": true
             }
           ]
         },
@@ -525,14 +485,6 @@
               "number": 0,
               "title": "Module 7 review",
               "topic": "Recap and 15-question quiz",
-              "published": true
-            },
-            {
-              "id": "m07-interview",
-              "kind": "interview",
-              "number": 0,
-              "title": "Module 7 interview questions",
-              "topic": "Q&A on subqueries and set operations",
               "published": true
             }
           ]
@@ -593,14 +545,6 @@
               "title": "Module 8 review",
               "topic": "Recap and 15-question quiz",
               "published": true
-            },
-            {
-              "id": "m08-interview",
-              "kind": "interview",
-              "number": 0,
-              "title": "Module 8 interview questions",
-              "topic": "Q&A on CTEs and recursive queries",
-              "published": true
             }
           ]
         },
@@ -660,14 +604,6 @@
               "title": "Module 9 review",
               "topic": "Recap and 15-question quiz",
               "published": true
-            },
-            {
-              "id": "m09-interview",
-              "kind": "interview",
-              "number": 0,
-              "title": "Module 9 interview questions",
-              "topic": "Q&A on ranking and deduplication",
-              "published": true
             }
           ]
         },
@@ -726,14 +662,6 @@
               "number": 0,
               "title": "Module 10 review",
               "topic": "Recap and 15-question quiz",
-              "published": true
-            },
-            {
-              "id": "m10-interview",
-              "kind": "interview",
-              "number": 0,
-              "title": "Module 10 interview questions",
-              "topic": "Q&A on LAG/LEAD, ROWS vs RANGE, and LAST_VALUE",
               "published": true
             }
           ]
@@ -901,14 +829,6 @@
               "title": "Module 12 review",
               "topic": "Recap and 15-question quiz",
               "published": true
-            },
-            {
-              "id": "m12-interview",
-              "kind": "interview",
-              "number": 0,
-              "title": "Module 12 interview questions",
-              "topic": "Q&A on cohorts, funnels, and stickiness",
-              "published": true
             }
           ]
         },
@@ -968,14 +888,6 @@
               "title": "Module 13 review",
               "topic": "Recap and 15-question quiz",
               "published": true
-            },
-            {
-              "id": "m13-interview",
-              "kind": "interview",
-              "number": 0,
-              "title": "Module 13 interview questions",
-              "topic": "Q&A on Gaps & Islands, sessionisation, and RFM",
-              "published": true
             }
           ]
         },
@@ -1034,14 +946,6 @@
               "number": 0,
               "title": "Module 14 review",
               "topic": "Recap and 15-question quiz",
-              "published": true
-            },
-            {
-              "id": "m14-interview",
-              "kind": "interview",
-              "number": 0,
-              "title": "Module 14 interview questions",
-              "topic": "Q&A on execution plans, sargability, and tuning",
               "published": true
             }
           ]
@@ -1153,6 +1057,113 @@
               "number": 10,
               "title": "Project 10: Execution-plan audit and index tuning",
               "topic": "Sargable rewrite and composite index",
+              "published": true
+            }
+          ]
+        },
+        {
+          "id": "m16",
+          "number": 16,
+          "title": "Interview Questions",
+          "summary": "Data analyst SQL interview questions grouped by module, with worked examples.",
+          "topicCount": 0,
+          "projectCount": 0,
+          "plannedLessons": 0,
+          "items": [
+            {
+              "id": "m01-interview",
+              "kind": "interview",
+              "number": 0,
+              "title": "Module 1 interview questions",
+              "topic": "Q&A on filtering, NULLs, and dialect differences",
+              "published": true
+            },
+            {
+              "id": "m02-interview",
+              "kind": "interview",
+              "number": 0,
+              "title": "Module 2 interview questions",
+              "topic": "Q&A on data cleaning, NULLIF, dates, and safe division",
+              "published": true
+            },
+            {
+              "id": "m03-interview",
+              "kind": "interview",
+              "number": 0,
+              "title": "Module 3 interview questions",
+              "topic": "Q&A on COUNT, WHERE vs HAVING, and conditional aggregation",
+              "published": true
+            },
+            {
+              "id": "m04-interview",
+              "kind": "interview",
+              "number": 0,
+              "title": "Module 4 interview questions",
+              "topic": "Q&A on INNER vs LEFT JOIN, unmatched rows, and join fan-out",
+              "published": true
+            },
+            {
+              "id": "m06-interview",
+              "kind": "interview",
+              "number": 0,
+              "title": "Module 6 interview questions",
+              "topic": "Q&A on FULL JOIN, self-joins, and fan-out",
+              "published": true
+            },
+            {
+              "id": "m07-interview",
+              "kind": "interview",
+              "number": 0,
+              "title": "Module 7 interview questions",
+              "topic": "Q&A on subqueries and set operations",
+              "published": true
+            },
+            {
+              "id": "m08-interview",
+              "kind": "interview",
+              "number": 0,
+              "title": "Module 8 interview questions",
+              "topic": "Q&A on CTEs and recursive queries",
+              "published": true
+            },
+            {
+              "id": "m09-interview",
+              "kind": "interview",
+              "number": 0,
+              "title": "Module 9 interview questions",
+              "topic": "Q&A on ranking and deduplication",
+              "published": true
+            },
+            {
+              "id": "m10-interview",
+              "kind": "interview",
+              "number": 0,
+              "title": "Module 10 interview questions",
+              "topic": "Q&A on LAG/LEAD, ROWS vs RANGE, and LAST_VALUE",
+              "published": true
+            },
+            {
+              "id": "m12-interview",
+              "kind": "interview",
+              "number": 0,
+              "title": "Module 12 interview questions",
+              "topic": "Q&A on cohorts, funnels, and stickiness",
+              "published": true
+            },
+            {
+              "id": "m13-interview",
+              "kind": "interview",
+              "number": 0,
+              "title": "Module 13 interview questions",
+              "topic": "Q&A on Gaps & Islands, sessionisation, and RFM",
+              "published": true
+            },
+            {
+              "id": "m14-interview",
+              "kind": "interview",
+              "number": 0,
+              "title": "Module 14 interview questions",
+              "topic": "Q&A on execution plans, sargability, and tuning",
               "published": true
             }
           ]
