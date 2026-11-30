@@ -95,7 +95,7 @@ function PythonArt() {
 }
 
 // A module is a card. The lessons open underneath it, so the page stays short.
-function ModuleCard({ course, module, completed, tone, open }) {
+function ModuleCard({ course, module, completed, open }) {
   const pages = module.published;
   const lessons = pages.filter((page) => page.kind === "lesson" || page.kind === "project");
   const done = pages.filter((page) => course.lessons.includes(page) && completed.has(page.id)).length;
@@ -110,7 +110,7 @@ function ModuleCard({ course, module, completed, tone, open }) {
     !lessons.length && pages.length ? `${pages.length} pages` : null,
   ].filter(Boolean).join(" · ");
   return (
-    <li className={`pc-mod${planned ? " is-planned" : ""}`} data-tone={tone}>
+    <li className={`pc-mod${planned ? " is-planned" : ""}`}>
       <details open={open}>
         <summary>
           <span className="pc-mod-no" aria-hidden="true">{number.padStart(2, "0")}</span>
@@ -186,7 +186,6 @@ export default function LevelCoursePage({ course }) {
 
   const how = makeHow(course);
   const faq = makeFaq(course, allOpen);
-  let toneIndex = 0;
 
   return (
     <main className="pc">
@@ -217,26 +216,30 @@ export default function LevelCoursePage({ course }) {
               </div>
             ) : null}
             <p className="pc-facts">{snapshot.map(([value, label]) => `${value} ${label}`).join(" · ")}</p>
-            <p className="pc-by">Created by <b>{course.author}</b></p>
           </div>
           {course.slug === "python" ? <PythonArt /> : <Snapshot items={snapshot} />}
         </div>
       </section>
 
       <section className="pc-sec" aria-labelledby="how-heading">
-        <div className="container">
-          <span className="kicker">How you learn</span>
-          <h2 id="how-heading">20% reading, <em>80% doing</em></h2>
-          <div className="pc-ratio" role="img" aria-label="A lesson is about 20 percent reading and 80 percent practice">
-            <span style={{ flex: 2 }}>20% idea</span>
-            <span style={{ flex: 8 }}>80% practice</span>
+        <div className="container pc-how-wrap">
+          <div>
+            <span className="kicker">How you learn</span>
+            <h2 id="how-heading">20% reading, <em>80% doing</em></h2>
+            <p className="pc-sub">Every lesson follows the same rhythm: a short idea first, then most of the time working on real data.</p>
+            <div className="pc-ratio" role="img" aria-label="A lesson is about 20 percent reading and 80 percent practice">
+              <span style={{ flex: 2 }}>20% idea</span>
+              <span style={{ flex: 8 }}>80% practice</span>
+            </div>
           </div>
           <ol className="pc-how">
-            {how.map(([icon, title, text], index) => (
-              <li key={title} data-tone={index + 1}>
-                <span className="pc-how-icon"><Icon name={icon} /></span>
-                <h3>{title}</h3>
-                <p>{text}</p>
+            {how.map(([, title, text], index) => (
+              <li key={title} className={index === 0 ? "is-idea" : undefined}>
+                <b>{String(index + 1).padStart(2, "0")}</b>
+                <div>
+                  <h3>{title}</h3>
+                  <p>{text}</p>
+                </div>
               </li>
             ))}
           </ol>
@@ -260,7 +263,7 @@ export default function LevelCoursePage({ course }) {
           {levels.map((level, levelIndex) => (
             <section className="pc-level" id={`level-${level.id}`} key={level.id} aria-labelledby={`h-${level.id}`}>
               <header>
-                <span className="pc-level-no" data-tone={levelIndex}>{levelIndex + 1}</span>
+                <span className="pc-level-no">{levelIndex + 1}</span>
                 <div>
                   <h3 id={`h-${level.id}`}>{level.name}</h3>
                   <p>{level.objective}</p>
@@ -271,7 +274,7 @@ export default function LevelCoursePage({ course }) {
               </ul>
               <ol className="pc-mods">
                 {level.modules.map((module) => (
-                  <ModuleCard key={module.id} course={course} module={module} completed={progress.completed} tone={toneIndex++ % 6} open={module === firstModule && !continuing} />
+                  <ModuleCard key={module.id} course={course} module={module} completed={progress.completed} open={module === firstModule && !continuing} />
                 ))}
               </ol>
             </section>

@@ -99,7 +99,6 @@ export function CoursePage({ course }) {
               <li>Self-paced</li>
               <li>{course.publishedCount} of {course.totalLessons} lessons published</li>
             </ul>
-            <p className="byline">Created by <b>{course.author}</b></p>
             <div className="hero-share"><ShareMenu title={course.title} className="btn btn-outline-light" align="start" /></div>
           </div>
 

@@ -244,7 +244,6 @@ export default function Home() {
           <div className="lp-head">
             <span className="kicker">Questions</span>
             <h2 id="faq-heading">Good to know <em>before you start.</em></h2>
-            <p className="lp-by">Written by <Link to="/about">Nagendra Palla</Link>.</p>
           </div>
           <div className="faq-list">
             {faqs.map((item) => (
