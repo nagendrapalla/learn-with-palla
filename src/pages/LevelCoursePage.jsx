@@ -95,6 +95,25 @@ function PythonArt() {
   );
 }
 
+// Two speech bubbles: a question and its answer.
+function InterviewArt() {
+  return (
+    <svg className="pc-qa-art" viewBox="0 0 300 190" role="img" aria-hidden="true">
+      <rect x="14" y="14" width="196" height="76" rx="20" fill="#0F2748" />
+      <path d="M44 90 l-8 22 l28 -22 z" fill="#0F2748" />
+      <text x="34" y="44" fill="#F8A108" fontSize="22" fontWeight="800" fontFamily="monospace">Q</text>
+      <rect x="64" y="34" width="124" height="9" rx="4.5" fill="#8FB0E3" />
+      <rect x="64" y="52" width="92" height="9" rx="4.5" fill="#5F82BA" />
+      <rect x="90" y="104" width="196" height="76" rx="20" fill="#F8A108" />
+      <path d="M262 180 l8 18 l-26 -18 z" fill="#F8A108" />
+      <text x="110" y="136" fill="#0F2748" fontSize="22" fontWeight="800" fontFamily="monospace">A</text>
+      <rect x="140" y="126" width="124" height="9" rx="4.5" fill="#FFF1D2" />
+      <rect x="140" y="144" width="96" height="9" rx="4.5" fill="#FFE0A0" />
+      <rect x="140" y="160" width="60" height="9" rx="4.5" fill="#FFD072" />
+    </svg>
+  );
+}
+
 // A module is a card. The lessons open underneath it, so the page stays short.
 function ModuleCard({ course, module, completed, open }) {
   const pages = module.published;
@@ -176,6 +195,7 @@ export default function LevelCoursePage({ course }) {
   const interviewPages = course.pages.filter((page) => page.kind === "interview");
   const projectModule = modules.find((m) => m.published.some((page) => page.kind === "project"));
   const interviewModule = modules.find((m) => m.published.length && m.published.every((page) => page.kind === "interview"));
+  const questionCount = interviewModule ? sum(interviewModule.published, (page) => page.questions || 0) : 0;
   const snapshot = [
     [modules.length, "modules"],
     [lessonPages.length || course.totalLessons, "lessons"],
@@ -315,17 +335,33 @@ export default function LevelCoursePage({ course }) {
 
       {interviewModule ? (
         <section className="pc-sec pc-soft" aria-labelledby="interview-heading">
-          <div className="container">
-            <span className="kicker">Interview practice</span>
-            <h2 id="interview-heading">Questions, <em>module by module</em></h2>
-            <p className="pc-sub">One page of questions for each module, from basic to advanced. Every answer is open, so you can read straight down.</p>
-            <ul className="pc-pills">
+          <div className="container pc-iv">
+            <div className="pc-iv-intro">
+              <span className="kicker">Interview practice</span>
+              <h2 id="interview-heading">Questions, <em>module by module</em></h2>
+              <p>One page of questions for each module, from basic to advanced, with every answer open so you can read straight down.</p>
+              <InterviewArt />
+              <ul className="pc-iv-facts">
+                <li><b>{questionCount}</b> questions</li>
+                <li><b>{interviewModule.published.length}</b> pages</li>
+                <li><b>3</b> levels</li>
+              </ul>
+              <Link className="btn btn-primary" to={lessonPath(interviewModule.published[0])}>Start with the first page <Icon name="arrow" /></Link>
+            </div>
+            <ol className="pc-iv-list">
               {interviewModule.published.map((page, index) => (
                 <li key={page.id}>
-                  <Link to={lessonPath(page)} data-tone={index % 6}>{projectName(page.title)}</Link>
+                  <Link to={lessonPath(page)}>
+                    <span className="pc-iv-no">{String(index + 1).padStart(2, "0")}</span>
+                    <span className="pc-iv-text">
+                      <strong>{projectName(page.title)}</strong>
+                      <small>{page.questions ? `${page.questions} questions` : "Questions and answers"}</small>
+                    </span>
+                    <Icon name="arrow" />
+                  </Link>
                 </li>
               ))}
-            </ul>
+            </ol>
           </div>
         </section>
       ) : null}

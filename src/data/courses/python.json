@@ -747,7 +747,8 @@
               "kind": "interview",
               "title": "Interview questions: Advanced Functions",
               "topic": "Questions asked about advanced functions, with answers",
-              "published": true
+              "published": true,
+              "questions": 16
             }
           ],
           "hidden": true
@@ -844,7 +845,8 @@
               "kind": "interview",
               "title": "Interview questions: Object-Oriented Programming",
               "topic": "Questions asked about object-oriented programming, with answers",
-              "published": true
+              "published": true,
+              "questions": 16
             }
           ],
           "hidden": true
@@ -992,7 +994,8 @@
               "kind": "interview",
               "title": "Interview questions: Iterators and Generators",
               "topic": "Questions asked about iterators and generators, with answers",
-              "published": true
+              "published": true,
+              "questions": 16
             }
           ],
           "hidden": true
@@ -1065,7 +1068,8 @@
               "kind": "interview",
               "title": "Interview questions: Decorators and Context Managers",
               "topic": "Questions asked about decorators and context managers, with answers",
-              "published": true
+              "published": true,
+              "questions": 16
             }
           ],
           "hidden": true
@@ -1138,7 +1142,8 @@
               "kind": "interview",
               "title": "Interview questions: Functional Programming",
               "topic": "Questions asked about functional programming, with answers",
-              "published": true
+              "published": true,
+              "questions": 16
             }
           ],
           "hidden": true
@@ -1195,7 +1200,8 @@
               "kind": "interview",
               "title": "Interview questions: Advanced Exception Handling",
               "topic": "Questions asked about exception handling, with answers",
-              "published": true
+              "published": true,
+              "questions": 16
             }
           ],
           "hidden": true
@@ -1351,7 +1357,8 @@
               "kind": "interview",
               "title": "Interview questions: Type Hints and Modern Python",
               "topic": "Questions asked about type hints and modern Python, with answers",
-              "published": true
+              "published": true,
+              "questions": 16
             }
           ],
           "hidden": true
@@ -1507,7 +1514,8 @@
               "kind": "interview",
               "title": "Interview questions: Level 2 in review",
               "topic": "Questions asked about intermediate Python, with answers",
-              "published": true
+              "published": true,
+              "questions": 16
             }
           ],
           "projects": [
@@ -1753,91 +1761,104 @@
               "kind": "interview",
               "title": "Interview questions: Introduction to Python",
               "topic": "Questions asked about Python basics, with answers",
-              "published": true
+              "published": true,
+              "questions": 18
             },
             {
               "id": "m02-interview",
               "kind": "interview",
               "title": "Interview questions: Variables and Data Types",
               "topic": "Questions asked about variables, types and conversion, with answers",
-              "published": true
+              "published": true,
+              "questions": 16
             },
             {
               "id": "m03-interview",
               "kind": "interview",
               "title": "Interview questions: Operators and Expressions",
               "topic": "Questions asked about operators and expressions, with answers",
-              "published": true
+              "published": true,
+              "questions": 16
             },
             {
               "id": "m04-interview",
               "kind": "interview",
               "title": "Interview questions: Conditional Statements and Loops",
               "topic": "Questions asked about conditions and loops, with answers",
-              "published": true
+              "published": true,
+              "questions": 16
             },
             {
               "id": "m05-interview",
               "kind": "interview",
               "title": "Interview questions: Python Data Structures",
               "topic": "Questions asked about strings, lists, tuples, sets and dictionaries, with answers",
-              "published": true
+              "published": true,
+              "questions": 19
             },
             {
               "id": "m06-interview",
               "kind": "interview",
               "title": "Interview questions: Functions Fundamentals",
               "topic": "Questions asked about functions, with answers",
-              "published": true
+              "published": true,
+              "questions": 16
             },
             {
               "id": "m07-interview",
               "kind": "interview",
               "title": "Interview questions: Exception Handling Basics",
               "topic": "Questions asked about exceptions, with answers",
-              "published": true
+              "published": true,
+              "questions": 16
             },
             {
               "id": "m08-interview",
               "kind": "interview",
               "title": "Interview questions: Modules and Packages",
               "topic": "Questions asked about modules, packages and environments, with answers",
-              "published": true
+              "published": true,
+              "questions": 16
             },
             {
               "id": "m09-interview",
               "kind": "interview",
               "title": "Interview questions: File Handling",
               "topic": "Questions asked about files, with answers",
-              "published": true
+              "published": true,
+              "questions": 16
             },
             {
               "id": "m13-interview",
               "kind": "interview",
               "title": "Interview questions: Advanced Collections and Comprehensions",
               "topic": "Questions asked about collections and comprehensions, with answers",
-              "published": true
+              "published": true,
+              "questions": 16
             },
             {
               "id": "m18-interview",
               "kind": "interview",
               "title": "Interview questions: The Python Standard Library",
               "topic": "Questions asked about the standard library, with answers",
-              "published": true
+              "published": true,
+              "questions": 16
             },
             {
               "id": "m20-interview",
               "kind": "interview",
               "title": "Interview questions: Testing and Debugging",
               "topic": "Questions asked about testing and debugging, with answers",
-              "published": true
+              "published": true,
+              "questions": 16
             },
             {
               "id": "m10-interview",
               "kind": "interview",
               "title": "Interview questions: Python Projects",
               "topic": "Questions interviewers ask about Python projects, with answers",
-              "published": true
+              "published": true,
+              "questions": 16
             }
           ]
         }
@@ -1929,7 +1950,8 @@
               "kind": "interview",
               "title": "Interview questions: Python Internals and Execution Model",
               "topic": "Questions asked about Python internals, with answers",
-              "published": true
+              "published": true,
+              "questions": 16
             }
           ],
           "hidden": true
@@ -2002,7 +2024,8 @@
               "kind": "interview",
               "title": "Interview questions: Memory Management and Garbage Collection",
               "topic": "Questions asked about memory management, with answers",
-              "published": true
+              "published": true,
+              "questions": 16
             }
           ],
           "hidden": true
@@ -2083,7 +2106,8 @@
               "kind": "interview",
               "title": "Interview questions: Advanced Object-Oriented Python",
               "topic": "Questions asked about advanced object-oriented Python, with answers",
-              "published": true
+              "published": true,
+              "questions": 16
             }
           ],
           "hidden": true
@@ -2164,7 +2188,8 @@
               "kind": "interview",
               "title": "Interview questions: Multithreading and Concurrency",
               "topic": "Questions asked about threads and concurrency, with answers",
-              "published": true
+              "published": true,
+              "questions": 16
             }
           ],
           "hidden": true
@@ -2229,7 +2254,8 @@
               "kind": "interview",
               "title": "Interview questions: Multiprocessing and Parallel Computing",
               "topic": "Questions asked about multiprocessing and parallelism, with answers",
-              "published": true
+              "published": true,
+              "questions": 15
             }
           ],
           "hidden": true
@@ -2310,7 +2336,8 @@
               "kind": "interview",
               "title": "Interview questions: Asynchronous Programming",
               "topic": "Questions asked about asyncio and asynchronous programming, with answers",
-              "published": true
+              "published": true,
+              "questions": 15
             }
           ],
           "hidden": true
@@ -2375,7 +2402,8 @@
               "kind": "interview",
               "title": "Interview questions: Advanced File Handling and Serialization",
               "topic": "Questions asked about file handling and serialization, with answers",
-              "published": true
+              "published": true,
+              "questions": 15
             }
           ],
           "hidden": true
@@ -2440,7 +2468,8 @@
               "kind": "interview",
               "title": "Interview questions: Networking and System Programming",
               "topic": "Questions asked about networking and system programming, with answers",
-              "published": true
+              "published": true,
+              "questions": 15
             }
           ],
           "hidden": true
@@ -2505,7 +2534,8 @@
               "kind": "interview",
               "title": "Interview questions: Advanced Security",
               "topic": "Questions asked about security in Python, with answers",
-              "published": true
+              "published": true,
+              "questions": 15
             }
           ],
           "hidden": true
@@ -2578,7 +2608,8 @@
               "kind": "interview",
               "title": "Interview questions: Python Performance Optimization",
               "topic": "Questions asked about performance optimization, with answers",
-              "published": true
+              "published": true,
+              "questions": 15
             }
           ],
           "hidden": true
@@ -2643,7 +2674,8 @@
               "kind": "interview",
               "title": "Interview questions: Advanced Python Language Features",
               "topic": "Questions asked about advanced language features, with answers",
-              "published": true
+              "published": true,
+              "questions": 15
             }
           ],
           "hidden": true
@@ -2716,7 +2748,8 @@
               "kind": "interview",
               "title": "Interview questions: Python Version Evolution",
               "topic": "Questions asked about Python versions and their history, with answers",
-              "published": true
+              "published": true,
+              "questions": 15
             }
           ],
           "hidden": true
@@ -2822,7 +2855,8 @@
               "kind": "interview",
               "title": "Interview questions: advanced Python",
               "topic": "Questions asked about advanced Python, across Level 3, with answers",
-              "published": true
+              "published": true,
+              "questions": 15
             }
           ],
           "projects": [
