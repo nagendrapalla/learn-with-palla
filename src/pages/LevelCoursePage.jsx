@@ -1,5 +1,6 @@
 import { Link } from "react-router-dom";
 import { Icon } from "../components/Icons.jsx";
+import { BRANDS } from "../lib/brandIcons.js";
 import { ProgressBar } from "../components/Course.jsx";
 import { ShareMenu } from "../components/Share.jsx";
 import { faqSets, lessonPath } from "../lib/curriculum.js";
@@ -55,6 +56,41 @@ function Snapshot({ items }) {
         </li>
       ))}
     </ul>
+  );
+}
+
+// A small animated terminal for the Python course: a script types itself, runs, and a chart grows beside it.
+const CODE = [
+  [<><b className="k">import</b> csv</>, 10],
+  [<><b className="k">from</b> statistics <b className="k">import</b> mean</>, 31],
+  [<>rows = <b className="f">list</b>(csv.DictReader(<b className="f">open</b>(<i className="s">"sales.csv"</i>)))</>, 54],
+  [<>prices = [<b className="f">float</b>(r[<i className="s">"price"</i>]) <b className="k">for</b> r <b className="k">in</b> rows]</>, 50],
+  [<><b className="f">print</b>(<i className="s">"Rows:"</i>, <b className="f">len</b>(rows))</>, 27],
+  [<><b className="f">print</b>(<i className="s">"Average:"</i>, <b className="f">round</b>(mean(prices), <u>2</u>))</>, 44],
+];
+
+function PythonArt() {
+  const python = BRANDS.Python;
+  return (
+    <div className="pc-art" aria-hidden="true">
+      <div className="pc-term">
+        <div className="pc-term-bar"><i /><i /><i /><span>analyst.py</span></div>
+        <pre>
+          {CODE.map(([line, width], index) => (
+            <span className="pc-line" style={{ "--i": index, "--n": width }} key={index}>{line}</span>
+          ))}
+          <span className="pc-out" style={{ "--i": CODE.length }}><em>$ python analyst.py</em></span>
+          <span className="pc-out" style={{ "--i": CODE.length + 1 }}>Rows: 128</span>
+          <span className="pc-out" style={{ "--i": CODE.length + 2 }}>Average: 24.5<i className="pc-cursor" /></span>
+        </pre>
+      </div>
+      <div className="pc-logo">
+        <svg viewBox="0 0 24 24" role="img" aria-label="Python"><path d={python.d} fill={python.hex} /></svg>
+      </div>
+      <div className="pc-bars">
+        {[46, 78, 58, 92, 66].map((height, index) => <span key={index} data-tone={index} style={{ "--h": `${height}%`, "--d": `${index * 0.18}s` }} />)}
+      </div>
+    </div>
   );
 }
 
@@ -180,9 +216,10 @@ export default function LevelCoursePage({ course }) {
                 <small>{progress.done} of {progress.total} lessons complete</small>
               </div>
             ) : null}
+            <p className="pc-facts">{snapshot.map(([value, label]) => `${value} ${label}`).join(" · ")}</p>
             <p className="pc-by">Created by <b>{course.author}</b></p>
           </div>
-          <Snapshot items={snapshot} />
+          {course.slug === "python" ? <PythonArt /> : <Snapshot items={snapshot} />}
         </div>
       </section>
 
