@@ -119,12 +119,17 @@ export const q = (question, choices, answerIndex, explanation) => {
   const shift = question.length % choices.length;
   const rotated = choices.map((_, i) => choices[(i + shift) % choices.length]);
   const newIndex = (answerIndex - shift + choices.length) % choices.length;
-  return { question, choices: rotated, answerIndex: newIndex, explanation };
+  return { level: "concept", prompt: question, options: rotated, correct: newIndex, explanation };
 };
 
 export const qs = (items) => ({ type: "qa", items });
-export const a = (text, codeText) => ({ text, ...(codeText ? { code: codeText } : {}) });
-export const qa = (level, question, answer, codeText) => ({ level, q: question, a: answer, ...(codeText ? { code: codeText } : {}) });
+export const a = (text, codeText) => ({ text, ...(codeText ? { code: sql(codeText) } : {}) });
+export const qa = (level, question, answer, codeText) => {
+  if (answer && typeof answer === "object" && !Array.isArray(answer)) {
+    return { level, q: question, a: answer.text, ...(answer.code ? { code: answer.code } : {}) };
+  }
+  return { level, q: question, a: answer, ...(codeText ? { code: sql(codeText) } : {}) };
+};
 
 export function lesson(c) {
   return makeSqlPage({
@@ -158,6 +163,10 @@ export function review(c) {
 
 export function interview(c) {
   return makeSqlPage({
+    objectives: [
+      "Explain the module's SQL concepts clearly in plain words",
+      "Walk through a short query example for each answer",
+    ],
     ...c,
     kind: "interview",
     number: 0,
