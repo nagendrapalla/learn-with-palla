@@ -1318,3 +1318,7 @@ a.tile:hover .tile-status:not(.is-done) { color: var(--accent); }
 .pc-iv-text small { grid-column: 3; justify-self: end; white-space: nowrap; }
 :root[data-theme="dark"] .pc-iv-list a:hover .pc-iv-text strong { color: var(--amber); }
 @media (max-width: 520px) { .pc-iv-list a { grid-template-columns: 2.2rem minmax(0, 1fr) auto; } .pc-iv-text small { display: none; } }
+
+.pc-iv-list a { min-height: 42px; padding: 6px 4px; }
+.pc-iv-no { font-size: 0.92rem; }
+.pc-iv-text strong { font-size: 0.93rem; }
