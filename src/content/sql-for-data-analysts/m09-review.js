@@ -1,0 +1,31 @@
+import { review, ul, q } from "./_kit.js";
+
+export default review({
+  id: "m09-review",
+  module: 9,
+  title: "Module 9 review",
+  subtitle: "Recap and 15-question quiz on ranking and partition window functions.",
+  minutes: 10,
+  introduction: "You can now compute partitioned aggregates, deduplicate with ROW_NUMBER(), rank with ties using RANK/DENSE_RANK, and bucket with NTILE().",
+  objectives: ["Review Module 9 window functions", "Pass the 15-question quiz"],
+  sections: [{ id: "recap", short: "Recap", title: "1. What you covered", blocks: [ul(["OVER (PARTITION BY ...)", "ROW_NUMBER() deduplication", "RANK vs DENSE_RANK", "NTILE(N) deciles"])] }],
+  quiz: [
+    q("Do window functions collapse rows like GROUP BY?", ["Yes", "No", "Only with PARTITION BY", "Only in MySQL"], 1, "Window functions preserve every input row."),
+    q("Can you filter a window function directly in WHERE?", ["Yes", "No", "Only ROW_NUMBER", "Only in PostgreSQL"], 1, "Wrap it in a CTE first."),
+    q("For [100, 90, 90, 80], what does DENSE_RANK() return?", ["1, 2, 3, 4", "1, 2, 2, 3", "1, 2, 2, 4", "1, 1, 2, 3"], 1, "DENSE_RANK leaves no gaps."),
+    q("For [100, 90, 90, 80], what does RANK() return?", ["1, 2, 3, 4", "1, 2, 2, 3", "1, 2, 2, 4", "1, 1, 2, 3"], 2, "RANK skips 3."),
+    q("Which function always assigns unique numbers 1, 2, 3...?", ["RANK", "DENSE_RANK", "ROW_NUMBER", "NTILE"], 2, "ROW_NUMBER never ties."),
+    q("How do you deduplicate keeping the latest row per id?", ["GROUP BY id", "ROW_NUMBER() OVER (PARTITION BY id ORDER BY ts DESC) = 1", "DISTINCT id", "NTILE(1)"], 1, "Filter rn = 1 in a CTE."),
+    q("What does NTILE(10) do?", ["Returns top 10 rows", "Splits rows into 10 roughly equal buckets", "Multiplies by 10", "Skips 10 rows"], 1, "NTILE(10) creates deciles."),
+    q("What does SUM(x) OVER () compute?", ["Running total", "Grand total across all rows", "Average", "Row count"], 1, "Empty OVER() partitions the entire result."),
+    q("When do window functions run relative to GROUP BY?", ["Before GROUP BY", "After GROUP BY and HAVING", "Before WHERE", "After ORDER BY"], 1, "Window functions run after GROUP BY/HAVING."),
+    q("Why add a tie-breaker to ROW_NUMBER() ORDER BY?", ["Faster", "Deterministic results", "Required by Oracle", "Avoids NULLs"], 1, "Prevents arbitrary tie picks."),
+    q("Which MySQL version introduced window functions?", ["5.5", "5.7", "8.0", "5.6"], 2, "MySQL 8.0+ supports window functions."),
+    q("How do you compute each order's share of customer spend?", ["order_total / SUM(order_total)", "order_total / SUM(order_total) OVER (PARTITION BY customer_id)", "AVG(order_total)", "NTILE(100)"], 1, "Divide by partitioned SUM."),
+    q("If 7 rows are split by NTILE(3), what are the bucket sizes?", ["3, 2, 2", "2, 2, 3", "3, 3, 1", "2, 3, 2"], 0, "Extra rows go to earlier buckets."),
+    q("Which function is best for '2nd highest salary' when ties exist?", ["ROW_NUMBER", "DENSE_RANK", "NTILE", "COUNT"], 1, "DENSE_RANK() = 2 includes ties."),
+    q("What do partition shares sum to?", ["0", "1", "100", "N"], 1, "Part / whole sums to 1."),
+  ],
+  takeaways: ["Next up: Running totals, LAG/LEAD, and window frames!"],
+  next: { id: "m09-interview", label: "Module 9 interview questions", connection: "Review Module 9 interview Q&A." },
+});

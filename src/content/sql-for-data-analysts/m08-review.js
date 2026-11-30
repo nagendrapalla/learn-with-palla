@@ -1,0 +1,31 @@
+import { review, ul, q } from "./_kit.js";
+
+export default review({
+  id: "m08-review",
+  module: 8,
+  title: "Module 8 review",
+  subtitle: "Recap and 15-question quiz on CTEs and recursive queries.",
+  minutes: 10,
+  introduction: "You can now build readable CTE pipelines, chain CTEs, refactor nested subqueries, and write recursive CTEs with loop protection.",
+  objectives: ["Review Module 8 concepts", "Pass the 15-question quiz"],
+  sections: [{ id: "recap", short: "Recap", title: "1. What you covered", blocks: [ul(["WITH CTE pipelines", "Chaining CTEs with commas", "Refactoring & EXCEPT/MINUS verification", "Recursive CTEs with depth guards"])] }],
+  quiz: [
+    q("Which keyword starts a CTE?", ["CREATE", "WITH", "TEMP", "LET"], 1, "WITH introduces CTEs."),
+    q("How do you separate multiple CTEs?", ["Semicolon", "Comma", "WITH again", "AND"], 1, "Separate CTEs with commas under one WITH."),
+    q("Does Oracle use the RECURSIVE keyword in recursive CTEs?", ["Yes", "No", "Only in 23ai", "Only with UNION"], 1, "Oracle omits RECURSIVE."),
+    q("What are the two parts of a recursive CTE?", ["Start and End", "Anchor and Recursive member", "Left and Right", "Init and Loop"], 1, "Anchor + UNION ALL + Recursive member."),
+    q("Why add WHERE depth < 20 in a recursive CTE?", ["Faster", "Prevents infinite loops on cycles", "Required by MySQL", "Sorts output"], 1, "Depth guard stops infinite recursion."),
+    q("Can CTE 1 reference CTE 2 defined after it?", ["Yes", "No", "Only in PostgreSQL", "Only in Oracle"], 1, "CTEs must be defined before use."),
+    q("Does a CTE persist after the query ends?", ["Yes", "No", "Only in MySQL", "Only in Oracle"], 1, "CTEs exist only for the duration of the statement."),
+    q("How do you attach a 1-row CTE to every row of another CTE?", ["LEFT JOIN", "CROSS JOIN", "FULL JOIN", "UNION"], 1, "CROSS JOIN with a 1-row CTE attaches its columns to every row."),
+    q("Why use DISTINCT when turning an IN subquery into a JOIN CTE?", ["Faster", "Prevents duplicating outer rows", "Required by SQL", "Sorts rows"], 1, "Deduplicating the CTE prevents join fan-out."),
+    q("Which operator proves a refactored CTE query matches the original?", ["UNION", "Symmetric EXCEPT / MINUS", "COUNT(*)", "AVG"], 1, "0 rows in both EXCEPT/MINUS directions proves equivalence."),
+    q("In MySQL 8.0, which keyword is required for recursive CTEs?", ["RECURSIVE", "LOOP", "REPEAT", "CONNECT"], 0, "MySQL and PostgreSQL require WITH RECURSIVE."),
+    q("What happens if you put a comma after the last CTE before SELECT?", ["Ignored", "Syntax error", "Returns 0 rows", "Creates a temp table"], 1, "No comma before the main SELECT."),
+    q("Can a recursive CTE generate a date series in MySQL 8.0?", ["Yes", "No", "Only integers", "Only strings"], 0, "WITH RECURSIVE works for dates in MySQL 8.0."),
+    q("What is the main benefit of CTEs over nested subqueries?", ["Always faster", "Top-to-bottom readability", "Bypasses indexes", "Saves to disk"], 1, "CTEs make multi-step logic easy to read."),
+    q("In a hierarchy CTE, what is the anchor's WHERE condition?", ["manager_id IS NOT NULL", "manager_id IS NULL", "depth = 1", "employee_id = 0"], 1, "Root nodes have manager_id IS NULL."),
+  ],
+  takeaways: ["Next up: Window Functions!"],
+  next: { id: "m08-interview", label: "Module 8 interview questions", connection: "Review Module 8 interview Q&A." },
+});

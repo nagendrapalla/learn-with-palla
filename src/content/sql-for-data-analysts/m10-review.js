@@ -1,0 +1,31 @@
+import { review, ul, q } from "./_kit.js";
+
+export default review({
+  id: "m10-review",
+  module: 10,
+  title: "Module 10 review",
+  subtitle: "Recap and 15-question quiz on running totals, LAG/LEAD, and frames.",
+  minutes: 10,
+  introduction: "You can now compute running totals, MoM growth with LAG/LEAD, 7-day moving averages, and avoid the RANGE and LAST_VALUE traps.",
+  objectives: ["Review Module 10 concepts", "Pass the 15-question quiz"],
+  sections: [{ id: "recap", short: "Recap", title: "1. What you covered", blocks: [ul(["Running totals with ROWS BETWEEN", "LAG & LEAD", "7-day moving average (6 PRECEDING)", "LAST_VALUE + UNBOUNDED FOLLOWING"])] }],
+  quiz: [
+    q("What is the default window frame when ORDER BY is present?", ["ROWS BETWEEN UNBOUNDED PRECEDING AND CURRENT ROW", "RANGE BETWEEN UNBOUNDED PRECEDING AND CURRENT ROW", "UNBOUNDED FOLLOWING", "1 PRECEDING"], 1, "Default is RANGE BETWEEN UNBOUNDED PRECEDING AND CURRENT ROW."),
+    q("How many rows are in ROWS BETWEEN 6 PRECEDING AND CURRENT ROW?", ["6", "7", "8", "1"], 1, "6 + 1 = 7."),
+    q("What does LAG(x) return on the first row of a partition?", ["0", "NULL (unless default given)", "x", "Error"], 1, "No previous row exists."),
+    q("Why does LAST_VALUE(x) OVER (ORDER BY d) return the current row?", ["Bug in SQL", "Default frame ends at CURRENT ROW", "Needs PARTITION BY", "Needs DESC"], 1, "Add UNBOUNDED FOLLOWING."),
+    q("Which frame clause fixes LAST_VALUE?", ["ROWS BETWEEN 1 PRECEDING AND 1 FOLLOWING", "ROWS BETWEEN UNBOUNDED PRECEDING AND UNBOUNDED FOLLOWING", "RANGE BETWEEN CURRENT ROW", "ROWS 6 PRECEDING"], 1, "Scans to the end of the partition."),
+    q("Which function looks forward to the next row?", ["LAG", "LEAD", "FIRST_VALUE", "RANK"], 1, "LEAD looks forward."),
+    q("How do you guard MoM growth against 0 previous revenue?", ["COALESCE", "NULLIF(prev_rev, 0)", "ABS", "ROUND"], 1, "NULLIF prevents division by zero."),
+    q("What is the difference between ROWS and RANGE on tied dates?", ["None", "RANGE groups tied dates together; ROWS processes row-by-row", "ROWS is slower", "RANGE ignores ORDER BY"], 1, "RANGE includes all peers."),
+    q("In LEAD(order_date) per customer, what must be in OVER()?", ["PARTITION BY customer_id", "GROUP BY customer_id", "HAVING", "DISTINCT"], 0, "Partition by customer_id."),
+    q("How do you get a 30-day moving average?", ["30 PRECEDING", "29 PRECEDING AND CURRENT ROW", "31 PRECEDING", "UNBOUNDED PRECEDING"], 1, "29 + 1 = 30."),
+    q("What does the final row of a running sum equal?", ["0", "Grand total of the partition", "Average", "Count"], 1, "Reconciles to SUM()."),
+    q("How can you get the last value using FIRST_VALUE?", ["Impossible", "Reverse ORDER BY to DESC", "Use NTILE", "Use LAG"], 1, "FIRST_VALUE with ORDER BY ... DESC."),
+    q("What does LAG(rev, 1, 0) do?", ["Looks back 0 rows", "Defaults to 0 when no previous row exists", "Divides by 0", "Skips NULLs"], 1, "3rd argument is the default."),
+    q("In Pareto analysis, how should revenue be ordered for running share?", ["ASC", "DESC", "Random", "By ID"], 1, "Highest revenue products first."),
+    q("Do window frames work in PostgreSQL, MySQL 8.0+, and Oracle?", ["Yes", "No", "Only PostgreSQL", "Only Oracle"], 0, "Standard SQL across all three."),
+  ],
+  takeaways: ["Next up: Module 11 (Intermediate SQL Projects)."],
+  next: { id: "m10-interview", label: "Module 10 interview questions", connection: "Review Module 10 interview Q&A." },
+});

@@ -1,0 +1,31 @@
+import { review, ul, q } from "./_kit.js";
+
+export default review({
+  id: "m07-review",
+  module: 7,
+  title: "Module 7 review",
+  subtitle: "Recap and 15-question quiz on subqueries and set operations.",
+  minutes: 10,
+  introduction: "You can now write scalar, IN, EXISTS, and derived-table subqueries, and combine or diff results with UNION ALL, INTERSECT, and EXCEPT/MINUS.",
+  objectives: ["Review Module 7 concepts", "Pass the 15-question quiz"],
+  sections: [{ id: "recap", short: "Recap", title: "1. What you covered", blocks: [ul(["Scalar & IN subqueries", "Correlated EXISTS subqueries", "Derived tables in FROM", "UNION ALL, INTERSECT, EXCEPT / MINUS"])] }],
+  quiz: [
+    q("How many rows can a scalar subquery return?", ["Any number", "At most 1", "At least 2", "0 only"], 1, "Scalar subqueries must return at most 1 row."),
+    q("Which is faster when duplicates don't matter?", ["UNION", "UNION ALL", "INTERSECT", "EXCEPT"], 1, "UNION ALL skips sorting/deduplication."),
+    q("What is Oracle's equivalent of EXCEPT?", ["DIFF", "MINUS", "SUBTRACT", "REMOVE"], 1, "Oracle uses MINUS."),
+    q("What does INTERSECT return?", ["All rows", "Rows in both queries", "Rows only in first", "Rows only in second"], 1, "INTERSECT returns common rows."),
+    q("Does EXISTS stop at the first matching row?", ["Yes", "No", "Only in MySQL", "Only in Oracle"], 0, "EXISTS short-circuits on the first match."),
+    q("Why omit AS on derived table aliases?", ["Faster", "Oracle disallows AS on table/subquery aliases", "Required by PostgreSQL", "Avoids NULLs"], 1, "Omitting AS keeps it portable."),
+    q("What must match in UNION / EXCEPT?", ["Table names", "Column count and compatible types", "Row counts", "Indexes"], 1, "Both sides need the same number of columns."),
+    q("Where does a derived table live?", ["In SELECT", "In FROM", "In WHERE", "In HAVING"], 1, "Derived tables are subqueries in FROM."),
+    q("What is a correlated subquery?", ["A subquery referencing an outer-query column", "A subquery with ORDER BY", "A UNION query", "A view"], 0, "It references a column from the outer query."),
+    q("How do you prove two queries return identical rows?", ["UNION", "Symmetric EXCEPT / MINUS both ways returns 0 rows", "COUNT(*)", "JOIN"], 1, "Both directions of EXCEPT/MINUS must be empty."),
+    q("Which is NULL-safe: IN or EXISTS?", ["Both", "Neither", "EXISTS", "IN"], 2, "EXISTS is NULL-safe (unlike NOT IN)."),
+    q("Can a scalar subquery be used in SELECT?", ["Yes", "No", "Only in PostgreSQL", "Only in MySQL"], 0, "Yes, as long as it returns at most 1 row."),
+    q("What does UNION (without ALL) do?", ["Keeps duplicates", "Removes duplicates", "Sorts descending", "Drops NULLs"], 1, "UNION deduplicates."),
+    q("In a two-step aggregation, what does the inner query do?", ["Sorts", "Aggregates to the intermediate grain", "Limits rows", "Creates an index"], 1, "Inner query aggregates first; outer query aggregates again."),
+    q("Which MySQL version added INTERSECT and EXCEPT?", ["5.7", "8.0.31", "5.5", "8.0.0"], 1, "MySQL 8.0.31 added INTERSECT and EXCEPT."),
+  ],
+  takeaways: ["Use CTEs (Module 8) to make multi-step subqueries much easier to read."],
+  next: { id: "m07-interview", label: "Module 7 interview questions", connection: "Review Module 7 interview Q&A." },
+});

@@ -1,0 +1,31 @@
+import { review, ul, q } from "./_kit.js";
+
+export default review({
+  id: "m14-review",
+  module: 14,
+  title: "Module 14 review",
+  subtitle: "Recap and 15-question quiz on execution plans, indexes, and tuning.",
+  minutes: 10,
+  introduction: "You can now read execution plans in PostgreSQL, MySQL, and Oracle, write sargable filters, reduce rows early, and rewrite slow correlated subqueries.",
+  objectives: ["Review Module 14 tuning concepts", "Pass the 15-question quiz"],
+  sections: [{ id: "recap", short: "Recap", title: "1. What you covered", blocks: [ul(["EXPLAIN ANALYZE vs EXPLAIN PLAN", "Sargable predicates", "Filtering before joining", "Window-function rewrites"])] }],
+  quiz: [
+    q("What does 'Seq Scan' in PostgreSQL mean?", ["Index scan", "Full table scan", "Hash join", "Sort"], 1, "Reads every row sequentially."),
+    q("Which command shows Oracle's execution plan?", ["EXPLAIN ANALYZE", "EXPLAIN PLAN FOR + DBMS_XPLAN.DISPLAY", "SHOW PLAN", "DESCRIBE"], 1, "Oracle uses EXPLAIN PLAN FOR."),
+    q("Why is WHERE YEAR(order_date) = 2025 slow?", ["Syntax error", "Non-sargable: prevents using an index on order_date", "Returns wrong rows", "Only works in MySQL"], 1, "Wrapping the column in a function blocks B-tree index usage."),
+    q("How do you make YEAR(order_date) = 2025 sargable?", ["Use EXTRACT", "Use >= '2025-01-01' AND < '2026-01-01'", "Use LIKE '2025%'", "Use CAST"], 1, "Half-open range is sargable."),
+    q("Can LIKE '%gmail.com' use a standard B-tree index?", ["Yes", "No, because of the leading '%'", "Only in Oracle", "Only in MySQL"], 1, "Leading wildcard prevents B-tree range scan."),
+    q("In a composite index for WHERE a = 1 AND b > 5, which column goes first?", ["b", "a (equality first, range second)", "Either", "Neither"], 1, "Equality column before range column."),
+    q("Does EXPLAIN ANALYZE actually execute the query?", ["No", "Yes", "Only in Oracle", "Only for SELECT *"], 1, "EXPLAIN ANALYZE runs the query to measure actual timings."),
+    q("How do you fix stale row estimates in PostgreSQL?", ["VACUUM ONLY", "ANALYZE table_name", "REINDEX", "DROP INDEX"], 1, "ANALYZE updates planner statistics."),
+    q("Why rewrite a correlated MAX() subquery to ROW_NUMBER()?", ["Shorter", "Scans the table once instead of repeatedly", "Required by SQL", "Avoids NULLs"], 1, "Single-pass window scan."),
+    q("If the original correlated MAX() returned ties, which window function matches it?", ["ROW_NUMBER() = 1", "RANK() = 1", "NTILE(1)", "LAG()"], 1, "RANK() = 1 preserves ties."),
+    q("Why might a planner choose Seq Scan over Index Scan?", ["Index is broken", "Filter matches most of the table (low selectivity)", "Too many columns", "Missing ORDER BY"], 1, "Sequential I/O is cheaper for low-selectivity filters."),
+    q("Why avoid SELECT * in intermediate CTEs?", ["Syntax error", "Wastes memory/I/O carrying unused columns", "Breaks GROUP BY", "Disables indexes"], 1, "Project only needed columns."),
+    q("What is a sargable predicate?", ["A predicate that can use an index", "A predicate with OR", "A predicate with NULL", "A subquery"], 0, "Search ARGument-able."),
+    q("Which is NULL-safe and index-friendly for anti-joins?", ["NOT IN", "NOT EXISTS", "<> ALL", "!= ANY"], 1, "NOT EXISTS."),
+    q("How do you verify a tuned rewrite didn't change the result?", ["Check row count only", "Run symmetric EXCEPT / MINUS", "Check EXPLAIN", "Visual inspection"], 1, "Symmetric EXCEPT/MINUS proves exact equivalence."),
+  ],
+  takeaways: ["Next up: Module 15 (Advanced SQL Projects)!"],
+  next: { id: "m14-interview", label: "Module 14 interview questions", connection: "Review Module 14 interview Q&A." },
+});

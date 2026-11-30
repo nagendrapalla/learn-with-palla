@@ -1,0 +1,31 @@
+import { review, ul, q } from "./_kit.js";
+
+export default review({
+  id: "m13-review",
+  module: 13,
+  title: "Module 13 review",
+  subtitle: "Recap and 15-question quiz on RFM, sessionisation, and gaps & islands.",
+  minutes: 10,
+  introduction: "You can now build RFM segments, 30-minute web sessions, consecutive-day streaks, and deduplicated running balances.",
+  objectives: ["Review Module 13 patterns", "Pass the 15-question quiz"],
+  sections: [{ id: "recap", short: "Recap", title: "1. What you covered", blocks: [ul(["RFM scoring with NTILE(5)", "30-minute sessionisation with LAG + running SUM", "Gaps & Islands with date - ROW_NUMBER()", "Deduplication + signed running balance"])] }],
+  quiz: [
+    q("In RFM, how should recency_days be ordered in NTILE(5) so 5 is best?", ["ASC", "DESC", "Random", "By customer_id"], 1, "Smaller recency_days = more recent = score 5."),
+    q("In sessionisation, what flag value starts a new session?", ["0", "1", "NULL", "-1"], 1, "1 increments the running SUM."),
+    q("What should is_new be on a user's very first event?", ["0", "1", "NULL", "2"], 1, "So session_number starts at 1."),
+    q("In Gaps & Islands, why deduplicate dates before ROW_NUMBER()?", ["Faster", "Same-day orders would break the streak", "Required by Oracle", "Avoids NULLs"], 1, "1 row per day per customer."),
+    q("What does date - ROW_NUMBER() produce for consecutive days?", ["Increasing numbers", "The same constant anchor date", "NULL", "0"], 1, "Constant grp key per island."),
+    q("In Oracle, how many minutes are in 1 day?", ["60", "1440", "86400", "24"], 1, "24 * 60 = 1440."),
+    q("In MySQL, which function subtracts N days?", ["DATE_TRUNC", "DATE_SUB(d, INTERVAL N DAY)", "MONTHS_BETWEEN", "TRUNC"], 1, "MySQL uses DATE_SUB."),
+    q("Should you deduplicate transactions before or after computing running balance?", ["Before", "After", "Either", "Never"], 0, "Before, to avoid double-counting."),
+    q("How do you find the first date an account went negative?", ["MAX(txn_date) WHERE balance < 0", "MIN(txn_date) WHERE running_balance < 0", "FIRST_VALUE", "LAG"], 1, "MIN(txn_date) where running_balance < 0."),
+    q("What does NTILE(5) return?", ["Top 5", "Buckets 1 to 5", "Percentiles", "Ranks"], 1, "Scores 1 to 5."),
+    q("In sessionisation, what gap starts a new session?", ["> 30 minutes", "< 30 minutes", "= 0 minutes", "> 1 day"], 0, "Gap > 30 minutes."),
+    q("How do you count duplicate rows removed?", ["COUNT(*)", "COUNT(*) - COUNT(DISTINCT txn_id)", "SUM(1)", "MAX(rn)"], 1, "Total minus distinct."),
+    q("Which window function looks at the previous event timestamp?", ["LEAD", "LAG", "FIRST_VALUE", "RANK"], 1, "LAG() looks backward."),
+    q("What is a 'Champion' in RFM?", ["Low R, Low F, Low M", "High R, High F, High M (e.g. >= 4)", "High R only", "Low M only"], 1, "Recent, frequent, high-spend."),
+    q("Why include txn_id in ORDER BY txn_date, txn_id?", ["Faster", "Deterministic ordering for same-day transactions", "Required by MySQL", "Avoids NULLs"], 1, "Breaks same-day ties."),
+  ],
+  takeaways: ["Next up: Execution Plans, Indexes, and Tuning!"],
+  next: { id: "m13-interview", label: "Module 13 interview questions", connection: "Review Module 13 interview Q&A." },
+});

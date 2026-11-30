@@ -1,0 +1,31 @@
+import { review, ul, q } from "./_kit.js";
+
+export default review({
+  id: "m06-review",
+  module: 6,
+  title: "Module 6 review",
+  subtitle: "Recap and 15-question quiz on advanced joins and grain.",
+  minutes: 10,
+  introduction: "You can now write FULL OUTER JOINs (and MySQL workarounds), self-joins, NOT EXISTS anti-joins, calendar series, and pre-aggregated joins.",
+  objectives: ["Review Module 6 join patterns", "Pass the 15-question quiz"],
+  sections: [{ id: "recap", short: "Recap", title: "1. What you covered", blocks: [ul(["FULL JOIN vs LEFT UNION ALL RIGHT", "Self-joins with LEFT JOIN", "NOT EXISTS anti-joins", "Calendar series & pre-aggregating to fix fan-out"])] }],
+  quiz: [
+    q("Which dialect lacks native FULL OUTER JOIN?", ["PostgreSQL", "MySQL", "Oracle", "All three"], 1, "MySQL emulates FULL JOIN with LEFT JOIN UNION ALL RIGHT JOIN."),
+    q("Why use LEFT JOIN in a self-join?", ["Faster", "Preserves root rows with NULL manager_id", "Required by SQL", "Avoids aliases"], 1, "INNER JOIN drops the CEO/root."),
+    q("Which anti-join is immune to NULLs?", ["NOT IN", "NOT EXISTS", "<> ALL", "!= ANY"], 1, "NOT EXISTS is NULL-safe."),
+    q("How does PostgreSQL generate a date series?", ["CONNECT BY", "generate_series", "RANGE()", "SEQ()"], 1, "PostgreSQL uses generate_series."),
+    q("How does Oracle generate a date series?", ["generate_series", "CONNECT BY LEVEL <= N", "WITH ROLLUP", "SERIES()"], 1, "Oracle uses FROM dual CONNECT BY LEVEL <= N."),
+    q("How do you fix fan-out between order_items and returns?", ["Add DISTINCT", "Aggregate each table to order_id before joining", "Use INNER JOIN", "Use HAVING"], 1, "Pre-aggregation aligns both sides to 1 row per order."),
+    q("In a calendar LEFT JOIN, which count shows 0 for empty days?", ["COUNT(*)", "COUNT(o.order_id)", "SUM(1)", "COUNT(c.day)"], 1, "COUNT(o.order_id) skips NULLs."),
+    q("Why is UNION ALL safe in MySQL's FULL JOIN emulation?", ["It's faster", "The two anti-join sets are disjoint", "It sorts automatically", "It removes NULLs"], 1, "No row can have both left=NULL and right=NULL."),
+    q("What happens if you omit the correlation in NOT EXISTS?", ["Syntax error", "Checks the whole inner table and returns 0 rows", "Returns all rows", "Acts like IN"], 1, "Always correlate inner.fk = outer.pk."),
+    q("Which table is the parent in reps(rep_id, manager_id)?", ["reps m (manager)", "reps r (rep)", "Both", "Neither"], 0, "m.rep_id = r.manager_id."),
+    q("What does FULL JOIN keep?", ["Only left", "Only right", "Matched and unmatched from both sides", "Only matched"], 2, "FULL JOIN preserves both sides."),
+    q("How does MySQL 8.0 generate a date series?", ["generate_series", "WITH RECURSIVE CTE", "CONNECT BY", "DATE_RANGE"], 1, "MySQL 8.0 uses WITH RECURSIVE."),
+    q("If 1 order has 3 items and 2 returns, a direct join produces how many rows?", ["3", "2", "6", "5"], 2, "3 * 2 = 6 rows."),
+    q("What is table grain?", ["Index size", "What one row represents", "Number of columns", "Primary key type"], 1, "Grain defines what each row represents."),
+    q("Which is better for anti-joins when NULLs may exist: NOT IN or NOT EXISTS?", ["NOT IN", "NOT EXISTS", "Identical", "Neither"], 1, "NOT EXISTS never fails on NULLs."),
+  ],
+  takeaways: ["Always align table grain before joining."],
+  next: { id: "m06-interview", label: "Module 6 interview questions", connection: "Review Module 6 interview Q&A." },
+});

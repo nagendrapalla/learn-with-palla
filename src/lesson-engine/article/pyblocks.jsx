@@ -160,7 +160,7 @@ export function ExerciseBlock({ block }) {
 
 // ---------- Steps that depend on the operating system ----------
 
-const OS_LABELS = { windows: "Windows", macos: "macOS", linux: "Linux" };
+const OS_LABELS = { windows: "Windows", macos: "macOS", linux: "Linux", postgresql: "PostgreSQL", mysql: "MySQL", oracle: "Oracle" };
 const OS_KEY = "lwp-os";
 const osListeners = new Set();
 let osChoice = null;
@@ -226,7 +226,7 @@ export function OsBlock({ block, Blocks }) {
             onClick={() => chooseOs(tab.os)}
             onKeyDown={(event) => onKey(event, index)}
           >
-            {OS_LABELS[tab.os] || tab.os}
+            {tab.label || OS_LABELS[tab.os] || tab.os}
           </button>
         ))}
       </div>

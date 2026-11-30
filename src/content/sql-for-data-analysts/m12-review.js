@@ -1,0 +1,31 @@
+import { review, ul, q } from "./_kit.js";
+
+export default review({
+  id: "m12-review",
+  module: 12,
+  title: "Module 12 review",
+  subtitle: "Recap and 15-question quiz on funnels, cohorts, and retention.",
+  minutes: 10,
+  introduction: "You can now build conversion funnels, cohort retention tables, repeat-rate reports, and WAU/MAU stickiness.",
+  objectives: ["Review Module 12 concepts", "Pass the 15-question quiz"],
+  sections: [{ id: "recap", short: "Recap", title: "1. What you covered", blocks: [ul(["Conversion funnels", "First-order cohort assignment", "Month-N retention rates", "Repeat rate & WAU/MAU stickiness"])] }],
+  quiz: [
+    q("In a strict funnel, how do stage counts behave?", ["Increase", "Decrease or stay equal", "Random", "Always double"], 1, "Each stage is a subset of the previous."),
+    q("What must Month 0 retention equal?", ["0%", "50%", "100%", "Varies"], 2, "Month 0 is 100% by definition."),
+    q("How do you assign a first-order cohort month?", ["MAX(order_date)", "MIN(order_date) truncated to month", "signup_date", "AVG(order_date)"], 1, "Truncate MIN(order_date) to month."),
+    q("Which Oracle function computes months between two dates?", ["TIMESTAMPDIFF", "MONTHS_BETWEEN", "DATEDIFF", "AGE"], 1, "Oracle uses MONTHS_BETWEEN."),
+    q("Which MySQL function computes months between two dates?", ["MONTHS_BETWEEN", "TIMESTAMPDIFF(MONTH, ...)", "EXTRACT", "DATE_PART"], 1, "MySQL uses TIMESTAMPDIFF(MONTH, start, end)."),
+    q("Why use COUNT(DISTINCT customer_id) in cohort activity?", ["Faster", "Prevents repeat orders in one month from inflating retention > 100%", "Required by SQL", "Avoids NULLs"], 1, "Counts each customer once per month."),
+    q("What range must WAU / MAU fall into?", ["0 to 1", "1 to 10", "-1 to 1", "0 to 1000"], 0, "Weekly actives <= monthly actives."),
+    q("How do you get Month-0 cohort size in a retention table?", ["LAG(customers)", "FIRST_VALUE(customers) OVER (PARTITION BY cohort_month ORDER BY month_n)", "MAX(customers)", "SUM(customers)"], 1, "Month 0 is the first row."),
+    q("What defines a repeat buyer?", ["orders >= 1", "orders >= 2", "orders = 0", "orders > 10"], 1, "2+ orders = repeat buyer."),
+    q("Why guard funnel denominators with NULLIF(denom, 0)?", ["Faster", "Prevents division by zero", "Sorts output", "Removes NULLs"], 1, "Safe division."),
+    q("Should cancelled orders be excluded from first-order cohorts?", ["Usually yes", "Never", "Only in MySQL", "Only in Oracle"], 0, "Use first valid order."),
+    q("How do you compare two cohorts fairly?", ["By total revenue", "At the same month_n (e.g. Month 1)", "By latest month", "By alphabet"], 1, "Same month_n = same tenure."),
+    q("What does COUNT(DISTINCT CASE WHEN subscribed = 1 THEN user_id END) do?", ["Counts all rows", "Counts unique subscribed users", "Counts 0s", "Throws an error"], 1, "NULLs from non-matching rows are skipped."),
+    q("In PostgreSQL, how do you truncate to month?", ["TRUNC(d, 'MM')", "DATE_TRUNC('month', d)", "DATE_FORMAT(d, '%Y-%m-01')", "MONTH(d)"], 1, "PostgreSQL uses DATE_TRUNC('month', d)."),
+    q("Why state metric definitions explicitly?", ["Required by SQL", "Prevents stakeholder confusion over denominators", "Faster queries", "Smaller tables"], 1, "Clarity avoids misinterpretation."),
+  ],
+  takeaways: ["Next up: RFM, Sessionisation, and Gaps & Islands."],
+  next: { id: "m12-interview", label: "Module 12 interview questions", connection: "Review Module 12 interview Q&A." },
+});

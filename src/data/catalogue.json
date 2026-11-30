@@ -2317,25 +2317,26 @@
       "shortTitle": "SQL for Analysts",
       "category": "Data Analytics",
       "author": "Nagendra Palla",
-      "description": "Query data like an analyst: filtering, joining and grouping, then window functions, funnels, cohorts and a small modern data stack. About 80% hands-on.",
-      "seoDescription": "Learn SQL for data analysis: joins, window functions, funnels, cohorts and a modern data stack. A free, hands-on course, about 80% practice.",
-      "lede": "From your first SELECT to cohort analysis and a small data stack.",
-      "keywords": "sql for data analysts, sql course, window functions, cohort analysis, dbt, postgresql",
+      "description": "Query data like an analyst across PostgreSQL, MySQL, and Oracle: joins, CTEs, window functions, funnels, cohorts, and query tuning. 80% hands-on.",
+      "seoDescription": "Learn SQL for data analysis across PostgreSQL, MySQL, and Oracle: joins, window functions, funnels, cohorts and tuning. A free, hands-on course, about 80% practice.",
+      "lede": "From your first SELECT to cohort analysis and query tuning, with separate runnable queries for PostgreSQL, MySQL, and Oracle.",
+      "keywords": "sql for data analysts, sql course, postgresql, mysql, oracle sql, window functions, cohort analysis",
       "tags": [
         "Beginner to Advanced",
+        "PostgreSQL · MySQL · Oracle",
         "80% hands-on",
         "Free"
       ],
-      "status": "soon",
-      "faqSet": "ai",
+      "status": "live",
       "motif": "database",
-      "setupCta": "See what you need first",
+      "setupCta": "Set up your SQL database",
       "runtimeCopy": {
-        "runDetail": "Nothing runs on this site. You practise on your own computer with PostgreSQL (SQLite or DuckDB for the first exercises) and practice datasets.",
-        "versionQuestion": "Which tools and versions does it use?",
-        "versionAnswer": "The lessons teach ideas that hold across tool versions, and each lesson names the version it was checked against. AI exercises use any general assistant and never depend on one product.",
-        "readyNote": "This course is on the roadmap. It opens when its first level is ready."
-      }
+        "runDetail": "Nothing runs on this site. You practise on your own PostgreSQL, MySQL, or Oracle database using our sample datasets.",
+        "versionQuestion": "Which SQL databases does this course cover?",
+        "versionAnswer": "PostgreSQL 16+, MySQL 8.0+, and Oracle 19c/23ai. Every lesson shows standard SQL where it is identical, and separate dialect tabs whenever syntax or functions differ.",
+        "readyNote": "All 15 modules across Beginner, Intermediate, and Advanced SQL are open—start from setup or pick any module below."
+      },
+      "levelsTail": "from your first SELECT to cohort analysis and query tuning"
     },
     {
       "slug": "data-analysis-with-pandas",

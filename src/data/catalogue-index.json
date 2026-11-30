@@ -1029,16 +1029,16 @@
       "moduleCount": 3
     },
     "sql-for-data-analysts": {
-      "publishedCount": 0,
-      "totalLessons": 26,
-      "totalProjects": 4,
-      "firstPath": "/sql-for-data-analysts",
+      "publishedCount": 74,
+      "totalLessons": 48,
+      "totalProjects": 26,
+      "firstPath": "/sql-for-data-analysts/select-where-and-order-by",
       "levelIds": [
         "beginner",
         "intermediate",
         "advanced"
       ],
-      "moduleCount": 4
+      "moduleCount": 15
     },
     "data-analysis-with-pandas": {
       "publishedCount": 0,
@@ -1125,8 +1125,10 @@
   "sharedTitles": [
     "Module 1 interview questions",
     "Module 1 review",
+    "Module 10 interview questions",
     "Module 11 interview questions",
     "Module 12 interview questions",
+    "Module 13 interview questions",
     "Module 14 interview questions",
     "Module 15 interview questions",
     "Module 16 interview questions",
@@ -1134,6 +1136,7 @@
     "Module 18 interview questions",
     "Module 19 interview questions",
     "Module 2 interview questions",
+    "Module 2 review",
     "Module 20 interview questions",
     "Module 22 interview questions",
     "Module 23 interview questions",
