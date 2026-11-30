@@ -1306,3 +1306,15 @@ a.tile:hover .tile-status:not(.is-done) { color: var(--accent); }
 .pc-iv-list a:hover > svg { transform: translateX(3px); color: #B45309; }
 @media (max-width: 960px) { .pc-iv { grid-template-columns: minmax(0, 1fr); } }
 @media (max-width: 560px) { .pc-iv-list { grid-template-columns: minmax(0, 1fr); } }
+
+/* Interview practice: one row for each page, with a line between rows and no boxes. */
+.pc-iv-list { grid-template-columns: minmax(0, 1fr); gap: 0; border-top: 1px solid var(--line); }
+.pc-iv-list li { border-bottom: 1px solid var(--line); }
+.pc-iv-list a { grid-template-columns: 2.6rem minmax(0, 1fr) auto auto; gap: 12px; min-height: 58px; padding: 10px 4px; border-radius: 0; background: none; box-shadow: none; }
+.pc-iv-list a:hover { transform: none; background: none; box-shadow: none; }
+.pc-iv-list a:hover .pc-iv-text strong { color: #B45309; }
+.pc-iv-text { display: contents; }
+.pc-iv-text strong { grid-column: 2; }
+.pc-iv-text small { grid-column: 3; justify-self: end; white-space: nowrap; }
+:root[data-theme="dark"] .pc-iv-list a:hover .pc-iv-text strong { color: var(--amber); }
+@media (max-width: 520px) { .pc-iv-list a { grid-template-columns: 2.2rem minmax(0, 1fr) auto; } .pc-iv-text small { display: none; } }
