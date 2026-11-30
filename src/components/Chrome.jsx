@@ -104,7 +104,6 @@ export function Footer() {
           <Link to="/privacy">Privacy</Link>
           <CookieSettingsLink className="link-button footer-cookie" />
         </nav>
-        <p>Made by Nagendra Palla</p>
       </div>
     </footer>
   );

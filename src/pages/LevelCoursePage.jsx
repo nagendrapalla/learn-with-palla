@@ -1,6 +1,7 @@
 import { Link } from "react-router-dom";
 import { Icon } from "../components/Icons.jsx";
 import { BRANDS } from "../lib/brandIcons.js";
+import { ProjectArt } from "../components/ProjectArt.jsx";
 import { ProgressBar } from "../components/Course.jsx";
 import { ShareMenu } from "../components/Share.jsx";
 import { faqSets, lessonPath } from "../lib/curriculum.js";
@@ -94,8 +95,86 @@ function PythonArt() {
   );
 }
 
+// A colourful scene of questions and answers: four speech bubbles, a lightbulb and a tick.
+function InterviewArt() {
+  return (
+    <svg className="pc-qa-art" viewBox="0 0 320 200" role="img" aria-hidden="true">
+      <defs>
+        <linearGradient id="iv-bg" x1="0" y1="0" x2="1" y2="1">
+          <stop offset="0" stopColor="#C3B5FF" />
+          <stop offset="0.55" stopColor="#8F7BFF" />
+          <stop offset="1" stopColor="#F2557A" />
+        </linearGradient>
+      </defs>
+      <rect width="320" height="200" rx="22" fill="url(#iv-bg)" />
+      <circle cx="288" cy="22" r="50" fill="#FFFFFF" opacity="0.14" />
+      <circle cx="26" cy="190" r="56" fill="#FFFFFF" opacity="0.12" />
+      <rect x="22" y="24" width="150" height="58" rx="16" fill="#FFFFFF" />
+      <path d="M46 82 l-6 18 l22 -18 z" fill="#FFFFFF" />
+      <circle cx="46" cy="53" r="14" fill="#7C5CFC" />
+      <text x="46" y="60" textAnchor="middle" fill="#FFFFFF" fontSize="19" fontWeight="800" fontFamily="sans-serif">?</text>
+      <rect x="70" y="42" width="84" height="8" rx="4" fill="#CFC5FF" />
+      <rect x="70" y="58" width="56" height="8" rx="4" fill="#E5DFFF" />
+      <rect x="132" y="96" width="166" height="58" rx="16" fill="#FFC857" />
+      <path d="M274 154 l6 18 l-22 -18 z" fill="#FFC857" />
+      <circle cx="274" cy="125" r="14" fill="#14B8A6" />
+      <path d="M267 125 l5 5 l9 -10" stroke="#FFFFFF" strokeWidth="3.5" fill="none" strokeLinecap="round" strokeLinejoin="round" />
+      <rect x="148" y="114" width="96" height="8" rx="4" fill="#FFFFFF" opacity="0.9" />
+      <rect x="148" y="130" width="64" height="8" rx="4" fill="#FFFFFF" opacity="0.65" />
+      <rect x="196" y="22" width="102" height="48" rx="14" fill="#2DD4BF" />
+      <path d="M276 70 l6 14 l-20 -14 z" fill="#2DD4BF" />
+      <rect x="210" y="38" width="62" height="7" rx="3.5" fill="#FFFFFF" opacity="0.95" />
+      <rect x="210" y="52" width="40" height="7" rx="3.5" fill="#FFFFFF" opacity="0.7" />
+      <rect x="24" y="116" width="86" height="44" rx="14" fill="#1E2A5E" />
+      <path d="M44 160 l-6 14 l20 -14 z" fill="#1E2A5E" />
+      <rect x="38" y="130" width="58" height="7" rx="3.5" fill="#FF8FB1" />
+      <rect x="38" y="143" width="38" height="7" rx="3.5" fill="#7C8CFF" />
+      <g transform="translate(168 168)">
+        <circle r="17" fill="#FFF3C4" />
+        <path d="M-6 4 a8 8 0 1 1 12 0 c-2 2 -2 4 -2 6 h-8 c0 -2 0 -4 -2 -6 z" fill="#FFB020" />
+        <rect x="-4" y="12" width="8" height="3" rx="1.5" fill="#B45309" />
+      </g>
+    </svg>
+  );
+}
+
+// The 20/80 rhythm as a picture: a ring, a lesson card and a terminal.
+function HowArt() {
+  return (
+    <svg className="pc-how-art" viewBox="0 0 320 200" role="img" aria-hidden="true">
+      <defs>
+        <linearGradient id="how-bg" x1="0" y1="0" x2="1" y2="1">
+          <stop offset="0" stopColor="#8BE3F5" />
+          <stop offset="0.5" stopColor="#4FB6F0" />
+          <stop offset="1" stopColor="#3B82F6" />
+        </linearGradient>
+      </defs>
+      <rect width="320" height="200" rx="22" fill="url(#how-bg)" />
+      <circle cx="292" cy="20" r="50" fill="#FFFFFF" opacity="0.15" />
+      <circle cx="24" cy="196" r="58" fill="#FFFFFF" opacity="0.12" />
+      <circle cx="104" cy="100" r="62" fill="#FFFFFF" />
+      <circle cx="104" cy="100" r="46" fill="none" stroke="#14B8A6" strokeWidth="22" strokeDasharray="58 232" transform="rotate(-90 104 100)" />
+      <circle cx="104" cy="100" r="46" fill="none" stroke="#FFB020" strokeWidth="22" strokeDasharray="231 232" strokeDashoffset="-58" transform="rotate(-90 104 100)" />
+      <text x="104" y="106" textAnchor="middle" fill="#0F2748" fontSize="26" fontWeight="800" fontFamily="sans-serif">80%</text>
+      <text x="104" y="124" textAnchor="middle" fill="#5B6B85" fontSize="10" fontWeight="700" fontFamily="monospace">PRACTICE</text>
+      <rect x="196" y="20" width="108" height="64" rx="14" fill="#FFFFFF" />
+      <rect x="208" y="32" width="26" height="26" rx="8" fill="#14B8A6" />
+      <path d="M215 40 h12 M215 46 h12 M215 52 h7" stroke="#FFFFFF" strokeWidth="2.6" strokeLinecap="round" />
+      <rect x="242" y="34" width="50" height="7" rx="3.5" fill="#BFEFE9" />
+      <rect x="242" y="48" width="34" height="7" rx="3.5" fill="#DDF6F3" />
+      <rect x="208" y="68" width="84" height="6" rx="3" fill="#E4ECF7" />
+      <rect x="196" y="98" width="108" height="82" rx="14" fill="#0F2748" />
+      <circle cx="210" cy="110" r="3.5" fill="#F2557A" /><circle cx="221" cy="110" r="3.5" fill="#FFB020" /><circle cx="232" cy="110" r="3.5" fill="#22A06B" />
+      <rect x="208" y="124" width="46" height="6" rx="3" fill="#C792EA" />
+      <rect x="208" y="137" width="74" height="6" rx="3" fill="#82AAFF" />
+      <rect x="208" y="150" width="56" height="6" rx="3" fill="#F7C46C" />
+      <rect x="208" y="163" width="30" height="6" rx="3" fill="#7EE7C0" />
+    </svg>
+  );
+}
+
 // A module is a card. The lessons open underneath it, so the page stays short.
-function ModuleCard({ course, module, completed, tone, open }) {
+function ModuleCard({ course, module, completed, open }) {
   const pages = module.published;
   const lessons = pages.filter((page) => page.kind === "lesson" || page.kind === "project");
   const done = pages.filter((page) => course.lessons.includes(page) && completed.has(page.id)).length;
@@ -110,18 +189,16 @@ function ModuleCard({ course, module, completed, tone, open }) {
     !lessons.length && pages.length ? `${pages.length} pages` : null,
   ].filter(Boolean).join(" · ");
   return (
-    <li className={`pc-mod${planned ? " is-planned" : ""}`} data-tone={tone}>
+    <li className={`pc-mod${planned ? " is-planned" : ""}`}>
       <details open={open}>
         <summary>
           <span className="pc-mod-no" aria-hidden="true">{number.padStart(2, "0")}</span>
-          <span className="pc-mod-text">
-            <strong>{module.title}</strong>
-            <span>{module.summary}</span>
-            <small>{meta}{countable && done ? ` · ${done}/${countable} done` : ""}</small>
-          </span>
+          <strong className="pc-mod-title">{module.title}</strong>
+          <small className="pc-mod-meta">{meta}{countable && done ? ` · ${done}/${countable} done` : ""}</small>
           <Icon name="chevron" />
         </summary>
         <div className="pc-mod-body">
+          <p className="pc-mod-about">{module.summary}</p>
           <ol>
             {pages.map((page) => (
               <li key={page.id} className={completed.has(page.id) ? "is-done" : undefined}>
@@ -177,6 +254,7 @@ export default function LevelCoursePage({ course }) {
   const interviewPages = course.pages.filter((page) => page.kind === "interview");
   const projectModule = modules.find((m) => m.published.some((page) => page.kind === "project"));
   const interviewModule = modules.find((m) => m.published.length && m.published.every((page) => page.kind === "interview"));
+  const questionCount = interviewModule ? sum(interviewModule.published, (page) => page.questions || 0) : 0;
   const snapshot = [
     [modules.length, "modules"],
     [lessonPages.length || course.totalLessons, "lessons"],
@@ -186,7 +264,6 @@ export default function LevelCoursePage({ course }) {
 
   const how = makeHow(course);
   const faq = makeFaq(course, allOpen);
-  let toneIndex = 0;
 
   return (
     <main className="pc">
@@ -217,26 +294,27 @@ export default function LevelCoursePage({ course }) {
               </div>
             ) : null}
             <p className="pc-facts">{snapshot.map(([value, label]) => `${value} ${label}`).join(" · ")}</p>
-            <p className="pc-by">Created by <b>{course.author}</b></p>
           </div>
           {course.slug === "python" ? <PythonArt /> : <Snapshot items={snapshot} />}
         </div>
       </section>
 
       <section className="pc-sec" aria-labelledby="how-heading">
-        <div className="container">
-          <span className="kicker">How you learn</span>
-          <h2 id="how-heading">20% reading, <em>80% doing</em></h2>
-          <div className="pc-ratio" role="img" aria-label="A lesson is about 20 percent reading and 80 percent practice">
-            <span style={{ flex: 2 }}>20% idea</span>
-            <span style={{ flex: 8 }}>80% practice</span>
+        <div className="container pc-how-wrap">
+          <div>
+            <span className="kicker">How you learn</span>
+            <h2 id="how-heading">20% reading, <em>80% doing</em></h2>
+            <p className="pc-sub">Every lesson follows the same rhythm: a short idea first, then most of the time working on real data.</p>
+            <HowArt />
           </div>
           <ol className="pc-how">
             {how.map(([icon, title, text], index) => (
               <li key={title} data-tone={index + 1}>
                 <span className="pc-how-icon"><Icon name={icon} /></span>
-                <h3>{title}</h3>
-                <p>{text}</p>
+                <div>
+                  <h3>{title}</h3>
+                  <p>{text}</p>
+                </div>
               </li>
             ))}
           </ol>
@@ -249,29 +327,21 @@ export default function LevelCoursePage({ course }) {
           <h2 id="curriculum-heading">{modules.length} modules, <em>in the right order</em></h2>
           {setup ? (
             <Link className="pc-start" to={lessonPath(setup)}>
-              <span className="pc-start-icon"><Icon name="play" /></span>
-              <span>
-                <strong>Start here: {setup.title}</strong>
-                <small>About 15 minutes</small>
-              </span>
+              <span>Start here</span>
+              <strong>{setup.title}</strong>
+              <small>15 min</small>
               <Icon name="arrow" />
             </Link>
           ) : null}
           {levels.map((level, levelIndex) => (
             <section className="pc-level" id={`level-${level.id}`} key={level.id} aria-labelledby={`h-${level.id}`}>
               <header>
-                <span className="pc-level-no" data-tone={levelIndex}>{levelIndex + 1}</span>
-                <div>
-                  <h3 id={`h-${level.id}`}>{level.name}</h3>
-                  <p>{level.objective}</p>
-                </div>
+                <h3 id={`h-${level.id}`}><span>Level {levelIndex + 1}</span> {level.name.replace(/^Level \d+:\s*/, "")}</h3>
+                <p>{level.objective}</p>
               </header>
-              <ul className="pc-outcomes">
-                {level.completion.map((item) => <li key={item}><Icon name="check" />{item}</li>)}
-              </ul>
               <ol className="pc-mods">
                 {level.modules.map((module) => (
-                  <ModuleCard key={module.id} course={course} module={module} completed={progress.completed} tone={toneIndex++ % 6} open={module === firstModule && !continuing} />
+                  <ModuleCard key={module.id} course={course} module={module} completed={progress.completed} open={module === firstModule && !continuing} />
                 ))}
               </ol>
             </section>
@@ -280,17 +350,37 @@ export default function LevelCoursePage({ course }) {
       </section>
 
       {projectModule ? (
-        <section className="pc-sec" aria-labelledby="build-heading">
+        <section className="pc-build" aria-labelledby="build-heading">
           <div className="container">
-            <span className="kicker">What you will build</span>
-            <h2 id="build-heading">{projectPages.length} projects, <em>small to demanding</em></h2>
-            <ol className="pc-projects">
+            <div className="pc-build-head">
+              <div>
+                <span className="kicker">What you will build</span>
+                <h2 id="build-heading">{projectPages.length} projects, <em>small to demanding</em></h2>
+                <p>Each one starts from data that looks like the real thing and ends with a program you can show.</p>
+              </div>
+              <ul className="pc-legend" aria-label="Difficulty">
+                {["Starter", "Intermediate", "Advanced"].map((name, index) => (
+                  <li key={name}><span className="pc-dots" data-level={index + 1} aria-hidden="true"><i /><i /><i /></span>{name}</li>
+                ))}
+              </ul>
+            </div>
+            <ol className="pc-proj">
               {projectModule.published.filter((page) => page.kind === "project").map((page, index) => (
-                <li key={page.id} data-tone={index % 6}>
+                <li key={page.id}>
                   <Link to={lessonPath(page)}>
-                    <span className="pc-proj-no">{String(index + 1).padStart(2, "0")}</span>
-                    <strong>{projectName(page.title)}</strong>
-                    <small>Open the project <Icon name="arrow" /></small>
+                    <span className="pc-proj-art">
+                      <ProjectArt id={page.id} />
+                      <b>{String(index + 1).padStart(2, "0")}</b>
+                    </span>
+                    <span className="pc-proj-body">
+                      <span className="pc-dots" data-level={page.difficulty || 2} aria-label={["Starter", "Intermediate", "Advanced"][(page.difficulty || 2) - 1]}><i /><i /><i /></span>
+                      <strong>{projectName(page.title)}</strong>
+                      {page.tags?.length ? <span className="pc-tags">{page.tags.map((tag) => <em key={tag}>{tag}</em>)}</span> : null}
+                      <span className="pc-proj-foot">
+                        <span>{page.minutes ? `${page.minutes} min` : "Project"}</span>
+                        <span>Open <Icon name="arrow" /></span>
+                      </span>
+                    </span>
                   </Link>
                 </li>
               ))}
@@ -301,17 +391,33 @@ export default function LevelCoursePage({ course }) {
 
       {interviewModule ? (
         <section className="pc-sec pc-soft" aria-labelledby="interview-heading">
-          <div className="container">
-            <span className="kicker">Interview practice</span>
-            <h2 id="interview-heading">Questions, <em>module by module</em></h2>
-            <p className="pc-sub">One page of questions for each module, from basic to advanced. Every answer is open, so you can read straight down.</p>
-            <ul className="pc-pills">
+          <div className="container pc-iv">
+            <div className="pc-iv-intro">
+              <span className="kicker">Interview practice</span>
+              <h2 id="interview-heading">Questions, <em>module by module</em></h2>
+              <p>One page of questions for each module, from basic to advanced, with every answer open so you can read straight down.</p>
+              <InterviewArt />
+              <ul className="pc-iv-facts">
+                <li><b>{questionCount}</b> questions</li>
+                <li><b>{interviewModule.published.length}</b> pages</li>
+                <li><b>3</b> levels</li>
+              </ul>
+              <Link className="btn btn-primary" to={lessonPath(interviewModule.published[0])}>Start with the first page <Icon name="arrow" /></Link>
+            </div>
+            <ol className="pc-iv-list">
               {interviewModule.published.map((page, index) => (
                 <li key={page.id}>
-                  <Link to={lessonPath(page)} data-tone={index % 6}>{projectName(page.title)}</Link>
+                  <Link to={lessonPath(page)}>
+                    <span className="pc-iv-no">{String(index + 1).padStart(2, "0")}</span>
+                    <span className="pc-iv-text">
+                      <strong>{projectName(page.title)}</strong>
+                      <small>{page.questions ? `${page.questions} questions` : "Questions and answers"}</small>
+                    </span>
+                    <Icon name="arrow" />
+                  </Link>
                 </li>
               ))}
-            </ul>
+            </ol>
           </div>
         </section>
       ) : null}

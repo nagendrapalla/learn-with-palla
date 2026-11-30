@@ -1,4 +1,4 @@
-import { useEffect, useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import { Link, useLocation } from "react-router-dom";
 import { Brand, ThemeToggle } from "./Chrome.jsx";
 import { CookieSettingsLink } from "./Consent.jsx";
@@ -39,10 +39,21 @@ function LessonSidebar({ lesson }) {
 export function AppShell({ lesson: lessonMatch, children }) {
   const { pathname } = useLocation();
   const [open, setOpen] = useState(false);
+  const scrollRef = useRef(null);
 
   useEffect(() => {
     setOpen(false);
   }, [pathname]);
+
+  // Keep the open lesson in view: when a page opens, or the menu is opened on a phone, the sidebar scrolls so that
+  // the current lesson sits in the middle instead of staying where the last page left it.
+  useEffect(() => {
+    const box = scrollRef.current;
+    const row = box?.querySelector(".lesson-row.is-current");
+    if (!box || !row) return;
+    const offset = row.getBoundingClientRect().top - box.getBoundingClientRect().top + box.scrollTop;
+    box.scrollTop = Math.max(0, offset - box.clientHeight / 2 + row.offsetHeight / 2);
+  }, [pathname, open, lessonMatch?.id, lessonMatch?.courseSlug]);
 
   useEffect(() => {
     if (!open) return undefined;
@@ -61,7 +72,7 @@ export function AppShell({ lesson: lessonMatch, children }) {
             <Icon name="close" />
           </button>
         </div>
-        <div className="sidebar-scroll">
+        <div className="sidebar-scroll" ref={scrollRef}>
           {lessonMatch ? <LessonSidebar lesson={lessonMatch} /> : null}
         </div>
         <div className="sidebar-foot">
