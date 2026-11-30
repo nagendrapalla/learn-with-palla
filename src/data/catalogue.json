@@ -58,7 +58,17 @@
         "versionAnswer": "Python 3.12 or newer, and most lessons also run on 3.11. When a lesson needs a newer version, its code carries a badge such as “Python 3.10+”.",
         "readyNote": "Ready? Every level is open, and Module 1 takes about an afternoon."
       },
-      "levelsTail": "from your first script to analyst-ready code"
+      "levelsTail": "from your first script to analyst-ready code",
+      "faqExtra": [
+        {
+          "q": "How long is a lesson?",
+          "a": "About 15 minutes: roughly 3 minutes of explanation and 12 minutes of practice. Each lesson ends with five questions you answer in a pop-up, one tab each, with hints and the output to check against."
+        },
+        {
+          "q": "Where are the interview questions?",
+          "a": "In the last module. Each module has its own page of questions, grouped by module, and every answer is open so you can read straight down."
+        }
+      ]
     },
     {
       "slug": "java",

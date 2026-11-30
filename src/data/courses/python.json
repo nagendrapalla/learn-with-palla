@@ -26,7 +26,7 @@
         "Handle bad input without crashing a script",
         "Read and write CSV and JSON files",
         "Organise code in modules and install libraries with pip",
-        "Build a small tool that reads a spreadsheet export and reports on it"
+        "Read a spreadsheet export and report on it"
       ],
       "modules": [
         {
@@ -660,13 +660,15 @@
       "id": "intermediate",
       "name": "Level 2: The standard library and clean code",
       "short": "Intermediate",
-      "objective": "Write shorter, safer analysis scripts and use the standard library for dates, numbers, statistics and text patterns, before you reach for Pandas.",
+      "objective": "Write shorter, safer analysis scripts, use the standard library for dates, numbers, statistics and text patterns, then prove it all in nine projects and rehearse the interview questions.",
       "completion": [
         "Write comprehensions and use Counter, defaultdict and namedtuple to summarise data",
         "Copy data safely and avoid shared-data bugs",
         "Work with dates, numbers, statistics, text patterns and files from the standard library",
         "Debug a script and write tests that protect your results",
-        "Reuse small functions across analyses"
+        "Reuse small functions across analyses",
+        "Finish nine projects on realistic data: cleaning, summarising, reporting, reconciling, sampling and testing",
+        "Answer Python interview questions, module by module"
       ],
       "modules": [
         {

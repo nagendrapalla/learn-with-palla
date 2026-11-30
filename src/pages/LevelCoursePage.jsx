@@ -7,134 +7,110 @@ import { useProgress } from "../lib/progress.js";
 import { courseSeo } from "../lib/seo.js";
 import { useSeo } from "../lib/useSeo.js";
 
-// The page of a course that is organised in levels and modules (Complete Python Programming).
+// The page of a course that is organised in levels and modules (Python for AI and the other analyst courses).
 // Weeks-of-daily-lessons courses use CoursePage in Browse.jsx.
+
+const HOW = [
+  ["book", "Read the idea", "About three minutes. One clear explanation and one worked example, nothing more."],
+  ["device", "Run it yourself", "Nothing runs on this site. You use your own tools, as you will at work."],
+  ["target", "Practise", "Five questions in a pop-up, one tab each: predict, fix, complete, build, challenge."],
+  ["check", "Build and check", "Each module ends with a review and a mini project, and the course ends with projects and interview practice."],
+];
 
 const makeHow = (course) => {
   const set = faqSets[course.faqSet];
   if (set) return set.how.map(([icon, title, text]) => [icon, title, text.replace("{runDetail}", course.runtimeCopy?.runDetail || "You use your own tools, as you will at work.")]);
-  return defaultHow(course);
+  return HOW.map(([icon, title, text]) => [icon, title, title === "Run it yourself" && course.runtimeCopy?.runDetail ? course.runtimeCopy.runDetail : text]);
 };
-
-const defaultHow = (course) => [
-  ["book", "Read a short lesson", "Plain explanations with small examples you can copy."],
-  ["device", "Run it on your computer", course.runtimeCopy?.runDetail || "Nothing runs on this site. You use your own tools, as you will at work."],
-  ["target", "Practise with six exercises", "Predict, fix, complete, build and take on a challenge, with hints and solutions."],
-  ["check", "Check and build", "Each module ends with a quiz and a mini project, and one last module collects the interview questions."],
-];
 
 const makeFaq = (course, allOpen) => {
   const set = faqSets[course.faqSet];
-  if (!set) return defaultFaq(course, allOpen);
   const version = course.runtimeCopy?.versionQuestion ? [{ q: course.runtimeCopy.versionQuestion, a: course.runtimeCopy.versionAnswer }] : [];
-  return [...set.faq.slice(0, 2), ...version, ...set.faq.slice(2)];
+  if (set) return [...set.faq.slice(0, 2), ...version, ...set.faq.slice(2)];
+  const name = course.shortTitle || course.title;
+  return [
+    { q: "Do I need to know programming already?", a: `No. The setup page starts from installing ${name}, and Module 1 assumes nothing. If you already program in another language, you can move through the early modules quickly.` },
+    { q: "What do I need?", a: `A computer running Windows, macOS or Linux, an internet connection for the install, and a text editor. ${name} and every tool the course uses are free.` },
+    ...version,
+    ...(course.faqExtra || []),
+    ...(!allOpen ? [{ q: "Why are some modules not open yet?", a: "Each lesson is written, and every example in it is run and verified, before it is published. So modules open in order." }] : []),
+    { q: "Is it free? How is my progress saved?", a: "It is free for life. For now your progress is saved in your own browser." },
+  ];
 };
 
-const defaultFaq = (course, allOpen) => [
-  { q: "Do I need to know programming already?", a: `No. The setup page starts from installing ${course.shortTitle || course.title}, and Module 1 assumes nothing. If you already program in another language, you can move through the early modules quickly.` },
-  { q: "What do I need?", a: `A computer running Windows, macOS or Linux, an internet connection for the install, and a text editor. ${course.shortTitle || course.title} and every tool the course uses are free.` },
-  ...(course.runtimeCopy?.versionQuestion ? [{ q: course.runtimeCopy.versionQuestion, a: course.runtimeCopy.versionAnswer }] : []),
-  ...(!allOpen ? [{ q: "Why are some modules not open yet?", a: "Each lesson is written, and every example in it is run and verified, before it is published. So modules open in order, a level at a time." }] : []),
-  { q: "Is it free? How is my progress saved?", a: "It is free for life. For now your progress is saved in your own browser." },
-];
-
 const sum = (list, pick) => list.reduce((total, item) => total + pick(item), 0);
+// "Project 3: clean a messy CSV" becomes "Clean a messy CSV".
+const projectName = (title) => {
+  const text = title.replace(/^(Project \d+|Interview questions):\s*/, "");
+  return text.charAt(0).toUpperCase() + text.slice(1);
+};
 
-function Stat({ value, label }) {
+function Snapshot({ items }) {
   return (
-    <li>
-      <b>{value}</b>
-      <span>{label}</span>
-    </li>
+    <ul className="pc-snap" aria-label="The course in numbers">
+      {items.map(([value, label], index) => (
+        <li key={label} data-tone={index}>
+          <b>{value}</b>
+          <span>{label}</span>
+        </li>
+      ))}
+    </ul>
   );
 }
 
-const KIND_LABEL = { overview: "Overview", review: "Review", interview: "Interview", setup: "Setup", project: "Project" };
-
-// The lessons that are planned but not written yet, listed by title so a learner can see the whole module.
-function PlannedList({ items }) {
-  return items.map((page) => (
-    <li key={page.id} className="is-planned">
-      <span className="mod-plan">
-        <span className="mod-kind">{KIND_LABEL[page.kind] || `Lesson ${page.number}`}</span>
-        {page.title}
-        <em>Planned</em>
-      </span>
-    </li>
-  ));
-}
-
-function ModuleRow({ course, module, completed, open }) {
+// A module is a card. The lessons open underneath it, so the page stays short.
+function ModuleCard({ course, module, completed, tone, open }) {
   const pages = module.published;
-  const countable = pages.filter((page) => course.lessons.includes(page));
-  const done = countable.filter((page) => completed.has(page.id)).length;
-  const meta = [
-    module.topicCount ? `${module.topicCount} topics` : null,
-    module.projectCount ? `${module.projectCount} projects` : null,
-    module.plannedLessons ? `${module.plannedLessons} lessons` : null,
-  ].filter(Boolean);
+  const lessons = pages.filter((page) => page.kind === "lesson" || page.kind === "project");
+  const done = pages.filter((page) => course.lessons.includes(page) && completed.has(page.id)).length;
+  const countable = pages.filter((page) => course.lessons.includes(page)).length;
   const number = module.name.replace("Module ", "");
-  const head = (
-    <>
-      <span className="mod-no" aria-hidden="true">{number.padStart(2, "0")}</span>
-      <span className="mod-text">
-        <strong>{module.title}</strong>
-        <span>{module.summary}</span>
-        <small>{meta.join(" · ")}</small>
-      </span>
-      <span className="mod-state">
-        {pages.length ? (
-          <>
-            <span className="mod-open">Open</span>
-            {countable.length ? <span className="mod-count">{done}/{countable.length}</span> : null}
-          </>
-        ) : (
-          <span className="mod-soon">Soon</span>
-        )}
-      </span>
-    </>
-  );
-  if (!pages.length) {
-    return (
-      <li className="mod is-open is-planned-module">
-        <details open>
-          <summary>
-            {head}
-            <Icon name="chevron" />
-          </summary>
-          <div className="mod-body">
-            <ol>
-              <PlannedList items={module.upcoming} />
-            </ol>
-          </div>
-        </details>
-      </li>
-    );
-  }
+  const planned = !pages.length;
   const target = pages.find((page) => course.lessons.includes(page) && !completed.has(page.id)) || pages[0];
+  const meta = [
+    module.projectCount ? `${module.projectCount} projects` : null,
+    lessons.length && !module.projectCount ? `${lessons.length} lessons` : null,
+    module.plannedLessons && planned ? `${module.plannedLessons} lessons planned` : null,
+    !lessons.length && pages.length ? `${pages.length} pages` : null,
+  ].filter(Boolean).join(" · ");
   return (
-    <li className="mod is-open">
+    <li className={`pc-mod${planned ? " is-planned" : ""}`} data-tone={tone}>
       <details open={open}>
         <summary>
-          {head}
+          <span className="pc-mod-no" aria-hidden="true">{number.padStart(2, "0")}</span>
+          <span className="pc-mod-text">
+            <strong>{module.title}</strong>
+            <span>{module.summary}</span>
+            <small>{meta}{countable && done ? ` · ${done}/${countable} done` : ""}</small>
+          </span>
           <Icon name="chevron" />
         </summary>
-        <div className="mod-body">
+        <div className="pc-mod-body">
           <ol>
             {pages.map((page) => (
               <li key={page.id} className={completed.has(page.id) ? "is-done" : undefined}>
                 <Link to={lessonPath(page)}>
-                  <span className="mod-kind">{{ overview: "Overview", review: "Review", interview: "Interview", setup: "Setup" }[page.kind] || `Lesson ${page.number}`}</span>
-                  {page.title}
+                  <span>{page.kind === "lesson" ? `Lesson ${page.number}` : page.kind === "project" ? "Project" : { review: "Review", interview: "Interview", setup: "Setup" }[page.kind] || ""}</span>
+                  {projectName(page.title)}
                   {completed.has(page.id) ? <Icon name="check" /> : null}
                 </Link>
               </li>
             ))}
-                      <PlannedList items={module.upcoming} />
+            {module.upcoming.map((page) => (
+              <li key={page.id} className="is-soon">
+                <span className="pc-soon">
+                  <span>{page.kind === "lesson" ? `Lesson ${page.number}` : "Project"}</span>
+                  {projectName(page.title)}
+                  <em>Coming soon</em>
+                </span>
+              </li>
+            ))}
           </ol>
-          <Link className="btn btn-outline" to={lessonPath(target)}>
-            {done > 0 ? "Continue this module" : "Start this module"} <Icon name="arrow" />
-          </Link>
+          {pages.length ? (
+            <Link className="pc-go" to={lessonPath(target)}>
+              {done > 0 ? "Continue" : "Start"} this module <Icon name="arrow" />
+            </Link>
+          ) : null}
         </div>
       </details>
     </li>
@@ -147,41 +123,39 @@ export default function LevelCoursePage({ course }) {
   const byId = new Map(course.groups.map((group) => [group.id, group]));
   const levels = course.levels.map((level) => {
     const modules = level.moduleIds.map((id) => byId.get(id));
-    return {
-      ...level,
-      modules,
-      topics: sum(modules, (m) => m.topicCount),
-      lessons: sum(modules, (m) => m.plannedLessons),
-      projects: sum(modules, (m) => m.projectCount),
-      openModules: modules.filter((m) => m.published.length).length,
-      projectLists: modules.filter((m) => m.projects?.length),
-    };
+    return { ...level, modules, openModules: modules.filter((m) => m.published.length).length };
   });
-  const setup = byId.get("start").published[0];
-  const firstModule = course.groups.find((group) => group.id !== "start" && group.published.length);
+  const modules = course.groups.filter((group) => group.id !== "start");
+  const setup = byId.get("start")?.published[0];
+  const firstModule = modules.find((group) => group.published.length);
   const firstPage = firstModule?.published[0];
   const continuing = progress.done > 0;
-  const hasOpenContent = Boolean(firstPage || setup);
-  const startPath = continuing ? progress.resumePath : firstPage ? lessonPath(firstPage) : setup ? lessonPath(setup) : `${course.path}#curriculum-heading`;
+  const startPath = continuing ? progress.resumePath : firstPage ? lessonPath(firstPage) : setup ? lessonPath(setup) : `${course.path}#curriculum`;
   const startLabel = continuing ? "Continue learning" : firstPage ? "Start Module 1" : setup ? (course.setupCta || "Start setup") : "See the curriculum";
-  const openModules = levels.reduce((total, level) => total + level.openModules, 0);
-  const allOpen = openModules === course.groups.length - 1;
+  const openModules = modules.filter((m) => m.published.length).length;
+  const allOpen = openModules === modules.length;
+
+  // What the course holds, counted from the pages that exist.
+  const lessonPages = course.pages.filter((page) => page.kind === "lesson");
+  const projectPages = course.pages.filter((page) => page.kind === "project");
+  const interviewPages = course.pages.filter((page) => page.kind === "interview");
+  const projectModule = modules.find((m) => m.published.some((page) => page.kind === "project"));
+  const interviewModule = modules.find((m) => m.published.length && m.published.every((page) => page.kind === "interview"));
+  const snapshot = [
+    [modules.length, "modules"],
+    [lessonPages.length || course.totalLessons, "lessons"],
+    [projectPages.length || course.totalProjects, projectPages.length === 1 ? "project" : "projects"],
+    interviewPages.length ? [interviewPages.length, "interview sets"] : [levels.length, levels.length === 1 ? "level" : "levels"],
+  ];
+
   const how = makeHow(course);
   const faq = makeFaq(course, allOpen);
-  const openLevelNames = levels.filter((level) => level.openModules === level.modules.length).map((level) => level.short);
-  const joinNames = (names) => (names.length > 1 ? `${names.slice(0, -1).join(", ")} and ${names[names.length - 1]}` : names[0]);
-  const readyLine = course.runtimeCopy?.readyNote || (
-    !openLevelNames.length
-      ? "Ready? Module 1 takes about an afternoon."
-      : openLevelNames.length === levels.length
-        ? "Ready? Every level is open, and Module 1 takes about an afternoon."
-        : `Ready? The ${joinNames(openLevelNames)} ${openLevelNames.length > 1 ? "levels are" : "level is"} open, and Module 1 takes about an afternoon.`
-  );
+  let toneIndex = 0;
 
   return (
-    <main className="lvl">
-      <section className="page-hero course-hero">
-        <div className="container course-hero-grid">
+    <main className="pc">
+      <section className="pc-hero">
+        <div className="container pc-hero-grid">
           <div>
             <nav className="crumbs" aria-label="Breadcrumb">
               <Link to="/">Home</Link>
@@ -190,70 +164,40 @@ export default function LevelCoursePage({ course }) {
               <span aria-hidden="true">/</span>
               <span aria-current="page">{course.category}</span>
             </nav>
+            <p className="pc-free"><i aria-hidden="true" /> Free for life · 80% hands-on</p>
             <h1>{course.title}</h1>
-            <p className="hero-lede">{course.lede}</p>
-            <ul className="chip-row">
-              <li><b>Free</b></li>
-              <li>{course.levels.length} {course.levels.length === 1 ? "level" : "levels"}</li>
-              <li>{course.groups.length - 1} modules</li>
-              <li>About {course.totalLessons} lessons</li>
-              <li>{course.totalProjects} {course.totalProjects === 1 ? "project" : "projects"}</li>
-            </ul>
-            <div className="lvl-actions">
+            <p className="pc-lede">{course.lede}</p>
+            <div className="pc-actions">
               <Link className="btn btn-primary btn-lg" to={startPath}>
                 {startLabel} <Icon name="arrow" />
               </Link>
-              {setup ? (
-                <Link className="btn btn-outline-light btn-lg" to={lessonPath(setup)}>{course.setupCta || `Set up ${course.shortTitle || course.title} first`}</Link>
-              ) : null}
+              {setup ? <Link className="btn btn-outline-light btn-lg" to={lessonPath(setup)}>{course.setupCta || `Set up ${course.shortTitle || course.title} first`}</Link> : null}
               <ShareMenu title={course.title} className="btn btn-outline-light" align="start" />
             </div>
-            <p className="byline">Created by <b>{course.author}</b></p>
-          </div>
-
-          <aside className="enroll-card" aria-label="Course status">
-            {openModules || setup ? (
-              <>
-                <div className="enroll-price">Open now <small>{openModules} of {course.groups.length - 1} modules</small></div>
-                <ul className="lvl-open">
-                  {setup ? <li><Icon name="check" /> Setup guide</li> : null}
-                  {levels.map((level, index) =>
-                    level.openModules === level.modules.length ? (
-                      <li key={level.id}><Icon name="check" /> Level {index + 1}, {level.short}: all {level.modules.length} modules</li>
-                    ) : level.openModules ? (
-                      <li key={level.id}><Icon name="check" /> Level {index + 1}, {level.short}: {level.openModules} of {level.modules.length} modules</li>
-                    ) : null,
-                  )}
-                </ul>
-              </>
-            ) : (
-              <div className="enroll-price">Coming soon <small>{course.groups.length - 1} modules planned</small></div>
-            )}
             {progress.total && progress.started ? (
-              <div className="card-progress">
+              <div className="pc-progress">
                 <ProgressBar percent={progress.percent} label={`${progress.done} of ${progress.total} lessons complete`} />
-                <small>{progress.done} of {progress.total} open lessons complete</small>
+                <small>{progress.done} of {progress.total} lessons complete</small>
               </div>
             ) : null}
-            <p className="lvl-note">{allOpen ? "Every module is open—start from setup or pick any module below." : hasOpenContent ? "More modules open one at a time, in order." : "Modules open one at a time, starting with setup and Module 1."}</p>
-            <Link className="text-link" to="/about#contact">Ask a question on WhatsApp</Link>
-          </aside>
+            <p className="pc-by">Created by <b>{course.author}</b></p>
+          </div>
+          <Snapshot items={snapshot} />
         </div>
       </section>
 
-      <section className="band" aria-labelledby="how-heading">
+      <section className="pc-sec" aria-labelledby="how-heading">
         <div className="container">
-          <div className="band-head">
-            <div>
-              <span className="kicker">How it works</span>
-              <h2 id="how-heading">{faqSets[course.faqSet]?.howTitle || "Learn by running real code"}</h2>
-            </div>
+          <span className="kicker">How you learn</span>
+          <h2 id="how-heading">20% reading, <em>80% doing</em></h2>
+          <div className="pc-ratio" role="img" aria-label="A lesson is about 20 percent reading and 80 percent practice">
+            <span style={{ flex: 2 }}>20% idea</span>
+            <span style={{ flex: 8 }}>80% practice</span>
           </div>
-          <ol className="lvl-how">
+          <ol className="pc-how">
             {how.map(([icon, title, text], index) => (
-              <li key={title}>
-                <span className="lvl-how-icon"><Icon name={icon} /></span>
-                <span className="lvl-how-n">Step {index + 1}</span>
+              <li key={title} data-tone={index + 1}>
+                <span className="pc-how-icon"><Icon name={icon} /></span>
                 <h3>{title}</h3>
                 <p>{text}</p>
               </li>
@@ -262,97 +206,35 @@ export default function LevelCoursePage({ course }) {
         </div>
       </section>
 
-      <section className="band band-soft" aria-labelledby="path-heading">
+      <section className="pc-sec pc-soft" id="curriculum" aria-labelledby="curriculum-heading">
         <div className="container">
-          <div className="band-head">
-            <div>
-              <span className="kicker">Your path</span>
-              <h2 id="path-heading">{({ 2: "Two", 3: "Three", 4: "Four", 5: "Five" }[levels.length] || levels.length)} {levels.length === 1 ? "level" : "levels"}, {course.levelsTail || faqSets[course.faqSet]?.levelsTail || "from first program to internals"}</h2>
-            </div>
-          </div>
-          <ol className="lvl-path">
-            {levels.map((level, index) => (
-              <li key={level.id}>
-                <span className="lvl-path-n">{index + 1}</span>
-                <h3>{level.short}</h3>
-                <p>{level.objective}</p>
-                <ul className="lvl-stats">
-                  <Stat value={level.modules.length} label="modules" />
-                  <Stat value={level.topics} label="topics" />
-                  <Stat value={level.lessons} label="lessons" />
-                  <Stat value={level.projects} label="projects" />
-                </ul>
-                <p className="lvl-path-status">
-                  {level.openModules ? <><i aria-hidden="true" /> {level.openModules} of {level.modules.length} modules open</> : "Opens after the level before it"}
-                </p>
-                <Link className="text-link" to={`${course.path}#level-${level.id}`}>See the modules <Icon name="arrow" /></Link>
-              </li>
-            ))}
-          </ol>
-        </div>
-      </section>
-
-      <section className="band" aria-labelledby="build-heading">
-        <div className="container">
-          <div className="band-head">
-            <div>
-              <span className="kicker">What you will build</span>
-              <h2 id="build-heading">{course.totalProjects} {course.totalProjects === 1 ? "project" : "projects, small to demanding"}</h2>
-            </div>
-          </div>
-          <div className="lvl-build">
-            {levels.map((level) =>
-              level.projectLists.map((module) => (
-                <section key={module.id} aria-label={`${level.short} projects`}>
-                  <span className="kicker">{level.short} · {module.name}</span>
-                  <h3>{module.title}</h3>
-                  <ul>
-                    {module.projects.map((project) => <li key={project}>{project}</li>)}
-                  </ul>
-                </section>
-              )),
-            )}
-          </div>
-          {course.capstone?.length ? (
-            <p className="lvl-capstone">
-              <b>Course completion projects.</b> {course.capstone.join(", ")}.
-            </p>
-          ) : null}
-        </div>
-      </section>
-
-      <section className="band band-soft" aria-labelledby="curriculum-heading">
-        <div className="container">
-          <div className="band-head">
-            <div>
-              <span className="kicker">The curriculum</span>
-              <h2 id="curriculum-heading">{course.totalTopics} topics in {course.groups.length - 1} modules</h2>
-            </div>
-          </div>
+          <span className="kicker">The curriculum</span>
+          <h2 id="curriculum-heading">{modules.length} modules, <em>in the right order</em></h2>
           {setup ? (
-            <div className="lvl-setup">
-              <span className="mod-no" aria-hidden="true"><Icon name="play" /></span>
-              <div>
+            <Link className="pc-start" to={lessonPath(setup)}>
+              <span className="pc-start-icon"><Icon name="play" /></span>
+              <span>
                 <strong>Start here: {setup.title}</strong>
-                <span>{setup.topic}. About 15 minutes.</span>
-              </div>
-              <Link className="btn btn-outline" to={lessonPath(setup)}>Open the setup guide <Icon name="arrow" /></Link>
-            </div>
+                <small>About 15 minutes</small>
+              </span>
+              <Icon name="arrow" />
+            </Link>
           ) : null}
-          {levels.map((level) => (
-            <section className="lvl-level" id={`level-${level.id}`} key={level.id} aria-labelledby={`h-${level.id}`}>
+          {levels.map((level, levelIndex) => (
+            <section className="pc-level" id={`level-${level.id}`} key={level.id} aria-labelledby={`h-${level.id}`}>
               <header>
-                <span className="kicker">{level.modules.length} modules · {level.topics} topics</span>
-                <h3 id={`h-${level.id}`}>{level.name}</h3>
-                <p>{level.objective}</p>
-                <h4>After this level you will be able to</h4>
-                <ul className="lvl-outcomes">
-                  {level.completion.map((item) => <li key={item}><Icon name="check" />{item}</li>)}
-                </ul>
+                <span className="pc-level-no" data-tone={levelIndex}>{levelIndex + 1}</span>
+                <div>
+                  <h3 id={`h-${level.id}`}>{level.name}</h3>
+                  <p>{level.objective}</p>
+                </div>
               </header>
-              <ol className="lvl-mods">
+              <ul className="pc-outcomes">
+                {level.completion.map((item) => <li key={item}><Icon name="check" />{item}</li>)}
+              </ul>
+              <ol className="pc-mods">
                 {level.modules.map((module) => (
-                  <ModuleRow key={module.id} course={course} module={module} completed={progress.completed} open={module === firstModule && !continuing} />
+                  <ModuleCard key={module.id} course={course} module={module} completed={progress.completed} tone={toneIndex++ % 6} open={module === firstModule && !continuing} />
                 ))}
               </ol>
             </section>
@@ -360,13 +242,50 @@ export default function LevelCoursePage({ course }) {
         </div>
       </section>
 
-          <section className="band" aria-labelledby="faq-heading">
+      {projectModule ? (
+        <section className="pc-sec" aria-labelledby="build-heading">
+          <div className="container">
+            <span className="kicker">What you will build</span>
+            <h2 id="build-heading">{projectPages.length} projects, <em>small to demanding</em></h2>
+            <ol className="pc-projects">
+              {projectModule.published.filter((page) => page.kind === "project").map((page, index) => (
+                <li key={page.id} data-tone={index % 6}>
+                  <Link to={lessonPath(page)}>
+                    <span className="pc-proj-no">{String(index + 1).padStart(2, "0")}</span>
+                    <strong>{projectName(page.title)}</strong>
+                    <small>Open the project <Icon name="arrow" /></small>
+                  </Link>
+                </li>
+              ))}
+            </ol>
+          </div>
+        </section>
+      ) : null}
+
+      {interviewModule ? (
+        <section className="pc-sec pc-soft" aria-labelledby="interview-heading">
+          <div className="container">
+            <span className="kicker">Interview practice</span>
+            <h2 id="interview-heading">Questions, <em>module by module</em></h2>
+            <p className="pc-sub">One page of questions for each module, from basic to advanced. Every answer is open, so you can read straight down.</p>
+            <ul className="pc-pills">
+              {interviewModule.published.map((page, index) => (
+                <li key={page.id}>
+                  <Link to={lessonPath(page)} data-tone={index % 6}>{projectName(page.title)}</Link>
+                </li>
+              ))}
+            </ul>
+          </div>
+        </section>
+      ) : null}
+
+      <section className="pc-sec" aria-labelledby="faq-heading">
         <div className="container faq">
           <div>
             <span className="kicker">Questions</span>
-            <h2 id="faq-heading">Good to know before you start</h2>
+            <h2 id="faq-heading">Good to know <em>before you start</em></h2>
             <div className="faq-cta">
-              <p>{readyLine}</p>
+              <p>{course.runtimeCopy?.readyNote || "Ready? Module 1 takes about an afternoon."}</p>
               <Link className="btn btn-primary" to={startPath}>
                 {startLabel} <Icon name="arrow" />
               </Link>
