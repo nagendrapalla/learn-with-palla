@@ -138,6 +138,41 @@ function InterviewArt() {
   );
 }
 
+// The 20/80 rhythm as a picture: a ring, a lesson card and a terminal.
+function HowArt() {
+  return (
+    <svg className="pc-how-art" viewBox="0 0 320 200" role="img" aria-hidden="true">
+      <defs>
+        <linearGradient id="how-bg" x1="0" y1="0" x2="1" y2="1">
+          <stop offset="0" stopColor="#8BE3F5" />
+          <stop offset="0.5" stopColor="#4FB6F0" />
+          <stop offset="1" stopColor="#3B82F6" />
+        </linearGradient>
+      </defs>
+      <rect width="320" height="200" rx="22" fill="url(#how-bg)" />
+      <circle cx="292" cy="20" r="50" fill="#FFFFFF" opacity="0.15" />
+      <circle cx="24" cy="196" r="58" fill="#FFFFFF" opacity="0.12" />
+      <circle cx="104" cy="100" r="62" fill="#FFFFFF" />
+      <circle cx="104" cy="100" r="46" fill="none" stroke="#14B8A6" strokeWidth="22" strokeDasharray="58 232" transform="rotate(-90 104 100)" />
+      <circle cx="104" cy="100" r="46" fill="none" stroke="#FFB020" strokeWidth="22" strokeDasharray="231 232" strokeDashoffset="-58" transform="rotate(-90 104 100)" />
+      <text x="104" y="106" textAnchor="middle" fill="#0F2748" fontSize="26" fontWeight="800" fontFamily="sans-serif">80%</text>
+      <text x="104" y="124" textAnchor="middle" fill="#5B6B85" fontSize="10" fontWeight="700" fontFamily="monospace">PRACTICE</text>
+      <rect x="196" y="20" width="108" height="64" rx="14" fill="#FFFFFF" />
+      <rect x="208" y="32" width="26" height="26" rx="8" fill="#14B8A6" />
+      <path d="M215 40 h12 M215 46 h12 M215 52 h7" stroke="#FFFFFF" strokeWidth="2.6" strokeLinecap="round" />
+      <rect x="242" y="34" width="50" height="7" rx="3.5" fill="#BFEFE9" />
+      <rect x="242" y="48" width="34" height="7" rx="3.5" fill="#DDF6F3" />
+      <rect x="208" y="68" width="84" height="6" rx="3" fill="#E4ECF7" />
+      <rect x="196" y="98" width="108" height="82" rx="14" fill="#0F2748" />
+      <circle cx="210" cy="110" r="3.5" fill="#F2557A" /><circle cx="221" cy="110" r="3.5" fill="#FFB020" /><circle cx="232" cy="110" r="3.5" fill="#22A06B" />
+      <rect x="208" y="124" width="46" height="6" rx="3" fill="#C792EA" />
+      <rect x="208" y="137" width="74" height="6" rx="3" fill="#82AAFF" />
+      <rect x="208" y="150" width="56" height="6" rx="3" fill="#F7C46C" />
+      <rect x="208" y="163" width="30" height="6" rx="3" fill="#7EE7C0" />
+    </svg>
+  );
+}
+
 // A module is a card. The lessons open underneath it, so the page stays short.
 function ModuleCard({ course, module, completed, open }) {
   const pages = module.published;
@@ -270,15 +305,16 @@ export default function LevelCoursePage({ course }) {
             <span className="kicker">How you learn</span>
             <h2 id="how-heading">20% reading, <em>80% doing</em></h2>
             <p className="pc-sub">Every lesson follows the same rhythm: a short idea first, then most of the time working on real data.</p>
+            <HowArt />
             <div className="pc-ratio" role="img" aria-label="A lesson is about 20 percent reading and 80 percent practice">
               <span style={{ flex: 2 }}>20% idea</span>
               <span style={{ flex: 8 }}>80% practice</span>
             </div>
           </div>
           <ol className="pc-how">
-            {how.map(([, title, text], index) => (
-              <li key={title} className={index === 0 ? "is-idea" : undefined}>
-                <b>{String(index + 1).padStart(2, "0")}</b>
+            {how.map(([icon, title, text], index) => (
+              <li key={title} data-tone={index + 1}>
+                <span className="pc-how-icon"><Icon name={icon} /></span>
                 <div>
                   <h3>{title}</h3>
                   <p>{text}</p>

@@ -1192,11 +1192,9 @@ a.tile:hover .tile-status:not(.is-done) { color: var(--accent); }
 .pc-how li { display: grid; grid-template-columns: 3rem minmax(0, 1fr); gap: 12px; align-items: baseline; padding: 18px 0; border-top: 1px solid var(--line); border-radius: 0; background: none; }
 .pc-how li:last-child { border-bottom: 1px solid var(--line); }
 .pc-how b { color: #D97706; font: 700 0.95rem var(--font-mono); }
-.pc-how li.is-idea b { color: var(--ink); }
 .pc-how h3 { margin: 0 0 4px; font-size: 1.1rem; }
 .pc-how p { margin: 0; color: var(--muted); font-size: 0.96rem; line-height: 1.55; }
 :root[data-theme="dark"] .pc-how b { color: var(--amber); }
-:root[data-theme="dark"] .pc-how li.is-idea b { color: var(--ink); }
 
 .pc-start { background: none; border: 1px solid var(--line); color: var(--ink); }
 .pc-start small { color: var(--muted); }
@@ -1322,3 +1320,13 @@ a.tile:hover .tile-status:not(.is-done) { color: var(--accent); }
 .pc-iv-list a { min-height: 42px; padding: 6px 4px; }
 .pc-iv-no { font-size: 0.92rem; }
 .pc-iv-text strong { font-size: 0.93rem; }
+
+/* How you learn, in colour: a picture on the left and a coloured icon for each step. */
+.pc-how-art { display: block; width: min(100%, 360px); margin: 4px 0 20px; border-radius: 22px; box-shadow: 0 14px 30px rgba(59, 130, 246, 0.28); }
+.pc-ratio span:first-child { background: #14B8A6; color: #FFFFFF; }
+.pc-how li { grid-template-columns: 52px minmax(0, 1fr); gap: 18px; align-items: center; padding: 18px 0; }
+.pc-how-icon { display: grid; place-items: center; width: 48px; height: 48px; border-radius: 15px; background: var(--tone); color: #FFFFFF; box-shadow: 0 8px 18px color-mix(in srgb, var(--tone) 35%, transparent); }
+.pc-how-icon svg { width: 23px; height: 23px; }
+.pc-how li[data-tone="1"] { --tone: #14B8A6; } .pc-how li[data-tone="2"] { --tone: #7C5CFC; } .pc-how li[data-tone="3"] { --tone: #F2557A; } .pc-how li[data-tone="4"] { --tone: #3B82F6; }
+.pc-how li h3 { font-size: 1.12rem; }
+.pc-how-wrap .pc-ratio { max-width: 360px; }
