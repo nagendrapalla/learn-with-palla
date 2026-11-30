@@ -2,7 +2,7 @@ import { lesson, part, p, sqlTabs, warn, ex } from "./_kit.js";
 
 export default lesson({
   id: "m13-sessionisation",
-  number: 58,
+  number: 42,
   module: 13,
   title: "30-minute web sessionisation",
   subtitle: "Grouping user events into sessions using LAG and a running SUM.",

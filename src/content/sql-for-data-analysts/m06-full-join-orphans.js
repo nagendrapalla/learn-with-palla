@@ -2,7 +2,7 @@ import { lesson, part, p, sqlTabs, warn, ex } from "./_kit.js";
 
 export default lesson({
   id: "m06-full-join-orphans",
-  number: 25,
+  number: 17,
   module: 6,
   title: "FULL JOIN and two-sided orphans",
   subtitle: "Finding unmatched rows in both directions across PostgreSQL, MySQL, and Oracle.",

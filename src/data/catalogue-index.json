@@ -1029,9 +1029,9 @@
       "moduleCount": 3
     },
     "sql-for-data-analysts": {
-      "publishedCount": 74,
+      "publishedCount": 63,
       "totalLessons": 48,
-      "totalProjects": 26,
+      "totalProjects": 15,
       "firstPath": "/sql-for-data-analysts/select-where-and-order-by",
       "levelIds": [
         "beginner",

@@ -2,7 +2,7 @@ import { lesson, part, p, sql, warn, ex } from "./_kit.js";
 
 export default lesson({
   id: "m12-stickiness-wau-mau",
-  number: 56,
+  number: 40,
   module: 12,
   title: "Repeat rate and WAU/MAU stickiness",
   subtitle: "Measuring repeat-purchase rate by channel and weekly-to-monthly active ratio.",

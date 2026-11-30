@@ -2,11 +2,11 @@ import { makeSqlPage, part, ul, sql } from "./_kit.js";
 
 export default makeSqlPage({
   id: "m15-p04",
-  number: 68,
+  number: 62,
   module: 15,
   kind: "project",
-  eyebrow: "Module 15 · Project 20",
-  title: "Project 20: Repeat-purchase rate by acquisition channel",
+  eyebrow: "Module 15 · Project 14",
+  title: "Project 14: Repeat-purchase rate by acquisition channel",
   subtitle: "Compare which channels bring 2+ order customers.",
   minutes: 15,
   introduction: "Growth wants to know which acquisition channel has the highest repeat-purchase rate.",

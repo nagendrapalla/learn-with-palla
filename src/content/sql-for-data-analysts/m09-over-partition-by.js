@@ -2,7 +2,7 @@ import { lesson, part, p, sql, warn, ex } from "./_kit.js";
 
 export default lesson({
   id: "m09-over-partition-by",
-  number: 37,
+  number: 29,
   module: 9,
   title: "OVER (PARTITION BY ...) and share of total",
   subtitle: "Computing group totals alongside individual rows.",

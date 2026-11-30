@@ -2,7 +2,7 @@ import { lesson, part, p, sql, warn, ex } from "./_kit.js";
 
 export default lesson({
   id: "m07-derived-tables",
-  number: 31,
+  number: 23,
   module: 7,
   title: "Derived tables in FROM",
   subtitle: "Two-step aggregations such as orders-per-customer distributions.",

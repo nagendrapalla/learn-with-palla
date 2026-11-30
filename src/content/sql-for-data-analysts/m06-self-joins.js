@@ -2,7 +2,7 @@ import { lesson, part, p, sql, warn, ex } from "./_kit.js";
 
 export default lesson({
   id: "m06-self-joins",
-  number: 26,
+  number: 18,
   module: 6,
   title: "Self-joins for hierarchies",
   subtitle: "Joining a table to itself to pair employees or reps with their managers.",

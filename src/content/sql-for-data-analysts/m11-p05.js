@@ -2,11 +2,11 @@ import { makeSqlPage, part, ul, sql } from "./_kit.js";
 
 export default makeSqlPage({
   id: "m11-p05",
-  number: 49,
+  number: 58,
   module: 11,
   kind: "project",
-  eyebrow: "Module 11 · Project 13",
-  title: "Project 13: Top 3 products per category with tie handling",
+  eyebrow: "Module 11 · Project 10",
+  title: "Project 10: Top 3 products per category with tie handling",
   subtitle: "Rank products within each category using DENSE_RANK.",
   minutes: 15,
   introduction: "Merchandising wants the top 3 revenue-generating products per category, including ties.",
@@ -18,5 +18,5 @@ export default makeSqlPage({
     ]),
   ],
   takeaways: ["DENSE_RANK() includes all ties without skipping ranks."],
-  next: { id: "m11-p06", label: "Project 6: Cumulative daily revenue and 7-day moving average", connection: "Move on to Project 6." },
+  next: { id: "m11-overview", label: "Back to Module 11 overview", connection: "Level 3: Advanced SQL & Tuning is next." },
 });

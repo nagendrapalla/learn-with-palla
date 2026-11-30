@@ -2,11 +2,11 @@ import { makeSqlPage, part, ul, sql } from "./_kit.js";
 
 export default makeSqlPage({
   id: "m15-p02",
-  number: 66,
+  number: 60,
   module: 15,
   kind: "project",
-  eyebrow: "Module 15 · Project 18",
-  title: "Project 18: Channel attribution funnel",
+  eyebrow: "Module 15 · Project 12",
+  title: "Project 12: Channel attribution funnel",
   subtitle: "Sessions, signups, and subscribers by acquisition channel.",
   minutes: 15,
   introduction: "Marketing wants to compare AdPulse conversion efficiency across channels.",

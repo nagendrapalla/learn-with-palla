@@ -2,7 +2,7 @@ import { lesson, part, p, sql, warn, ex } from "./_kit.js";
 
 export default lesson({
   id: "m10-lag-lead-growth",
-  number: 42,
+  number: 34,
   module: 10,
   title: "LAG, LEAD, and period-over-period growth",
   subtitle: "Comparing each row to the previous or next row.",

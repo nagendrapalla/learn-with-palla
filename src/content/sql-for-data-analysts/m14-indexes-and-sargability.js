@@ -2,7 +2,7 @@ import { lesson, part, p, sql, warn, ex } from "./_kit.js";
 
 export default lesson({
   id: "m14-indexes-and-sargability",
-  number: 62,
+  number: 46,
   module: 14,
   title: "Sargability and index-friendly filters",
   subtitle: "Writing WHERE clauses that use existing indexes instead of forcing full table scans.",

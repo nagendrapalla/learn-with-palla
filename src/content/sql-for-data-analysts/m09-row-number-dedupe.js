@@ -2,7 +2,7 @@ import { lesson, part, p, sql, warn, ex } from "./_kit.js";
 
 export default lesson({
   id: "m09-row-number-dedupe",
-  number: 38,
+  number: 30,
   module: 9,
   title: "ROW_NUMBER() and deduplication",
   subtitle: "Picking the latest order per customer and removing duplicate rows.",

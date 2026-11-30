@@ -2,11 +2,11 @@ import { makeSqlPage, part, ul, sql } from "./_kit.js";
 
 export default makeSqlPage({
   id: "m11-p01",
-  number: 45,
+  number: 54,
   module: 11,
   kind: "project",
-  eyebrow: "Module 11 · Project 9",
-  title: "Project 9: Net revenue by category",
+  eyebrow: "Module 11 · Project 6",
+  title: "Project 6: Net revenue by category",
   subtitle: "Compute gross revenue, refunds, and net revenue per category without join fan-out.",
   minutes: 15,
   introduction: "Finance wants net revenue (gross minus refunds) per product category, with zero fan-out.",

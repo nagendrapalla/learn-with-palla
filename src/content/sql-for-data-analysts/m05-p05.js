@@ -2,7 +2,7 @@ import { makeSqlPage, part, ul, sqlTabs } from "./_kit.js";
 
 export default makeSqlPage({
   id: "m05-p05",
-  number: 21,
+  number: 53,
   module: 5,
   kind: "project",
   eyebrow: "Module 5 · Project 5",
@@ -24,5 +24,5 @@ export default makeSqlPage({
     ]),
   ],
   takeaways: ["COUNT(DISTINCT customer_id) differs from COUNT(*) whenever customers place repeat orders."],
-  next: { id: "m05-p06", label: "Project 6: Category and subcategory revenue breakdown", connection: "Move on to Project 6." },
+  next: { id: "m05-overview", label: "Back to Module 5 overview", connection: "Level 2: Intermediate SQL is next." },
 });

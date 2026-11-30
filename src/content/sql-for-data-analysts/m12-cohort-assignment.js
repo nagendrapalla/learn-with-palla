@@ -2,7 +2,7 @@ import { lesson, part, p, sqlTabs, warn, ex } from "./_kit.js";
 
 export default lesson({
   id: "m12-cohort-assignment",
-  number: 54,
+  number: 38,
   module: 12,
   title: "Cohort assignment",
   subtitle: "Assigning each customer to their first-order month.",

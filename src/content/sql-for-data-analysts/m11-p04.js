@@ -2,11 +2,11 @@ import { makeSqlPage, part, ul, sql } from "./_kit.js";
 
 export default makeSqlPage({
   id: "m11-p04",
-  number: 48,
+  number: 57,
   module: 11,
   kind: "project",
-  eyebrow: "Module 11 · Project 12",
-  title: "Project 12: Latest order per customer",
+  eyebrow: "Module 11 · Project 9",
+  title: "Project 9: Latest order per customer",
   subtitle: "Return each customer's most recent order_id, order_date, and order_total.",
   minutes: 15,
   introduction: "CRM wants one row per customer showing their latest order.",

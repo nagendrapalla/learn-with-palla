@@ -4,7 +4,7 @@ export default overview({
   id: "m05-overview",
   module: 5,
   title: "Module 5: Beginner SQL Projects",
-  subtitle: "Eight standalone reporting and data-cleaning projects on the ShopNova dataset.",
+  subtitle: "Five standalone reporting and data-cleaning projects on the ShopNova dataset.",
   minutes: 5,
   introduction: "Put everything from Level 1 together. Each project gives you a real business request, acceptance criteria, and worked solutions across PostgreSQL, MySQL, and Oracle.",
   objectives: [
@@ -16,7 +16,7 @@ export default overview({
     {
       id: "projects",
       short: "Projects",
-      title: "The 8 Beginner Projects",
+      title: "The 5 Beginner Projects",
       blocks: [
         ul([
           "Project 1: Regional customer mailing list",
@@ -24,13 +24,10 @@ export default overview({
           "Project 3: Quarterly shipped-orders audit",
           "Project 4: Clean order-status summary",
           "Project 5: Monthly revenue and order KPIs",
-          "Project 6: Category and subcategory revenue breakdown",
-          "Project 7: Order-size segmentation report",
-          "Project 8: Win-back list of customers with zero orders",
         ]),
       ],
     },
   ],
-  takeaways: ["Complete all 8 projects to finish Level 1: Beginner SQL."],
+  takeaways: ["Complete all 5 projects to finish Level 1: Beginner SQL."],
   next: { id: "m05-p01", label: "Project 1: Regional customer mailing list", connection: "Start with Project 1." },
 });

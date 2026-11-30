@@ -2,11 +2,11 @@ import { makeSqlPage, part, ul, sqlTabs } from "./_kit.js";
 
 export default makeSqlPage({
   id: "m11-p02",
-  number: 46,
+  number: 55,
   module: 11,
   kind: "project",
-  eyebrow: "Module 11 · Project 10",
-  title: "Project 10: Orphaned orders and items reconciliation",
+  eyebrow: "Module 11 · Project 7",
+  title: "Project 7: Orphaned orders and items reconciliation",
   subtitle: "Find orders without items and items without orders in one query.",
   minutes: 15,
   introduction: "Data engineering wants a two-sided orphan audit between orders and order_items.",

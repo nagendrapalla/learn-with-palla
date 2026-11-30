@@ -2,7 +2,7 @@ import { lesson, part, p, sql, warn, ex } from "./_kit.js";
 
 export default lesson({
   id: "m09-rank-dense-rank",
-  number: 39,
+  number: 31,
   module: 9,
   title: "RANK vs DENSE_RANK (Top-N per group)",
   subtitle: "Comparing how ROW_NUMBER, RANK, and DENSE_RANK handle ties.",

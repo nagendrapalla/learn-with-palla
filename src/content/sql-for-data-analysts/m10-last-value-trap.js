@@ -2,7 +2,7 @@ import { lesson, part, p, sql, warn, ex } from "./_kit.js";
 
 export default lesson({
   id: "m10-last-value-trap",
-  number: 44,
+  number: 36,
   module: 10,
   title: "FIRST_VALUE and the LAST_VALUE trap",
   subtitle: "Why LAST_VALUE returns the current row by default and how to fix it.",

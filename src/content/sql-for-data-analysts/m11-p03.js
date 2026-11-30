@@ -2,11 +2,11 @@ import { makeSqlPage, part, ul, sqlTabs } from "./_kit.js";
 
 export default makeSqlPage({
   id: "m11-p03",
-  number: 47,
+  number: 56,
   module: 11,
   kind: "project",
-  eyebrow: "Module 11 · Project 11",
-  title: "Project 11: Org-chart depth with loop protection",
+  eyebrow: "Module 11 · Project 8",
+  title: "Project 8: Org-chart depth with loop protection",
   subtitle: "Compute each employee's depth below the CEO without infinite loops.",
   minutes: 15,
   introduction: "PeopleOps wants the reporting depth of every employee, with a depth guard against management cycles.",

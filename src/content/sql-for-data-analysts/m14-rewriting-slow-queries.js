@@ -2,7 +2,7 @@ import { lesson, part, p, sql, warn, ex } from "./_kit.js";
 
 export default lesson({
   id: "m14-rewriting-slow-queries",
-  number: 64,
+  number: 48,
   module: 14,
   title: "Rewriting slow correlated subqueries",
   subtitle: "Replacing repeated table scans with single-pass window functions.",

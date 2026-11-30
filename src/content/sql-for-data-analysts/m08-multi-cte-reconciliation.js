@@ -2,7 +2,7 @@ import { lesson, part, p, sql, warn, ex } from "./_kit.js";
 
 export default lesson({
   id: "m08-multi-cte-reconciliation",
-  number: 34,
+  number: 26,
   module: 8,
   title: "Chaining CTEs for LTV and net revenue",
   subtitle: "Building multi-step pipelines with comma-separated CTEs.",
