@@ -85,6 +85,6 @@ if __name__ == "__main__":
   },
   extend: ["Run it from the command line on any folder: read the folder name from sys.argv.", "Move files into a dated folder, such as 2024-05, based on when they were last changed.", "Detect duplicates by comparing file sizes first and then contents, and report them without deleting."],
   takeaways: ["Separate planning, which changes nothing, from acting, which does.", "Show the plan, and ask before moving anything.", "Never overwrite or delete: skip, and say so.", "Compare suffixes in lower case, and put everything unknown in one category."],
-  next: { id: "m10-quiz-app", connection: "The last project is a program for other people to use: a quiz that asks questions, marks the answers and gives a score." },
+  next: { id: "m10-clean-sales-csv", connection: "Next come four projects with the kind of data analysts meet every week: a messy sales export, a survey, a log file and two lists that should match." },
   references: [{ title: "pathlib: object-oriented filesystem paths", author: "Python Software Foundation", url: "https://docs.python.org/3/library/pathlib.html", note: "iterdir, rename, suffix and mkdir." }],
 });
