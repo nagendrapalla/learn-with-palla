@@ -95,21 +95,45 @@ function PythonArt() {
   );
 }
 
-// Two speech bubbles: a question and its answer.
+// A colourful scene of questions and answers: four speech bubbles, a lightbulb and a tick.
 function InterviewArt() {
   return (
-    <svg className="pc-qa-art" viewBox="0 0 300 190" role="img" aria-hidden="true">
-      <rect x="14" y="14" width="196" height="76" rx="20" fill="#0F2748" />
-      <path d="M44 90 l-8 22 l28 -22 z" fill="#0F2748" />
-      <text x="34" y="44" fill="#F8A108" fontSize="22" fontWeight="800" fontFamily="monospace">Q</text>
-      <rect x="64" y="34" width="124" height="9" rx="4.5" fill="#8FB0E3" />
-      <rect x="64" y="52" width="92" height="9" rx="4.5" fill="#5F82BA" />
-      <rect x="90" y="104" width="196" height="76" rx="20" fill="#F8A108" />
-      <path d="M262 180 l8 18 l-26 -18 z" fill="#F8A108" />
-      <text x="110" y="136" fill="#0F2748" fontSize="22" fontWeight="800" fontFamily="monospace">A</text>
-      <rect x="140" y="126" width="124" height="9" rx="4.5" fill="#FFF1D2" />
-      <rect x="140" y="144" width="96" height="9" rx="4.5" fill="#FFE0A0" />
-      <rect x="140" y="160" width="60" height="9" rx="4.5" fill="#FFD072" />
+    <svg className="pc-qa-art" viewBox="0 0 320 200" role="img" aria-hidden="true">
+      <defs>
+        <linearGradient id="iv-bg" x1="0" y1="0" x2="1" y2="1">
+          <stop offset="0" stopColor="#C3B5FF" />
+          <stop offset="0.55" stopColor="#8F7BFF" />
+          <stop offset="1" stopColor="#F2557A" />
+        </linearGradient>
+      </defs>
+      <rect width="320" height="200" rx="22" fill="url(#iv-bg)" />
+      <circle cx="288" cy="22" r="50" fill="#FFFFFF" opacity="0.14" />
+      <circle cx="26" cy="190" r="56" fill="#FFFFFF" opacity="0.12" />
+      <rect x="22" y="24" width="150" height="58" rx="16" fill="#FFFFFF" />
+      <path d="M46 82 l-6 18 l22 -18 z" fill="#FFFFFF" />
+      <circle cx="46" cy="53" r="14" fill="#7C5CFC" />
+      <text x="46" y="60" textAnchor="middle" fill="#FFFFFF" fontSize="19" fontWeight="800" fontFamily="sans-serif">?</text>
+      <rect x="70" y="42" width="84" height="8" rx="4" fill="#CFC5FF" />
+      <rect x="70" y="58" width="56" height="8" rx="4" fill="#E5DFFF" />
+      <rect x="132" y="96" width="166" height="58" rx="16" fill="#FFC857" />
+      <path d="M274 154 l6 18 l-22 -18 z" fill="#FFC857" />
+      <circle cx="274" cy="125" r="14" fill="#14B8A6" />
+      <path d="M267 125 l5 5 l9 -10" stroke="#FFFFFF" strokeWidth="3.5" fill="none" strokeLinecap="round" strokeLinejoin="round" />
+      <rect x="148" y="114" width="96" height="8" rx="4" fill="#FFFFFF" opacity="0.9" />
+      <rect x="148" y="130" width="64" height="8" rx="4" fill="#FFFFFF" opacity="0.65" />
+      <rect x="196" y="22" width="102" height="48" rx="14" fill="#2DD4BF" />
+      <path d="M276 70 l6 14 l-20 -14 z" fill="#2DD4BF" />
+      <rect x="210" y="38" width="62" height="7" rx="3.5" fill="#FFFFFF" opacity="0.95" />
+      <rect x="210" y="52" width="40" height="7" rx="3.5" fill="#FFFFFF" opacity="0.7" />
+      <rect x="24" y="116" width="86" height="44" rx="14" fill="#1E2A5E" />
+      <path d="M44 160 l-6 14 l20 -14 z" fill="#1E2A5E" />
+      <rect x="38" y="130" width="58" height="7" rx="3.5" fill="#FF8FB1" />
+      <rect x="38" y="143" width="38" height="7" rx="3.5" fill="#7C8CFF" />
+      <g transform="translate(168 168)">
+        <circle r="17" fill="#FFF3C4" />
+        <path d="M-6 4 a8 8 0 1 1 12 0 c-2 2 -2 4 -2 6 h-8 c0 -2 0 -4 -2 -6 z" fill="#FFB020" />
+        <rect x="-4" y="12" width="8" height="3" rx="1.5" fill="#B45309" />
+      </g>
     </svg>
   );
 }

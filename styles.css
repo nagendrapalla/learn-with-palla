@@ -1291,7 +1291,7 @@ a.tile:hover .tile-status:not(.is-done) { color: var(--accent); }
 /* ---------- Interview practice ---------- */
 .pc-iv { display: grid; grid-template-columns: minmax(0, 0.8fr) minmax(0, 1.2fr); gap: clamp(28px, 5vw, 72px); align-items: start; }
 .pc-iv-intro > p { max-width: 44ch; margin: 0 0 18px; color: var(--muted); font-size: 1.04rem; line-height: 1.55; }
-.pc-qa-art { display: block; width: min(100%, 320px); margin: 4px 0 18px; }
+.pc-qa-art { display: block; width: min(100%, 360px); margin: 4px 0 20px; border-radius: 22px; box-shadow: 0 14px 30px rgba(124, 92, 252, 0.28); }
 .pc-iv-facts { display: flex; flex-wrap: wrap; gap: 8px 26px; margin: 0 0 22px; padding: 0; list-style: none; color: var(--muted); font-size: 0.9rem; }
 .pc-iv-facts b { margin-right: 4px; color: var(--ink); font: 800 1.5rem var(--font-display); letter-spacing: -0.03em; }
 .pc-iv-list { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; margin: 0; padding: 0; list-style: none; }
