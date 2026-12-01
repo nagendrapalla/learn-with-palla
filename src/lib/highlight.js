@@ -2,7 +2,7 @@
 // ({ type, text }) and the page wraps each one in a <span class="tok-...">. It only has to be good enough
 // to make short teaching snippets easy to read, not to parse every corner of a language.
 //
-// Languages: python, repl, java, jshell, bash (shell commands and prompts), text (shown as it is).
+// Languages: python, repl, java, jshell, javascript, sql, bash (shell commands and prompts), text (shown as it is).
 // Everything the user sees is still the original text, joined back together exactly.
 
 const PYTHON_KEYWORDS = new Set([
@@ -306,12 +306,92 @@ function jsTokens(code) {
   return tokens;
 }
 
+const SQL_KEYWORDS = new Set([
+  "SELECT", "FROM", "WHERE", "AND", "OR", "NOT", "IN", "IS", "NULL", "AS", "ON", "USING",
+  "JOIN", "INNER", "LEFT", "RIGHT", "FULL", "OUTER", "CROSS", "NATURAL", "GROUP", "BY",
+  "HAVING", "ORDER", "ASC", "DESC", "NULLS", "FIRST", "LAST", "LIMIT", "OFFSET", "FETCH",
+  "NEXT", "ROW", "ROWS", "ONLY", "TIES", "WITH", "RECURSIVE", "DISTINCT", "ALL", "ANY",
+  "SOME", "EXISTS", "BETWEEN", "LIKE", "ILIKE", "SIMILAR", "TO", "ESCAPE", "CASE", "WHEN",
+  "THEN", "ELSE", "END", "FILTER", "OVER", "PARTITION", "RANGE", "GROUPS", "UNBOUNDED",
+  "PRECEDING", "FOLLOWING", "CURRENT", "EXCLUDE", "UNION", "INTERSECT", "EXCEPT", "MINUS",
+  "VALUES", "INTO", "CREATE", "TABLE", "VIEW", "INDEX", "UNIQUE", "PRIMARY", "KEY",
+  "FOREIGN", "REFERENCES", "CONSTRAINT", "CHECK", "DEFAULT", "INSERT", "UPDATE", "SET",
+  "DELETE", "DROP", "ALTER", "TRUNCATE", "BEGIN", "COMMIT", "ROLLBACK", "EXPLAIN",
+  "ANALYZE", "PLAN", "FOR", "CAST", "TRUE", "FALSE", "ROLLUP", "CUBE", "GROUPING", "SETS",
+  "RETURNING", "CYCLE", "SEARCH", "BREADTH", "DEPTH", "CONNECT", "PRIOR", "START", "LEVEL",
+  "WITHIN", "IF", "REPLACE", "TEMPORARY", "TEMP", "GENERATED", "ALWAYS", "IDENTITY",
+  "CASCADE", "MATERIALIZED", "CONCURRENTLY",
+]);
+
+const SQL_BUILTINS = new Set([
+  "COUNT", "SUM", "AVG", "MIN", "MAX", "ROW_NUMBER", "RANK", "DENSE_RANK", "NTILE",
+  "LAG", "LEAD", "FIRST_VALUE", "LAST_VALUE", "NTH_VALUE", "PERCENT_RANK", "CUME_DIST",
+  "STRING_AGG", "GROUP_CONCAT", "LISTAGG", "ARRAY_AGG", "COALESCE", "NULLIF", "NVL",
+  "GREATEST", "LEAST", "LOWER", "UPPER", "INITCAP", "TRIM", "LTRIM", "RTRIM",
+  "SUBSTRING", "SUBSTR", "SPLIT_PART", "SUBSTRING_INDEX", "INSTR", "POSITION", "LENGTH",
+  "CHAR_LENGTH", "REPLACE", "CONCAT", "CONCAT_WS", "REGEXP_REPLACE", "REGEXP_SUBSTR",
+  "ROUND", "FLOOR", "CEIL", "CEILING", "ABS", "MOD", "POWER", "SQRT", "EXTRACT",
+  "DATE_TRUNC", "DATE_FORMAT", "STR_TO_DATE", "DATEDIFF", "DATE_ADD", "DATE_SUB",
+  "TIMESTAMPDIFF", "TRUNC", "TO_DATE", "TO_CHAR", "TO_NUMBER", "MONTHS_BETWEEN",
+  "ADD_MONTHS", "GENERATE_SERIES", "NOW", "CURRENT_DATE", "CURRENT_TIMESTAMP",
+  "SYSDATE", "SYSTIMESTAMP", "INTERVAL", "DATE", "TIMESTAMP", "INT", "INTEGER",
+  "BIGINT", "SMALLINT", "NUMERIC", "DECIMAL", "NUMBER", "FLOAT", "DOUBLE", "REAL",
+  "BOOLEAN", "BOOL", "VARCHAR", "VARCHAR2", "CHAR", "TEXT", "NVARCHAR", "DUAL",
+  "DBMS_XPLAN", "DISPLAY",
+]);
+
+const SQL_RULES = [
+  ["comment", /--[^\n]*/y],
+  ["comment", /\/\*[\s\S]*?(?:\*\/|$)/y],
+  ["string", /'(?:''|[^'])*(?:'|$)/y],
+  ["string", /"(?:""|[^"])*(?:"|$)/y],
+  ["number", /(?:\d[\d_]*\.?[\d_]*|\.\d[\d_]*)(?:[eE][+-]?\d+)?/y],
+  ["word", /[A-Za-z_][\w$]*/y],
+  ["op", /[-+*/%=<>!&|^~:.,;()[\]{}]+/y],
+  ["space", /\s+/y],
+];
+
+function sqlTokens(code) {
+  const tokens = [];
+  let i = 0;
+  while (i < code.length) {
+    let matched = false;
+    for (const [type, rule] of SQL_RULES) {
+      rule.lastIndex = i;
+      const m = rule.exec(code);
+      if (!m) continue;
+      let kind = type;
+      const text = m[0];
+      if (type === "word") {
+        const upper = text.toUpperCase();
+        const next = code[i + text.length];
+        // Prefer function/builtin when the word is followed by '(' (e.g. REPLACE(), COUNT()).
+        if (next === "(" && (SQL_BUILTINS.has(upper) || SQL_KEYWORDS.has(upper))) kind = SQL_BUILTINS.has(upper) ? "builtin" : "function";
+        else if (SQL_KEYWORDS.has(upper)) kind = "keyword";
+        else if (SQL_BUILTINS.has(upper)) kind = "builtin";
+        else if (next === "(") kind = "function";
+        else kind = "plain";
+      }
+      tokens.push({ type: kind, text });
+      i += text.length;
+      matched = true;
+      break;
+    }
+    if (!matched) {
+      tokens.push({ type: "plain", text: code[i] });
+      i += 1;
+    }
+  }
+  return tokens;
+}
+
 export function highlight(code, language = "python") {
   if (language === "python") return pythonTokens(code);
   if (language === "repl") return replTokens(code);
   if (language === "java") return javaTokens(code);
   if (language === "jshell") return jshellTokens(code);
   if (language === "javascript" || language === "js") return jsTokens(code);
+  if (language === "sql") return sqlTokens(code);
   if (language === "bash" || language === "shell" || language === "powershell" || language === "cmd") return bashTokens(code);
   return [{ type: "plain", text: code }];
 }

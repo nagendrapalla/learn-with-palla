@@ -1,59 +1,195 @@
-import { lesson, part, p, sql, sqlTabs, warn, ex } from "./_kit.js";
+import { lesson, part, p, sql, sqlTabs, table, under, warn, h3, ex } from "./_kit.js";
 
 export default lesson({
   id: "m06-calendar-series-fanout",
   number: 20,
-  module: 6,
+  module: 5,
   title: "Calendar series and fixing join fan-out",
-  subtitle: "Showing days with zero orders and pre-aggregating before joining.",
+  subtitle: "Filling zero-order dates with series generators and reconciling net revenue cleanly via pre-aggregation.",
   minutes: 15,
-  introduction: "Two classic intermediate problems: (1) GROUP BY skips days with zero orders, so you need a calendar series; (2) joining order_items to returns multiplies rows unless you aggregate each side first.",
+  introduction:
+    "Executives hate broken line charts missing zero-sale weekends—and finance rejects gross-minus-refund queries whose totals spike because items multiplied against returns. Solving both cleanly is a hallmark intermediate SQL skill.",
   objectives: [
-    "Generate a daily calendar series in PostgreSQL, MySQL, and Oracle",
-    "Pre-aggregate 1-to-many tables in CTEs/subqueries before joining",
+    "Generate contiguous date spines across PostgreSQL, MySQL, Oracle, and recursive CTEs",
+    "Attach sparse order counts onto a calendar spine without converting 0-order days into 1",
+    "Pre-aggregate order_items and returns to 1-row-per-order grain BEFORE joining them to compute net revenue",
   ],
   parts: [
-    part("calendar", "Calendar series", "1. Days with zero orders", [
-      p("Generate every date in a range and LEFT JOIN orders:"),
+    part("calendar-spine", "Gapless date spines", "1. Generating calendar series across dialects", [
+      p(
+        "Group-by directly on orders skips dates with zero transactions (notice ShopNova has orders on Jan 4, 10, 11, 12, 15, etc., leaving blank calendar days). Generate a continuous date spine first, then LEFT JOIN orders onto it:",
+      ),
+      table(
+        ["Date series generator (Jan 10–13)"],
+        ["PostgreSQL", "generate_series(DATE '2025-01-10', DATE '2025-01-13', INTERVAL '1 day')::date"],
+        ["MySQL 8.0+", "Recursive CTE (WITH RECURSIVE cal AS (...))"],
+        ["Oracle 19c/23ai", "SELECT DATE '2025-01-10' + LEVEL - 1 FROM dual CONNECT BY LEVEL <= 4"],
+      ),
       sqlTabs(
-        { type: "code", lang: "sql", code: "WITH cal AS (\n  SELECT generate_series(DATE '2025-01-01', DATE '2025-01-31', INTERVAL '1 day')::date AS day\n)\nSELECT c.day, COUNT(o.order_id) AS orders\nFROM cal c\nLEFT JOIN orders o ON o.order_date = c.day\nGROUP BY c.day\nORDER BY c.day;" },
-        { type: "code", lang: "sql", code: "WITH RECURSIVE cal AS (\n  SELECT DATE('2025-01-01') AS day\n  UNION ALL\n  SELECT DATE_ADD(day, INTERVAL 1 DAY) FROM cal WHERE day < '2025-01-31'\n)\nSELECT c.day, COUNT(o.order_id) AS orders\nFROM cal c\nLEFT JOIN orders o ON o.order_date = c.day\nGROUP BY c.day\nORDER BY c.day;" },
-        { type: "code", lang: "sql", code: "WITH cal AS (\n  SELECT DATE '2025-01-01' + LEVEL - 1 AS day\n  FROM dual\n  CONNECT BY LEVEL <= 31\n)\nSELECT c.day, COUNT(o.order_id) AS orders\nFROM cal c\nLEFT JOIN orders o ON o.order_date = c.day\nGROUP BY c.day\nORDER BY c.day;" },
-      ),
-    ]),
-    part("preagg", "Fix fan-out", "2. Aggregate before joining", [
-      p("When joining order_items and returns, aggregate each to order_id first so both sides are 1-row-per-order:"),
-      sql(
-`WITH items AS (
-  SELECT order_id, SUM(line_total) AS gross
-  FROM order_items
-  GROUP BY order_id
-),
-ret AS (
-  SELECT order_id, SUM(refund_amount) AS refunds
-  FROM returns
-  GROUP BY order_id
+        sql(
+          `WITH cal AS (
+  SELECT generate_series(DATE '2025-01-10', DATE '2025-01-13', INTERVAL '1 day')::date AS day
 )
-SELECT i.order_id,
-       i.gross,
-       COALESCE(r.refunds, 0) AS refunds,
-       i.gross - COALESCE(r.refunds, 0) AS net
-FROM items i
-LEFT JOIN ret r ON r.order_id = i.order_id;`,
+SELECT cal.day, COUNT(o.order_id) AS orders, COALESCE(SUM(o.order_total), 0) AS revenue
+FROM cal
+LEFT JOIN orders o ON o.order_date = cal.day
+GROUP BY cal.day
+ORDER BY cal.day;`,
+          {
+            output: `day        | orders | revenue
+-----------+--------+--------
+2025-01-10 |      1 |     149
+2025-01-11 |      1 |      75
+2025-01-12 |      1 |     220
+2025-01-13 |      0 |       0`,
+          },
+        ),
+        sql(
+          `WITH RECURSIVE cal AS (
+  SELECT DATE('2025-01-10') AS day
+  UNION ALL
+  SELECT DATE_ADD(day, INTERVAL 1 DAY)
+  FROM cal
+  WHERE day < DATE('2025-01-13')
+)
+SELECT cal.day, COUNT(o.order_id) AS orders, COALESCE(SUM(o.order_total), 0) AS revenue
+FROM cal
+LEFT JOIN orders o ON o.order_date = cal.day
+GROUP BY cal.day
+ORDER BY cal.day;`,
+        ),
+        sql(
+          `WITH cal AS (
+  SELECT DATE '2025-01-10' + LEVEL - 1 AS day
+  FROM dual
+  CONNECT BY LEVEL <= 4
+)
+SELECT cal.day, COUNT(o.order_id) AS orders, COALESCE(SUM(o.order_total), 0) AS revenue
+FROM cal
+LEFT JOIN orders o ON o.order_date = cal.day
+GROUP BY cal.day
+ORDER BY cal.day;`,
+        ),
       ),
+      under("Fixing M:N fan-out between order_items and returns", [
+        p(
+          "Order 5014 has 3 items AND 1 return (249). If you join order_items and returns directly on order_id, order 5014 repeats return 802 THREE TIMES (reporting 747 in refunds instead of 249!). Aggregating items by order_id in one CTE and returns by order_id in a second CTE ensures a 1-to-1 join at exact order grain.",
+        ),
+      ]),
     ]),
   ],
   mistakes: [
-    warn("Joining raw order_items to raw returns", "If an order has 3 items and 2 returns, joining them directly produces 6 rows and doubles/triples both gross and refunds."),
+    h3("Common mistakes at this stage"),
+    warn(
+      "Joining two child tables (order_items + returns) before aggregating",
+      "If an order has 3 items and 2 returns, joining raw tables produces 3 x 2 = 6 rows—multiplying BOTH item sales AND refunds!",
+    ),
+    warn(
+      "Putting COUNT(*) on the calendar LEFT JOIN",
+      "January 13 (zero orders) produces 1 NULL-padded row, so COUNT(*) returns 1 instead of 0. Count COUNT(o.order_id)!",
+    ),
   ],
   exercises: [
-    ex("m06-l4-ex1", "predict", "Pre-aggregation grain", "After grouping both order_items and returns by order_id, what is the grain of each CTE?", "GROUP BY order_id", "One row per order_id.", ["1-to-1 join on order_id cannot fan out."], "GROUP BY order_id", "Matching grains prevent multiplication."),
-    ex("m06-l4-ex2", "fix", "Fix COUNT(*) on calendar", "Fix this calendar query so zero-order days show 0 instead of 1.", "SELECT c.day, COUNT(*) AS orders FROM cal c LEFT JOIN orders o ON o.order_date = c.day GROUP BY c.day;", "COUNT(o.order_id)", ["Use COUNT(o.order_id)."], "SELECT c.day, COUNT(o.order_id) AS orders FROM cal c LEFT JOIN orders o ON o.order_date = c.day GROUP BY c.day;", "COUNT(o.order_id) ignores NULLs."),
-    ex("m06-l4-ex3", "complete", "Coalesce refunds", "Replace NULL refunds with 0.", "SELECT i.gross - ___(r.refunds, 0) AS net", "COALESCE", ["Use COALESCE(r.refunds, 0)."], "SELECT i.gross - COALESCE(r.refunds, 0) AS net", "Orders with no returns have NULL refunds."),
-    ex("m06-l4-ex4", "build", "PostgreSQL 7-day series", "Generate 7 days starting 2025-01-01 in PostgreSQL.", "SELECT generate_series(___)::date AS day;", "DATE '2025-01-01', DATE '2025-01-07', INTERVAL '1 day'", ["Pass start, end, and interval '1 day'."], "SELECT generate_series(DATE '2025-01-01', DATE '2025-01-07', INTERVAL '1 day')::date AS day;", "Generates 7 consecutive dates."),
-    ex("m06-l4-ex5", "build", "Oracle 7-day series", "Generate 7 days starting 2025-01-01 in Oracle.", "SELECT DATE '2025-01-01' + LEVEL - 1 AS day FROM dual ___;", "CONNECT BY LEVEL <= 7", ["Use CONNECT BY LEVEL <= 7."], "SELECT DATE '2025-01-01' + LEVEL - 1 AS day FROM dual CONNECT BY LEVEL <= 7;", "Generates 7 consecutive dates in Oracle."),
-    ex("m06-l4-ex6", "challenge", "Net revenue total", "Sum net revenue across all orders using the pre-aggregated CTEs.", "SELECT SUM(i.gross - COALESCE(r.refunds, 0)) AS net_revenue FROM items i LEFT JOIN ret r ON r.order_id = i.order_id;", "net_revenue", ["Sum i.gross - COALESCE(r.refunds, 0)."], "SELECT SUM(i.gross - COALESCE(r.refunds, 0)) AS net_revenue FROM items i LEFT JOIN ret r ON r.order_id = i.order_id;", "Exact net revenue with zero fan-out."),
+    ex(
+      "m06-l4-ex1",
+      "predict",
+      "Pre-aggregation grain before joining",
+      "Suppose an order has 3 rows in order_items and 1 row in returns (249). Compare joining order_items + returns raw vs aggregating items and returns by order_id first on order 5014!",
+      "WITH items_by_ord AS (SELECT order_id, SUM(line_total) AS gross FROM order_items GROUP BY order_id),\n     ret_by_ord AS (SELECT order_id, SUM(refund_amount) AS refunds FROM returns GROUP BY order_id)\nSELECT i.order_id, i.gross, COALESCE(r.refunds, 0) AS refunds, i.gross - COALESCE(r.refunds, 0) AS net\nFROM items_by_ord i\nLEFT JOIN ret_by_ord r ON r.order_id = i.order_id\nWHERE i.order_id = 5014;",
+      `order_id | gross | refunds | net
+---------+-------+---------+----
+    5014 |   799 |     249 | 550`,
+      ["At order grain, order 5014 appears exactly once with gross = 799 and refunds = 249."],
+      "WITH items_by_ord AS (SELECT order_id, SUM(line_total) AS gross FROM order_items GROUP BY order_id),\n     ret_by_ord AS (SELECT order_id, SUM(refund_amount) AS refunds FROM returns GROUP BY order_id)\nSELECT i.order_id, i.gross, COALESCE(r.refunds, 0) AS refunds, i.gross - COALESCE(r.refunds, 0) AS net\nFROM items_by_ord i\nLEFT JOIN ret_by_ord r ON r.order_id = i.order_id\nWHERE i.order_id = 5014;",
+      "Pre-aggregating both children to 1 row per order_id yields exact gross 799 - refund 249 = net 550 (raw join would subtract 3 * 249!).",
+    ),
+    ex(
+      "m06-l4-ex2",
+      "fix",
+      "Fix COUNT(*) on calendar spine",
+      "Fix this calendar spine query over daily_summary-style Jan 10–13 so Jan 13 displays 0 orders instead of 1.",
+      "WITH cal AS (\n  SELECT '2025-01-10' AS day UNION ALL SELECT '2025-01-11'\n  UNION ALL SELECT '2025-01-12' UNION ALL SELECT '2025-01-13'\n)\nSELECT cal.day, COUNT(*) AS orders\nFROM cal\nLEFT JOIN orders o ON o.order_date = cal.day\nGROUP BY cal.day\nORDER BY cal.day;",
+      `day        | orders
+-----------+-------
+2025-01-10 |      1
+2025-01-11 |      1
+2025-01-12 |      1
+2025-01-13 |      0`,
+      ["Change COUNT(*) to COUNT(o.order_id)."],
+      "WITH cal AS (\n  SELECT '2025-01-10' AS day UNION ALL SELECT '2025-01-11'\n  UNION ALL SELECT '2025-01-12' UNION ALL SELECT '2025-01-13'\n)\nSELECT cal.day, COUNT(o.order_id) AS orders\nFROM cal\nLEFT JOIN orders o ON o.order_date = cal.day\nGROUP BY cal.day\nORDER BY cal.day;",
+      "COUNT(o.order_id) ignores the NULL placeholder on 2025-01-13 and shows 0 cleanly.",
+    ),
+    ex(
+      "m06-l4-ex3",
+      "complete",
+      "Safe net revenue subtraction",
+      "Complete the query subtracting refunds from item gross per order, turning missing returns (NULL) into 0.",
+      "WITH items_by_ord AS (SELECT order_id, SUM(line_total) AS gross FROM order_items GROUP BY order_id),\n     ret_by_ord AS (SELECT order_id, SUM(refund_amount) AS refunds FROM returns GROUP BY order_id)\nSELECT i.order_id,\n       i.gross - ___(r.refunds, 0) AS net\nFROM items_by_ord i\nLEFT JOIN ret_by_ord r ON r.order_id = i.order_id\nWHERE i.order_id IN (5008, 5009, 5014)\nORDER BY i.order_id;",
+      `order_id | net
+---------+----
+    5008 | 648
+    5009 |   0
+    5014 | 550`,
+      ["In SQL, 648 - NULL would yield NULL! Wrap r.refunds in COALESCE(r.refunds, 0)."],
+      "WITH items_by_ord AS (SELECT order_id, SUM(line_total) AS gross FROM order_items GROUP BY order_id),\n     ret_by_ord AS (SELECT order_id, SUM(refund_amount) AS refunds FROM returns GROUP BY order_id)\nSELECT i.order_id,\n       i.gross - COALESCE(r.refunds, 0) AS net\nFROM items_by_ord i\nLEFT JOIN ret_by_ord r ON r.order_id = i.order_id\nWHERE i.order_id IN (5008, 5009, 5014)\nORDER BY i.order_id;",
+      "COALESCE prevents non-returned orders like 5008 from collapsing to NULL when subtracting refunds.",
+    ),
+    ex(
+      "m06-l4-ex4",
+      "build",
+      "PostgreSQL 7-day spine",
+      "Generate a 7-day calendar series from 2025-01-01 through 2025-01-07 in PostgreSQL.",
+      "SELECT generate_series(___)::date AS day;",
+      "7 rows: 2025-01-01 through 2025-01-07.",
+      ["Pass start date, end date, and INTERVAL '1 day' to generate_series(...)."],
+      "SELECT generate_series(DATE '2025-01-01', DATE '2025-01-07', INTERVAL '1 day')::date AS day;",
+      "PostgreSQL's generate_series handles continuous date, timestamp, and integer ranges effortlessly.",
+    ),
+    ex(
+      "m06-l4-ex5",
+      "build",
+      "Oracle 7-day spine",
+      "Write the Oracle equivalent generating 7 dates starting at 2025-01-01 using dual and CONNECT BY.",
+      "SELECT DATE '2025-01-01' + LEVEL - 1 AS day\nFROM dual\n___;",
+      "7 rows: 2025-01-01 through 2025-01-07.",
+      ["Use CONNECT BY LEVEL <= 7."],
+      "SELECT DATE '2025-01-01' + LEVEL - 1 AS day\nFROM dual\nCONNECT BY LEVEL <= 7;",
+      "LEVEL starts at 1 in Oracle hierarchical queries, so DATE + LEVEL - 1 emits days 0..6.",
+    ),
+    ex(
+      "m06-l4-ex6",
+      "challenge",
+      "Fan-out-free total net revenue",
+      "Combine pre-aggregated order_items and returns CTEs to compute total net_revenue across all valid ShopNova orders (where order exists in orders).",
+      "WITH items_by_ord AS (SELECT order_id, SUM(line_total) AS gross FROM order_items GROUP BY order_id),\n     ret_by_ord AS (SELECT order_id, SUM(refund_amount) AS refunds FROM returns GROUP BY order_id)\nSELECT SUM(___) AS net_revenue\nFROM orders o\nLEFT JOIN items_by_ord i ON i.order_id = o.order_id\nLEFT JOIN ret_by_ord r ON r.order_id = o.order_id;",
+      `net_revenue
+-----------
+       5644`,
+      ["Use COALESCE(i.gross, 0) - COALESCE(r.refunds, 0) inside SUM(...)."],
+      "WITH items_by_ord AS (SELECT order_id, SUM(line_total) AS gross FROM order_items GROUP BY order_id),\n     ret_by_ord AS (SELECT order_id, SUM(refund_amount) AS refunds FROM returns GROUP BY order_id)\nSELECT SUM(COALESCE(i.gross, 0) - COALESCE(r.refunds, 0)) AS net_revenue\nFROM orders o\nLEFT JOIN items_by_ord i ON i.order_id = o.order_id\nLEFT JOIN ret_by_ord r ON r.order_id = o.order_id;",
+      "6,291 valid item revenue - 647 refunds = 5,644 exact net revenue with zero join multiplication!",
+    ),
   ],
-  takeaways: ["Aggregate 1-to-many tables to a common grain before joining."],
-  next: { id: "m06-review", label: "Module 6 review", connection: "Recap Module 6 and take the 15-question quiz." },
+  takeaways: [
+    "Pre-aggregate independent child tables to the shared parent key before joining them.",
+    "Always generate a calendar spine with COUNT(o.order_id) so zero-activity days appear accurately.",
+  ],
+  references: [
+    {
+      title: "PostgreSQL Set Returning Functions (generate_series)",
+      author: "PostgreSQL Global Development Group",
+      url: "https://www.postgresql.org/docs/16/functions-srf.html",
+      note: "Generating timestamp and date series in SQL.",
+    },
+    {
+      title: "MySQL 8.0 Recursive CTEs for Series Generation",
+      author: "Oracle Corporation",
+      url: "https://dev.mysql.com/doc/refman/8.0/en/with.html#common-table-expressions-recursive",
+      note: "Building continuous date spines in MySQL.",
+    },
+  ],
+  next: {
+    id: "m06-review",
+    connection: "Review Module 5 with an orphan reconciliation mini project, real-world case study, and 15-question quiz.",
+  },
 });

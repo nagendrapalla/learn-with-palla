@@ -1,47 +1,168 @@
-import { lesson, part, p, sql, warn, ex } from "./_kit.js";
+import { lesson, part, p, sql, table, under, warn, h3, ex } from "./_kit.js";
 
 export default lesson({
   id: "m04-join-fanout-intro",
   number: 16,
   module: 4,
   title: "Spotting join multiplication early",
-  subtitle: "Why joining a 1-to-many table inflates sums and how to verify grain.",
+  subtitle: "Why joining 1-to-many tables inflates parent columns, and how to reconcile grain.",
   minutes: 15,
-  introduction: "The #1 SQL bug in analytics is join fan-out: joining orders (1 row per order) to order_items (many rows per order) and then summing o.order_total. Every multi-item order gets counted multiple times!",
+  introduction:
+    "The single deadliest analytics SQL bug is summing an order-level column after joining order_items. When order 5014 has three items, summing order_total after the join counts 799 three times—quietly reporting 2,397!",
   objectives: [
-    "Understand table grain (what one row represents)",
-    "Spot when a join multiplies rows and inflates SUM()",
-    "Sum at the right grain (oi.line_total instead of o.order_total)",
+    "Identify when a 1-to-many join changes table grain from 1-row-per-order to 1-row-per-item",
+    "Catch inflated totals by comparing joined queries against baseline SELECT SUM(...) checks",
+    "Choose the right column (line_total at item grain vs pre-aggregated order_total at order grain)",
   ],
   parts: [
-    part("fanout", "Grain & fan-out", "1. Never sum a parent metric after a child join", [
-      p("In orders, one row = one order. In order_items, one row = one line item. If an order has 3 items, joining orders to order_items repeats o.order_total 3 times:"),
-      sql(
-`-- WRONG: o.order_total is multiplied by the number of items
-SELECT SUM(o.order_total) AS inflated_revenue
-FROM orders o
-JOIN order_items oi ON oi.order_id = o.order_id;
-
--- RIGHT: sum at the order_items grain, or query orders alone
-SELECT SUM(oi.line_total) AS item_revenue
-FROM order_items oi;`,
+    part("fanout-bug", "Spotting grain inflation", "1. How 1-to-many joins multiply order totals", [
+      p(
+        "Every table has a grain—what one row represents. ShopNova's orders table is one row per order (total = 6,390). Order 5014 has order_total = 799 and 3 items in order_items. Watch what happens if you accidentally sum o.order_total after joining order_items:",
       ),
+      sql(
+        `SELECT o.order_id,
+       MAX(o.order_total) AS true_order_total,
+       COUNT(*) AS item_rows,
+       SUM(o.order_total) AS inflated_fanout_sum,
+       SUM(oi.line_total) AS true_item_sum
+FROM orders o
+INNER JOIN order_items oi ON oi.order_id = o.order_id
+WHERE o.order_id IN (5008, 5010, 5014)
+GROUP BY o.order_id
+ORDER BY o.order_id;`,
+        {
+          output: `order_id | true_order_total | item_rows | inflated_fanout_sum | true_item_sum
+---------+------------------+-----------+---------------------+--------------
+    5008 |              648 |         2 |                1296 |           648
+    5010 |              523 |         2 |                1046 |           523
+    5014 |              799 |         3 |                2397 |           799`,
+        },
+      ),
+      under("Reconciliation habit before shipping any JOIN query", [
+        table(
+          ["Safe SQL expression"],
+          ["Item revenue by category", "SUM(oi.line_total) on order_items + products grain"],
+          ["Order count per category", "COUNT(DISTINCT oi.order_id) instead of COUNT(*)"],
+          ["Order-level total alongside items", "Aggregate items in a CTE/derived table first (Module 5/7)"],
+        ),
+      ]),
     ]),
   ],
   mistakes: [
-    warn("Missing ON condition (CROSS JOIN)", "Forgetting ON or writing a wrong join key creates a Cartesian product, multiplying every row of table A by every row of table B."),
+    h3("Common mistakes at this stage"),
+    warn(
+      "Summing parent metrics (o.order_total) after joining a child table",
+      "Because SQL repeats parent columns onto every matching child row, summing a parent metric always multiplies it by the number of child rows.",
+    ),
+    warn(
+      "Using COUNT(*) to count orders after joining order_items",
+      "COUNT(*) counts line items, not unique orders! Use COUNT(DISTINCT oi.order_id).",
+    ),
   ],
   exercises: [
-    ex("m04-l4-ex1", "predict", "Fan-out multiplier", "If order #10 has order_total = 100 and 4 rows in order_items, what does SUM(o.order_total) return after joining order_items?", "SELECT SUM(o.order_total) FROM orders o JOIN order_items oi ON oi.order_id = o.order_id WHERE o.order_id = 10;", "400 (counted 4 times).", ["100 * 4 = 400."], "SELECT order_total FROM orders WHERE order_id = 10;", "Sum order_total on orders alone, or sum oi.line_total on order_items."),
-    ex("m04-l4-ex2", "fix", "Fix inflated revenue", "Fix this query so it returns true item revenue without fan-out.", "SELECT p.category, SUM(o.order_total) AS revenue FROM orders o JOIN order_items oi ON oi.order_id = o.order_id JOIN products p ON p.product_id = oi.product_id GROUP BY p.category;", "SUM(oi.line_total)", ["Sum oi.line_total instead of o.order_total."], "SELECT p.category, SUM(oi.line_total) AS revenue\nFROM order_items oi\nJOIN products p ON p.product_id = oi.product_id\nGROUP BY p.category;", "Summing oi.line_total matches the order_items grain."),
-    ex("m04-l4-ex3", "complete", "Distinct order count", "Count unique orders per product category after joining order_items.", "SELECT p.category, COUNT(___ oi.order_id) AS orders FROM order_items oi JOIN products p ON p.product_id = oi.product_id GROUP BY p.category;", "DISTINCT", ["Use COUNT(DISTINCT oi.order_id)."], "SELECT p.category, COUNT(DISTINCT oi.order_id) AS orders\nFROM order_items oi\nJOIN products p ON p.product_id = oi.product_id\nGROUP BY p.category;", "COUNT(DISTINCT ...) prevents counting the same order twice in one category."),
-    ex("m04-l4-ex4", "build", "Reconcile order count", "Write a baseline query on orders to check the true total order count.", "SELECT ___ FROM orders;", "COUNT(*)", ["COUNT(*) on orders gives the true order count."], "SELECT COUNT(*) AS true_orders FROM orders;", "Compare joined counts against this baseline."),
-    ex("m04-l4-ex5", "build", "True order revenue", "Write a baseline query on orders for true total order_total.", "SELECT ___ FROM orders;", "SUM(order_total)", ["SUM(order_total) on orders."], "SELECT SUM(order_total) AS true_revenue FROM orders;", "Baseline for reconciling joined reports."),
-    ex("m04-l4-ex6", "challenge", "Average items per order", "Compute total order_items / COUNT(DISTINCT order_id) in one query.", "SELECT ROUND(1.0 * COUNT(*) / NULLIF(COUNT(DISTINCT order_id), 0), 2) AS avg_items FROM order_items;", "avg_items", ["Divide COUNT(*) by COUNT(DISTINCT order_id)."], "SELECT ROUND(1.0 * COUNT(*) / NULLIF(COUNT(DISTINCT order_id), 0), 2) AS avg_items FROM order_items;", "Measures average basket size without fan-out."),
+    ex(
+      "m04-l4-ex1",
+      "predict",
+      "Fan-out multiplier on order 5014",
+      "Order 5014 has order_total = 799 and 3 line items (9017, 9018, 9019). What do inflated_sum vs true_total return below?",
+      "SELECT SUM(o.order_total) AS inflated_sum,\n       MAX(o.order_total) AS true_total\nFROM orders o\nINNER JOIN order_items oi ON oi.order_id = o.order_id\nWHERE o.order_id = 5014;",
+      `inflated_sum | true_total
+-------------+-----------
+        2397 |        799`,
+      ["3 item rows repeat 799 three times (3 * 799 = 2397)."],
+      "SELECT SUM(o.order_total) AS inflated_sum,\n       MAX(o.order_total) AS true_total\nFROM orders o\nINNER JOIN order_items oi ON oi.order_id = o.order_id\nWHERE o.order_id = 5014;",
+      "Summing a parent column (o.order_total) after joining child rows triples 799 to 2,397!",
+    ),
+    ex(
+      "m04-l4-ex2",
+      "fix",
+      "Fix inflated category revenue",
+      "This query sums o.order_total across joined items and massively inflates Electronics revenue. Fix it by summing oi.line_total instead.",
+      "SELECT p.category, SUM(o.order_total) AS wrong_revenue\nFROM orders o\nINNER JOIN order_items oi ON oi.order_id = o.order_id\nINNER JOIN products p ON p.product_id = oi.product_id\nGROUP BY p.category\nORDER BY wrong_revenue DESC;",
+      `category    | revenue
+------------+--------
+Electronics |    5036
+Home        |    1100
+Office      |     155`,
+      ["Sum the item-grain column SUM(oi.line_total) rather than order-grain SUM(o.order_total)."],
+      "SELECT p.category, SUM(oi.line_total) AS revenue\nFROM orders o\nINNER JOIN order_items oi ON oi.order_id = o.order_id\nINNER JOIN products p ON p.product_id = oi.product_id\nGROUP BY p.category\nORDER BY revenue DESC;",
+      "Summing oi.line_total matches item grain (5036 + 1100 + 155 = 6291 across matched orders).",
+    ),
+    ex(
+      "m04-l4-ex3",
+      "complete",
+      "Distinct orders per category",
+      "Complete the query to count distinct orders (not item lines!) containing products in each category.",
+      "SELECT p.category,\n       COUNT(___ oi.order_id) AS unique_orders\nFROM order_items oi\nINNER JOIN products p ON p.product_id = oi.product_id\nGROUP BY p.category\nORDER BY unique_orders DESC;",
+      `category    | unique_orders
+------------+--------------
+Electronics |            12
+Home        |             6
+Office      |             4`,
+      ["Place DISTINCT inside COUNT(DISTINCT oi.order_id)."],
+      "SELECT p.category,\n       COUNT(DISTINCT oi.order_id) AS unique_orders\nFROM order_items oi\nINNER JOIN products p ON p.product_id = oi.product_id\nGROUP BY p.category\nORDER BY unique_orders DESC;",
+      "COUNT(DISTINCT oi.order_id) prevents multi-item Electronics orders (like 5008/5014) from being counted twice.",
+    ),
+    ex(
+      "m04-l4-ex4",
+      "build",
+      "Baseline order count check",
+      "Write the standalone baseline check on orders returning true_orders so you can catch row multiplication before joining children.",
+      "SELECT ___\nFROM orders;",
+      `true_orders
+-----------
+         18`,
+      ["Return COUNT(*) AS true_orders."],
+      "SELECT COUNT(*) AS true_orders\nFROM orders;",
+      "Always record your 18-order baseline before adding child tables.",
+    ),
+    ex(
+      "m04-l4-ex5",
+      "build",
+      "Baseline total order revenue",
+      "Write the standalone baseline query on orders returning SUM(order_total) AS true_revenue.",
+      "SELECT ___\nFROM orders;",
+      `true_revenue
+------------
+        6390`,
+      ["Return SUM(order_total) AS true_revenue."],
+      "SELECT SUM(order_total) AS true_revenue\nFROM orders;",
+      "Reconciling against 6,390 immediately alerts you if an ungrouped join inflates totals.",
+    ),
+    ex(
+      "m04-l4-ex6",
+      "challenge",
+      "Average items per order",
+      "Compute the average number of line items per unique order in order_items, multiplied by 1.0 first and rounded to 2 decimal places.",
+      "SELECT ROUND(___, 2) AS avg_items_per_order\nFROM order_items;",
+      `avg_items_per_order
+-------------------
+               1.33`,
+      ["Divide 1.0 * COUNT(*) by NULLIF(COUNT(DISTINCT order_id), 0).", "Wrap with ROUND(..., 2)."],
+      "SELECT ROUND(1.0 * COUNT(*) / NULLIF(COUNT(DISTINCT order_id), 0), 2) AS avg_items_per_order\nFROM order_items;",
+      "24 total items / 18 unique order_ids (17 valid orders + orphan 9999) = 1.33 line items per order.",
+    ),
   ],
   takeaways: [
-    "Know the grain of every table before joining.",
-    "Never SUM a parent-table metric after joining a 1-to-many child table.",
+    "Know every table's grain before adding a JOIN.",
+    "Never SUM a parent-table metric after a 1-to-many join; reconcile against standalone baseline sums.",
   ],
-  next: { id: "m04-review", label: "Module 4 review", connection: "Recap Module 4, build a 3-table report, and take the 15-question quiz." },
+  references: [
+    {
+      title: "PostgreSQL Aggregate Expressions & DISTINCT",
+      author: "PostgreSQL Global Development Group",
+      url: "https://www.postgresql.org/docs/16/sql-expressions.html",
+      note: "Counting unique parent keys after 1-to-many joins.",
+    },
+    {
+      title: "Looker / dbt Fanout Prevention Guide",
+      author: "dbt Labs Documentation",
+      url: "https://docs.getdbt.com/terms/fanout",
+      note: "Pre-aggregating before joins to protect metric grain.",
+    },
+  ],
+  next: {
+    id: "m04-review",
+    connection: "Review all of Beginner SQL Module 4 with a mini project, real-world debugging story, and 15-question quiz.",
+  },
 });

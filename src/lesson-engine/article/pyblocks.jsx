@@ -60,14 +60,19 @@ export function CopyButton({ text, label = "Copy" }) {
   );
 }
 
+function defaultLangFor(format) {
+  if (format === "java" || format === "javascript" || format === "sql") return format;
+  return "python";
+}
+
 export function CodeBlock({ block: given }) {
   const ctx = useContext(LessonContext);
   const fmt = ctx?.lesson?.format;
-  const defaultLang = fmt === "java" ? "java" : fmt === "javascript" ? "javascript" : "python";
+  const defaultLang = defaultLangFor(fmt);
   // A block is { code, lang, ... }. A plain string is accepted as the code alone.
   const block = typeof given === "string" ? { code: given } : given;
   const lang = block.lang || defaultLang;
-  const runtime = lang === "java" || lang === "jshell" || fmt === "java" ? "Java" : lang === "javascript" || fmt === "javascript" ? "ES" : "Python";
+  const runtime = lang === "java" || lang === "jshell" || fmt === "java" ? "Java" : lang === "javascript" || fmt === "javascript" ? "ES" : lang === "sql" || fmt === "sql" ? "SQL" : "Python";
   const label = block.filename || (lang === "bash" ? "Terminal" : lang === "repl" ? "Python prompt" : lang === "jshell" ? "JShell prompt" : lang === "text" ? "" : "");
   return (
     <figure className="py-code">
@@ -104,14 +109,17 @@ const KINDS = {
 
 export function ExerciseBlock({ block }) {
   const { day, lesson } = useContext(LessonContext);
-  const defaultLang = lesson?.format === "java" ? "java" : lesson?.format === "javascript" ? "javascript" : "python";
+  const fmt = lesson?.format;
+  const defaultLang = defaultLangFor(fmt);
   const state = useLessonState(day);
   const saved = state.exercises[block.id] || {};
   const solved = Boolean(saved.solved);
   const [shown, setShown] = useState(0);
   const hints = block.hints || [];
-  // The solution shows what the code prints, not the code itself.
+  // For programming courses, non-predict exercises keep the output as the check; for SQL exercises,
+  // learners need the worked query alongside any checked output.
   const solutionOutput = block.expected !== undefined ? block.expected : block.solution?.output;
+  const showSqlCode = fmt === "sql" && block.kind !== "predict" && Boolean(block.solution?.code);
   return (
     <section className={`py-ex${solved ? " is-solved" : ""}`} aria-labelledby={`ex-${block.id}`}>
       <header>
@@ -137,10 +145,19 @@ export function ExerciseBlock({ block }) {
         <details className="py-solution">
           <summary>Show solution</summary>
           <p className="py-solution-warn">Try it yourself first. Looking after a real attempt teaches more than looking first.</p>
-          {solutionOutput !== undefined ? (
+          {showSqlCode ? (
+            <CodeBlock
+              block={{
+                code: block.solution.code,
+                lang: block.lang || defaultLang,
+                filename: block.solution.filename || block.filename,
+                ...(solutionOutput !== undefined ? { output: solutionOutput, outputLabel: "Expected result" } : {}),
+              }}
+            />
+          ) : solutionOutput !== undefined ? (
             <figure className="py-code py-code-out">
               <div className="py-output">
-                <span>{block.kind === "predict" ? "It prints" : "Output"}</span>
+                <span>{block.kind === "predict" ? (fmt === "sql" ? "It returns" : "It prints") : "Output"}</span>
                 <pre tabIndex={0}>{solutionOutput}</pre>
               </div>
             </figure>
@@ -158,12 +175,10 @@ export function ExerciseBlock({ block }) {
   );
 }
 
-// ---------- Steps that depend on the operating system ----------
+// ---------- Steps that depend on the operating system or SQL dialect ----------
 
-const OS_LABELS = { windows: "Windows", macos: "macOS", linux: "Linux", postgresql: "PostgreSQL", mysql: "MySQL", oracle: "Oracle" };
-const OS_KEY = "lwp-os";
-const osListeners = new Set();
-let osChoice = null;
+const OS_LABELS = { windows: "Windows", macos: "macOS", linux: "Linux" };
+const SQL_LABELS = { postgresql: "PostgreSQL", mysql: "MySQL", oracle: "Oracle" };
 
 function detectOs() {
   const text = typeof navigator === "undefined" ? "" : `${navigator.userAgentData?.platform || ""} ${navigator.platform || ""} ${navigator.userAgent || ""}`;
@@ -172,35 +187,44 @@ function detectOs() {
   return "linux";
 }
 
-function readOs() {
-  if (osChoice) return osChoice;
-  try {
-    const saved = localStorage.getItem(OS_KEY);
-    if (saved && OS_LABELS[saved]) return (osChoice = saved);
-  } catch {
-    // Storage may be blocked; the detected system is used for this visit.
-  }
-  return (osChoice = detectOs());
+function makeChoiceStore(key, labels, fallback) {
+  const listeners = new Set();
+  let choice = null;
+  const read = () => {
+    if (choice) return choice;
+    try {
+      const saved = localStorage.getItem(key);
+      if (saved && labels[saved]) return (choice = saved);
+    } catch {
+      // Storage may be blocked; the default choice is used for this visit.
+    }
+    return (choice = fallback());
+  };
+  const choose = (value) => {
+    choice = value;
+    try {
+      localStorage.setItem(key, value);
+    } catch {
+      // Not saved: the choice lasts for this visit.
+    }
+    listeners.forEach((listener) => listener());
+  };
+  const subscribe = (listener) => {
+    listeners.add(listener);
+    return () => listeners.delete(listener);
+  };
+  return { labels, read, choose, subscribe };
 }
 
-function chooseOs(os) {
-  osChoice = os;
-  try {
-    localStorage.setItem(OS_KEY, os);
-  } catch {
-    // Not saved: the choice lasts for this visit.
-  }
-  osListeners.forEach((listener) => listener());
-}
-
-const subscribeOs = (listener) => {
-  osListeners.add(listener);
-  return () => osListeners.delete(listener);
-};
+const osStore = makeChoiceStore("lwp-os", OS_LABELS, detectOs);
+const sqlStore = makeChoiceStore("lwp-sql-dialect", SQL_LABELS, () => "postgresql");
 
 export function OsBlock({ block, Blocks }) {
-  const current = useSyncExternalStore(subscribeOs, readOs, () => "windows");
   const tabs = block.tabs;
+  const isSqlDialect = tabs.some((tab) => Boolean(SQL_LABELS[tab.os]));
+  const store = isSqlDialect ? sqlStore : osStore;
+  const serverDefault = isSqlDialect ? "postgresql" : "windows";
+  const current = useSyncExternalStore(store.subscribe, store.read, () => serverDefault);
   const active = tabs.find((tab) => tab.os === current) || tabs[0];
   const id = useRef(`os-${Math.random().toString(36).slice(2, 8)}`).current;
   function onKey(event, index) {
@@ -208,12 +232,12 @@ export function OsBlock({ block, Blocks }) {
     if (!move) return;
     event.preventDefault();
     const next = tabs[(index + move + tabs.length) % tabs.length];
-    chooseOs(next.os);
+    store.choose(next.os);
     document.getElementById(`${id}-${next.os}`)?.focus();
   }
   return (
     <div className="py-os">
-      <div className="py-os-tabs" role="tablist" aria-label="Your operating system">
+      <div className="py-os-tabs" role="tablist" aria-label={isSqlDialect ? "SQL dialect" : "Your operating system"}>
         {tabs.map((tab, index) => (
           <button
             key={tab.os}
@@ -223,10 +247,10 @@ export function OsBlock({ block, Blocks }) {
             aria-selected={tab.os === active.os}
             aria-controls={`${id}-panel`}
             tabIndex={tab.os === active.os ? 0 : -1}
-            onClick={() => chooseOs(tab.os)}
+            onClick={() => store.choose(tab.os)}
             onKeyDown={(event) => onKey(event, index)}
           >
-            {tab.label || OS_LABELS[tab.os] || tab.os}
+            {tab.label || store.labels[tab.os] || tab.os}
           </button>
         ))}
       </div>
@@ -280,7 +304,7 @@ export function QaBlock({ block, Blocks }) {
 
 // ---------- A project ----------
 
-export function ProjectBlock({ block }) {
+export function ProjectBlock({ block, Blocks }) {
   return (
     <section className="py-project" aria-label={block.title}>
       <span className="py-project-label">Project</span>
@@ -298,7 +322,7 @@ export function ProjectBlock({ block }) {
           <ol className="art-list is-numbered">{block.steps.map((s) => <li key={s}><Rich text={s} /></li>)}</ol>
         </>
       ) : null}
-      {block.starter ? <CodeBlock block={block.starter} /> : null}
+      {block.starter ? (block.starter.tabs ? <OsBlock block={block.starter} Blocks={Blocks} /> : <CodeBlock block={block.starter} />) : null}
       {block.stretch?.length ? (
         <>
           <h4>Stretch goals</h4>
@@ -309,7 +333,7 @@ export function ProjectBlock({ block }) {
         <details className="py-solution">
           <summary>Show a sample solution</summary>
           <p className="py-solution-warn">Build your own version first. There is more than one good answer.</p>
-          <CodeBlock block={block.solution} />
+          {block.solution.tabs ? <OsBlock block={block.solution} Blocks={Blocks} /> : <CodeBlock block={block.solution} />}
           {block.solutionNote ? <p><Rich text={block.solutionNote} /></p> : null}
         </details>
       ) : null}
@@ -359,7 +383,7 @@ export function PackBlock({ block }) {
 
 export function TraceBlock({ block }) {
   const ctx = useContext(LessonContext);
-  const lang = block.lang || (ctx?.lesson?.format === "java" ? "java" : ctx?.lesson?.format === "javascript" ? "javascript" : "python");
+  const lang = block.lang || defaultLangFor(ctx?.lesson?.format);
   const { steps } = block;
   const [index, setIndex] = useState(0);
   const [playing, setPlaying] = useState(false);
@@ -426,7 +450,7 @@ export const pythonBlocks = (Blocks) => ({
   os: ({ block }) => <OsBlock block={block} Blocks={Blocks} />,
   internals: ({ block }) => <InternalsBlock block={block} Blocks={Blocks} />,
   qa: ({ block }) => <QaBlock block={block} Blocks={Blocks} />,
-  project: ({ block }) => <ProjectBlock block={block} />,
+  project: ({ block }) => <ProjectBlock block={block} Blocks={Blocks} />,
   pack: ({ block }) => <PackBlock block={block} />,
   pages: ({ block }) => <PagesBlock block={block} />,
   trace: ({ block }) => <TraceBlock block={block} />,

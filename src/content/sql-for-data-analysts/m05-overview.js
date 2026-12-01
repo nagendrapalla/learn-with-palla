@@ -1,33 +1,78 @@
-import { overview, p, ul } from "./_kit.js";
+import { overview, p, lead, ol, t, note } from "./_kit.js";
 
 export default overview({
   id: "m05-overview",
-  module: 5,
-  title: "Module 5: Beginner SQL Projects",
-  subtitle: "Five standalone reporting and data-cleaning projects on the ShopNova dataset.",
+  module: 13,
+  title: "Module 13: Beginner SQL Projects",
+  subtitle: "Five standalone reporting and data-cleaning projects built on the ShopNova dataset.",
   minutes: 5,
-  introduction: "Put everything from Level 1 together. Each project gives you a real business request, acceptance criteria, and worked solutions across PostgreSQL, MySQL, and Oracle.",
+  introduction:
+    "Combine everything from Beginner SQL (Modules 1–4) into standalone analytical deliverables: regional CRM mailing lists, Top-N catalogues, Q1 audits, normalised status summaries, and monthly revenue KPIs.",
   objectives: [
-    "Write complete, production-ready reporting queries from scratch",
-    "Handle NULLs, dirty strings, date ranges, and joins without guidance",
-    "Reconcile your results against baseline totals",
+    "Write complete, self-contained SQL reporting scripts without step-by-step scaffolding",
+    "Normalise messy state, channel, status, and NULL records proactively",
+    "Reconcile totals against raw ShopNova table counts and revenue baselines",
   ],
   sections: [
     {
-      id: "projects",
-      short: "Projects",
-      title: "The 5 Beginner Projects",
+      id: "introduction",
+      short: "Introduction",
+      title: "Where this module fits",
       blocks: [
-        ul([
-          "Project 1: Regional customer mailing list",
-          "Project 2: Top-10 premium product catalogue",
-          "Project 3: Quarterly shipped-orders audit",
-          "Project 4: Clean order-status summary",
-          "Project 5: Monthly revenue and order KPIs",
+        lead(
+          "This opens the Practice section of the course. Every project gives a realistic stakeholder request, acceptance criteria, starter scaffold, stretch tasks, and collapsible multi-dialect solutions.",
+        ),
+        {
+          type: "pages",
+          ids: ["m04-review"],
+          notes: ["Revisit Module 4 joins and grain checks before attempting Projects 1–5."],
+        },
+      ],
+    },
+    {
+      id: "lessons",
+      short: "The projects",
+      title: "The 5 Beginner SQL projects",
+      minutes: 2,
+      blocks: [
+        p("Work through Projects 1–5 in order, writing each query against your own ShopNova database before inspecting the sample SQL:"),
+        {
+          type: "pages",
+          ids: ["m05-p01", "m05-p02", "m05-p03", "m05-p04", "m05-p05"],
+          notes: [
+            "Filter California signups safely across whitespace/case quirks and dialect date sorting.",
+            "Pull Top-10 catalogue pricing deterministically with LIMIT vs Oracle FETCH FIRST.",
+            "Audit Q1 2025 shipped volume using safe half-open calendar bounds.",
+            "Clean stray whitespace (' delivered') and reconcile gross order totals.",
+            "Summarise monthly order counts, unique buyers, revenue, and safe AOV.",
+          ],
+        },
+      ],
+    },
+    {
+      id: "how",
+      short: "How to work",
+      title: "How to work through them",
+      minutes: 2,
+      blocks: [
+        ol([
+          t("Read requirements carefully", "Deliver exact requested columns and sort directions before comparing outputs."),
+          t("Test edge cases first", "Ask what happens to ' ca ', ' delivered', NULL channels, or 0 denominators."),
+          t("Attempt stretch goals", "Each project adds real follow-up asks stakeholders send next."),
         ]),
+        note(
+          "Zero hints—open solutions only after testing",
+          "Each project's sample solution stays collapsed inside Show a sample solution until you have written and executed your own draft.",
+        ),
       ],
     },
   ],
-  takeaways: ["Complete all 5 projects to finish Level 1: Beginner SQL."],
-  next: { id: "m05-p01", label: "Project 1: Regional customer mailing list", connection: "Start with Project 1." },
+  takeaways: [
+    "Clean dirty dimensions in SELECT/WHERE/GROUP BY consistently.",
+    "Always match your dialect's row limiting and date truncation syntax cleanly.",
+  ],
+  next: {
+    id: "m05-p01",
+    connection: "Start Project 1 to clean and export ShopNova's California marketing list.",
+  },
 });

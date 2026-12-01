@@ -1,50 +1,218 @@
-import { lesson, part, p, sql, sqlTabs, warn, ex } from "./_kit.js";
+import { lesson, part, p, sql, sqlTabs, table, under, warn, h3, ex } from "./_kit.js";
 
 export default lesson({
   id: "m02-text-cleaning",
   number: 6,
   module: 2,
   title: "Cleaning text and extracting domains",
-  subtitle: "TRIM, LOWER, UPPER, and splitting strings in PostgreSQL, MySQL, and Oracle.",
+  subtitle: "TRIM, UPPER/LOWER normalization, and splitting strings across PostgreSQL, MySQL, and Oracle.",
   minutes: 15,
-  introduction: "Raw status columns often have trailing spaces or mixed casing ('Shipped', ' shipped '), and marketing wants to group customers by email domain. Standardisation is portable, while string splitting varies by dialect.",
+  introduction:
+    "In ShopNova, Priya Nair's state is ' ca ', Liam Brooks's email is all uppercase, and order 5008's status is ' delivered'. Without normalising text before grouping, 'CA' and ' ca ' split into two fake regions and email domains fragment across cases.",
   objectives: [
-    "Normalise whitespace and casing with TRIM and LOWER",
-    "Extract substrings and email domains in PostgreSQL, MySQL, and Oracle",
+    "Strip accidental leading/trailing whitespace with TRIM",
+    "Standardise case consistently using UPPER and LOWER",
+    "Extract substrings around delimiters in PostgreSQL, MySQL, and Oracle",
   ],
   parts: [
-    part("trim-lower", "TRIM & LOWER", "1. Standardising messy labels", [
-      p("LOWER(TRIM(col)) works identically in PostgreSQL, MySQL, and Oracle:"),
+    part("trim-case", "TRIM, UPPER & LOWER", "1. Normalising states and statuses", [
+      p(
+        "Combine UPPER(TRIM(col)) for codes like state, or LOWER(TRIM(col)) for emails and statuses. Notice how cleaning collapses ShopNova's split statuses and states cleanly:",
+      ),
       sql(
-`SELECT LOWER(TRIM(status)) AS status_clean,
-       COUNT(*) AS orders
-FROM orders
-GROUP BY LOWER(TRIM(status));`,
+        `SELECT customer_id,
+       state AS raw_state,
+       UPPER(TRIM(state)) AS clean_state
+FROM customers
+WHERE customer_id IN (104, 108, 118)
+ORDER BY customer_id;`,
+        {
+          output: `customer_id | raw_state | clean_state
+------------+-----------+------------
+        104 | CA        | CA         
+        108 |  ca       | CA         
+        118 | CA        | CA         `,
+        },
       ),
     ]),
-    part("split-dialects", "Splitting text", "2. Extracting email domains by dialect", [
-      p("Splitting on '@' uses SPLIT_PART in PostgreSQL, SUBSTRING_INDEX in MySQL, and SUBSTR + INSTR in Oracle:"),
-      sqlTabs(
-        sql("SELECT LOWER(SPLIT_PART(email, '@', 2)) AS domain, COUNT(*) AS customers\nFROM customers\nGROUP BY LOWER(SPLIT_PART(email, '@', 2));"),
-        sql("SELECT LOWER(SUBSTRING_INDEX(email, '@', -1)) AS domain, COUNT(*) AS customers\nFROM customers\nGROUP BY LOWER(SUBSTRING_INDEX(email, '@', -1));"),
-        sql("SELECT LOWER(SUBSTR(email, INSTR(email, '@') + 1)) AS domain, COUNT(*) AS customers\nFROM customers\nGROUP BY LOWER(SUBSTR(email, INSTR(email, '@') + 1));"),
+    part("extract-domains", "String splitting by dialect", "2. Extracting email domains across dialects", [
+      p(
+        "While TRIM, UPPER, and LOWER are identical across all three databases, string-splitting functions differ sharply by engine:",
       ),
+      table(
+        ["Domain extraction expression"],
+        ["PostgreSQL", "LOWER(SPLIT_PART(email, '@', 2))"],
+        ["MySQL 8.0+", "LOWER(SUBSTRING_INDEX(email, '@', -1))"],
+        ["Oracle 19c/23ai", "LOWER(SUBSTR(email, INSTR(email, '@') + 1))"],
+      ),
+      sqlTabs(
+        sql(
+          `SELECT customer_id,
+       LOWER(SPLIT_PART(email, '@', 2)) AS domain
+FROM customers
+ORDER BY customer_id
+LIMIT 5;`,
+          {
+            output: `customer_id | domain    
+------------+-----------
+        101 | gmail.com 
+        102 | yahoo.com 
+        104 | gmail.com 
+        105 | company.io
+        108 | gmail.com `,
+          },
+        ),
+        sql(
+          `SELECT customer_id,
+       LOWER(SUBSTRING_INDEX(email, '@', -1)) AS domain
+FROM customers
+ORDER BY customer_id
+LIMIT 5;`,
+        ),
+        sql(
+          `SELECT customer_id,
+       LOWER(SUBSTR(email, INSTR(email, '@') + 1)) AS domain
+FROM customers
+ORDER BY customer_id
+LIMIT 5
+/* Oracle 12c+: FETCH FIRST 5 ROWS ONLY */;`,
+        ),
+      ),
+      under("How GROUP BY reacts to dirty strings", [
+        p(
+          "PostgreSQL and Oracle always treat 'CA' and ' ca ' as two completely separate groups; even case-insensitive MySQL collations still distinguish leading/trailing spaces! Always clean both the SELECT expression and the GROUP BY expression—or clean once inside a CTE.",
+        ),
+      ]),
     ]),
   ],
   mistakes: [
-    warn("Grouping before cleaning", "If you GROUP BY status without TRIM/LOWER, 'shipped' and 'Shipped ' become two separate rows in your report."),
+    h3("Common mistakes at this stage"),
+    warn(
+      "Using TRIM expecting inner spaces to vanish",
+      "TRIM only strips characters at the start and end of a string. Use REPLACE(col, ' ', '') if you ever need to remove spaces inside the string.",
+    ),
+    warn(
+      "Cleaning SELECT but forgetting GROUP BY / WHERE",
+      "Writing SELECT UPPER(TRIM(state)), COUNT(*) FROM customers GROUP BY state still creates separate groups for 'CA' and ' ca ' in PostgreSQL/Oracle!",
+    ),
+    warn(
+      "Oracle SUBSTR + INSTR when '@' is missing",
+      "In Oracle, INSTR(email, '@') returns 0 when '@' is absent, so INSTR(...) + 1 returns 1 and leaks the whole email—guard with WHERE email LIKE '%@%'.",
+    ),
   ],
   exercises: [
-    ex("m02-l2-ex1", "predict", "TRIM behaviour", "Does TRIM('  shipped  ') remove spaces in the middle of a string?", "SELECT TRIM('  shipped  ');", "No, TRIM only removes leading and trailing characters.", ["Spaces inside the string are untouched."], "SELECT TRIM('  shipped  ');", "TRIM strips only leading and trailing spaces."),
-    ex("m02-l2-ex2", "fix", "Portable casing", "Fix this query so 'CA' and 'ca ' are grouped together.", "SELECT state, COUNT(*) FROM customers GROUP BY state;", "UPPER(TRIM(state))", ["Use UPPER(TRIM(state))."], "SELECT UPPER(TRIM(state)) AS state_clean, COUNT(*) FROM customers GROUP BY UPPER(TRIM(state));", "Normalises both whitespace and casing."),
-    ex("m02-l2-ex3", "complete", "Clean status", "Complete the query to normalise status.", "SELECT ___(TRIM(status)) AS status_clean FROM orders;", "LOWER", ["Use LOWER."], "SELECT LOWER(TRIM(status)) AS status_clean FROM orders;", "LOWER(TRIM(status)) produces lowercase trimmed labels."),
-    ex("m02-l2-ex4", "build", "PostgreSQL domain", "Extract the lowercase domain from email in PostgreSQL.", "SELECT ___ AS domain FROM customers;", "SPLIT_PART", ["Use SPLIT_PART(email, '@', 2)."], "SELECT LOWER(SPLIT_PART(email, '@', 2)) AS domain FROM customers;", "SPLIT_PART(..., '@', 2) returns the part after '@'."),
-    ex("m02-l2-ex5", "build", "MySQL domain", "Extract the lowercase domain from email in MySQL.", "SELECT ___ AS domain FROM customers;", "SUBSTRING_INDEX", ["Use SUBSTRING_INDEX(email, '@', -1)."], "SELECT LOWER(SUBSTRING_INDEX(email, '@', -1)) AS domain FROM customers;", "Negative index -1 takes everything after the last '@'."),
-    ex("m02-l2-ex6", "challenge", "Oracle domain", "Extract the lowercase domain from email in Oracle using SUBSTR and INSTR.", "SELECT LOWER(SUBSTR(email, ___)) AS domain FROM customers;", "INSTR(email, '@') + 1", ["Find '@' with INSTR(email, '@') and add 1."], "SELECT LOWER(SUBSTR(email, INSTR(email, '@') + 1)) AS domain FROM customers;", "Starts one character after '@' through the end of the string."),
+    ex(
+      "m02-l2-ex1",
+      "predict",
+      "TRIM behaviour",
+      "What does TRIM('  in transit  ') return—does it touch the single space in the middle?",
+      "SELECT TRIM('  in transit  ') AS cleaned;",
+      `cleaned   
+----------
+in transit`,
+      ["TRIM removes leading and trailing spaces only."],
+      "SELECT TRIM('  in transit  ') AS cleaned;",
+      "TRIM strips leading and trailing spaces while preserving spaces inside the text.",
+    ),
+    ex(
+      "m02-l2-ex2",
+      "fix",
+      "Group dirty states cleanly",
+      "Currently 'CA' (2 rows) and ' ca ' (1 row) split into two separate rows. Fix the query so all 3 California customers group together as 'CA'.",
+      "SELECT state, COUNT(*) AS customer_count\nFROM customers\nGROUP BY state\nHAVING UPPER(TRIM(state)) = 'CA';",
+      `clean_state | customer_count
+------------+---------------
+CA          |              3`,
+      ["Wrap state with UPPER(TRIM(state)) in both SELECT and GROUP BY."],
+      "SELECT UPPER(TRIM(state)) AS clean_state, COUNT(*) AS customer_count\nFROM customers\nGROUP BY UPPER(TRIM(state))\nHAVING UPPER(TRIM(state)) = 'CA';",
+      "Normalising inside both SELECT and GROUP BY merges 'CA' and ' ca ' into a single row with count 3.",
+    ),
+    ex(
+      "m02-l2-ex3",
+      "complete",
+      "Normalise order status",
+      "Complete the query so order 5008 (' delivered') counts under 'delivered', returning distinct clean statuses sorted alphabetically.",
+      "SELECT DISTINCT ___(TRIM(status)) AS status_clean\nFROM orders\nORDER BY status_clean;",
+      `status_clean
+------------
+cancelled   
+delivered   
+pending     
+refunded    
+shipped     `,
+      ["Use LOWER(TRIM(status))."],
+      "SELECT DISTINCT LOWER(TRIM(status)) AS status_clean\nFROM orders\nORDER BY status_clean;",
+      "LOWER(TRIM(status)) merges ' delivered' (5008) cleanly with 'delivered' (5003, 5006, 5013).",
+    ),
+    ex(
+      "m02-l2-ex4",
+      "build",
+      "PostgreSQL email domain",
+      "Write a PostgreSQL query extracting the lowercase email domain from customers for customer_ids 101–105.",
+      "SELECT customer_id, ___ AS domain\nFROM customers\nWHERE customer_id <= 105\nORDER BY customer_id;",
+      `customer_id | domain    
+------------+-----------
+        101 | gmail.com 
+        102 | yahoo.com 
+        104 | gmail.com 
+        105 | company.io`,
+      ["Use SPLIT_PART(email, '@', 2) wrapped in LOWER(...)."],
+      "SELECT customer_id, LOWER(SPLIT_PART(email, '@', 2)) AS domain\nFROM customers\nWHERE customer_id <= 105\nORDER BY customer_id;",
+      "SPLIT_PART(email, '@', 2) grabs everything after '@', and LOWER handles Liam Brooks's uppercase domain.",
+    ),
+    ex(
+      "m02-l2-ex5",
+      "build",
+      "MySQL email domain",
+      "Write the MySQL equivalent using SUBSTRING_INDEX for customer_ids 101–105.",
+      "SELECT customer_id, ___ AS domain\nFROM customers\nWHERE customer_id <= 105\nORDER BY customer_id;",
+      `customer_id | domain    
+------------+-----------
+        101 | gmail.com 
+        102 | yahoo.com 
+        104 | gmail.com 
+        105 | company.io`,
+      ["Pass -1 to SUBSTRING_INDEX(email, '@', -1) to read from the right."],
+      "SELECT customer_id, LOWER(SUBSTRING_INDEX(email, '@', -1)) AS domain\nFROM customers\nWHERE customer_id <= 105\nORDER BY customer_id;",
+      "Negative count (-1) tells SUBSTRING_INDEX to take everything after the final delimiter.",
+    ),
+    ex(
+      "m02-l2-ex6",
+      "challenge",
+      "Oracle email domain",
+      "Write the portable/Oracle expression extracting lowercase email domains using SUBSTR and INSTR for customer_ids 101–105.",
+      "SELECT customer_id, LOWER(SUBSTR(email, ___)) AS domain\nFROM customers\nWHERE customer_id <= 105\nORDER BY customer_id;",
+      `customer_id | domain    
+------------+-----------
+        101 | gmail.com 
+        102 | yahoo.com 
+        104 | gmail.com 
+        105 | company.io`,
+      ["Find '@' position with INSTR(email, '@'), then start one character after (+ 1)."],
+      "SELECT customer_id, LOWER(SUBSTR(email, INSTR(email, '@') + 1)) AS domain\nFROM customers\nWHERE customer_id <= 105\nORDER BY customer_id;",
+      "SUBSTR(email, INSTR(email, '@') + 1) works natively in Oracle (and SQLite) without needing a split function.",
+    ),
   ],
   takeaways: [
-    "Always clean text with LOWER(TRIM(col)) before grouping.",
-    "Use SPLIT_PART (PostgreSQL), SUBSTRING_INDEX (MySQL), or SUBSTR + INSTR (Oracle) to split strings.",
+    "Apply LOWER(TRIM(...)) or UPPER(TRIM(...)) identically in SELECT, WHERE, and GROUP BY.",
+    "Remember dialect string splitters: SPLIT_PART (PostgreSQL), SUBSTRING_INDEX (MySQL), and SUBSTR + INSTR (Oracle).",
   ],
-  next: { id: "m02-dates-and-time", label: "Lesson 3: Dates, truncation, and date arithmetic", connection: "Bucket orders by week/month and calculate shipping delays." },
+  references: [
+    {
+      title: "PostgreSQL String Functions and Operators",
+      author: "PostgreSQL Global Development Group",
+      url: "https://www.postgresql.org/docs/16/functions-string.html",
+      note: "TRIM, LOWER, UPPER, SPLIT_PART, and regexp helpers.",
+    },
+    {
+      title: "MySQL 8.0 String Functions (SUBSTRING_INDEX)",
+      author: "Oracle Corporation",
+      url: "https://dev.mysql.com/doc/refman/8.0/en/string-functions.html",
+      note: "Delimiter-based slicing and collation casing.",
+    },
+  ],
+  next: {
+    id: "m02-dates-and-time",
+    connection: "Truncate dates to weeks or months and calculate shipping durations safely across dialects.",
+  },
 });

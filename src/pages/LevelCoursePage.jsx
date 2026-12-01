@@ -396,7 +396,7 @@ export default function LevelCoursePage({ course }) {
               <div>
                 <span className="kicker">What you will build</span>
                 <h2 id="build-heading">{projectPages.length} projects, <em>small to demanding</em></h2>
-                <p>Each one starts from data that looks like the real thing and ends with a program you can show.</p>
+                <p>{course.runtimeCopy?.projectsNote || "Each one starts from data that looks like the real thing and ends with a program you can show."}</p>
               </div>
               <ul className="pc-legend" aria-label="Difficulty">
                 {["Starter", "Intermediate", "Advanced"].map((name, index) => (

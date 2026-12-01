@@ -2328,13 +2328,15 @@
         "Free"
       ],
       "status": "live",
+      "faqSet": "sql",
       "motif": "database",
       "setupCta": "Set up your SQL database",
       "runtimeCopy": {
         "runDetail": "Nothing runs on this site. You practise on your own PostgreSQL, MySQL, or Oracle database using our sample datasets.",
         "versionQuestion": "Which SQL databases does this course cover?",
         "versionAnswer": "PostgreSQL 16+, MySQL 8.0+, and Oracle 19c/23ai. Every lesson shows standard SQL where it is identical, and separate dialect tabs whenever syntax or functions differ.",
-        "readyNote": "All 15 modules across Beginner, Intermediate, and Advanced SQL are open—start from setup or pick any module below."
+        "projectsNote": "Each one starts from realistic business tables and ends with a reporting query and verified output you can show.",
+        "readyNote": "All 16 modules across Beginner, Intermediate, Advanced, and Practice SQL are open—start from setup or pick any module below."
       },
       "levelsTail": "from your first SELECT to cohort analysis and query tuning",
       "faqExtra": [
@@ -2344,7 +2346,7 @@
         },
         {
           "q": "Where are the interview questions?",
-          "a": "In the last module. Each module has its own page of questions, grouped by module, and every answer is open so you can read straight down."
+          "a": "In Module 16 inside the Practice section. Each lesson module has its own page of interview questions with open answers and worked SQL."
         }
       ]
     },
@@ -2582,6 +2584,44 @@
     }
   ],
   "faqSets": {
+    "sql": {
+      "how": [
+        [
+          "book",
+          "Read the idea",
+          "About three minutes. One clear explanation and worked SQL examples across dialects."
+        ],
+        [
+          "device",
+          "Run it yourself",
+          "{runDetail}"
+        ],
+        [
+          "target",
+          "Practise",
+          "Six questions in a pop-up, one tab each: predict, fix, complete, build, build, challenge."
+        ],
+        [
+          "check",
+          "Build and check",
+          "Each module ends with a review and mini project, plus 15 standalone projects and interview sets."
+        ]
+      ],
+      "faq": [
+        {
+          "q": "Do I need to know SQL or programming already?",
+          "a": "No. The setup page walks you through installing PostgreSQL, MySQL, or Oracle and loading our sample datasets, and Module 1 assumes nothing."
+        },
+        {
+          "q": "What do I need?",
+          "a": "A computer running Windows, macOS or Linux, an internet connection to install PostgreSQL, MySQL, or Oracle and download our dataset pack, and a free SQL client such as psql, mysql, SQLcl, or DBeaver."
+        },
+        {
+          "q": "Is it free? How is my progress saved?",
+          "a": "It is free for life. For now your progress is saved in your own browser."
+        }
+      ]
+    },
     "ai": {
       "how": [
         [

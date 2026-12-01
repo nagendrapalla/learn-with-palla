@@ -33,6 +33,7 @@ const COLOURS = {
   "ai-for-data-analysts": ["#F59E0B", "#3B82F6"],
   "ai-for-data-engineers": ["#14B8A6", "#F59E0B"],
   "ai-for-data-scientists": ["#8B5CF6", "#22D3EE"],
+  "sql-for-data-analysts": ["#0EA5E9", "#14B8A6"],
 };
 const TOPIC_COLOURS = { Programming: ["#2F7CF6", "#22D3EE"], Architecture: ["#F8A108", "#F26B3A"], AI: ["#8B5CF6", "#EC4899"] };
 // A course with no colours of its own gets a pair from this list, chosen from its name, so neighbours differ.
@@ -217,6 +218,18 @@ const scenes = {
       <Line x1="52" y1="156" x2="52" y2="36" /><Line x1="52" y1="156" x2="276" y2="156" />
       {[[76, 126], [96, 116], [112, 126], [132, 100], [150, 108], [170, 84], [192, 92], [210, 66], [232, 72], [252, 52]].map(([x, y]) => <Dot key={x} x={x} y={y} r="5" fill={x % 40 < 20 ? `url(#${g})` : "#FFFFFF"} opacity="0.9" />)}
       <path d="M62 136 C110 126 150 96 200 78 S250 54 270 46" fill="none" stroke={`url(#${g})`} strokeWidth="3.4" strokeLinecap="round" />
+    </>
+  ),
+  "sql-for-data-analysts": (g) => (
+    <>
+      <Rect x="38" y="34" w="244" h="132" r="14" />
+      <Bar x="56" y="52" w="48" g={g} /><Bar x="112" y="52" w="94" /><Bar x="56" y="70" w="36" g={g} /><Bar x="100" y="70" w="68" />
+      {[0, 1, 2].map((r) => (
+        <g key={r}>
+          <Rect x="56" y={92 + r * 20} w="208" h="14" r="4" fill={r === 0 ? `url(#${g})` : "rgba(255,255,255,0.08)"} stroke="rgba(255,255,255,0.28)" opacity={r === 0 ? 0.9 : 1} />
+          <Bar x="66" y={96 + r * 20} w="46" h="5" /><Bar x="128" y={96 + r * 20} w="54" h="5" /><Bar x="200" y={96 + r * 20} w="44" h="5" />
+        </g>
+      ))}
     </>
   ),
 };
