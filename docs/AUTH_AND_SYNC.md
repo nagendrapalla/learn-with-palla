@@ -118,8 +118,7 @@ npm run db:migrate:remote   # production
 1. [Google Cloud Console](https://console.cloud.google.com/) → APIs & Services → Credentials → Create OAuth client ID → **Web application**.
 2. Authorized redirect URIs:
    - Production: `https://learnwithpalla.in/api/auth/callback`
-   - Local: `http://127.0.0.1:8787/api/auth/callback` (Worker)  
-     and/or your Vite origin if you proxy (see below).
+   - Local (Vite + API proxy): `http://127.0.0.1:5173/api/auth/callback`
 3. Copy Client ID and Client Secret.
 
 ### 3. Worker secrets
@@ -147,19 +146,22 @@ When `VITE_AUTH_ENABLED` is unset or not `true`, the Sign-in UI stays hidden (si
 
 ### 5. Local development
 
-Terminal A — API + D1:
+Use **`http://127.0.0.1:5173`** (not `localhost`, and not port `8787`). Google OAuth and session cookies treat `localhost` and `127.0.0.1` as different sites; `.dev.vars` sets `APP_ORIGIN=http://127.0.0.1:5173`.
+
+One command (API + Vite):
 
 ```bash
-npm run dev:api
+npm run dev:local
 ```
 
-Terminal B — Vite (proxies `/api` to the Worker):
+Or two terminals:
 
 ```bash
-npm run dev
+npm run dev:api   # Worker + D1 on :8787
+npm run dev       # Vite on http://127.0.0.1:5173 (proxies /api)
 ```
 
-Sign-in redirect uses the Worker origin in local API mode; after callback you land on the Vite app if `VITE_SITE_URL` / `APP_ORIGIN` is set (see `worker` env in `wrangler.jsonc`).
+Google Cloud must allow `http://127.0.0.1:5173/api/auth/callback`. After login you return to the Vite app with `?auth=ok`.
 
 ## Deploy
 

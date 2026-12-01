@@ -20,6 +20,16 @@ export function authEnabled() {
   return import.meta.env.VITE_AUTH_ENABLED === "true";
 }
 
+/** Google OAuth treats localhost and 127.0.0.1 as different hosts; local APP_ORIGIN uses 127.0.0.1. */
+export function ensureLocalAuthOrigin() {
+  if (!import.meta.env.DEV || !authEnabled()) return;
+  if (typeof window === "undefined") return;
+  if (window.location.hostname !== "localhost") return;
+  const url = new URL(window.location.href);
+  url.hostname = "127.0.0.1";
+  window.location.replace(url.href);
+}
+
 async function fetchMe() {
   const res = await fetch("/api/me", { credentials: "include" });
   if (res.status === 401) return null;

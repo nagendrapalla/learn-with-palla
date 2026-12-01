@@ -4,6 +4,10 @@ import react from "@vitejs/plugin-react";
 export default defineConfig({
   plugins: [react()],
   server: {
+    // Match APP_ORIGIN in .dev.vars. localhost ≠ 127.0.0.1 for Google OAuth + cookies.
+    host: "127.0.0.1",
+    port: 5173,
+    strictPort: true,
     // Local API: `npm run dev:api` (wrangler). OAuth + cookies stay on the Vite origin.
     proxy: {
       "/api": {
