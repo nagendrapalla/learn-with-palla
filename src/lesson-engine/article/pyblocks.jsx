@@ -62,6 +62,7 @@ export function CopyButton({ text, label = "Copy" }) {
 
 function defaultLangFor(format) {
   if (format === "java" || format === "javascript" || format === "sql") return format;
+  if (format === "analytics") return "text";
   return "python";
 }
 
@@ -157,7 +158,7 @@ export function ExerciseBlock({ block }) {
           ) : solutionOutput !== undefined ? (
             <figure className="py-code py-code-out">
               <div className="py-output">
-                <span>{block.kind === "predict" ? (fmt === "sql" ? "It returns" : "It prints") : "Output"}</span>
+                <span>{block.kind === "predict" ? (fmt === "sql" ? "It returns" : fmt === "analytics" ? "A solid answer" : "It prints") : "Output"}</span>
                 <pre tabIndex={0}>{solutionOutput}</pre>
               </div>
             </figure>

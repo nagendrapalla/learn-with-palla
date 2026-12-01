@@ -27,14 +27,23 @@ function PageHero({ kicker, title, children }) {
 function StepCard({ course, step, pick }) {
   const live = course.status === "live";
   const progress = useProgress(course.slug);
-  const state = live ? (progress.started ? `${progress.percent}% done` : "Open now") : "Coming soon";
+  const state = live ? (progress.started ? `${progress.percent}% done` : "Start learning") : "See the roadmap";
   return (
-    <Link className="role-card" to={live && progress.started ? progress.resumePath : course.path}>
-      <span className="role-card-art" aria-hidden="true"><CourseArt course={course} /></span>
+    <Link
+      className={`role-card${live ? " is-live" : " is-soon"}`}
+      to={live && progress.started ? progress.resumePath : course.path}
+    >
+      <span className="role-card-art" aria-hidden="true">
+        <CourseArt course={course} />
+        <span className={`role-card-badge ${live ? "is-open" : "is-soon"}`}>
+          {live ? "Available now" : "Coming soon"}
+        </span>
+      </span>
       <span className="role-card-body">
+        <span className="role-card-step">Step {step}{pick ? " · pick one" : ""}</span>
         <b>{course.title}</b>
         <span>{course.description}</span>
-        <em>{step ? `Step ${step}${pick ? ", pick one" : ""} · ` : ""}{state} <Icon name="arrow" /></em>
+        <em>{state} <Icon name="arrow" /></em>
       </span>
     </Link>
   );
@@ -43,7 +52,10 @@ function StepCard({ course, step, pick }) {
 export function Courses() {
   useSeo(coursesSeo());
   const path = PATHS.find((item) => item.id === "data-analyst");
-  const open = path.steps.filter((course) => course.status === "live").length;
+  const steps = path.steps;
+  const openCourses = steps.filter((course) => course.status === "live");
+  const soonCourses = steps.filter((course) => course.status !== "live");
+  const stepOf = (course) => steps.findIndex((item) => item.slug === course.slug) + 1;
 
   return (
     <main>
@@ -52,13 +64,51 @@ export function Courses() {
           <span className="kicker kicker-light">Free, with a clear route</span>
           <h1>Become a data analyst</h1>
           <p>{path.goal}</p>
-          <ul className="chip-row"><li>{path.steps.length} courses</li><li>{open ? `${open} open now` : "Opens soon"}</li><li>80% hands-on</li><li>Free</li></ul>
+          <ul className="chip-row">
+            <li>{steps.length} courses on the route</li>
+            <li>{openCourses.length ? `${openCourses.length} available now` : "Opens soon"}</li>
+            <li>{soonCourses.length} coming soon</li>
+            <li>Free</li>
+          </ul>
         </div>
       </section>
-      <section className="band">
+
+      <section className="band" aria-labelledby="available-heading">
         <div className="container">
+          <div className="band-head courses-split-head">
+            <div>
+              <span className="kicker">Start here</span>
+              <h2 id="available-heading">Available now</h2>
+              <p className="courses-split-lede">Open courses on the data analyst route. Begin with either — both count toward the path.</p>
+            </div>
+            <span className="courses-split-count is-open">{openCourses.length} open</span>
+          </div>
+          {openCourses.length ? (
+            <div className="role-cards">
+              {openCourses.map((course) => (
+                <StepCard course={course} step={stepOf(course)} key={course.slug} />
+              ))}
+            </div>
+          ) : (
+            <p className="courses-empty">No courses are open on this route yet.</p>
+          )}
+        </div>
+      </section>
+
+      <section className="band band-soft" aria-labelledby="soon-heading">
+        <div className="container">
+          <div className="band-head courses-split-head">
+            <div>
+              <span className="kicker">Still on the route</span>
+              <h2 id="soon-heading">Coming soon</h2>
+              <p className="courses-split-lede">These stay in order on the path and open as they are written and checked.</p>
+            </div>
+            <span className="courses-split-count is-soon">{soonCourses.length} planned</span>
+          </div>
           <div className="role-cards">
-            {path.steps.map((course, index) => <StepCard course={course} step={index + 1} key={course.slug} />)}
+            {soonCourses.map((course) => (
+              <StepCard course={course} step={stepOf(course)} key={course.slug} />
+            ))}
           </div>
         </div>
       </section>

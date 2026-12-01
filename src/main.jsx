@@ -13,11 +13,16 @@ import About from "./pages/About.jsx";
 import { startAnalyticsIfAllowed, trackPageView } from "./lib/analytics.js";
 import { ConsentBanner } from "./components/Consent.jsx";
 import LevelCoursePage from "./pages/LevelCoursePage.jsx";
+import AnalyticsFoundationsPage from "./pages/AnalyticsFoundationsPage.jsx";
 import Privacy from "./pages/Privacy.jsx";
+import { ProfilePage, SettingsPage } from "./pages/AccountPages.jsx";
 import { COURSE_ENTRIES, legacyTarget, lessonAddress } from "./lib/curriculum.js";
 import { useCourse } from "./lib/useCourse.js";
 import { bootstrapSync } from "./lib/sync.js";
+import { ensureLocalAuthOrigin } from "./lib/auth.js";
 import "../styles.css";
+
+ensureLocalAuthOrigin();
 
 // URL structure: /<course-name>/<page-title>, for example /software-architecture/think-like-a-software-architect.
 // The course outline loads on demand, so a lesson address first waits for its course.
@@ -41,6 +46,7 @@ function LessonRoute() {
 function CourseRoute({ slug }) {
   const course = useCourse(slug);
   if (!course) return <main style={{ minHeight: "60vh" }} aria-busy="true" />;
+  if (course.slug === "analytics-foundations") return <AnalyticsFoundationsPage course={course} />;
   return course.levels ? <LevelCoursePage course={course} /> : <CoursePage course={course} />;
 }
 
@@ -92,6 +98,8 @@ function App() {
       <Route path="/search" element={<SearchPage />} />
       <Route path="/about" element={<About />} />
       <Route path="/privacy" element={<Privacy />} />
+      <Route path="/profile" element={<ProfilePage />} />
+      <Route path="/settings" element={<SettingsPage />} />
       <Route path="*" element={<Fallback />} />
     </Routes>
   );

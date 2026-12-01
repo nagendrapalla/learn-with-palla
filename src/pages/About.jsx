@@ -5,20 +5,15 @@ import { Icon } from "../components/Icons.jsx";
 import { aboutSeo } from "../lib/seo.js";
 import { useSeo } from "../lib/useSeo.js";
 
-// The WhatsApp number people can message, and the link the QR code on this page opens (public/brand/whatsapp-qr.svg,
-// drawn by scripts/make-qr.mjs). Change both together if the number changes.
 const WHATSAPP_NUMBER = "+91 90305 41768";
 const WHATSAPP_LINK = "https://wa.me/919030541768";
+const UPI_ID = "nagpalla28@ybl";
 
-// Supporters send a UPI payment to this mobile number (the same number as WhatsApp). It is optional, and nothing on the
-// site changes whether anyone pays. A UPI QR code would need the full UPI ID, which depends on the bank or app.
-const SUPPORT_NUMBER = "9030541768";
-
-function CopyNumber() {
+function CopyUpi() {
   const [state, setState] = useState("idle");
   const copy = async () => {
     try {
-      await navigator.clipboard.writeText(SUPPORT_NUMBER);
+      await navigator.clipboard.writeText(UPI_ID);
       setState("copied");
     } catch {
       setState("failed");
@@ -27,17 +22,79 @@ function CopyNumber() {
   };
   return (
     <button type="button" className="btn btn-outline" onClick={copy} aria-live="polite">
-      {state === "copied" ? "Copied" : state === "failed" ? "Select and copy it" : "Copy number"}
+      {state === "copied" ? "Copied" : state === "failed" ? "Select and copy it" : "Copy UPI ID"}
     </button>
   );
 }
 
-const principles = [
-  ["gift", "Free for everyone", "No fees and nothing to unlock. Your progress stays in your own browser."],
-  ["check", "Examples that really run", "Code is run automatically, and the output a lesson shows comes from a real run, never a guess."],
-  ["layers", "In order, in depth", "Courses are planned as a whole, so each one builds on the last and nothing is taught twice."],
-  ["target", "Practice over theory", "Every module has exercises, a project and interview questions, so you can use what you learn."],
+const chapters = [
+  {
+    kicker: "Chapter one",
+    title: "Learning was scattered.",
+    text: "Becoming job-ready in software meant stitching together tutorials that never quite connected. One taught a tool. Another showed a tip. Few explained how the pieces fit into real work, and many showed examples that were never run.",
+  },
+  {
+    kicker: "Chapter two",
+    title: "So this portal was built quietly.",
+    text: "Learn With Palla is an anonymous project for software learners of many kinds. It starts with the data analyst path — short lessons, hands-on practice, courses you can run yourself. Later it grows to software engineers, data engineers and architects. No face on the homepage. Just the craft.",
+  },
+  {
+    kicker: "Chapter three",
+    title: "And it stays free, on purpose.",
+    text: "Nothing is locked. Nothing is sold. There are no plans, no upsells, and no fee for any learner, ever. The courses are a gift back to society — for students, career switchers, and anyone who wants the skill without a paywall.",
+  },
 ];
+
+// Free paths leave an open book and reach learners across software roles.
+const GIFTS = [
+  { label: "Data Analyst", style: { "--x": "4%", "--d": "0s" } },
+  { label: "Software Engineer", style: { "--x": "28%", "--d": "1s" } },
+  { label: "Data Engineer", style: { "--x": "54%", "--d": "2s" } },
+  { label: "Architect", style: { "--x": "74%", "--d": "3s" } },
+];
+
+const LEARNERS = [
+  { role: "Analyst", note: "Open now" },
+  { role: "Engineer", note: "Coming next" },
+  { role: "Architect", note: "On the map" },
+];
+
+function AboutArt() {
+  return (
+    <div className="about-gift" aria-hidden="true">
+      <div className="about-gift-source">
+        <span className="about-gift-price">₹0</span>
+        <div className="about-gift-book">
+          <span className="about-gift-page is-left" />
+          <span className="about-gift-page is-right" />
+          <span className="about-gift-spine" />
+        </div>
+        <p>Free paths for software learners</p>
+      </div>
+
+      <div className="about-gift-stream">
+        {GIFTS.map((item) => (
+          <span className="about-gift-card" style={item.style} key={item.label}>
+            <b>FREE</b>
+            {item.label}
+          </span>
+        ))}
+      </div>
+
+      <div className="about-gift-learners">
+        {LEARNERS.map((learner) => (
+          <div className="about-gift-learner" key={learner.role}>
+            <span className="about-gift-avatar">
+              <Icon name="user" />
+            </span>
+            <strong className="about-gift-role">{learner.role}</strong>
+            <span className="about-gift-catch">{learner.note}</span>
+          </div>
+        ))}
+      </div>
+    </div>
+  );
+}
 
 export default function About() {
   useSeo(aboutSeo());
@@ -47,107 +104,155 @@ export default function About() {
   }, [hash]);
 
   return (
-    <main>
-      <section className="page-hero about-hero">
-        <div className="container about-hero-grid">
-          <span className="about-avatar" aria-hidden="true">NP</span>
-          <div>
-            <span className="kicker kicker-light">About me</span>
-            <h1>Hi, I'm Nagendra Palla.</h1>
-            <p>
-              I write every course on Learn With Palla.
-              My aim is simple: get you job-ready as a data analyst, in plain words, with practice you can run yourself.
+    <main className="about-story">
+      <section className="about-story-hero">
+        <div className="container about-story-hero-grid">
+          <div className="about-story-hero-copy">
+            <p className="about-story-brand">Learn With Palla</p>
+            <h1>A free school that chose to stay free.</h1>
+            <p className="about-story-lead">
+              Free learning for software learners — starting with data analysts, later for engineers and architects. No fees, ever.
             </p>
             <div className="hero-actions">
-              <a className="btn btn-primary" href="#contact">Talk to me on WhatsApp <Icon name="arrow" /></a>
-              <Link className="btn btn-outline-light" to="/courses">Browse the courses</Link>
+              <a className="btn btn-primary" href="#support">
+                Help keep it running <Icon name="gift" />
+              </a>
+              <Link className="btn btn-outline-light" to="/courses">
+                Start learning free
+              </Link>
             </div>
           </div>
+          <AboutArt />
         </div>
       </section>
 
-      <section className="band">
-        <div className="container about-grid">
-          <div className="about-copy">
-            <span className="kicker">Why this site exists</span>
-            <h2>One place to become a data analyst, properly.</h2>
-            <p>
-              Learning data analysis, and now AI-assisted analysis, usually means stitching together scattered
-              tutorials. Each one teaches a piece, few explain how the pieces fit, and many show examples
-              that were never run.
-            </p>
-            <p>
-              Learn With Palla is my answer, and for now it is focused on one role: data analyst. Python for AI,
-              SQL and AI-assisted analytics are taught as connected courses. Lessons are short, about 80% of the
-              time is hands-on practice, and the courses are free.
-            </p>
-            <div className="card-actions">
-              <Link className="chip" to="/courses">Data analyst courses</Link>
-            </div>
+      <section className="band about-story-band" aria-labelledby="story-heading">
+        <div className="container">
+          <div className="about-story-intro">
+            <span className="kicker">The story</span>
+            <h2 id="story-heading">Why this portal exists</h2>
           </div>
-          <ul className="principles">
-            {principles.map(([icon, title, text]) => (
-              <li key={title}><Icon name={icon} /><div><h3>{title}</h3><p>{text}</p></div></li>
+          <ol className="about-chapters">
+            {chapters.map((chapter, index) => (
+              <li key={chapter.title} className="about-chapter" style={{ "--chapter-i": index }}>
+                <span className="about-chapter-kicker">{chapter.kicker}</span>
+                <h3>{chapter.title}</h3>
+                <p>{chapter.text}</p>
+              </li>
             ))}
+          </ol>
+        </div>
+      </section>
+
+      <section className="band band-soft about-promise" aria-labelledby="promise-heading">
+        <div className="container about-promise-grid">
+          <div>
+            <span className="kicker">The promise</span>
+            <h2 id="promise-heading">What never changes here</h2>
+            <p>
+              Today the open door is the data analyst path. Tomorrow it widens to software engineers, data
+              engineers and architects — still free, still practice-first, still anonymous.
+            </p>
+          </div>
+          <ul className="about-promise-list">
+            <li>
+              <Icon name="infinity" />
+              <div>
+                <h3>Free for life</h3>
+                <p>No fees, no unlocks, no “premium track” waiting behind a button.</p>
+              </div>
+            </li>
+            <li>
+              <Icon name="user" />
+              <div>
+                <h3>Anonymous by design</h3>
+                <p>The work matters more than a name. The portal is the face — not a personal brand.</p>
+              </div>
+            </li>
+            <li>
+              <Icon name="gift" />
+              <div>
+                <h3>A gift to society</h3>
+                <p>If it helps one person get hired or learn with dignity, it has done its job.</p>
+              </div>
+            </li>
           </ul>
         </div>
       </section>
 
-      <section className="band band-soft" id="contact" aria-labelledby="contact-heading">
-        <div className="container contact">
-          <div className="contact-copy">
-            <span className="kicker">Talk to me</span>
-            <h2 id="contact-heading">Questions, ideas or feedback? Chat on WhatsApp.</h2>
+      <section className="band about-support-band" id="support" aria-labelledby="support-heading">
+        <div className="container about-support">
+          <div className="about-support-copy">
+            <span className="kicker">Keep the lights on</span>
+            <h2 id="support-heading">Optional support. Never required.</h2>
             <p>
-              Stuck on a lesson, unsure which course to take, or want a topic added? Scan the code with your
-              phone, or use the button, to start a chat. Messages about learning on this site are always welcome.
+              Hosting, domains and the time it takes to write and check courses still cost something.
+              If a lesson helped you and you want to chip in, any amount through UPI helps keep Learn With
+              Palla free for the next learner.
             </p>
-            <ul className="contact-list">
-              <li><Icon name="mail" /><span>WhatsApp: <b>{WHATSAPP_NUMBER}</b></span></li>
-            </ul>
-            <a className="btn btn-primary" href={WHATSAPP_LINK} target="_blank" rel="noopener noreferrer">
-              Open WhatsApp <Icon name="external" />
-            </a>
-            <p className="contact-note">
-              Chatting on WhatsApp shares your phone number with me. Nothing you do on this site is ever shared:
-              your progress stays in your browser.
+            <p>
+              Prefer not to send money? That is just as good. Share a course, send feedback, or tell a friend.
+              Generosity has more than one shape.
             </p>
+            <div className="about-upi-meta">
+              <span className="kicker">UPI ID</span>
+              <strong className="about-upi-id">{UPI_ID}</strong>
+              <CopyUpi />
+            </div>
           </div>
-          <figure className="qr-card">
-            <img src="/brand/whatsapp-qr.svg" alt={`QR code that opens a WhatsApp chat with ${WHATSAPP_NUMBER}`} width="220" height="220" />
+          <figure className="qr-card about-upi-card">
+            <img
+              src="/brand/upi-qr.svg"
+              alt={`UPI QR code for donations to ${UPI_ID}`}
+              width="240"
+              height="240"
+            />
             <figcaption>
-              <b>Scan to chat on WhatsApp</b>
-              <span>Point your phone's camera at the code</span>
+              <b>Scan to donate with UPI</b>
+              <span>Any UPI app · any amount · optional</span>
             </figcaption>
+            <ol className="about-upi-steps">
+              <li>Open Google Pay, PhonePe, Paytm or any UPI app.</li>
+              <li>Scan this code, or pay to <b>{UPI_ID}</b>.</li>
+              <li>Send whatever feels right. Thank you.</li>
+            </ol>
           </figure>
         </div>
       </section>
 
-      <section className="band" id="support" aria-labelledby="support-heading">
-        <div className="container support">
-          <div className="support-copy">
-            <span className="kicker">Support this site</span>
-            <h2 id="support-heading">Every course stays free. If it helped you, you can say thanks.</h2>
+      <section className="band band-soft" id="contact" aria-labelledby="contact-heading">
+        <div className="container contact about-contact">
+          <div className="contact-copy">
+            <span className="kicker">Still reading?</span>
+            <h2 id="contact-heading">Questions and ideas are welcome.</h2>
             <p>
-              Nothing here is locked, and nothing changes whether you give or not. If a course helped you and you
-              would like to chip in, any small amount helps cover the domain and the time it takes to write and check the courses.
+              Stuck on a lesson, unsure which course to take, or want a topic added? Message on WhatsApp.
+              Learning questions are always welcome — and nothing you do on this site is shared with that chat.
             </p>
-            <p>
-              Prefer not to send money? That is just as good. Share a course with a friend, send feedback, or suggest a topic on
-              WhatsApp. They all help more people find the site.
-            </p>
+            <ul className="contact-list">
+              <li>
+                <Icon name="mail" />
+                <span>
+                  WhatsApp: <b>{WHATSAPP_NUMBER}</b>
+                </span>
+              </li>
+            </ul>
+            <a className="btn btn-primary" href={WHATSAPP_LINK} target="_blank" rel="noopener noreferrer">
+              Open WhatsApp <Icon name="external" />
+            </a>
           </div>
-          <div className="support-card">
-            <span className="kicker">Send by UPI to my mobile number</span>
-            <strong className="support-number">+91 {SUPPORT_NUMBER.slice(0, 5)} {SUPPORT_NUMBER.slice(5)}</strong>
-            <CopyNumber />
-            <ol>
-              <li>Open any UPI app on your phone.</li>
-              <li>Choose “Pay to phone number”.</li>
-              <li>Enter the number, check that the name shown is right, and send any amount.</li>
-            </ol>
-            <small>Optional, and thank you.</small>
-          </div>
+          <figure className="qr-card">
+            <img
+              src="/brand/whatsapp-qr.svg"
+              alt={`QR code that opens a WhatsApp chat with ${WHATSAPP_NUMBER}`}
+              width="220"
+              height="220"
+            />
+            <figcaption>
+              <b>Scan to chat on WhatsApp</b>
+              <span>Point your phone&apos;s camera at the code</span>
+            </figcaption>
+          </figure>
         </div>
       </section>
     </main>

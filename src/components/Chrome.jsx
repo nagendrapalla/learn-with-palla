@@ -8,7 +8,7 @@ import { toggleTheme, useTheme } from "../lib/theme.js";
 const navigation = [
   { to: "/", label: "Home" },
   { to: "/courses", label: "Courses" },
-  { to: "/about", label: "About me" },
+  { to: "/about", label: "About" },
 ];
 
 export function Brand() {
@@ -24,11 +24,17 @@ export function Brand() {
   );
 }
 
-export function ThemeToggle() {
+export function ThemeToggle({ className = "" }) {
   const theme = useTheme();
   const label = theme === "dark" ? "Switch to light theme" : "Switch to dark theme";
   return (
-    <button className="theme-toggle" type="button" onClick={toggleTheme} aria-label={label} title={label}>
+    <button
+      className={`theme-toggle ${className}`.trim()}
+      type="button"
+      onClick={toggleTheme}
+      aria-label={label}
+      title={label}
+    >
       <Icon name={theme === "dark" ? "sun" : "moon"} />
     </button>
   );
@@ -53,7 +59,6 @@ export function Header() {
     <header className="site-header">
       <div className="container header-inner">
         <Brand />
-        <ThemeToggle />
         <button
           className="menu-toggle"
           type="button"
@@ -78,7 +83,6 @@ export function Header() {
             ))}
           </nav>
           <AccountControl className="header-account" />
-          <Link className="btn btn-primary header-cta" to="/courses">Start learning</Link>
         </div>
       </div>
     </header>

@@ -28,13 +28,14 @@ const makeHow = (course) => {
 const makeFaq = (course, allOpen) => {
   const set = faqSets[course.faqSet];
   const version = course.runtimeCopy?.versionQuestion ? [{ q: course.runtimeCopy.versionQuestion, a: course.runtimeCopy.versionAnswer }] : [];
-  if (set) return [...set.faq.slice(0, 2), ...version, ...set.faq.slice(2)];
+  const extra = course.faqExtra || [];
+  if (set) return [...set.faq.slice(0, 2), ...version, ...extra, ...set.faq.slice(2)];
   const name = course.shortTitle || course.title;
   return [
     { q: "Do I need to know programming already?", a: `No. The setup page starts from installing ${name}, and Module 1 assumes nothing. If you already program in another language, you can move through the early modules quickly.` },
     { q: "What do I need?", a: `A computer running Windows, macOS or Linux, an internet connection for the install, and a text editor. ${name} and every tool the course uses are free.` },
     ...version,
-    ...(course.faqExtra || []),
+    ...extra,
     ...(!allOpen ? [{ q: "Why are some modules not open yet?", a: "Each lesson is written, and every example in it is run and verified, before it is published. So modules open in order." }] : []),
     { q: "Is it free? How is my progress saved?", a: "It is free for life. For now your progress is saved in your own browser." },
   ];
@@ -132,6 +133,53 @@ function SqlArt() {
   );
 }
 
+const AF_SHEET = [
+  [<><b className="k">Metric</b>{"     "}<b className="k">This week</b>{"  "}<b className="k">WoW</b></>, 28],
+  [<>Revenue{"      "}<u>48,200</u>{"     "}<i className="s">+6.2%</i></>, 30],
+  [<>Orders{"       "}<u>412</u>{"        "}<i className="s">+3.1%</i></>, 28],
+  [<>AOV{"          "}<u>117.0</u>{"      "}<i className="s">+2.9%</i></>, 28],
+  [<><b className="f">=XLOOKUP</b>(<i className="s">"Revenue"</i>, Metric, ThisWeek)</>, 42],
+];
+
+function AnalyticsArt() {
+  return (
+    <div className="pc-art" aria-hidden="true">
+      <div className="pc-term pc-sheet">
+        <div className="pc-term-bar"><i /><i /><i /><span>weekly-kpis.xlsx</span></div>
+        <pre>
+          {AF_SHEET.map(([line, width], index) => (
+            <span className="pc-line" style={{ "--i": index, "--n": width }} key={index}>{line}</span>
+          ))}
+          <span className="pc-out" style={{ "--i": AF_SHEET.length }}><em>Insight</em> Revenue up on AOV, not volume</span>
+          <span className="pc-out" style={{ "--i": AF_SHEET.length + 1 }}>Check: totals reconcile to finance export<i className="pc-cursor" /></span>
+        </pre>
+      </div>
+      <div className="pc-logo">
+        <svg viewBox="0 0 24 24" role="img" aria-label="Spreadsheet" fill="none" stroke="#34D399" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round">
+          <rect x="3.5" y="3.5" width="17" height="17" rx="2.5" />
+          <path d="M3.5 9h17M3.5 14.5h17M9 3.5v17M14.5 3.5v17" />
+        </svg>
+      </div>
+      <div className="pc-bars">
+        {[62, 48, 78, 56, 88].map((height, index) => <span key={index} data-tone={index} style={{ "--h": `${height}%`, "--d": `${index * 0.18}s` }} />)}
+      </div>
+    </div>
+  );
+}
+
+const KIND_LABEL = { review: "Review", interview: "Interview", setup: "Setup", overview: "Overview" };
+const itemLabel = (page, projectNumbers) => {
+  if (page.kind === "lesson") return `Lesson ${page.number}`;
+  if (page.kind === "project") return `Project ${projectNumbers.get(page.id) ?? page.number}`;
+  return KIND_LABEL[page.kind] || "";
+};
+const HeroArt = ({ slug }) => {
+  if (slug === "python") return <PythonArt />;
+  if (slug === "sql-for-data-analysts") return <SqlArt />;
+  if (slug === "analytics-foundations") return <AnalyticsArt />;
+  return null;
+};
+
 // A colourful scene of questions and answers: four speech bubbles, a lightbulb and a tick.
 function InterviewArt() {
   return (
@@ -213,6 +261,7 @@ function HowArt() {
 // A module is a card. The lessons open underneath it, so the page stays short.
 function ModuleCard({ course, module, completed, open, projectNumbers }) {
   const pages = module.published;
+  const roadmap = [...pages, ...module.upcoming];
   const lessons = pages.filter((page) => page.kind === "lesson" || page.kind === "project");
   const done = pages.filter((page) => course.lessons.includes(page) && completed.has(page.id)).length;
   const countable = pages.filter((page) => course.lessons.includes(page)).length;
@@ -223,7 +272,7 @@ function ModuleCard({ course, module, completed, open, projectNumbers }) {
     module.projectCount ? `${module.projectCount} projects` : null,
     lessons.length && !module.projectCount ? `${lessons.length} lessons` : null,
     module.plannedLessons && planned ? `${module.plannedLessons} lessons planned` : null,
-    !lessons.length && pages.length ? `${pages.length} pages` : null,
+    !module.projectCount && !module.plannedLessons && roadmap.length ? `${roadmap.length} ${roadmap.length === 1 ? "page" : "pages"}` : null,
   ].filter(Boolean).join(" · ");
   return (
     <li className={`pc-mod${planned ? " is-planned" : ""}`}>
@@ -240,7 +289,7 @@ function ModuleCard({ course, module, completed, open, projectNumbers }) {
             {pages.map((page) => (
               <li key={page.id} className={completed.has(page.id) ? "is-done" : undefined}>
                 <Link to={lessonPath(page)}>
-                  <span>{page.kind === "lesson" ? `Lesson ${page.number}` : page.kind === "project" ? `Project ${projectNumbers.get(page.id) ?? page.number}` : { review: "Review", interview: "Interview", setup: "Setup" }[page.kind] || ""}</span>
+                  <span>{itemLabel(page, projectNumbers)}</span>
                   {projectName(page.title)}
                   {completed.has(page.id) ? <Icon name="check" /> : null}
                 </Link>
@@ -249,7 +298,7 @@ function ModuleCard({ course, module, completed, open, projectNumbers }) {
             {module.upcoming.map((page) => (
               <li key={page.id} className="is-soon">
                 <span className="pc-soon">
-                  <span>{page.kind === "lesson" ? `Lesson ${page.number}` : `Project ${projectNumbers.get(page.id) ?? page.number}`}</span>
+                  <span>{itemLabel(page, projectNumbers)}</span>
                   {projectName(page.title)}
                   <em>Coming soon</em>
                 </span>
@@ -286,22 +335,28 @@ export default function LevelCoursePage({ course }) {
   const openModules = modules.filter((m) => m.published.length).length;
   const allOpen = openModules === modules.length;
 
-  // What the course holds, counted from the pages that exist.
+  // What the course holds, counted from the outline (live pages when open, planned counts when not).
   const lessonPages = course.pages.filter((page) => page.kind === "lesson");
   const projectNumbers = new Map(
     course.items.filter((item) => item.kind === "project").map((item, idx) => [item.id, idx + 1]),
   );
-  const projectPages = course.pages.filter((page) => page.kind === "project");
-  const interviewPages = course.pages.filter((page) => page.kind === "interview");
-  const projectModule = modules.find((m) => m.published.some((page) => page.kind === "project"));
-  const interviewModule = modules.find((m) => m.published.length && m.published.every((page) => page.kind === "interview"));
-  const questionCount = interviewModule ? sum(interviewModule.published, (page) => page.questions || 0) : 0;
+  const projectItems = course.items.filter((item) => item.kind === "project");
+  const projectPages = projectItems.filter((page) => page.published);
+  const interviewItems = course.items.filter((item) => item.kind === "interview");
+  const interviewPages = interviewItems.filter((page) => page.published);
+  const interviewModule = modules.find((m) => {
+    const items = [...m.published, ...m.upcoming];
+    return items.length && items.every((page) => page.kind === "interview");
+  });
+  const interviewRoadmap = interviewModule ? [...interviewModule.published, ...interviewModule.upcoming] : interviewItems;
+  const questionCount = sum(interviewRoadmap, (page) => page.questions || 0);
   const snapshot = [
     [modules.length, "modules"],
     [lessonPages.length || course.totalLessons, "lessons"],
-    [projectPages.length || course.totalProjects, projectPages.length === 1 ? "project" : "projects"],
-    interviewPages.length ? [interviewPages.length, "interview sets"] : [levels.length, levels.length === 1 ? "level" : "levels"],
+    [projectItems.length || course.totalProjects, (projectItems.length || course.totalProjects) === 1 ? "project" : "projects"],
+    interviewRoadmap.length ? [interviewRoadmap.length, "interview sets"] : [levels.length, levels.length === 1 ? "path" : "levels"],
   ];
+  const heroArt = <HeroArt slug={course.slug} />;
 
   const how = makeHow(course);
   const faq = makeFaq(course, allOpen);
@@ -336,7 +391,7 @@ export default function LevelCoursePage({ course }) {
             ) : null}
             <p className="pc-facts">{snapshot.map(([value, label]) => `${value} ${label}`).join(" · ")}</p>
           </div>
-          {course.slug === "python" ? <PythonArt /> : course.slug === "sql-for-data-analysts" ? <SqlArt /> : <Snapshot items={snapshot} />}
+          {heroArt || <Snapshot items={snapshot} />}
         </div>
       </section>
 
@@ -390,14 +445,14 @@ export default function LevelCoursePage({ course }) {
         </div>
       </section>
 
-      {projectModule ? (
+      {projectItems.length ? (
         <section className="pc-build" aria-labelledby="build-heading">
           <div className="container">
             <div className="pc-build-head">
               <div>
                 <span className="kicker">What you will build</span>
-                <h2 id="build-heading">{projectPages.length} projects, <em>small to demanding</em></h2>
-                <p>{course.runtimeCopy?.projectsNote || "Each one starts from data that looks like the real thing and ends with a program you can show."}</p>
+                <h2 id="build-heading">{projectItems.length} projects, <em>small to demanding</em></h2>
+                <p>{course.runtimeCopy?.projectsNote || "Each one starts from data that looks like the real thing and ends with work you can show."}</p>
               </div>
               <ul className="pc-legend" aria-label="Difficulty">
                 {["Starter", "Intermediate", "Advanced"].map((name, index) => (
@@ -406,9 +461,9 @@ export default function LevelCoursePage({ course }) {
               </ul>
             </div>
             <ol className="pc-proj">
-              {projectPages.map((page, index) => (
-                <li key={page.id}>
-                  <Link to={lessonPath(page)}>
+              {projectItems.map((page, index) => {
+                const body = (
+                  <>
                     <span className="pc-proj-art">
                       <ProjectArt id={page.id} />
                       <b>{String(index + 1).padStart(2, "0")}</b>
@@ -419,45 +474,59 @@ export default function LevelCoursePage({ course }) {
                       {page.tags?.length ? <span className="pc-tags">{page.tags.map((tag) => <em key={tag}>{tag}</em>)}</span> : null}
                       <span className="pc-proj-foot">
                         <span>{page.minutes ? `${page.minutes} min` : "Project"}</span>
-                        <span>Open <Icon name="arrow" /></span>
+                        <span>{page.published ? <>Open <Icon name="arrow" /></> : "Coming soon"}</span>
                       </span>
                     </span>
-                  </Link>
-                </li>
-              ))}
+                  </>
+                );
+                return (
+                  <li key={page.id} className={page.published ? undefined : "is-soon"}>
+                    {page.published ? <Link to={lessonPath(page)}>{body}</Link> : <div className="pc-proj-card">{body}</div>}
+                  </li>
+                );
+              })}
             </ol>
           </div>
         </section>
       ) : null}
 
-      {interviewModule ? (
+      {interviewRoadmap.length ? (
         <section className="pc-sec pc-soft" aria-labelledby="interview-heading">
           <div className="container pc-iv">
             <div className="pc-iv-intro">
               <span className="kicker">Interview practice</span>
               <h2 id="interview-heading">Questions, <em>module by module</em></h2>
-              <p>One page of questions for each module, from basic to advanced, with every answer open so you can read straight down.</p>
+              <p>One page of questions for each learning module, with every answer open so you can read straight down.</p>
               <InterviewArt />
               <ul className="pc-iv-facts">
-                <li><b>{questionCount}</b> questions</li>
-                <li><b>{interviewModule.published.length}</b> pages</li>
-                <li><b>3</b> levels</li>
+                <li><b>{questionCount || "—"}</b> questions</li>
+                <li><b>{interviewRoadmap.length}</b> pages</li>
+                <li><b>{levels.length}</b> {levels.length === 1 ? "path" : "levels"}</li>
               </ul>
-              <Link className="btn btn-primary" to={lessonPath(interviewModule.published[0])}>Start with the first page <Icon name="arrow" /></Link>
+              {interviewPages[0] ? (
+                <Link className="btn btn-primary" to={lessonPath(interviewPages[0])}>Start with the first page <Icon name="arrow" /></Link>
+              ) : (
+                <p className="pc-iv-soon">Interview pages open with the course.</p>
+              )}
             </div>
             <ol className="pc-iv-list">
-              {interviewModule.published.map((page, index) => (
-                <li key={page.id}>
-                  <Link to={lessonPath(page)}>
+              {interviewRoadmap.map((page, index) => {
+                const row = (
+                  <>
                     <span className="pc-iv-no">{String(index + 1).padStart(2, "0")}</span>
                     <span className="pc-iv-text">
                       <strong>{projectName(page.title)}</strong>
-                      <small>{page.questions ? `${page.questions} questions` : "Questions and answers"}</small>
+                      <small>{page.questions ? `${page.questions} questions` : page.published ? "Questions and answers" : "Coming soon"}</small>
                     </span>
-                    <Icon name="arrow" />
-                  </Link>
-                </li>
-              ))}
+                    {page.published ? <Icon name="arrow" /> : <em>Soon</em>}
+                  </>
+                );
+                return (
+                  <li key={page.id}>
+                    {page.published ? <Link to={lessonPath(page)}>{row}</Link> : <span className="pc-iv-soon-row">{row}</span>}
+                  </li>
+                );
+              })}
             </ol>
           </div>
         </section>

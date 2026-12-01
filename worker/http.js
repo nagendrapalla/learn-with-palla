@@ -26,34 +26,59 @@ function originFromUrl(value) {
   }
 }
 
+function isLoopbackOrigin(origin) {
+  try {
+    const host = new URL(origin).hostname;
+    return host === "localhost" || host === "127.0.0.1" || host === "::1" || host === "[::1]";
+  } catch {
+    return false;
+  }
+}
+
 /**
  * Browser-facing origin for starting OAuth (Vite :5173 locally).
  * Do not use this alone on the Google callback — Referer is accounts.google.com.
  * The auth handler stores the origin in a cookie at start time.
+ *
+ * Locally, prefer APP_ORIGIN when the request is on loopback so `localhost` and
+ * `127.0.0.1` do not mint different Google redirect_uri values (and split cookies).
  */
 export function publicOrigin(request, env) {
+  let origin = null;
+
   const xfHost = request.headers.get("X-Forwarded-Host");
   if (xfHost) {
     const host = xfHost.split(",")[0].trim();
     const proto = (request.headers.get("X-Forwarded-Proto") || "http").split(",")[0].trim();
-    return `${proto}://${host}`;
+    origin = `${proto}://${host}`;
   }
 
-  const origin = request.headers.get("Origin");
-  if (origin) return origin;
+  if (!origin) {
+    const headerOrigin = request.headers.get("Origin");
+    if (headerOrigin) origin = headerOrigin;
+  }
 
-  const referer = request.headers.get("Referer");
-  if (referer) {
-    const fromReferer = originFromUrl(referer);
-    // Ignore Google (and other IdP) referers on the callback path.
-    if (fromReferer && !/\.google\.com$/i.test(new URL(fromReferer).hostname) && new URL(fromReferer).hostname !== "google.com") {
-      return fromReferer;
+  if (!origin) {
+    const referer = request.headers.get("Referer");
+    if (referer) {
+      const fromReferer = originFromUrl(referer);
+      // Ignore Google (and other IdP) referers on the callback path.
+      if (
+        fromReferer &&
+        !/\.google\.com$/i.test(new URL(fromReferer).hostname) &&
+        new URL(fromReferer).hostname !== "google.com"
+      ) {
+        origin = fromReferer;
+      }
     }
   }
 
-  if (env.APP_ORIGIN) return String(env.APP_ORIGIN).replace(/\/$/, "");
+  const preferred = env.APP_ORIGIN ? String(env.APP_ORIGIN).replace(/\/$/, "") : null;
+  if (preferred && (!origin || (isLoopbackOrigin(origin) && isLoopbackOrigin(preferred)))) {
+    return preferred;
+  }
 
-  return new URL(request.url).origin;
+  return origin || new URL(request.url).origin;
 }
 
 /** Reject cross-site state-changing calls when an Origin header is present. */

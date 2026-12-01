@@ -42,15 +42,17 @@ Progress (completed lessons and the last lesson opened) is saved in the visitor'
 Code layout: `src/pages/` (pages), `src/components/` (header, footer, lesson shell, course cards and outline), `src/lib/` (curriculum data helpers, progress store, theme), and `styles.css` (all styling; light by default, with a dark theme switch).
 
 ## Run it locally
-Install dependencies with `npm install`, then start the development server with `npm run dev`.
+Install dependencies with `npm install`, then start the site with `npm run dev` and open **http://127.0.0.1:5173/** (Vite binds to `127.0.0.1` so Google login matches the local OAuth redirect).
 
 Create a production build with `npm run build` and serve it locally with `npm run preview`.
 
 ### Google login + sync (optional)
 1. Create D1 and set `database_id` in `wrangler.jsonc` (`npx wrangler d1 create lwp-progress`).
 2. Copy `.dev.vars.example` → `.dev.vars` and `.env.example` → `.env` (`VITE_AUTH_ENABLED=true`).
-3. `npm run db:migrate:local`, then run `npm run dev:api` and `npm run dev` together.
-4. Full steps, secrets, and **future migration off Cloudflare/D1**: [`docs/AUTH_AND_SYNC.md`](docs/AUTH_AND_SYNC.md).
+3. In Google Cloud, add redirect URI `http://127.0.0.1:5173/api/auth/callback`.
+4. `npm run db:migrate:local`, then `npm run dev:local` (or `dev:api` + `dev` in two terminals).
+5. Open **http://127.0.0.1:5173/** — not `:8787` (API only) and not `localhost` (breaks OAuth cookies).
+6. Full steps, secrets, and **future migration off Cloudflare/D1**: [`docs/AUTH_AND_SYNC.md`](docs/AUTH_AND_SYNC.md).
 
 ## URLs and SEO
 URLs follow `/<course-name>/<page-title>`:

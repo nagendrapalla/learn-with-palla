@@ -6,6 +6,7 @@
   "scripts": {
     "dev": "vite",
     "dev:api": "node scripts/ensure-dist.mjs && wrangler dev --port 8787",
+    "dev:local": "node scripts/dev-local.mjs",
     "build": "node scripts/catalogue-index.mjs && node scripts/practice-packs.mjs && vite build && node scripts/prerender.mjs && node scripts/hosting.mjs",
     "preview": "vite preview",
     "deploy": "npm run build && wrangler deploy",
@@ -23,7 +24,8 @@
     "verify:python": "node scripts/verify-python.mjs",
     "verify:java": "node scripts/verify-java.mjs",
     "verify:js": "node scripts/verify-js.mjs",
-    "verify:sql": "node scripts/verify-sql.mjs"
+    "verify:sql": "node scripts/verify-sql.mjs",
+    "verify:analytics": "node scripts/verify-analytics.mjs"
   },
   "dependencies": {
     "react": "^19.1.0",

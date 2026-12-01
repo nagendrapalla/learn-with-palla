@@ -10,6 +10,7 @@ import { collectPacks, loadPages, packFiles } from "./lib/python-content.mjs";
 import { collectPacks as collectJavaPacks, loadPages as loadJavaPages, packFiles as javaPackFiles } from "./lib/java-content.mjs";
 import { collectPacks as collectJsPacks, loadPages as loadJsPages, packFiles as jsPackFiles } from "./lib/js-content.mjs";
 import { renderDatasetSql } from "./lib/sql-datasets.mjs";
+import { AF_PACKS } from "./lib/analytics-packs.mjs";
 
 // A small zip writer (deflate, no extras), so the project needs no archive library.
 function crc32(buffer) {
@@ -161,6 +162,14 @@ const sqlFiles = {
   "sql-practice-datasets/sqlite_setup.sql": renderDatasetSql("sqlite"),
 };
 fs.writeFileSync(path.join(out, "sql-for-data-analysts", "datasets.zip"), zip(sqlFiles));
+
+fs.mkdirSync(path.join(out, "analytics-foundations"), { recursive: true });
+for (const pack of AF_PACKS) {
+  const folder = `af-${pack.slug}`;
+  const named = Object.fromEntries(Object.entries(pack.files).map(([name, text]) => [`${folder}/${name}`, text]));
+  fs.writeFileSync(path.join(out, "analytics-foundations", `${pack.slug}.zip`), zip(named));
+}
+
 console.log(
-  `Practice packs: ${packs.length} Python written${packs.length ? ` (${packs.map((p) => p.slug).join(", ")})` : ""}, ${javaPacks.length} Java written${javaPacks.length ? ` (${javaPacks.map((p) => p.slug).join(", ")})` : ""}, ${jsPacks.length} JavaScript written${jsPacks.length ? ` (${jsPacks.map((p) => p.slug).join(", ")})` : ""}, 1 SQL dataset pack written.`,
+  `Practice packs: ${packs.length} Python written${packs.length ? ` (${packs.map((p) => p.slug).join(", ")})` : ""}, ${javaPacks.length} Java written${javaPacks.length ? ` (${javaPacks.map((p) => p.slug).join(", ")})` : ""}, ${jsPacks.length} JavaScript written${jsPacks.length ? ` (${jsPacks.map((p) => p.slug).join(", ")})` : ""}, 1 SQL dataset pack written, ${AF_PACKS.length} Analytics Foundations packs written (${AF_PACKS.map((p) => p.slug).join(", ")}).`,
 );
