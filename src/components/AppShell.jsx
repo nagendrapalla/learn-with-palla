@@ -79,13 +79,17 @@ export function AppShell({ lesson: lessonMatch, children }) {
           {lessonMatch ? <LessonSidebar lesson={lessonMatch} /> : null}
         </div>
         <div className="sidebar-foot">
-          <Link className="sidebar-home" to="/">Home</Link>
-          <AccountControl className="sidebar-account" />
-          <ThemeToggle />
-        </div>
-        <div className="sidebar-legal">
-          <Link to="/privacy">Privacy</Link>
-          <CookieSettingsLink className="link-button" />
+          <div className="sidebar-meta">
+            <nav className="sidebar-legal" aria-label="Sidebar links">
+              <Link to="/">Home</Link>
+              <Link to="/privacy">Privacy</Link>
+              <CookieSettingsLink className="link-button" />
+            </nav>
+            <div className="sidebar-meta-actions">
+              <AccountControl className="sidebar-account" />
+              <ThemeToggle />
+            </div>
+          </div>
         </div>
       </aside>
       {open ? <div className="sidebar-backdrop" onClick={() => setOpen(false)} aria-hidden="true" /> : null}

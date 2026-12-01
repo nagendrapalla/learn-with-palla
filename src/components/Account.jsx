@@ -35,36 +35,35 @@ export function AccountControl({ className = "" }) {
     return <span className={`account-control is-loading ${className}`.trim()} aria-hidden="true" />;
   }
   if (!user) {
+    const signInLabel = className.includes("sidebar-account") ? "Sign in" : "Sign in with Google";
     return (
       <button className={`btn btn-ghost account-control ${className}`.trim()} type="button" onClick={signIn}>
-        Sign in with Google
+        {signInLabel}
       </button>
     );
   }
 
-  const label = user.name || user.email;
+  const label = user.name || user.email || "Account";
 
   return (
     <div className={`account-control is-signed-in ${className}`.trim()} ref={rootRef}>
       <button
         className="account-menu-trigger"
         type="button"
+        aria-label={label}
         aria-expanded={open}
         aria-haspopup="menu"
         aria-controls={menuId}
+        title={label}
         onClick={() => setOpen((value) => !value)}
       >
         {user.picture ? (
-          <img className="account-avatar" src={user.picture} alt="" width="28" height="28" referrerPolicy="no-referrer" />
+          <img className="account-avatar" src={user.picture} alt="" width="32" height="32" referrerPolicy="no-referrer" />
         ) : (
           <span className="account-avatar is-fallback" aria-hidden="true">
             <Icon name="user" />
           </span>
         )}
-        <span className="account-email" title={user.email}>
-          {label}
-        </span>
-        <Icon name="chevron" className={`account-chevron${open ? " is-open" : ""}`} />
       </button>
       {open ? (
         <div className="account-menu" id={menuId} role="menu" aria-label="Account">
