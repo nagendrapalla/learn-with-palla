@@ -151,7 +151,7 @@ function Next({ preview, lesson }) {
   if (!preview) return previousLink ? <aside className="art-next" aria-label="Previous lesson">{previousLink}</aside> : null;
 
   const entry = preview.id ? course?.byId.get(preview.id) : course?.byNumber.get(preview.day);
-  const title = entry?.title || preview.title;
+  const title = entry?.title || preview.title || preview.label;
   const label = preview.label || (entry ? nameOf(entry) : `${course?.unit || "Lesson"} ${preview.day}`);
   return (
     <aside className="art-next" aria-label="Next lesson">
@@ -203,8 +203,8 @@ function SectionPanel({ sections, active, done, reading }) {
   );
 }
 
-// Practice opens in a popup with one tab per question (five at most), so the lesson itself stays short.
-const MAX_QUESTIONS = 5;
+// Practice opens in a popup with one tab per question (six at most), so the lesson itself stays short.
+const MAX_QUESTIONS = 6;
 
 function PracticeDialog({ open, onClose, exercises, day }) {
   const ref = useRef(null);
@@ -320,7 +320,7 @@ function QuizLauncher({ lesson, state }) {
   const label = state.quiz.submitted ? "Review your answers" : answered ? `Continue the quiz (${answered}/${all.length})` : `Take the quiz (${all.length} questions)`;
   return (
     <div className="art-quiz">
-      <p>{state.quiz.submitted ? <>You scored <b>{correct} / {all.length}</b>. Review the explanations or try again.</> : (lesson.format === "python" || lesson.format === "java" || lesson.format === "javascript" ? `${all.length} short questions on concepts, scenarios and a few harder cases. Your answers are saved in this browser.` : "Ten short questions on concepts, scenarios and one advanced case. Your answers are saved in this browser.")}</p>
+      <p>{state.quiz.submitted ? <>You scored <b>{correct} / {all.length}</b>. Review the explanations or try again.</> : (["python", "java", "javascript", "sql"].includes(lesson.format) ? `${all.length} short questions on concepts, scenarios and a few harder cases. Your answers are saved in this browser.` : "Ten short questions on concepts, scenarios and one advanced case. Your answers are saved in this browser.")}</p>
       <button type="button" className="eng-btn" onClick={() => setOpen(true)}>{label}</button>
       <QuizDialog open={open} onClose={() => setOpen(false)} />
     </div>
@@ -413,7 +413,7 @@ export default function ArticleLesson({ lesson }) {
       <div className="art-cols">
       <article className="art" ref={rootRef}>
         <header className="art-head">
-          <p className="art-eyebrow">{lesson.eyebrow || `${course?.unit || "Lesson"} ${lesson.dayNumber} · ${course?.groupLabel || "Chapter"} ${lesson.chapterNumber}`} · {lesson.estimatedMinutes || parseInt(lesson.estimatedDuration, 10)} min{lesson.format === "python" || lesson.format === "java" || lesson.format === "javascript" ? "" : " read"}</p>
+          <p className="art-eyebrow">{lesson.eyebrow || `${course?.unit || "Lesson"} ${lesson.dayNumber} · ${course?.groupLabel || "Chapter"} ${lesson.chapterNumber}`} · {lesson.estimatedMinutes || parseInt(lesson.estimatedDuration, 10)} min{["python", "java", "javascript", "sql"].includes(lesson.format) ? "" : " read"}</p>
           <h1 style={{ "--chars": lesson.title.length }}>{lesson.title}</h1>
           <p className="art-dek">{lesson.dek || lesson.introduction}</p>
         </header>

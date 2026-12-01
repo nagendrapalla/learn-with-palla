@@ -1029,16 +1029,17 @@
       "moduleCount": 3
     },
     "sql-for-data-analysts": {
-      "publishedCount": 0,
-      "totalLessons": 26,
-      "totalProjects": 4,
-      "firstPath": "/sql-for-data-analysts",
+      "publishedCount": 63,
+      "totalLessons": 48,
+      "totalProjects": 15,
+      "firstPath": "/sql-for-data-analysts/select-where-and-order-by",
       "levelIds": [
         "beginner",
         "intermediate",
-        "advanced"
+        "advanced",
+        "practice"
       ],
-      "moduleCount": 4
+      "moduleCount": 16
     },
     "data-analysis-with-pandas": {
       "publishedCount": 0,

@@ -48,6 +48,7 @@
 .art a.art-ext::after { content: "\2197"; margin-left: 2px; font-size: 0.8em; text-decoration: none; display: inline-block; }
 .art a.art-ext:hover { text-decoration-thickness: 2px; }
 .py-code-out { margin-top: -10px; }
+.py-solution .py-code-out { margin-top: 10px; }
 .py-code-out .py-output { border-top: 0; }
 .py-code-note { margin: 0 !important; padding: 10px 18px 14px; color: var(--code-muted); font-size: 0.9rem !important; line-height: 1.6 !important; border-top: 1px solid var(--code-line); }
 .art-aside.is-warn { border-left-color: var(--amber); }
@@ -66,7 +67,7 @@
 .py-link { padding: 0; border: 0; background: none; color: var(--accent); font-weight: 600; text-decoration: underline; text-underline-offset: 3px; cursor: pointer; }
 .py-solution { margin: 12px 0 6px; border-top: 1px solid var(--line); }
 .py-solution > summary { padding: 12px 0; font-weight: 650; cursor: pointer; }
-.art .py-solution-warn { color: var(--muted); font-size: 0.88rem; }
+.art .py-solution-warn { margin: 0 0 10px; color: var(--muted); font-size: 0.88rem; }
 .py-solved { display: inline-flex; align-items: center; gap: 8px; margin-top: 8px; font-weight: 600; cursor: pointer; }
 .py-solved input { width: 18px; height: 18px; accent-color: var(--good); }
 

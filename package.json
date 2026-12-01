@@ -22,7 +22,8 @@
     "packs": "node scripts/practice-packs.mjs",
     "verify:python": "node scripts/verify-python.mjs",
     "verify:java": "node scripts/verify-java.mjs",
-    "verify:js": "node scripts/verify-js.mjs"
+    "verify:js": "node scripts/verify-js.mjs",
+    "verify:sql": "node scripts/verify-sql.mjs"
   },
   "dependencies": {
     "react": "^19.1.0",

@@ -1,5 +1,5 @@
-// A colourful picture for each Python project: a small scene drawn in SVG, no files to load.
-// The key is the project's id in the course outline. A project without a picture gets the plain chart.
+// A colourful picture for each project: a small scene drawn in SVG, no files to load.
+// The key is the project's id in the course outline. SQL ids without art fall back to SqlProjectArt.
 
 const W = "#FFFFFF";
 const Frame = ({ from, to, id, children }) => (
@@ -18,6 +18,152 @@ const Frame = ({ from, to, id, children }) => (
 );
 
 const ART = {
+  "m05-p01": () => (
+    <Frame id="sql-mailing" from="#93C5FD" to="#2563EB">
+      <rect x="28" y="20" width="264" height="110" rx="12" fill={W} />
+      {[36, 62, 88].map((y, i) => (
+        <g key={y}>
+          <circle cx="52" cy={y + 8} r="10" fill={i === 0 ? "#2563EB" : "#DBEAFE"} />
+          <rect x="72" y={y + 2} width={[94, 78, 110][i]} height="8" rx="4" fill="#1E40AF" opacity="0.8" />
+          <rect x="214" y={y} width="58" height="14" rx="7" fill={i === 0 ? "#DBEAFE" : "#EFF6FF"} />
+        </g>
+      ))}
+      <circle cx="256" cy="40" r="14" fill="#2563EB" />
+      <path d="M249 40 h14 m-5 -5 l5 5 -5 5" stroke={W} strokeWidth="2.8" fill="none" strokeLinecap="round" strokeLinejoin="round" />
+    </Frame>
+  ),
+  "m05-p02": () => (
+    <Frame id="sql-top10" from="#FDE68A" to="#F59E0B">
+      <rect x="28" y="20" width="264" height="110" rx="12" fill={W} />
+      {[0, 1, 2, 3, 4].map((i) => (
+        <g key={i}>
+          <rect x="44" y={34 + i * 17} width="24" height="11" rx="5.5" fill={i === 0 ? "#D97706" : "#FDE68A"} />
+          <rect x="78" y={35 + i * 17} width={186 - i * 28} height="9" rx="4.5" fill={i === 0 ? "#F59E0B" : "#FCD34D"} />
+        </g>
+      ))}
+    </Frame>
+  ),
+  "m05-p03": () => (
+    <Frame id="sql-q1audit" from="#6EE7B7" to="#059669">
+      <rect x="30" y="22" width="166" height="106" rx="12" fill={W} />
+      <rect x="30" y="22" width="166" height="24" rx="12" fill="#047857" />
+      {[0, 1, 2].map((r) => [0, 1, 2, 3].map((c) => <rect key={`${r}-${c}`} x={44 + c * 36} y={56 + r * 20} width="26" height="14" rx="4" fill={r === 1 && c < 3 ? "#10B981" : "#D1FAE5"} />))}
+      <rect x="212" y="28" width="78" height="94" rx="12" fill={W} />
+      <circle cx="251" cy="64" r="18" fill="#10B981" />
+      <path d="M243 64 l6 6 11 -12" stroke={W} strokeWidth="3.5" fill="none" strokeLinecap="round" strokeLinejoin="round" />
+      <rect x="226" y="96" width="50" height="8" rx="4" fill="#A7F3D0" />
+    </Frame>
+  ),
+  "m05-p04": () => (
+    <Frame id="sql-status" from="#DDD6FE" to="#7C3AED">
+      <rect x="24" y="22" width="106" height="106" rx="10" fill={W} />
+      {[38, 60, 82, 104].map((y, i) => <rect key={y} x="38" y={y} width={[74, 58, 66, 48][i]} height="9" rx="4.5" fill={i % 2 ? "#F43F5E" : "#C4B5FD"} />)}
+      <path d="M144 75 h28 m-8 -8 l8 8 -8 8" stroke={W} strokeWidth="4.5" fill="none" strokeLinecap="round" strokeLinejoin="round" />
+      <rect x="186" y="22" width="110" height="106" rx="10" fill={W} />
+      {[38, 62, 86].map((y, i) => <rect key={y} x="200" y={y} width={[80, 66, 52][i]} height="12" rx="6" fill={i === 0 ? "#7C3AED" : "#A78BFA"} />)}
+    </Frame>
+  ),
+  "m05-p05": () => (
+    <Frame id="sql-kpi" from="#A5F3FC" to="#0284C7">
+      <rect x="26" y="18" width="268" height="114" rx="12" fill={W} />
+      <path d="M44 112 L94 86 L142 96 L196 58 L272 38 V116 H44 Z" fill="#BAE6FD" />
+      <path d="M44 112 L94 86 L142 96 L196 58 L272 38" stroke="#0284C7" strokeWidth="4" fill="none" strokeLinecap="round" strokeLinejoin="round" />
+      {[[94, 86], [142, 96], [196, 58], [272, 38]].map(([x, y]) => <circle key={x} cx={x} cy={y} r="5.5" fill={W} stroke="#0284C7" strokeWidth="3" />)}
+    </Frame>
+  ),
+  "m11-p01": () => (
+    <Frame id="sql-netrev" from="#99F6E4" to="#0D9488">
+      <rect x="24" y="22" width="272" height="106" rx="12" fill={W} />
+      {[[48, 76, "#14B8A6"], [94, 24, "#F43F5E"], [140, 52, "#0F766E"], [186, 68, "#14B8A6"], [232, 18, "#F43F5E"]].map(([x, h, fill], i) => (
+        <rect key={i} x={x} y={110 - h} width="32" height={h} rx="6" fill={fill} />
+      ))}
+    </Frame>
+  ),
+  "m11-p02": () => (
+    <Frame id="sql-orphans" from="#FBCFE8" to="#DB2777">
+      <rect x="28" y="22" width="90" height="106" rx="10" fill={W} />
+      <rect x="202" y="22" width="90" height="106" rx="10" fill={W} />
+      {[38, 62, 86].map((y, i) => (
+        <g key={y}>
+          <rect x="42" y={y} width="62" height="12" rx="6" fill={i === 1 ? "#F43F5E" : "#FCE7F3"} />
+          <rect x="216" y={y} width="62" height="12" rx="6" fill={i === 2 ? "#F43F5E" : "#FCE7F3"} />
+        </g>
+      ))}
+      <path d="M124 44 H196" stroke={W} strokeWidth="3.5" />
+      <circle cx="160" cy="76" r="14" fill="#BE185D" />
+      <path d="M154 70 l12 12 m0 -12 l-12 12" stroke={W} strokeWidth="3" strokeLinecap="round" />
+    </Frame>
+  ),
+  "m11-p03": () => (
+    <Frame id="sql-org" from="#C7D2FE" to="#4F46E5">
+      <rect x="24" y="18" width="272" height="114" rx="12" fill={W} />
+      <path d="M160 44 L96 78 M160 44 L224 78 M96 78 L66 108 M96 78 L126 108 M224 78 L194 108 M224 78 L254 108" stroke="#A5B4FC" strokeWidth="3" />
+      <circle cx="160" cy="40" r="13" fill="#4F46E5" />
+      {[96, 224].map((x) => <circle key={x} cx={x} cy="78" r="10" fill="#818CF8" />)}
+      {[66, 126, 194, 254].map((x) => <circle key={x} cx={x} cy="108" r="8" fill="#C7D2FE" />)}
+    </Frame>
+  ),
+  "m11-p04": () => (
+    <Frame id="sql-latest" from="#FED7AA" to="#EA580C">
+      <rect x="28" y="20" width="264" height="110" rx="12" fill={W} />
+      {[36, 62, 88].map((y, i) => (
+        <g key={y}>
+          <rect x="44" y={y} width="180" height="16" rx="8" fill={i === 0 ? "#EA580C" : "#FFEDD5"} />
+          <circle cx="256" cy={y + 8} r="9" fill={i === 0 ? "#16A34A" : "#E5E7EB"} />
+          {i === 0 ? <path d="M251 44 l3 3 7 -7" stroke={W} strokeWidth="2.5" fill="none" strokeLinecap="round" strokeLinejoin="round" /> : null}
+        </g>
+      ))}
+    </Frame>
+  ),
+  "m11-p05": () => (
+    <Frame id="sql-top3" from="#BFDBFE" to="#1D4ED8">
+      <rect x="24" y="20" width="272" height="110" rx="12" fill={W} />
+      {[[42, 74, "#1D4ED8"], [74, 56, "#3B82F6"], [106, 56, "#3B82F6"], [158, 70, "#0D9488"], [190, 50, "#14B8A6"], [222, 34, "#5EEAD4"]].map(([x, h, fill], i) => (
+        <rect key={i} x={x} y={114 - h} width="24" height={h} rx="5" fill={fill} />
+      ))}
+    </Frame>
+  ),
+  "m15-p01": () => (
+    <Frame id="sql-funnel" from="#FDE047" to="#EAB308">
+      <rect x="28" y="20" width="264" height="110" rx="12" fill={W} />
+      <rect x="48" y="34" width="224" height="18" rx="9" fill="#CA8A04" />
+      <rect x="80" y="64" width="160" height="18" rx="9" fill="#EAB308" />
+      <rect x="114" y="94" width="92" height="18" rx="9" fill="#16A34A" />
+    </Frame>
+  ),
+  "m15-p02": () => (
+    <Frame id="sql-channel" from="#FCA5A5" to="#DC2626">
+      <rect x="24" y="20" width="168" height="110" rx="12" fill={W} />
+      {[36, 58, 80, 102].map((y, i) => <rect key={y} x="40" y={y} width={[132, 102, 74, 48][i]} height="12" rx="6" fill={i === 0 ? "#DC2626" : "#FECACA"} />)}
+      <circle cx="246" cy="75" r="38" fill={W} />
+      <circle cx="246" cy="75" r="24" fill="none" stroke="#FECACA" strokeWidth="14" />
+      <circle cx="246" cy="75" r="24" fill="none" stroke="#DC2626" strokeWidth="14" strokeDasharray="85 160" transform="rotate(-90 246 75)" />
+    </Frame>
+  ),
+  "m15-p03": () => (
+    <Frame id="sql-cohort" from="#A7F3D0" to="#047857">
+      <rect x="24" y="20" width="272" height="110" rx="12" fill={W} />
+      {[0, 1, 2, 3].map((r) => [0, 1, 2, 3, 4].slice(0, 5 - r).map((c) => (
+        <rect key={`${r}-${c}`} x={40 + c * 48} y={32 + r * 22} width="40" height="15" rx="4" fill="#047857" opacity={Math.max(0.25, 1 - c * 0.18 - r * 0.06)} />
+      )))}
+    </Frame>
+  ),
+  "m15-p04": () => (
+    <Frame id="sql-repeat" from="#E9D5FF" to="#9333EA">
+      <rect x="26" y="20" width="268" height="110" rx="12" fill={W} />
+      <circle cx="110" cy="75" r="34" fill="none" stroke="#9333EA" strokeWidth="10" strokeDasharray="150 64" strokeLinecap="round" />
+      <path d="M135 50 l12 -4 l-4 12" fill="none" stroke="#9333EA" strokeWidth="4" strokeLinecap="round" strokeLinejoin="round" />
+      {[42, 68, 94].map((y, i) => <rect key={y} x="174" y={y} width={[96, 74, 52][i]} height="12" rx="6" fill={i === 0 ? "#9333EA" : "#D8B4FE"} />)}
+    </Frame>
+  ),
+  "m15-p05": () => (
+    <Frame id="sql-rfm" from="#93C5FD" to="#0F766E">
+      <rect x="24" y="20" width="272" height="110" rx="12" fill={W} />
+      {[0, 1, 2].map((r) => [0, 1, 2].map((c) => (
+        <rect key={`${r}-${c}`} x={42 + c * 78} y={32 + r * 28} width="66" height="20" rx="6" fill={r === 0 && c === 2 ? "#0F766E" : r === 2 && c === 0 ? "#F43F5E" : "#99F6E4"} opacity={r === 0 && c === 2 ? 1 : 0.7} />
+      )))}
+    </Frame>
+  ),
   "m10-expense-tracker": () => (
     <Frame id="expense" from="#FFD27A" to="#FF9F43">
       <rect x="46" y="16" width="92" height="124" rx="10" fill={W} />
@@ -140,7 +286,50 @@ const ART = {
   ),
 };
 
+const SQL_PALETTE = [
+  ["#A9CCFF", "#3B82F6", "#2F6FE0"],
+  ["#7FE6D6", "#14B8A6", "#0F8F83"],
+  ["#FFD27A", "#FF9F43", "#D97706"],
+  ["#C3B5FF", "#7C5CFC", "#5B21B6"],
+  ["#FFB3C6", "#F2557A", "#C2185B"],
+  ["#9BE7BE", "#22A06B", "#15803D"],
+];
+
+function SqlProjectArt({ id }) {
+  let hash = 0;
+  for (let i = 0; i < id.length; i++) hash = (hash * 31 + id.charCodeAt(i)) >>> 0;
+  const [from, to, accent] = SQL_PALETTE[hash % SQL_PALETTE.length];
+  const variant = hash % 4;
+  return (
+    <Frame id={id} from={from} to={to}>
+      <rect x="26" y="20" width="268" height="110" rx="12" fill={W} />
+      <rect x="40" y="34" width="76" height="8" rx="4" fill={accent} opacity="0.85" />
+      <rect x="40" y="48" width="52" height="6" rx="3" fill={from} />
+      {variant === 0 ? (
+        [0, 1, 2, 3, 4].map((i) => (
+          <rect key={i} x={142 + i * 26} y={114 - [34, 58, 44, 72, 62][i]} width="18" height={[34, 58, 44, 72, 62][i]} rx="4" fill={i === 3 ? accent : from} />
+        ))
+      ) : variant === 1 ? (
+        <>
+          <path d="M138 108 L168 84 L198 94 L232 54 L274 42 V114 H138 Z" fill={from} opacity="0.55" />
+          <path d="M138 108 L168 84 L198 94 L232 54 L274 42" stroke={accent} strokeWidth="3.5" fill="none" strokeLinecap="round" strokeLinejoin="round" />
+        </>
+      ) : variant === 2 ? (
+        [0, 1, 2].map((r) => [0, 1, 2].map((c) => (
+          <rect key={`${r}-${c}`} x={138 + c * 46} y={36 + r * 26} width="38" height="18" rx="4" fill={(r + c) % 2 === 0 ? from : accent} opacity={(r + c) % 2 === 0 ? 0.65 : 0.85} />
+        )))
+      ) : (
+        [0, 1, 2, 3].map((i) => (
+          <rect key={i} x="138" y={36 + i * 21} width={[136, 108, 82, 54][i]} height="13" rx="6.5" fill={i === 0 ? accent : from} opacity={1 - i * 0.14} />
+        ))
+      )}
+    </Frame>
+  );
+}
+
 export function ProjectArt({ id }) {
   const Picture = ART[id];
-  return Picture ? <Picture /> : null;
+  if (Picture) return <Picture />;
+  if (/^m(05|11|15)-p\d+/.test(id)) return <SqlProjectArt id={id} />;
+  return null;
 }
