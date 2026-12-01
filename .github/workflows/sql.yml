@@ -1,0 +1,43 @@
+name: SQL lessons
+
+# Runs every SQL example and exercise in the SQL for Data Analysts course against the seeded practice database.
+# Only runs when the SQL course or its verifier changes.
+on:
+  pull_request:
+    paths:
+      - "src/content/sql-for-data-analysts/**"
+      - "src/data/courses/sql-for-data-analysts.json"
+      - "scripts/verify-sql.mjs"
+      - "scripts/lib/sql-content.mjs"
+      - "scripts/lib/sql-datasets.mjs"
+      - ".github/workflows/sql.yml"
+  push:
+    branches: [main]
+    paths:
+      - "src/content/sql-for-data-analysts/**"
+      - "src/data/courses/sql-for-data-analysts.json"
+      - "scripts/verify-sql.mjs"
+      - "scripts/lib/sql-content.mjs"
+      - "scripts/lib/sql-datasets.mjs"
+      - ".github/workflows/sql.yml"
+
+concurrency:
+  group: sql-${{ github.ref }}
+  cancel-in-progress: true
+
+permissions:
+  contents: read
+
+jobs:
+  sql:
+    name: SQL lessons
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+          cache: npm
+      - run: npm ci
+      - run: npm run verify:sql

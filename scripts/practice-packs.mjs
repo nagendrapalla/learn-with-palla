@@ -9,6 +9,7 @@ import zlib from "node:zlib";
 import { collectPacks, loadPages, packFiles } from "./lib/python-content.mjs";
 import { collectPacks as collectJavaPacks, loadPages as loadJavaPages, packFiles as javaPackFiles } from "./lib/java-content.mjs";
 import { collectPacks as collectJsPacks, loadPages as loadJsPages, packFiles as jsPackFiles } from "./lib/js-content.mjs";
+import { renderDatasetSql } from "./lib/sql-datasets.mjs";
 
 // A small zip writer (deflate, no extras), so the project needs no archive library.
 function crc32(buffer) {
@@ -134,6 +135,32 @@ for (const pack of jsPacks) {
   const named = Object.fromEntries(Object.entries(files).map(([name, text]) => [`${folder}/${name}`, text]));
   fs.writeFileSync(path.join(out, "javascript", `${pack.slug}.zip`), zip(named));
 }
+fs.mkdirSync(path.join(out, "sql-for-data-analysts"), { recursive: true });
+const sqlPackReadme = [
+  "Practice Datasets: SQL for Data Analysts",
+  "",
+  "Pick the setup script matching your database:",
+  "  - postgresql_setup.sql  (PostgreSQL 16+)",
+  "  - mysql_setup.sql       (MySQL 8.0+)",
+  "  - oracle_setup.sql      (Oracle 19c/23ai)",
+  "  - sqlite_setup.sql      (SQLite 3.39+)",
+  "",
+  "Each file creates and seeds all 13 tables used across Modules 1–12 and all 15 Projects",
+  "(ShopNova customers/products/orders/order_items/returns/daily_summary/daily_orders,",
+  "PeopleOps employees/reps, LeadForge lead_stages, AdPulse web_sessions/web_events,",
+  "and TrustBank transactions).",
+  "",
+  "From the Learn With Palla SQL for Data Analysts course, learnwithpalla.in",
+  "",
+].join("\n");
+const sqlFiles = {
+  "sql-practice-datasets/README.txt": sqlPackReadme,
+  "sql-practice-datasets/postgresql_setup.sql": renderDatasetSql("postgresql"),
+  "sql-practice-datasets/mysql_setup.sql": renderDatasetSql("mysql"),
+  "sql-practice-datasets/oracle_setup.sql": renderDatasetSql("oracle"),
+  "sql-practice-datasets/sqlite_setup.sql": renderDatasetSql("sqlite"),
+};
+fs.writeFileSync(path.join(out, "sql-for-data-analysts", "datasets.zip"), zip(sqlFiles));
 console.log(
-  `Practice packs: ${packs.length} Python written${packs.length ? ` (${packs.map((p) => p.slug).join(", ")})` : ""}, ${javaPacks.length} Java written${javaPacks.length ? ` (${javaPacks.map((p) => p.slug).join(", ")})` : ""}, ${jsPacks.length} JavaScript written${jsPacks.length ? ` (${jsPacks.map((p) => p.slug).join(", ")})` : ""}.`,
+  `Practice packs: ${packs.length} Python written${packs.length ? ` (${packs.map((p) => p.slug).join(", ")})` : ""}, ${javaPacks.length} Java written${javaPacks.length ? ` (${javaPacks.map((p) => p.slug).join(", ")})` : ""}, ${jsPacks.length} JavaScript written${jsPacks.length ? ` (${jsPacks.map((p) => p.slug).join(", ")})` : ""}, 1 SQL dataset pack written.`,
 );

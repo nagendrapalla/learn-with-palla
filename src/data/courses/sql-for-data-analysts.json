@@ -7,112 +7,259 @@
         "id": "setup",
         "kind": "setup",
         "number": 0,
-        "title": "Before you start: tools, datasets and how the course works",
-        "topic": "What you install, the practice datasets and the weekly rhythm",
-        "published": false
+        "title": "Set up PostgreSQL, MySQL, or Oracle and load the datasets",
+        "topic": "Install your database, create the ShopNova schema, and run your first query",
+        "published": true
       }
     ]
   },
   "levels": [
     {
       "id": "beginner",
-      "name": "Level 1: SQL foundations",
+      "name": "Level 1: Beginner SQL",
       "short": "Beginner",
-      "objective": "Write SQL to filter, aggregate and join data without double counting.",
+      "objective": "Write clean, accurate SQL queries to filter, sort, clean, aggregate, and join business tables across PostgreSQL, MySQL, and Oracle.",
       "completion": [
-        "Filter, aggregate and join data",
-        "Clean data with SQL",
-        "Avoid fan-out and double counting"
+        "Filter, sort, and limit rows using WHERE, ORDER BY, and dialect-specific row limiting",
+        "Handle NULLs, text casing, and date ranges without silent bugs",
+        "Summarise business metrics with COUNT, SUM, AVG, GROUP BY, and HAVING",
+        "Combine tables safely with INNER JOIN and LEFT JOIN",
+        "Build standalone reporting queries on the ShopNova dataset"
       ],
       "modules": [
         {
-          "id": "m03",
+          "id": "m01",
           "number": 1,
-          "title": "SQL Foundations",
-          "summary": "Query a database in PostgreSQL: filtering, aggregation, CASE, dates, strings and joins, with 34 exercises.",
-          "topicCount": 6,
-          "projectCount": 1,
-          "plannedLessons": 6,
-          "projects": [
-            "Customer and revenue report for an online shop"
-          ],
+          "title": "First Queries and Filtering",
+          "summary": "SELECT, WHERE, ORDER BY, DISTINCT, IN/NOT IN, and row limiting across PostgreSQL, MySQL, and Oracle.",
+          "topicCount": 14,
+          "projectCount": 0,
+          "plannedLessons": 4,
+          "items": [
+            {
+              "id": "m01-overview",
+              "kind": "overview",
+              "number": 0,
+              "title": "Module 1: First Queries and Filtering",
+              "topic": "What Module 1 covers and how to practise across dialects",
+              "published": true
+            },
+            {
+              "id": "m01-select-where-order",
+              "kind": "lesson",
+              "number": 1,
+              "title": "SELECT, WHERE, and ORDER BY",
+              "topic": "Selecting columns, filtering rows, and sorting results",
+              "published": true
+            },
+            {
+              "id": "m01-distinct-in-like",
+              "kind": "lesson",
+              "number": 2,
+              "title": "DISTINCT, IN, BETWEEN, and pattern matching",
+              "topic": "Filtering lists, date ranges, and case-insensitive text",
+              "published": true
+            },
+            {
+              "id": "m01-limit-fetch-ties",
+              "kind": "lesson",
+              "number": 3,
+              "title": "Limiting rows and breaking ties",
+              "topic": "LIMIT vs FETCH FIRST, OFFSET, and deterministic sorting",
+              "published": true
+            },
+            {
+              "id": "m01-null-basics",
+              "kind": "lesson",
+              "number": 4,
+              "title": "Working with NULLs safely",
+              "topic": "IS NULL, three-valued logic, and the NOT IN trap",
+              "published": true
+            },
+            {
+              "id": "m01-review",
+              "kind": "review",
+              "number": 0,
+              "title": "Module 1 review: First Queries and Filtering",
+              "topic": "Recap, quiz, real-world case and mini project",
+              "published": true
+            }
+          ]
+        },
+        {
+          "id": "m02",
+          "number": 2,
+          "title": "Cleaning Text, Dates, and Numbers",
+          "summary": "CASE expressions, COALESCE, NULLIF, string normalisation, and date arithmetic in all three dialects.",
+          "topicCount": 14,
+          "projectCount": 0,
+          "plannedLessons": 4,
+          "items": [
+            {
+              "id": "m02-overview",
+              "kind": "overview",
+              "number": 0,
+              "title": "Module 2: Cleaning Text, Dates, and Numbers",
+              "topic": "What Module 2 covers across PostgreSQL, MySQL, and Oracle",
+              "published": true
+            },
+            {
+              "id": "m02-case-coalesce-nullif",
+              "kind": "lesson",
+              "number": 5,
+              "title": "CASE, COALESCE, and NULLIF",
+              "topic": "Segmenting rows and normalising missing or sentinel values",
+              "published": true
+            },
+            {
+              "id": "m02-text-cleaning",
+              "kind": "lesson",
+              "number": 6,
+              "title": "Cleaning text and extracting domains",
+              "topic": "TRIM, LOWER, and splitting strings in PostgreSQL, MySQL, and Oracle",
+              "published": true
+            },
+            {
+              "id": "m02-dates-and-time",
+              "kind": "lesson",
+              "number": 7,
+              "title": "Dates, truncation, and date arithmetic",
+              "topic": "Bucketing by month/week and calculating shipping delays",
+              "published": true
+            },
+            {
+              "id": "m02-casting-and-rounding",
+              "kind": "lesson",
+              "number": 8,
+              "title": "Casting, rounding, and safe division",
+              "topic": "Preventing integer division truncation and divide-by-zero crashes",
+              "published": true
+            },
+            {
+              "id": "m02-review",
+              "kind": "review",
+              "number": 0,
+              "title": "Module 2 review: Cleaning Text, Dates, and Numbers",
+              "topic": "Recap, quiz, real-world case and mini project",
+              "published": true
+            }
+          ]
+        },
+        {
+          "id": "m03",
+          "number": 3,
+          "title": "Aggregations and Grouping",
+          "summary": "COUNT, SUM, AVG, GROUP BY, HAVING, COUNT(DISTINCT), and conditional aggregation.",
+          "topicCount": 16,
+          "projectCount": 0,
+          "plannedLessons": 4,
           "items": [
             {
               "id": "m03-overview",
               "kind": "overview",
-              "title": "Module 1: SQL Foundations",
-              "topic": "Query a database in PostgreSQL: filtering, aggregation, CASE, dates, strings and joins, with 34 exercises.",
-              "published": false
+              "number": 0,
+              "title": "Module 3: Aggregations and Grouping",
+              "topic": "What Module 3 covers across PostgreSQL, MySQL, and Oracle",
+              "published": true
             },
             {
-              "id": "m03-select-where-order-by-and-limit",
+              "id": "m03-count-sum-avg",
               "kind": "lesson",
-              "number": 1,
-              "title": "SELECT, WHERE, ORDER BY and LIMIT",
-              "topic": "SQL Foundations",
-              "published": false
+              "number": 9,
+              "title": "COUNT, SUM, AVG, and NULLs",
+              "topic": "Headline KPIs, COUNT(*) vs COUNT(col), and COUNT(DISTINCT)",
+              "published": true
             },
             {
-              "id": "m03-aggregates-group-by-and-having",
+              "id": "m03-group-by-having",
               "kind": "lesson",
-              "number": 2,
-              "title": "Aggregates, GROUP BY and HAVING",
-              "topic": "SQL Foundations",
-              "published": false
+              "number": 10,
+              "title": "GROUP BY and HAVING",
+              "topic": "Grouping by one or more columns and filtering aggregated results",
+              "published": true
             },
             {
-              "id": "m03-case-date-and-string-functions",
+              "id": "m03-conditional-aggregation",
               "kind": "lesson",
-              "number": 3,
-              "title": "CASE, date and string functions",
-              "topic": "SQL Foundations",
-              "published": false
+              "number": 11,
+              "title": "Conditional aggregation and pivoting",
+              "topic": "FILTER (WHERE ...) in PostgreSQL vs CASE WHEN in MySQL and Oracle",
+              "published": true
             },
             {
-              "id": "m03-nulls-and-cleaning-data-with-sql",
+              "id": "m03-grouping-sets-rollup",
               "kind": "lesson",
-              "number": 4,
-              "title": "NULLs and cleaning data with SQL",
-              "topic": "SQL Foundations",
-              "published": false
-            },
-            {
-              "id": "m03-joins-inner-left-full-and-self",
-              "kind": "lesson",
-              "number": 5,
-              "title": "Joins: inner, left, full and self",
-              "topic": "SQL Foundations",
-              "published": false
-            },
-            {
-              "id": "m03-join-traps-fan-out-and-double-counting",
-              "kind": "lesson",
-              "number": 6,
-              "title": "Join traps: fan-out and double counting",
-              "topic": "SQL Foundations",
-              "published": false
-            },
-            {
-              "id": "m03-project-customer-and-revenue-report-for",
-              "kind": "project",
-              "number": 7,
-              "title": "Project: Customer and revenue report for an online shop",
-              "topic": "Customer and revenue report for an online shop",
-              "published": false
+              "number": 12,
+              "title": "Subtotals with ROLLUP",
+              "topic": "Adding category subtotals and grand totals across dialects",
+              "published": true
             },
             {
               "id": "m03-review",
               "kind": "review",
-              "title": "Module 1 review",
-              "topic": "Check what you learned in Module 1",
-              "published": false
+              "number": 0,
+              "title": "Module 3 review: Aggregations and Grouping",
+              "topic": "Recap, quiz, real-world case and mini project",
+              "published": true
+            }
+          ]
+        },
+        {
+          "id": "m04",
+          "number": 4,
+          "title": "Joining Tables",
+          "summary": "Primary/foreign keys, INNER JOIN, LEFT JOIN, multi-table joins, and finding unmatched rows.",
+          "topicCount": 14,
+          "projectCount": 0,
+          "plannedLessons": 4,
+          "items": [
+            {
+              "id": "m04-overview",
+              "kind": "overview",
+              "number": 0,
+              "title": "Module 4: Joining Tables",
+              "topic": "What Module 4 covers across PostgreSQL, MySQL, and Oracle",
+              "published": true
             },
             {
-              "id": "m03-interview",
-              "kind": "interview",
-              "title": "Module 1 interview questions",
-              "topic": "Interview questions on sql foundations",
-              "published": false
+              "id": "m04-inner-join",
+              "kind": "lesson",
+              "number": 13,
+              "title": "INNER JOIN and table aliases",
+              "topic": "Combining matching rows across tables using primary and foreign keys",
+              "published": true
+            },
+            {
+              "id": "m04-left-join-unmatched",
+              "kind": "lesson",
+              "number": 14,
+              "title": "LEFT JOIN and finding unmatched rows",
+              "topic": "Keeping all rows from the left table and spotting missing matches",
+              "published": true
+            },
+            {
+              "id": "m04-multi-table-joins",
+              "kind": "lesson",
+              "number": 15,
+              "title": "Multi-table joins",
+              "topic": "Joining orders, order_items, products, and customers in one query",
+              "published": true
+            },
+            {
+              "id": "m04-join-fanout-intro",
+              "kind": "lesson",
+              "number": 16,
+              "title": "Spotting join multiplication early",
+              "topic": "Why joining a 1-to-many table inflates sums and how to verify grain",
+              "published": true
+            },
+            {
+              "id": "m04-review",
+              "kind": "review",
+              "number": 0,
+              "title": "Module 4 review: Joining Tables",
+              "topic": "Recap, quiz, real-world case and mini project",
+              "published": true
             }
           ]
         }
@@ -120,111 +267,309 @@
     },
     {
       "id": "intermediate",
-      "name": "Level 2: Analytical SQL",
+      "name": "Level 2: Intermediate SQL",
       "short": "Intermediate",
-      "objective": "Answer real business questions with subqueries, CTEs and window functions.",
+      "objective": "Solve multi-step business questions using advanced joins, subqueries, CTEs, and window functions without join fan-out bugs.",
       "completion": [
-        "Refactor nested queries into CTEs",
-        "Rank, total and compare with window functions",
-        "Deduplicate and run a Pareto analysis"
+        "Diagnose and fix join fan-out and grain mismatches",
+        "Write scalar, IN, EXISTS, and correlated subqueries",
+        "Structure multi-step logic with CTEs and recursive CTEs",
+        "Rank, partition, and compute running totals and period-over-period growth with window functions",
+        "Avoid common window-frame traps such as RANGE vs ROWS and LAST_VALUE"
       ],
       "modules": [
         {
-          "id": "m05",
-          "number": 2,
-          "title": "Analytical SQL",
-          "summary": "Subqueries, CTEs and window functions for real analysis, with 22 exercises.",
-          "topicCount": 7,
-          "projectCount": 1,
-          "plannedLessons": 7,
-          "projects": [
-            "Customer lifetime value and ranking report"
-          ],
+          "id": "m06",
+          "number": 5,
+          "title": "Advanced Joins and Grain",
+          "summary": "FULL JOIN, self-joins, anti-joins with NOT EXISTS, calendar series, and fixing join fan-out.",
+          "topicCount": 15,
+          "projectCount": 0,
+          "plannedLessons": 4,
           "items": [
             {
-              "id": "m05-overview",
+              "id": "m06-overview",
               "kind": "overview",
-              "title": "Module 2: Analytical SQL",
-              "topic": "Subqueries, CTEs and window functions for real analysis, with 22 exercises.",
-              "published": false
+              "number": 0,
+              "title": "Module 5: Advanced Joins and Grain",
+              "topic": "FULL JOIN, self-joins, NOT EXISTS, calendar series, and fan-out",
+              "published": true
             },
             {
-              "id": "m05-subqueries",
+              "id": "m06-full-join-orphans",
               "kind": "lesson",
-              "number": 8,
-              "title": "Subqueries",
-              "topic": "Analytical SQL",
-              "published": false
+              "number": 17,
+              "title": "FULL JOIN and two-sided orphans",
+              "topic": "Finding unmatched rows in both directions across dialects",
+              "published": true
             },
             {
-              "id": "m05-ctes-and-refactoring-nested-queries",
+              "id": "m06-self-joins",
               "kind": "lesson",
-              "number": 9,
-              "title": "CTEs and refactoring nested queries",
-              "topic": "Analytical SQL",
-              "published": false
+              "number": 18,
+              "title": "Self-joins for hierarchies",
+              "topic": "Joining a table to itself for rep-manager pairs",
+              "published": true
             },
             {
-              "id": "m05-window-functions-ranking",
+              "id": "m06-anti-joins-not-exists",
               "kind": "lesson",
-              "number": 10,
-              "title": "Window functions: ranking",
-              "topic": "Analytical SQL",
-              "published": false
+              "number": 19,
+              "title": "Anti-joins with NOT EXISTS",
+              "topic": "Safe NULL-proof anti-joins",
+              "published": true
             },
             {
-              "id": "m05-window-functions-running-totals-moving-a",
+              "id": "m06-calendar-series-fanout",
               "kind": "lesson",
-              "number": 11,
-              "title": "Window functions: running totals, moving averages, LAG and LEAD",
-              "topic": "Analytical SQL",
-              "published": false
+              "number": 20,
+              "title": "Calendar series and fixing join fan-out",
+              "topic": "Zero-order days and pre-aggregation",
+              "published": true
             },
             {
-              "id": "m05-window-frames-and-their-traps",
-              "kind": "lesson",
-              "number": 12,
-              "title": "Window frames and their traps",
-              "topic": "Analytical SQL",
-              "published": false
-            },
-            {
-              "id": "m05-deduplication-and-pareto-analysis",
-              "kind": "lesson",
-              "number": 13,
-              "title": "Deduplication and Pareto analysis",
-              "topic": "Analytical SQL",
-              "published": false
-            },
-            {
-              "id": "m05-recursive-queries-and-hierarchies",
-              "kind": "lesson",
-              "number": 14,
-              "title": "Recursive queries and hierarchies",
-              "topic": "Analytical SQL",
-              "published": false
-            },
-            {
-              "id": "m05-project-customer-lifetime-value-and-rank",
-              "kind": "project",
-              "number": 15,
-              "title": "Project: Customer lifetime value and ranking report",
-              "topic": "Customer lifetime value and ranking report",
-              "published": false
-            },
-            {
-              "id": "m05-review",
+              "id": "m06-review",
               "kind": "review",
-              "title": "Module 2 review",
-              "topic": "Check what you learned in Module 2",
-              "published": false
+              "number": 0,
+              "title": "Module 5 review: Advanced Joins and Grain",
+              "topic": "Recap, quiz, real-world case and mini project",
+              "published": true
+            }
+          ]
+        },
+        {
+          "id": "m07",
+          "number": 6,
+          "title": "Subqueries and Set Operations",
+          "summary": "Scalar subqueries, IN vs EXISTS, correlated subqueries, and UNION / INTERSECT / EXCEPT (MINUS).",
+          "topicCount": 14,
+          "projectCount": 0,
+          "plannedLessons": 4,
+          "items": [
+            {
+              "id": "m07-overview",
+              "kind": "overview",
+              "number": 0,
+              "title": "Module 6: Subqueries and Set Operations",
+              "topic": "Scalar, IN, EXISTS, derived tables, and set operations",
+              "published": true
             },
             {
-              "id": "m05-interview",
-              "kind": "interview",
-              "title": "Module 2 interview questions",
-              "topic": "Interview questions on analytical sql",
-              "published": false
+              "id": "m07-scalar-and-in-subqueries",
+              "kind": "lesson",
+              "number": 21,
+              "title": "Scalar and IN subqueries",
+              "topic": "Filtering rows against an aggregate or list",
+              "published": true
+            },
+            {
+              "id": "m07-exists-and-correlated",
+              "kind": "lesson",
+              "number": 22,
+              "title": "Correlated subqueries and EXISTS",
+              "topic": "Per-row existence checks",
+              "published": true
+            },
+            {
+              "id": "m07-derived-tables",
+              "kind": "lesson",
+              "number": 23,
+              "title": "Derived tables in FROM",
+              "topic": "Two-step aggregations",
+              "published": true
+            },
+            {
+              "id": "m07-set-operations",
+              "kind": "lesson",
+              "number": 24,
+              "title": "UNION, INTERSECT, and EXCEPT (MINUS)",
+              "topic": "Stacking and diffing results across dialects",
+              "published": true
+            },
+            {
+              "id": "m07-review",
+              "kind": "review",
+              "number": 0,
+              "title": "Module 6 review: Subqueries and Set Operations",
+              "topic": "Recap, quiz, real-world case and mini project",
+              "published": true
+            }
+          ]
+        },
+        {
+          "id": "m08",
+          "number": 7,
+          "title": "CTEs and Recursive Queries",
+          "summary": "Readable CTE pipelines, multi-CTE reconciliation, and recursive CTEs for hierarchies.",
+          "topicCount": 14,
+          "projectCount": 0,
+          "plannedLessons": 4,
+          "items": [
+            {
+              "id": "m08-overview",
+              "kind": "overview",
+              "number": 0,
+              "title": "Module 7: CTEs and Recursive Queries",
+              "topic": "CTE pipelines, reconciliation, and recursive CTEs",
+              "published": true
+            },
+            {
+              "id": "m08-cte-pipelines",
+              "kind": "lesson",
+              "number": 25,
+              "title": "Readable CTE pipelines",
+              "topic": "Using WITH to name intermediate steps cleanly",
+              "published": true
+            },
+            {
+              "id": "m08-multi-cte-reconciliation",
+              "kind": "lesson",
+              "number": 26,
+              "title": "Chaining CTEs for LTV and net revenue",
+              "topic": "Building multi-step pipelines",
+              "published": true
+            },
+            {
+              "id": "m08-refactoring-nested",
+              "kind": "lesson",
+              "number": 27,
+              "title": "Refactoring nested subqueries",
+              "topic": "Unnesting subqueries and verifying equivalence",
+              "published": true
+            },
+            {
+              "id": "m08-recursive-ctes",
+              "kind": "lesson",
+              "number": 28,
+              "title": "Recursive CTEs and loop protection",
+              "topic": "Walking hierarchies across dialects",
+              "published": true
+            },
+            {
+              "id": "m08-review",
+              "kind": "review",
+              "number": 0,
+              "title": "Module 7 review: CTEs and Recursive Queries",
+              "topic": "Recap, quiz, real-world case and mini project",
+              "published": true
+            }
+          ]
+        },
+        {
+          "id": "m09",
+          "number": 8,
+          "title": "Window Functions: Ranking and Partitions",
+          "summary": "OVER (PARTITION BY ...), ROW_NUMBER, RANK, DENSE_RANK, NTILE, and deduplication.",
+          "topicCount": 15,
+          "projectCount": 0,
+          "plannedLessons": 4,
+          "items": [
+            {
+              "id": "m09-overview",
+              "kind": "overview",
+              "number": 0,
+              "title": "Module 8: Window Functions: Ranking and Partitions",
+              "topic": "OVER (PARTITION BY), ROW_NUMBER, RANK, DENSE_RANK, NTILE",
+              "published": true
+            },
+            {
+              "id": "m09-over-partition-by",
+              "kind": "lesson",
+              "number": 29,
+              "title": "OVER (PARTITION BY ...) and share of total",
+              "topic": "Computing group totals alongside individual rows",
+              "published": true
+            },
+            {
+              "id": "m09-row-number-dedupe",
+              "kind": "lesson",
+              "number": 30,
+              "title": "ROW_NUMBER() and deduplication",
+              "topic": "Latest order per customer and removing duplicates",
+              "published": true
+            },
+            {
+              "id": "m09-rank-dense-rank",
+              "kind": "lesson",
+              "number": 31,
+              "title": "RANK vs DENSE_RANK (Top-N per group)",
+              "topic": "Handling ties in Top-N per group reports",
+              "published": true
+            },
+            {
+              "id": "m09-ntile-deciles",
+              "kind": "lesson",
+              "number": 32,
+              "title": "NTILE and customer deciles",
+              "topic": "Bucketing customers into quartiles and deciles",
+              "published": true
+            },
+            {
+              "id": "m09-review",
+              "kind": "review",
+              "number": 0,
+              "title": "Module 8 review: Window Ranking and Partitions",
+              "topic": "Recap, quiz, real-world case and mini project",
+              "published": true
+            }
+          ]
+        },
+        {
+          "id": "m10",
+          "number": 9,
+          "title": "Window Functions: Running Totals and Frames",
+          "summary": "Running sums, moving averages, LAG/LEAD, ROWS vs RANGE frames, and the LAST_VALUE trap.",
+          "topicCount": 16,
+          "projectCount": 0,
+          "plannedLessons": 4,
+          "items": [
+            {
+              "id": "m10-overview",
+              "kind": "overview",
+              "number": 0,
+              "title": "Module 9: Window Functions: Running Totals and Frames",
+              "topic": "Running sums, moving averages, LAG/LEAD, and frames",
+              "published": true
+            },
+            {
+              "id": "m10-running-totals",
+              "kind": "lesson",
+              "number": 33,
+              "title": "Running totals and cumulative revenue",
+              "topic": "Using SUM() OVER (ORDER BY ...) for cumulative metrics",
+              "published": true
+            },
+            {
+              "id": "m10-lag-lead-growth",
+              "kind": "lesson",
+              "number": 34,
+              "title": "LAG, LEAD, and period-over-period growth",
+              "topic": "Comparing each row to the previous or next row",
+              "published": true
+            },
+            {
+              "id": "m10-moving-averages-frames",
+              "kind": "lesson",
+              "number": 35,
+              "title": "Moving averages and ROWS vs RANGE",
+              "topic": "7-day moving averages and frame clauses",
+              "published": true
+            },
+            {
+              "id": "m10-last-value-trap",
+              "kind": "lesson",
+              "number": 36,
+              "title": "FIRST_VALUE and the LAST_VALUE trap",
+              "topic": "Fixing LAST_VALUE with UNBOUNDED FOLLOWING",
+              "published": true
+            },
+            {
+              "id": "m10-review",
+              "kind": "review",
+              "number": 0,
+              "title": "Module 9 review: Running Totals and Frames",
+              "topic": "Recap, quiz, real-world case and mini project",
+              "published": true
             }
           ]
         }
@@ -232,202 +577,610 @@
     },
     {
       "id": "advanced",
-      "name": "Level 3: Advanced SQL and the modern data stack",
+      "name": "Level 3: Advanced SQL & Tuning",
       "short": "Advanced",
-      "objective": "Run funnels and cohorts, tune queries and work with a warehouse and dbt.",
+      "objective": "Build production-grade analytics patterns (funnels, cohorts, RFM, sessionisation) and tune slow queries using execution plans and indexes.",
       "completion": [
-        "Build funnel, cohort and retention analyses",
-        "Read an execution plan and fix a slow query",
-        "Model a warehouse and build tested dbt models"
+        "Build conversion funnels, cohort retention tables, and RFM customer segments",
+        "Implement sessionisation, gaps-and-islands streaks, and transaction deduplication",
+        "Read execution plans across PostgreSQL, MySQL, and Oracle",
+        "Fix non-sargable predicates, choose effective indexes, and rewrite slow subqueries"
       ],
       "modules": [
         {
-          "id": "m09",
-          "number": 3,
-          "title": "Advanced SQL: Funnels, Cohorts and Performance",
-          "summary": "Funnels, cohorts, retention, execution plans and interview-style SQL, with 19 exercises.",
-          "topicCount": 7,
-          "projectCount": 1,
-          "plannedLessons": 7,
-          "projects": [
-            "Cohort and retention analysis"
-          ],
+          "id": "m12",
+          "number": 10,
+          "title": "Funnels, Cohorts, and Retention",
+          "summary": "Lead and channel funnels, cohort assignment, retention rate tables, and WAU/MAU stickiness.",
+          "topicCount": 16,
+          "projectCount": 0,
+          "plannedLessons": 4,
           "items": [
             {
-              "id": "m09-overview",
+              "id": "m12-overview",
               "kind": "overview",
-              "title": "Module 3: Advanced SQL: Funnels, Cohorts and Performance",
-              "topic": "Funnels, cohorts, retention, execution plans and interview-style SQL, with 19 exercises.",
-              "published": false
+              "number": 0,
+              "title": "Module 10: Funnels, Cohorts, and Retention",
+              "topic": "Funnels, cohorts, retention tables, and stickiness",
+              "published": true
             },
             {
-              "id": "m09-funnels-and-conversion-analysis",
+              "id": "m12-conversion-funnels",
               "kind": "lesson",
-              "number": 16,
-              "title": "Funnels and conversion analysis",
-              "topic": "Advanced SQL: Funnels, Cohorts and Performance",
-              "published": false
+              "number": 37,
+              "title": "Lead and channel conversion funnels",
+              "topic": "Stage-to-stage drop-off and conversion rates",
+              "published": true
             },
             {
-              "id": "m09-cohorts-and-retention",
+              "id": "m12-cohort-assignment",
               "kind": "lesson",
-              "number": 17,
-              "title": "Cohorts and retention",
-              "topic": "Advanced SQL: Funnels, Cohorts and Performance",
-              "published": false
+              "number": 38,
+              "title": "Cohort assignment",
+              "topic": "First-order month per customer",
+              "published": true
             },
             {
-              "id": "m09-repeat-purchase-rfm-and-churn",
+              "id": "m12-cohort-retention",
               "kind": "lesson",
-              "number": 18,
-              "title": "Repeat purchase, RFM and churn",
-              "topic": "Advanced SQL: Funnels, Cohorts and Performance",
-              "published": false
+              "number": 39,
+              "title": "Cohort retention tables and rates",
+              "topic": "Active customers and retention % by month_n",
+              "published": true
             },
             {
-              "id": "m09-sessionisation-and-active-users",
+              "id": "m12-stickiness-wau-mau",
               "kind": "lesson",
-              "number": 19,
-              "title": "Sessionisation and active users",
-              "topic": "Advanced SQL: Funnels, Cohorts and Performance",
-              "published": false
+              "number": 40,
+              "title": "Repeat rate and WAU/MAU stickiness",
+              "topic": "Repeat-purchase rate and WAU/MAU ratio",
+              "published": true
             },
             {
-              "id": "m09-reading-execution-plans",
-              "kind": "lesson",
-              "number": 20,
-              "title": "Reading execution plans",
-              "topic": "Advanced SQL: Funnels, Cohorts and Performance",
-              "published": false
-            },
-            {
-              "id": "m09-indexes-and-query-optimisation",
-              "kind": "lesson",
-              "number": 21,
-              "title": "Indexes and query optimisation",
-              "topic": "Advanced SQL: Funnels, Cohorts and Performance",
-              "published": false
-            },
-            {
-              "id": "m09-interview-style-sql-challenges",
-              "kind": "lesson",
-              "number": 22,
-              "title": "Interview-style SQL challenges",
-              "topic": "Advanced SQL: Funnels, Cohorts and Performance",
-              "published": false
-            },
-            {
-              "id": "m09-project-cohort-and-retention-analysis",
-              "kind": "project",
-              "number": 23,
-              "title": "Project: Cohort and retention analysis",
-              "topic": "Cohort and retention analysis",
-              "published": false
-            },
-            {
-              "id": "m09-review",
+              "id": "m12-review",
               "kind": "review",
-              "title": "Module 3 review",
-              "topic": "Check what you learned in Module 3",
-              "published": false
-            },
-            {
-              "id": "m09-interview",
-              "kind": "interview",
-              "title": "Module 3 interview questions",
-              "topic": "Interview questions on advanced sql: funnels, cohorts and performance",
-              "published": false
+              "number": 0,
+              "title": "Module 10 review: Funnels, Cohorts, and Retention",
+              "topic": "Recap, quiz, real-world case and mini project",
+              "published": true
             }
           ]
         },
         {
-          "id": "m10",
-          "number": 4,
-          "title": "Modern Data Analytics",
-          "summary": "Warehouses, lakehouses, ELT, data modelling, dbt and data governance.",
-          "topicCount": 6,
-          "projectCount": 1,
-          "plannedLessons": 6,
+          "id": "m13",
+          "number": 11,
+          "title": "RFM, Sessionisation, and Gaps & Islands",
+          "summary": "RFM scoring with NTILE, 30-minute web sessionisation, consecutive-day streaks, and deduplication.",
+          "topicCount": 16,
+          "projectCount": 0,
+          "plannedLessons": 4,
+          "items": [
+            {
+              "id": "m13-overview",
+              "kind": "overview",
+              "number": 0,
+              "title": "Module 11: RFM, Sessionisation, and Gaps & Islands",
+              "topic": "RFM, sessionisation, streaks, and deduplication",
+              "published": true
+            },
+            {
+              "id": "m13-rfm-scoring",
+              "kind": "lesson",
+              "number": 41,
+              "title": "RFM customer scoring",
+              "topic": "Scoring Recency, Frequency, Monetary 1-4 with NTILE",
+              "published": true
+            },
+            {
+              "id": "m13-sessionisation",
+              "kind": "lesson",
+              "number": 42,
+              "title": "30-minute web sessionisation",
+              "topic": "Grouping events into sessions with LAG + running SUM",
+              "published": true
+            },
+            {
+              "id": "m13-gaps-and-islands",
+              "kind": "lesson",
+              "number": 43,
+              "title": "Consecutive-day streaks (Gaps & Islands)",
+              "topic": "Finding streaks with date - ROW_NUMBER()",
+              "published": true
+            },
+            {
+              "id": "m13-dedupe-and-running-balance",
+              "kind": "lesson",
+              "number": 44,
+              "title": "Transaction deduplication and running balance",
+              "topic": "Cleaning retries and detecting overdrafts",
+              "published": true
+            },
+            {
+              "id": "m13-review",
+              "kind": "review",
+              "number": 0,
+              "title": "Module 11 review: RFM, Sessionisation & Streaks",
+              "topic": "Recap, quiz, real-world case and mini project",
+              "published": true
+            }
+          ]
+        },
+        {
+          "id": "m14",
+          "number": 12,
+          "title": "Execution Plans, Indexes, and Tuning",
+          "summary": "EXPLAIN / EXPLAIN ANALYZE / EXPLAIN PLAN, sargable filters, composite indexes, and query rewrites.",
+          "topicCount": 16,
+          "projectCount": 0,
+          "plannedLessons": 4,
+          "items": [
+            {
+              "id": "m14-overview",
+              "kind": "overview",
+              "number": 0,
+              "title": "Module 12: Execution Plans, Indexes, and Tuning",
+              "topic": "EXPLAIN, sargability, indexes, and query rewrites",
+              "published": true
+            },
+            {
+              "id": "m14-reading-explain-plans",
+              "kind": "lesson",
+              "number": 45,
+              "title": "Reading execution plans",
+              "topic": "EXPLAIN ANALYZE and EXPLAIN PLAN across dialects",
+              "published": true
+            },
+            {
+              "id": "m14-indexes-and-sargability",
+              "kind": "lesson",
+              "number": 46,
+              "title": "Indexes and sargability",
+              "topic": "B-tree indexes and sargable range filters",
+              "published": true
+            },
+            {
+              "id": "m14-reducing-rows-early",
+              "kind": "lesson",
+              "number": 47,
+              "title": "Reducing rows early",
+              "topic": "Filtering before joining large fact tables",
+              "published": true
+            },
+            {
+              "id": "m14-rewriting-slow-queries",
+              "kind": "lesson",
+              "number": 48,
+              "title": "Rewriting slow correlated subqueries",
+              "topic": "Single-pass window-function rewrites",
+              "published": true
+            },
+            {
+              "id": "m14-review",
+              "kind": "review",
+              "number": 0,
+              "title": "Module 12 review: Execution Plans and Tuning",
+              "topic": "Recap, quiz, real-world case and mini project",
+              "published": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "practice",
+      "badge": "Practice",
+      "name": "Practice: Projects & Interview Questions",
+      "short": "Practice",
+      "objective": "Apply everything across 15 hands-on SQL projects (Beginner to Advanced) and prepare for interviews with module-by-module Q&A.",
+      "completion": [
+        "Solve 15 end-to-end SQL analytics projects across ShopNova, PeopleOps, LeadForge, and AdPulse",
+        "Explain every SQL concept, edge case, and tuning trade-off in technical interviews"
+      ],
+      "modules": [
+        {
+          "id": "m05",
+          "number": 13,
+          "title": "Beginner SQL Projects",
+          "summary": "Five standalone reporting and data-cleaning projects on the ShopNova dataset.",
+          "topicCount": 0,
+          "projectCount": 5,
+          "plannedLessons": 5,
           "projects": [
-            "A small ELT with dbt"
+            "Regional customer mailing list",
+            "Top-10 premium product catalogue",
+            "Quarterly shipped-orders audit",
+            "Clean order-status summary",
+            "Monthly revenue and order KPIs"
           ],
           "items": [
             {
-              "id": "m10-overview",
+              "id": "m05-overview",
               "kind": "overview",
-              "title": "Module 4: Modern Data Analytics",
-              "topic": "Warehouses, lakehouses, ELT, data modelling, dbt and data governance.",
-              "published": false
+              "number": 0,
+              "title": "Module 13: Beginner SQL Projects",
+              "topic": "Five standalone reporting and data-cleaning projects",
+              "published": true
             },
             {
-              "id": "m10-warehouses-data-lakes-and-lakehouses-olt",
-              "kind": "lesson",
-              "number": 24,
-              "title": "Warehouses, data lakes and lakehouses; OLTP versus OLAP",
-              "topic": "Modern Data Analytics",
-              "published": false
-            },
-            {
-              "id": "m10-dimensional-modelling",
-              "kind": "lesson",
-              "number": 25,
-              "title": "Dimensional modelling",
-              "topic": "Modern Data Analytics",
-              "published": false
-            },
-            {
-              "id": "m10-etl-versus-elt-and-data-pipelines",
-              "kind": "lesson",
-              "number": 26,
-              "title": "ETL versus ELT and data pipelines",
-              "topic": "Modern Data Analytics",
-              "published": false
-            },
-            {
-              "id": "m10-dbt-fundamentals-models-tests-and-docume",
-              "kind": "lesson",
-              "number": 27,
-              "title": "dbt fundamentals: models, tests and documentation",
-              "topic": "Modern Data Analytics",
-              "published": false
-            },
-            {
-              "id": "m10-cloud-analytics-fundamentals",
-              "kind": "lesson",
-              "number": 28,
-              "title": "Cloud analytics fundamentals",
-              "topic": "Modern Data Analytics",
-              "published": false
-            },
-            {
-              "id": "m10-data-governance-and-quality",
-              "kind": "lesson",
-              "number": 29,
-              "title": "Data governance and quality",
-              "topic": "Modern Data Analytics",
-              "published": false
-            },
-            {
-              "id": "m10-project-a-small-elt-with-dbt",
+              "id": "m05-p01",
               "kind": "project",
-              "number": 30,
-              "title": "Project: A small ELT with dbt",
-              "topic": "A small ELT with dbt",
-              "published": false
+              "number": 49,
+              "title": "Project 1: Regional customer mailing list",
+              "topic": "Clean, sorted mailing list for California customers",
+              "published": true,
+              "difficulty": 1,
+              "minutes": 20,
+              "tags": [
+                "Starter",
+                "ShopNova"
+              ]
             },
             {
-              "id": "m10-review",
-              "kind": "review",
-              "title": "Module 4 review",
-              "topic": "Check what you learned in Module 4",
-              "published": false
+              "id": "m05-p02",
+              "kind": "project",
+              "number": 50,
+              "title": "Project 2: Top-10 premium product catalogue",
+              "topic": "Top 10 products by list_price with tie-breaking",
+              "published": true,
+              "difficulty": 1,
+              "minutes": 20,
+              "tags": [
+                "Starter",
+                "ShopNova"
+              ]
+            },
+            {
+              "id": "m05-p03",
+              "kind": "project",
+              "number": 51,
+              "title": "Project 3: Quarterly shipped-orders audit",
+              "topic": "Q1 2025 shipped orders using half-open date ranges",
+              "published": true,
+              "difficulty": 1,
+              "minutes": 20,
+              "tags": [
+                "Starter",
+                "ShopNova"
+              ]
+            },
+            {
+              "id": "m05-p04",
+              "kind": "project",
+              "number": 52,
+              "title": "Project 4: Clean order-status summary",
+              "topic": "Normalise status labels and summarise orders and revenue",
+              "published": true,
+              "difficulty": 1,
+              "minutes": 20,
+              "tags": [
+                "Starter",
+                "ShopNova"
+              ]
+            },
+            {
+              "id": "m05-p05",
+              "kind": "project",
+              "number": 53,
+              "title": "Project 5: Monthly revenue and order KPIs",
+              "topic": "Monthly orders, unique customers, revenue, and AOV",
+              "published": true,
+              "difficulty": 1,
+              "minutes": 25,
+              "tags": [
+                "Starter",
+                "ShopNova"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "m11",
+          "number": 14,
+          "title": "Intermediate SQL Projects",
+          "summary": "Five business-reporting and window-function projects across ShopNova and PeopleOps.",
+          "topicCount": 0,
+          "projectCount": 5,
+          "plannedLessons": 5,
+          "projects": [
+            "Net revenue by category (gross minus refunds)",
+            "Orphaned orders and items reconciliation",
+            "Org-chart depth with loop protection",
+            "Latest order per customer",
+            "Top 3 products per category with tie handling"
+          ],
+          "items": [
+            {
+              "id": "m11-overview",
+              "kind": "overview",
+              "number": 0,
+              "title": "Module 14: Intermediate SQL Projects",
+              "topic": "Five business-reporting and window-function projects",
+              "published": true
+            },
+            {
+              "id": "m11-p01",
+              "kind": "project",
+              "number": 54,
+              "title": "Project 6: Net revenue by category",
+              "topic": "Gross minus refunds without fan-out",
+              "published": true,
+              "difficulty": 2,
+              "minutes": 25,
+              "tags": [
+                "Intermediate",
+                "CTEs & Windows"
+              ]
+            },
+            {
+              "id": "m11-p02",
+              "kind": "project",
+              "number": 55,
+              "title": "Project 7: Orphaned orders and items reconciliation",
+              "topic": "Two-sided orphan audit",
+              "published": true,
+              "difficulty": 2,
+              "minutes": 20,
+              "tags": [
+                "Intermediate",
+                "CTEs & Windows"
+              ]
+            },
+            {
+              "id": "m11-p03",
+              "kind": "project",
+              "number": 56,
+              "title": "Project 8: Org-chart depth with loop protection",
+              "topic": "Recursive CTE with depth guard",
+              "published": true,
+              "difficulty": 2,
+              "minutes": 25,
+              "tags": [
+                "Intermediate",
+                "CTEs & Windows"
+              ]
+            },
+            {
+              "id": "m11-p04",
+              "kind": "project",
+              "number": 57,
+              "title": "Project 9: Latest order per customer",
+              "topic": "ROW_NUMBER() latest-per-group",
+              "published": true,
+              "difficulty": 2,
+              "minutes": 20,
+              "tags": [
+                "Intermediate",
+                "CTEs & Windows"
+              ]
+            },
+            {
+              "id": "m11-p05",
+              "kind": "project",
+              "number": 58,
+              "title": "Project 10: Top 3 products per category with tie handling",
+              "topic": "DENSE_RANK() Top-3 per category",
+              "published": true,
+              "difficulty": 2,
+              "minutes": 25,
+              "tags": [
+                "Intermediate",
+                "CTEs & Windows"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "m15",
+          "number": 15,
+          "title": "Advanced SQL Projects",
+          "summary": "Five deep-dive analytics projects across LeadForge, AdPulse, and ShopNova.",
+          "topicCount": 0,
+          "projectCount": 5,
+          "plannedLessons": 5,
+          "projects": [
+            "Multi-stage lead conversion funnel",
+            "Channel attribution funnel",
+            "ShopNova cohort retention matrix",
+            "Repeat-purchase rate by acquisition channel",
+            "RFM customer segmentation table"
+          ],
+          "items": [
+            {
+              "id": "m15-overview",
+              "kind": "overview",
+              "number": 0,
+              "title": "Module 15: Advanced SQL Projects",
+              "topic": "Five deep-dive analytics projects",
+              "published": true
+            },
+            {
+              "id": "m15-p01",
+              "kind": "project",
+              "number": 59,
+              "title": "Project 11: Multi-stage lead conversion funnel",
+              "topic": "Lead to opportunity to won funnel",
+              "published": true,
+              "difficulty": 3,
+              "minutes": 25,
+              "tags": [
+                "Advanced",
+                "Analytics"
+              ]
+            },
+            {
+              "id": "m15-p02",
+              "kind": "project",
+              "number": 60,
+              "title": "Project 12: Channel attribution funnel",
+              "topic": "Sessions, signups, and subscribers by channel",
+              "published": true,
+              "difficulty": 3,
+              "minutes": 25,
+              "tags": [
+                "Advanced",
+                "Analytics"
+              ]
+            },
+            {
+              "id": "m15-p03",
+              "kind": "project",
+              "number": 61,
+              "title": "Project 13: ShopNova cohort retention matrix",
+              "topic": "Month-0 to Month-N cohort retention",
+              "published": true,
+              "difficulty": 3,
+              "minutes": 30,
+              "tags": [
+                "Advanced",
+                "Analytics"
+              ]
+            },
+            {
+              "id": "m15-p04",
+              "kind": "project",
+              "number": 62,
+              "title": "Project 14: Repeat-purchase rate by acquisition channel",
+              "topic": "2+ order repeat rate by channel",
+              "published": true,
+              "difficulty": 3,
+              "minutes": 25,
+              "tags": [
+                "Advanced",
+                "Analytics"
+              ]
+            },
+            {
+              "id": "m15-p05",
+              "kind": "project",
+              "number": 63,
+              "title": "Project 15: RFM customer segmentation table",
+              "topic": "NTILE(4) R, F, M scoring",
+              "published": true,
+              "difficulty": 3,
+              "minutes": 30,
+              "tags": [
+                "Advanced",
+                "Analytics"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "m16",
+          "number": 16,
+          "title": "Interview Questions",
+          "summary": "Data analyst SQL interview questions grouped by module, with worked examples.",
+          "topicCount": 0,
+          "projectCount": 0,
+          "plannedLessons": 0,
+          "items": [
+            {
+              "id": "m01-interview",
+              "kind": "interview",
+              "number": 0,
+              "title": "Interview questions: First Queries and Filtering",
+              "topic": "Q&A on filtering, NULLs, and dialect differences",
+              "published": true,
+              "questions": 12
+            },
+            {
+              "id": "m02-interview",
+              "kind": "interview",
+              "number": 0,
+              "title": "Interview questions: Cleaning Text, Dates, and Numbers",
+              "topic": "Q&A on data cleaning, NULLIF, dates, and safe division",
+              "published": true,
+              "questions": 12
+            },
+            {
+              "id": "m03-interview",
+              "kind": "interview",
+              "number": 0,
+              "title": "Interview questions: Aggregations and Grouping",
+              "topic": "Q&A on COUNT, WHERE vs HAVING, and conditional aggregation",
+              "published": true,
+              "questions": 12
+            },
+            {
+              "id": "m04-interview",
+              "kind": "interview",
+              "number": 0,
+              "title": "Interview questions: Joining Tables",
+              "topic": "Q&A on INNER vs LEFT JOIN, unmatched rows, and join fan-out",
+              "published": true,
+              "questions": 12
+            },
+            {
+              "id": "m06-interview",
+              "kind": "interview",
+              "number": 0,
+              "title": "Interview questions: Advanced Joins and Grain",
+              "topic": "Q&A on FULL JOIN, self-joins, and fan-out",
+              "published": true,
+              "questions": 12
+            },
+            {
+              "id": "m07-interview",
+              "kind": "interview",
+              "number": 0,
+              "title": "Interview questions: Subqueries and Set Operations",
+              "topic": "Q&A on subqueries and set operations",
+              "published": true,
+              "questions": 12
+            },
+            {
+              "id": "m08-interview",
+              "kind": "interview",
+              "number": 0,
+              "title": "Interview questions: CTEs and Recursive Queries",
+              "topic": "Q&A on CTEs and recursive queries",
+              "published": true,
+              "questions": 12
+            },
+            {
+              "id": "m09-interview",
+              "kind": "interview",
+              "number": 0,
+              "title": "Interview questions: Window Ranking and Partitions",
+              "topic": "Q&A on ranking and deduplication",
+              "published": true,
+              "questions": 12
             },
             {
               "id": "m10-interview",
               "kind": "interview",
-              "title": "Module 4 interview questions",
-              "topic": "Interview questions on modern data analytics",
-              "published": false
+              "number": 0,
+              "title": "Interview questions: Running Totals and Frames",
+              "topic": "Q&A on LAG/LEAD, ROWS vs RANGE, and LAST_VALUE",
+              "published": true,
+              "questions": 12
+            },
+            {
+              "id": "m12-interview",
+              "kind": "interview",
+              "number": 0,
+              "title": "Interview questions: Funnels, Cohorts, and Retention",
+              "topic": "Q&A on cohorts, funnels, and stickiness",
+              "published": true,
+              "questions": 12
+            },
+            {
+              "id": "m13-interview",
+              "kind": "interview",
+              "number": 0,
+              "title": "Interview questions: RFM, Sessionisation & Streaks",
+              "topic": "Q&A on Gaps & Islands, sessionisation, and RFM",
+              "published": true,
+              "questions": 12
+            },
+            {
+              "id": "m14-interview",
+              "kind": "interview",
+              "number": 0,
+              "title": "Interview questions: Execution Plans and Tuning",
+              "topic": "Q&A on execution plans, sargability, and tuning",
+              "published": true,
+              "questions": 12
             }
           ]
         }

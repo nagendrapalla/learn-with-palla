@@ -134,8 +134,9 @@ function buildLeveled(meta, data) {
       totalProjects: modules.reduce((sum, module) => sum + module.projectCount, 0),
       totalTopics: modules.reduce((sum, module) => sum + module.topicCount, 0),
       capstone: data.capstone,
-      levels: shown.map(({ id, name, short, objective, completion, modules: levelModules }) => ({
+      levels: shown.map(({ id, badge, name, short, objective, completion, modules: levelModules }) => ({
         id,
+        ...(badge ? { badge } : {}),
         name,
         short,
         objective,

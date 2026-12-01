@@ -79,7 +79,7 @@ export function validateHandsOnLesson(lesson) {
 export const validatePythonLesson = validateHandsOnLesson;
 
 export function validateLesson(lesson) {
-  if (lesson?.format === "python" || lesson?.format === "java" || lesson?.format === "javascript") return validateHandsOnLesson(lesson);
+  if (lesson?.format === "python" || lesson?.format === "java" || lesson?.format === "javascript" || lesson?.format === "sql") return validateHandsOnLesson(lesson);
   const problems = [];
   const need = (cond, text) => !cond && problems.push(text);
   need(lesson && typeof lesson === "object", "lesson must be an object");
