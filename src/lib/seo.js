@@ -209,8 +209,8 @@ export const courseSeo = (course) => ({
 });
 
 export const aboutSeo = () => ({
-  title: titled("About me"),
-  description: "Meet Nagendra Palla, the author of Learn With Palla: free courses for the data analyst role, how they are made, and how to chat on WhatsApp.",
+  title: titled("About"),
+  description: "Learn With Palla is an anonymous, free-for-life portal for software learners — starting with data analysts, later engineers and architects.",
   path: "/about",
   image: ogImage("about"),
   jsonLd: [
@@ -240,6 +240,20 @@ export const privacySeo = () => ({
   title: titled("Privacy and cookies"),
   description: "What Learn With Palla stores in your browser, and the cookies it sets only if you accept analytics.",
   path: "/privacy",
+  noindex: true,
+});
+
+export const profileSeo = () => ({
+  title: titled("Profile"),
+  description: "Your Learn With Palla account profile.",
+  path: "/profile",
+  noindex: true,
+});
+
+export const settingsSeo = () => ({
+  title: titled("Settings"),
+  description: "Theme, cookies and account settings for Learn With Palla.",
+  path: "/settings",
   noindex: true,
 });
 

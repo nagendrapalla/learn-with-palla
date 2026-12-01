@@ -2284,29 +2284,45 @@
       "path": "/analytics-foundations",
       "number": "93",
       "kind": "leveled",
-      "title": "Analytics Foundations: Thinking, Excel and Statistics",
+      "title": "Analytics Foundations: Metrics, Excel and Clear Insights",
       "shortTitle": "Analytics Foundations",
       "category": "Data Analytics",
       "author": "Nagendra Palla",
-      "description": "Think like an analyst, turn business questions into metrics, work in spreadsheets and reason with statistics. Learn by doing, about 80% practice.",
-      "seoDescription": "Learn analytics foundations: business questions, KPIs, Excel and statistics for data analysts. A free, hands-on course, about 80% practice.",
-      "lede": "Think like an analyst, then prove it in a spreadsheet and with statistics.",
-      "keywords": "data analytics fundamentals, excel for data analysts, statistics for analysts, kpi, data analyst course",
+      "description": "Think in metrics, work confidently in Excel and turn numbers into clear insights — before SQL or Python. Learn by doing, about 80% practice.",
+      "seoDescription": "Learn analytics foundations: KPIs, Excel and clear insights for data analysts. A free, hands-on beginner course, about 80% practice.",
+      "lede": "Metrics, Excel and clear insights — the analyst basics before SQL or Python.",
+      "keywords": "analytics foundations, excel for data analysts, kpi metrics, data quality, data analyst course",
       "tags": [
-        "Beginner to Intermediate",
+        "Beginner",
         "80% hands-on",
         "Free"
       ],
-      "status": "soon",
-      "faqSet": "ai",
-      "motif": "math",
+      "status": "live",
+      "faqSet": "analytics",
+      "motif": "chart",
       "setupCta": "See what you need first",
       "runtimeCopy": {
-        "runDetail": "Nothing runs on this site. You practise on your own computer with Excel or a free spreadsheet, using practice datasets.",
-        "versionQuestion": "Which tools and versions does it use?",
-        "versionAnswer": "The lessons teach ideas that hold across tool versions, and each lesson names the version it was checked against. AI exercises use any general assistant and never depend on one product.",
-        "readyNote": "This course is on the roadmap. It opens when its first level is ready."
-      }
+        "runDetail": "Nothing runs on this site. You practise on your own computer with Excel or a free spreadsheet, using practice workbooks.",
+        "versionQuestion": "Which spreadsheet tools does it use?",
+        "versionAnswer": "Excel for Microsoft 365 or recent Excel, and Google Sheets where the idea is the same. Each lesson names the tool it was checked against. AI checks use any general assistant and never depend on one product.",
+        "projectsNote": "Each project starts from a messy workbook and ends with a measurement plan, report or insight memo you can show.",
+        "readyNote": "The full course is open: metrics, Excel, lean stats, three projects and interview practice — start from the curriculum below."
+      },
+      "levelsTail": "from your first KPI tree to a clear insight memo",
+      "faqExtra": [
+        {
+          "q": "How long is a lesson?",
+          "a": "About 15 minutes: a short explanation, then most of the time in a workbook with checks you can judge yourself."
+        },
+        {
+          "q": "Where are the projects and interview questions?",
+          "a": "In their own modules at the end, like Python: three projects that pull the course together, then interview pages grouped by module."
+        },
+        {
+          "q": "Do I need SQL or Python first?",
+          "a": "No. This is Step 1 on the Data Analyst path. SQL and Python come after you can think in metrics and work in a spreadsheet."
+        }
+      ]
     },
     {
       "slug": "sql-for-data-analysts",
@@ -2710,6 +2726,48 @@
         {
           "q": "Why is this course marked coming soon?",
           "a": "The roadmap is public so you can see where the course is going. Each lesson is written, its examples are checked, and then it opens, a level at a time."
+        },
+        {
+          "q": "Is it free? How is my progress saved?",
+          "a": "It is free for life. For now your progress is saved in your own browser."
+        }
+      ]
+    },
+    "analytics": {
+      "how": [
+        [
+          "book",
+          "Read the idea",
+          "About three minutes. One clear explanation and one worked example in a workbook."
+        ],
+        [
+          "device",
+          "Open the workbook",
+          "{runDetail}"
+        ],
+        [
+          "target",
+          "Practise",
+          "Clean, summarise and check numbers yourself, then write a short insight in plain language."
+        ],
+        [
+          "check",
+          "Build and check",
+          "Each learning module ends with a review. Projects and interview pages live in their own modules at the end."
+        ]
+      ],
+      "faq": [
+        {
+          "q": "Do I need to know Excel or programming already?",
+          "a": "No. The setup page covers Excel or a free spreadsheet and how the course works, and Module 1 assumes nothing about coding. SQL and Python come later on this path."
+        },
+        {
+          "q": "What do I need?",
+          "a": "A computer running Windows, macOS or Linux, Excel or Google Sheets, and an internet connection to download the practice workbooks. Everything the course uses is free or already on most computers."
+        },
+        {
+          "q": "Why is this course marked coming soon?",
+          "a": "The roadmap is public so you can see the full shape. Each lesson is written and checked in a real workbook before it opens."
         },
         {
           "q": "Is it free? How is my progress saved?",

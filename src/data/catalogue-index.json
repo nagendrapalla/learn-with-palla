@@ -1019,14 +1019,14 @@
       "moduleCount": 7
     },
     "analytics-foundations": {
-      "publishedCount": 0,
-      "totalLessons": 22,
+      "publishedCount": 23,
+      "totalLessons": 20,
       "totalProjects": 3,
-      "firstPath": "/analytics-foundations",
+      "firstPath": "/analytics-foundations/analytics-lifecycle",
       "levelIds": [
-        "beginner"
+        "course"
       ],
-      "moduleCount": 3
+      "moduleCount": 5
     },
     "sql-for-data-analysts": {
       "publishedCount": 63,
@@ -1135,6 +1135,7 @@
     "Module 18 interview questions",
     "Module 19 interview questions",
     "Module 2 interview questions",
+    "Module 2 review",
     "Module 20 interview questions",
     "Module 22 interview questions",
     "Module 23 interview questions",

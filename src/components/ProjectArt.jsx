@@ -18,6 +18,48 @@ const Frame = ({ from, to, id, children }) => (
 );
 
 const ART = {
+  "m04-kpi-tree-measurement-plan-dict": () => (
+    <Frame id="af-kpi" from="#A7F3D0" to="#059669">
+      <rect x="28" y="22" width="120" height="106" rx="12" fill={W} />
+      <circle cx="64" cy="56" r="18" fill="#10B981" />
+      <path d="M64 42 v28 M50 56 h28" stroke={W} strokeWidth="3.5" strokeLinecap="round" />
+      <rect x="48" y="88" width="80" height="8" rx="4" fill="#A7F3D0" />
+      <rect x="48" y="104" width="54" height="8" rx="4" fill="#D1FAE5" />
+      <path d="M158 75 h24 m-8 -8 l8 8 -8 8" stroke={W} strokeWidth="4" fill="none" strokeLinecap="round" strokeLinejoin="round" />
+      <rect x="192" y="28" width="100" height="94" rx="12" fill={W} />
+      {[0, 1, 2, 3].map((i) => (
+        <g key={i}>
+          <circle cx="214" cy={48 + i * 18} r="6" fill={i === 0 ? "#059669" : "#A7F3D0"} />
+          <rect x="228" y={44 + i * 18} width={[48, 40, 52, 34][i]} height="8" rx="4" fill={i === 0 ? "#059669" : "#D1FAE5"} />
+        </g>
+      ))}
+    </Frame>
+  ),
+  "m04-sales-workbook-pivots-insight": () => (
+    <Frame id="af-sales" from="#FDE68A" to="#D97706">
+      <rect x="26" y="20" width="268" height="110" rx="12" fill={W} />
+      <rect x="26" y="20" width="268" height="26" rx="12" fill="#B45309" />
+      <rect x="40" y="28" width="70" height="10" rx="5" fill={W} opacity="0.9" />
+      {[0, 1, 2, 3].map((c) => (
+        <rect key={c} x={44 + c * 58} y="58" width="48" height="10" rx="4" fill="#FCD34D" />
+      ))}
+      {[0, 1, 2].map((r) => [0, 1, 2, 3].map((c) => (
+        <rect key={`${r}-${c}`} x={44 + c * 58} y={78 + r * 16} width="48" height="10" rx="4" fill={r === 1 && c === 2 ? "#D97706" : "#FEF3C7"} />
+      )))}
+    </Frame>
+  ),
+  "m04-is-this-change-real-insight-memo": () => (
+    <Frame id="af-change" from="#BFDBFE" to="#2563EB">
+      <rect x="28" y="22" width="160" height="106" rx="12" fill={W} />
+      <path d="M48 108 L78 78 L108 90 L138 52 L172 40 V112 H48 Z" fill="#DBEAFE" />
+      <path d="M48 108 L78 78 L108 90 L138 52 L172 40" stroke="#2563EB" strokeWidth="3.5" fill="none" strokeLinecap="round" strokeLinejoin="round" />
+      <rect x="204" y="34" width="88" height="82" rx="12" fill={W} />
+      <rect x="218" y="50" width="60" height="8" rx="4" fill="#93C5FD" />
+      <rect x="218" y="68" width="44" height="8" rx="4" fill="#DBEAFE" />
+      <circle cx="248" cy="96" r="14" fill="#2563EB" />
+      <path d="M241 96 l5 5 9 -10" stroke={W} strokeWidth="3" fill="none" strokeLinecap="round" strokeLinejoin="round" />
+    </Frame>
+  ),
   "m05-p01": () => (
     <Frame id="sql-mailing" from="#93C5FD" to="#2563EB">
       <rect x="28" y="20" width="264" height="110" rx="12" fill={W} />
