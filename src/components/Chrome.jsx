@@ -1,5 +1,6 @@
 import { useEffect, useState } from "react";
 import { Link, NavLink, useLocation } from "react-router-dom";
+import { AccountControl } from "./Account.jsx";
 import { Icon } from "./Icons.jsx";
 import { CookieSettingsLink } from "./Consent.jsx";
 import { toggleTheme, useTheme } from "../lib/theme.js";
@@ -76,6 +77,7 @@ export function Header() {
               </NavLink>
             ))}
           </nav>
+          <AccountControl className="header-account" />
           <Link className="btn btn-primary header-cta" to="/courses">Start learning</Link>
         </div>
       </div>

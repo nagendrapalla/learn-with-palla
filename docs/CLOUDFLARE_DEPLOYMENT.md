@@ -1,6 +1,6 @@
 # Deploying to Cloudflare
 
-Learn With Palla is a static site: React 19 and Vite 6, built with npm, no backend. Cloudflare builds it from GitHub (**Workers Builds**) and serves the built files from its global network over HTTPS, as a Worker with static assets. There is no Worker code, no GitHub Actions workflow and no API token to manage. Login and a backend with a database are planned for later.
+Learn With Palla is a React 19 + Vite 6 site served by a Cloudflare Worker with static assets (`dist/`). The same Worker also handles `/api/*` for optional Google login and D1 progress sync (`worker/`, see [`AUTH_AND_SYNC.md`](AUTH_AND_SYNC.md)). Cloudflare builds from GitHub (**Workers Builds**). Set D1 `database_id`, Worker secrets, and `VITE_AUTH_ENABLED` before turning login on in production.
 
 > Cloudflare also offers **Cloudflare Pages**, which works the same way for this site. The repository's `_headers` and `_redirects` files work on both. This guide covers Workers because that is what the project uses (`wrangler.jsonc`). A note at the end lists what differs on Pages.
 

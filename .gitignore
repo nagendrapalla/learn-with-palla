@@ -10,5 +10,6 @@ public/practice/
 !.env.example
 .wrangler/
 hosting-out/
+backup/
 
 .dev.vars
