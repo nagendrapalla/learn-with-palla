@@ -270,6 +270,7 @@ function ModuleCard({ course, module, completed, open, projectNumbers }) {
 export default function LevelCoursePage({ course }) {
   useSeo(courseSeo(course));
   const progress = useProgress(course.slug);
+  const unit = course.lessons.some((page) => page.kind === "project") ? "lessons and projects" : "lessons";
   const byId = new Map(course.groups.map((group) => [group.id, group]));
   const levels = course.levels.map((level) => {
     const modules = level.moduleIds.map((id) => byId.get(id));
@@ -329,8 +330,8 @@ export default function LevelCoursePage({ course }) {
             </div>
             {progress.total && progress.started ? (
               <div className="pc-progress">
-                <ProgressBar percent={progress.percent} label={`${progress.done} of ${progress.total} lessons complete`} />
-                <small>{progress.done} of {progress.total} lessons complete</small>
+                <ProgressBar percent={progress.percent} label={`${progress.done} of ${progress.total} ${unit} complete`} />
+                <small>{progress.done} of {progress.total} {unit} complete</small>
               </div>
             ) : null}
             <p className="pc-facts">{snapshot.map(([value, label]) => `${value} ${label}`).join(" · ")}</p>

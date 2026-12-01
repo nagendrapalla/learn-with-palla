@@ -11,10 +11,10 @@ export default review({
     short: "a unit converter module", block: {
       title: "Unit converter module",
       goal: "Write a module unit_tools.py with three conversion functions, and a main guard that prints a small demonstration when the file is run directly. Other files should be able to import the functions without anything being printed.",
-      requirements: ["Starts with a docstring, and each function has a docstring too", "km_to_miles(km) multiplies by 0.621371, kg_to_pounds(kg) by 2.20462, and c_to_f(c) uses c * 9 / 5 + 32", "Each function returns its result and prints nothing", "A main() function prints three lines in the form 10 km = 6.2 miles, rounding to one decimal place", "The call to main() is under if __name__ == \"__main__\":"],
+      requirements: ["Starts with a docstring, and each function has a docstring too", "km_to_miles(km) multiplies by 0.621371, kg_to_pounds(kg) by 2.20462, and c_to_f(c) uses c * 9 / 5 + 32", "Each function returns its result and prints nothing", "A main() function prints three lines in the form 10 km = 6.2 miles, rounding to one decimal place"],
       steps: ["Write the three functions, one at a time, and check each by hand.", "Write main() with three f-string prints, using round(…, 1).", "Add the guard.", "Run the file, and then import it from a second file to see that the demo does not print."],
       starter: { filename: "unit_tools.py", code: `"""..."""\n\n# Write the three functions, then main(), then the guard.\n` },
-      stretch: ["Put the module in a package called converters, with an __init__.py, and import it with a relative import from a sibling module.", "Add a function that reads a number from the keyboard with a retry loop.", "Write a requirements.txt for a project that uses it, even if it needs nothing outside the standard library."],
+      stretch: ["Add a function that reads a number from the keyboard with a retry loop.", "Write a requirements.txt for a project that uses it, even if it needs nothing outside the standard library."],
       solution: { filename: "unit_tools.py", output: "10 km = 6.2 miles\n70 kg = 154.3 pounds\n100 C = 212.0 F", code: `"""Convert between everyday units."""
 
 
@@ -39,8 +39,7 @@ def main():
     print(f"100 C = {round(c_to_f(100), 1)} F")
 
 
-if __name__ == "__main__":
-    main()` },
+main()` },
       solutionNote: "The functions only return values, so they can be imported and tested. The guard means that running the file shows the demonstration, and importing it does not. There are many correct answers.",
     },
   },
