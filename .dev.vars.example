@@ -1,0 +1,8 @@
+# Copy to .dev.vars (gitignored) for `npm run dev:api`.
+# Google OAuth Web client; redirect URI: http://127.0.0.1:5173/api/auth/callback
+GOOGLE_CLIENT_ID=
+GOOGLE_CLIENT_SECRET=
+SESSION_SECRET=
+
+# Vite origin so OAuth redirect_uri and post-login redirect match the proxied app.
+APP_ORIGIN=http://127.0.0.1:5173

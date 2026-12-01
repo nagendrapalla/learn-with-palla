@@ -1,20 +1,36 @@
-// Cloudflare Workers configuration: the static site only. There is no Worker code and no API, login or database yet.
-// "name" must match the Worker's name in the Cloudflare dashboard. See docs/CLOUDFLARE_DEPLOYMENT.md.
+// Cloudflare Worker: static site (dist/) plus /api/* (Google login + D1 progress sync).
+// Create D1 with `npx wrangler d1 create lwp-progress` and paste database_id below.
+// Secrets: GOOGLE_CLIENT_ID, GOOGLE_CLIENT_SECRET, SESSION_SECRET.
+// See docs/AUTH_AND_SYNC.md.
 {
-  "name": "learn-with-palla",
-  "compatibility_date": "2026-11-27",
-  "assets": {
-    // The folder `npm run build` writes.
-    "directory": "./dist",
-    // Unknown addresses get 404.html with a real 404 status. Do not use "single-page-application":
-    // it answers every wrong address with the home page and a 200, which search engines treat as soft 404s.
-    "not_found_handling": "404-page",
-    // Every page is built as <path>/index.html. The canonical address has no trailing slash, so serve
-    // /about directly and redirect /about/ to /about.
-    "html_handling": "drop-trailing-slash"
-  },
-  // The *.workers.dev address and preview URLs. After the custom domain works you can set
-  // "workers_dev" to false so the site has a single public address.
-  "workers_dev": true,
-  "preview_urls": true
+	"name": "learn-with-palla",
+	"main": "worker/index.js",
+	"compatibility_date": "2026-11-27",
+	"assets": {
+		"directory": "./dist",
+		"binding": "ASSETS",
+		// Browser navigations send Sec-Fetch-Mode: navigate. Without this, /api/auth/google is
+		// treated as a missing page (404 stub) instead of invoking the Worker.
+		"run_worker_first": ["/api/*"],
+		// Unknown addresses get 404.html with a real 404 status. Do not use "single-page-application".
+		"not_found_handling": "404-page",
+		// Every page is built as <path>/index.html. Canonical address has no trailing slash.
+		"html_handling": "drop-trailing-slash"
+	},
+	"d1_databases": [
+		{
+			"binding": "DB",
+			"database_name": "lwp-progress",
+			"database_id": "63cb58f7-c9d4-4483-88e1-70b1980d9a7d",
+			"migrations_dir": "worker/migrations"
+		}
+	],
+	// Browser origin for OAuth redirect_uri and post-login redirect.
+	// Production: set in the dashboard to https://learnwithpalla.in (or omit; request origin is used).
+	// Local: set in .dev.vars / here for wrangler dev — Vite origin while proxying /api.
+	"vars": {
+		"APP_ORIGIN": "https://learnwithpalla.in"
+	},
+	"workers_dev": true,
+	"preview_urls": true
 }

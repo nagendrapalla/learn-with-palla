@@ -1,5 +1,6 @@
 import { useEffect, useRef, useState } from "react";
 import { Link, useLocation } from "react-router-dom";
+import { AccountControl } from "./Account.jsx";
 import { Brand, ThemeToggle } from "./Chrome.jsx";
 import { CookieSettingsLink } from "./Consent.jsx";
 import { CourseOutline, ProgressBar } from "./Course.jsx";
@@ -79,6 +80,7 @@ export function AppShell({ lesson: lessonMatch, children }) {
         </div>
         <div className="sidebar-foot">
           <Link className="sidebar-home" to="/">Home</Link>
+          <AccountControl className="sidebar-account" />
           <ThemeToggle />
         </div>
         <div className="sidebar-legal">

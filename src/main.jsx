@@ -16,6 +16,7 @@ import LevelCoursePage from "./pages/LevelCoursePage.jsx";
 import Privacy from "./pages/Privacy.jsx";
 import { COURSE_ENTRIES, legacyTarget, lessonAddress } from "./lib/curriculum.js";
 import { useCourse } from "./lib/useCourse.js";
+import { bootstrapSync } from "./lib/sync.js";
 import "../styles.css";
 
 // URL structure: /<course-name>/<page-title>, for example /software-architecture/think-like-a-software-architect.
@@ -55,6 +56,7 @@ function App() {
 
   useEffect(() => {
     startAnalyticsIfAllowed();
+    bootstrapSync().catch(() => {});
   }, []);
 
   useEffect(() => {

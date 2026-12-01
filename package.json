@@ -5,8 +5,13 @@
   "type": "module",
   "scripts": {
     "dev": "vite",
+    "dev:api": "node scripts/ensure-dist.mjs && wrangler dev --port 8787",
     "build": "node scripts/catalogue-index.mjs && node scripts/practice-packs.mjs && vite build && node scripts/prerender.mjs && node scripts/hosting.mjs",
     "preview": "vite preview",
+    "deploy": "npm run build && wrangler deploy",
+    "db:migrate:local": "wrangler d1 migrations apply lwp-progress --local",
+    "db:migrate:remote": "wrangler d1 migrations apply lwp-progress --remote",
+    "db:export:remote": "wrangler d1 export lwp-progress --remote --output=./backup/lwp-progress.sql",
     "seo:assets": "node scripts/seo-assets.mjs",
     "check": "node scripts/check-site.mjs",
     "smoke": "node scripts/smoke-test.mjs",
@@ -28,7 +33,8 @@
   "devDependencies": {
     "@vitejs/plugin-react": "^4.4.1",
     "qrcode": "^1.5.4",
-    "vite": "^6.3.5"
+    "vite": "^6.3.5",
+    "wrangler": "^4.51.0"
   },
   "engines": {
     "node": ">=20.19.0"

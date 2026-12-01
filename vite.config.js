@@ -3,6 +3,17 @@ import react from "@vitejs/plugin-react";
 
 export default defineConfig({
   plugins: [react()],
+  server: {
+    // Local API: `npm run dev:api` (wrangler). OAuth + cookies stay on the Vite origin.
+    proxy: {
+      "/api": {
+        target: "http://127.0.0.1:8787",
+        changeOrigin: true,
+        // So the Worker sees the Vite host (5173), not 8787, for OAuth redirect_uri.
+        xfwd: true,
+      },
+    },
+  },
   build: {
     rollupOptions: {
       output: {

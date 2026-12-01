@@ -96,6 +96,8 @@ a:focus-visible, button:focus-visible, summary:focus-visible, input:focus-visibl
 .btn-outline:hover { border-color: var(--ink); }
 .btn-outline-light { background: transparent; border-color: rgba(255, 255, 255, 0.5); color: #FFFFFF; }
 .btn-outline-light:hover { background: rgba(255, 255, 255, 0.1); border-color: #FFFFFF; }
+.btn-ghost { background: transparent; border-color: transparent; color: inherit; min-height: 40px; padding: 0 12px; }
+.btn-ghost:hover { background: rgba(255, 255, 255, 0.08); }
 .btn-done { background: color-mix(in srgb, var(--good) 12%, var(--surface)); border-color: var(--good); color: var(--good); }
 .btn-lg { min-height: 52px; padding: 0 24px; font-size: 1rem; }
 .btn-block { width: 100%; }
@@ -115,6 +117,16 @@ a:focus-visible, button:focus-visible, summary:focus-visible, input:focus-visibl
 .nav-link.active { color: #FFFFFF; }
 .nav-link.active::after { content: ""; position: absolute; left: 13px; right: 13px; bottom: 2px; height: 2px; border-radius: 2px; background: var(--amber); }
 .header-cta { flex: none; }
+.account-control { display: inline-flex; align-items: center; gap: 10px; margin-left: auto; color: #C9D3E1; font-size: 0.86rem; }
+.account-control.is-loading { min-width: 2rem; min-height: 2rem; }
+.account-control .btn-ghost { color: #FFFFFF; border-color: rgba(255, 255, 255, 0.22); background: transparent; }
+.account-control .btn-ghost:hover { background: rgba(255, 255, 255, 0.1); border-color: rgba(255, 255, 255, 0.5); }
+.account-avatar { width: 28px; height: 28px; border-radius: 50%; object-fit: cover; }
+.account-email { max-width: 10rem; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; color: #FFFFFF; }
+.header-account { margin-left: auto; }
+.header-account + .header-cta { margin-left: 0; }
+.sidebar-account { flex: 1; min-width: 0; }
+.sidebar-account .account-email { max-width: 7rem; }
 .theme-toggle { order: 3; display: inline-flex; flex: none; align-items: center; justify-content: center; width: 44px; height: 44px; border: 1px solid rgba(255, 255, 255, 0.22); border-radius: 10px; background: transparent; color: #FFFFFF; cursor: pointer; transition: background-color 0.15s, border-color 0.15s; }
 .theme-toggle:hover { background: rgba(255, 255, 255, 0.1); border-color: rgba(255, 255, 255, 0.5); }
 .theme-toggle svg { width: 20px; height: 20px; }
@@ -519,6 +531,7 @@ a.tile:hover .tile-status:not(.is-done) { color: var(--accent); }
   .nav-link { padding: 12px 10px; }
   .nav-link.active::after { left: 10px; right: auto; width: 24px; bottom: 6px; }
   .header-cta { width: 100%; }
+  .header-account { width: 100%; margin-left: 0; justify-content: flex-start; }
   .course-hero-grid { grid-template-columns: minmax(0, 1fr); }
   .enroll-card { max-width: 360px; }
   .creator, .faq, .about-grid { grid-template-columns: minmax(0, 1fr); }

@@ -3,29 +3,35 @@ import { useMemo, useSyncExternalStore } from "react";
 import { DEFAULT_COURSE, getCourse, getCourseMeta, lessonPath } from "./curriculum.js";
 import { useCourse } from "./useCourse.js";
 
-// Progress is saved only in this browser (login and a server are planned for later), separately for each course:
-// the ids of the finished lessons, and the last lesson opened.
+// Progress is saved in this browser, and when the learner is signed in it also syncs to D1 via /api/progress.
+// Shape (lwp-progress-v2):
+//   { courses: { "<course>": { completed: ["1", "2"], last: "2", updatedAt: "ISO" } }, lastCourse, updatedAt }
 //
-//   lwp-progress-v2  { courses: { "<course>": { completed: ["1", "2"], last: "2" } }, lastCourse: "<course>" }
-//   lwp-progress-v1  the original format ({ completed: [1, 2], last: 2 }), which only ever held the
-//                    Software Architecture course.
-//
-// Version 1 is read once to fill version 2 and is still kept up to date for the Software Architecture
-// course, so going back to an older copy of the site never loses anyone's progress.
+// Version 1 ({ completed, last }) only ever held Software Architecture. It is still kept up to date so
+// an older copy of the site never loses progress.
 const KEY = "lwp-progress-v2";
 const LEGACY_KEY = "lwp-progress-v1";
 const LEGACY_COURSE = "software-architecture";
 const listeners = new Set();
 
 const ids = (list) => (Array.isArray(list) ? [...new Set(list.filter((x) => x !== null && x !== undefined).map(String))] : []);
-const blank = () => ({ completed: [], last: null });
+const blank = () => ({ completed: [], last: null, updatedAt: null });
+const nowIso = () => new Date().toISOString();
 
 function normalize(raw) {
   const courses = {};
   Object.entries(raw?.courses || {}).forEach(([slug, value]) => {
-    courses[slug] = { completed: ids(value?.completed), last: value?.last == null ? null : String(value.last) };
+    courses[slug] = {
+      completed: ids(value?.completed),
+      last: value?.last == null ? null : String(value.last),
+      updatedAt: typeof value?.updatedAt === "string" ? value.updatedAt : null,
+    };
   });
-  return { courses, lastCourse: typeof raw?.lastCourse === "string" ? raw.lastCourse : null };
+  return {
+    courses,
+    lastCourse: typeof raw?.lastCourse === "string" ? raw.lastCourse : null,
+    updatedAt: typeof raw?.updatedAt === "string" ? raw.updatedAt : null,
+  };
 }
 
 function fromLegacy(raw) {
@@ -66,10 +72,23 @@ let state = readLocal();
 
 const emit = () => listeners.forEach((listener) => listener());
 
-function write(next) {
+function write(next, { sync = true } = {}) {
   state = next;
   writeLocal(next);
   emit();
+  // Dynamic import avoids a cycle with sync.js (which reads this module).
+  if (sync) {
+    import("./sync.js").then((mod) => mod.scheduleProgressPush()).catch(() => {});
+  }
+}
+
+export function getProgressSnapshot() {
+  return state;
+}
+
+/** Replace local progress (used after a server merge). Does not push again. */
+export function replaceProgress(next) {
+  write(normalize(next), { sync: false });
 }
 
 if (typeof window !== "undefined") {
@@ -87,10 +106,17 @@ const subscribe = (listener) => {
 };
 
 const slotOf = (slug) => state.courses[slug] || blank();
-const withSlot = (slug, change) => ({
-  ...state,
-  courses: { ...state.courses, [slug]: { ...slotOf(slug), ...change } },
-});
+const withSlot = (slug, change) => {
+  const stamp = nowIso();
+  return {
+    ...state,
+    courses: {
+      ...state.courses,
+      [slug]: { ...slotOf(slug), ...change, updatedAt: stamp },
+    },
+    updatedAt: stamp,
+  };
+};
 
 function announce(courseSlug, id) {
   const lesson = getCourse(courseSlug)?.byId.get(String(id));
@@ -117,7 +143,8 @@ export function setComplete(courseSlug, id, value) {
 export function markVisited(courseSlug, id) {
   const key = String(id);
   if (slotOf(courseSlug).last === key && state.lastCourse === courseSlug) return;
-  write({ ...withSlot(courseSlug, { last: key }), lastCourse: courseSlug });
+  const next = withSlot(courseSlug, { last: key });
+  write({ ...next, lastCourse: courseSlug });
 }
 
 // Progress for one course. With no argument it describes the course the learner was last in, or the

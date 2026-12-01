@@ -19,8 +19,17 @@ export default function Privacy() {
           <h2>What stays in your browser</h2>
           <p>
             Your progress (finished lessons and sections), bookmarks, quiz answers, reflections, your light or dark
-            theme and your cookie choice are saved in your browser's local storage. They stay on your device. We
-            cannot see them, and clearing the site's data in your browser removes them.
+            theme and your cookie choice are saved in your browser's local storage. Clearing the site's data in your
+            browser removes the local copy.
+          </p>
+
+          <h2>Sign in with Google (optional)</h2>
+          <p>
+            If you choose <b>Sign in with Google</b>, the site stores your Google account id, email, name and profile
+            picture URL, plus your course progress, in a database on Cloudflare (D1) so the same progress can sync
+            across devices. A short-lived session cookie (<code>lwp_session</code>) keeps you signed in. Progress is
+            merged by keeping every lesson you marked complete on any device. You can sign out at any time; local
+            progress on that device remains until you clear site data.
           </p>
 
           <h2>Analytics, only if you accept</h2>
@@ -51,8 +60,9 @@ export default function Privacy() {
           <h2>Hosting and other services</h2>
           <ul>
             <li>
-              The site is delivered by Cloudflare. Like any host, Cloudflare handles technical request data, such as
-              your IP address, to serve pages and protect against abuse, under its own privacy policy.
+              The site and, when you sign in, the login API and progress database are delivered by Cloudflare. Like
+              any host, Cloudflare handles technical request data, such as your IP address, to serve pages and protect
+              against abuse, under its own privacy policy.
             </li>
             <li>
               Fonts are loaded from Google Fonts, so your browser contacts Google to fetch them when a page opens.
