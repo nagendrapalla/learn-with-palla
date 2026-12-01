@@ -95,6 +95,36 @@ Better check: completion rate and time-to-aha for all starters; rating only as a
           "CIs describe estimate uncertainty; targets are business rules.",
           { expected: "No — CI is below 6%; precision does not equal hitting target." },
         ),
+        ex(
+          "bias-fix-survey",
+          "fix",
+          "Fix the population claim",
+          "Report: “All users rate onboarding 4.8/5.” Sample = only users who finished and clicked rate. Rewrite the population sentence honestly and add one bias name.",
+          ["Completers ⊂ all users.", "Response bias on voluntary ratings."],
+          `Population: users who completed onboarding and chose to submit an in-app rating (not all users).
+Bias: survivorship/selection — non-completers and silent dismissers excluded.`,
+          "Precision on the wrong population is still the wrong answer.",
+        ),
+        ex(
+          "ci-complete-sentence",
+          "complete",
+          "Complete the CI sentence",
+          "Conversion point estimate 5.1%, 95% CI 4.8%–5.4%. Complete: “We are 95% confident the true rate lies in ___ , which ___ (does/does not) include our ___% ship target.”",
+          ["Interval bounds the parameter, not future sample.", "Compare interval to target explicitly."],
+          `We are 95% confident the true rate lies in 4.8%–5.4%, which does not include our 6% ship target.`,
+          "CIs answer uncertainty; targets answer business rules — join them explicitly.",
+        ),
+        ex(
+          "sample-challenge-power",
+          "challenge",
+          "Big n, wrong frame",
+          "n = 2M sessions, sample is mobile-only, decision is global checkout change. Stakeholder says “n is huge, ship.” Write three sentences: frame limit, one check you still run, and call (ship/hold).",
+          ["Large n does not fix wrong frame.", "Mention external validity."],
+          `Frame is mobile-only; global checkout includes desktop — effect may not transport.
+Check: compare mobile lift CI vs desktop directional read (or hold desktop in experiment).
+Call: hold global ship until desktop represented or explicit risk acceptance from owner.`,
+          "Sample size cures random error, not the wrong world you measured.",
+        ),
       ],
       5,
     ),

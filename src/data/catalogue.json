@@ -2312,7 +2312,7 @@
       "faqExtra": [
         {
           "q": "How long is a lesson?",
-          "a": "About 15 minutes: a short explanation, then most of the time in a workbook with checks you can judge yourself."
+          "a": "About 15 minutes: a short explanation, then most of the time in a workbook. Each lesson ends with five practice prompts (predict, fix, complete, build, challenge) with hints and sample solutions."
         },
         {
           "q": "Where are the projects and interview questions?",
@@ -2763,11 +2763,11 @@
         },
         {
           "q": "What do I need?",
-          "a": "A computer running Windows, macOS or Linux, Excel or Google Sheets, and an internet connection to download the practice workbooks. Everything the course uses is free or already on most computers."
+          "a": "A computer running Windows, macOS or Linux, Excel or Google Sheets, and an internet connection to download the practice workbooks from each module. Everything the course uses is free or already on most computers."
         },
         {
-          "q": "Why is this course marked coming soon?",
-          "a": "The roadmap is public so you can see the full shape. Each lesson is written and checked in a real workbook before it opens."
+          "q": "Where are the practice workbooks?",
+          "a": "On the setup page and at the start of each module. Download the zip, unzip it, and open the CSVs or templates in Excel or Google Sheets. Projects reuse the same packs."
         },
         {
           "q": "Is it free? How is my progress saved?",

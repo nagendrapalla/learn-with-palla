@@ -113,6 +113,40 @@ PQ for steps 2–5 if weekly refresh; helpers OK for a one-off.`,
               "Log duplicate drop (before/after counts + rule) and a trusted-total reconcile on the cleaned data.",
           },
         ),
+        ex(
+          "pq-fix-step",
+          "fix",
+          "Fix the refresh surprise",
+          "Power Query “Changed Type” step hard-failed after CSV added a new channel value `marketplace`. What do you change so refresh survives (one PQ strategy + one validation habit)?",
+          ["Avoid brittle enum steps early.", "Log distinct values after refresh."],
+          `Strategy: trim/normalise channel first; use Replace Errors or conditional replace for unknown → "UNKNOWN" instead of failing type/enums; document allowed list in validation log.
+Habit: after refresh, distinct-count channel vs last week and fail if new value appears unreviewed.`,
+          "PQ that fails on first new category is not production-ready.",
+        ),
+        ex(
+          "duplicate-complete-rule",
+          "complete",
+          "Complete the duplicate rule",
+          "Duplicate `order_id` rows differ only by `updated_at`. Complete: “Keep row where ___ is ___ ; log ___ before/after.”",
+          ["Latest timestamp wins is common.", "Log counts always."],
+          `Keep row where updated_at is max per order_id (or latest ship_date if that is the source of truth); log row_count and sum(net_revenue) before/after dedupe with rule name in validation log.`,
+          "Duplicate rules belong in the log, not tribal knowledge.",
+        ),
+        ex(
+          "clean-challenge-weekly",
+          "challenge",
+          "Weekly clean SOP",
+          "Write a seven-line SOP for `orders_raw.csv` → `Orders_clean` Table: archive, PQ vs formula choice, three transforms, two log lines, reconcile, then who may pivot. No prose essay — one line each.",
+          ["Mirror lesson checklist.", "Block pivot on fail."],
+          `1) Archive raw unchanged with date stamp.
+2) PQ refresh to Orders_clean for repeatability.
+3) Trim channel; parse dates; flag duplicates.
+4) Drop dupes keep latest updated_at.
+5) Log row count before/after + duplicate rule.
+6) Log sum(net_revenue) vs finance week.
+7) Analyst may pivot only on pass/warn accepted by owner.`,
+          "SOP turns cleaning from heroics into a refereeable process.",
+        ),
       ],
       5,
     ),

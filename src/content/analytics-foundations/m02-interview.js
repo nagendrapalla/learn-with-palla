@@ -122,8 +122,12 @@ export default makeAnalyticsPage({
     "XLOOKUP, pivot Sum vs Count and reconcile bridges show practice.",
     "Report structure and fail-closed reconcilations show judgement.",
   ],
+  references: [
+    { title: "Module 2 lessons", author: "Analytics Foundations", note: "Tables through reconciliation." },
+  ],
   next: {
     id: "m03-interview",
     connection: "Next: interview questions on reasoning with numbers.",
   },
 });
+

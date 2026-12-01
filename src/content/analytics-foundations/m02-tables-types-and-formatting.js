@@ -112,6 +112,38 @@ Sheets: freeze row 1; same headers; note “no Excel Table object”.`,
             expected: "Text-formatted amounts; coerce to number and re-sum.",
           },
         ),
+        ex(
+          "table-fix-header",
+          "fix",
+          "Fix a broken Table range",
+          "Someone inserted a title row above headers and included a Grand Total row inside the Table. List two steps to restore a valid Table for analysis.",
+          ["One header row only inside the Table.", "Totals live outside or in a pivot."],
+          `1) Remove title row from Table range (or move title above Table); headers start row 1 of the Table.
+2) Delete or move Grand Total row outside the Table body — keep only fact rows; use Table Total Row toggle only if you understand what it aggregates.`,
+          "Title and total rows inside Tables poison structured references and filters.",
+        ),
+        ex(
+          "format-complete-types",
+          "complete",
+          "Match type to column",
+          "Complete: `order_id` → ___ type; `order_date` → ___; `net_revenue` → ___; `channel` → ___. Add one visual sign you check in Excel for revenue.",
+          ["IDs can be text for leading zeros.", "Left align on numbers is a red flag."],
+          `order_id → Text (or Number if no leading zeros — pick one and document).
+order_date → Date.
+net_revenue → Number (2 decimals).
+channel → Text.
+Check: revenue column right-aligned; spot one amount with comma thousands that still SUMs correctly.`,
+          "Format follows type; type follows how you aggregate.",
+        ),
+        ex(
+          "table-challenge-handoff",
+          "challenge",
+          "Hand off a clean Table",
+          "You inherit `RAW_ORDERS` with merged header cells and currency symbols stored in cells. Write a five-line handoff note: Table name you will create, three type fixes, and one validation total you will run before Module 2 pivots.",
+          ["Unmerge and strip symbols before SUM.", "Name the Table for structured refs."],
+          `Handoff: create Table Orders_v1 from row 5 headers after unmerge; strip $ from net_revenue via multiply-by-1 column; parse order_date with DATEVALUE helper; channel TRIM+LOWER helper; validate sum(net_revenue) for week W09 = finance trusted 1.25M ± band before sharing pivots.`,
+          "Analyst handoffs are validation logs plus a named Table, not “here’s the file.”",
+        ),
       ],
       5,
     ),

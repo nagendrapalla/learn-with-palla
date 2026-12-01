@@ -104,6 +104,36 @@ Reconcile: Sum of net_revenue Grand Total = SUM(Orders[net_revenue]) for the sam
             expected: "Values set to Count; switch to Sum and fix source types if needed.",
           },
         ),
+        ex(
+          "pivot-fix-filter",
+          "fix",
+          "Fix the empty Grand Total",
+          "Pivot shows Grand Total $0; Filter `channel` is set to `(blank)` only. Two clicks/steps to fix and one sentence on what you verify after.",
+          ["Clear accidental filters.", "Reconcile to SUMIFS."],
+          `Clear channel filter (select All) or remove blank-only slice; refresh pivot.
+Verify Grand Total = SUM(Orders[net_revenue]) on same date filter via sheet formula or Table total.`,
+          "Blank filters are the fastest way to panic-spend on cut ads.",
+        ),
+        ex(
+          "pivot-complete-fields",
+          "complete",
+          "Complete the field list",
+          "Decision: compare conversion by device for paid traffic only. Complete: Filters ___, Rows ___, Values ___ (two metrics max on first pass).",
+          ["Filters hold scope.", "Values = numerators at right grain."],
+          `Filters: channel = paid; date = target week.
+Rows: device (or device_norm).
+Values: Sum of sessions (or visits), Sum of conversions — then compute rate outside pivot or via calculated field if you must (prefer sheet rate = conversions/visits).`,
+          "If Values has more than two metrics, you may not have a decision yet.",
+        ),
+        ex(
+          "pivot-challenge-rate",
+          "challenge",
+          "Rate in the pivot",
+          "Stakeholder wants average of daily conversion in Values. You refuse. Write the workaround: where you compute period conversion instead, and how you prove pivot Grand Total matches visits sum.",
+          ["Period rate from sums.", "Document reconcile."],
+          `Build pivot with Sum visits + Sum conversions by device; add sheet column conv_rate = conversions/visits referencing pivot cells or GETPIVOTDATA; reconcile each device row + grand totals to SUMIFS on source Table with same filters.`,
+          "Pivot charts should never average rates when traffic is uneven.",
+        ),
       ],
       5,
     ),

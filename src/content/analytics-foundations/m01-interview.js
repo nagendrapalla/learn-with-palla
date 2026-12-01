@@ -115,8 +115,12 @@ export default makeAnalyticsPage({
     "KPI vs metric, grain and metric cards are interview staples.",
     "Validation and AI-check habits show maturity.",
   ],
+  references: [
+    { title: "Module 1 lessons", author: "Analytics Foundations", note: "Lifecycle through case studies." },
+  ],
   next: {
     id: "m02-interview",
     connection: "Next: interview questions on Excel for analyst work.",
   },
 });
+

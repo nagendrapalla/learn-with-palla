@@ -24,7 +24,8 @@
     "verify:python": "node scripts/verify-python.mjs",
     "verify:java": "node scripts/verify-java.mjs",
     "verify:js": "node scripts/verify-js.mjs",
-    "verify:sql": "node scripts/verify-sql.mjs"
+    "verify:sql": "node scripts/verify-sql.mjs",
+    "verify:analytics": "node scripts/verify-analytics.mjs"
   },
   "dependencies": {
     "react": "^19.1.0",

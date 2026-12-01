@@ -108,6 +108,38 @@ KPI: weekly (or total) orders against target — yes, orders is being used as a 
               "Unweighted average of daily rates is wrong; compute rate from monthly totals (or weight by visits).",
           },
         ),
+        ex(
+          "kpi-not-metric-fix",
+          "fix",
+          "Fix the KPI label",
+          "A dashboard tags twelve columns “KPI” including `logo_colour` and `row_count`. Rewrite which two fields might deserve KPI status for a weekly revenue goal, and relabel the rest correctly (measure / dimension / junk).",
+          ["KPI = tied to a goal someone owns.", "Dimensions slice; measures aggregate."],
+          `KPI candidates: weekly net revenue vs target; maybe weekly order count vs target if ops owns throughput.
+Measures: net revenue, orders, units.
+Dimensions: channel, store_id, date.
+Junk/metadata: row_count, logo_colour — not analytic fields.`,
+          "KPI is a role in a decision story, not a badge on every numeric column.",
+        ),
+        ex(
+          "grain-complete-sentence",
+          "complete",
+          "Complete the grain sentence",
+          "Table has columns user_id, session_id, event_time, page. Rows are not unique on user_id alone. Complete: “One row represents ___.” Then state whether `COUNT(user_id)` and `COUNT(*)` differ and why.",
+          ["Grain is the smallest key set that makes rows unique.", "Duplicates change counts."],
+          `One row represents one event (or one page view) at event_time — user may appear many times.
+COUNT(*) = all events; COUNT(user_id) may equal COUNT(*) if user_id is never null, but neither counts unique users — use COUNTA of user_id vs DISTINCT logic for unique people.`,
+          "Saying grain aloud prevents shipping “users” when you counted events.",
+        ),
+        ex(
+          "double-count-challenge",
+          "challenge",
+          "Spot double-count risk",
+          "You join orders (order grain) to line_items (multiple lines per order) and sum revenue. Revenue doubles on multi-line orders. Describe the join mistake in one sentence and give one safe aggregation pattern (words or formula sketch).",
+          ["Joining facts at wrong grain inflates sums.", "Aggregate to order first or use distinct keys."],
+          `Mistake: summing order-level revenue on every line_item row duplicates order revenue per line.
+Safe pattern: sum revenue at order grain first (one row per order_id), then roll up; or sum line-level extended_price only if revenue is defined at line grain on both sides.`,
+          "Grain checks belong in the validation log before the pivot goes wide.",
+        ),
       ],
       5,
     ),

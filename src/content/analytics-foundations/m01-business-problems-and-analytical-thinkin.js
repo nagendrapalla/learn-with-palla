@@ -114,6 +114,40 @@ Assumptions: Dip is real (not a survey outage); respondents represent active use
           "Queue by decision urgency, not by how easy the pull looks.",
           { expected: "B — restock decision with a Friday deadline beats an open-ended regional gallery." },
         ),
+        ex(
+          "frame-fix-assumptions",
+          "fix",
+          "Fix hidden assumptions",
+          "Framing draft: “Decision: improve NPS. Success: insights. Deadline: soon.” List two broken fields and rewrite them so a skeptical stakeholder could hold you accountable Monday.",
+          ["Decision must be a choice between levers.", "Success must be observable; deadline needs a date/time."],
+          `Broken: Decision is not a decision (no lever choice); Success is vague; Deadline is not real.
+Rewrite example:
+Decision: Whether to add two support agents vs ship self-serve FAQ fixes before the April release.
+Success: Ranked top-3 comment themes with quotes + recommended lever; each theme has n and % of detractors.
+Deadline: Monday 10:00 — before sprint planning locks scope.`,
+          "Assumptions belong on the sheet explicitly, not as invisible caveats in the deck.",
+        ),
+        ex(
+          "thinking-move-complete",
+          "complete",
+          "Name the thinking move",
+          "Scenario: Revenue is flat but orders rose. Complete: “The first move I use is ___ because ___.” Then name one dimension you would cut and one metric pair you would compare.",
+          ["Compare period-over-period totals.", "Decompose orders = visits × conversion (or similar)."],
+          `Move: Decompose — orders can rise while revenue is flat if AOV fell (or mix shifted to lower-priced SKUs).
+Cut: channel (or product category).
+Compare: orders WoW and AOV WoW (or revenue and units) on the same filter set.`,
+          "Picking the move before the chart prevents a random tab safari.",
+        ),
+        ex(
+          "pushback-challenge",
+          "challenge",
+          "Push back without shutting down",
+          "Stakeholder: “Just run the numbers — I already know the answer is to cut paid spend.” Write a two-sentence pushback that offers a sharper question, then one constraint you need confirmed before pulling data.",
+          ["Pushback reframes; it does not refuse.", "Constraints protect time and trust."],
+          `Pushback: “Happy to compare paid vs organic — before we cut, what decision meeting owns the spend call and what threshold would make ‘cut’ vs ‘hold’ clear this week?”
+Constraint: Confirm the spend window matches finance’s week and that test orders are excluded from revenue, same as last week’s report.`,
+          "Kind pushback is how analysts earn a seat at the decision, not just the export.",
+        ),
       ],
       5,
     ),

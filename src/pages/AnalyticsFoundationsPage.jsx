@@ -195,7 +195,11 @@ export default function AnalyticsFoundationsPage({ course }) {
               <Link className="af-btn af-btn-primary" to={startPath}>
                 {startLabel} <Icon name="arrow" />
               </Link>
-              {showCurriculumJump ? (
+              {setupLive && startPath !== lessonPath(setupLive) ? (
+                <Link className="af-btn af-btn-ghost" to={lessonPath(setupLive)}>
+                  {course.setupCta || "See what you need first"}
+                </Link>
+              ) : showCurriculumJump ? (
                 <a className="af-btn af-btn-ghost" href="#curriculum">View curriculum</a>
               ) : null}
               <ShareMenu title={course.title} className="af-btn af-btn-ghost" align="start" />

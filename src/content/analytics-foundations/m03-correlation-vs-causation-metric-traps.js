@@ -96,6 +96,36 @@ Alternatives: (1) seasonal or campaign effects the same month; (2) survey mix sh
             expected: "Mix shifted toward a weaker channel; overall fell despite segment gains.",
           },
         ),
+        ex(
+          "causal-verb-fix",
+          "fix",
+          "Fix the causal verb",
+          "Email: “Increasing support tickets caused NPS to drop.” Evidence: correlation over 12 months. Rewrite to non-causal language and list one confounder.",
+          ["Associated / coincided with.", "Product quality, seasonality, sample mix."],
+          `Rewrite: “NPS fell over the same period support tickets rose — association only; no causal test.”
+Confounder: product release increased bugs (or unhappy users both complain and score low).`,
+          "Dropping causal verbs is free credibility insurance.",
+        ),
+        ex(
+          "simpson-complete",
+          "complete",
+          "Complete the mix explanation",
+          "Every region’s conversion rose WoW but company conversion fell. Complete: “Overall fell because share of traffic to ___ grew.”",
+          ["Simpson’s / mix shift.", "Name weaker segment."],
+          `Overall fell because share of traffic to lower-converting regions (or channels) grew while each segment improved locally.`,
+          "When segments and overall disagree, draw the mix table before storytelling.",
+        ),
+        ex(
+          "trap-challenge-metric",
+          "challenge",
+          "Metric trap audit",
+          "Dashboard shows: (1) login count up after UI change, (2) revenue flat, (3) promo banner clicks up. Leadership wants to declare success. Write a three-bullet audit: association vs causal, vanity vs decision metric, one cut you demand before the meeting.",
+          ["Activity ≠ outcome.", "Demand experiment or strong diff."],
+          `Logins/clicks are activity — associated with UI, not causal proof of value without holdout.
+Success needs revenue/conversion per decision owner, not banner clicks alone.
+Demand cut: new vs returning users on conversion and revenue; check mix shift across channels.`,
+          "Metric traps cluster where incentives meet dashboards.",
+        ),
       ],
       5,
     ),

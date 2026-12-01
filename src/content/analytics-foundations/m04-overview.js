@@ -1,5 +1,5 @@
 // Analytics Foundations, Module 4 overview — projects.
-import { makeAnalyticsPage, part, p, lead, ul, t, note, pages } from "./_kit.js";
+import { makeAnalyticsPage, part, p, lead, ul, t, note, pages, pack } from "./_kit.js";
 
 export default makeAnalyticsPage({
   id: "m04-overview",
@@ -7,6 +7,8 @@ export default makeAnalyticsPage({
   module: 4,
   kind: "overview",
   eyebrow: "Module 4 · Overview",
+  packSlug: "m04",
+  packTitle: "Module 4 — Projects",
   title: "Module 4: Analytics Projects",
   subtitle: "Projects that use metrics, Excel and clear insights from the earlier modules",
   introduction:
@@ -31,6 +33,11 @@ export default makeAnalyticsPage({
           "Tables, formulas, pivots, reconciliation.",
           "Descriptives, bias, traps, experiment reading.",
         ]),
+        pack(
+          "m04",
+          "Projects practice pack",
+          "Bundled templates and CSVs for all three projects: metric cards, dirty orders, regions, finance totals and A/B sheet.",
+        ),
       ],
     ),
     part(

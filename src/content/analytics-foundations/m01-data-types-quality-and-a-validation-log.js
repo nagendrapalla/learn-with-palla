@@ -109,6 +109,39 @@ export default makeAnalyticsPage({
             expected: "Text-formatted numbers excluded from SUM; convert to numeric and re-check.",
           },
         ),
+        ex(
+          "log-fix-status",
+          "fix",
+          "Fix a useless log row",
+          "Log row: “check: data quality | status: pass | notes: looks fine.” Rewrite it into one row with expected, observed, and a check that could fail.",
+          ["Pass/warn/fail needs evidence.", "Name a specific check (uniqueness, total, nulls)."],
+          `date: 2026-03-02 | dataset: orders_export.csv | check: duplicate order_id | expected: 0 duplicates | observed: 3 (ids listed) | status: fail | notes: hold revenue sum; dedupe rule = keep latest ship_date before analysis.`,
+          "Vague pass rows do not protect you when the number shifts tomorrow.",
+        ),
+        ex(
+          "quality-complete-six",
+          "complete",
+          "One check per dimension",
+          "Pick `orders_export.csv`. Complete one example check line for each: completeness, uniqueness, validity, consistency (each one short phrase: what you compare).",
+          ["You do not need six log rows — six ideas.", "Timeliness and accuracy can overlap finance reconcile."],
+          `Completeness: % non-null order_date (expect 100%).
+Uniqueness: duplicate order_id count (expect 0).
+Validity: order_date between 2020 and today (expect 0 violations).
+Consistency: channel values ⊆ allowed list {paid, organic, email} (expect 0 unknowns).
+Timeliness: max order_date within 24h of extract stamp.
+Accuracy: sum(net_revenue) Mar vs finance 1,250,000 (within agreed band).`,
+          "The six dimensions are a mnemonic for checks, not a bureaucracy quota.",
+        ),
+        ex(
+          "type-challenge-mixed",
+          "challenge",
+          "Mixed types in one export",
+          "Column `order_id` has values `1001`, `1002`, `1001 ` (trailing space), and `1001` stored as text while others are numbers. Uniqueness check says 0 duplicates. Explain the false pass in two sentences and one fix before analysis.",
+          ["Trim and cast before DISTINCT/COUNT.", "Eyeball alignment and a spot distinct count."],
+          `1001 and "1001 " (trailing space) are different strings; text/number mix may sort as separate keys so duplicate physical orders slip through.
+Fix: TRIM + consistent type (text IDs end-to-end), then re-run duplicate check and log before/after counts.`,
+          "Type and whitespace bugs mimic healthy uniqueness checks.",
+        ),
       ],
       5,
     ),

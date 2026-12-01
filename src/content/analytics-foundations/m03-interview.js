@@ -114,8 +114,12 @@ export default makeAnalyticsPage({
     "Causal humility and mix checks separate seniors from slide-makers.",
     "Experiment process quality matters as much as the point estimate.",
   ],
+  references: [
+    { title: "Module 3 lessons", author: "Analytics Foundations", note: "Descriptives through Excel comparisons." },
+  ],
   next: {
     id: "m04-overview",
     connection: "Return to projects anytime — interviews and projects reinforce each other.",
   },
 });
+

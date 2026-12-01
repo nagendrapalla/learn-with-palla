@@ -119,6 +119,42 @@ Example marks: first response time = lever; reopen rate = diagnostic.`,
           "The tree tells you where to look; dimensions tell you how to cut.",
           { expected: "Conversion first; cut by channel/device (or similar segment)." },
         ),
+        ex(
+          "tree-fix-orphan",
+          "fix",
+          "Fix a broken tree node",
+          "Tree draft: “Revenue → Marketing spend → Customer happiness.” The middle node is not a mathematical driver of revenue in the identity sense. Replace the middle level with two legitimate children under revenue for an e-commerce shop.",
+          ["Prefer identities: revenue ≈ orders × AOV or visits × conversion × AOV.", "Levers should be influenceable."],
+          `Revenue
+├─ Orders (volume)
+│  ├─ Visits
+│  └─ Conversion rate
+└─ AOV
+   ├─ Units per order
+   └─ Price / mix`,
+          "Trees should decompose outcomes, not list feelings adjacent to spend.",
+        ),
+        ex(
+          "lever-diagnostic-complete",
+          "complete",
+          "Mark lever vs diagnostic",
+          "For “subscription churn,” complete: “Lever I might pull: ___.” “Diagnostic I watch when churn spikes: ___.” Give one sentence why each label fits.",
+          ["Levers = actions you can take.", "Diagnostics explain but may not be directly movable."],
+          `Lever: onboarding email sequence or in-app checklist completion prompts — we can ship and measure activation.
+Diagnostic: share of churned users who never completed setup — explains who left but fixing it may still flow through the onboarding lever.`,
+          "Mixing levers and diagnostics keeps prioritisation honest in review meetings.",
+        ),
+        ex(
+          "tree-challenge-depth",
+          "challenge",
+          "Stop digging at the right level",
+          "North Star: weekly active learners. A teammate wants a six-level tree down to individual button colours. In three sentences, argue for the shallowest tree that still supports a QBR decision, and name one node you would analyse first this week.",
+          ["Shallow beats decorative depth.", "Tie depth to a decision on the calendar."],
+          `QBR needs drivers leadership can influence, not a UI inventory — stop at activation funnel drivers (signups, completion rate, retention week-1) with one segment cut.
+Analyse first: completion rate among new signups (moved last week) cut by course cohort or device.
+Deeper UI nodes wait until a lever owner asks for them with a test plan.`,
+          "Trees are navigation maps, not org charts of every metric ever logged.",
+        ),
       ],
       5,
     ),

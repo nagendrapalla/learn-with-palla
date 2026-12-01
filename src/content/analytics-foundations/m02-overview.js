@@ -1,5 +1,5 @@
 // Analytics Foundations, Module 2 overview.
-import { makeAnalyticsPage, part, p, lead, ul, t, note, pages } from "./_kit.js";
+import { makeAnalyticsPage, part, p, lead, ul, t, note, pages, pack } from "./_kit.js";
 
 export default makeAnalyticsPage({
   id: "m02-overview",
@@ -7,6 +7,8 @@ export default makeAnalyticsPage({
   module: 2,
   kind: "overview",
   eyebrow: "Module 2 · Overview",
+  packSlug: "m02",
+  packTitle: "Module 2 — Excel for analyst work",
   title: "Module 2: Excel for analyst work",
   subtitle: "Tables, formulas, cleaning, pivots and a clear one-page report",
   introduction:
@@ -28,6 +30,11 @@ export default makeAnalyticsPage({
           "Module 1 gave you questions, metric cards and a validation habit. Module 2 is where those ideas meet cells, formulas and pivots — still about 80% practice on your own machine.",
         ),
         pages(["setup", "m01-review"], ["Confirm Excel or Sheets and your practice folder.", "Skim the Module 1 recap if definitions feel rusty."]),
+        pack(
+          "m02",
+          "Module 2 practice pack",
+          "Dirty orders CSV (trim/dupe practice), regions for XLOOKUP, and finance weekly totals for reconciliation.",
+        ),
       ],
     ),
     part(

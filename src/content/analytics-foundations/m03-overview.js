@@ -1,5 +1,5 @@
 // Analytics Foundations, Module 3 overview.
-import { makeAnalyticsPage, part, p, lead, ul, t, note, pages } from "./_kit.js";
+import { makeAnalyticsPage, part, p, lead, ul, t, note, pages, pack } from "./_kit.js";
 
 export default makeAnalyticsPage({
   id: "m03-overview",
@@ -7,6 +7,8 @@ export default makeAnalyticsPage({
   module: 3,
   kind: "overview",
   eyebrow: "Module 3 · Overview",
+  packSlug: "m03",
+  packTitle: "Module 3 — Reason with numbers",
   title: "Module 3: Reason with numbers",
   subtitle: "Lean stats for decisions: sense-checks, bias, traps and reading experiment results",
   introduction:
@@ -28,6 +30,11 @@ export default makeAnalyticsPage({
           "Modules 1–2 got you to trustworthy numbers. Module 3 asks whether those numbers mean what people claim — before SQL or a stats package enters the chat.",
         ),
         pages(["m02-review"], ["Skim Excel + reconciliation if your weekly report habit is rusty."]),
+        pack(
+          "m03",
+          "Module 3 practice pack",
+          "Orders extract for descriptives and mix checks, A/B variant totals to rebuild, and finance weekly totals.",
+        ),
       ],
     ),
     part(

@@ -1,5 +1,5 @@
 // Analytics Foundations, Module 1 overview.
-import { makeAnalyticsPage, part, p, lead, ul, t, note, pages } from "./_kit.js";
+import { makeAnalyticsPage, part, p, lead, ul, t, note, pages, pack } from "./_kit.js";
 
 export default makeAnalyticsPage({
   id: "m01-overview",
@@ -7,6 +7,8 @@ export default makeAnalyticsPage({
   module: 1,
   kind: "overview",
   eyebrow: "Module 1 · Overview",
+  packSlug: "m01",
+  packTitle: "Module 1 — Think like an analyst",
   title: "Module 1: Think like an analyst",
   subtitle: "Business questions, KPIs, metric definitions and data quality",
   introduction:
@@ -28,6 +30,11 @@ export default makeAnalyticsPage({
           "This is the first module of Analytics Foundations. It assumes no SQL or Python — only curiosity and a spreadsheet ready from the setup page.",
         ),
         pages(["setup"], ["Install nothing fancy: Excel or Sheets, a practice folder, and the AI habit."]),
+        pack(
+          "m01",
+          "Module 1 practice pack",
+          "Metric-card template, validation-log template and a KPI tree sketch file for the exercises and review mini project.",
+        ),
       ],
     ),
     part(

@@ -1,5 +1,5 @@
 // Analytics Foundations: Start here — spreadsheet, workbooks and how the course works.
-import { makeAnalyticsPage, part, p, lead, h3, ul, ol, t, note, warn, analogy, table, ex } from "./_kit.js";
+import { makeAnalyticsPage, part, p, lead, h3, ul, ol, t, note, warn, analogy, table, ex, pack } from "./_kit.js";
 
 export default makeAnalyticsPage({
   id: "setup",
@@ -7,10 +7,12 @@ export default makeAnalyticsPage({
   module: 0,
   kind: "setup",
   eyebrow: "Start here",
+  packSlug: "setup",
+  packTitle: "Analytics Foundations — setup",
   title: "Before you start: Excel, workbooks and how the course works",
   subtitle: "What you install, the practice workbooks and the weekly rhythm",
   introduction:
-    "Every lesson in this course ends with practice you do in a spreadsheet on your own computer. This page gets you ready: pick Excel or Google Sheets, set up a practice folder, and learn how lessons, exercises and the AI habit work here.",
+    "Every lesson in this course ends with practice you do in a spreadsheet on your own computer. This page gets you ready: pick Excel or Google Sheets, set up a practice folder, download the starter pack, and learn how lessons, exercises and the AI habit work here.",
   minutes: 12,
   objectives: [
     "Choose Excel or Google Sheets for this course and confirm it opens workbooks",
@@ -78,9 +80,14 @@ export default makeAnalyticsPage({
           t("metric-cards", "One sheet or tab per metric definition you write in Module 1."),
           t("validation-log", "A simple log of data-quality checks (you will build this in Lesson 6)."),
         ]),
-        warn(
-          "Do not wait for a download pack",
-          "Module 1 is mostly writing and small tables you type yourself. When Module 2 needs starter CSVs or messy workbooks, those practice packs will appear on the lesson page as a download button.",
+        pack(
+          "setup",
+          "Setup practice pack",
+          "Tiny sample orders CSV plus a regions table so you can prove Excel or Sheets opens course files. Later modules add dirty extracts, finance totals and A/B sheets.",
+        ),
+        note(
+          "More packs later",
+          "Each module overview also links its practice pack (metric templates in Module 1, dirty orders in Module 2, A/B sheets in Module 3, project bundle in Module 4).",
         ),
       ],
       2,

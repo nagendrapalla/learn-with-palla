@@ -131,6 +131,39 @@ Action: Extend / stop / redesign creative; owner = marketing manager; follow-up 
               "Missing Metrics and Action. Ask for the decision and metric definitions before more charts.",
           },
         ),
+        ex(
+          "lifecycle-fix-handoff",
+          "fix",
+          "Repair a weak Insight hand-off",
+          "A teammate wrote: “Insight: Revenue looks bad. Action: Do more analysis.” Rewrite the Insight line as one evidence-backed claim with a caveat, and the Action line with owner, next step, and follow-up metric.",
+          ["Insight needs what you learned plus uncertainty.", "Action names a person and a measurable follow-up."],
+          `Insight: Paid-channel conversion fell ~1.2 pp WoW while AOV held flat, so the revenue dip is likely traffic-quality not basket size — but attribution is incomplete for two small campaigns.
+Action: Category manager pauses the weakest paid ad set for 7 days; CX lead watches paid conversion daily; success = paid conversion back within 0.3 pp of prior week.`,
+          "Lifecycle hand-offs fail when Insight is a mood and Action has no owner.",
+        ),
+        ex(
+          "lifecycle-complete-checklist",
+          "complete",
+          "Fill the pre-analysis checklist",
+          "Before pulling data, complete these lines: (1) Decision owner: ___. (2) Primary metric definition (one line): ___. (3) Data grain: ___. (4) Validation check: ___ vs trusted ___.",
+          ["Use the retail fulfilment example from the lesson if you are stuck.", "Each blank should be specific enough to disagree on."],
+          `(1) Decision owner: Retail ops lead (staffing call).
+(2) Primary metric: median hours from paid order to shipped, order grain, exclude cancelled/pickup.
+(3) Data grain: one row per order_id.
+(4) Validation: sum(net_revenue) vs finance weekly total for same window and filters.`,
+          "If you cannot fill a line, you are not ready for Analysis — return to Question or Metrics.",
+        ),
+        ex(
+          "lifecycle-challenge-queue",
+          "challenge",
+          "Two urgent requests, one hour",
+          "You have one hour today. (A) CFO wants every region’s revenue in a deck “for interest.” (B) Ops needs to know whether Warehouse B fulfilment slowdown justifies weekend overtime next week. Map each request to the lifecycle stage that is weakest in the ask, and say which you do first with two sentences of rationale.",
+          ["Queue by decision deadline and missing framing.", "Name the stage that is skipped in each ask."],
+          `A: weakest stages — Question (no decision) and Action (no owner/deadline); mostly an Analysis dump waiting to happen.
+B: Question is clearer (staffing decision, next week); may still need Metrics/Data validation but the loop is closer to complete.
+Do B first: a time-bound operational decision beats an open-ended gallery; A gets a reply offering a framed question (“what decision should regional revenue change this week?”).`,
+          "The lifecycle is also a triage tool when everything feels urgent.",
+        ),
       ],
       5,
     ),

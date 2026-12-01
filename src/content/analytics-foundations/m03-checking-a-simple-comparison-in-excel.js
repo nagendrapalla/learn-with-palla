@@ -87,6 +87,37 @@ Call: ship (or iterate if guardrails unknown) — caveat: still modest n; confir
             expected: "Use period totals (conversions/visits) per variant; do not average daily rates.",
           },
         ),
+        ex(
+          "compare-fix-formula",
+          "fix",
+          "Fix the rate cells",
+          "Sheet has `=AVERAGE(C2:C15)` for variant A conversion (daily rates). Visits vary. Replace with the correct period-rate pattern using totals in cells B_conv, B_visits (write formula words).",
+          ["Sum conversions / sum visits.", "Label cells clearly."],
+          `Variant A period rate = B_conv_A / B_visits_A (or =SUM(conv_range)/SUM(visits_range)); repeat for B; pp diff = (rate_B - rate_A)*100.`,
+          "Excel checks should mirror the metric card’s period definition.",
+        ),
+        ex(
+          "threshold-complete",
+          "complete",
+          "Complete the decision line",
+          "A: 5.0%, B: 5.98%, threshold +0.5 pp absolute. Complete: “Absolute lift = ___ pp; call = ___ because ___.”",
+          ["Subtract rates then ×100 for pp.", "Caveat sample if small."],
+          `Absolute lift ≈ +0.98 pp; call = meet threshold → ship if guardrails ok because 0.98 ≥ 0.5 pp (note modest sample / peeking if applicable).`,
+          "Threshold turns arithmetic into a defendable recommendation.",
+        ),
+        ex(
+          "excel-compare-challenge",
+          "challenge",
+          "Rebuild from scratch",
+          "You inherit a comparison sheet with blended populations, daily-averaged rates, and no note on filters. List five rebuild steps in order (definition through call) you would execute before updating the stakeholder — one phrase each.",
+          ["Same checklist as lesson.", "Log filters."],
+          `1) Open metric card definitions.
+2) Filter both arms to same window/population.
+3) Sum conversions and visits per arm; compute period rates.
+4) Check mix (device/channel) if overall rate moved.
+5) Compute pp diff vs threshold, state call + caveats in memo footer.`,
+          "Simple comparisons still fail in the same boring ways — rebuild beats patch.",
+        ),
       ],
       5,
     ),

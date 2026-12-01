@@ -120,6 +120,38 @@ Assumptions: lesson_started is logged reliably; one account ≈ one person for t
               "Missing window/timezone, visit vs user definition, order status/filters (and similar).",
           },
         ),
+        ex(
+          "card-fix-retention",
+          "fix",
+          "Fix a sloppy retention card",
+          "Draft: “Retention = users who came back.” Denominator left blank. Filters say “active users.” Rewrite numerator, denominator, window and one filter so two analysts would match.",
+          ["Retention needs cohort + return event + window.", "Define active vs returned clearly."],
+          `Numerator: count distinct user_id with ≥1 session_start on day 7 after signup cohort day 0.
+Denominator: count distinct user_id who completed signup on day 0 (cohort).
+Window: day-7 retention (single day) or days 1–7 — state which.
+Filters: exclude staff accounts; production app only; UTC dates.`,
+          "Blank denominators are how retention debates eat whole afternoons.",
+        ),
+        ex(
+          "numerator-complete",
+          "complete",
+          "Complete the rate card",
+          "Fill in: “Paid conversion = ___ / ___ measured at ___ grain, window ___, excluding ___.” Use a plausible e-commerce checkout funnel.",
+          ["Numerator is counted events/people meeting success.", "Denominator is eligible population."],
+          `Paid conversion = count distinct sessions with purchase_complete / count distinct sessions with product_view (or visit_to_checkout) at session grain, rolling 7 days ending yesterday, excluding bots and internal IPs.`,
+          "Writing the slash forces the arguments you would have in Slack into one place.",
+        ),
+        ex(
+          "definition-challenge-stakeholders",
+          "challenge",
+          "Two definitions, one dashboard",
+          "Finance defines revenue as recognised on ship date; Sales uses order date. Leadership wants one “revenue” tile. Write three bullets: what you recommend showing, what you refuse to merge silently, and what note appears on the dashboard.",
+          ["Do not pretend two definitions are one.", "Offer parallel metrics or pick an owner."],
+          `Show two tiles or one tile with labelled definition: “Net revenue (finance, ship date)” as primary for reporting; “Booked revenue (sales, order date)” as secondary for pipeline.
+Refuse: a single unlabeled “Revenue” summing both without conversion.
+Dashboard note: “Finance and sales figures differ by up to X% due to ship vs order timing — see metric cards v3.”`,
+          "Publishing both definitions beats winning a political fight with a ambiguous number.",
+        ),
       ],
       5,
     ),

@@ -154,3 +154,94 @@ export const a = (question, level, answer, codeBlock) => ({
 export const qa = (...items) => ({ type: "qa", items });
 
 export const SETUP = "[the setup page](/analytics-foundations/before-you-start-excel-workbooks-and-how-the-course-works)";
+
+/** Overview page builder. */
+export function overview(c) {
+  return makeAnalyticsPage({
+    number: 0,
+    kind: "overview",
+    eyebrow: `Module ${c.module} · Overview`,
+    minutes: c.minutes || 5,
+    ...c,
+  });
+}
+
+/** Interview page builder: basic / intermediate / advanced qa sections. */
+export function interview(c) {
+  return makeAnalyticsPage({
+    id: c.id,
+    number: 0,
+    module: c.module,
+    kind: "interview",
+    eyebrow: `Module ${c.module} · Interview questions`,
+    title: c.title,
+    subtitle: c.subtitle || `Questions asked about ${c.about}, with answers`,
+    introduction:
+      c.introduction ||
+      "These are the questions people are asked about the ideas in this module, in job interviews and in everyday conversations with colleagues. Say your own answer out loud first, then read the answer here to compare.",
+    minutes: c.minutes || 15,
+    objectives: c.objectives || [
+      "Explain the ideas of the module in plain words, out loud",
+      "Give a short example with each answer",
+      "Answer the follow-up question as well as the first",
+    ],
+    sections: [
+      part("introduction", "Introduction", "How to use this page", [
+        lead("A good answer is short, correct and then stops. Aim for two or three sentences, add a tiny example if it helps, and be ready for the follow-up question."),
+        ...(c.introExtra || []),
+      ]),
+      part("basic", "Basic", "Basic questions", [qa(...c.basic)], 4),
+      part("intermediate", "Intermediate", "Intermediate questions", [qa(...c.intermediate)], 5),
+      part("advanced", "Advanced", "Advanced questions", [qa(...c.advanced)], 4),
+    ],
+    takeaways: c.takeaways,
+    references: c.references,
+    next: c.next,
+  });
+}
+
+/** Review page: pages recap, mini-project, case, quiz. */
+export function review(c) {
+  return makeAnalyticsPage({
+    id: c.id,
+    number: 0,
+    module: c.module,
+    kind: "review",
+    eyebrow: `Module ${c.module} · Review`,
+    title: c.title,
+    subtitle: c.subtitle || "Recap, mini project, real-world case and quiz",
+    introduction: c.introduction,
+    minutes: c.minutes || 25,
+    objectives: c.objectives,
+    sections: [
+      part("introduction", "Introduction", "Before you begin", [
+        lead(
+          "Try the recap from memory first: read each line, say the idea aloud, and only then open the lesson if you cannot. Retrieving an idea teaches it better than rereading it.",
+        ),
+      ]),
+      part("recap", "Recap", "The module in one page", [pages(c.ids, c.notes)], 3),
+      part("project", "Mini project", `Mini project: ${c.project.short}`, [
+        p("Build this on your own before you look at the sample."),
+        { type: "project", ...c.project.block },
+      ], 8),
+      part("case-study", "In the wild", "In real projects", [
+        lead(c.real.lead),
+        h3("How this module helps"),
+        ul(c.real.helps),
+        note(c.real.title, `${c.real.text}${c.real.takeaway ? ` Takeaway: ${c.real.takeaway}` : ""}`),
+        h3("Try it on your own work"),
+        ol(c.real.tryIt),
+      ], 4),
+      part("assessment", "Quiz", "Check yourself", [
+        p(c.quizIntro || "Answer without looking back, then read the explanations — especially for the ones you got wrong."),
+        { type: "assessment" },
+      ], 10),
+    ],
+    takeaways: c.takeaways,
+    quiz: c.quiz,
+    references: c.references,
+    next: c.next,
+    packSlug: c.packSlug,
+    packTitle: c.packTitle,
+  });
+}
