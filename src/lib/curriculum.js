@@ -16,8 +16,10 @@ import catalogueData from "../data/catalogue.json";
 import indexData from "../data/catalogue-index.json";
 import pathData from "../data/paths.json";
 import { buildCourse, slugify, withKindDefaults } from "./courseBuilder.js";
+import { ANALYST_COURSES_PATH, ANALYST_PATH, ROLE_PREFIXES } from "./roles.js";
 
 export { slugify };
+export { ANALYST_COURSES_PATH, ANALYST_PATH, ROLE_PREFIXES };
 
 export const newsletterUrl =
   "https://www.linkedin.com/build-relation/newsletter-follow?entityUrn=7518317508362272768";
@@ -81,7 +83,7 @@ export const sharedTitles = new Set(indexData.sharedTitles);
 export const cardKey = (item) =>
   getCourseMeta(item.courseSlug).cards === "page" ? item.slug : `${item.courseSlug}--${item.groupId}`;
 
-export const lessonPath = (item) => (item ? `${getCourseMeta(item.courseSlug).path}/${item.slug}` : "/courses");
+export const lessonPath = (item) => (item ? `${getCourseMeta(item.courseSlug).path}/${item.slug}` : ANALYST_COURSES_PATH);
 
 // The course whose address is exactly this path, or null.
 export function courseFromPath(pathname) {
@@ -89,12 +91,21 @@ export function courseFromPath(pathname) {
   return COURSE_ENTRIES.find((entry) => entry.path === clean) || null;
 }
 
-// For /<course>/<page-title>: the course and the page slug, when the course exists. It does not say the
-// page exists, because that needs the outline.
+// For /<role>/<course>/<page-title> or legacy /<course>/<page-title>: the course and the page slug when
+// the course exists. It does not say the page exists, because that needs the outline.
 export function lessonAddress(pathname) {
-  const match = pathname.match(/^\/([^/]+)\/([^/]+)\/?$/);
-  const course = match ? metaBySlug.get(match[1]) : null;
-  return course && course.status !== "announced" ? { courseSlug: course.slug, slug: match[2] } : null;
+  const clean = pathname.replace(/\/+$/, "") || "/";
+  // Prefer the longest matching course path so /analyst/python/foo resolves under the role prefix.
+  let best = null;
+  for (const entry of COURSE_ENTRIES) {
+    if (entry.status === "announced") continue;
+    const prefix = `${entry.path}/`;
+    if (!clean.startsWith(prefix)) continue;
+    const rest = clean.slice(prefix.length);
+    if (!rest || rest.includes("/")) continue;
+    if (!best || entry.path.length > best.path.length) best = { path: entry.path, courseSlug: entry.slug, slug: rest };
+  }
+  return best ? { courseSlug: best.courseSlug, slug: best.slug } : null;
 }
 
 // ---------- Outlines (loaded on demand) ----------
@@ -150,13 +161,26 @@ export function lessonFromPath(pathname) {
   return address ? getCourse(address.courseSlug)?.bySlug.get(address.slug) || null : null;
 }
 
-// Old addresses: /day-01.html (the hidden Software Architecture course) and /learning-path.
+// Old addresses: /day-01.html (the hidden Software Architecture course), /learning-path,
+// and flat /<course>/... URLs from before roles lived under /analyst/.
 export const legacyDay = (pathname) => pathname.match(/^\/day-(\d+)\.html$/)?.[1] ?? null;
+
+function flatCourseTarget(pathname) {
+  const clean = pathname.replace(/\/+$/, "") || "/";
+  for (const entry of CATALOGUE) {
+    if (!ROLE_PREFIXES.some((prefix) => entry.path === `${prefix}/${entry.slug}`)) continue;
+    const oldBase = `/${entry.slug}`;
+    if (clean === oldBase) return entry.path;
+    if (clean.startsWith(`${oldBase}/`)) return `${entry.path}${clean.slice(oldBase.length)}`;
+  }
+  return null;
+}
+
 export function legacyTarget(pathname) {
   if (/^\/learning-path\/?$/.test(pathname)) return DEFAULT_COURSE.path;
   const day = legacyDay(pathname);
-  if (day === null) return null;
-  return "/courses"; // the old 60-day course is hidden
+  if (day !== null) return ANALYST_COURSES_PATH; // the old 60-day course is hidden
+  return flatCourseTarget(pathname);
 }
 
 // ---------- Search ----------

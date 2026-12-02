@@ -9,9 +9,9 @@
 	"assets": {
 		"directory": "./dist",
 		"binding": "ASSETS",
-		// Browser navigations send Sec-Fetch-Mode: navigate. Without this, /api/auth/google is
-		// treated as a missing page (404 stub) instead of invoking the Worker.
-		"run_worker_first": ["/api/*"],
+		// Invoke the Worker for every request so /api/* and legacy flat course URLs (→ /analyst/…)
+		// get a real response. Non-matching requests fall through to ASSETS.fetch.
+		"run_worker_first": true,
 		// Unknown addresses get 404.html with a real 404 status. Do not use "single-page-application".
 		"not_found_handling": "404-page",
 		// Every page is built as <path>/index.html. Canonical address has no trailing slash.

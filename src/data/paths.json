@@ -1,5 +1,5 @@
 {
-  "_about": "Learning paths shown on the Courses page: an ordered route through courses that are on the site. A step is a course slug from catalogue.json, or { \"choose\": [slugs] } when the learner picks one. `npm run catalogue -- --check` fails if a slug is not in the catalogue. The older wider plan is kept in docs/archive/LEARNING_PATHS.md. Only the data analyst path is shown. A path with \"hidden\": true is kept here but not shown. The site has no page for future roles.",
+  "_about": "Learning paths shown on a role's Courses page: an ordered route through courses. A step is a course slug from catalogue.json, or { \"choose\": [slugs] } when the learner picks one. `npm run catalogue -- --check` fails if a slug is not in the catalogue. Roles in roles.json point at a pathId here. The portal home lists roles; courses live under the role prefix (for example /analyst/courses). A path with \"hidden\": true is kept here but not shown until its role opens.",
   "paths": [
     {
       "id": "software-architect",

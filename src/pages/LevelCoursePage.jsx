@@ -5,6 +5,7 @@ import { ProjectArt } from "../components/ProjectArt.jsx";
 import { ProgressBar } from "../components/Course.jsx";
 import { ShareMenu } from "../components/Share.jsx";
 import { faqSets, lessonPath } from "../lib/curriculum.js";
+import { ANALYST_COURSES_PATH, COURSES_PATH } from "../lib/roles.js";
 import { useProgress } from "../lib/progress.js";
 import { courseSeo } from "../lib/seo.js";
 import { useSeo } from "../lib/useSeo.js";
@@ -369,9 +370,11 @@ export default function LevelCoursePage({ course }) {
             <nav className="crumbs" aria-label="Breadcrumb">
               <Link to="/">Home</Link>
               <span aria-hidden="true">/</span>
-              <Link to="/courses">Courses</Link>
+              <Link to={COURSES_PATH}>Courses</Link>
               <span aria-hidden="true">/</span>
-              <span aria-current="page">{course.category}</span>
+              <Link to={ANALYST_COURSES_PATH}>Data analyst</Link>
+              <span aria-hidden="true">/</span>
+              <span aria-current="page">{course.title}</span>
             </nav>
             <p className="pc-free"><i aria-hidden="true" /> Free for life · 80% hands-on</p>
             <h1>{course.title}</h1>

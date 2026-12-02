@@ -19,7 +19,18 @@ const target = path.join(dataDir, "catalogue-index.json");
 const STATUSES = new Set(["live", "soon", "announced"]);
 
 const catalogue = JSON.parse(fs.readFileSync(path.join(dataDir, "catalogue.json"), "utf8")).courses;
+const rolePrefixes = new Set(
+  JSON.parse(fs.readFileSync(path.join(dataDir, "roles.json"), "utf8")).roles.map((role) => role.path),
+);
 const problems = [];
+
+const pathAllowed = (entry) => {
+  if (entry.path === `/${entry.slug}`) return true;
+  for (const prefix of rolePrefixes) {
+    if (entry.path === `${prefix}/${entry.slug}`) return true;
+  }
+  return false;
+};
 
 const seen = { slug: new Set(), number: new Set(), path: new Set() };
 for (const entry of catalogue) {
@@ -30,7 +41,11 @@ for (const entry of catalogue) {
     seen[field].add(value);
   }
   if (entry.status !== "announced") {
-    if (entry.path !== `/${entry.slug}`) problems.push(`${entry.slug}: path must be "/${entry.slug}"`);
+    if (!pathAllowed(entry)) {
+      problems.push(
+        `${entry.slug}: path must be "/${entry.slug}" or "<role-prefix>/${entry.slug}" (role prefixes: ${[...rolePrefixes].join(", ")})`,
+      );
+    }
     if (!fs.existsSync(path.join(outlineDir, `${entry.slug}.json`))) problems.push(`${entry.slug}: status is ${entry.status} but src/data/courses/${entry.slug}.json does not exist`);
   }
 }

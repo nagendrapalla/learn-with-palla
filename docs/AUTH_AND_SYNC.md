@@ -78,6 +78,8 @@ Payload shape (same idea as `lwp-progress-v2`):
 }
 ```
 
+Course keys are **slugs** (`python`, `analytics-foundations`, …), not URL paths. Moving the analyst experience under `/analyst/` does not change this payload; resume URLs are rebuilt from the catalogue.
+
 ## API contract
 
 | Method | Path | Auth | Behaviour |

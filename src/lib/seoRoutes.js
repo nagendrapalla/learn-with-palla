@@ -4,7 +4,8 @@
 
 import { DEFAULT_COURSE, cardKey, lessonPath, newsletterUrl, upcomingCourses } from "./curriculum.js";
 import { COURSES, LIVE_FULL as LIVE_COURSES } from "./allCourses.js";
-import { aboutSeo, courseSeo, coursesSeo, homeSeo, lessonSeo, privacySeo, searchSeo } from "./seo.js";
+import { ANALYST_COURSES_PATH, ANALYST_PATH, COURSES_PATH, ROLE_PREFIXES, ROLES, roleCoursesPath } from "./roles.js";
+import { aboutSeo, analystCoursesSeo, analystHomeSeo, courseSeo, coursesSeo, homeSeo, lessonSeo, privacySeo, searchSeo } from "./seo.js";
 
 const content = import.meta.glob("../content/*/*.js", { eager: true });
 const contentFor = (course, item) => {
@@ -17,7 +18,7 @@ const link = (path, label) => `<a href="${esc(path)}">${esc(label)}</a>`;
 const list = (items) => `<ul>${items.map((item) => `<li>${item}</li>`).join("")}</ul>`;
 
 const nav = () =>
-  `<nav aria-label="Main">${list([link("/", "Home"), link("/courses", "Courses"), ...LIVE_COURSES.map((course) => link(course.path, course.title)), link("/about", "About")])}</nav>`;
+  `<nav aria-label="Main">${list([link("/", "Home"), link(COURSES_PATH, "Courses"), link(ANALYST_COURSES_PATH, "Data analyst courses"), ...LIVE_COURSES.map((course) => link(course.path, course.title)), link("/about", "About")])}</nav>`;
 
 function lessonList(course) {
   return course.groups
@@ -29,8 +30,14 @@ function lessonList(course) {
 // ---------- Text a crawler (or a reader without JavaScript) can use ----------
 
 const summaries = {
-  home: () => `<h1>${esc("Learn With Palla")}</h1><p>${esc(homeSeo().description)}</p>${nav()}${LIVE_COURSES.map((course) => `<h2>${esc(course.title)}</h2><p>${esc(course.description)}</p>${lessonList(course)}`).join("")}`,
-  courses: () => `<h1>Explore courses</h1><p>${esc(coursesSeo().description)}</p>${nav()}${list([...LIVE_COURSES.map((course) => `${link(course.path, course.title)}: ${esc(course.description)}`), ...upcomingCourses.map((c) => `${esc(c.title)} (coming soon)`)])}`,
+  home: () =>
+    `<h1>${esc("Learn With Palla")}</h1><p>${esc(homeSeo().description)}</p>${nav()}<h2>Roles</h2>${list(ROLES.map((role) => link(role.status === "live" ? roleCoursesPath(role) : COURSES_PATH, role.title)))}`,
+  analyst: () =>
+    `<h1>${esc("Data analyst path")}</h1><p>${esc(analystHomeSeo().description)}</p>${nav()}${LIVE_COURSES.map((course) => `<h2>${esc(course.title)}</h2><p>${esc(course.description)}</p>${lessonList(course)}`).join("")}`,
+  courses: () =>
+    `<h1>Courses by role</h1><p>${esc(coursesSeo().description)}</p>${nav()}${list(ROLES.map((role) => `${esc(role.title)}${role.status === "live" ? `: ${link(ANALYST_COURSES_PATH, "Open courses")}` : " (coming soon)"}`))}`,
+  analystCourses: () =>
+    `<h1>Data analyst courses</h1><p>${esc(analystCoursesSeo().description)}</p>${nav()}${list([...LIVE_COURSES.map((course) => `${link(course.path, course.title)}: ${esc(course.description)}`), ...upcomingCourses.map((c) => `${esc(c.title)} (coming soon)`)])}`,
   course: (course) => `<h1>${esc(course.title)}</h1><p>${esc(course.description)}</p>${nav()}<h2>Lessons</h2>${lessonList(course)}`,
   about: () => `<h1>About Learn With Palla</h1><p>${esc(aboutSeo().description)}</p>${nav()}<p>${link(newsletterUrl, "Follow the newsletter")}</p>`,
   lesson(course, lesson, data) {
@@ -58,15 +65,26 @@ const courseRoute = (course) => ({ path: course.path, seo: courseSeo(course), bo
 export function indexableRoutes() {
   return [
     { path: "/", seo: homeSeo(), body: summaries.home() },
-    { path: "/courses", seo: coursesSeo(), body: summaries.courses() },
+    { path: COURSES_PATH, seo: coursesSeo(), body: summaries.courses() },
+    { path: ANALYST_PATH, seo: analystHomeSeo(), body: summaries.analyst() },
+    { path: ANALYST_COURSES_PATH, seo: analystCoursesSeo(), body: summaries.analystCourses() },
     ...LIVE_COURSES.flatMap((course) => [courseRoute(course), ...course.pages.map((lesson) => lessonRoute(course, lesson))]),
     { path: "/about", seo: aboutSeo(), body: summaries.about() },
   ];
 }
 
-// Old addresses that now redirect. The /day-NN.html pages belonged to the Software Architecture course, which is hidden.
+// Old addresses that now redirect: learning-path and /<course>/… before the /analyst/ prefix.
 export function legacyRedirects() {
-  return [{ from: "/learning-path/index.html", to: DEFAULT_COURSE.path }];
+  const redirects = [{ from: "/learning-path/index.html", to: DEFAULT_COURSE.path }];
+  for (const course of COURSES) {
+    const prefixed = ROLE_PREFIXES.some((prefix) => course.path === `${prefix}/${course.slug}`);
+    if (!prefixed) continue;
+    redirects.push({ from: `/${course.slug}/index.html`, to: course.path });
+    for (const page of course.pages) {
+      redirects.push({ from: `/${course.slug}/${page.slug}/index.html`, to: lessonPath(page) });
+    }
+  }
+  return redirects;
 }
 
 export function duplicateSlugs() {
@@ -101,8 +119,8 @@ function moduleCards(course) {
 // One social card (1200 x 630) for every indexable page, drawn by scripts/seo-assets.mjs.
 export function socialCards() {
   return [
-    { key: "home", kicker: "Free for life", title: "Learn software and AI, from first principles to production." },
-    { key: "courses", kicker: "Free courses", title: "Explore courses in software and AI" },
+    { key: "home", kicker: "Practice-led paths", title: "Become the professional in your chosen role for free." },
+    { key: "courses", kicker: "Data analyst", title: "Explore free courses for data analysts" },
     ...LIVE_COURSES.flatMap((course) => [
       { key: course.slug, kicker: `Free course · ${course.totalLessons} ${course.unit.toLowerCase()}s`, title: course.title },
       ...(course.cards === "page"

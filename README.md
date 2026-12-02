@@ -1,21 +1,21 @@
 # Learn With Palla
 
-Learn With Palla is a free learning portal, built with React and Vite. **The whole site is focused on one role: data analyst.** Every course aims for about **80% hands-on practice and 20% theory**.
+Learn With Palla is a free learning portal, built with React and Vite. **Courses are reached by role:** `/courses` lists roles only; each role’s course list lives under its prefix (today `/analyst/courses`). Every course aims for about **80% hands-on practice and 20% theory**. Progress is keyed by course slug, so moving under `/analyst/` does not reset learner progress. Old flat course URLs (`/python/…`) redirect to `/analyst/…`.
 
-## Courses (visible)
+## Courses (visible under `/analyst`)
 The data analyst route, in order. It is `data-analyst` in `src/data/paths.json`. The order is the order to learn in: foundations, SQL, Python, Pandas, BI, advanced analytics, domain skills, then AI (prompting and validation first, then AI-powered analytics, then agents), then the portfolio.
 
-1. **Analytics Foundations: Thinking, Excel and Statistics** (`/analytics-foundations`), coming soon: 3 modules, 22 lessons, 3 projects
-2. **SQL for Data Analysts** (`/sql-for-data-analysts`), coming soon: 4 modules, 26 lessons, 4 projects
-3. **Python for AI** (`/python`), **open now**: 14 modules, 69 lessons, 4 projects
-4. **Data Analysis with Pandas** (`/data-analysis-with-pandas`), coming soon: 2 modules, 14 lessons, 2 projects
-5. **Power BI, Metrics and Data Storytelling** (`/power-bi-and-storytelling`), coming soon: 3 modules, 20 lessons, 3 projects
-6. **Advanced Analytics: Experiments, Forecasting and Predictive Models** (`/advanced-analytics`), coming soon: 3 modules, 21 lessons, 3 projects
-7. **Domain Analytics: Product, Marketing, Finance and Operations** (`/domain-analytics`), coming soon: 3 modules, 17 lessons, 3 projects
-8. **Generative AI, Prompting and Validation for Analysts** (`/generative-ai-for-analysts`), coming soon: 3 modules, 21 lessons, 3 projects
-9. **AI-Powered SQL, Python and BI** (`/ai-powered-analytics`), coming soon: 3 modules, 24 lessons, 3 projects
-10. **Reporting Automation and AI Agents for Analysts** (`/ai-agents-for-analysts`), coming soon: 1 modules, 8 lessons, 1 projects
-11. **Analyst Portfolio, Job Preparation and Capstone** (`/analyst-portfolio-and-job-prep`), coming soon: 1 modules, 11 lessons, 1 projects
+1. **Analytics Foundations: Thinking, Excel and Statistics** (`/analyst/analytics-foundations`), live roadmap
+2. **SQL for Data Analysts** (`/analyst/sql-for-data-analysts`), live roadmap
+3. **Python for AI** (`/analyst/python`), **open now**: 14 modules, lessons and projects
+4. **Data Analysis with Pandas** (`/analyst/data-analysis-with-pandas`), coming soon
+5. **Power BI, Metrics and Data Storytelling** (`/analyst/power-bi-and-storytelling`), coming soon
+6. **Advanced Analytics: Experiments, Forecasting and Predictive Models** (`/analyst/advanced-analytics`), coming soon
+7. **Domain Analytics: Product, Marketing, Finance and Operations** (`/analyst/domain-analytics`), coming soon
+8. **Generative AI, Prompting and Validation for Analysts** (`/analyst/generative-ai-for-analysts`), coming soon
+9. **AI-Powered SQL, Python and BI** (`/analyst/ai-powered-analytics`), coming soon
+10. **Reporting Automation and AI Agents for Analysts** (`/analyst/ai-agents-for-analysts`), coming soon
+11. **Analyst Portfolio, Job Preparation and Capstone** (`/analyst/analyst-portfolio-and-job-prep`), coming soon
 
 Courses 1, 2 and 4 to 11 are roadmaps with no lessons written yet. Courses 1, 2, 4, 5 and 8 to 10 come from the old single "AI for Data Analysts" course (now hidden), split by module and de-duplicated; Advanced Analytics and Domain Analytics are new.
 
@@ -33,7 +33,7 @@ Everything else (AI for Data Analysts as one course, SQL Fundamentals, Software 
 ## Plans
 The site has no plans page: it shows only the data analyst route. The earlier course and role plans are kept for reference in [`docs/archive/`](docs/archive/). The data analyst curriculum is in [`docs/data-analyst-2027/`](docs/data-analyst-2027/README.md). The standard for every course (including the 80/20 rule) is [`docs/curriculum/COURSE_STANDARDS.md`](docs/curriculum/COURSE_STANDARDS.md).
 
-The portal is free for life. It has a home page (`/`), a course catalog with search (`/courses`), a course page with the full curriculum (`/learning-path`), site-wide lesson search (`/search`), and an about page (`/about`). Lesson pages use a sidebar + content-window layout: the course outline and progress sit in the sidebar, the lesson in the content window, with a "Mark as complete" button and previous/next navigation.
+The portal is free for life. It has a role home (`/`), the data analyst path (`/analyst`), that role’s course list (`/analyst/courses`), course pages under `/analyst/<course>`, site-wide lesson search (`/search`), and an about page (`/about`). Lesson pages use a sidebar + content-window layout: the course outline and progress sit in the sidebar, the lesson in the content window, with a "Mark as complete" button and previous/next navigation.
 
 Progress (completed lessons and the last lesson opened) is saved in the visitor's browser (`localStorage`). Optional **Sign in with Google** syncs that progress to Cloudflare D1 so it follows the learner across devices. See [`docs/AUTH_AND_SYNC.md`](docs/AUTH_AND_SYNC.md) for the API, D1 schema, local setup, and how to migrate off D1 later without losing `google_sub`-keyed progress.
 
@@ -55,14 +55,16 @@ Create a production build with `npm run build` and serve it locally with `npm ru
 6. Full steps, secrets, and **future migration off Cloudflare/D1**: [`docs/AUTH_AND_SYNC.md`](docs/AUTH_AND_SYNC.md).
 
 ## URLs and SEO
-URLs follow `/<course-name>/<page-title>`:
+URLs follow `/<role>/<course-name>/<page-title>` for live roles:
 
 | Page | URL |
 | --- | --- |
-| Home | `/` |
-| All courses | `/courses` |
-| A course | `/software-architecture` |
-| A lesson | `/software-architecture/think-like-a-software-architect` |
+| Portal | `/` |
+| Courses (roles only) | `/courses` |
+| Data analyst home | `/analyst` |
+| Analyst courses | `/analyst/courses` |
+| A course | `/analyst/python` |
+| A lesson | `/analyst/python/what-python-is-and-why-so-many-people-use-it` |
 
 The lesson part is made from the lesson title (`slugify` in `src/lib/courseBuilder.js`), so a new lesson gets its URL as soon as it is added to `src/data/curriculum.json`. Old addresses (`/day-01.html`, `/learning-path`) redirect to the new ones.
 

@@ -2,6 +2,7 @@ import { Link } from "react-router-dom";
 import { CookieSettingsLink } from "../components/Consent.jsx";
 import { ThemeToggle } from "../components/Chrome.jsx";
 import { useAuth } from "../lib/auth.js";
+import { COURSES_PATH } from "../lib/roles.js";
 import { profileSeo, settingsSeo } from "../lib/seo.js";
 import { useSeo } from "../lib/useSeo.js";
 import { useTheme } from "../lib/theme.js";
@@ -49,7 +50,7 @@ function AccountGate({ children, title, blurb }) {
               <button className="btn btn-primary" type="button" onClick={signIn}>
                 Sign in with Google
               </button>
-              <Link className="btn btn-outline-light" to="/courses">
+              <Link className="btn btn-outline-light" to={COURSES_PATH}>
                 Browse courses
               </Link>
             </div>

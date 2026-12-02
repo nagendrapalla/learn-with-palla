@@ -7,6 +7,9 @@ import { useCourse } from "./useCourse.js";
 // Shape (lwp-progress-v2):
 //   { courses: { "<course>": { completed: ["1", "2"], last: "2", updatedAt: "ISO" } }, lastCourse, updatedAt }
 //
+// Keys are course slugs (python, analytics-foundations, …), not URL paths. Moving the analyst tree under
+// /analyst/ does not require a progress migration — resume links are rebuilt from catalogue paths.
+//
 // Version 1 ({ completed, last }) only ever held Software Architecture. It is still kept up to date so
 // an older copy of the site never loses progress.
 const KEY = "lwp-progress-v2";

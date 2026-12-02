@@ -1,8 +1,10 @@
 import { handleApi } from "./api.js";
+import { redirect } from "./http.js";
+import { legacyLocation } from "./legacy.js";
 
 /**
  * Same Worker serves the API and the static site (assets binding).
- * /api/* → Worker code; everything else → dist/.
+ * /api/* → Worker code; legacy flat course URLs → /analyst/…; everything else → dist/.
  */
 export default {
   async fetch(request, env, ctx) {
@@ -20,6 +22,11 @@ export default {
           { status: 500, headers: { "content-type": "application/json; charset=utf-8" } },
         );
       }
+    }
+
+    const migrated = legacyLocation(url.pathname);
+    if (migrated) {
+      return redirect(`${migrated}${url.search}${url.hash}`, 301);
     }
 
     if (env.ASSETS) {

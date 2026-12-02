@@ -1,0 +1,55 @@
+{
+  "_about": "Roles on the portal home. Each live role owns a URL prefix (for example /analyst) and a learning path in paths.json. Courses for a role live under that prefix; the portal root does not list courses directly. A role with status \"soon\" is shown as coming soon and has no public course tree yet.",
+  "roles": [
+    {
+      "id": "analyst",
+      "path": "/analyst",
+      "pathId": "data-analyst",
+      "title": "Data analyst",
+      "shortTitle": "Analyst",
+      "status": "live",
+      "description": "Excel, SQL, Python, Power BI, forecasting and AI-assisted analytics — learned about 80% by doing.",
+      "goal": "Become a data analyst with a portfolio that stands out."
+    },
+    {
+      "id": "software-engineer",
+      "path": "/engineer",
+      "pathId": "sde-interview",
+      "title": "Software engineer",
+      "shortTitle": "Engineer",
+      "status": "soon",
+      "description": "Languages, data structures, design rounds and the habits that get you hired.",
+      "goal": "Build and ship software with confidence."
+    },
+    {
+      "id": "software-architect",
+      "path": "/architect",
+      "pathId": "software-architect",
+      "title": "Software architect",
+      "shortTitle": "Architect",
+      "status": "soon",
+      "description": "System design, architecture patterns, security and the soft skills of the role.",
+      "goal": "Design systems that last."
+    },
+    {
+      "id": "data-scientist",
+      "path": "/data-scientist",
+      "pathId": "data-scientist",
+      "title": "Data scientist",
+      "shortTitle": "Data scientist",
+      "status": "soon",
+      "description": "Python, statistics and machine learning, then the AI skills a data scientist uses every day.",
+      "goal": "Turn data into models that decide."
+    },
+    {
+      "id": "data-engineer",
+      "path": "/data-engineer",
+      "pathId": "data-engineer",
+      "title": "Data engineer",
+      "shortTitle": "Data engineer",
+      "status": "soon",
+      "description": "Python, SQL, pipelines and cloud, then AI-assisted data platforms.",
+      "goal": "Build the data that others analyse."
+    }
+  ]
+}

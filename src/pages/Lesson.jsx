@@ -138,7 +138,7 @@ export default function LessonPage({ courseSlug, id }) {
         <div className="lesson-main">
           <div className="lesson-toolbar">
             <nav className="crumbs" aria-label="Breadcrumb">
-              <Link to="/">Home</Link>
+              <Link to="/analyst">Analyst</Link>
               <span aria-hidden="true">/</span>
               <Link to={course.path}>{course.title}</Link>
               <span aria-hidden="true">/</span>

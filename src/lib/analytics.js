@@ -14,6 +14,7 @@
 
 import { useSyncExternalStore } from "react";
 import { courseFromPath, lessonAddress, loadCourse } from "./curriculum.js";
+import { ANALYST_COURSES_PATH, ANALYST_PATH, COURSES_PATH } from "./roles.js";
 
 const GTM_ID = (import.meta.env.VITE_GTM_ID || "").trim();
 const GA_ID = (import.meta.env.VITE_GA_MEASUREMENT_ID ?? "G-W8CP0900PZ").trim();
@@ -132,7 +133,15 @@ async function pageInfo(path) {
   }
   const course = courseFromPath(path);
   if (course) return { content_group: "Course", course: course.slug };
-  const groups = { "/": "Home", "/courses": "Courses", "/about": "About", "/search": "Search", "/privacy": "Privacy" };
+  const groups = {
+    "/": "Home",
+    [COURSES_PATH]: "Courses",
+    [ANALYST_PATH]: "Role",
+    [ANALYST_COURSES_PATH]: "RoleCourses",
+    "/about": "About",
+    "/search": "Search",
+    "/privacy": "Privacy",
+  };
   return { content_group: groups[path] || "Other" };
 }
 
