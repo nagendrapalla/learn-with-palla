@@ -12,7 +12,7 @@
       "publishedCount": 62,
       "totalLessons": 53,
       "totalProjects": 9,
-      "firstPath": "/python/what-python-is-and-why-so-many-people-use-it",
+      "firstPath": "/analyst/python/what-python-is-and-why-so-many-people-use-it",
       "levelIds": [
         "beginner",
         "intermediate"
@@ -1022,7 +1022,7 @@
       "publishedCount": 23,
       "totalLessons": 20,
       "totalProjects": 3,
-      "firstPath": "/analytics-foundations/analytics-lifecycle",
+      "firstPath": "/analyst/analytics-foundations/analytics-lifecycle",
       "levelIds": [
         "course"
       ],
@@ -1032,7 +1032,7 @@
       "publishedCount": 63,
       "totalLessons": 48,
       "totalProjects": 15,
-      "firstPath": "/sql-for-data-analysts/select-where-and-order-by",
+      "firstPath": "/analyst/sql-for-data-analysts/select-where-and-order-by",
       "levelIds": [
         "beginner",
         "intermediate",
@@ -1045,7 +1045,7 @@
       "publishedCount": 0,
       "totalLessons": 14,
       "totalProjects": 2,
-      "firstPath": "/data-analysis-with-pandas",
+      "firstPath": "/analyst/data-analysis-with-pandas",
       "levelIds": [
         "intermediate"
       ],
@@ -1055,7 +1055,7 @@
       "publishedCount": 0,
       "totalLessons": 20,
       "totalProjects": 3,
-      "firstPath": "/power-bi-and-storytelling",
+      "firstPath": "/analyst/power-bi-and-storytelling",
       "levelIds": [
         "intermediate",
         "advanced"
@@ -1066,7 +1066,7 @@
       "publishedCount": 0,
       "totalLessons": 21,
       "totalProjects": 3,
-      "firstPath": "/generative-ai-for-analysts",
+      "firstPath": "/analyst/generative-ai-for-analysts",
       "levelIds": [
         "ai"
       ],
@@ -1076,7 +1076,7 @@
       "publishedCount": 0,
       "totalLessons": 24,
       "totalProjects": 3,
-      "firstPath": "/ai-powered-analytics",
+      "firstPath": "/analyst/ai-powered-analytics",
       "levelIds": [
         "ai"
       ],
@@ -1086,7 +1086,7 @@
       "publishedCount": 0,
       "totalLessons": 11,
       "totalProjects": 1,
-      "firstPath": "/analyst-portfolio-and-job-prep",
+      "firstPath": "/analyst/analyst-portfolio-and-job-prep",
       "levelIds": [
         "advanced"
       ],
@@ -1096,7 +1096,7 @@
       "publishedCount": 0,
       "totalLessons": 8,
       "totalProjects": 1,
-      "firstPath": "/ai-agents-for-analysts",
+      "firstPath": "/analyst/ai-agents-for-analysts",
       "levelIds": [
         "ai"
       ],
@@ -1106,7 +1106,7 @@
       "publishedCount": 0,
       "totalLessons": 21,
       "totalProjects": 3,
-      "firstPath": "/advanced-analytics",
+      "firstPath": "/analyst/advanced-analytics",
       "levelIds": [
         "advanced"
       ],
@@ -1116,7 +1116,7 @@
       "publishedCount": 0,
       "totalLessons": 17,
       "totalProjects": 3,
-      "firstPath": "/domain-analytics",
+      "firstPath": "/analyst/domain-analytics",
       "levelIds": [
         "advanced"
       ],

@@ -34,7 +34,7 @@
     },
     {
       "slug": "python",
-      "path": "/python",
+      "path": "/analyst/python",
       "number": "02",
       "kind": "leveled",
       "title": "Python for AI",
@@ -2281,7 +2281,7 @@
     },
     {
       "slug": "analytics-foundations",
-      "path": "/analytics-foundations",
+      "path": "/analyst/analytics-foundations",
       "number": "93",
       "kind": "leveled",
       "title": "Analytics Foundations: Metrics, Excel and Clear Insights",
@@ -2326,7 +2326,7 @@
     },
     {
       "slug": "sql-for-data-analysts",
-      "path": "/sql-for-data-analysts",
+      "path": "/analyst/sql-for-data-analysts",
       "number": "94",
       "kind": "leveled",
       "title": "SQL for Data Analysts",
@@ -2368,7 +2368,7 @@
     },
     {
       "slug": "data-analysis-with-pandas",
-      "path": "/data-analysis-with-pandas",
+      "path": "/analyst/data-analysis-with-pandas",
       "number": "95",
       "kind": "leveled",
       "title": "Data Analysis with Pandas",
@@ -2397,7 +2397,7 @@
     },
     {
       "slug": "power-bi-and-storytelling",
-      "path": "/power-bi-and-storytelling",
+      "path": "/analyst/power-bi-and-storytelling",
       "number": "96",
       "kind": "leveled",
       "title": "Power BI, Metrics and Data Storytelling",
@@ -2426,7 +2426,7 @@
     },
     {
       "slug": "generative-ai-for-analysts",
-      "path": "/generative-ai-for-analysts",
+      "path": "/analyst/generative-ai-for-analysts",
       "number": "97",
       "kind": "leveled",
       "title": "Generative AI, Prompting and Validation for Analysts",
@@ -2455,7 +2455,7 @@
     },
     {
       "slug": "ai-powered-analytics",
-      "path": "/ai-powered-analytics",
+      "path": "/analyst/ai-powered-analytics",
       "number": "98",
       "kind": "leveled",
       "title": "AI-Powered SQL, Python and BI",
@@ -2484,7 +2484,7 @@
     },
     {
       "slug": "analyst-portfolio-and-job-prep",
-      "path": "/analyst-portfolio-and-job-prep",
+      "path": "/analyst/analyst-portfolio-and-job-prep",
       "number": "100",
       "kind": "leveled",
       "title": "Analyst Portfolio, Job Preparation and Capstone",
@@ -2513,7 +2513,7 @@
     },
     {
       "slug": "ai-agents-for-analysts",
-      "path": "/ai-agents-for-analysts",
+      "path": "/analyst/ai-agents-for-analysts",
       "number": "99",
       "kind": "leveled",
       "title": "Reporting Automation and AI Agents for Analysts",
@@ -2542,7 +2542,7 @@
     },
     {
       "slug": "advanced-analytics",
-      "path": "/advanced-analytics",
+      "path": "/analyst/advanced-analytics",
       "number": "101",
       "kind": "leveled",
       "title": "Advanced Analytics: Experiments, Forecasting and Predictive Models",
@@ -2571,7 +2571,7 @@
     },
     {
       "slug": "domain-analytics",
-      "path": "/domain-analytics",
+      "path": "/analyst/domain-analytics",
       "number": "102",
       "kind": "leveled",
       "title": "Domain Analytics: Product, Marketing, Finance and Operations",

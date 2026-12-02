@@ -102,7 +102,7 @@ function sample(urls) {
     if (!course || ["courses", "about"].includes(course)) continue;
     byCourse.set(course, [...(byCourse.get(course) || []), url]);
   }
-  const picked = ["/", "/courses", "/about"];
+  const picked = ["/", "/courses", "/analyst", "/analyst/courses", "/about"];
   for (const pages of byCourse.values()) {
     picked.push(pages[0]);
     const lessons = pages.slice(1);
@@ -137,7 +137,7 @@ await inParallel(manifest.redirects, async (from) => {
 }
 
 // Unknown addresses are a real 404, not the home page with a 200 (a soft 404).
-for (const missing of ["/this-page-does-not-exist", "/python/this-lesson-does-not-exist", "/day-999.html"]) {
+for (const missing of ["/this-page-does-not-exist", "/analyst/python/this-lesson-does-not-exist", "/day-999.html"]) {
   const { status, text } = await get(missing);
   if (check(status === 404, missing, `status ${status}, expected 404`)) check(/Page not found/.test(await text()), missing, "the 404 page is not shown");
 }

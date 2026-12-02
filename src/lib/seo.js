@@ -5,12 +5,13 @@
 // previews get correct metadata without running JavaScript.
 
 import { DEFAULT_COURSE, LIVE_COURSES, cardKey, getCourseMeta, lessonPath, sharedTitles } from "./curriculum.js";
+import { ANALYST_COURSES_PATH, ANALYST_PATH } from "./roles.js";
 
 export const SITE = {
   name: "Learn With Palla",
-  tagline: "Become a data analyst, free",
+  tagline: "Become the professional in your chosen role for free.",
   description:
-    "Free, hands-on courses for the data analyst role: Excel, SQL, Python, Power BI and AI-assisted analytics. About 80% practice, 20% theory. Free for life.",
+    "Become the professional in your chosen role for free. Role-based paths, short lessons and serious practice. Data analyst open now.",
   logo: "/brand/learn-with-palla-icon.png",
   image: "/og/home.jpg",
   imageSize: [1200, 630],
@@ -145,7 +146,9 @@ const courseNode = (course, full = false) => ({
 
 // ---------- One function per kind of page. Each returns { title, description, path, ... } ----------
 
-export const homeSeo = () => ({
+export const homeSeo = () => portalHomeSeo();
+
+export const portalHomeSeo = () => ({
   title: `${SITE.name} — ${SITE.tagline}`,
   description: SITE.description,
   path: "/",
@@ -168,21 +171,68 @@ export const homeSeo = () => ({
   ],
 });
 
+export const analystHomeSeo = () => ({
+  title: titled("Data analyst path"),
+  description:
+    "Free, hands-on courses for the data analyst role: Excel, SQL, Python, Power BI and AI-assisted analytics. About 80% practice, 20% theory. Free for life.",
+  path: ANALYST_PATH,
+  image: ogImage("home"),
+  jsonLd: [
+    {
+      "@context": "https://schema.org",
+      "@type": "CollectionPage",
+      name: "Data analyst path",
+      url: absoluteUrl(ANALYST_PATH),
+      isPartOf: { "@type": "WebSite", name: SITE.name, url: absoluteUrl("/") },
+      description:
+        "Excel, SQL, Python, Power BI and AI-assisted analytics for data analysts. About 80% practice.",
+    },
+    breadcrumbs([
+      ["Home", "/"],
+      ["Data analyst", ANALYST_PATH],
+    ]),
+  ],
+});
+
 export const coursesSeo = () => ({
-  title: titled("Data analyst courses"),
-  description: "Free, hands-on courses for the data analyst role: Excel, SQL, Python, Power BI and AI-assisted analytics. About 80% practice. Free for life.",
+  title: titled("Courses by role"),
+  description: "Free learning paths by role. Choose data analyst today; software engineers, architects and more open next. No flat course catalogue — pick a role first.",
   path: "/courses",
   image: ogImage("courses"),
   jsonLd: [
     {
       "@context": "https://schema.org",
       "@type": "CollectionPage",
-      name: "Data analyst courses",
+      name: "Courses by role",
       url: absoluteUrl("/courses"),
+      isPartOf: { "@type": "WebSite", name: SITE.name, url: absoluteUrl("/") },
+    },
+    breadcrumbs([
+      ["Home", "/"],
+      ["Courses", "/courses"],
+    ]),
+  ],
+});
+
+export const analystCoursesSeo = () => ({
+  title: titled("Data analyst courses"),
+  description: "Free, hands-on courses for the data analyst role: Excel, SQL, Python, Power BI and AI-assisted analytics. About 80% practice. Free for life.",
+  path: ANALYST_COURSES_PATH,
+  image: ogImage("courses"),
+  jsonLd: [
+    {
+      "@context": "https://schema.org",
+      "@type": "CollectionPage",
+      name: "Data analyst courses",
+      url: absoluteUrl(ANALYST_COURSES_PATH),
       isPartOf: { "@type": "WebSite", name: SITE.name, url: absoluteUrl("/") },
       mainEntity: { "@type": "ItemList", itemListElement: LIVE_COURSES.map((course, index) => ({ "@type": "ListItem", position: index + 1, url: absoluteUrl(course.path), name: course.title })) },
     },
-    breadcrumbs([["Home", "/"], ["Courses", "/courses"]]),
+    breadcrumbs([
+      ["Home", "/"],
+      ["Courses", "/courses"],
+      ["Data analyst", ANALYST_COURSES_PATH],
+    ]),
   ],
 });
 
@@ -204,13 +254,18 @@ export const courseSeo = (course) => ({
       numberOfItems: course.lessons.length,
       itemListElement: course.lessons.map((l, i) => ({ "@type": "ListItem", position: i + 1, name: l.title, url: absoluteUrl(lessonPath(l)) })),
     },
-    breadcrumbs([["Home", "/"], ["Courses", "/courses"], [course.title, course.path]]),
+    breadcrumbs([
+      ["Home", "/"],
+      ["Courses", "/courses"],
+      ["Data analyst", ANALYST_COURSES_PATH],
+      [course.title, course.path],
+    ]),
   ],
 });
 
 export const aboutSeo = () => ({
   title: titled("About"),
-  description: "Learn With Palla is an anonymous, free-for-life portal for software learners — starting with data analysts, later engineers and architects.",
+  description: "Learn With Palla is an anonymous, free-for-life portal for software learners — role-based paths for analysts now, engineers and architects next.",
   path: "/about",
   image: ogImage("about"),
   jsonLd: [
@@ -304,7 +359,13 @@ export function lessonSeo(lesson, { introduction = "", minutes = 13, objectives 
         isPartOf: courseNode(course),
         position: lesson.number,
       },
-      breadcrumbs([["Home", "/"], ["Courses", "/courses"], [course.title, course.path], [lesson.title, path]]),
+      breadcrumbs([
+        ["Home", "/"],
+        ["Courses", "/courses"],
+        ["Data analyst", ANALYST_COURSES_PATH],
+        [course.title, course.path],
+        [lesson.title, path],
+      ]),
     ],
   };
 }

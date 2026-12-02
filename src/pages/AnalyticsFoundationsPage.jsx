@@ -4,6 +4,7 @@ import { ProjectArt } from "../components/ProjectArt.jsx";
 import { ProgressBar } from "../components/Course.jsx";
 import { ShareMenu } from "../components/Share.jsx";
 import { faqSets, lessonPath } from "../lib/curriculum.js";
+import { ANALYST_COURSES_PATH, COURSES_PATH } from "../lib/roles.js";
 import { useProgress } from "../lib/progress.js";
 import { courseSeo } from "../lib/seo.js";
 import { useSeo } from "../lib/useSeo.js";
@@ -184,7 +185,9 @@ export default function AnalyticsFoundationsPage({ course }) {
             <nav className="af-crumbs" aria-label="Breadcrumb">
               <Link to="/">Home</Link>
               <span>/</span>
-              <Link to="/courses">Courses</Link>
+              <Link to={COURSES_PATH}>Courses</Link>
+              <span>/</span>
+              <Link to={ANALYST_COURSES_PATH}>Data analyst</Link>
               <span>/</span>
               <span aria-current="page">Data Analytics</span>
             </nav>

@@ -4,21 +4,29 @@ import { AccountControl } from "./Account.jsx";
 import { Icon } from "./Icons.jsx";
 import { CookieSettingsLink } from "./Consent.jsx";
 import { toggleTheme, useTheme } from "../lib/theme.js";
+import { COURSES_PATH } from "../lib/roles.js";
 
+// Fixed on every page so the header does not change width or labels when the route changes.
 const navigation = [
-  { to: "/", label: "Home" },
-  { to: "/courses", label: "Courses" },
+  { to: "/", label: "Home", end: true },
+  { to: COURSES_PATH, label: "Courses" },
   { to: "/about", label: "About" },
 ];
 
-export function Brand() {
+export function Brand({ onLight = false }) {
+  const theme = useTheme();
+  const lightMark = onLight && theme !== "dark";
   return (
-    <Link className="brand" to="/" aria-label="Learn With Palla home">
+    <Link
+      className={`brand${lightMark ? " brand--on-light" : ""}`}
+      to="/"
+      aria-label="Learn With Palla home"
+    >
       <img
-        src="/brand/learn-with-palla-wordmark-480.png"
+        src={lightMark ? "/brand/learn-with-palla-lockup-on-light.png" : "/brand/learn-with-palla-lockup-on-dark.png"}
         alt="Learn With Palla"
-        width="480"
-        height="168"
+        width="1024"
+        height="360"
       />
     </Link>
   );
@@ -43,6 +51,7 @@ export function ThemeToggle({ className = "" }) {
 export function Header() {
   const [menuOpen, setMenuOpen] = useState(false);
   const location = useLocation();
+  const lightChrome = location.pathname === "/";
 
   useEffect(() => {
     setMenuOpen(false);
@@ -56,9 +65,9 @@ export function Header() {
   }, [menuOpen]);
 
   return (
-    <header className="site-header">
+    <header className={`site-header${lightChrome ? " site-header--portal" : ""}`}>
       <div className="container header-inner">
-        <Brand />
+        <Brand onLight={lightChrome} />
         <button
           className="menu-toggle"
           type="button"
@@ -75,7 +84,7 @@ export function Header() {
               <NavLink
                 key={item.to}
                 to={item.to}
-                end={item.to === "/"}
+                end={Boolean(item.end)}
                 className={({ isActive }) => `nav-link${isActive ? " active" : ""}`}
               >
                 {item.label}
@@ -104,7 +113,7 @@ export function Footer() {
       </div>
       <div className="container footer-base">
         <nav aria-label="Footer">
-          <Link to="/courses">Courses</Link>
+          <Link to={COURSES_PATH}>Courses</Link>
           <Link to="/about">About</Link>
           <Link to="/about#contact">Contact</Link>
           <Link to="/privacy">Privacy</Link>

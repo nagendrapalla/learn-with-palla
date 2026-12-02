@@ -37,11 +37,14 @@ for (const from of manifest.redirects) {
   if (!redirects.split("\n").some((line) => line.split(" ")[0] === from)) problems.push(`${from}: redirect is missing from _redirects`);
 }
 
-// The Python course is open, so its pages must be listed.
+// The Python course is open under /analyst/, so its pages must be listed.
 if (sitemap) {
-  const python = [...listed].filter((page) => page === "/python" || page.startsWith("/python/"));
-  if (!listed.has("/python")) problems.push("/python: the open Python course is not in sitemap.xml");
-  if (python.length < 60) problems.push(`/python: only ${python.length} Python pages are in sitemap.xml`);
+  const python = [...listed].filter((page) => page === "/analyst/python" || page.startsWith("/analyst/python/"));
+  if (!listed.has("/analyst/python")) problems.push("/analyst/python: the open Python course is not in sitemap.xml");
+  if (python.length < 60) problems.push(`/analyst/python: only ${python.length} Python pages are in sitemap.xml`);
+  if (!listed.has("/courses")) problems.push("/courses: the roles courses page is not in sitemap.xml");
+  if (!listed.has("/analyst")) problems.push("/analyst: the data analyst role home is not in sitemap.xml");
+  if (!listed.has("/analyst/courses")) problems.push("/analyst/courses: the analyst courses page is not in sitemap.xml");
 }
 
 // Size budget (Cloudflare's free plan allows 20,000 files per version and 25 MiB per file).

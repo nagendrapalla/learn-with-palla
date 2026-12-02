@@ -34,6 +34,15 @@ const COLOURS = {
   "ai-for-data-engineers": ["#14B8A6", "#F59E0B"],
   "ai-for-data-scientists": ["#8B5CF6", "#22D3EE"],
   "sql-for-data-analysts": ["#0EA5E9", "#14B8A6"],
+  "analytics-foundations": ["#F8A108", "#F59E0B"],
+  "data-analysis-with-pandas": ["#3B82F6", "#22D3EE"],
+  "power-bi-and-storytelling": ["#F59E0B", "#EF4444"],
+  "advanced-analytics": ["#8B5CF6", "#EC4899"],
+  "domain-analytics": ["#0D9488", "#2DD4BF"],
+  "generative-ai-for-analysts": ["#6366F1", "#A855F7"],
+  "ai-powered-analytics": ["#06B6D4", "#3B82F6"],
+  "ai-agents-for-analysts": ["#22C55E", "#0EA5E9"],
+  "analyst-portfolio-and-job-prep": ["#F26B3A", "#F8A108"],
 };
 const TOPIC_COLOURS = { Programming: ["#2F7CF6", "#22D3EE"], Architecture: ["#F8A108", "#F26B3A"], AI: ["#8B5CF6", "#EC4899"] };
 // A course with no colours of its own gets a pair from this list, chosen from its name, so neighbours differ.
@@ -230,6 +239,111 @@ const scenes = {
           <Bar x="66" y={96 + r * 20} w="46" h="5" /><Bar x="128" y={96 + r * 20} w="54" h="5" /><Bar x="200" y={96 + r * 20} w="44" h="5" />
         </g>
       ))}
+    </>
+  ),
+  "analytics-foundations": (g) => (
+    <>
+      <Rect x="36" y="40" w="150" h="120" r="12" />
+      <Bar x="52" y="58" w="44" g={g} /><Bar x="52" y="78" w="88" /><Bar x="52" y="98" w="64" />
+      {[[210, 56, 72], [244, 78, 50], [278, 48, 80]].map(([x, y, h], i) => (
+        <rect key={x} x={x - 12} y={y} width="22" height={h} rx="6" fill={i === 2 ? `url(#${g})` : "rgba(255,255,255,0.18)"} />
+      ))}
+      <path d="M198 150 H290" stroke="rgba(255,255,255,0.35)" strokeWidth="2" />
+      <path d="M204 128 L236 108 L268 118 L292 84" fill="none" stroke={`url(#${g})`} strokeWidth="3" strokeLinecap="round" strokeLinejoin="round" />
+      <Dot x="292" y="84" r="5" />
+    </>
+  ),
+  "data-analysis-with-pandas": (g) => (
+    <>
+      <Rect x="42" y="36" w="236" h="128" r="14" />
+      {[0, 1, 2, 3].map((c) => (
+        <rect key={c} x={58 + c * 52} y="52" width="44" height="18" rx="5" fill={c === 1 ? `url(#${g})` : "rgba(255,255,255,0.12)"} />
+      ))}
+      {[0, 1, 2].map((r) => (
+        <g key={r}>
+          {[0, 1, 2, 3].map((c) => (
+            <rect key={c} x={58 + c * 52} y={84 + r * 24} width="44" height="16" rx="4" fill={r === 1 && c === 2 ? `url(#${g})` : "rgba(255,255,255,0.08)"} stroke="rgba(255,255,255,0.25)" strokeWidth="1" />
+          ))}
+        </g>
+      ))}
+      <path d="M278 100 h24 m-8 -8 l8 8 l-8 8" fill="none" stroke="#FFFFFF" strokeWidth="3" strokeLinecap="round" strokeLinejoin="round" />
+    </>
+  ),
+  "power-bi-and-storytelling": (g) => (
+    <>
+      <Rect x="34" y="38" w="170" h="124" r="14" />
+      <circle cx="78" cy="92" r="28" fill="none" stroke="rgba(255,255,255,0.25)" strokeWidth="10" />
+      <circle cx="78" cy="92" r="28" fill="none" stroke={`url(#${g})`} strokeWidth="10" strokeDasharray="48 120" strokeLinecap="round" transform="rotate(-80 78 92)" />
+      {[[118, 68, 36], [148, 58, 46], [178, 76, 28]].map(([x, y, h], i) => (
+        <rect key={x} x={x} y={y} width="16" height={h} rx="4" fill={i === 1 ? `url(#${g})` : "rgba(255,255,255,0.2)"} />
+      ))}
+      <Rect x="220" y="52" w="66" h="96" r="12" fill={`url(#${g})`} stroke="none" opacity="0.9" />
+      <Bar x="234" y="70" w="38" /><Bar x="234" y="88" w="28" /><Bar x="234" y="106" w="34" />
+      <Dot x="253" y="130" r="5" />
+    </>
+  ),
+  "advanced-analytics": (g) => (
+    <>
+      <Line x1="48" y1="150" x2="48" y2="40" /><Line x1="48" y1="150" x2="280" y2="150" />
+      <path d="M56 128 C90 128 110 70 150 70 S210 118 250 92" fill="none" stroke={`url(#${g})`} strokeWidth="3.5" strokeLinecap="round" />
+      <path d="M150 70 C180 70 210 48 250 42" fill="none" stroke="#FFFFFF" strokeWidth="2.4" strokeDasharray="6 6" strokeLinecap="round" />
+      <Rect x="196" y="48" w="74" h="42" r="10" />
+      <Bar x="208" y="60" w="40" g={g} /><Bar x="208" y="74" w="28" />
+      {[[76, 118], [118, 86], [168, 96], [220, 108]].map(([x, y]) => <Dot key={x} x={x} y={y} r="4.5" />)}
+    </>
+  ),
+  "domain-analytics": (g) => (
+    <>
+      {[
+        [48, 42],
+        [168, 42],
+        [48, 112],
+        [168, 112],
+      ].map(([x, y], i) => (
+        <g key={x + y}>
+          <Rect x={x} y={y} w="104" h="52" r="12" fill={i === 0 ? `url(#${g})` : undefined} {...(i === 0 ? { stroke: "none" } : {})} />
+          <Bar x={x + 14} y={y + 16} w={i % 2 ? 48 : 56} h="6" />
+          <Bar x={x + 14} y={y + 30} w={i % 2 ? 36 : 40} h="6" />
+        </g>
+      ))}
+    </>
+  ),
+  "generative-ai-for-analysts": (g) => (
+    <>
+      <path d="M50 46 h130 a14 14 0 0 1 14 14 v40 a14 14 0 0 1 -14 14 h-96 l-20 16 v-16 h-14 a14 14 0 0 1 -14 -14 v-40 a14 14 0 0 1 14 -14 Z" {...glass} />
+      <Bar x="68" y="64" w="90" /><Bar x="68" y="82" w="58" />
+      <path d="M270 84 h-100 a14 14 0 0 0 -14 14 v34 a14 14 0 0 0 14 14 h74 l18 16 v-16 h8 a14 14 0 0 0 14 -14 v-34 a14 14 0 0 0 -14 -14 Z" fill={`url(#${g})`} opacity="0.92" />
+      <path d="M196 112 l8 8 l16 -18" fill="none" stroke="#FFFFFF" strokeWidth="3.5" strokeLinecap="round" strokeLinejoin="round" />
+      <Dot x="248" y="48" r="10" fill={`url(#${g})`} /><path d="M248 40 C249 44 251 46 255 47 C251 48 249 50 248 54 C247 50 245 48 241 47 C245 46 247 44 248 40 Z" fill="#FFFFFF" />
+    </>
+  ),
+  "ai-powered-analytics": (g) => (
+    <>
+      <Rect x="40" y="40" w="150" h="120" r="14" />
+      <Bar x="56" y="58" w="36" g={g} /><Bar x="100" y="58" w="70" />
+      <Bar x="56" y="80" w="110" /><Bar x="56" y="100" w="84" /><Bar x="56" y="120" w="52" g={g} />
+      <circle cx="236" cy="100" r="42" fill={`url(#${g})`} opacity="0.95" />
+      <path d="M220 100 h32 M236 84 v32" stroke="#FFFFFF" strokeWidth="4" strokeLinecap="round" />
+      <path d="M258 72 C259 76 261 78 265 79 C261 80 259 82 258 86 C257 82 255 80 251 79 C255 78 257 76 258 72 Z" fill="#FFFFFF" />
+    </>
+  ),
+  "ai-agents-for-analysts": (g) => (
+    <>
+      <Line x1="52" y1="100" x2="108" y2="100" /><Line x1="148" y1="100" x2="200" y2="70" /><Line x1="148" y1="100" x2="200" y2="130" /><Line x1="236" y1="70" x2="268" y2="100" /><Line x1="236" y1="130" x2="268" y2="100" />
+      <Rect x="36" y="82" w="40" h="36" r="10" />
+      <path d="M120 78 L148 100 L120 122 L92 100 Z" fill={`url(#${g})`} opacity="0.95" />
+      <Rect x="200" y="54" w="40" h="32" r="9" /><Rect x="200" y="114" w="40" h="32" r="9" fill={`url(#${g})`} stroke="none" />
+      <circle cx="280" cy="100" r="16" fill="#FFFFFF" /><path d="M274 100 l5 5 l10 -12" fill="none" stroke={`url(#${g})`} strokeWidth="3" strokeLinecap="round" strokeLinejoin="round" />
+    </>
+  ),
+  "analyst-portfolio-and-job-prep": (g) => (
+    <>
+      <Rect x="58" y="44" w="120" h="120" r="12" />
+      <Bar x="74" y="62" w="56" g={g} /><Bar x="74" y="82" w="88" /><Bar x="74" y="100" w="72" />
+      <Rect x="74" y="120" w="40" h="26" r="6" /><Rect x="124" y="120" w="40" h="26" r="6" />
+      <Rect x="196" y="58" w="78" h="100" r="14" fill={`url(#${g})`} stroke="none" opacity="0.95" />
+      <path d="M214 86 h42 M214 106 h42 M214 126 h28" stroke="#FFFFFF" strokeWidth="4" strokeLinecap="round" />
+      <circle cx="254" cy="48" r="16" fill="#FFFFFF" /><path d="M248 48 l5 5 l9 -11" fill="none" stroke={`url(#${g})`} strokeWidth="3" strokeLinecap="round" strokeLinejoin="round" />
     </>
   ),
 };
