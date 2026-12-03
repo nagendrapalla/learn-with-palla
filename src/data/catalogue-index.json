@@ -12,7 +12,7 @@
       "publishedCount": 62,
       "totalLessons": 53,
       "totalProjects": 9,
-      "firstPath": "/analyst/python/what-python-is-and-why-so-many-people-use-it",
+      "firstPath": "/analyst/python/set-up-python-on-your-computer",
       "levelIds": [
         "beginner",
         "intermediate"
@@ -23,7 +23,7 @@
       "publishedCount": 169,
       "totalLessons": 143,
       "totalProjects": 26,
-      "firstPath": "/java/what-java-is-and-why-so-many-systems-run-on-it",
+      "firstPath": "/java/set-up-java-on-your-computer",
       "levelIds": [
         "beginner",
         "intermediate",
@@ -35,7 +35,7 @@
       "publishedCount": 202,
       "totalLessons": 176,
       "totalProjects": 26,
-      "firstPath": "/javascript/what-javascript-is-and-how-it-runs",
+      "firstPath": "/javascript/set-up-javascript-on-your-computer",
       "levelIds": [
         "beginner",
         "intermediate",
@@ -1022,7 +1022,7 @@
       "publishedCount": 23,
       "totalLessons": 20,
       "totalProjects": 3,
-      "firstPath": "/analyst/analytics-foundations/analytics-lifecycle",
+      "firstPath": "/analyst/analytics-foundations/before-you-start-excel-workbooks-and-how-the-course-works",
       "levelIds": [
         "course"
       ],
@@ -1032,7 +1032,7 @@
       "publishedCount": 63,
       "totalLessons": 48,
       "totalProjects": 15,
-      "firstPath": "/analyst/sql-for-data-analysts/select-where-and-order-by",
+      "firstPath": "/analyst/sql-for-data-analysts/set-up-postgresql-mysql-or-oracle-and-load-the-datasets",
       "levelIds": [
         "beginner",
         "intermediate",

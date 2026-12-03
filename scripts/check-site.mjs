@@ -43,7 +43,6 @@ if (sitemap) {
   if (!listed.has("/analyst/python")) problems.push("/analyst/python: the open Python course is not in sitemap.xml");
   if (python.length < 60) problems.push(`/analyst/python: only ${python.length} Python pages are in sitemap.xml`);
   if (!listed.has("/courses")) problems.push("/courses: the roles courses page is not in sitemap.xml");
-  if (!listed.has("/analyst")) problems.push("/analyst: the data analyst role home is not in sitemap.xml");
   if (!listed.has("/analyst/courses")) problems.push("/analyst/courses: the analyst courses page is not in sitemap.xml");
 }
 

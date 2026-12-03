@@ -4,14 +4,11 @@ import { PATHS } from "../lib/curriculum.js";
 import { ROLES, roleCoursesPath } from "../lib/roles.js";
 
 // Role picker used on /courses (and anywhere else that must not list courses directly).
-export function RoleCards({ liveTo = "courses" }) {
+export function RoleCards() {
   const open = ROLES.filter((role) => role.status === "live");
   const soon = ROLES.filter((role) => role.status !== "live");
 
-  const href = (role) => {
-    if (role.status !== "live") return null;
-    return liveTo === "home" ? role.path : roleCoursesPath(role);
-  };
+  const href = (role) => (role.status === "live" ? roleCoursesPath(role) : null);
 
   return (
     <div className="role-cards portal-role-cards">

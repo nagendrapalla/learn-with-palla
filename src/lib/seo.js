@@ -5,7 +5,7 @@
 // previews get correct metadata without running JavaScript.
 
 import { DEFAULT_COURSE, LIVE_COURSES, cardKey, getCourseMeta, lessonPath, sharedTitles } from "./curriculum.js";
-import { ANALYST_COURSES_PATH, ANALYST_PATH } from "./roles.js";
+import { ANALYST_COURSES_PATH } from "./roles.js";
 
 export const SITE = {
   name: "Learn With Palla",
@@ -168,29 +168,6 @@ export const portalHomeSeo = () => ({
       },
     },
     { "@context": "https://schema.org", ...organization() },
-  ],
-});
-
-export const analystHomeSeo = () => ({
-  title: titled("Data analyst path"),
-  description:
-    "Free, hands-on courses for the data analyst role: Excel, SQL, Python, Power BI and AI-assisted analytics. About 80% practice, 20% theory. Free for life.",
-  path: ANALYST_PATH,
-  image: ogImage("home"),
-  jsonLd: [
-    {
-      "@context": "https://schema.org",
-      "@type": "CollectionPage",
-      name: "Data analyst path",
-      url: absoluteUrl(ANALYST_PATH),
-      isPartOf: { "@type": "WebSite", name: SITE.name, url: absoluteUrl("/") },
-      description:
-        "Excel, SQL, Python, Power BI and AI-assisted analytics for data analysts. About 80% practice.",
-    },
-    breadcrumbs([
-      ["Home", "/"],
-      ["Data analyst", ANALYST_PATH],
-    ]),
   ],
 });
 

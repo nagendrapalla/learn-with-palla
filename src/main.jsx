@@ -4,7 +4,6 @@ import { BrowserRouter, Navigate, Route, Routes, useLocation } from "react-route
 import { AppShell } from "./components/AppShell.jsx";
 import { Footer, Header } from "./components/Chrome.jsx";
 import PortalHome from "./pages/PortalHome.jsx";
-import Home from "./pages/Home.jsx";
 // The lesson page (and the lesson engine behind it) is only needed on lesson URLs, so it loads on demand.
 const LessonPage = lazy(() => import("./pages/Lesson.jsx"));
 // A page that shows every lesson block, for development only. Dead code in the production build.
@@ -15,6 +14,8 @@ import { startAnalyticsIfAllowed, trackPageView } from "./lib/analytics.js";
 import { ConsentBanner } from "./components/Consent.jsx";
 import LevelCoursePage from "./pages/LevelCoursePage.jsx";
 import AnalyticsFoundationsPage from "./pages/AnalyticsFoundationsPage.jsx";
+import SqlForDataAnalystsPage from "./pages/SqlForDataAnalystsPage.jsx";
+import PythonForAiPage from "./pages/PythonForAiPage.jsx";
 import Privacy from "./pages/Privacy.jsx";
 import { ProfilePage, SettingsPage } from "./pages/AccountPages.jsx";
 import { COURSE_ENTRIES, legacyTarget, lessonAddress } from "./lib/curriculum.js";
@@ -49,6 +50,8 @@ function CourseRoute({ slug }) {
   const course = useCourse(slug);
   if (!course) return <main style={{ minHeight: "60vh" }} aria-busy="true" />;
   if (course.slug === "analytics-foundations") return <AnalyticsFoundationsPage course={course} />;
+  if (course.slug === "sql-for-data-analysts") return <SqlForDataAnalystsPage course={course} />;
+  if (course.slug === "python") return <PythonForAiPage course={course} />;
   return course.levels ? <LevelCoursePage course={course} /> : <CoursePage course={course} />;
 }
 
@@ -91,7 +94,7 @@ function App() {
   const routes = (
     <Routes>
       <Route path="/" element={<PortalHome />} />
-      <Route path={ANALYST_PATH} element={<Home />} />
+      <Route path={ANALYST_PATH} element={<Navigate to={ANALYST_COURSES_PATH} replace />} />
       <Route path={ANALYST_COURSES_PATH} element={<RoleCourses />} />
       <Route path="/courses" element={<Courses />} />
       {COURSE_ENTRIES.map((entry) => (

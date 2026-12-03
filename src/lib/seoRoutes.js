@@ -4,8 +4,8 @@
 
 import { DEFAULT_COURSE, cardKey, lessonPath, newsletterUrl, upcomingCourses } from "./curriculum.js";
 import { COURSES, LIVE_FULL as LIVE_COURSES } from "./allCourses.js";
-import { ANALYST_COURSES_PATH, ANALYST_PATH, COURSES_PATH, ROLE_PREFIXES, ROLES, roleCoursesPath } from "./roles.js";
-import { aboutSeo, analystCoursesSeo, analystHomeSeo, courseSeo, coursesSeo, homeSeo, lessonSeo, privacySeo, searchSeo } from "./seo.js";
+import { ANALYST_COURSES_PATH, COURSES_PATH, ROLE_PREFIXES, ROLES, roleCoursesPath } from "./roles.js";
+import { aboutSeo, analystCoursesSeo, courseSeo, coursesSeo, homeSeo, lessonSeo, privacySeo, searchSeo } from "./seo.js";
 
 const content = import.meta.glob("../content/*/*.js", { eager: true });
 const contentFor = (course, item) => {
@@ -32,8 +32,6 @@ function lessonList(course) {
 const summaries = {
   home: () =>
     `<h1>${esc("Learn With Palla")}</h1><p>${esc(homeSeo().description)}</p>${nav()}<h2>Roles</h2>${list(ROLES.map((role) => link(role.status === "live" ? roleCoursesPath(role) : COURSES_PATH, role.title)))}`,
-  analyst: () =>
-    `<h1>${esc("Data analyst path")}</h1><p>${esc(analystHomeSeo().description)}</p>${nav()}${LIVE_COURSES.map((course) => `<h2>${esc(course.title)}</h2><p>${esc(course.description)}</p>${lessonList(course)}`).join("")}`,
   courses: () =>
     `<h1>Courses by role</h1><p>${esc(coursesSeo().description)}</p>${nav()}${list(ROLES.map((role) => `${esc(role.title)}${role.status === "live" ? `: ${link(ANALYST_COURSES_PATH, "Open courses")}` : " (coming soon)"}`))}`,
   analystCourses: () =>
@@ -66,7 +64,6 @@ export function indexableRoutes() {
   return [
     { path: "/", seo: homeSeo(), body: summaries.home() },
     { path: COURSES_PATH, seo: coursesSeo(), body: summaries.courses() },
-    { path: ANALYST_PATH, seo: analystHomeSeo(), body: summaries.analyst() },
     { path: ANALYST_COURSES_PATH, seo: analystCoursesSeo(), body: summaries.analystCourses() },
     ...LIVE_COURSES.flatMap((course) => [courseRoute(course), ...course.pages.map((lesson) => lessonRoute(course, lesson))]),
     { path: "/about", seo: aboutSeo(), body: summaries.about() },
@@ -75,7 +72,11 @@ export function indexableRoutes() {
 
 // Old addresses that now redirect: learning-path and /<course>/… before the /analyst/ prefix.
 export function legacyRedirects() {
-  const redirects = [{ from: "/learning-path/index.html", to: DEFAULT_COURSE.path }];
+  const redirects = [
+    { from: "/learning-path/index.html", to: DEFAULT_COURSE.path },
+    { from: "/analyst", to: ANALYST_COURSES_PATH },
+    { from: "/analyst/index.html", to: ANALYST_COURSES_PATH },
+  ];
   for (const course of COURSES) {
     const prefixed = ROLE_PREFIXES.some((prefix) => course.path === `${prefix}/${course.slug}`);
     if (!prefixed) continue;

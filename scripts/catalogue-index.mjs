@@ -73,7 +73,8 @@ for (const entry of catalogue) {
   const file = path.join(outlineDir, `${entry.slug}.json`);
   if (entry.status === "announced" || !fs.existsSync(file)) continue;
   const course = buildCourse(entry, JSON.parse(fs.readFileSync(file, "utf8")));
-  const first = course.lessons[0];
+  // Prefer the setup/start page when present so firstPath matches what learners open first.
+  const first = course.pages[0] || course.lessons[0];
   courses[entry.slug] = { publishedCount: course.publishedCount, totalLessons: course.totalLessons, totalProjects: course.totalProjects ?? 0, firstPath: first ? `${entry.path}/${first.slug}` : entry.path, levelIds: (course.levels || []).map((level) => level.id), moduleCount: course.groups.filter((group) => group.id !== "start").length };
   course.pages.forEach((page) => counts.set(page.title, (counts.get(page.title) || 0) + 1));
 }

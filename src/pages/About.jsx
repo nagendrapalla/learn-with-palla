@@ -2,7 +2,7 @@ import { Link } from "react-router-dom";
 import { useEffect, useState } from "react";
 import { useLocation } from "react-router-dom";
 import { Icon } from "../components/Icons.jsx";
-import { ANALYST_PATH } from "../lib/roles.js";
+import { ANALYST_COURSES_PATH } from "../lib/roles.js";
 import { aboutSeo } from "../lib/seo.js";
 import { useSeo } from "../lib/useSeo.js";
 
@@ -118,7 +118,7 @@ export default function About() {
               <a className="btn btn-primary" href="#support">
                 Help keep it running <Icon name="gift" />
               </a>
-              <Link className="btn btn-outline-light" to={ANALYST_PATH}>
+              <Link className="btn btn-outline-light" to={ANALYST_COURSES_PATH}>
                 Start as a data analyst
               </Link>
             </div>

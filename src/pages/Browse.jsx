@@ -1,9 +1,8 @@
 import { useEffect, useRef } from "react";
 import { Link, useSearchParams } from "react-router-dom";
-import { CourseArt } from "../components/CourseArt.jsx";
 import { Icon } from "../components/Icons.jsx";
 import { RoleArt } from "../components/RoleArt.jsx";
-import { ToolsAndSkills } from "../components/ToolsAndSkills.jsx";
+import { ToolsAndSkills, TOOLS_COUNT } from "../components/ToolsAndSkills.jsx";
 import { ShareMenu } from "../components/Share.jsx";
 import { LessonLink, ProgressBar } from "../components/Course.jsx";
 import { CourseTile } from "../components/CourseTile.jsx";
@@ -14,6 +13,31 @@ import { useProgress } from "../lib/progress.js";
 import { useAllCourses } from "../lib/useCourse.js";
 import { analystCoursesSeo, courseSeo, coursesSeo, notFoundSeo, searchSeo } from "../lib/seo.js";
 import { useSeo } from "../lib/useSeo.js";
+
+// One-hour lesson rhythm (docs/data-analyst-2027/README.md): ~10 minutes reading, ~50 doing.
+const lessonSteps = [
+  ["Understand", 5, "theory", "book", "One idea, one picture, and why an analyst needs it."],
+  ["See it", 5, "theory", "play", "One worked example on a business dataset."],
+  ["Do it", 25, "practice", "device", "Guided exercises on the same dataset."],
+  ["Check with AI", 10, "practice", "spark", "Ask an AI assistant to review your own solution, then decide what to keep."],
+  ["Challenge", 15, "practice", "target", "An independent task with checks you can run yourself."],
+];
+
+const portfolioProjects = [
+  ["KPI tree and measurement plan", "Analytics Foundations", "Plan", "layers"],
+  ["Sales performance workbook with a dashboard", "Analytics Foundations", "Dashboard", "trend"],
+  ["Cohort and retention analysis", "SQL for Data Analysts", "Analysis", "search"],
+  ["A/B test report", "Analytics Foundations", "Report", "book"],
+  ["Executive dashboard with row-level security", "Power BI and Storytelling", "Dashboard", "trend"],
+  ["A churn prediction model and a retention playbook", "Advanced Analytics", "Model", "target"],
+  ["A safe text-to-SQL assistant", "AI-Powered Analytics", "AI tool", "spark"],
+];
+
+const portfolioCapstone = {
+  name: "An end-to-end analytics capstone",
+  course: "Portfolio and Job Prep",
+  text: "A business question, cleaned data, SQL, an analysis, a dashboard, validated AI use and a recommendation. Every earlier project feeds into it.",
+};
 
 const ROLE_ICONS = {
   analyst: "trend",
@@ -99,37 +123,47 @@ function stageBadgeClass(stage) {
 function PathStep({ course, step, stage }) {
   const live = course.status === "live";
   const progress = useProgress(course.slug);
-  const to = live && progress.started ? progress.resumePath : course.path;
   const percent = live ? progress.percent : 0;
   const lessonsLabel = live
     ? progress.total
-      ? `${progress.done}/${progress.total} lessons`
-      : "Open now"
-    : "Coming soon";
+      ? `${progress.done}/${progress.total}`
+      : "Open"
+    : "—";
+  const statusLabel = live ? "Open" : "Soon";
 
   return (
-    <Link className={`role-course-card${live ? " is-live" : " is-soon"}`} to={to}>
-      <span className="role-course-card-art" aria-hidden="true">
-        <CourseArt course={course} label={false} />
-        <em className="role-course-card-step">{String(step).padStart(2, "0")}</em>
+    <Link
+      className={`role-course-row${live ? " is-live" : " is-soon"}`}
+      to={course.path || ANALYST_COURSES_PATH}
+      aria-label={`${course.title}. ${live ? `${percent}% complete` : "Coming soon"}`}
+    >
+      <span className="role-course-row-num" aria-hidden="true">
+        {String(step).padStart(2, "0")}
       </span>
-      <span className="role-course-card-body">
-        {stage ? <span className={`role-course-card-badge${stageBadgeClass(stage)}`}>{stage}</span> : null}
-        <b>{course.title}</b>
-        <em className="role-course-card-meta">{lessonsLabel}</em>
-        <span className="role-course-card-progress">
-          <span
-            className="role-course-card-bar"
-            role="progressbar"
-            aria-label={`${course.title} progress`}
-            aria-valuemin={0}
-            aria-valuemax={100}
-            aria-valuenow={percent}
-          >
-            <i style={{ width: `${percent}%` }} />
-          </span>
-          <small>{live ? `${percent}%` : "—"}</small>
+      <span className={`role-course-row-stage${stageBadgeClass(stage)}`}>
+        {stage || "—"}
+      </span>
+      <span className="role-course-row-title">
+        <b>{course.shortTitle || course.title}</b>
+        <small>{course.lede || course.description || "\u00A0"}</small>
+      </span>
+      <span className="role-course-row-lessons">{lessonsLabel}</span>
+      <span className="role-course-row-progress">
+        <span
+          className="role-course-row-bar"
+          role="progressbar"
+          aria-hidden="true"
+          aria-valuemin={0}
+          aria-valuemax={100}
+          aria-valuenow={percent}
+        >
+          <i style={{ width: `${percent}%` }} />
         </span>
+        <small>{live ? `${percent}%` : "—"}</small>
+      </span>
+      <span className="role-course-row-status">
+        {statusLabel}
+        {live ? <Icon name="arrow" /> : null}
       </span>
     </Link>
   );
@@ -316,6 +350,11 @@ export function RoleCourses() {
   const stepOf = (course) => courses.findIndex((item) => item.slug === course.slug) + 1;
   const landing = ROLE_LANDING[role?.id] || ROLE_LANDING.analyst;
   const stages = path?.stages?.length ? path.stages : [];
+  const totals = {
+    courses: courses.length,
+    lessons: courses.reduce((sum, course) => sum + (course.totalLessons || 0), 0),
+    projects: courses.reduce((sum, course) => sum + (course.totalProjects || 0), 0),
+  };
 
   return (
     <main className="role-landing" data-role={role?.id || "analyst"}>
@@ -392,7 +431,84 @@ export function RoleCourses() {
 
       <ToolsAndSkills highlight />
 
-      <section className="role-landing-path" id="route" aria-labelledby="route-heading">
+      <section className="lp-section lp-white lp-numbers-section lp-geo lp-geo-rings" aria-labelledby="numbers-heading">
+        <div className="container">
+          <div className="lp-numbers-head">
+            <span className="kicker">Our numbers</span>
+            <h2 id="numbers-heading">The route <em>in numbers</em></h2>
+            <p>Everything on this site is free, planned in order and built around work you do yourself.</p>
+          </div>
+          <ul className="lp-numbers">
+            {[
+              [totals.courses, "", "courses"],
+              [stages.length, "", "stages in order"],
+              [totals.lessons, "", "lessons planned"],
+              [totals.projects, "", "projects to keep"],
+              [TOOLS_COUNT, "", "tools you will use"],
+              [80, "%", "hands-on practice"],
+            ].map(([value, unit, label]) => (
+              <li key={label}>
+                <b>{value}<small>{unit}</small></b>
+                <span>{label}</span>
+              </li>
+            ))}
+          </ul>
+        </div>
+      </section>
+
+      <section className="role-learn" aria-labelledby="learn-heading">
+        <div className="container">
+          <header className="role-landing-section-head">
+            <span className="kicker">How you learn</span>
+            <h2 id="learn-heading">20% reading, 80% doing</h2>
+            <p>Every lesson follows the same one-hour rhythm: a short explanation, then most of the hour on real data.</p>
+          </header>
+
+          <div className="role-learn-split" aria-label="One hour lesson mix">
+            <div className="role-learn-ratio role-learn-ratio--theory">
+              <strong>20%</strong>
+              <span>Reading</span>
+              <em>10 minutes</em>
+            </div>
+            <div className="role-learn-track" aria-hidden="true">
+              <span className="role-learn-track-seg role-learn-track-seg--theory" style={{ flexGrow: 10 }} />
+              <span className="role-learn-track-seg role-learn-track-seg--practice" style={{ flexGrow: 50 }} />
+            </div>
+            <div className="role-learn-ratio role-learn-ratio--practice">
+              <strong>80%</strong>
+              <span>Doing</span>
+              <em>50 minutes</em>
+            </div>
+          </div>
+
+          <ol className="role-learn-flow">
+            {lessonSteps.map(([name, minutes, kind, icon, text], index) => (
+              <li
+                className={kind === "practice" ? "role-learn-step--practice" : "role-learn-step--theory"}
+                key={name}
+                style={{ "--step-i": index }}
+              >
+                <span className="role-learn-flow-mark" aria-hidden="true">
+                  <Icon name={icon} />
+                </span>
+                <div className="role-learn-flow-copy">
+                  <span className="role-learn-flow-meta">
+                    {String(index + 1).padStart(2, "0")} · {minutes} min · {kind}
+                  </span>
+                  <b>{name}</b>
+                  <p>{text}</p>
+                </div>
+              </li>
+            ))}
+          </ol>
+
+          <p className="role-learn-foot">
+            <Icon name="check" /> Every module ends in a project you keep.
+          </p>
+        </div>
+      </section>
+
+      <section className="role-landing-path lp-geo lp-geo-arcs" id="route" aria-labelledby="route-heading">
         <div className="container">
           <header className="role-landing-path-head">
             <span className="kicker">The route</span>
@@ -403,17 +519,91 @@ export function RoleCourses() {
             </p>
           </header>
 
-          <ol className="role-landing-course-grid">
-            {courses.map((course) => (
-              <li key={course.slug}>
-                <PathStep
-                  course={course}
-                  step={stepOf(course)}
-                  stage={stageBySlug.get(course.slug)}
-                />
+          <div className="role-course-table" role="table" aria-label="Courses in order">
+            <div className="role-course-table-head" role="row">
+              <span role="columnheader">#</span>
+              <span role="columnheader">Stage</span>
+              <span role="columnheader">Course</span>
+              <span className="role-course-table-head-lessons" role="columnheader">Lessons</span>
+              <span className="role-course-table-head-progress" role="columnheader">Progress</span>
+              <span className="role-course-table-head-action" role="columnheader">Open</span>
+            </div>
+            <ol className="role-landing-course-grid">
+              {courses.map((course) => (
+                <li key={course.slug} role="row">
+                  <PathStep
+                    course={course}
+                    step={stepOf(course)}
+                    stage={stageBySlug.get(course.slug)}
+                  />
+                </li>
+              ))}
+            </ol>
+          </div>
+        </div>
+      </section>
+
+      <section className="role-build" aria-labelledby="build-heading">
+        <div className="container">
+          <header className="role-build-head">
+            <div className="role-build-intro">
+              <span className="kicker">What you will build</span>
+              <h2 id="build-heading">Eight projects. One portfolio that speaks for you.</h2>
+              <p>
+                Every module ends in a project on realistic data. Seven stand on their own, and the
+                capstone ties them together into work you can show in interviews.
+              </p>
+            </div>
+            <p className="role-build-tally" aria-label="Seven standalone projects plus one capstone equal one portfolio">
+              <span>
+                <strong>7</strong>
+                <em>standalone</em>
+              </span>
+              <i aria-hidden="true">+</i>
+              <span>
+                <strong>1</strong>
+                <em>capstone</em>
+              </span>
+              <i aria-hidden="true">=</i>
+              <span className="role-build-tally-result">
+                <strong>1</strong>
+                <em>portfolio</em>
+              </span>
+            </p>
+          </header>
+
+          <ol className="role-build-spine">
+            {portfolioProjects.map(([name, course, kind, icon], index) => (
+              <li key={name} style={{ "--build-i": index }}>
+                <span className="role-build-spine-mark" aria-hidden="true">
+                  <Icon name={icon} />
+                </span>
+                <div className="role-build-spine-copy">
+                  <span className="role-build-meta">
+                    {String(index + 1).padStart(2, "0")} · {kind}
+                  </span>
+                  <b>{name}</b>
+                  <small>{course}</small>
+                </div>
+                <span className="role-build-spine-num" aria-hidden="true">
+                  {String(index + 1).padStart(2, "0")}
+                </span>
               </li>
             ))}
           </ol>
+
+          <aside className="role-build-capstone" aria-labelledby="capstone-heading">
+            <div className="role-build-capstone-index" aria-hidden="true">
+              <span>08</span>
+              <Icon name="check" />
+            </div>
+            <div className="role-build-capstone-copy">
+              <span className="role-build-capstone-kicker">Capstone · Project 8</span>
+              <h3 id="capstone-heading">{portfolioCapstone.name}</h3>
+              <p>{portfolioCapstone.text}</p>
+              <small>{portfolioCapstone.course}</small>
+            </div>
+          </aside>
         </div>
       </section>
 

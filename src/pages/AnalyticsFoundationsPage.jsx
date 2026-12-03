@@ -1,6 +1,5 @@
 import { Link } from "react-router-dom";
 import { Icon } from "../components/Icons.jsx";
-import { ProjectArt } from "../components/ProjectArt.jsx";
 import { ProgressBar } from "../components/Course.jsx";
 import { ShareMenu } from "../components/Share.jsx";
 import { faqSets, lessonPath } from "../lib/curriculum.js";
@@ -21,12 +20,15 @@ const itemLabel = (page, projectNumbers) => {
   return KIND_LABEL[page.kind] || "";
 };
 
+const DIFFICULTY = ["Starter", "Intermediate", "Advanced"];
+
 function WorkbookArt() {
   return (
     <div className="af-art" aria-hidden="true">
       <div className="af-sheet">
         <div className="af-sheet-bar">
-          <span className="af-sheet-dots" /><span>weekly-kpis.xlsx</span>
+          <span className="af-sheet-dots" />
+          <span>weekly-kpis.xlsx</span>
         </div>
         <div className="af-sheet-fx">
           <em>fx</em>
@@ -34,16 +36,43 @@ function WorkbookArt() {
         </div>
         <table className="af-grid">
           <thead>
-            <tr><th>Metric</th><th>This week</th><th>WoW</th><th>Signal</th></tr>
+            <tr>
+              <th>Metric</th>
+              <th>This week</th>
+              <th>WoW</th>
+              <th>Signal</th>
+            </tr>
           </thead>
           <tbody>
-            <tr><td>Revenue</td><td>48,200</td><td className="is-up">+6.2%</td><td>Watch AOV</td></tr>
-            <tr><td>Orders</td><td>412</td><td className="is-up">+3.1%</td><td>Stable</td></tr>
-            <tr><td>AOV</td><td>117.0</td><td className="is-up">+2.9%</td><td>Driver</td></tr>
-            <tr><td>Refund rate</td><td>2.4%</td><td className="is-down">−0.3pp</td><td>OK</td></tr>
+            <tr>
+              <td>Revenue</td>
+              <td>48,200</td>
+              <td className="is-up">+6.2%</td>
+              <td>Watch AOV</td>
+            </tr>
+            <tr>
+              <td>Orders</td>
+              <td>412</td>
+              <td className="is-up">+3.1%</td>
+              <td>Stable</td>
+            </tr>
+            <tr>
+              <td>AOV</td>
+              <td>117.0</td>
+              <td className="is-up">+2.9%</td>
+              <td>Driver</td>
+            </tr>
+            <tr>
+              <td>Refund rate</td>
+              <td>2.4%</td>
+              <td className="is-down">−0.3pp</td>
+              <td>OK</td>
+            </tr>
           </tbody>
         </table>
-        <p className="af-sheet-note"><strong>Insight</strong> Revenue is up on AOV, not volume. Totals reconcile to finance.</p>
+        <p className="af-sheet-note">
+          <strong>Insight</strong> Revenue is up on AOV, not volume. Totals reconcile to finance.
+        </p>
       </div>
       <aside className="af-kpi af-kpi-a">
         <span>Revenue</span>
@@ -62,19 +91,23 @@ function WorkbookArt() {
 function ModuleRow({ course, module, completed, open, projectNumbers }) {
   const pages = module.published;
   const upcoming = module.upcoming;
-  const roadmap = [...pages, ...upcoming];
-  const done = pages.filter((page) => course.lessons.includes(page) && completed.has(page.id)).length;
-  const countable = pages.filter((page) => course.lessons.includes(page)).length;
+  const countablePages = pages.filter((page) => course.lessons.includes(page));
+  const done = countablePages.filter((page) => completed.has(page.id)).length;
+  const countable = countablePages.length;
+  const percent = countable ? Math.round((done / countable) * 100) : 0;
   const planned = !pages.length;
   const number = module.name.replace("Module ", "");
   const target = pages.find((page) => course.lessons.includes(page) && !completed.has(page.id)) || pages[0];
-  const meta = [
+  const scopeLabel = [
     module.projectCount ? `${module.projectCount} projects` : null,
     module.plannedLessons ? `${module.plannedLessons} lessons` : null,
-    !module.projectCount && !module.plannedLessons && roadmap.length ? `${roadmap.length} pages` : null,
+    !module.projectCount && !module.plannedLessons && pages.length + upcoming.length
+      ? `${pages.length + upcoming.length} pages`
+      : null,
     planned ? "Roadmap" : null,
-    countable ? `${done}/${countable} done` : null,
-  ].filter(Boolean).join(" · ");
+  ]
+    .filter(Boolean)
+    .join(" · ");
 
   return (
     <li className={`af-mod${planned ? " is-planned" : ""}`}>
@@ -83,27 +116,69 @@ function ModuleRow({ course, module, completed, open, projectNumbers }) {
           <span className="af-mod-no">{number.padStart(2, "0")}</span>
           <span className="af-mod-main">
             <strong>{module.title}</strong>
-            <small>{meta}</small>
+            <small>{module.summary}</small>
+          </span>
+          <span className="af-mod-progress">
+            {countable ? (
+              <>
+                <span
+                  className="af-mod-bar"
+                  role="progressbar"
+                  aria-label={`${module.title} progress`}
+                  aria-valuemin={0}
+                  aria-valuemax={100}
+                  aria-valuenow={percent}
+                >
+                  <i style={{ width: `${percent}%` }} />
+                </span>
+                <em>
+                  {done}/{countable} · {percent}%
+                </em>
+              </>
+            ) : (
+              <em>{scopeLabel || "—"}</em>
+            )}
           </span>
           <Icon name="chevron" />
         </summary>
         <div className="af-mod-body">
-          <p>{module.summary}</p>
+          {countable ? (
+            <p className="af-mod-agg">
+              Module progress: <strong>{done} of {countable}</strong> complete ({percent}%)
+              {scopeLabel ? <span> · {scopeLabel}</span> : null}
+            </p>
+          ) : scopeLabel ? (
+            <p className="af-mod-agg">{scopeLabel}</p>
+          ) : null}
           <ol>
-            {pages.map((page) => (
-              <li key={page.id} className={completed.has(page.id) ? "is-done" : undefined}>
-                <Link to={lessonPath(page)}>
-                  <span>{itemLabel(page, projectNumbers)}</span>
-                  {projectName(page.title)}
-                  {completed.has(page.id) ? <Icon name="check" /> : null}
-                </Link>
-              </li>
-            ))}
+            {pages.map((page) => {
+              const isDone = completed.has(page.id);
+              const trackable = course.lessons.includes(page);
+              return (
+                <li key={page.id} className={isDone ? "is-done" : undefined}>
+                  <Link to={lessonPath(page)}>
+                    <span>{itemLabel(page, projectNumbers)}</span>
+                    <b>{projectName(page.title)}</b>
+                    {trackable ? (
+                      <span className={`af-lesson-status${isDone ? " is-done" : ""}`}>
+                        {isDone ? (
+                          <>
+                            <Icon name="check" /> Done
+                          </>
+                        ) : (
+                          "Not started"
+                        )}
+                      </span>
+                    ) : null}
+                  </Link>
+                </li>
+              );
+            })}
             {upcoming.map((page) => (
               <li key={page.id} className="is-soon">
                 <span>
                   <span>{itemLabel(page, projectNumbers)}</span>
-                  {projectName(page.title)}
+                  <b>{projectName(page.title)}</b>
                   <em>Soon</em>
                 </span>
               </li>
@@ -146,7 +221,7 @@ export default function AnalyticsFoundationsPage({ course }) {
     : firstPage
       ? "Start Module 1"
       : setupLive
-        ? (course.setupCta || "See what you need first")
+        ? course.setupCta || "See what you need first"
         : "See the curriculum";
   const showCurriculumJump = !startPath.includes("#curriculum");
 
@@ -173,27 +248,32 @@ export default function AnalyticsFoundationsPage({ course }) {
     : [...version, ...(course.faqExtra || [])];
 
   const outcomes = course.levels[0]?.completion || [];
-  const learningModules = modules.filter((m) => m.plannedLessons > 0);
   const unit = course.lessons.some((page) => page.kind === "project") ? "lessons and projects" : "lessons";
 
   return (
     <main className="af">
       <section className="af-hero">
-        <div className="af-hero-bg" aria-hidden="true" />
         <div className="container af-hero-grid">
           <div className="af-hero-copy">
             <nav className="af-crumbs" aria-label="Breadcrumb">
               <Link to="/">Home</Link>
-              <span>/</span>
+              <span aria-hidden="true">/</span>
               <Link to={COURSES_PATH}>Courses</Link>
-              <span>/</span>
+              <span aria-hidden="true">/</span>
               <Link to={ANALYST_COURSES_PATH}>Data analyst</Link>
-              <span>/</span>
-              <span aria-current="page">Data Analytics</span>
+              <span aria-hidden="true">/</span>
+              <span aria-current="page">{course.shortTitle || course.title}</span>
             </nav>
-            <p className="af-brand">Analytics Foundations</p>
-            <h1><span className="af-hero-line">Metrics, Excel and</span> <em>clear insights</em></h1>
+
+            <span className="af-pill">
+              <i /> Beginner · Free · 80% hands-on
+            </span>
+            <p className="af-brand">{course.shortTitle || "Analytics Foundations"}</p>
+            <h1>
+              Metrics, Excel and <em>clear insights</em>
+            </h1>
             <p className="af-lede">{course.lede}</p>
+
             <div className="af-actions">
               <Link className="af-btn af-btn-primary" to={startPath}>
                 {startLabel} <Icon name="arrow" />
@@ -203,21 +283,41 @@ export default function AnalyticsFoundationsPage({ course }) {
                   {course.setupCta || "See what you need first"}
                 </Link>
               ) : showCurriculumJump ? (
-                <a className="af-btn af-btn-ghost" href="#curriculum">View curriculum</a>
+                <a className="af-btn af-btn-ghost" href="#curriculum">
+                  View curriculum
+                </a>
               ) : null}
               <ShareMenu title={course.title} className="af-btn af-btn-ghost" align="start" />
             </div>
+
             {progress.total && progress.started ? (
               <div className="af-progress">
-                <ProgressBar percent={progress.percent} label={`${progress.done} of ${progress.total} ${unit} complete`} />
-                <small>{progress.done} of {progress.total} {unit} complete</small>
+                <ProgressBar
+                  percent={progress.percent}
+                  label={`${progress.done} of ${progress.total} ${unit} complete`}
+                />
+                <small>
+                  {progress.done} of {progress.total} {unit} complete
+                </small>
               </div>
             ) : (
               <ul className="af-hero-meta" aria-label="Course at a glance">
-                <li><b>{modules.length}</b> modules</li>
-                <li><b>{lessonCount}</b> lessons</li>
-                <li><b>{projectItems.length}</b> projects</li>
-                <li><b>{interviewItems.length}</b> interview sets</li>
+                <li>
+                  <strong>{modules.length}</strong>
+                  <span>modules</span>
+                </li>
+                <li>
+                  <strong>{lessonCount}</strong>
+                  <span>lessons</span>
+                </li>
+                <li>
+                  <strong>{projectItems.length}</strong>
+                  <span>projects</span>
+                </li>
+                <li>
+                  <strong>{interviewItems.length}</strong>
+                  <span>interview sets</span>
+                </li>
               </ul>
             )}
           </div>
@@ -225,39 +325,66 @@ export default function AnalyticsFoundationsPage({ course }) {
         </div>
       </section>
 
-      <section className="af-outcomes" aria-labelledby="outcomes-heading">
+      <section className="af-strip" aria-label="Course snapshot">
         <div className="container">
-          <div className="af-outcomes-panel">
-            <header>
-              <span className="af-kicker">What you leave with</span>
-              <h2 id="outcomes-heading">Analyst habits before you write a line of SQL</h2>
-            </header>
-            <ul className="af-outcome-list">
-              {outcomes.map((text) => (
-                <li key={text}>
-                  <span className="af-outcome-mark" aria-hidden="true"><Icon name="check" /></span>
-                  <p>{text}</p>
-                </li>
-              ))}
-            </ul>
-          </div>
+          <ul className="af-strip-grid">
+            <li>
+              <b>{modules.length}</b>
+              <span>modules in order</span>
+            </li>
+            <li>
+              <b>{lessonCount}</b>
+              <span>lessons planned</span>
+            </li>
+            <li>
+              <b>{projectItems.length}</b>
+              <span>portfolio projects</span>
+            </li>
+            <li>
+              <b>{questionCount || "—"}</b>
+              <span>interview questions</span>
+            </li>
+          </ul>
         </div>
       </section>
 
-      <section className="af-sec" aria-labelledby="how-heading">
-        <div className="container af-how-grid">
-          <div className="af-sec-head">
-            <span className="af-kicker">Method</span>
+      {outcomes.length ? (
+        <section className="af-sec af-outcomes" aria-labelledby="outcomes-heading">
+          <div className="container">
+            <header className="af-sec-head">
+              <span className="af-kicker">What you leave with</span>
+              <h2 id="outcomes-heading">Analyst habits before you write a line of SQL</h2>
+            </header>
+            <ol className="af-outcome-list">
+              {outcomes.map((text, index) => (
+                <li key={text}>
+                  <span className="af-outcome-num" aria-hidden="true">
+                    {String(index + 1).padStart(2, "0")}
+                  </span>
+                  <p>{text}</p>
+                </li>
+              ))}
+            </ol>
+          </div>
+        </section>
+      ) : null}
+
+      <section className="af-sec af-method lp-geo lp-geo-arcs" aria-labelledby="how-heading">
+        <div className="container">
+          <header className="af-sec-head">
+            <span className="af-kicker">How you learn</span>
             <h2 id="how-heading">Short read. Long practice. Your own workbook.</h2>
             <p>Every lesson keeps the same rhythm so you build judgement, not slideshow memory.</p>
-          </div>
+          </header>
           <ol className="af-how">
             {how.map(([icon, title, text], index) => (
-              <li key={title}>
-                <span className="af-how-step">{String(index + 1).padStart(2, "0")}</span>
-                <span className="af-how-icon" aria-hidden="true"><Icon name={icon} /></span>
-                <div>
-                  <h3>{title}</h3>
+              <li key={title} style={{ "--af-how-i": index }}>
+                <span className="af-how-mark" aria-hidden="true">
+                  <Icon name={icon} />
+                </span>
+                <div className="af-how-copy">
+                  <span className="af-how-meta">{String(index + 1).padStart(2, "0")}</span>
+                  <b>{title}</b>
                   <p>{text}</p>
                 </div>
               </li>
@@ -266,16 +393,15 @@ export default function AnalyticsFoundationsPage({ course }) {
         </div>
       </section>
 
-      <section className="af-sec af-soft" id="curriculum" aria-labelledby="curriculum-heading">
+      <section className="af-sec af-curriculum" id="curriculum" aria-labelledby="curriculum-heading">
         <div className="container">
-          <div className="af-sec-head af-sec-head-row">
+          <header className="af-sec-head af-sec-head-row">
             <div>
               <span className="af-kicker">Curriculum</span>
               <h2 id="curriculum-heading">{modules.length} modules in one beginner path</h2>
               <p>{levels[0]?.objective}</p>
             </div>
-            <p className="af-badge">Beginner · Free · 80% hands-on</p>
-          </div>
+          </header>
 
           {setup ? (
             setupLive ? (
@@ -294,8 +420,15 @@ export default function AnalyticsFoundationsPage({ course }) {
             )
           ) : null}
 
-          <div className="af-path">
-            <p className="af-path-label"><span>Learning modules</span> {learningModules.length} modules · then projects & interviews</p>
+          <div className="af-mod-table" role="table" aria-label="Course modules">
+            <div className="af-mod-table-head" role="row">
+              <span role="columnheader">#</span>
+              <span role="columnheader">Module</span>
+              <span role="columnheader">Progress</span>
+              <span role="columnheader">
+                <span className="sr-only">Expand</span>
+              </span>
+            </div>
             <ol className="af-mods">
               {levels[0]?.modules.map((module) => (
                 <ModuleRow
@@ -313,74 +446,99 @@ export default function AnalyticsFoundationsPage({ course }) {
       </section>
 
       {projectItems.length ? (
-        <section className="af-sec" aria-labelledby="build-heading">
+        <section className="af-sec af-projects lp-geo lp-geo-arcs" aria-labelledby="build-heading">
           <div className="container">
-            <div className="af-sec-head af-sec-head-row">
+            <header className="af-sec-head af-sec-head-row">
               <div>
-                <span className="af-kicker">Deliverables</span>
+                <span className="af-kicker">What you will build</span>
                 <h2 id="build-heading">{projectItems.length} projects you can put in a portfolio</h2>
                 <p>{course.runtimeCopy?.projectsNote}</p>
               </div>
-              <ul className="af-legend" aria-label="Difficulty">
-                {["Starter", "Intermediate", "Advanced"].map((name, index) => (
-                  <li key={name}><span data-level={index + 1} aria-hidden="true"><i /><i /><i /></span>{name}</li>
-                ))}
-              </ul>
-            </div>
-            <ol className="af-proj">
-              {projectItems.map((page, index) => {
-                const inner = (
-                  <>
-                    <div className="af-proj-art">
-                      <ProjectArt id={page.id} />
-                      <b>{String(index + 1).padStart(2, "0")}</b>
-                    </div>
-                    <div className="af-proj-body">
-                      <span className="af-diff" data-level={page.difficulty || 2} aria-label={["Starter", "Intermediate", "Advanced"][(page.difficulty || 2) - 1]}>
-                        <i /><i /><i />
+            </header>
+
+            <div className="af-proj-table" role="table" aria-label="Course projects">
+              <div className="af-proj-table-head" role="row">
+                <span role="columnheader">#</span>
+                <span role="columnheader">Project</span>
+                <span role="columnheader">Level</span>
+                <span role="columnheader">Time</span>
+                <span role="columnheader">Open</span>
+              </div>
+              <ol className="af-proj">
+                {projectItems.map((page, index) => {
+                  const level = DIFFICULTY[(page.difficulty || 2) - 1];
+                  const inner = (
+                    <>
+                      <span className="af-proj-no">{String(index + 1).padStart(2, "0")}</span>
+                      <span className="af-proj-title">
+                        <b>{projectName(page.title)}</b>
+                        {page.tags?.length ? <small>{page.tags.join(" · ")}</small> : <small>&nbsp;</small>}
                       </span>
-                      <strong>{projectName(page.title)}</strong>
-                      {page.tags?.length ? (
-                        <ul className="af-tags">{page.tags.map((tag) => <li key={tag}>{tag}</li>)}</ul>
-                      ) : null}
-                      <div className="af-proj-foot">
-                        <span>{page.minutes ? `${page.minutes} min` : "Project"}</span>
-                        <span>{page.published ? "Open" : "Coming soon"}</span>
-                      </div>
-                    </div>
-                  </>
-                );
-                return (
-                  <li key={page.id} className={page.published ? undefined : "is-soon"}>
-                    {page.published ? <Link to={lessonPath(page)}>{inner}</Link> : <div>{inner}</div>}
-                  </li>
-                );
-              })}
-            </ol>
+                      <span className="af-proj-level">{level}</span>
+                      <span className="af-proj-time">{page.minutes ? `${page.minutes} min` : "—"}</span>
+                      <span className="af-proj-status">
+                        {page.published ? (
+                          <>
+                            Open <Icon name="arrow" />
+                          </>
+                        ) : (
+                          "Soon"
+                        )}
+                      </span>
+                    </>
+                  );
+                  return (
+                    <li key={page.id} className={page.published ? undefined : "is-soon"} role="row">
+                      {page.published ? (
+                        <Link className="af-proj-row" to={lessonPath(page)}>
+                          {inner}
+                        </Link>
+                      ) : (
+                        <div className="af-proj-row">{inner}</div>
+                      )}
+                    </li>
+                  );
+                })}
+              </ol>
+            </div>
           </div>
         </section>
       ) : null}
 
       {interviewItems.length ? (
-        <section className="af-sec af-soft" aria-labelledby="interview-heading">
-          <div className="container af-iv">
-            <div className="af-iv-intro">
-              <span className="af-kicker">Interview prep</span>
-              <h2 id="interview-heading">Questions grouped by module</h2>
-              <p>Open answers, written for analyst interviews — metrics, Excel judgement, and reading numbers honestly.</p>
-              <ul className="af-iv-stats">
-                <li><b>{questionCount}</b><span>questions</span></li>
-                <li><b>{interviewItems.length}</b><span>sets</span></li>
-                <li><b>1</b><span>beginner path</span></li>
-              </ul>
+        <section className="af-sec af-interview" aria-labelledby="interview-heading">
+          <div className="container">
+            <header className="af-sec-head af-sec-head-row">
+              <div>
+                <span className="af-kicker">Interview prep</span>
+                <h2 id="interview-heading">Questions grouped by module</h2>
+                <p>
+                  Open answers, written for analyst interviews — metrics, Excel judgement, and reading numbers
+                  honestly.
+                </p>
+              </div>
               {interviewLive[0] ? (
                 <Link className="af-btn af-btn-primary" to={lessonPath(interviewLive[0])}>
                   Start interview practice <Icon name="arrow" />
                 </Link>
-              ) : (
-                <p className="af-muted">Interview pages open with the course.</p>
-              )}
-            </div>
+              ) : null}
+            </header>
+
+            <ul className="af-iv-stats" aria-label="Interview prep at a glance">
+              <li>
+                <b>{questionCount}</b>
+                <span>questions</span>
+              </li>
+              <li>
+                <b>{interviewItems.length}</b>
+                <span>sets</span>
+              </li>
+              <li>
+                <b>1</b>
+                <span>beginner path</span>
+              </li>
+            </ul>
+
             <ol className="af-iv-list">
               {interviewItems.map((page, index) => {
                 const row = (
@@ -402,7 +560,7 @@ export default function AnalyticsFoundationsPage({ course }) {
         </section>
       ) : null}
 
-      <section className="af-sec" aria-labelledby="faq-heading">
+      <section className="af-sec af-faq-sec lp-geo lp-geo-arcs" aria-labelledby="faq-heading">
         <div className="container af-faq">
           <div className="af-faq-cta">
             <span className="af-kicker">Before you start</span>
@@ -415,7 +573,10 @@ export default function AnalyticsFoundationsPage({ course }) {
           <div className="af-faq-list">
             {faq.map((item) => (
               <details key={item.q}>
-                <summary>{item.q}<Icon name="chevron" /></summary>
+                <summary>
+                  {item.q}
+                  <Icon name="chevron" />
+                </summary>
                 <p>{item.a}</p>
               </details>
             ))}

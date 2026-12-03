@@ -27,7 +27,7 @@ export default makePythonPage({
       title: "The program that runs your program",
       blocks: [
         { type: "p", lead: true, text: "Your Python code is only text until something carries it out. That something is the interpreter. When you type python in a terminal, you start the interpreter, and what it does next depends on whether you gave it a file." },
-        { type: "p", text: "This lesson assumes you can open a terminal and start Python, as in [the setup page](/python/set-up-python-on-your-computer). If you installed with uv, put uv run in front of python in every command below." },
+        { type: "p", text: "This lesson assumes you can open a terminal and start Python, as in [the setup page](/analyst/python/set-up-python-on-your-computer). If you installed with uv, put uv run in front of python in every command below." },
       ],
     },
     {

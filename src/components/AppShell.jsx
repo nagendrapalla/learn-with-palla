@@ -81,7 +81,7 @@ export function AppShell({ lesson: lessonMatch, children }) {
         <div className="sidebar-foot">
           <div className="sidebar-meta">
             <nav className="sidebar-legal" aria-label="Sidebar links">
-              <Link to="/analyst">Analyst</Link>
+              <Link to="/analyst/courses">Analyst</Link>
               <Link to="/privacy">Privacy</Link>
               <CookieSettingsLink className="link-button" />
             </nav>

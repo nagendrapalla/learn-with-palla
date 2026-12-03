@@ -178,6 +178,7 @@ function flatCourseTarget(pathname) {
 
 export function legacyTarget(pathname) {
   if (/^\/learning-path\/?$/.test(pathname)) return DEFAULT_COURSE.path;
+  if (/^\/analyst\/?$/.test(pathname)) return ANALYST_COURSES_PATH;
   const day = legacyDay(pathname);
   if (day !== null) return ANALYST_COURSES_PATH; // the old 60-day course is hidden
   return flatCourseTarget(pathname);
