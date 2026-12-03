@@ -2,7 +2,7 @@ import { Link } from "react-router-dom";
 import { useEffect, useState } from "react";
 import { useLocation } from "react-router-dom";
 import { Icon } from "../components/Icons.jsx";
-import { ANALYST_COURSES_PATH } from "../lib/roles.js";
+import { ANALYST_COURSES_PATH, COURSES_PATH } from "../lib/roles.js";
 import { aboutSeo } from "../lib/seo.js";
 import { useSeo } from "../lib/useSeo.js";
 
@@ -22,77 +22,87 @@ function CopyUpi() {
     setTimeout(() => setState("idle"), 2000);
   };
   return (
-    <button type="button" className="btn btn-outline" onClick={copy} aria-live="polite">
+    <button type="button" className="ab-btn ab-btn-ghost-ink" onClick={copy} aria-live="polite">
       {state === "copied" ? "Copied" : state === "failed" ? "Select and copy it" : "Copy UPI ID"}
     </button>
   );
 }
 
-const chapters = [
+const REASONS = [
   {
-    kicker: "Chapter one",
-    title: "Learning was scattered.",
-    text: "Becoming job-ready in software meant stitching together tutorials that never quite connected. One taught a tool. Another showed a tip. Few explained how the pieces fit into real work, and many showed examples that were never run.",
+    title: "Tutorials rarely connect",
+    text: "Becoming job-ready meant stitching tips that never formed a path. One video taught a tool. Another showed a trick. Few explained how the pieces fit into real work.",
   },
   {
-    kicker: "Chapter two",
-    title: "So this portal was built quietly.",
-    text: "Learn With Palla is an anonymous project for software learners of many kinds. It starts with the data analyst path — short lessons, hands-on practice, courses you can run yourself. Later it grows to software engineers, data engineers and architects. No face on the homepage. Just the craft.",
+    title: "Examples should actually run",
+    text: "Too many lessons look polished until you try them. Here every example is written to be practised on your own computer — spreadsheets, SQL, or Python you can keep.",
   },
   {
-    kicker: "Chapter three",
-    title: "And it stays free, on purpose.",
-    text: "Nothing is locked. Nothing is sold. There are no plans, no upsells, and no fee for any learner, ever. The courses are a gift back to society — for students, career switchers, and anyone who wants the skill without a paywall.",
+    title: "Skill without a paywall",
+    text: "Learn With Palla stays free on purpose. No plans, no unlocks, no premium track. The courses are a gift back to students, career switchers, and anyone who wants the craft.",
   },
 ];
 
-// Free paths leave an open book and reach learners across software roles.
-const GIFTS = [
-  { label: "Data Analyst", style: { "--x": "4%", "--d": "0s" } },
-  { label: "Software Engineer", style: { "--x": "28%", "--d": "1s" } },
-  { label: "Data Engineer", style: { "--x": "54%", "--d": "2s" } },
-  { label: "Architect", style: { "--x": "74%", "--d": "3s" } },
+const PROMISES = [
+  {
+    icon: "infinity",
+    title: "Free for life",
+    text: "No fees, no unlocks, no “premium track” waiting behind a button.",
+  },
+  {
+    icon: "target",
+    title: "Practice first",
+    text: "Short reads, then most of the time on real data with your own tools.",
+  },
+  {
+    icon: "user",
+    title: "Anonymous by design",
+    text: "The work is the face of the site — not a personal brand campaign.",
+  },
 ];
 
-const LEARNERS = [
-  { role: "Analyst", note: "Open now" },
-  { role: "Engineer", note: "Coming next" },
-  { role: "Architect", note: "On the map" },
+const OPEN_NOW = [
+  { label: "Analytics Foundations", detail: "Metrics, Excel, clear insights" },
+  { label: "SQL for Data Analysts", detail: "PostgreSQL, MySQL, Oracle" },
+  { label: "Python for AI", detail: "Analyst Python on your machine" },
 ];
 
 function AboutArt() {
   return (
-    <div className="about-gift" aria-hidden="true">
-      <div className="about-gift-source">
-        <span className="about-gift-price">₹0</span>
-        <div className="about-gift-book">
-          <span className="about-gift-page is-left" />
-          <span className="about-gift-page is-right" />
-          <span className="about-gift-spine" />
+    <div className="ab-art" aria-hidden="true">
+      <div className="ab-panel">
+        <div className="ab-panel-bar">
+          <span className="ab-panel-dots" />
+          <span>learn-with-palla</span>
         </div>
-        <p>Free paths for software learners</p>
+        <p className="ab-panel-kicker">The deal</p>
+        <p className="ab-panel-price">
+          <b>₹0</b>
+          <span>forever</span>
+        </p>
+        <ul className="ab-panel-list">
+          <li>
+            <Icon name="check" /> Short lessons
+          </li>
+          <li>
+            <Icon name="check" /> Hands-on practice
+          </li>
+          <li>
+            <Icon name="check" /> No paywall
+          </li>
+        </ul>
+        <p className="ab-panel-note">Open now for data analysts. More roles next.</p>
       </div>
-
-      <div className="about-gift-stream">
-        {GIFTS.map((item) => (
-          <span className="about-gift-card" style={item.style} key={item.label}>
-            <b>FREE</b>
-            {item.label}
-          </span>
-        ))}
-      </div>
-
-      <div className="about-gift-learners">
-        {LEARNERS.map((learner) => (
-          <div className="about-gift-learner" key={learner.role}>
-            <span className="about-gift-avatar">
-              <Icon name="user" />
-            </span>
-            <strong className="about-gift-role">{learner.role}</strong>
-            <span className="about-gift-catch">{learner.note}</span>
-          </div>
-        ))}
-      </div>
+      <aside className="ab-float ab-float-a">
+        <span>Open</span>
+        <b>3</b>
+        <small>live courses</small>
+      </aside>
+      <aside className="ab-float ab-float-b">
+        <span>Path</span>
+        <b>1</b>
+        <small>analyst route</small>
+      </aside>
     </div>
   );
 }
@@ -105,20 +115,27 @@ export default function About() {
   }, [hash]);
 
   return (
-    <main className="about-story">
-      <section className="about-story-hero">
-        <div className="container about-story-hero-grid">
-          <div className="about-story-hero-copy">
-            <p className="about-story-brand">Learn With Palla</p>
-            <h1>A free school that chose to stay free.</h1>
-            <p className="about-story-lead">
-              Free learning for software learners — starting with data analysts, later for engineers and architects. No fees, ever.
+    <main className="ab">
+      <section className="ab-hero">
+        <div className="container ab-hero-grid">
+          <div className="ab-hero-copy">
+            <nav className="ab-crumbs" aria-label="Breadcrumb">
+              <Link to="/">Home</Link>
+              <span aria-hidden="true">/</span>
+              <span aria-current="page">About</span>
+            </nav>
+            <p className="ab-brand">Learn With Palla</p>
+            <h1>
+              A free school that <em>chose</em> to stay free
+            </h1>
+            <p className="ab-lede">
+              Practice-led paths for people who want real skill — starting with data analysts. No fees, ever.
             </p>
-            <div className="hero-actions">
-              <a className="btn btn-primary" href="#support">
+            <div className="ab-actions">
+              <a className="ab-btn ab-btn-primary" href="#support">
                 Help keep it running <Icon name="gift" />
               </a>
-              <Link className="btn btn-outline-light" to={ANALYST_COURSES_PATH}>
+              <Link className="ab-btn ab-btn-ghost" to={ANALYST_COURSES_PATH}>
                 Start as a data analyst
               </Link>
             </div>
@@ -127,81 +144,122 @@ export default function About() {
         </div>
       </section>
 
-      <section className="band about-story-band" aria-labelledby="story-heading">
+      <section className="ab-strip" aria-label="About at a glance">
         <div className="container">
-          <div className="about-story-intro">
-            <span className="kicker">The story</span>
-            <h2 id="story-heading">Why this portal exists</h2>
-          </div>
-          <ol className="about-chapters">
-            {chapters.map((chapter, index) => (
-              <li key={chapter.title} className="about-chapter" style={{ "--chapter-i": index }}>
-                <span className="about-chapter-kicker">{chapter.kicker}</span>
-                <h3>{chapter.title}</h3>
-                <p>{chapter.text}</p>
+          <ul className="ab-strip-grid">
+            <li>
+              <b>Free</b>
+              <span>for every learner</span>
+            </li>
+            <li>
+              <b>80%</b>
+              <span>hands-on practice</span>
+            </li>
+            <li>
+              <b>3</b>
+              <span>analyst courses open</span>
+            </li>
+            <li>
+              <b>0</b>
+              <span>paywalls, forever</span>
+            </li>
+          </ul>
+        </div>
+      </section>
+
+      <section className="ab-sec" aria-labelledby="why-heading">
+        <div className="container">
+          <header className="ab-sec-head">
+            <span className="ab-kicker">Why it exists</span>
+            <h2 id="why-heading">Built for learners who were tired of scattered tips</h2>
+          </header>
+          <ol className="ab-reasons">
+            {REASONS.map((item, index) => (
+              <li key={item.title}>
+                <span className="ab-reason-no" aria-hidden="true">
+                  {String(index + 1).padStart(2, "0")}
+                </span>
+                <div>
+                  <h3>{item.title}</h3>
+                  <p>{item.text}</p>
+                </div>
               </li>
             ))}
           </ol>
         </div>
       </section>
 
-      <section className="band band-soft about-promise" aria-labelledby="promise-heading">
-        <div className="container about-promise-grid">
-          <div>
-            <span className="kicker">The promise</span>
-            <h2 id="promise-heading">What never changes here</h2>
+      <section className="ab-sec ab-soft lp-geo lp-geo-arcs" aria-labelledby="open-heading">
+        <div className="container ab-open-grid">
+          <header className="ab-sec-head">
+            <span className="ab-kicker">Open today</span>
+            <h2 id="open-heading">The data analyst path is live</h2>
             <p>
-              Today the open door is the data analyst path. Tomorrow it widens to software engineers, data
-              engineers and architects — still free, still practice-first, still anonymous.
+              Metrics and Excel first, then SQL and Python — in order, with projects you can show. More roles come
+              later on the same free model.
             </p>
-          </div>
-          <ul className="about-promise-list">
-            <li>
-              <Icon name="infinity" />
-              <div>
-                <h3>Free for life</h3>
-                <p>No fees, no unlocks, no “premium track” waiting behind a button.</p>
-              </div>
-            </li>
-            <li>
-              <Icon name="user" />
-              <div>
-                <h3>Anonymous by design</h3>
-                <p>The work matters more than a name. The portal is the face — not a personal brand.</p>
-              </div>
-            </li>
-            <li>
-              <Icon name="gift" />
-              <div>
-                <h3>A gift to society</h3>
-                <p>If it helps one person get hired or learn with dignity, it has done its job.</p>
-              </div>
-            </li>
+            <div className="ab-actions">
+              <Link className="ab-btn ab-btn-primary" to={ANALYST_COURSES_PATH}>
+                See the analyst route <Icon name="arrow" />
+              </Link>
+              <Link className="ab-btn ab-btn-ghost-ink" to={COURSES_PATH}>
+                All roles
+              </Link>
+            </div>
+          </header>
+          <ul className="ab-open-list">
+            {OPEN_NOW.map((item, index) => (
+              <li key={item.label}>
+                <span>{String(index + 1).padStart(2, "0")}</span>
+                <div>
+                  <b>{item.label}</b>
+                  <small>{item.detail}</small>
+                </div>
+              </li>
+            ))}
           </ul>
         </div>
       </section>
 
-      <section className="band about-support-band" id="support" aria-labelledby="support-heading">
-        <div className="container about-support">
-          <div className="about-support-copy">
-            <span className="kicker">Keep the lights on</span>
+      <section className="ab-sec" aria-labelledby="promise-heading">
+        <div className="container">
+          <header className="ab-sec-head">
+            <span className="ab-kicker">The promise</span>
+            <h2 id="promise-heading">What never changes here</h2>
+          </header>
+          <ul className="ab-promises">
+            {PROMISES.map((item) => (
+              <li key={item.title}>
+                <span className="ab-promise-mark" aria-hidden="true">
+                  <Icon name={item.icon} />
+                </span>
+                <h3>{item.title}</h3>
+                <p>{item.text}</p>
+              </li>
+            ))}
+          </ul>
+        </div>
+      </section>
+
+      <section className="ab-sec ab-support lp-geo lp-geo-arcs" id="support" aria-labelledby="support-heading">
+        <div className="container ab-support-grid">
+          <div className="ab-support-copy">
+            <span className="ab-kicker">Keep the lights on</span>
             <h2 id="support-heading">Optional support. Never required.</h2>
             <p>
-              Hosting, domains and the time it takes to write and check courses still cost something.
-              If a lesson helped you and you want to chip in, any amount through UPI helps keep Learn With
-              Palla free for the next learner.
+              Hosting, domains and the time to write and check courses still cost something. If a lesson helped you
+              and you want to chip in, any amount through UPI helps keep Learn With Palla free for the next learner.
             </p>
             <p>
               Prefer not to send money? That is just as good. Share a course, send feedback, or tell a friend.
-              Generosity has more than one shape.
             </p>
-            <div className="about-upi-meta">
-              <span className="kicker">UPI ID</span>
-              <strong className="about-upi-id">{UPI_ID}</strong>
+            <div className="ab-upi-meta">
+              <span className="ab-kicker">UPI ID</span>
+              <strong className="ab-upi-id">{UPI_ID}</strong>
               <CopyUpi />
             </div>
           </div>
-          <figure className="qr-card about-upi-card">
+          <figure className="ab-qr">
             <img
               src="/brand/upi-qr.svg"
               alt={`UPI QR code for donations to ${UPI_ID}`}
@@ -212,37 +270,35 @@ export default function About() {
               <b>Scan to donate with UPI</b>
               <span>Any UPI app · any amount · optional</span>
             </figcaption>
-            <ol className="about-upi-steps">
+            <ol>
               <li>Open Google Pay, PhonePe, Paytm or any UPI app.</li>
-              <li>Scan this code, or pay to <b>{UPI_ID}</b>.</li>
+              <li>
+                Scan this code, or pay to <b>{UPI_ID}</b>.
+              </li>
               <li>Send whatever feels right. Thank you.</li>
             </ol>
           </figure>
         </div>
       </section>
 
-      <section className="band band-soft" id="contact" aria-labelledby="contact-heading">
-        <div className="container contact about-contact">
-          <div className="contact-copy">
-            <span className="kicker">Still reading?</span>
-            <h2 id="contact-heading">Questions and ideas are welcome.</h2>
+      <section className="ab-sec ab-contact" id="contact" aria-labelledby="contact-heading">
+        <div className="container ab-contact-grid">
+          <div className="ab-contact-copy">
+            <span className="ab-kicker">Contact</span>
+            <h2 id="contact-heading">Questions and ideas are welcome</h2>
             <p>
-              Stuck on a lesson, unsure which course to take, or want a topic added? Message on WhatsApp.
-              Learning questions are always welcome — and nothing you do on this site is shared with that chat.
+              Stuck on a lesson, unsure which course to take, or want a topic added? Message on WhatsApp. Learning
+              questions are always welcome — and nothing you do on this site is shared with that chat.
             </p>
-            <ul className="contact-list">
-              <li>
-                <Icon name="mail" />
-                <span>
-                  WhatsApp: <b>{WHATSAPP_NUMBER}</b>
-                </span>
-              </li>
-            </ul>
-            <a className="btn btn-primary" href={WHATSAPP_LINK} target="_blank" rel="noopener noreferrer">
+            <p className="ab-contact-line">
+              <Icon name="mail" />
+              WhatsApp: <b>{WHATSAPP_NUMBER}</b>
+            </p>
+            <a className="ab-btn ab-btn-primary" href={WHATSAPP_LINK} target="_blank" rel="noopener noreferrer">
               Open WhatsApp <Icon name="external" />
             </a>
           </div>
-          <figure className="qr-card">
+          <figure className="ab-qr">
             <img
               src="/brand/whatsapp-qr.svg"
               alt={`QR code that opens a WhatsApp chat with ${WHATSAPP_NUMBER}`}
