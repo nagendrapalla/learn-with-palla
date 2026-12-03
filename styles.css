@@ -240,6 +240,59 @@ a:focus-visible, button:focus-visible, summary:focus-visible, input:focus-visibl
 .settings-control { display: inline-flex; align-items: center; gap: 12px; flex: none; }
 .settings-theme-label { font-size: 0.9rem; font-weight: 600; color: var(--ink); }
 
+/* ---------- Auth gate (non-landing pages) ---------- */
+.auth-gate {
+  display: grid;
+  place-items: center;
+  min-height: min(100vh, 100dvh);
+  padding: clamp(24px, 5vw, 48px) 20px;
+  background:
+    radial-gradient(ellipse 55% 48% at 100% -8%, color-mix(in srgb, var(--amber) 22%, transparent), transparent 58%),
+    linear-gradient(160deg, #0E2742 0%, var(--navy) 55%, #020B18 100%);
+  color: #FFFFFF;
+}
+.auth-gate-card {
+  width: min(100%, 32rem);
+  display: grid;
+  gap: 14px;
+  justify-items: start;
+}
+.auth-gate-kicker {
+  margin: 0;
+  color: var(--amber-soft);
+  font: 700 0.72rem/1.2 var(--font-mono);
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+}
+.auth-gate-card h1 {
+  margin: 0;
+  font-size: clamp(1.7rem, 3.5vw, 2.35rem);
+  line-height: 1.12;
+  letter-spacing: -0.03em;
+  font-weight: 800;
+}
+.auth-gate-card > p {
+  margin: 0;
+  max-width: 42ch;
+  color: #B7C6D8;
+  font-size: 1.02rem;
+  line-height: 1.55;
+}
+.auth-gate-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 8px;
+}
+.auth-gate-actions .btn-outline {
+  border-color: rgba(255, 255, 255, 0.28);
+  color: #FFFFFF;
+}
+.auth-gate-actions .btn-outline:hover {
+  border-color: #FFFFFF;
+  background: rgba(255, 255, 255, 0.08);
+}
+
 /* ---------- Hero (home) ---------- */
 .hero { position: relative; overflow: hidden; color: #FFFFFF; background: radial-gradient(ellipse at 85% 20%, rgba(35, 85, 140, 0.45), transparent 55%), var(--navy); }
 .hero::before {
