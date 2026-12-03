@@ -74,7 +74,8 @@ export function indexableRoutes() {
 export function legacyRedirects() {
   const redirects = [
     { from: "/learning-path/index.html", to: DEFAULT_COURSE.path },
-    { from: "/analyst", to: ANALYST_COURSES_PATH },
+    // One entry only: prerender expands this to /analyst and /analyst/ in _redirects.
+    // A second /analyst rule makes Cloudflare reject the deploy (duplicate path).
     { from: "/analyst/index.html", to: ANALYST_COURSES_PATH },
   ];
   for (const course of COURSES) {
