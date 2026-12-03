@@ -20,6 +20,26 @@ export function authEnabled() {
   return import.meta.env.VITE_AUTH_ENABLED === "true";
 }
 
+/** Only the portal landing page is public when login is required. */
+export function isPublicPath(pathname) {
+  return pathname === "/";
+}
+
+/** Same-origin relative path for post-login return (mirrors worker/auth.js). */
+export function sanitizeNextPath(value) {
+  if (!value || typeof value !== "string") return "/";
+  let next = value.trim();
+  try {
+    next = decodeURIComponent(next);
+  } catch {
+    return "/";
+  }
+  if (!next.startsWith("/") || next.startsWith("//") || next.startsWith("/\\")) return "/";
+  if (next.startsWith("/api")) return "/";
+  if (next.length > 512) next = next.slice(0, 512);
+  return next || "/";
+}
+
 /** Google OAuth treats localhost and 127.0.0.1 as different hosts; local APP_ORIGIN uses 127.0.0.1. */
 export function ensureLocalAuthOrigin() {
   if (!import.meta.env.DEV || !authEnabled()) return;
@@ -70,8 +90,16 @@ export function isAuthReady() {
   return ready || !authEnabled();
 }
 
-export function signIn() {
-  window.location.assign("/api/auth/google");
+export function signIn(returnTo) {
+  const fallback =
+    typeof window !== "undefined"
+      ? `${window.location.pathname}${window.location.search}${window.location.hash}`
+      : "/";
+  const next = sanitizeNextPath(returnTo ?? fallback);
+  const params = new URLSearchParams();
+  if (next && next !== "/") params.set("next", next);
+  const query = params.toString();
+  window.location.assign(`/api/auth/google${query ? `?${query}` : ""}`);
 }
 
 export async function signOut() {

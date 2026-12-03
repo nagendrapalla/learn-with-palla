@@ -22,6 +22,7 @@ import { COURSE_ENTRIES, legacyTarget, lessonAddress } from "./lib/curriculum.js
 import { ANALYST_COURSES_PATH, ANALYST_PATH } from "./lib/roles.js";
 import { useCourse } from "./lib/useCourse.js";
 import { bootstrapSync } from "./lib/sync.js";
+import { RequireAuth } from "./components/RequireAuth.jsx";
 import { ensureLocalAuthOrigin } from "./lib/auth.js";
 import "../styles.css";
 
@@ -112,16 +113,22 @@ function App() {
   );
 
   // Lesson pages use the sidebar + content window layout.
-  if (isLesson) return <><AppShell lesson={lesson}>{routes}</AppShell><ConsentBanner /></>;
-
-  return (
+  const shell = isLesson ? (
+    <AppShell lesson={lesson}>{routes}</AppShell>
+  ) : (
     <div className="app-shell">
       <a className="skip-link" href="#main-content">Skip to content</a>
       <Header />
       <div id="main-content" className="app-content">{routes}</div>
       <Footer />
-      <ConsentBanner />
     </div>
+  );
+
+  return (
+    <>
+      <RequireAuth>{shell}</RequireAuth>
+      <ConsentBanner />
+    </>
   );
 }
 

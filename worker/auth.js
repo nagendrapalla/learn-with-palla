@@ -4,6 +4,22 @@ const SESSION_COOKIE = "lwp_session";
 const SESSION_DAYS = 30;
 const STATE_COOKIE = "lwp_oauth_state";
 const ORIGIN_COOKIE = "lwp_oauth_origin";
+const NEXT_COOKIE = "lwp_oauth_next";
+
+/** Same-origin relative path only (blocks //evil and /api loops). */
+export function sanitizeNextPath(value) {
+  if (!value || typeof value !== "string") return "/";
+  let next = value.trim();
+  try {
+    next = decodeURIComponent(next);
+  } catch {
+    return "/";
+  }
+  if (!next.startsWith("/") || next.startsWith("//") || next.startsWith("/\\")) return "/";
+  if (next.startsWith("/api")) return "/";
+  if (next.length > 512) next = next.slice(0, 512);
+  return next || "/";
+}
 
 function b64url(bytes) {
   let s = "";
@@ -76,6 +92,7 @@ export async function startGoogleAuth(request, env) {
   // Capture the browser origin now (Vite :5173). Callback Referer is Google, so we cannot
   // recompute this later — store it in a short-lived cookie.
   const origin = publicOrigin(request, env);
+  const next = sanitizeNextPath(new URL(request.url).searchParams.get("next"));
   const redirectUri = `${origin}/api/auth/callback`;
   const params = new URLSearchParams({
     client_id: env.GOOGLE_CLIENT_ID,
@@ -95,6 +112,7 @@ export async function startGoogleAuth(request, env) {
     headers,
     cookie(STATE_COOKIE, state, { maxAge: 600, secure }),
     cookie(ORIGIN_COOKIE, origin, { maxAge: 600, secure }),
+    cookie(NEXT_COOKIE, next, { maxAge: 600, secure }),
   );
   return new Response(null, { status: 302, headers });
 }
@@ -128,13 +146,21 @@ async function fetchGoogleProfile(accessToken) {
   return res.json();
 }
 
-function finishAuthRedirect(origin, query, secure, extraCookies = []) {
-  const target = `${origin}/?${query}`;
-  const headers = new Headers({ Location: target });
+function finishAuthRedirect(origin, query, secure, extraCookies = [], nextPath = "/") {
+  const path = sanitizeNextPath(nextPath);
+  const target = new URL(path, `${origin}/`);
+  for (const part of String(query || "").split("&")) {
+    if (!part) continue;
+    const i = part.indexOf("=");
+    if (i < 0) target.searchParams.set(part, "");
+    else target.searchParams.set(part.slice(0, i), part.slice(i + 1));
+  }
+  const headers = new Headers({ Location: target.toString() });
   appendCookies(
     headers,
     clearCookie(STATE_COOKIE, secure),
     clearCookie(ORIGIN_COOKIE, secure),
+    clearCookie(NEXT_COOKIE, secure),
     ...extraCookies,
   );
   return new Response(null, { status: 302, headers });
@@ -149,23 +175,24 @@ export async function handleGoogleCallback(request, env) {
   const state = url.searchParams.get("state");
   const expected = readCookie(request, STATE_COOKIE);
   const origin = readCookie(request, ORIGIN_COOKIE) || publicOrigin(request, env);
+  const next = sanitizeNextPath(readCookie(request, NEXT_COOKIE) || "/");
   const secure = requestSecure(request);
   const redirectUri = `${origin}/api/auth/callback`;
 
   if (!code || !state || !expected || state !== expected) {
-    return finishAuthRedirect(origin, "auth=error", secure);
+    return finishAuthRedirect(origin, "auth=error", secure, [], next);
   }
 
   const tokens = await exchangeCode(env, code, redirectUri);
   if (!tokens?.access_token) {
-    return finishAuthRedirect(origin, "auth=error", secure);
+    return finishAuthRedirect(origin, "auth=error", secure, [], next);
   }
 
   const profile = await fetchGoogleProfile(tokens.access_token);
   const googleSub = profile?.sub;
   const email = profile?.email;
   if (!googleSub || !email) {
-    return finishAuthRedirect(origin, "auth=error", secure);
+    return finishAuthRedirect(origin, "auth=error", secure, [], next);
   }
 
   const now = new Date().toISOString();
@@ -191,7 +218,7 @@ export async function handleGoogleCallback(request, env) {
 
   return finishAuthRedirect(origin, "auth=ok", secure, [
     cookie(SESSION_COOKIE, sessionId, { maxAge: SESSION_DAYS * 86400, secure }),
-  ]);
+  ], next);
 }
 
 export async function getSessionUser(request, env) {

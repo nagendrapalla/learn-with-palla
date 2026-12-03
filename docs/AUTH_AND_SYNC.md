@@ -84,8 +84,8 @@ Course keys are **slugs** (`python`, `analytics-foundations`, …), not URL path
 
 | Method | Path | Auth | Behaviour |
 | --- | --- | --- | --- |
-| `GET` | `/api/auth/google` | No | Redirect to Google |
-| `GET` | `/api/auth/callback` | No | Exchange code, upsert user, set cookie, redirect `/` |
+| `GET` | `/api/auth/google` | No | Redirect to Google (`?next=/path` optional return path) |
+| `GET` | `/api/auth/callback` | No | Exchange code, upsert user, set cookie, redirect to `next` (default `/`) |
 | `POST` | `/api/auth/logout` | Cookie | Clear session |
 | `GET` | `/api/me` | Cookie | `{ user }` or `401` |
 | `GET` | `/api/progress` | Cookie | `{ progress }` (empty object if none) |
@@ -145,6 +145,8 @@ VITE_SITE_URL=https://learnwithpalla.in
 ```
 
 When `VITE_AUTH_ENABLED` is unset or not `true`, the Sign-in UI stays hidden (site works as today).
+
+When it is `true` (and Worker Google secrets are set), **only the landing page (`/`) is public**. Every other page requires Google sign-in: the React app shows a gate, and the Worker redirects unsigned document requests to `/api/auth/google?next=…`.
 
 ### 5. Local development
 
