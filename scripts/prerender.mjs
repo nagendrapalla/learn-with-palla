@@ -71,9 +71,13 @@ try {
   });
 
   // Old addresses: a real page that redirects, with the new address as its canonical link.
+  // Bare paths (for example /analyst) must land as <path>/index.html — writing a file named
+  // "analyst" fails once nested routes have already created dist/analyst/ as a directory.
   legacyRedirects().forEach(({ from, to }) => {
+    const relative = from.slice(1);
+    const file = /\.html?$/i.test(relative) ? relative : `${relative.replace(/\/$/, "")}/index.html`;
     const canonical = siteUrl ? `\n    <link rel="canonical" href="${siteUrl}${to}" />` : "";
-    write(from.slice(1), `<!doctype html>
+    write(file, `<!doctype html>
 <html lang="en">
   <head>
     <meta charset="utf-8" />
