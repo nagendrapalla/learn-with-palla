@@ -41,8 +41,8 @@
       "shortTitle": "Python for AI",
       "category": "Data Analytics",
       "author": "Nagendra Palla",
-      "description": "Learn the Python a data analyst uses every day: variables, data structures, functions, files, and the libraries for cleaning and analysing data. About 80% hands-on practice on your own computer.",
-      "seoDescription": "Learn Python for data analysis and AI: data structures, functions, files and the habits of an analyst. A free, hands-on course, about 80% practice.",
+      "description": "Learn the Python a data analyst uses every day: variables, data structures, functions, files, the standard library, testing and debugging. About 80% hands-on practice on your own computer.",
+      "seoDescription": "Learn Python for data analysts: data structures, functions, files, the standard library and testing. A free, hands-on course, about 80% practice.",
       "lede": "Only the Python a data analyst needs, learned by writing code on your own computer.",
       "keywords": "python for ai, python for data analysts, learn python, python for data analysis, python course, python tutorial, python for beginners",
       "tags": [
@@ -56,7 +56,8 @@
         "runDetail": "Nothing runs on this site. You use your own Python, as you will at work.",
         "versionQuestion": "Which version of Python is it written for?",
         "versionAnswer": "Python 3.12 or newer, and most lessons also run on 3.11. When a lesson needs a newer version, its code carries a badge such as “Python 3.10+”.",
-        "readyNote": "Ready? Every level is open, and Module 1 takes about an afternoon."
+        "readyNote": "Beginner and Intermediate are open now. Module 1 takes about an afternoon; projects and interview practice sit in their own sections on this page.",
+        "projectsNote": "Each one starts from a realistic data problem and ends with working Python you can show."
       },
       "levelsTail": "from your first script to analyst-ready code",
       "faqExtra": [
@@ -66,7 +67,11 @@
         },
         {
           "q": "Where are the interview questions?",
-          "a": "In the last module. Each module has its own page of questions, grouped by module, and every answer is open so you can read straight down."
+          "a": "In the Interview prep section on this course page, grouped by module, with every answer open so you can read straight down."
+        },
+        {
+          "q": "Does this course teach Pandas or machine learning?",
+          "a": "Not yet. This course is the analyst Python foundation: language, files, the standard library, testing and projects. Pandas and later AI tooling sit later on the Data Analyst path."
         }
       ]
     },
@@ -2306,7 +2311,7 @@
         "versionQuestion": "Which spreadsheet tools does it use?",
         "versionAnswer": "Excel for Microsoft 365 or recent Excel, and Google Sheets where the idea is the same. Each lesson names the tool it was checked against. AI checks use any general assistant and never depend on one product.",
         "projectsNote": "Each project starts from a messy workbook and ends with a measurement plan, report or insight memo you can show.",
-        "readyNote": "The full course is open: metrics, Excel, lean stats, three projects and interview practice — start from the curriculum below."
+        "readyNote": "The full course is open: metrics, Excel and lean stats in the curriculum below, plus three projects and interview practice in their own sections."
       },
       "levelsTail": "from your first KPI tree to a clear insight memo",
       "faqExtra": [
@@ -2316,7 +2321,7 @@
         },
         {
           "q": "Where are the projects and interview questions?",
-          "a": "In their own modules at the end, like Python: three projects that pull the course together, then interview pages grouped by module."
+          "a": "In their own sections on this course page: three projects that pull the course together, then interview pages grouped by module."
         },
         {
           "q": "Do I need SQL or Python first?",
@@ -2352,7 +2357,7 @@
         "versionQuestion": "Which SQL databases does this course cover?",
         "versionAnswer": "PostgreSQL 16+, MySQL 8.0+, and Oracle 19c/23ai. Every lesson shows standard SQL where it is identical, and separate dialect tabs whenever syntax or functions differ.",
         "projectsNote": "Each one starts from realistic business tables and ends with a reporting query and verified output you can show.",
-        "readyNote": "All 16 modules across Beginner, Intermediate, Advanced, and Practice SQL are open—start from setup or pick any module below."
+        "readyNote": "Beginner, Intermediate and Advanced learning modules are open — start from setup or pick any module below. The 15 projects and interview sets live in their own sections on this page."
       },
       "levelsTail": "from your first SELECT to cohort analysis and query tuning",
       "faqExtra": [
@@ -2362,7 +2367,7 @@
         },
         {
           "q": "Where are the interview questions?",
-          "a": "In Module 16 inside the Practice section. Each lesson module has its own page of interview questions with open answers and worked SQL."
+          "a": "In the Interview prep section on this course page. Each learning module has its own page of interview questions with open answers and worked SQL."
         }
       ]
     },
@@ -2753,7 +2758,7 @@
         [
           "check",
           "Build and check",
-          "Each learning module ends with a review. Projects and interview pages live in their own modules at the end."
+          "Each learning module ends with a review. Projects and interview pages live in their own sections on this page."
         ]
       ],
       "faq": [

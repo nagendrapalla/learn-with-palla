@@ -3058,6 +3058,12 @@ a.tile:hover .tile-status:not(.is-done) { color: var(--accent); }
   font-size: 0.9rem;
   line-height: 1.35;
 }
+.role-build-spine li.is-soon {
+  opacity: 0.72;
+}
+.role-build-spine li.is-soon .role-build-spine-copy b {
+  color: color-mix(in srgb, var(--navy) 70%, var(--muted));
+}
 .role-build-spine-num {
   color: color-mix(in srgb, var(--navy) 14%, transparent);
   font: 800 clamp(2.6rem, 5.5vw, 4rem)/0.85 var(--font-display);

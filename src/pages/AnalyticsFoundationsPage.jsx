@@ -195,15 +195,20 @@ function ModuleRow({ course, module, completed, open, projectNumbers }) {
   );
 }
 
+const isLearningModule = (module) =>
+  Boolean(module?.plannedLessons) ||
+  [...(module?.published || []), ...(module?.upcoming || [])].some((page) => page.kind === "lesson");
+
 export default function AnalyticsFoundationsPage({ course }) {
   useSeo(courseSeo(course));
   const progress = useProgress(course.slug);
   const byId = new Map(course.groups.map((group) => [group.id, group]));
   const levels = course.levels.map((level) => ({
     ...level,
-    modules: level.moduleIds.map((id) => byId.get(id)),
+    modules: level.moduleIds.map((id) => byId.get(id)).filter(isLearningModule),
   }));
-  const modules = course.groups.filter((group) => group.id !== "start");
+  // Projects and interviews have their own sections — keep those modules out of the curriculum list.
+  const modules = levels.flatMap((level) => level.modules);
   const setup = byId.get("start")?.items?.[0] || byId.get("start")?.published?.[0] || byId.get("start")?.upcoming?.[0];
   const setupLive = byId.get("start")?.published?.[0];
   const firstModule = modules.find((group) => group.published.length);
@@ -398,8 +403,10 @@ export default function AnalyticsFoundationsPage({ course }) {
           <header className="af-sec-head af-sec-head-row">
             <div>
               <span className="af-kicker">Curriculum</span>
-              <h2 id="curriculum-heading">{modules.length} modules in one beginner path</h2>
-              <p>{levels[0]?.objective}</p>
+              <h2 id="curriculum-heading">{modules.length} learning modules in one beginner path</h2>
+              <p>
+                {levels[0]?.objective} Projects and interview sets live in their own sections below.
+              </p>
             </div>
           </header>
 

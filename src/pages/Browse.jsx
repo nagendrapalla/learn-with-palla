@@ -24,19 +24,20 @@ const lessonSteps = [
 ];
 
 const portfolioProjects = [
-  ["KPI tree and measurement plan", "Analytics Foundations", "Plan", "layers"],
-  ["Sales performance workbook with a dashboard", "Analytics Foundations", "Dashboard", "trend"],
-  ["Cohort and retention analysis", "SQL for Data Analysts", "Analysis", "search"],
-  ["A/B test report", "Analytics Foundations", "Report", "book"],
-  ["Executive dashboard with row-level security", "Power BI and Storytelling", "Dashboard", "trend"],
-  ["A churn prediction model and a retention playbook", "Advanced Analytics", "Model", "target"],
-  ["A safe text-to-SQL assistant", "AI-Powered Analytics", "AI tool", "spark"],
+  ["KPI tree, measurement plan and metric dictionary", "Analytics Foundations", "Plan", "layers", true],
+  ["Sales workbook with pivots and an insight memo", "Analytics Foundations", "Workbook", "trend", true],
+  ["Is this change real? insight memo", "Analytics Foundations", "Report", "book", true],
+  ["ShopNova cohort retention matrix", "SQL for Data Analysts", "Analysis", "search", true],
+  ["Clean a messy sales CSV with the standard library", "Python for AI", "Script", "device", true],
+  ["Executive dashboard with row-level security", "Power BI and Storytelling", "Dashboard", "trend", false],
+  ["A churn prediction model and a retention playbook", "Advanced Analytics", "Model", "target", false],
 ];
 
 const portfolioCapstone = {
   name: "An end-to-end analytics capstone",
   course: "Portfolio and Job Prep",
   text: "A business question, cleaned data, SQL, an analysis, a dashboard, validated AI use and a recommendation. Every earlier project feeds into it.",
+  soon: true,
 };
 
 const ROLE_ICONS = {
@@ -79,12 +80,12 @@ const ROLE_LANDING = {
       {
         icon: "target",
         title: "Ship portfolio work",
-        text: "Finish projects you can show — cleaned datasets, dashboards, forecasts, and written insights.",
+        text: "Finish projects you can show — KPI plans, SQL analyses, Python scripts and insight memos.",
       },
       {
         icon: "spark",
-        title: "Use AI the analyst way",
-        text: "Draft faster with models, then validate every result before it reaches a decision.",
+        title: "Check your work carefully",
+        text: "Reconcile totals, spot weak comparisons, and validate results before they reach a decision.",
       },
       {
         icon: "book",
@@ -105,8 +106,8 @@ const ROLE_LANDING = {
     },
     process: [
       { title: "Start with foundations", text: "Metrics, Excel and clear insights before heavy tooling." },
-      { title: "Build the core stack", text: "SQL, Python and Pandas become your daily toolkit." },
-      { title: "Specialise and apply AI", text: "Domain work, forecasting and AI-assisted analysis." },
+      { title: "Build the core stack", text: "SQL and Python first, then Pandas and BI as those courses open." },
+      { title: "Specialise and apply AI", text: "Domain work, forecasting and AI-assisted analysis — later on the route." },
       { title: "Prove you are ready", text: "Portfolio, interviews and a capstone you can show." },
     ],
   },
@@ -374,8 +375,8 @@ export function RoleCourses() {
             <h1>{role?.title || "Data analyst"}</h1>
             <p className="role-landing-goal">{role?.goal || "Become a data analyst with a portfolio that stands out."}</p>
             <p className="role-landing-lede">
-              Excel, SQL, Python, Power BI, forecasting and AI-assisted analytics — learned about 80% by doing.
-              Follow one ordered route from foundations to a portfolio you can show in interviews.
+              Start with metrics and Excel, then SQL and Python — about 80% hands-on. Power BI, forecasting and
+              AI-assisted analytics follow later on the same ordered route.
             </p>
             <ul className="role-landing-stats" aria-label="Path status">
               <li>
@@ -461,7 +462,10 @@ export function RoleCourses() {
           <header className="role-landing-section-head">
             <span className="kicker">How you learn</span>
             <h2 id="learn-heading">20% reading, 80% doing</h2>
-            <p>Every lesson follows the same one-hour rhythm: a short explanation, then most of the hour on real data.</p>
+            <p>
+              Lessons keep the same practice-heavy rhythm: a short explanation, then most of the time on real data.
+              Exact length varies by course (about 15 minutes on Foundations and SQL; longer blocks on later courses).
+            </p>
           </header>
 
           <div className="role-learn-split" aria-label="One hour lesson mix">
@@ -503,7 +507,7 @@ export function RoleCourses() {
           </ol>
 
           <p className="role-learn-foot">
-            <Icon name="check" /> Every module ends in a project you keep.
+            <Icon name="check" /> Learning modules end in reviews; portfolio projects live in their own course sections.
           </p>
         </div>
       </section>
@@ -548,21 +552,21 @@ export function RoleCourses() {
           <header className="role-build-head">
             <div className="role-build-intro">
               <span className="kicker">What you will build</span>
-              <h2 id="build-heading">Eight projects. One portfolio that speaks for you.</h2>
+              <h2 id="build-heading">Projects from the route you can show</h2>
               <p>
-                Every module ends in a project on realistic data. Seven stand on their own, and the
-                capstone ties them together into work you can show in interviews.
+                Open courses already ship portfolio work on realistic data. Later courses add dashboards, models and a
+                capstone when they open.
               </p>
             </div>
-            <p className="role-build-tally" aria-label="Seven standalone projects plus one capstone equal one portfolio">
+            <p className="role-build-tally" aria-label="Five open projects plus later route work">
               <span>
-                <strong>7</strong>
-                <em>standalone</em>
+                <strong>5</strong>
+                <em>open now</em>
               </span>
               <i aria-hidden="true">+</i>
               <span>
-                <strong>1</strong>
-                <em>capstone</em>
+                <strong>3</strong>
+                <em>on the route</em>
               </span>
               <i aria-hidden="true">=</i>
               <span className="role-build-tally-result">
@@ -573,14 +577,15 @@ export function RoleCourses() {
           </header>
 
           <ol className="role-build-spine">
-            {portfolioProjects.map(([name, course, kind, icon], index) => (
-              <li key={name} style={{ "--build-i": index }}>
+            {portfolioProjects.map(([name, course, kind, icon, open], index) => (
+              <li key={name} className={open ? undefined : "is-soon"} style={{ "--build-i": index }}>
                 <span className="role-build-spine-mark" aria-hidden="true">
                   <Icon name={icon} />
                 </span>
                 <div className="role-build-spine-copy">
                   <span className="role-build-meta">
                     {String(index + 1).padStart(2, "0")} · {kind}
+                    {open ? null : " · Soon"}
                   </span>
                   <b>{name}</b>
                   <small>{course}</small>
@@ -598,7 +603,7 @@ export function RoleCourses() {
               <Icon name="check" />
             </div>
             <div className="role-build-capstone-copy">
-              <span className="role-build-capstone-kicker">Capstone · Project 8</span>
+              <span className="role-build-capstone-kicker">Capstone · Soon</span>
               <h3 id="capstone-heading">{portfolioCapstone.name}</h3>
               <p>{portfolioCapstone.text}</p>
               <small>{portfolioCapstone.course}</small>

@@ -486,7 +486,7 @@ export default function PythonForAiPage({ course }) {
                 <h2 id="build-heading">{projectItems.length} projects you can put in a portfolio</h2>
                 <p>
                   {course.runtimeCopy?.projectsNote ||
-                    "Each one starts from a real problem and ends with working Python you can show."}
+                    "Each one starts from a realistic data problem and ends with working Python you can show."}
                 </p>
               </div>
               {projectsCountable ? (
@@ -577,8 +577,8 @@ export default function PythonForAiPage({ course }) {
                 <span className="af-kicker">Interview prep</span>
                 <h2 id="interview-heading">Questions grouped by module</h2>
                 <p>
-                  Open answers with worked Python — data structures, functions, OOP, concurrency, and the habits
-                  interviewers probe.
+                  Open answers with worked Python — data structures, functions, files, the standard library, testing
+                  and the habits interviewers probe for analyst roles.
                 </p>
               </div>
               {interviewLive[0] ? (
