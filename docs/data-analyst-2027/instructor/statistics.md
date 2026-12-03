@@ -1,5 +1,16 @@
 # Instructor only: statistics solutions (ST-001 to ST-030)
 
+<p align="center">
+  <strong>Instructor solutions — never publish on the learner site.</strong>
+</p>
+
+<p align="center">
+  <img alt="badge" src="https://img.shields.io/badge/audience-instructor-dc2626?style=flat-square" />
+  <img alt="badge" src="https://img.shields.io/badge/solutions-private-64748b?style=flat-square" />
+</p>
+
+---
+
 **Not for learners. Do not publish on the learner site.** Method, tool call and what a correct interpretation sounds like. Numeric answers come from running these on the generated data. Python: `numpy`, `scipy.stats`, `statsmodels`.
 
 **ST-001.** `mean, median, mode`. For right-skewed deal values the median is the typical deal; the mean is pulled up by large deals. Show both and say which to report.

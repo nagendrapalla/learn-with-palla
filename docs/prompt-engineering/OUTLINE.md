@@ -1,5 +1,16 @@
 # Prompt Engineering: course outline
 
+<p align="center">
+  <strong>Curriculum outline for the prompt-engineering course.</strong>
+</p>
+
+<p align="center">
+  <img alt="badge" src="https://img.shields.io/badge/type-outline-0ea5e9?style=flat-square" />
+  <img alt="badge" src="https://img.shields.io/badge/course-prompt-engineering-7c3aed?style=flat-square" />
+</p>
+
+---
+
 Catalogue entry: **T5-03 Prompt Engineering**. Slug: `prompt-engineering`. Status: **In progress**. Level 1 opens
 first, and Levels 2 and 3 open as they are finished. The outline is data in `src/data/courses/prompt-engineering.json`
 (this file is the explanation of it). Format: the standard level-and-module course used by Python and Java
@@ -39,14 +50,14 @@ capstone. Each module has an overview, its lessons, a review and an interview pa
 | Evaluation methods in depth | T5-08 Evaluation Engineering | The testing loop for prompts (Module 15) |
 | Threats and defences for LLM applications | T5-09 | What a prompt author must know (Module 17) |
 
-## Prerequisites
+## 📋 Prerequisites
 
 - Levels 1 and 2: none. A learner needs to be able to use a chat assistant. The Python in Modules 8 and 11 comes
   with a short guide to what it uses.
 - Level 3: basic programming in Python (T1-03 Level 1 is enough).
 - Recommended: T5-01 Generative AI and LLM Fundamentals.
 
-## Teaching rules specific to this course
+## 📏 Teaching rules specific to this course
 
 - **Models change, so lessons name no model as "the best".** A lesson states the idea, shows a prompt and a
   **recorded** answer, and notes which model and version produced it. Anything that depends on a vendor feature
@@ -61,7 +72,7 @@ capstone. Each module has an overview, its lessons, a review and an interview pa
 
 ## The curriculum
 
-## Level 1: Beginner Prompt Engineering
+## 📶 Level 1: Beginner Prompt Engineering
 
 **Objective.** Get useful, checked results from a model on day one, and understand why wording changes the answer.
 
@@ -133,7 +144,7 @@ Three small projects: a prompt library, a meeting-notes prompt and a study helpe
 - Project 2: Meeting notes to action items
 - Project 3: Study helper
 
-## Level 2: Intermediate Prompt Engineering
+## 📶 Level 2: Intermediate Prompt Engineering
 
 **Objective.** Make answers reliable: reasoning, structure, patterns, long inputs, chains, tools and multimodal input.
 
@@ -217,7 +228,7 @@ Four projects: a structured extractor, a cited document Q&A prompt, a three-step
 - Project 3: Three-step prompt chain
 - Project 4: Tool-using assistant prompt
 
-## Level 3: Advanced Prompt Engineering
+## 📶 Level 3: Advanced Prompt Engineering
 
 **Objective.** Engineer prompts as software: versioned, tested, portable across models and safe against hostile input.
 

@@ -1,5 +1,16 @@
 # Statistics problems (ST-001 to ST-030)
 
+<p align="center">
+  <strong>Learner exercise bank for the analyst curriculum.</strong>
+</p>
+
+<p align="center">
+  <img alt="badge" src="https://img.shields.io/badge/audience-learners-0ea5e9?style=flat-square" />
+  <img alt="badge" src="https://img.shields.io/badge/type-exercises-16a34a?style=flat-square" />
+</p>
+
+---
+
 Each is solved in Python or a spreadsheet on a dataset or a small given sample, then interpreted in a sentence a manager could read. Solutions: [../instructor/statistics.md](../instructor/statistics.md).
 Numbers in prompts such as "a test with 95 percent sensitivity" are given in the problem. Computed answers come from the reference solution.
 

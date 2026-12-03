@@ -1,5 +1,16 @@
 # Instructor only: Power BI solutions (PB-001 to PB-030)
 
+<p align="center">
+  <strong>Instructor solutions — never publish on the learner site.</strong>
+</p>
+
+<p align="center">
+  <img alt="badge" src="https://img.shields.io/badge/audience-instructor-dc2626?style=flat-square" />
+  <img alt="badge" src="https://img.shields.io/badge/solutions-private-64748b?style=flat-square" />
+</p>
+
+---
+
 **Not for learners. Do not publish on the learner site.** Reference approaches and DAX. **Verify menu names, features and licence limits against the Power BI version used.** Each is run and its output stored before release. Table names: `Orders`, `OrderItems`, `Products`, `Customers`, `Dates`.
 
 **PB-001.** Get Data > Text/CSV, Excel workbook, PostgreSQL database. Compare each query's row count with its source.

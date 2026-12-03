@@ -1,5 +1,16 @@
 # Datasets
 
+<p align="center">
+  <strong>Part of the 2027 data analyst curriculum plan.</strong>
+</p>
+
+<p align="center">
+  <img alt="badge" src="https://img.shields.io/badge/plan-analyst%202027-16a34a?style=flat-square" />
+  <img alt="badge" src="https://img.shields.io/badge/mix-80%25%20practice-0ea5e9?style=flat-square" />
+</p>
+
+---
+
 Eight business datasets, one for each domain in the brief. Learners work on realistic data, with the problems real data has, and every
 dataset hides a few **planted findings** so that an analysis has something real to discover and a result can be checked.
 
@@ -152,7 +163,7 @@ some rows and the text `NONE` in others; a few negative quantities; orphan `orde
 
 ---
 
-## Expected outcomes for every project
+## 🏁 Expected outcomes for every project
 Each project states, in its brief: the business question, the dataset and tables, the planted findings a good analysis should surface (not shown to learners
 before the review), a list of required checks (for example "totals reconcile to the source"), and the deliverables (a notebook, a query file, a workbook or dashboard,
 a one-page summary for a non-technical reader, and a cleaning log). **Numbers in expected outputs come from running the reference solution on the generated data. None are

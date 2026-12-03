@@ -1,5 +1,16 @@
 # F14. AI Security, Governance and Responsible AI (T5-09)
 
+<p align="center">
+  <strong>Archived reference — not used by the live site.</strong>
+</p>
+
+<p align="center">
+  <img alt="badge" src="https://img.shields.io/badge/status-archived-64748b?style=flat-square" />
+  <img alt="badge" src="https://img.shields.io/badge/site-not%20used-dc2626?style=flat-square" />
+</p>
+
+---
+
 Foundation course 14 of 17. Tier: Standard. Levels: Beginner to Advanced. Size: 19 modules, 87 lessons, 8 projects and a capstone.
 Prerequisites: F03 Levels 1 and 2, F07 (tools). Recommended: F10, F11.
 Program: "Learn AI in 2027" (`../README.md`). Taught once here, for every role. Backend implementation is Track B (B9);
@@ -16,7 +27,7 @@ transparency in design.
 **Not taught here.** General application security (T8-05), the harness that enforces policy (F11), evaluation
 mechanics (F13), legal advice (the course teaches structure, not legal conclusions).
 
-## Level 1: Beginner
+## 📶 Level 1: Beginner
 
 **Objective.** Recognize the main threats to LLM applications and apply basic defences.
 **Completion list.** A learner can:
@@ -62,7 +73,7 @@ mechanics (F13), legal advice (the course teaches structure, not legal conclusio
 - Project 2: An injection test set with results
 - Project 3: A privacy review of one assistant's prompts, memory and logs
 
-## Level 2: Intermediate
+## 📶 Level 2: Intermediate
 
 **Objective.** Build layered defences and cover privacy, fairness and transparency.
 **Completion list.** A learner can:
@@ -128,7 +139,7 @@ mechanics (F13), legal advice (the course teaches structure, not legal conclusio
 - Project 5: A red-team report on a sample assistant
 - Project 6: A fairness assessment for a small decision-support feature
 
-## Level 3: Advanced
+## 📶 Level 3: Advanced
 
 **Objective.** Run AI governance and respond to incidents.
 **Completion list.** A learner can:

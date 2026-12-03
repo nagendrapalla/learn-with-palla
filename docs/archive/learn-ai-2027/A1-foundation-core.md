@@ -1,5 +1,16 @@
 # Common AI Foundation, part 1: subjects F01 to F09
 
+<p align="center">
+  <strong>Archived reference — not used by the live site.</strong>
+</p>
+
+<p align="center">
+  <img alt="badge" src="https://img.shields.io/badge/status-archived-64748b?style=flat-square" />
+  <img alt="badge" src="https://img.shields.io/badge/site-not%20used-dc2626?style=flat-square" />
+</p>
+
+---
+
 Mandatory for all four roles. Every subject below is taught here once and referred to by its ID everywhere
 else. "Realized by" names the catalogue course that will carry it (see MAPPING.md). Tools are listed by kind, so
 that no vendor is required.

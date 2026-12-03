@@ -1,5 +1,16 @@
 # F17. Architecting AI Systems (T6-01)
 
+<p align="center">
+  <strong>Archived reference — not used by the live site.</strong>
+</p>
+
+<p align="center">
+  <img alt="badge" src="https://img.shields.io/badge/status-archived-64748b?style=flat-square" />
+  <img alt="badge" src="https://img.shields.io/badge/site-not%20used-dc2626?style=flat-square" />
+</p>
+
+---
+
 Foundation course 17 of 17, and the last one in the Foundation. Tier: Flagship. Levels: Intermediate and Advanced.
 Size: 17 modules, 97 lessons, 9 projects and a capstone.
 Prerequisites: F01 to F16 (at least F02, F03, F06, F07, F10, F13, F14, F15, F16 in full). Recommended: T3-01
@@ -23,7 +34,7 @@ write-ups with sources, or fictional briefs labelled as exercises.
 
 **Every module also has** an architecture exercise: select an approach, justify it, identify risks, and design end to end.
 
-## Level 1: Intermediate
+## 📶 Level 1: Intermediate
 
 **Objective.** Describe, design and document an AI system's architecture.
 **Completion list.** A learner can:
@@ -78,7 +89,7 @@ write-ups with sources, or fictional briefs labelled as exercises.
 - Project 3: An enterprise knowledge architecture with a permission model
 - Project 4: A context-and-memory architecture with a data-flow diagram
 
-## Level 2: Advanced
+## 📶 Level 2: Advanced
 
 **Objective.** Design agentic, distributed, secure, reliable, operable and governed systems.
 **Completion list.** A learner can:

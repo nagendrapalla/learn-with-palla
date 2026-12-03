@@ -1,5 +1,16 @@
 # Instructor only: AI analytics solutions (AI-001 to AI-025)
 
+<p align="center">
+  <strong>Instructor solutions — never publish on the learner site.</strong>
+</p>
+
+<p align="center">
+  <img alt="badge" src="https://img.shields.io/badge/audience-instructor-dc2626?style=flat-square" />
+  <img alt="badge" src="https://img.shields.io/badge/solutions-private-64748b?style=flat-square" />
+</p>
+
+---
+
 **Not for learners. Do not publish on the learner site.** AI output varies run to run, so a solution here is the **method and the validation**, not a fixed answer. The grading rubric is the acceptance criterion in the exercise. A learner who cannot show the check has not completed the exercise, even if the AI's answer was right.
 
 **Common validation checks** (referred to below): (1) row count against an independent query; (2) sum reconciliation to a known total; (3) uniqueness of keys; (4) nulls and date ranges; (5) a hand calculation for one row; (6) recomputing the claim in a different tool.

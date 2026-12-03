@@ -1,5 +1,16 @@
 # Instructor only: SQL solutions (SQL-001 to SQL-075)
 
+<p align="center">
+  <strong>Instructor solutions — never publish on the learner site.</strong>
+</p>
+
+<p align="center">
+  <img alt="badge" src="https://img.shields.io/badge/audience-instructor-dc2626?style=flat-square" />
+  <img alt="badge" src="https://img.shields.io/badge/solutions-private-64748b?style=flat-square" />
+</p>
+
+---
+
 **Not for learners. Do not publish on the learner site.** PostgreSQL reference approaches. Each is run against the generated database before release and its output stored. Abbreviations: `oi` = `order_items`, `p` = `products`. Where an exercise says "state the rule", the rule is part of the answer.
 
 **SQL-001.** `SELECT customer_id,name,city,signup_date FROM customers WHERE state=$1 ORDER BY signup_date;`

@@ -1,5 +1,16 @@
 # Common AI Foundation, part 2: subjects F10 to F17
 
+<p align="center">
+  <strong>Archived reference — not used by the live site.</strong>
+</p>
+
+<p align="center">
+  <img alt="badge" src="https://img.shields.io/badge/status-archived-64748b?style=flat-square" />
+  <img alt="badge" src="https://img.shields.io/badge/site-not%20used-dc2626?style=flat-square" />
+</p>
+
+---
+
 Continues [A1-foundation-core.md](A1-foundation-core.md). Same rules: taught once, referred to by ID, tools by kind.
 
 ---

@@ -1,12 +1,23 @@
 # Complete Core Java: curriculum outline
 
+<p align="center">
+  <strong>Curriculum outline for the java course.</strong>
+</p>
+
+<p align="center">
+  <img alt="badge" src="https://img.shields.io/badge/type-outline-0ea5e9?style=flat-square" />
+  <img alt="badge" src="https://img.shields.io/badge/course-java-7c3aed?style=flat-square" />
+</p>
+
+---
+
 The author's outline (32 modules, 3 levels, pure Core Java). It is the source for the course roadmap
 (`src/data/courses/java.json`) and for every module brief. Topics are grouped into lessons of 3 to 5
 topics when a module is written. Design patterns, SOLID principles, Maven, Gradle, Spring, Spring Boot,
 Spring Security, Hibernate, JPA, microservices and enterprise application architecture are excluded and
 belong to separate courses. Core JDBC is included.
 
-## Level 1: Beginner Java
+## 📶 Level 1: Beginner Java
 Objective: build strong Core Java fundamentals, stack-and-heap intuition and object-oriented programming skills so learners can write, compile and run standalone Java programs independently.
 
 ### Module 1: Introduction to Java and JVM Architecture
@@ -41,7 +52,7 @@ Projects: Safe CLI calculator; Number guessing and scoring game; Student record 
 
 Beginner completion criteria: install JDK 21 LTS and compile/run programs via javac/java and jshell; use primitive types, operators, loops and arrays safely; design classes, constructors, encapsulation, inheritance, polymorphism and interfaces; work with immutable Strings, wrappers, BigDecimal and enums; handle checked and unchecked exceptions with try-with-resources; build standalone console applications without external libraries.
 
-## Level 2: Intermediate Java
+## 📶 Level 2: Intermediate Java
 Objective: develop professional Core Java engineering skills using Generics, Collections, Lambdas, Streams, java.time, NIO.2, Regex, Reflection, Networking, JDBC and plain-Java testing.
 
 ### Module 11: Generics and Type Safety
@@ -79,7 +90,7 @@ Projects: Multi-client socket chat server and client; Async HTTP client and resp
 
 Intermediate completion criteria: write type-safe generic APIs with wildcards and PECS; pick optimal Collection and Map implementations with sound equals/hashCode and Comparator contracts; build lazy Stream, Collector and Optional pipelines; handle dates/times with java.time and files with NIO.2; use regex, annotations, reflection, HttpClient and parameterized transactional JDBC safely; debug, log and test Core Java applications without external frameworks.
 
-## Level 3: Advanced Java
+## 📶 Level 3: Advanced Java
 Objective: master collection internals, multithreading, the Java Memory Model, Virtual Threads, JVM architecture, bytecode, garbage collection, diagnostics, JPMS and Java version evolution from Java 8 onwards.
 
 ### Module 22: Collections Framework Internals

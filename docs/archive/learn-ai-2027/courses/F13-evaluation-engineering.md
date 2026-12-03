@@ -1,5 +1,16 @@
 # F13. Evaluation Engineering (T5-08)
 
+<p align="center">
+  <strong>Archived reference — not used by the live site.</strong>
+</p>
+
+<p align="center">
+  <img alt="badge" src="https://img.shields.io/badge/status-archived-64748b?style=flat-square" />
+  <img alt="badge" src="https://img.shields.io/badge/site-not%20used-dc2626?style=flat-square" />
+</p>
+
+---
+
 Foundation course 13 of 17. Tier: Standard. Levels: Beginner to Advanced. Size: 17 modules, 72 lessons, 8 projects and a capstone.
 Prerequisites: F03 Levels 1 and 2, basic Python. Recommended: F06, F10. Observability in production is F15.
 Program: "Learn AI in 2027" (`../README.md`). Taught once here, for every role. Statistical depth for model
@@ -11,7 +22,7 @@ evaluate components and whole systems, and run evaluation in CI and after releas
 **Not taught here.** Production monitoring and tracing (F15), security testing in depth (F14), model-development
 experiments (E8).
 
-## Level 1: Beginner
+## 📶 Level 1: Beginner
 
 **Objective.** Evaluate a prompt or small application with a real test set.
 **Completion list.** A learner can:
@@ -49,7 +60,7 @@ experiments (E8).
 - Project 2: Three graders on the same outputs, compared on agreement
 - Project 3: An evaluation report with results and next steps
 
-## Level 2: Intermediate
+## 📶 Level 2: Intermediate
 
 **Objective.** Evaluate systems with models as judges, and run evaluation continuously.
 **Completion list.** A learner can:
@@ -103,7 +114,7 @@ experiments (E8).
 - Project 5: An evaluation suite for a RAG assistant with a CI gate
 - Project 6: An agent evaluation with trajectory grading
 
-## Level 3: Advanced
+## 📶 Level 3: Advanced
 
 **Objective.** Run evaluation as a discipline: data, people, safety and claims.
 **Completion list.** A learner can:

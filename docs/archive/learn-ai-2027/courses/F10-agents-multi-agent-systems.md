@@ -1,5 +1,16 @@
 # F10. Agentic AI and Multi-Agent Systems (T5-06)
 
+<p align="center">
+  <strong>Archived reference — not used by the live site.</strong>
+</p>
+
+<p align="center">
+  <img alt="badge" src="https://img.shields.io/badge/status-archived-64748b?style=flat-square" />
+  <img alt="badge" src="https://img.shields.io/badge/site-not%20used-dc2626?style=flat-square" />
+</p>
+
+---
+
 Foundation course 10 of 17. Tier: Flagship-lite. Levels: Intermediate and Advanced. Size: 17 modules, 74 lessons, 5 projects and a capstone.
 Prerequisites: F03, F04, F07 (tools), F08, basic Python. Recommended: F05, F06.
 Program: "Learn AI in 2027" (`../README.md`). Taught once here, for every role. T6-04 Multi-Agent Systems remains
@@ -15,7 +26,7 @@ and treats any framework or protocol as one implementation (see `../README.md`, 
 **Not taught here.** The runtime that executes agents safely (F11), fixed multi-step workflows (F12), tool design
 and protocols (F07), evaluation methods in depth (F13).
 
-## Level 1: Intermediate
+## 📶 Level 1: Intermediate
 
 **Objective.** Build and evaluate a single agent.
 **Completion list.** A learner can:
@@ -83,7 +94,7 @@ and protocols (F07), evaluation methods in depth (F13).
 - Project 2: The same task as a fixed workflow, compared on success and cost
 - Project 3: An agent trajectory review: find the first wrong step in five failed runs
 
-## Level 2: Advanced
+## 📶 Level 2: Advanced
 
 **Objective.** Design multi-agent systems and agents for real products.
 **Completion list.** A learner can:

@@ -1,5 +1,16 @@
 # Learn AI in 2027: a multi-role learning program
 
+<p align="center">
+  <strong>Archived reference — not used by the live site.</strong>
+</p>
+
+<p align="center">
+  <img alt="badge" src="https://img.shields.io/badge/status-archived-64748b?style=flat-square" />
+  <img alt="badge" src="https://img.shields.io/badge/site-not%20used-dc2626?style=flat-square" />
+</p>
+
+---
+
 Status: **proposal for the author's review.** Nothing here is built or published. It is a curriculum only: no
 site code, components or schemas. When accepted, it is realized as catalogue courses (see "How the program uses
 the catalogue" below), and `docs/curriculum/` is updated in the same change.
@@ -20,7 +31,7 @@ subject it builds on and teaches only the extra depth, tools and projects that r
 | [E-data-scientist.md](E-data-scientist.md) | AI for Data Scientists |
 | [MAPPING.md](MAPPING.md) | Common topic versus role-specific depth, and the capstone projects |
 
-## 1. Program overview and learning outcomes
+## 🧭 1. Program overview and learning outcomes
 
 **Who it is for.** Software engineers, analysts, data engineers and data scientists who want to build with AI
 systems professionally, from a first prompt to a production system, without depending on one vendor or framework.
@@ -40,7 +51,7 @@ a backend engineer ships a production AI service; an analyst delivers validated 
 engineer runs the data platform behind AI applications; a data scientist trains, adapts, evaluates and deploys
 models. Each track ends in a capstone (see MAPPING.md).
 
-## 2. The rules that keep it from repeating itself
+## 📏 2. The rules that keep it from repeating itself
 
 1. **Teach once.** A concept belongs to exactly one place. Common concepts live in the Foundation. A role track
    that needs one writes "Builds on F07 RAG and Knowledge Engineering" and does not re-teach it.
@@ -56,7 +67,7 @@ models. Each track ends in a capstone (see MAPPING.md).
    about real systems, standards and events, and cases are real (with a source) or clearly labelled as fictional
    exercises.
 
-## 3. What every module specifies
+## 📦 3. What every module specifies
 
 Learning objectives, lesson breakdown, essential concepts and technical depth, practical exercises, real-world
 scenarios, recommended tools (by kind), hands-on projects, interview preparation, and assessment and completion
@@ -81,7 +92,7 @@ says what to confirm in the primary source. They will go stale, which is why the
 | Provider features (structured-output modes, prompt caching, batch pricing, tool calling, reasoning controls) | Differ by provider and change often | Vendor-specific. Teach the pattern, then a short "provider features" lesson per area with a checked-against note | The provider's own documentation, at authoring time |
 | Model names, prices, benchmarks, context sizes | Change constantly | Never written into a lesson. Teach the method (measure on your own task), with labelled example numbers | Not applicable |
 
-## 5. How the program uses the catalogue
+## 🗺️ 5. How the program uses the catalogue
 
 The program is a **layer on top of the catalogue**: an ordered set of courses plus four role tracks. To keep
 "teach once" simple, **each Foundation subject is exactly one catalogue course** (a one-to-one map, listed in

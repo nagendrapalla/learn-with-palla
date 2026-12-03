@@ -1,5 +1,16 @@
 # F01. Generative AI and LLM Fundamentals (T5-01)
 
+<p align="center">
+  <strong>Archived reference — not used by the live site.</strong>
+</p>
+
+<p align="center">
+  <img alt="badge" src="https://img.shields.io/badge/status-archived-64748b?style=flat-square" />
+  <img alt="badge" src="https://img.shields.io/badge/site-not%20used-dc2626?style=flat-square" />
+</p>
+
+---
+
 Foundation course 1 of 17. Tier: Standard. Levels: Beginner and Intermediate. Size: 10 modules, 46 lessons and 6 projects, the last being the capstone.
 Prerequisites: none. Recommended before: every other Foundation course.
 Program: "Learn AI in 2027" (`../README.md`). Taught once here, for every role.
@@ -12,7 +23,7 @@ model at all.
 (T5-03); building applications (T5-14); risk and governance in depth (T5-09). This course gives the map and the
 judgment, and links to those courses for the detail.
 
-## Level 1: Beginner
+## 📶 Level 1: Beginner
 
 **Objective.** Understand what these systems are and use them with good judgment.
 **Completion list.** A learner can:
@@ -61,7 +72,7 @@ Strengths, limits and habits that keep you safe.
 - Project 2: Read a model card and write what it does and does not promise
 - Project 3: A verification log: check twenty model answers and record what you found
 
-## Level 2: Intermediate
+## 📶 Level 2: Intermediate
 
 **Objective.** Understand the landscape, judge claims about models, and reason about AI in an organization.
 **Completion list.** A learner can:

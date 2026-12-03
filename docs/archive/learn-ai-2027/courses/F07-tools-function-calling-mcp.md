@@ -1,5 +1,16 @@
 # F07. Tool Engineering, Function Calling and MCP (T5-05)
 
+<p align="center">
+  <strong>Archived reference — not used by the live site.</strong>
+</p>
+
+<p align="center">
+  <img alt="badge" src="https://img.shields.io/badge/status-archived-64748b?style=flat-square" />
+  <img alt="badge" src="https://img.shields.io/badge/site-not%20used-dc2626?style=flat-square" />
+</p>
+
+---
+
 Foundation course 7 of 17. Tier: Standard. Levels: Beginner to Advanced. Size: 15 modules, 71 lessons, 5 projects and a capstone.
 Prerequisites: F03 Levels 1 and 2, basic Python (and HTTP/JSON). Recommended: F04.
 Program: "Learn AI in 2027" (`../README.md`). Taught once here, for every role. Backend security implementation: Track B (B9).
@@ -14,7 +25,7 @@ were checked against (see the accuracy register in `../README.md`).
 **Not taught here.** The agent loop (F10), the harness that runs tools (F11), securing tools in a backend (B9),
 threat classes in depth (F14).
 
-## Level 1: Beginner
+## 📶 Level 1: Beginner
 
 **Objective.** Give a model one tool, correctly.
 **Completion list.** A learner can:
@@ -53,7 +64,7 @@ threat classes in depth (F14).
 - Project 2: Rewrite five poor tool descriptions and measure the difference
 - Project 3: A calculator tool with strict validation and clear errors
 
-## Level 2: Intermediate
+## 📶 Level 2: Intermediate
 
 **Objective.** Run many tools safely, and use MCP.
 **Completion list.** A learner can:
@@ -110,7 +121,7 @@ threat classes in depth (F14).
 - Interoperability and its limits
 - A short guide to reading a specification
 
-## Level 3: Advanced
+## 📶 Level 3: Advanced
 
 **Objective.** Evaluate, govern and scale a tool ecosystem.
 **Completion list.** A learner can:

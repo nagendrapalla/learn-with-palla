@@ -1,5 +1,16 @@
 # Publishing roadmap
 
+<p align="center">
+  <strong>Archived reference — not used by the live site.</strong>
+</p>
+
+<p align="center">
+  <img alt="badge" src="https://img.shields.io/badge/status-archived-64748b?style=flat-square" />
+  <img alt="badge" src="https://img.shields.io/badge/site-not%20used-dc2626?style=flat-square" />
+</p>
+
+---
+
 Seven phases give the order in which courses are published. A phase is an order, not a calendar: no dates
 appear here. A course is published when it is ready (see the checklist in
 [COURSE_STANDARDS.md](COURSE_STANDARDS.md)), and a phase is finished when its courses are Published. Courses

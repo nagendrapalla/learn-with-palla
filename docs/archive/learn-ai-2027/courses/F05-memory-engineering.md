@@ -1,5 +1,16 @@
 # F05. Memory Engineering (T5-13)
 
+<p align="center">
+  <strong>Archived reference — not used by the live site.</strong>
+</p>
+
+<p align="center">
+  <img alt="badge" src="https://img.shields.io/badge/status-archived-64748b?style=flat-square" />
+  <img alt="badge" src="https://img.shields.io/badge/site-not%20used-dc2626?style=flat-square" />
+</p>
+
+---
+
 Foundation course 5 of 17. Tier: Standard. Levels: Intermediate and Advanced. Size: 10 modules, 49 lessons, 4 projects and a capstone.
 Prerequisites: F04 (Context Engineering), F06 (RAG) recommended. Basic Python for the code modules.
 Program: "Learn AI in 2027" (`../README.md`). Taught once here, for every role. Backend implementation of
@@ -11,7 +22,7 @@ remembered, how it is kept, when it comes back, and when it is removed, with pri
 **Not taught here.** Context assembly for a single request (F04), the retrieval machinery (F06), the agent loop
 (F10), storage engineering for conversations in a backend service (B6).
 
-## Level 1: Intermediate
+## 📶 Level 1: Intermediate
 
 **Objective.** Understand kinds of memory and design a working memory layer.
 **Completion list.** A learner can:
@@ -66,7 +77,7 @@ remembered, how it is kept, when it comes back, and when it is removed, with pri
 - Project 2: A memory layer with write, recall and forget, and a test set
 - Project 3: A contradiction-handling rule set with tests
 
-## Level 2: Advanced
+## 📶 Level 2: Advanced
 
 **Objective.** Run memory for many users and agents, safely and affordably.
 **Completion list.** A learner can:

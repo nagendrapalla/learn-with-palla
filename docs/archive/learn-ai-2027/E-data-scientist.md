@@ -1,5 +1,16 @@
 # Track E: AI for Data Scientists
 
+<p align="center">
+  <strong>Archived reference — not used by the live site.</strong>
+</p>
+
+<p align="center">
+  <img alt="badge" src="https://img.shields.io/badge/status-archived-64748b?style=flat-square" />
+  <img alt="badge" src="https://img.shields.io/badge/site-not%20used-dc2626?style=flat-square" />
+</p>
+
+---
+
 Prerequisites: Python (T1-03 Levels 1 and 2), school mathematics, and the Common AI Foundation F01, F02, F03,
 F13, F14 and F16 (the rest is recommended). Foundation F01 and F02 give the map and the intuition. This track
 adds the mathematics, the training and the model-development depth that the Foundation deliberately leaves out.

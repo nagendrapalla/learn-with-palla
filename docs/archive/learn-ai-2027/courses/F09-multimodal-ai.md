@@ -1,5 +1,16 @@
 # F09. Multimodal AI (T5-12)
 
+<p align="center">
+  <strong>Archived reference — not used by the live site.</strong>
+</p>
+
+<p align="center">
+  <img alt="badge" src="https://img.shields.io/badge/status-archived-64748b?style=flat-square" />
+  <img alt="badge" src="https://img.shields.io/badge/site-not%20used-dc2626?style=flat-square" />
+</p>
+
+---
+
 Foundation course 9 of 17. Tier: Standard. Levels: Beginner to Advanced. Size: 14 modules, 61 lessons, 7 projects and a capstone.
 Prerequisites: F01, F02 (tokens and embeddings), F03 Levels 1 and 2. Basic Python for the code modules.
 Program: "Learn AI in 2027" (`../README.md`). Taught once here, for every role. Document processing at scale is
@@ -11,7 +22,7 @@ native multimodal models and pipelines, evaluate multimodal output, and budget i
 **Not taught here.** Text-only prompting (F03), retrieval for text (F06), training generative models (E9), ingestion
 pipelines at scale (D3).
 
-## Level 1: Beginner
+## 📶 Level 1: Beginner
 
 **Objective.** Use vision, document and audio capabilities correctly.
 **Completion list.** A learner can:
@@ -51,7 +62,7 @@ pipelines at scale (D3).
 - Project 2: A voice note summarizer with speaker labels
 - Project 3: A photo question-answering tool with an evaluation set
 
-## Level 2: Intermediate
+## 📶 Level 2: Intermediate
 
 **Objective.** Combine modalities into reliable pipelines and judge them.
 **Completion list.** A learner can:
@@ -98,7 +109,7 @@ pipelines at scale (D3).
 - Project 5: A pipeline-versus-native comparison on one task, with cost and accuracy results
 - Project 6: A multimodal search over images and captions
 
-## Level 3: Advanced
+## 📶 Level 3: Advanced
 
 **Objective.** Deploy multimodal features responsibly.
 **Completion list.** A learner can:

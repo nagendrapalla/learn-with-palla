@@ -1,5 +1,16 @@
 # F16. Model Selection, Cost and Performance Optimization (T5-16)
 
+<p align="center">
+  <strong>Archived reference — not used by the live site.</strong>
+</p>
+
+<p align="center">
+  <img alt="badge" src="https://img.shields.io/badge/status-archived-64748b?style=flat-square" />
+  <img alt="badge" src="https://img.shields.io/badge/site-not%20used-dc2626?style=flat-square" />
+</p>
+
+---
+
 Foundation course 16 of 17. Tier: Standard. Levels: Beginner to Advanced. Size: 19 modules, 81 lessons, 8 projects and a capstone.
 Prerequisites: F02, F03 Levels 1 and 2, basic Python. Recommended: F13.
 Program: "Learn AI in 2027" (`../README.md`). Taught once here, for every role. Moved here from the Prompt
@@ -20,7 +31,7 @@ the right model for each task from measurements, route work across models, and c
 **Not taught here.** Prompt design (F03), context assembly (F04), production cost monitoring (F15), hosting and
 infrastructure (F17.13).
 
-## Level 1: Beginner
+## 📶 Level 1: Beginner
 
 **Objective.** Know where tokens go and what a task costs.
 **Completion list.** A learner can:
@@ -64,7 +75,7 @@ infrastructure (F17.13).
 - Project 2: A trimming study with before-and-after quality scores
 - Project 3: A per-user monthly cost estimate with assumptions stated
 
-## Level 2: Intermediate
+## 📶 Level 2: Intermediate
 
 **Objective.** Choose models by evidence and reduce cost with the main levers.
 **Completion list.** A learner can:
@@ -117,7 +128,7 @@ infrastructure (F17.13).
 - Project 5: A caching and batching plan with measured savings
 - Project 6: A budget manager with tests
 
-## Level 3: Advanced
+## 📶 Level 3: Advanced
 
 **Objective.** Optimize latency and cost at scale and keep choices current.
 **Completion list.** A learner can:

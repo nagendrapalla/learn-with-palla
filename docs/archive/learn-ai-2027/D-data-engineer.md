@@ -1,5 +1,16 @@
 # Track D: AI for Data Engineers
 
+<p align="center">
+  <strong>Archived reference — not used by the live site.</strong>
+</p>
+
+<p align="center">
+  <img alt="badge" src="https://img.shields.io/badge/status-archived-64748b?style=flat-square" />
+  <img alt="badge" src="https://img.shields.io/badge/site-not%20used-dc2626?style=flat-square" />
+</p>
+
+---
+
 Prerequisites: the Common AI Foundation F01, F02, F06, F13, F14, F15 and F17.1, F17.3, F17.7 (the rest is
 recommended), plus SQL, Python, and working knowledge of batch data pipelines and a warehouse or lakehouse.
 Course: a proposed Track 9 course. Tier: Standard (11 modules plus a capstone).
@@ -154,7 +165,7 @@ Builds on: F14 (governance concepts), D8. Adds engineering of governance.
 - **Interview.** How you honour a deletion request across derived data; how you show where an answer came from.
 - **Assessment.** An erasure drill removes the data everywhere and the audit trail proves it.
 
-## D10. Streaming and real-time AI data pipelines
+## ⏱️ D10. Streaming and real-time AI data pipelines
 Builds on: F17.8, F12. Adds streaming engineering.
 - **Objectives.** Build streaming pipelines for real-time AI features: fresh retrieval, event-driven agents, live features and monitoring.
 - **Lessons.** Streaming fundamentals (events, ordering, time, state, exactly-once claims); change data capture

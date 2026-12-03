@@ -1,5 +1,16 @@
 # AI analytics challenges (AI-001 to AI-025)
 
+<p align="center">
+  <strong>Learner exercise bank for the analyst curriculum.</strong>
+</p>
+
+<p align="center">
+  <img alt="badge" src="https://img.shields.io/badge/audience-learners-0ea5e9?style=flat-square" />
+  <img alt="badge" src="https://img.shields.io/badge/type-exercises-16a34a?style=flat-square" />
+</p>
+
+---
+
 Every challenge is **AI-assisted and ends in validation**. The learner states what they checked before trusting the output. All data is synthetic. The AI tool is any general assistant (vendor-neutral). Where a BI or spreadsheet product has a built-in assistant, there is also a free route using a general assistant on an exported sample. Solutions: [../instructor/ai-analytics.md](../instructor/ai-analytics.md).
 
 | ID | Title | Level | Dataset | Task and business context | Expected output | Skills | Acceptance criteria | Hint |

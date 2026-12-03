@@ -1,5 +1,16 @@
 # Track B: AI for Full Stack and Backend Engineers
 
+<p align="center">
+  <strong>Archived reference — not used by the live site.</strong>
+</p>
+
+<p align="center">
+  <img alt="badge" src="https://img.shields.io/badge/status-archived-64748b?style=flat-square" />
+  <img alt="badge" src="https://img.shields.io/badge/site-not%20used-dc2626?style=flat-square" />
+</p>
+
+---
+
 Prerequisites: the whole Common AI Foundation (F01 to F17), and working knowledge of one backend stack (Python,
 Java with Spring Boot, or JavaScript with Node.js), HTTP APIs and a relational database.
 Course: a proposed Track 9 course. Tier: Standard (11 modules plus a capstone).
