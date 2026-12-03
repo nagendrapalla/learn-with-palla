@@ -1,9 +1,22 @@
 # Curriculum
 
-The site is focused on one role, **data analyst**. Every course follows the standard in [COURSE_STANDARDS.md](COURSE_STANDARDS.md), and the first rule of that standard is the mix:
+<p align="center">
+  <strong>Data analyst first</strong> — every course follows one standard.
+</p>
 
-> **About 80% hands-on practice and 20% theory.** A lesson explains one idea briefly, then the learner does the work.
+<p align="center">
+  <img alt="Focus" src="https://img.shields.io/badge/focus-data%20analyst-16a34a?style=flat-square" />
+  <img alt="80/20" src="https://img.shields.io/badge/mix-80%25%20practice-0ea5e9?style=flat-square" />
+  <a href="COURSE_STANDARDS.md"><img alt="Standards" src="https://img.shields.io/badge/standards-live-7c3aed?style=flat-square" /></a>
+</p>
 
-The earlier plans (the ten-track catalogue, prerequisites, learning paths, publishing roadmap and the platform plan) are kept in [`../archive/`](../archive/) for reference. They are no longer the plan.
+---
 
-The analyst curriculum is in [`../data-analyst-2027/`](../data-analyst-2027/README.md). The Python course keeps its own documents in [`../python/`](../python/); only the modules a data analyst needs are shown.
+## Docs
+
+| | Doc | What it is |
+| --- | --- | --- |
+| 📏 | [`COURSE_STANDARDS.md`](COURSE_STANDARDS.md) | Structure, rules, publish checklist |
+| 🧭 | [`../data-analyst-2027/`](../data-analyst-2027/README.md) | Analyst curriculum plan |
+| 🐍 | [`../python/`](../python/OUTLINE.md) | Python authoring notes |
+| 🗄️ | [`../archive/`](../archive/README.md) | Older multi-track plans (reference only) |

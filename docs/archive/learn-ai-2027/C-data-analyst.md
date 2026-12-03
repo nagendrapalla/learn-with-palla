@@ -1,5 +1,16 @@
 # Track C: AI for Data Analysts
 
+<p align="center">
+  <strong>Archived reference — not used by the live site.</strong>
+</p>
+
+<p align="center">
+  <img alt="badge" src="https://img.shields.io/badge/status-archived-64748b?style=flat-square" />
+  <img alt="badge" src="https://img.shields.io/badge/site-not%20used-dc2626?style=flat-square" />
+</p>
+
+---
+
 > **Superseded by the combined course.** AI for Data Analysts (T9-02) is now a job-ready path from zero to advanced and AI, with 20 modules.
 > This earlier role-track outline was merged into it, and its nine modules (C1 to C9) are now taught in Modules 9, 11, 12, 15, 16, 17, 18 and 19 of
 > that course. The merge table is in `docs/data-analyst-2027/outline.md`. This file is kept for the thinking behind the topics.
@@ -117,7 +128,7 @@ Builds on: F12, C3. Adds reporting pipelines.
 - **Interview.** How you stop a report from containing invented numbers; how you rank insights.
 - **Assessment.** The checks catch seeded wrong numbers and unsupported claims.
 
-## C7. Business metric and semantic layer design
+## 🧱 C7. Business metric and semantic layer design
 Builds on: F06 (knowledge engineering), C2. Adds metric modelling.
 - **Objectives.** Define metrics and a semantic layer that humans and AI use identically.
 - **Lessons.** Why metric definitions matter more with AI; defining metrics (grain, filters, time, ownership);

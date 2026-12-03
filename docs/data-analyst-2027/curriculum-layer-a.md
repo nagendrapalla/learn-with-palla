@@ -1,5 +1,16 @@
 # Layer A: core data analyst skills (Modules 01 to 07)
 
+<p align="center">
+  <strong>Part of the 2027 data analyst curriculum plan.</strong>
+</p>
+
+<p align="center">
+  <img alt="badge" src="https://img.shields.io/badge/plan-analyst%202027-16a34a?style=flat-square" />
+  <img alt="badge" src="https://img.shields.io/badge/mix-80%25%20practice-0ea5e9?style=flat-square" />
+</p>
+
+---
+
 Weeks 1 to 17, 255 hours. Every module has the ten required parts: objectives, minimal theory, demonstrations, guided exercises, independent
 challenges, business scenarios, AI-assisted exercises, mini-project, assessment and deliverables. Exercise IDs (such as `SQL-014`) are in
 [exercises/](exercises/); solutions are in [instructor/](instructor/). Lessons are 45 to 60 minutes unless marked as a project session.
@@ -9,7 +20,7 @@ The deeper AI techniques come in Layers B and C.
 
 ---
 
-## Module 01: Data Analytics Fundamentals
+## 📦 Module 01: Data Analytics Fundamentals
 Week 1, 15 hours. Practice: 10 scenario problems (BA-01 to BA-10, listed below, outside the exercise library).
 
 **Learning objectives.** Turn a business question into a plan; define metrics and a KPI tree; recognise data types and data-quality problems; describe the analytics lifecycle in one page.
@@ -34,7 +45,7 @@ BA-01 Reframe "sales are down" as three testable questions · BA-02 Choose one n
 
 ---
 
-## Module 02: Excel and Spreadsheet Analytics
+## 📦 Module 02: Excel and Spreadsheet Analytics
 Weeks 2 to 3, 30 hours. Practice: **40 Excel exercises** (XL-001 to XL-040).
 
 **Learning objectives.** Work fluently with formulas and lookups; clean data with functions and Power Query; summarise with PivotTables; build an interactive dashboard and a business report.
@@ -59,7 +70,7 @@ Weeks 2 to 3, 30 hours. Practice: **40 Excel exercises** (XL-001 to XL-040).
 
 ---
 
-## Module 03: SQL and Database Analytics
+## 📦 Module 03: SQL and Database Analytics
 Weeks 4 to 7, 60 hours. Practice: **75 SQL exercises** (SQL-001 to SQL-075).
 
 **Learning objectives.** Write correct analytical queries in PostgreSQL: filtering, aggregation, joins, subqueries, CTEs, window functions and date/string work; run cohort and retention analyses; read an execution plan and make a slow query faster.
@@ -84,7 +95,7 @@ Weeks 4 to 7, 60 hours. Practice: **75 SQL exercises** (SQL-001 to SQL-075).
 
 ---
 
-## Module 04: Python for Data Analytics
+## 📦 Module 04: Python for Data Analytics
 Weeks 8 to 11, 60 hours. Practice: **50 Python exercises** (PY-001 to PY-050) and **30 Pandas exercises** (PD-001 to PD-030).
 
 **Learning objectives.** Write clear Python for data tasks; use Jupyter; load, clean, transform and explore data with NumPy and Pandas; visualize with Matplotlib and Seaborn; read and write CSV, Excel, JSON and call a simple API.
@@ -117,7 +128,7 @@ Weeks 10 to 11: Pandas
 
 ---
 
-## Module 05: Statistics and Analytical Reasoning
+## 📦 Module 05: Statistics and Analytical Reasoning
 Weeks 12 to 13, 30 hours. Practice: **30 statistics problems** (ST-001 to ST-030).
 
 **Learning objectives.** Summarise and describe data; reason about probability and distributions; sample and build confidence intervals; run and interpret hypothesis tests, correlation and simple regression; design, run and report an A/B test.
@@ -140,7 +151,7 @@ Weeks 12 to 13, 30 hours. Practice: **30 statistics problems** (ST-001 to ST-030
 
 ---
 
-## Module 06: Power BI and Business Intelligence
+## 📦 Module 06: Power BI and Business Intelligence
 Weeks 14 to 16, 45 hours. Practice: **30 Power BI exercises** (PB-001 to PB-030).
 
 **Learning objectives.** Load and shape data with Power Query; model a star schema; write DAX measures including time intelligence; build interactive reports with drill-through and filtering; apply row-level security; tell a business story.
@@ -165,7 +176,7 @@ Weeks 14 to 16, 45 hours. Practice: **30 Power BI exercises** (PB-001 to PB-030)
 
 ---
 
-## Module 07: Modern Data Analytics
+## 📦 Module 07: Modern Data Analytics
 Week 17, 15 hours. Practice: 10 modelling exercises (DM-01 to DM-10, listed below).
 
 **Learning objectives.** Explain warehouses, data lakes and lakehouses, OLTP versus OLAP, ETL versus ELT; design a simple dimensional model; build a small ELT with dbt; describe data governance and quality checks.

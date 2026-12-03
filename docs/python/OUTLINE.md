@@ -1,10 +1,21 @@
 # Complete Python Programming: curriculum outline
 
+<p align="center">
+  <strong>Curriculum outline for the python course.</strong>
+</p>
+
+<p align="center">
+  <img alt="badge" src="https://img.shields.io/badge/type-outline-0ea5e9?style=flat-square" />
+  <img alt="badge" src="https://img.shields.io/badge/course-python-7c3aed?style=flat-square" />
+</p>
+
+---
+
 The author's outline (34 modules, 3 levels, pure Python). It is the source for the course roadmap
 (`src/data/courses/python.json`) and for every module brief. Topics are grouped into lessons of 3 to 5
 topics when a module is written. Frameworks (Django, Flask, FastAPI and so on) are separate courses.
 
-## Level 1: Beginner Python
+## 📶 Level 1: Beginner Python
 Objective: build strong Python fundamentals and enable learners to write Python programs independently.
 
 ### Module 1: Introduction to Python
@@ -44,7 +55,7 @@ Projects: Calculator application; Number guessing game; Student management syste
 
 Beginner completion criteria: write Python programs independently; understand Python syntax and data types; use conditional statements and loops; work with lists, tuples, sets and dictionaries; create reusable functions; handle exceptions; organize code into modules; read and write files; build small standalone applications.
 
-## Level 2: Intermediate Python
+## 📶 Level 2: Intermediate Python
 Objective: develop professional Python programming skills, understand advanced language features and build maintainable applications.
 
 ### Module 11: Advanced Functions
@@ -83,7 +94,7 @@ Projects: REST API client using standard libraries; Inventory management applica
 
 Intermediate completion criteria: build modular applications; apply object-oriented programming; implement decorators and generators; understand iterators and lazy evaluation; use Python's standard library effectively; apply type hints; write unit tests; debug application issues; develop maintainable Python applications.
 
-## Level 3: Advanced Python
+## 📶 Level 3: Advanced Python
 Objective: develop deep technical knowledge of Python internals, memory management, concurrency, asynchronous programming and performance engineering.
 
 ### Module 22: Python Internals and Execution Model

@@ -1,5 +1,16 @@
 # Platform plan: one place to learn software development and AI
 
+<p align="center">
+  <strong>Archived reference — not used by the live site.</strong>
+</p>
+
+<p align="center">
+  <img alt="badge" src="https://img.shields.io/badge/status-archived-64748b?style=flat-square" />
+  <img alt="badge" src="https://img.shields.io/badge/site-not%20used-dc2626?style=flat-square" />
+</p>
+
+---
+
 The goal is a single free portal where someone can go from their first program to designing production AI
 systems, with a clear order, no account and no cost. [`docs/curriculum/`](curriculum/README.md) says *what* the
 courses are. This document says what the *platform* has to become to hold them, in what order, and what to

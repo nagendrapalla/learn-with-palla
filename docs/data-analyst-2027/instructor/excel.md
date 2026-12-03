@@ -1,5 +1,16 @@
 # Instructor only: Excel solutions (XL-001 to XL-040)
 
+<p align="center">
+  <strong>Instructor solutions — never publish on the learner site.</strong>
+</p>
+
+<p align="center">
+  <img alt="badge" src="https://img.shields.io/badge/audience-instructor-dc2626?style=flat-square" />
+  <img alt="badge" src="https://img.shields.io/badge/solutions-private-64748b?style=flat-square" />
+</p>
+
+---
+
 **Not for learners. Do not publish on the learner site.** Each entry gives the approach, the key formula or step, why it works and the common mistake. These are reference approaches. Before release, each is run on the generated workbooks and the reference results are stored with the exercise.
 Column names such as `[deal_value]` are structured references to a Table. Formulas marked 365 need Microsoft 365, with the fallback given.
 

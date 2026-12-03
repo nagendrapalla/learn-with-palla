@@ -1,5 +1,16 @@
 # Complete JavaScript Programming: curriculum outline
 
+<p align="center">
+  <strong>Curriculum outline for the javascript course.</strong>
+</p>
+
+<p align="center">
+  <img alt="badge" src="https://img.shields.io/badge/type-outline-0ea5e9?style=flat-square" />
+  <img alt="badge" src="https://img.shields.io/badge/course-javascript-7c3aed?style=flat-square" />
+</p>
+
+---
+
 The author's outline (52 modules, 4 levels, pure JavaScript / ECMAScript). It is the source for the
 course roadmap (`src/data/courses/javascript.json`) and for every module brief. Topics are grouped
 into lessons of 3 to 5 topics when a module is written. TypeScript, React, Vue, Angular, CSS
@@ -17,7 +28,7 @@ localStorage, IndexedDB) and V8 engine behaviour are included.
 
 ---
 
-## Level 1: Beginner JavaScript
+## 📶 Level 1: Beginner JavaScript
 Objective: build strong JavaScript fundamentals and enable learners to write, run and debug standalone JavaScript programs in both the browser console and Node.js independently.
 
 ### Module 1: Introduction to JavaScript
@@ -63,7 +74,7 @@ Beginner completion criteria: declare variables with let and const; use all prim
 
 ---
 
-## Level 2: Intermediate JavaScript
+## 📶 Level 2: Intermediate JavaScript
 Objective: develop professional JavaScript engineering skills by mastering scope, closures, the prototype system, asynchronous programming, the DOM and modern ES6+ features.
 
 ### Module 14: Advanced Functions
@@ -121,7 +132,7 @@ Intermediate completion criteria: explain scope chains, closures and the TDZ; us
 
 ---
 
-## Level 3: Advanced JavaScript
+## 📶 Level 3: Advanced JavaScript
 Objective: master JavaScript engine internals, memory management, the prototype system at depth, advanced concurrency, Web Workers, performance engineering, security, testing and software design patterns.
 
 ### Module 31: JavaScript Engine Internals and Execution Context
@@ -170,7 +181,7 @@ Advanced completion criteria: explain V8 compilation pipeline, hidden classes an
 
 ---
 
-## Level 4: JavaScript and ECMAScript Evolution
+## 📶 Level 4: JavaScript and ECMAScript Evolution
 Objective: understand how JavaScript evolved, read the ECMAScript specification, navigate the TC39 process, and reason about cross-browser compatibility and migration strategies.
 
 ### Module 45: JavaScript Before ES6

@@ -1,5 +1,16 @@
 # Excel exercises (XL-001 to XL-040)
 
+<p align="center">
+  <strong>Learner exercise bank for the analyst curriculum.</strong>
+</p>
+
+<p align="center">
+  <img alt="badge" src="https://img.shields.io/badge/audience-learners-0ea5e9?style=flat-square" />
+  <img alt="badge" src="https://img.shields.io/badge/type-exercises-16a34a?style=flat-square" />
+</p>
+
+---
+
 Datasets: SalesDrive and ShopNova workbooks (messy, as spreadsheets are), PeopleOps extract. See [README.md](README.md) for the column meanings. Solutions: [../instructor/excel.md](../instructor/excel.md).
 
 | ID | Title | Level | Dataset | Task and business context | Expected output | Skills | Acceptance criteria | Hint |

@@ -1,5 +1,16 @@
 # Instructor only: Pandas solutions (PD-001 to PD-030)
 
+<p align="center">
+  <strong>Instructor solutions — never publish on the learner site.</strong>
+</p>
+
+<p align="center">
+  <img alt="badge" src="https://img.shields.io/badge/audience-instructor-dc2626?style=flat-square" />
+  <img alt="badge" src="https://img.shields.io/badge/solutions-private-64748b?style=flat-square" />
+</p>
+
+---
+
 **Not for learners. Do not publish on the learner site.** Reference approaches, `import pandas as pd`. **Check API details against the Pandas version used** (defaults and warnings change). Each is run and its output stored before release.
 
 **PD-001.** `df = pd.read_csv(p, parse_dates=["order_date","ship_date"], dtype={"order_id":"string"}); df.info(); df.describe(include="all")`.

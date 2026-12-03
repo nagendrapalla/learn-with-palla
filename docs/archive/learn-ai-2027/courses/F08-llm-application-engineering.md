@@ -1,5 +1,16 @@
 # F08. LLM Application Engineering (T5-14)
 
+<p align="center">
+  <strong>Archived reference — not used by the live site.</strong>
+</p>
+
+<p align="center">
+  <img alt="badge" src="https://img.shields.io/badge/status-archived-64748b?style=flat-square" />
+  <img alt="badge" src="https://img.shields.io/badge/site-not%20used-dc2626?style=flat-square" />
+</p>
+
+---
+
 Foundation course 8 of 17. Tier: Standard. Levels: Intermediate and Advanced. Size: 13 modules, 63 lessons, 5 projects and a capstone.
 Prerequisites: F02, F03 Levels 1 and 2, and working programming knowledge (Python). Recommended: F07.
 Program: "Learn AI in 2027" (`../README.md`). Taught once here, for every role. Stack-specific implementation
@@ -11,7 +22,7 @@ failures, validating its output, keeping the provider replaceable, and testing a
 **Not taught here.** Prompt design (F03), context assembly (F04), retrieval (F06), agents (F10), backend service
 patterns (B1 to B4), deployment pipelines (B10).
 
-## Level 1: Intermediate
+## 📶 Level 1: Intermediate
 
 **Objective.** Build one small, dependable LLM application.
 **Completion list.** A learner can:
@@ -63,7 +74,7 @@ patterns (B1 to B4), deployment pipelines (B10).
 - Project 2: A failure-injection test suite for a model client
 - Project 3: A classification service with strict output validation
 
-## Level 2: Advanced
+## 📶 Level 2: Advanced
 
 **Objective.** Make the application portable, patterned, stateful and testable.
 **Completion list.** A learner can:

@@ -1,5 +1,16 @@
 # Layer C: AI applications for data analysts (Modules 10 to 13)
 
+<p align="center">
+  <strong>Part of the 2027 data analyst curriculum plan.</strong>
+</p>
+
+<p align="center">
+  <img alt="badge" src="https://img.shields.io/badge/plan-analyst%202027-16a34a?style=flat-square" />
+  <img alt="badge" src="https://img.shields.io/badge/mix-80%25%20practice-0ea5e9?style=flat-square" />
+</p>
+
+---
+
 Weeks 19 to 22, 60 hours. Practice: **25 AI analytics challenges** (AI-001 to AI-025), plus the AI-assisted exercises already inside Modules 02 to 07.
 
 Layer C teaches **only the practical analyst applications** and reuses Layer B. It does not re-teach prompting, tokens, hallucination or security basics.
@@ -11,7 +22,7 @@ have reconciled it, recomputed it, tested it or compared it with an independent 
 
 ---
 
-## Module 10: AI-Powered SQL Analytics
+## 📦 Module 10: AI-Powered SQL Analytics
 Week 19, 15 hours. Challenges AI-001 to AI-006. Builds on Module 03. Maps to T9-02 modules C1 and C2.
 
 **Learning objectives.** Generate SQL from natural language with schema awareness; use AI for joins and window functions; debug SQL with AI; get optimization suggestions and check them; validate queries; run SQL securely.
@@ -31,7 +42,7 @@ Week 19, 15 hours. Challenges AI-001 to AI-006. Builds on Module 03. Maps to T9-
 **Assessment.** A 90-minute practical: five questions answered with AI, each with a validation note, and one seeded wrong query to catch. Pass mark 70 percent.
 **Deliverables.** The assistant (a script or notebook), its test set and accuracy table, a security note.
 
-## Module 11: AI-Powered Python Analytics
+## 📦 Module 11: AI-Powered Python Analytics
 Week 20, 15 hours. Challenges AI-007 to AI-012. Builds on Module 04. Maps to T9-02 modules C1 and C5.
 
 **Learning objectives.** Profile and explore data with AI help; get cleaning suggestions and apply them safely; generate and review Pandas code; get visualization recommendations; investigate anomalies; check statistical interpretations; validate code.
@@ -51,7 +62,7 @@ Week 20, 15 hours. Challenges AI-007 to AI-012. Builds on Module 04. Maps to T9-
 **Assessment.** A 2-hour practical: an AI-assisted analysis on an unseen dataset, with a validation log. Pass mark 70 percent.
 **Deliverables.** The notebook, the validation log, a one-page summary with the insights that survived.
 
-## Module 12: AI-Powered Business Intelligence
+## 📦 Module 12: AI-Powered Business Intelligence
 Week 21, 15 hours. Challenges AI-013 to AI-017. Builds on Module 06. Maps to T9-02 modules C3, C4 and C7.
 
 **Learning objectives.** Use conversational BI; get AI help with DAX and check it; ask business questions in natural language over a semantic model; produce AI summaries and insights; build a semantic model that makes AI answers consistent; validate every business insight.
@@ -72,7 +83,7 @@ Week 21, 15 hours. Challenges AI-013 to AI-017. Builds on Module 06. Maps to T9-
 **Assessment.** A 90-minute practical: improve a semantic model and show the effect on 15 questions. Pass mark 70 percent.
 **Deliverables.** The semantic model documentation, the question set and results, an insight-validation checklist.
 
-## Module 13: AI Agents for Data Analytics
+## 📦 Module 13: AI Agents for Data Analytics
 Week 22, 15 hours. Challenges AI-018 to AI-025. Builds on Modules 03, 04 and 09. Maps to T9-02 modules C6 and C9, and the introductory lessons of AI Agents (T5-06).
 
 **Keep it introductory and practical.** This is not an AI engineering course. A learner builds one small, controlled agent and learns to evaluate and constrain it.

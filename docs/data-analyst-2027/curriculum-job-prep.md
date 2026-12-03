@@ -1,5 +1,16 @@
 # Module 14: Portfolio and Job Preparation, and the capstone
 
+<p align="center">
+  <strong>Part of the 2027 data analyst curriculum plan.</strong>
+</p>
+
+<p align="center">
+  <img alt="badge" src="https://img.shields.io/badge/plan-analyst%202027-16a34a?style=flat-square" />
+  <img alt="badge" src="https://img.shields.io/badge/mix-80%25%20practice-0ea5e9?style=flat-square" />
+</p>
+
+---
+
 Weeks 23 to 24, 30 hours. Practice: 3 mock interviews, interview challenges from the exercise library (marked `Interview`), and the capstone.
 
 **Learning objectives.** Publish work on Git and GitHub; document projects so a stranger can follow them; write an ATS-friendly resume; perform in SQL, Python, statistics, Power BI and business-case interviews; tell a data story; complete the capstone.
@@ -43,7 +54,7 @@ recommendation, as if for a stakeholder.
 **Rubric (five lines, each scored 0 to 4):** correct (numbers reconcile and methods fit the question); clear (a non-technical reader can follow it); validated (every AI output and every cleaning step is checked); documented (a stranger can rerun it); useful (it ends in a specific recommendation with its limits).
 **Pass mark:** 14 of 20, with no line below 2.
 
-## The job-ready standard (all required)
+## 💼 The job-ready standard (all required)
 - Passed every module assessment (Modules 01 to 13) at 70 percent or more.
 - Three portfolio projects published with READMEs that meet the template.
 - The capstone passed.

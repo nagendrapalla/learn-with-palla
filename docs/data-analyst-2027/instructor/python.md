@@ -1,5 +1,16 @@
 # Instructor only: Python solutions (PY-001 to PY-050)
 
+<p align="center">
+  <strong>Instructor solutions — never publish on the learner site.</strong>
+</p>
+
+<p align="center">
+  <img alt="badge" src="https://img.shields.io/badge/audience-instructor-dc2626?style=flat-square" />
+  <img alt="badge" src="https://img.shields.io/badge/solutions-private-64748b?style=flat-square" />
+</p>
+
+---
+
 **Not for learners. Do not publish on the learner site.** Reference approaches in Python 3 with the standard library. Each is run and its output stored before release.
 
 **PY-001.** `total = subtotal * (1 + rate); print(f"Total: {total:,.2f}")`. For money, `decimal.Decimal` avoids binary rounding; mention it, use `round` here.

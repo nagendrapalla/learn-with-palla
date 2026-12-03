@@ -1,5 +1,16 @@
 # F04. Context Engineering (T5-10)
 
+<p align="center">
+  <strong>Archived reference — not used by the live site.</strong>
+</p>
+
+<p align="center">
+  <img alt="badge" src="https://img.shields.io/badge/status-archived-64748b?style=flat-square" />
+  <img alt="badge" src="https://img.shields.io/badge/site-not%20used-dc2626?style=flat-square" />
+</p>
+
+---
+
 Foundation course 4 of 17. Tier: Standard. Levels: Intermediate and Advanced. Size: 12 modules, 56 lessons, 5 projects and a capstone.
 Prerequisites: F02, F03 (Levels 1 and 2). Basic Python for the code modules. Recommended: F06.
 Program: "Learn AI in 2027" (`../README.md`). Taught once here, for every role.
@@ -10,7 +21,7 @@ what order, at what detail, with what budget, and kept apart from what must not 
 **Not taught here.** Writing a single prompt (F03), memory across sessions (F05), the retrieval machinery (F06),
 the agent loop (F10). This course owns the **assembly** of context, and uses those courses as inputs.
 
-## Level 1: Intermediate
+## 📶 Level 1: Intermediate
 
 **Objective.** Treat context as a designed artefact, and build and budget it.
 **Completion list.** A learner can:
@@ -63,7 +74,7 @@ the agent loop (F10). This course owns the **assembly** of context, and uses tho
 - Project 2: A context assembler that selects, orders and budgets, with before-and-after measurements
 - Project 3: An ablation study: remove each part and measure the effect
 
-## Level 2: Advanced
+## 📶 Level 2: Advanced
 
 **Objective.** Engineer context for long-running, tool-using and multi-user systems.
 **Completion list.** A learner can:

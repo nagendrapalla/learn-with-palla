@@ -1,5 +1,16 @@
 # Common versus role-specific mapping, and capstones
 
+<p align="center">
+  <strong>Archived reference — not used by the live site.</strong>
+</p>
+
+<p align="center">
+  <img alt="badge" src="https://img.shields.io/badge/status-archived-64748b?style=flat-square" />
+  <img alt="badge" src="https://img.shields.io/badge/site-not%20used-dc2626?style=flat-square" />
+</p>
+
+---
+
 ## 1. Foundation subjects and the catalogue courses that carry them
 
 One subject, one course. Each course has a detailed outline in `courses/` (F03's is

@@ -1,5 +1,16 @@
 # F15. LLMOps and AI Observability (T5-15)
 
+<p align="center">
+  <strong>Archived reference — not used by the live site.</strong>
+</p>
+
+<p align="center">
+  <img alt="badge" src="https://img.shields.io/badge/status-archived-64748b?style=flat-square" />
+  <img alt="badge" src="https://img.shields.io/badge/site-not%20used-dc2626?style=flat-square" />
+</p>
+
+---
+
 Foundation course 15 of 17. Tier: Standard. Levels: Intermediate and Advanced. Size: 13 modules, 55 lessons, 5 projects and a capstone.
 Prerequisites: F08, F13, basic Python. Recommended: F10, F14.
 Program: "Learn AI in 2027" (`../README.md`). Taught once here, for every role. CI/CD of AI services is Track B (B10);
@@ -14,7 +25,7 @@ latency and safety in production, release changes safely, and turn production fa
 **Not taught here.** Evaluation methods (F13), architecture of observability platforms at enterprise scale (F17),
 classic application monitoring in general.
 
-## Level 1: Intermediate
+## 📶 Level 1: Intermediate
 
 **Objective.** Make one AI application observable and releasable.
 **Completion list.** A learner can:
@@ -66,7 +77,7 @@ classic application monitoring in general.
 - Project 2: A cost and quality dashboard with two alerts
 - Project 3: A staged-release plan for a prompt change, with a rollback drill
 
-## Level 2: Advanced
+## 📶 Level 2: Advanced
 
 **Objective.** Run AI operations at scale and keep improving.
 **Completion list.** A learner can:

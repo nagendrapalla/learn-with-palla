@@ -1,5 +1,16 @@
 # F06. RAG and Knowledge Engineering (T5-04)
 
+<p align="center">
+  <strong>Archived reference — not used by the live site.</strong>
+</p>
+
+<p align="center">
+  <img alt="badge" src="https://img.shields.io/badge/status-archived-64748b?style=flat-square" />
+  <img alt="badge" src="https://img.shields.io/badge/site-not%20used-dc2626?style=flat-square" />
+</p>
+
+---
+
 Foundation course 6 of 17. Tier: Standard. Levels: Beginner to Advanced. Size: 16 modules, 79 lessons, 5 projects and a capstone.
 Prerequisites: F02 (embeddings), F03 Levels 1 and 2. Basic Python for the code modules.
 Program: "Learn AI in 2027" (`../README.md`). Taught once here, for every role. Implementation depth: Track B (B5, B7)
@@ -11,7 +22,7 @@ well, and measure retrieval and answer quality separately.
 **Not taught here.** Context assembly (F04), memory (F05), vector-store operations at scale (D5), search
 infrastructure engineering (D6), production services (B7).
 
-## Level 1: Beginner
+## 📶 Level 1: Beginner
 
 **Objective.** Build a working RAG pipeline on a small corpus.
 **Completion list.** A learner can:
@@ -58,7 +69,7 @@ infrastructure engineering (D6), production services (B7).
 - Project 2: Chunking comparison on one corpus with a retrieval test set
 - Project 3: Keyword versus vector versus hybrid on twenty real queries
 
-## Level 2: Intermediate
+## 📶 Level 2: Intermediate
 
 **Objective.** Make retrieval accurate, grounded and measurable.
 **Completion list.** A learner can:
@@ -111,7 +122,7 @@ infrastructure engineering (D6), production services (B7).
 - Regression testing a RAG system
 - Reading results and choosing the next change
 
-## Level 3: Advanced
+## 📶 Level 3: Advanced
 
 **Objective.** Handle hard retrieval problems, failures and scale.
 **Completion list.** A learner can:

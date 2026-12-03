@@ -1,5 +1,16 @@
 # F02. Large Language Models: Transformers, Tokens, Embeddings and Inference (T5-02)
 
+<p align="center">
+  <strong>Archived reference — not used by the live site.</strong>
+</p>
+
+<p align="center">
+  <img alt="badge" src="https://img.shields.io/badge/status-archived-64748b?style=flat-square" />
+  <img alt="badge" src="https://img.shields.io/badge/site-not%20used-dc2626?style=flat-square" />
+</p>
+
+---
+
 Foundation course 2 of 17. Tier: Standard. Levels: Beginner to Advanced. Size: 12 modules, 64 lessons, 4 projects and a capstone.
 Prerequisites: F01 recommended; no mathematics beyond school algebra at Levels 1 and 2. Level 3 uses basic Python.
 Program: "Learn AI in 2027" (`../README.md`). Taught once here, for every role. Implementation depth for data
@@ -11,7 +22,7 @@ behaviour and limits, and reason about what drives latency, memory and cost duri
 **Not taught here.** Building applications (T5-14), prompting (T5-03), cost and model choice as a practice
 (T5-16), training and fine-tuning as a data-science skill (Track E, E5 to E7).
 
-## Level 1: Beginner
+## 📶 Level 1: Beginner
 
 **Objective.** Follow a request through an LLM at the level of ideas.
 **Completion list.** A learner can:
@@ -59,7 +70,7 @@ behaviour and limits, and reason about what drives latency, memory and cost duri
 - Base models and chat models: how and why they differ
 - Why models know what they know, and what they cannot know
 
-## Level 2: Intermediate
+## 📶 Level 2: Intermediate
 
 **Objective.** Reason about inference, context and model families in practice.
 **Completion list.** A learner can:
@@ -102,7 +113,7 @@ behaviour and limits, and reason about what drives latency, memory and cost duri
 - Memorization and generalization
 - Sycophancy and instruction-following limits
 
-## Level 3: Advanced
+## 📶 Level 3: Advanced
 
 **Objective.** Read model reports, reason about serving hardware, and run small experiments.
 **Completion list.** A learner can:

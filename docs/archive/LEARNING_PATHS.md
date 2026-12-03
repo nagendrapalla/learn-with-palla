@@ -1,5 +1,16 @@
 # Recommended learning paths
 
+<p align="center">
+  <strong>Archived reference — not used by the live site.</strong>
+</p>
+
+<p align="center">
+  <img alt="badge" src="https://img.shields.io/badge/status-archived-64748b?style=flat-square" />
+  <img alt="badge" src="https://img.shields.io/badge/site-not%20used-dc2626?style=flat-square" />
+</p>
+
+---
+
 A path is an order through the catalogue for one goal. It is advice, not a gate: the mandatory prerequisites in
 [PREREQUISITES.md](PREREQUISITES.md) are what actually block a course. A learner can enter a path at any step
 whose prerequisites they already meet.

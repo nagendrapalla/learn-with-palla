@@ -1,5 +1,16 @@
 # F12. Workflow Orchestration (T5-11)
 
+<p align="center">
+  <strong>Archived reference — not used by the live site.</strong>
+</p>
+
+<p align="center">
+  <img alt="badge" src="https://img.shields.io/badge/status-archived-64748b?style=flat-square" />
+  <img alt="badge" src="https://img.shields.io/badge/site-not%20used-dc2626?style=flat-square" />
+</p>
+
+---
+
 Foundation course 12 of 17. Tier: Standard. Levels: Intermediate and Advanced. Size: 13 modules, 52 lessons, 5 projects and a capstone.
 Prerequisites: F03 (chains), F08, Python. Recommended: F10.
 Program: "Learn AI in 2027" (`../README.md`). Taught once here, for every role. Service-level implementation is Track B (B4, B8);
@@ -10,7 +21,7 @@ include human steps, and operate and evolve it.
 
 **Not taught here.** Open-ended agents (F10), the agent runtime (F11), distributed-systems theory in general (T3-08, T2-07).
 
-## Level 1: Intermediate
+## 📶 Level 1: Intermediate
 
 **Objective.** Build a reliable multi-step AI workflow.
 **Completion list.** A learner can:
@@ -53,7 +64,7 @@ include human steps, and operate and evolve it.
 - Project 2: A fault-injection suite for a workflow
 - Project 3: A workflow-versus-agent comparison on one task
 
-## Level 2: Advanced
+## 📶 Level 2: Advanced
 
 **Objective.** Run workflows durably, at scale and over time.
 **Completion list.** A learner can:

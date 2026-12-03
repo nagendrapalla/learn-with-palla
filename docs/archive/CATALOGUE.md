@@ -1,5 +1,16 @@
 # Master course catalogue
 
+<p align="center">
+  <strong>Archived reference — not used by the live site.</strong>
+</p>
+
+<p align="center">
+  <img alt="badge" src="https://img.shields.io/badge/status-archived-64748b?style=flat-square" />
+  <img alt="badge" src="https://img.shields.io/badge/site-not%20used-dc2626?style=flat-square" />
+</p>
+
+---
+
 Ten tracks, 92 courses. The IDs go up to 93, because T1-02 is retired and its ID is kept (IDs are never reused). Each course has an ID, the levels it covers (B = Beginner, I = Intermediate,
 A = Advanced), its status (see the vocabulary in [README.md](README.md)), and a one-sentence scope.
 Prerequisites are in [PREREQUISITES.md](PREREQUISITES.md); the order of publishing is in
@@ -10,7 +21,7 @@ exercises. **I** is practical implementation, how it works inside, integration, 
 internals, architecture, scalability, performance, security, trade-offs, production engineering and complex
 projects. "B–A" means the course has modules at all three levels.
 
-## Track 1: Programming and Computer Science Fundamentals
+## 🗺️ Track 1: Programming and Computer Science Fundamentals
 
 | ID | Course | Levels | Status | Scope |
 | --- | --- | --- | --- | --- |

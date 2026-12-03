@@ -1,5 +1,16 @@
 # SQL exercises (SQL-001 to SQL-075)
 
+<p align="center">
+  <strong>Learner exercise bank for the analyst curriculum.</strong>
+</p>
+
+<p align="center">
+  <img alt="badge" src="https://img.shields.io/badge/audience-learners-0ea5e9?style=flat-square" />
+  <img alt="badge" src="https://img.shields.io/badge/type-exercises-16a34a?style=flat-square" />
+</p>
+
+---
+
 PostgreSQL. Datasets: ShopNova unless named, plus TrustBank, LeadForge, CityCare, PeopleOps and AdPulse. Columns are in [../datasets.md](../datasets.md). Solutions: [../instructor/sql.md](../instructor/sql.md).
 "Reconcile" means: check the result against an independent query or a known total.
 

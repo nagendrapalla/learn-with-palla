@@ -1,5 +1,16 @@
 # Layer B: common AI foundations (Modules 08 and 09)
 
+<p align="center">
+  <strong>Part of the 2027 data analyst curriculum plan.</strong>
+</p>
+
+<p align="center">
+  <img alt="badge" src="https://img.shields.io/badge/plan-analyst%202027-16a34a?style=flat-square" />
+  <img alt="badge" src="https://img.shields.io/badge/mix-80%25%20practice-0ea5e9?style=flat-square" />
+</p>
+
+---
+
 Week 18, 15 hours. **Taught once.** Nothing in Layers A or C re-teaches these ideas. They refer to them by module name.
 This layer is a hands-on, time-boxed route through courses the platform already plans, so learners on this program take them in a form shaped for analysts.
 
@@ -12,7 +23,7 @@ Practice: 10 prompting labs (PL-01 to PL-10, listed in Module 09).
 
 ---
 
-## Module 08: Generative AI and LLM Fundamentals
+## 📦 Module 08: Generative AI and LLM Fundamentals
 Days 1 to 2 of week 18, 6 hours.
 
 **Learning objectives.** Place AI, ML, deep learning, generative AI and LLMs on one map; explain tokens, context windows, training, inference and fine-tuning at a conceptual level; explain why models hallucinate; describe multimodal AI; apply basic AI security, privacy and responsible-use rules to analytics work.
@@ -34,7 +45,7 @@ Days 1 to 2 of week 18, 6 hours.
 
 ---
 
-## Module 09: Prompt Engineering and AI-Assisted Workflows
+## 📦 Module 09: Prompt Engineering and AI-Assisted Workflows
 Days 3 to 5 of week 18, 9 hours. Practice: **10 prompting labs**.
 
 **Learning objectives.** Write prompts with a task, context, constraints and format; use zero-shot and few-shot prompting, roles and structured output; break work into steps; manage context; test and evaluate prompts; keep a human in the loop and validate AI output; use AI to raise productivity without lowering quality.

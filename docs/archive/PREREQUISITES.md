@@ -1,5 +1,16 @@
 # Prerequisites and dependencies
 
+<p align="center">
+  <strong>Archived reference — not used by the live site.</strong>
+</p>
+
+<p align="center">
+  <img alt="badge" src="https://img.shields.io/badge/status-archived-64748b?style=flat-square" />
+  <img alt="badge" src="https://img.shields.io/badge/site-not%20used-dc2626?style=flat-square" />
+</p>
+
+---
+
 Two kinds of prerequisite, never mixed:
 
 - **Mandatory:** the course's lessons use this from the first module. A learner without it will be stuck.
@@ -14,7 +25,7 @@ told to "know X" with nowhere to learn it.
 If a prerequisite is a *piece* of a course (for example "Python fundamentals"), the unit is named: Python
 Level 1 means Modules 1 to 10 of T1-03.
 
-## Track 1: Programming and Computer Science Fundamentals
+## 🗺️ Track 1: Programming and Computer Science Fundamentals
 
 | ID | Course | Mandatory | Recommended |
 | --- | --- | --- | --- |
@@ -178,7 +189,7 @@ background. The course that carries the primer owns it, so it is written once.
 | F-CLOUD | Cloud basics: compute, storage, networking, managed services | Primer in T6-06; deepened by T8-04 |
 | F-PROD | Production engineering: deploying, monitoring, incidents, operating cost | Primer in T6-07; deepened by T8-06 and T6-08 |
 
-## Dependency rules
+## 📏 Dependency rules
 
 1. **No cycles.** A course's mandatory prerequisites all come from earlier in its path or from an earlier
    phase. If two courses seem to need each other, one of them is carrying content that belongs to a primer.

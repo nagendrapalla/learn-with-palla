@@ -1,5 +1,16 @@
 # AI for Data Analysts: course outline
 
+<p align="center">
+  <strong>Part of the 2027 data analyst curriculum plan.</strong>
+</p>
+
+<p align="center">
+  <img alt="badge" src="https://img.shields.io/badge/plan-analyst%202027-16a34a?style=flat-square" />
+  <img alt="badge" src="https://img.shields.io/badge/mix-80%25%20practice-0ea5e9?style=flat-square" />
+</p>
+
+---
+
 This is the full outline in one piece. On the site it is split into courses by module, with duplicates removed and two courses added (Advanced Analytics, Domain Analytics); see the README at the repository root for the current route (`src/data/courses/analytics-foundations.json`, `sql-for-data-analysts.json` and so on; Module 4, Python, is the Python for AI course). The single `ai-for-data-analysts` course is hidden.
 It merges the six-month job-ready program in this folder with the earlier AI for Data Analysts role-track outline. Duplicate topics were merged into one place:
 
@@ -17,7 +28,7 @@ It merges the six-month job-ready program in this folder with the earlier AI for
 
 Layer B of the program (generative AI fundamentals and prompt engineering) is taught once, in Modules 13 and 14, and is not repeated in the later AI modules.
 
-## Level 1: Beginner analyst foundations
+## 📶 Level 1: Beginner analyst foundations
 
 **Objective.** Think like an analyst and work confidently with spreadsheets, SQL and Python.
 
@@ -80,7 +91,7 @@ Python for analysts: data structures, functions, files, errors and APIs, with 50
 - Jupyter, NumPy basics and debugging
 - **Project: A script that cleans and summarises a CSV file**
 
-## Level 2: Intermediate analyst toolkit
+## 📶 Level 2: Intermediate analyst toolkit
 
 **Objective.** Analyse data with analytical SQL, Pandas, statistics and Power BI.
 
@@ -145,7 +156,7 @@ Power Query, data models, DAX, time intelligence, interactive reports and row-le
 - Publishing, refresh and performance
 - **Project: Executive dashboard with row-level security**
 
-## Level 3: Advanced analytics practice
+## 📶 Level 3: Advanced analytics practice
 
 **Objective.** Run cohort and retention analyses, tune queries, work with a modern data stack, define trusted metrics and tell a convincing story.
 
@@ -205,7 +216,7 @@ Turn analysis into a clear, honest story that leads to a decision.
 - Presenting and handling questions
 - **Project: A decision memo with charts**
 
-## Level 4: AI for Data Analysts
+## 📶 Level 4: AI for Data Analysts
 
 **Objective.** Use AI for SQL, Python, BI and reporting, build a small controlled analytics agent, validate every AI-produced result, and prepare for the job.
 

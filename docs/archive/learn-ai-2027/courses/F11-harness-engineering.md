@@ -1,5 +1,16 @@
 # F11. Harness Engineering (T5-07)
 
+<p align="center">
+  <strong>Archived reference — not used by the live site.</strong>
+</p>
+
+<p align="center">
+  <img alt="badge" src="https://img.shields.io/badge/status-archived-64748b?style=flat-square" />
+  <img alt="badge" src="https://img.shields.io/badge/site-not%20used-dc2626?style=flat-square" />
+</p>
+
+---
+
 Foundation course 11 of 17. Tier: Standard. Levels: Advanced. Size: 13 modules, 62 lessons, 3 projects and a capstone.
 Prerequisites: F07, F10, F08, Python. Recommended: F04, F13.
 Program: "Learn AI in 2027" (`../README.md`). Taught once here, for every role. Backend service implementation is Track B (B8, B9).
@@ -10,7 +21,7 @@ state, limits, logging and replay, so that an agent can act safely, be observed,
 **Not taught here.** What an agent is and how to design one (F10), tool and protocol design (F07), threat classes in
 depth (F14), workflow engines (F12).
 
-## Level 1: Advanced
+## 📶 Level 1: Advanced
 
 **Objective.** Build a working harness and test it deterministically.
 **Completion list.** A learner can:

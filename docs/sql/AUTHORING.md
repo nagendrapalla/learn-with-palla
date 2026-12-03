@@ -1,40 +1,56 @@
-# Writing a page of the SQL for Data Analysts course
+# SQL for Data Analysts — authoring
 
-Pages are plain data in `src/content/sql-for-data-analysts/<id>.js`, built with helpers from `_kit.js` (`lesson`, `overview`, `review`, `interview`, `project`, or `makeSqlPage`). A page needs a matching entry in `src/data/courses/sql-for-data-analysts.json` with `published: true` (the id is the file name and never changes after publishing, because progress is saved against it).
+<p align="center">
+  <strong>Pages are data</strong> in <code>src/content/sql-for-data-analysts/</code>.
+</p>
+
+<p align="center">
+  <img alt="Course" src="https://img.shields.io/badge/course-SQL%20for%20Analysts-16a34a?style=flat-square&logo=postgresql&logoColor=white" />
+  <img alt="Dialects" src="https://img.shields.io/badge/dialects-Postgres%20%7C%20MySQL%20%7C%20Oracle-0ea5e9?style=flat-square" />
+  <img alt="Verify" src="https://img.shields.io/badge/verify-npm%20run%20verify%3Asql-7c3aed?style=flat-square" />
+</p>
+
+---
+
+## Basics
+
+| | |
+| --- | --- |
+| 📄 Page file | `src/content/sql-for-data-analysts/<id>.js` |
+| 🗂️ Outline | `src/data/courses/sql-for-data-analysts.json` |
+| 🔑 IDs | Stable content ids (`m06`, …); display numbers from outline |
+| 🌐 Dialects | `sqlTabs(...)` — Postgres, MySQL, Oracle |
+
+---
 
 ## Course shape
 
-- Levels: Beginner, Intermediate, Advanced, Practice
-- Lesson modules: overview + 4 lessons + review (overviews are authored for completeness but stripped from the live nav, same as Python)
-- Practice: 15 projects (Modules 13–15) and interview Q&A pages (Module 16)
-- Dialects: PostgreSQL, MySQL, and Oracle via `sqlTabs(...)` (remembered separately from OS tabs)
+| | |
+| --- | --- |
+| 📶 Levels | Beginner · Intermediate · Advanced · Practice |
+| 📖 Lessons | Overview + lessons + review |
+| 🚀 Practice | Projects + interview pages |
+| 💻 Setup | `osTabs` for install only |
 
-Module **content ids** (`m06`, `m12`, …) are stable; **display numbers** come from the outline (`m06` is Module 5). Put `module:` on each page as the display number.
+---
 
 ## Blocks
 
-| Block | Fields | Notes |
-| --- | --- | --- |
-| `p`, `lead`, `h3`, `ul`, `ol`, `note`, `warn`, `analogy`, `table`, `pair` | same idea as Python | Prefer `ul([...])` / `ol([...])` with array args in this kit |
-| `sql` / `code` | `code`, `lang` (`sql`, `bash`, `text`), `output`, `outputLabel`, `note`, `verify` | Claimed `output` must match the seeded ShopNova datasets |
-| `sqlTabs` | PostgreSQL, MySQL, Oracle block lists | Shared dialect choice across the course |
-| `osTabs` | Windows, macOS, Linux | For install/setup only |
-| `ex` | `id`, `kind` (`predict`, `fix`, `complete`, `build`, `challenge`), `title`, `prompt`, `code`, `expected`, `hints[]`, `solution`, `explanation` | Six exercises per lesson. Predict `expected` must be the table the shown `code` returns |
-| `qa` | `items: [{ level, q, a, code }]` | Interview questions, each collapsed |
-| `project` | `title`, `goal`, `requirements`, `steps`, `starter`, `stretch`, `solution` | Starter/solution may use `sqlTabs` |
-| `pack` | `slug`, `title`, `text` | Setup page uses `pack("datasets", ...)` → `/practice/sql-for-data-analysts/datasets.zip` |
+| Block | Use |
+| --- | --- |
+| 📝 Prose | `p` `lead` `h3` `ul` `ol` `note` `warn` `table` |
+| 💻 `sql` / `code` | Claimed `output` must match seeded datasets |
+| 🔀 `sqlTabs` | Per-dialect snippets |
+| 🛠️ `ex` | Six exercises per lesson |
+| 🎤 `qa` · 🚀 `project` · 📦 `pack` | Interview, projects, downloads |
 
-## Checking a page
+---
 
-- `npm run verify:sql` validates outline ↔ files, schema, next links, quizzes, interview counts, project minutes, and runs SQL against the seeded SQLite copy of the datasets—including claimed outputs.
-- Dialect-only snippets that cannot translate cleanly set `verify: false` and a `reason`.
-- `npm run packs` writes `public/practice/sql-for-data-analysts/datasets.zip` (build does this; the folder is not committed).
-- `npm run build && npm run check` builds the site and confirms routes.
+## Checks
 
-## Rules
+```bash
+npm run verify:sql
+npm run build && npm run check
+```
 
-- Keep outline `minutes` and content `minutes` in sync for projects.
-- Do not promise datasets a project does not use (ShopNova, PeopleOps, LeadForge, AdPulse, TrustBank).
-- Capstone titles stay empty until real capstone pages exist (`"capstone": []`).
-- Write in your own words; cite official docs under `references`.
-- Prefer half-open date ranges (`>= start AND < next_start`) and bare indexed columns in `WHERE`.
+Dialect-only snippets that cannot translate set `verify: false` + `reason`.

@@ -1,5 +1,16 @@
 # Pandas exercises (PD-001 to PD-030)
 
+<p align="center">
+  <strong>Learner exercise bank for the analyst curriculum.</strong>
+</p>
+
+<p align="center">
+  <img alt="badge" src="https://img.shields.io/badge/audience-learners-0ea5e9?style=flat-square" />
+  <img alt="badge" src="https://img.shields.io/badge/type-exercises-16a34a?style=flat-square" />
+</p>
+
+---
+
 Datasets: ShopNova, PeopleOps, LeadForge, TrustBank (CSV). **Check the Pandas version at authoring**: some defaults and warnings change between major versions. Solutions: [../instructor/pandas.md](../instructor/pandas.md).
 
 | ID | Title | Level | Dataset | Task and business context | Expected output | Skills | Acceptance criteria | Hint |

@@ -1,5 +1,16 @@
 # Python exercises (PY-001 to PY-050)
 
+<p align="center">
+  <strong>Learner exercise bank for the analyst curriculum.</strong>
+</p>
+
+<p align="center">
+  <img alt="badge" src="https://img.shields.io/badge/audience-learners-0ea5e9?style=flat-square" />
+  <img alt="badge" src="https://img.shields.io/badge/type-exercises-16a34a?style=flat-square" />
+</p>
+
+---
+
 Plain Python and the standard library, with NumPy at the end. Small inputs are given inline or as CSV and JSON files from the datasets. Pandas has its own file. Solutions: [../instructor/python.md](../instructor/python.md).
 
 | ID | Title | Level | Dataset | Task and business context | Expected output | Skills | Acceptance criteria | Hint |
