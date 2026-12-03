@@ -2,8 +2,8 @@
 
 Learn With Palla is a free learning portal, built with React and Vite. **Courses are reached by role:** `/courses` lists roles only; each role’s course list lives under its prefix (today `/analyst/courses`). Every course aims for about **80% hands-on practice and 20% theory**. Progress is keyed by course slug, so moving under `/analyst/` does not reset learner progress. Old flat course URLs (`/python/…`) redirect to `/analyst/…`.
 
-## Courses (visible under `/analyst`)
-The data analyst route, in order. It is `data-analyst` in `src/data/paths.json`. The order is the order to learn in: foundations, SQL, Python, Pandas, BI, advanced analytics, domain skills, then AI (prompting and validation first, then AI-powered analytics, then agents), then the portfolio.
+## Courses (visible under `/analyst/courses`)
+The data analyst route, in order. It is `data-analyst` in `src/data/paths.json`. The order is the order to learn in: foundations, SQL, Python, Pandas, BI, advanced analytics, domain skills, then AI (prompting and validation first, then AI-powered analytics, then agents), then the portfolio. `/analyst` redirects to `/analyst/courses`.
 
 1. **Analytics Foundations: Thinking, Excel and Statistics** (`/analyst/analytics-foundations`), live roadmap
 2. **SQL for Data Analysts** (`/analyst/sql-for-data-analysts`), live roadmap
@@ -33,7 +33,7 @@ Everything else (AI for Data Analysts as one course, SQL Fundamentals, Software 
 ## Plans
 The site has no plans page: it shows only the data analyst route. The earlier course and role plans are kept for reference in [`docs/archive/`](docs/archive/). The data analyst curriculum is in [`docs/data-analyst-2027/`](docs/data-analyst-2027/README.md). The standard for every course (including the 80/20 rule) is [`docs/curriculum/COURSE_STANDARDS.md`](docs/curriculum/COURSE_STANDARDS.md).
 
-The portal is free for life. It has a role home (`/`), the data analyst path (`/analyst`), that role’s course list (`/analyst/courses`), course pages under `/analyst/<course>`, site-wide lesson search (`/search`), and an about page (`/about`). Lesson pages use a sidebar + content-window layout: the course outline and progress sit in the sidebar, the lesson in the content window, with a "Mark as complete" button and previous/next navigation.
+The portal is free for life. It has a role home (`/`), the data analyst course list (`/analyst/courses`; bare `/analyst` redirects there), course pages under `/analyst/<course>`, site-wide lesson search (`/search`), and an about page (`/about`). Lesson pages use a sidebar + content-window layout: the course outline and progress sit in the sidebar, the lesson in the content window, with a "Mark as complete" button and previous/next navigation.
 
 Progress (completed lessons and the last lesson opened) is saved in the visitor's browser (`localStorage`). Optional **Sign in with Google** syncs that progress to Cloudflare D1 so it follows the learner across devices. See [`docs/AUTH_AND_SYNC.md`](docs/AUTH_AND_SYNC.md) for the API, D1 schema, local setup, and how to migrate off D1 later without losing `google_sub`-keyed progress.
 
@@ -61,8 +61,7 @@ URLs follow `/<role>/<course-name>/<page-title>` for live roles:
 | --- | --- |
 | Portal | `/` |
 | Courses (roles only) | `/courses` |
-| Data analyst home | `/analyst` |
-| Analyst courses | `/analyst/courses` |
+| Analyst courses | `/analyst/courses` (`/analyst` redirects here) |
 | A course | `/analyst/python` |
 | A lesson | `/analyst/python/what-python-is-and-why-so-many-people-use-it` |
 

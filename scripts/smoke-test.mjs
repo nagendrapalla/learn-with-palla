@@ -102,7 +102,7 @@ function sample(urls) {
     if (!course || ["courses", "about"].includes(course)) continue;
     byCourse.set(course, [...(byCourse.get(course) || []), url]);
   }
-  const picked = ["/", "/courses", "/analyst", "/analyst/courses", "/about"];
+  const picked = ["/", "/courses", "/analyst/courses", "/about"];
   for (const pages of byCourse.values()) {
     picked.push(pages[0]);
     const lessons = pages.slice(1);

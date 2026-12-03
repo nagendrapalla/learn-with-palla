@@ -156,7 +156,7 @@ export const qs = (scenario, prompt, options, correct, explanation) => q("scenar
 export const a = (question, level, answer, codeBlock) => ({ q: question, level, a: answer, ...(codeBlock ? { code: codeBlock } : {}) });
 export const qa = (...items) => ({ type: "qa", items });
 
-const SETUP = "[the setup page](/python/set-up-python-on-your-computer)";
+const SETUP = "[the setup page](/analyst/python/set-up-python-on-your-computer)";
 export { SETUP };
 
 // The page header shows the first sentence of the introduction, and the first section shows the rest.

@@ -27,7 +27,7 @@ export default makePythonPage({
       title: "Why start with the story",
       blocks: [
         { type: "p", lead: true, text: "You can write Python without knowing where it came from. Knowing a little makes the rest easier, because many of Python’s choices (readable code, one obvious way to do things, a large standard library) were made on purpose, and the history explains why." },
-        { type: "p", text: "This lesson is short on theory and long on small programs. Run each one, change a value, and run it again. If you have not set up Python yet, do that first with [the setup page](/python/set-up-python-on-your-computer)." },
+        { type: "p", text: "This lesson is short on theory and long on small programs. Run each one, change a value, and run it again. If you have not set up Python yet, do that first with [the setup page](/analyst/python/set-up-python-on-your-computer)." },
       ],
     },
     {

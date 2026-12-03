@@ -27,7 +27,7 @@ export default makePythonPage({
       title: "A language is not a program",
       blocks: [
         { type: "p", lead: true, text: "When you type python file.py, a program on your computer reads the file and does what it says. That program is not “Python the language”. It is one implementation of it. There are several, and for nearly everything in this course you can ignore the difference. It still helps to know it exists." },
-        { type: "p", text: "Setting up your computer, including installing Python and choosing an editor, is covered on [the setup page](/python/set-up-python-on-your-computer). This lesson explains the choices behind those steps." },
+        { type: "p", text: "Setting up your computer, including installing Python and choosing an editor, is covered on [the setup page](/analyst/python/set-up-python-on-your-computer). This lesson explains the choices behind those steps." },
       ],
     },
     {

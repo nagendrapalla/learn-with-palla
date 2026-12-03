@@ -153,7 +153,7 @@ export const a = (question, level, answer, codeBlock) => ({
 });
 export const qa = (...items) => ({ type: "qa", items });
 
-export const SETUP = "[the setup page](/analytics-foundations/before-you-start-excel-workbooks-and-how-the-course-works)";
+export const SETUP = "[the setup page](/analyst/analytics-foundations/before-you-start-excel-workbooks-and-how-the-course-works)";
 
 /** Overview page builder. */
 export function overview(c) {
